@@ -1,0 +1,597 @@
+{
+ "summary": "Alkanes come mainly from petroleum and natural gas. In the laboratory they are made by hydrogenating alkenes with a metal catalyst, by the Würtz reaction (2R–X + 2Na → R–R + 2NaX), and by decarboxylation of sodium carboxylates with soda lime (e.g., methane from sodium acetate). Biogas, mainly methane, comes from anaerobic digestion of organic waste such as cow dung.",
+ "keyPoints": [
+  "Petroleum and natural gas are main sources.",
+  "Hydrogenation: alkene + H₂ (metal) → alkane.",
+  "Würtz: 2R–X + 2Na → R–R + 2NaX.",
+  "Decarboxylation: RCOONa + NaOH/CaO → RH + Na₂CO₃."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Methods used to make alkanes in the lab and biogas as a practical example."
+  },
+  {
+   "heading": "Hydrogenation",
+   "body": "Alkene + H₂ over a metal catalyst (Pt) gives the corresponding alkane. Ethene gives ethane."
+  },
+  {
+   "heading": "Würtz reaction",
+   "body": "An alkyl halide reacts with sodium to give a longer alkane: 2CH₃Cl + 2Na → CH₃CH₃ + 2NaCl. The reaction is somewhat exothermic."
+  },
+  {
+   "heading": "Decarboxylation",
+   "body": "A sodium carboxylate is heated with soda lime (NaOH and CaO). Sodium acetate gives methane and Na₂CO₃: CH₃COONa + NaOH → CH₄ + Na₂CO₃."
+  },
+  {
+   "heading": "Sources",
+   "body": "Alkanes come from fractional distillation of petroleum and natural gas. Methane is about 90% of natural gas."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting the sodium halide product in Würtz. 2. Confusing decarboxylation with decomposition by heat alone. 3. Forgetting the catalyst in hydrogenation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Alkanes are mainly obtained industrially by:",
+   "options": [
+    "Blast furnace",
+    "Haber process",
+    "Electrolysis of brine",
+    "Fractional distillation of petroleum"
+   ],
+   "correctIndex": 3,
+   "back": "Fractional distillation of petroleum",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane is the main constituent of natural gas, about:",
+   "options": [
+    "10%",
+    "99.9%",
+    "90%",
+    "50%"
+   ],
+   "correctIndex": 2,
+   "back": "90%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogenation of an alkene uses:",
+   "options": [
+    "H₂ and a metal catalyst (e.g., Pt)",
+    "Water only",
+    "Oxygen and Pt",
+    "Sodium only"
+   ],
+   "correctIndex": 0,
+   "back": "H₂ and a metal catalyst (e.g., Pt)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogenation of ethene gives:",
+   "options": [
+    "Methane",
+    "Ethane",
+    "Ethyne",
+    "Propane"
+   ],
+   "correctIndex": 1,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Würtz reaction uses:",
+   "options": [
+    "Alkyl halide with sodium",
+    "Alkene with water",
+    "Salt with acid",
+    "Alkanes with oxygen"
+   ],
+   "correctIndex": 0,
+   "back": "Alkyl halide with sodium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Würtz reaction is named after:",
+   "options": [
+    "Friedrich Wöhler",
+    "Louis Pasteur",
+    "Charles-Adolphe Würtz",
+    "Dmitri Mendeleev"
+   ],
+   "correctIndex": 2,
+   "back": "Charles-Adolphe Würtz",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Würtz synthesis of ethane from methyl chloride gives:",
+   "options": [
+    "2NaCl as the byproduct",
+    "Na₂CO₃",
+    "2NaOH",
+    "H₂O only"
+   ],
+   "correctIndex": 0,
+   "back": "2NaCl as the byproduct",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Würtz reaction, the general equation is:",
+   "options": [
+    "R–X + H₂O → ROH",
+    "2R–X → R₂",
+    "R–X + Na → R–Na",
+    "2R–X + 2Na → R–R + 2NaX"
+   ],
+   "correctIndex": 3,
+   "back": "2R–X + 2Na → R–R + 2NaX",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Decarboxylation of a sodium carboxylate with soda lime gives:",
+   "options": [
+    "An acid",
+    "An alkene",
+    "An alcohol",
+    "An alkane"
+   ],
+   "correctIndex": 3,
+   "back": "An alkane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Soda lime is a mixture of:",
+   "options": [
+    "Na₂CO₃ and H₂O",
+    "KOH and Cu",
+    "NaCl and CaCO₃",
+    "NaOH and CaO"
+   ],
+   "correctIndex": 3,
+   "back": "NaOH and CaO",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Decarboxylation of sodium acetate gives:",
+   "options": [
+    "Ethene and water",
+    "Propane",
+    "Methane and sodium carbonate",
+    "Ethane and sodium chloride"
+   ],
+   "correctIndex": 2,
+   "back": "Methane and sodium carbonate",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane is made in the lab by:",
+   "options": [
+    "Decarboxylation of sodium acetate",
+    "Fractional distillation",
+    "Electrolysis of water",
+    "Hydrogenation of ethyne"
+   ],
+   "correctIndex": 0,
+   "back": "Decarboxylation of sodium acetate",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The byproduct of decarboxylation of a sodium carboxylate is:",
+   "options": [
+    "Na₂CO₃",
+    "NaOH",
+    "NaCl",
+    "H₂O"
+   ],
+   "correctIndex": 0,
+   "back": "Na₂CO₃",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Biogas is mainly:",
+   "options": [
+    "Oxygen",
+    "Chlorine",
+    "Methane",
+    "Hydrogen"
+   ],
+   "correctIndex": 2,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Biogas is produced from:",
+   "options": [
+    "Glass",
+    "Cow dung (anaerobic digestion)",
+    "Iron ore",
+    "Salt water"
+   ],
+   "correctIndex": 1,
+   "back": "Cow dung (anaerobic digestion)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Würtz reaction is somewhat:",
+   "options": [
+    "Electrical",
+    "Non-chemical",
+    "Exothermic",
+    "Endothermic"
+   ],
+   "correctIndex": 2,
+   "back": "Exothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogenation of alkenes converts them into:",
+   "options": [
+    "Alkynes",
+    "Alkanes",
+    "Alcohols",
+    "Acids"
+   ],
+   "correctIndex": 1,
+   "back": "Alkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reagent is used for hydrogenation?",
+   "options": [
+    "Hydrogen gas with a metal catalyst",
+    "Sodium hydroxide",
+    "Ethanol",
+    "Chlorine water"
+   ],
+   "correctIndex": 0,
+   "back": "Hydrogen gas with a metal catalyst",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main industrial source of alkanes is:",
+   "options": [
+    "Petroleum and natural gas",
+    "Iron ore",
+    "Air",
+    "Salt mines"
+   ],
+   "correctIndex": 0,
+   "back": "Petroleum and natural gas",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium halides are formed in:",
+   "options": [
+    "Fractional distillation",
+    "Würtz reactions",
+    "Decarboxylation",
+    "Combustion"
+   ],
+   "correctIndex": 1,
+   "back": "Würtz reactions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reaction makes a longer alkane from two shorter halides?",
+   "options": [
+    "Würtz",
+    "Decarboxylation",
+    "Hydrogenation",
+    "Combustion"
+   ],
+   "correctIndex": 0,
+   "back": "Würtz",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes can be made by hydrogenating alkenes.",
+   "back": "True",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Decarboxylation removes CO₂ and gives an alkane.",
+   "back": "True",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes are mainly made by electrolysis.",
+   "back": "False",
+   "explanation": "They come mostly from petroleum distillation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methane is about 90% of natural gas.",
+   "back": "True",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hydrogenation of an alkene uses hydrogen and a ______ catalyst.",
+   "back": "metal",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Würtz reaction is named after ______.",
+   "back": "Würtz",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the general equation for the Würtz reaction.",
+   "back": "2R–X + 2Na → R–R + 2NaX.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the lab preparation of methane.",
+   "back": "Heat sodium acetate with soda lime (NaOH + CaO) to give methane and Na₂CO₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is hydrogenation?",
+   "back": "Addition of H₂ across a C=C double bond, forming an alkane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is methane collected from biogas?",
+   "back": "Because it is the main energy-rich component used as fuel.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What reagent does the Würtz reaction use?",
+   "back": "Sodium.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is soda lime?",
+   "back": "NaOH and CaO mixture.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is decarboxylation?",
+   "back": "Removal of CO₂ from a carboxylate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the major component of natural gas?",
+   "back": "Methane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the catalyst in hydrogenation?",
+   "back": "Metal such as platinum.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane would form from Würtz reaction of CH₃CH₂Br?",
+   "options": [
+    "Butane",
+    "Ethane",
+    "Propane",
+    "Pentane"
+   ],
+   "correctIndex": 0,
+   "back": "Butane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane forms by decarboxylation of sodium propanoate?",
+   "options": [
+    "Methane",
+    "Butane",
+    "Ethane",
+    "Propane"
+   ],
+   "correctIndex": 2,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium is used in the Würtz reaction.",
+   "back": "True",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is produced from hydrogenating ethyne partially?",
+   "back": "Ethene (alkene).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogenation of propene gives:",
+   "options": [
+    "Propanol",
+    "Propyne",
+    "Propane",
+    "Butane"
+   ],
+   "correctIndex": 2,
+   "back": "Propane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogenation of 2-butene gives:",
+   "options": [
+    "Butyne",
+    "Butane",
+    "Isobutanol",
+    "Pentane"
+   ],
+   "correctIndex": 1,
+   "back": "Butane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The metal catalyst most used in alkene hydrogenation in the text is:",
+   "options": [
+    "Calcium",
+    "Lead",
+    "Platinum (Pt)",
+    "Sodium"
+   ],
+   "correctIndex": 2,
+   "back": "Platinum (Pt)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Soda lime is used in decarboxylation to:",
+   "options": [
+    "Provide a base and heat-stable medium",
+    "Make acid",
+    "Make gas only",
+    "Dissolve salt"
+   ],
+   "correctIndex": 0,
+   "back": "Provide a base and heat-stable medium",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium propanoate decarboxylation yields:",
+   "options": [
+    "Ethene",
+    "Ethane",
+    "Propane",
+    "Methane"
+   ],
+   "correctIndex": 1,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Biogas production is an example of:",
+   "options": [
+    "Combustion",
+    "Anaerobic digestion",
+    "Electrolysis",
+    "Distillation"
+   ],
+   "correctIndex": 1,
+   "back": "Anaerobic digestion",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main product in a biogas plant is:",
+   "options": [
+    "Nitrogen",
+    "Methane",
+    "Helium",
+    "Sulphur dioxide"
+   ],
+   "correctIndex": 1,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biogas is produced in the absence of air.",
+   "back": "True",
+   "explanation": "Anaerobic digestion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium is a reactant in the Würtz reaction.",
+   "back": "True",
+   "explanation": "Section 6.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which gas makes up most of biogas?",
+   "back": "Methane.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "summary": "Introduction to XML. XML (eXtensible Markup Language) is a markup language like HTML: tags in angle brackets define elements, and tags control the structure or presentation of data when processed. XML structures data rather than formatting it; it uses custom tags defined by the author (HTML uses predefined tags such as <head> and <title>). Like HTML, XML marks up data, but it describes what the data is rather than how it looks, which makes data easier to organise and search. XML provides a standard open format for exchanging and manipulating documents. Formats such as RTF, PDF and HTML are presentational markup.",
+ "keyPoints": [
+  "XML is a markup language using tags.",
+  "XML uses custom tags; HTML uses predefined tags.",
+  "XML describes what data is, not how it looks.",
+  "XML provides an open format for exchanging data."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Introduction to XML. XML (eXtensible Markup Language) is a markup language like HTML: tags in angle brackets define elements, and tags control the structure or presentation of data when processed. XML structures data rather than formatting it; it uses custom tags defined by the author (HTML uses predefined tags such as <head> and <title>). Like HTML, XML marks up data, but it describes what the data is rather than how it looks, which makes data easier to organise and search. XML provides a standard open format for exchanging and manipulating documents. Formats such as RTF, PDF and HTML are presentational markup."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "XML stands for:",
+   "options": [
+    "Extended Multimedia Link",
+    "Excel Markup Logic",
+    "Extra Modern Language",
+    "eXtensible Markup Language"
+   ],
+   "correctIndex": 3,
+   "back": "eXtensible Markup Language",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A markup language uses:",
+   "options": [
+    "tags enclosed with < and > to define elements",
+    "only images",
+    "only plain numbers",
+    "only sounds"
+   ],
+   "correctIndex": 0,
+   "back": "tags enclosed with < and > to define elements",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML uses:",
+   "options": [
+    "only predefined tags",
+    "no tags at all",
+    "tags only in images",
+    "custom tags defined by the author"
+   ],
+   "correctIndex": 3,
+   "back": "custom tags defined by the author",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML uses:",
+   "options": [
+    "no tags",
+    "only colour codes",
+    "custom tags only",
+    "predefined tags such as head and title"
+   ],
+   "correctIndex": 3,
+   "back": "predefined tags such as head and title",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is primarily used for:",
+   "options": [
+    "only printing",
+    "only formatting web pages",
+    "only playing videos",
+    "storing structured data"
+   ],
+   "correctIndex": 3,
+   "back": "storing structured data",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML describes what data is, while HTML describes:",
+   "options": [
+    "only colour",
+    "what data is only",
+    "nothing about data",
+    "how data looks"
+   ],
+   "correctIndex": 3,
+   "back": "how data looks",
+   "explanation": "Section 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "XML provides an open format for:",
+   "options": [
+    "locking documents",
+    "exchanging and structuring documents",
+    "hiding data",
+    "printing data only"
+   ],
+   "correctIndex": 1,
+   "back": "exchanging and structuring documents",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Presentational markup examples include:",
+   "options": [
+    "XSL, XPath and DOM only",
+    "Python and Java",
+    "SQL and DML",
+    "RTF, PDF and HTML"
+   ],
+   "correctIndex": 3,
+   "back": "RTF, PDF and HTML",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 4.1 asks what comes to mind about markup language. A correct idea is:",
+   "options": [
+    "tags describe structure and presentation",
+    "tags are paint colours",
+    "tags are sounds",
+    "tags are food"
+   ],
+   "correctIndex": 0,
+   "back": "tags describe structure and presentation",
+   "explanation": "Brainstorming 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Markup files contain:",
+   "options": [
+    "standard words rather than typical programming syntax",
+    "only binary numbers",
+    "only images",
+    "only maths formulas"
+   ],
+   "correctIndex": 0,
+   "back": "standard words rather than typical programming syntax",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The tags of a markup file control:",
+   "options": [
+    "the colour of the room",
+    "the structure or presentation of data",
+    "the weather",
+    "the price of electricity"
+   ],
+   "correctIndex": 1,
+   "back": "the structure or presentation of data",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “markup”?",
+   "options": [
+    "adding tags to describe text",
+    "printing text",
+    "removing text",
+    "hiding text"
+   ],
+   "correctIndex": 0,
+   "back": "adding tags to describe text",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “element” in XML?",
+   "options": [
+    "a unit of data marked by tags",
+    "a colour palette",
+    "a printer driver",
+    "a screen size"
+   ],
+   "correctIndex": 0,
+   "back": "a unit of data marked by tags",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tag”?",
+   "options": [
+    "a file size",
+    "a font name",
+    "a page number",
+    "a label enclosed in angle brackets"
+   ],
+   "correctIndex": 3,
+   "back": "a label enclosed in angle brackets",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “structured data”?",
+   "options": [
+    "random noise",
+    "unlabelled text",
+    "images only",
+    "data organised in defined elements"
+   ],
+   "correctIndex": 3,
+   "back": "data organised in defined elements",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “searchability”?",
+   "options": [
+    "difficulty finding data",
+    "ease of finding data",
+    "colour of data",
+    "loss of data"
+   ],
+   "correctIndex": 1,
+   "back": "ease of finding data",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “open format”?",
+   "options": [
+    "a format not controlled by one vendor",
+    "a paper format",
+    "a secret format",
+    "a locked format"
+   ],
+   "correctIndex": 0,
+   "back": "a format not controlled by one vendor",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML uses tags enclosed with angle brackets.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML tags are always predefined.",
+   "back": "False",
+   "explanation": "XML uses custom tags.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML describes the meaning of data.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML is designed mainly to store data.",
+   "back": "False",
+   "explanation": "HTML is designed to display data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML is used for transferring data between systems.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "PDF is a presentational markup.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML is a ______ language like HTML.",
+   "back": "markup",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML uses custom ______ defined by the author.",
+   "back": "tags",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between XML and HTML tags.",
+   "back": "XML tags are custom and describe data; HTML tags are predefined and describe presentation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is XML described as just information wrapped in tags?",
+   "back": "it stores data inside tags but needs a program to act on it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is XML?",
+   "back": "a markup language for structuring and storing data using custom tags.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a markup language?",
+   "back": "a language that uses tags to define elements in a document.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which format is described as presentational markup?",
+   "options": [
+    "HTML",
+    "XML data only",
+    "Python",
+    "SQL"
+   ],
+   "correctIndex": 0,
+   "back": "HTML",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about XML is true?",
+   "options": [
+    "XML describes only colours",
+    "XML is a printer driver",
+    "XML is a picture format",
+    "XML describes what data is"
+   ],
+   "correctIndex": 3,
+   "back": "XML describes what data is",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is used for exchanging:",
+   "options": [
+    "structured data between systems",
+    "only pictures",
+    "only colours",
+    "only sounds"
+   ],
+   "correctIndex": 0,
+   "back": "structured data between systems",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML tags can be expanded by the author to fit:",
+   "options": [
+    "only the screen size",
+    "the exact needs of the document",
+    "only the printer",
+    "only the browser"
+   ],
+   "correctIndex": 1,
+   "back": "the exact needs of the document",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which feature of XML makes data searchable?",
+   "options": [
+    "colour tags",
+    "no tags",
+    "random tags",
+    "descriptive tags"
+   ],
+   "correctIndex": 3,
+   "back": "descriptive tags",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an XML element?",
+   "options": [
+    "<title>An Introduction to XML</title>",
+    "the colour blue",
+    "a pixel",
+    "the word XML"
+   ],
+   "correctIndex": 0,
+   "back": "<title>An Introduction to XML</title>",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML document”?",
+   "options": [
+    "an image file",
+    "a music file",
+    "a video file",
+    "a file of tagged structured data"
+   ],
+   "correctIndex": 3,
+   "back": "a file of tagged structured data",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “markup file”?",
+   "options": [
+    "file containing tags and text",
+    "file of only pictures",
+    "file of only sounds",
+    "file of only formulas"
+   ],
+   "correctIndex": 0,
+   "back": "file containing tags and text",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “standard words” in markup?",
+   "options": [
+    "ordinary words used as tag names",
+    "hex codes",
+    "binary digits",
+    "maths symbols"
+   ],
+   "correctIndex": 0,
+   "back": "ordinary words used as tag names",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “author-defined markup”?",
+   "options": [
+    "markup chosen by the screen",
+    "markup the document creator chooses",
+    "markup chosen by the printer",
+    "markup chosen by the weather"
+   ],
+   "correctIndex": 1,
+   "back": "markup the document creator chooses",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plain text”?",
+   "options": [
+    "text with colours",
+    "text with sounds",
+    "text with images",
+    "text without formatting codes"
+   ],
+   "correctIndex": 3,
+   "back": "text without formatting codes",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exchange format”?",
+   "options": [
+    "format used only for games",
+    "format used only for printing",
+    "format used only for photos",
+    "format used to share data between systems"
+   ],
+   "correctIndex": 3,
+   "back": "format used to share data between systems",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML open standard”?",
+   "options": [
+    "secret locked format",
+    "paper format",
+    "publicly available standard for data",
+    "one company’s private format"
+   ],
+   "correctIndex": 2,
+   "back": "publicly available standard for data",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML can be used to exchange structured data.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML requires a fixed set of tags.",
+   "back": "False",
+   "explanation": "Tags are custom.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A markup language is a computer language.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML and HTML are identical in purpose.",
+   "back": "False",
+   "explanation": "XML stores data; HTML displays data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A markup language uses ______ to define elements.",
+   "back": "tags",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML was designed as an extensible ______ language.",
+   "back": "markup",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason XML improves searchability.",
+   "back": "its descriptive tags identify each data item.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two presentational markup formats.",
+   "back": "RTF, PDF, HTML (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

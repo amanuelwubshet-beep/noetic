@@ -1,0 +1,132 @@
+{
+  "name": "noetic",
+  "productName": "Noetic",
+  "version": "1.0.0",
+  "description": "Turn PDF textbooks into flashcards and questions",
+  "main": "dist/main/main.js",
+  "homepage": "https://github.com/amex/amex-education",
+  "author": {
+    "name": "Noetic",
+    "email": "support@amex.education"
+  },
+  "maintainer": "Noetic",
+  "desktopName": "noetic",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"npm:dev:electron\"",
+    "dev:electron": "wait-on tcp:5273 && cross-env NODE_ENV=development electron .",
+    "build:main": "node scripts/build-main.mjs",
+    "build:renderer": "vite build",
+    "build:icon": "node scripts/make-icon.mjs",
+    "build": "npm run build:icon && npm run build:main && npm run build:renderer",
+    "start": "npm run build && electron .",
+    "dev:build": "npm run build && electron .",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/build-test.mjs && electron scripts/test-parse.mjs fixtures/test-textbook.pdf",
+    "test:opencode": "node scripts/build-test.mjs && electron scripts/test-opencode.mjs",
+    "seed": "node scripts/build-test.mjs && electron scripts/seed-deck.mjs",
+    "shot": "npm run build && electron scripts/shot.mjs",
+    "package:linux": "npm run build && electron-builder --linux AppImage && node scripts/build-deb.mjs",
+    "package:linux:dir": "npm run build && electron-builder --linux --dir && node scripts/build-deb.mjs",
+    "package:win": "npm run build && electron-builder --win",
+    "package:all": "npm run build && electron-builder --linux AppImage --win && node scripts/build-deb.mjs"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^39.8.10",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.24.0",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.468.0",
+    "pdfjs-dist": "^4.9.155",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.noetic.app",
+    "productName": "Noetic",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "!**/*.map"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "dist/main/standard_fonts/**"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Noetic"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "build/icon.png",
+      "category": "Education",
+      "description": "Import a PDF textbook and generate flashcards, multiple-choice questions and practice tests. Study offline with spaced repetition.",
+      "synopsis": "Turn PDF textbooks into flashcards and questions",
+      "desktop": {
+        "entry": {
+          "Name": "Noetic",
+          "Comment": "Turn PDF textbooks into flashcards and questions",
+          "Categories": "Education;Study;",
+          "StartupWMClass": "noetic"
+        }
+      }
+    },
+    "deb": {
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "libatspi2.0-0",
+        "libsecret-1-0",
+        "xdg-utils"
+      ]
+    }
+  }
+}

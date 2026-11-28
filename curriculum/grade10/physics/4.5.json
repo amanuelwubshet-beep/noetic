@@ -1,0 +1,567 @@
+{
+ "summary": "The electric force between two point charges is F = k|q₁||q₂|/r², where k ≈ 9 × 10⁹ N·m²/C². It is directly proportional to each charge, inversely proportional to the square of their separation, and acts along the line joining their centres. Like charges repel and unlike charges attract.",
+ "keyPoints": [
+  "F = k|q₁||q₂|/r², k ≈ 9 × 10⁹ N·m²/C².",
+  "Force ∝ each charge; force ∝ 1/r².",
+  "Like charges repel; unlike charges attract.",
+  "Force acts along the line joining the charges."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Charges exert forces on each other. Coulomb’s law gives the size of the force between two charges, and this law is the electric counterpart of Newton’s law of gravitation. You will need it for electric fields and for circuits."
+  },
+  {
+   "heading": "Statement of Coulomb’s law",
+   "body": "The force between two point charges q₁ and q₂ separated by distance r is:\n\nF = k |q₁| |q₂| / r²\n\nwhere k = 9 × 10⁹ N·m²/C² in SI units. The force is:\n- directly proportional to the magnitude of each charge;\n- inversely proportional to the square of the separation between their centres;\n- directed along the line joining their centres.\n\nTwo positive charges repel each other, and two negative charges repel each other. A positive and a negative charge attract each other. The magnitude formula gives the size; the sign of the charges gives the direction."
+  },
+  {
+   "heading": "Worked Example 4.1",
+   "body": "Charges q₁ = 5.0 μC and q₂ = −12.0 μC are separated by 30 cm on the x-axis. Find the magnitude of the force.\n\nF = k|q₁||q₂|/r² = (9 × 10⁹)(5.0 × 10⁻⁶)(12.0 × 10⁻⁶) / (0.30)²\n= (9 × 10⁹ × 60 × 10⁻¹²) / 0.09\n= 0.54 / 0.09 = 6.0 N.\n\nThe charges have opposite signs, so the force is attractive. Note that μC means 10⁻⁶ C, and the separation must be in metres, so 30 cm = 0.30 m."
+  },
+  {
+   "heading": "Effect of changing the quantities",
+   "body": "Because of the proportionalities, you can predict changes without calculation:\n- Double one charge: the force doubles.\n- Double both charges: the force quadruples.\n- Double the separation: the force falls to one quarter.\n- Triple the separation: the force falls to one ninth.\n- Double one charge and halve the separation: 2 × 4 = 8 times larger."
+  },
+  {
+   "heading": "Review question 1",
+   "body": "Two charges, +1 C and −4 C, in air. They have opposite signs, so the force is attractive and acts along the line joining them. Its size follows from Coulomb’s law with the given values."
+  },
+  {
+   "heading": "Review question 2",
+   "body": "Charges 2 × 10⁻⁶ C and −4 × 10⁻³ C are 30 cm apart. Multiply the charges first: 2 × 10⁻⁶ × 4 × 10⁻³ = 8 × 10⁻⁹ C². Then F = (9 × 10⁹ × 8 × 10⁻⁹) / (0.30)² = 72 / 0.09 = 800 N, or 8.0 × 10² N. The charges have opposite signs, so the force is attractive."
+  },
+  {
+   "heading": "Units and checking answers",
+   "body": "The unit of k is N·m²/C², which leaves the force in newtons when charges are in coulombs and distance in metres. Always convert μC to C and cm to m before calculating. A common error is to forget the square of the distance: 30 cm must be squared as (0.30 m)² = 0.09 m²."
+  },
+  {
+   "heading": "Where Coulomb’s law holds",
+   "body": "The law applies to point charges, or to spherical charge distributions whose separations are measured between their centres, at rest. It is an approximation that works well in air and in vacuum."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting to square the distance.\n2. Using cm instead of m.\n3. Giving the force a sign in the magnitude formula: F is a magnitude, and the direction comes from the charge signs.\n4. Assuming the force doubles when the distance doubles. It falls to one quarter.\n5. Using the wrong power of ten for μC (10⁻⁶ C)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Coulomb’s law gives the electric force between:",
+   "options": [
+    "Two masses only",
+    "Two currents only",
+    "Two point charges",
+    "Two magnets only"
+   ],
+   "correctIndex": 2,
+   "back": "Two point charges",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric force between two point charges is:",
+   "options": [
+    "Proportional to the square of the distance",
+    "Inversely proportional to each charge",
+    "Directly proportional to the magnitude of each charge",
+    "Independent of the charges"
+   ],
+   "correctIndex": 2,
+   "back": "Directly proportional to the magnitude of each charge",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric force between two point charges is inversely proportional to:",
+   "options": [
+    "The separation",
+    "The mass",
+    "The cube of the separation",
+    "The square of the separation between their centres"
+   ],
+   "correctIndex": 3,
+   "back": "The square of the separation between their centres",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric force acts along:",
+   "options": [
+    "A perpendicular line",
+    "The line joining the centres of the charges",
+    "A circle around one charge",
+    "A random direction"
+   ],
+   "correctIndex": 1,
+   "back": "The line joining the centres of the charges",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Coulomb’s law: F = k|q₁||q₂|/r². The constant k is approximately:",
+   "options": [
+    "1.60 × 10⁻¹⁹",
+    "9 × 10⁹ N·m²/C²",
+    "6.67 × 10⁻¹¹",
+    "9 × 10⁹ C²/N·m²"
+   ],
+   "correctIndex": 1,
+   "back": "9 × 10⁹ N·m²/C²",
+   "explanation": "Example 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 4.1, the force between q₁ = 5.0 μC and q₂ = −12.0 μC separated by 30 cm is about:",
+   "options": [
+    "6.0 N",
+    "60 N",
+    "600 N",
+    "0.6 N"
+   ],
+   "correctIndex": 0,
+   "back": "6.0 N",
+   "explanation": "F = 9 × 10⁹ × 5 × 10⁻⁶ × 12 × 10⁻⁶ / 0.09 = 6.0 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 4.1, the force between the charges is:",
+   "options": [
+    "Attractive, because the charges have opposite signs",
+    "Repulsive",
+    "Zero",
+    "Magnetic"
+   ],
+   "correctIndex": 0,
+   "back": "Attractive, because the charges have opposite signs",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the separation of two charges doubles, the force becomes:",
+   "options": [
+    "One quarter of its original value",
+    "Double",
+    "The same",
+    "Half"
+   ],
+   "correctIndex": 0,
+   "back": "One quarter of its original value",
+   "explanation": "Inverse square law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If both charges double, the force becomes:",
+   "options": [
+    "Half",
+    "Four times as large",
+    "Twice as large",
+    "The same"
+   ],
+   "correctIndex": 2,
+   "back": "Twice as large",
+   "explanation": "Proportional to each charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If one charge doubles and the separation halves, the force becomes:",
+   "options": [
+    "The same",
+    "Twice as large",
+    "Eight times larger",
+    "Four times larger"
+   ],
+   "correctIndex": 2,
+   "back": "Eight times larger",
+   "explanation": "×2 from the charge, ×4 from the inverse square of half distance: 2 × 4 = 8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two like charges:",
+   "options": [
+    "Attract each other",
+    "Repel each other",
+    "Have no force",
+    "Cancel each other"
+   ],
+   "correctIndex": 1,
+   "back": "Repel each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two unlike charges:",
+   "options": [
+    "Attract each other",
+    "Repel each other",
+    "Cancel each other",
+    "Have no force"
+   ],
+   "correctIndex": 0,
+   "back": "Attract each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of charge in SI is:",
+   "options": [
+    "Joule (J)",
+    "Coulomb (C)",
+    "Newton (N)",
+    "Volt (V)"
+   ],
+   "correctIndex": 1,
+   "back": "Coulomb (C)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of force in Coulomb’s law is:",
+   "options": [
+    "Coulomb",
+    "Joule",
+    "Newton (N)",
+    "Ampere"
+   ],
+   "correctIndex": 2,
+   "back": "Newton (N)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: two charges, 1 C and −4 C, exist in air. The direction of the force between them is:",
+   "options": [
+    "Perpendicular to the line",
+    "Repulsive",
+    "Attractive, along the line joining them",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "Attractive, along the line joining them",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: charges 2 × 10⁻⁶ C and −4 × 10⁻³ C placed 30 cm apart. The force magnitude is about:",
+   "options": [
+    "8.0 × 10³ N",
+    "80 N",
+    "8.0 × 10⁻³ N",
+    "8.0 × 10² N"
+   ],
+   "correctIndex": 3,
+   "back": "8.0 × 10² N",
+   "explanation": "F = 9 × 10⁹ × 8 × 10⁻⁹ / 0.09 = 72 / 0.09 = 800 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In review question 2, the force is:",
+   "options": [
+    "Zero",
+    "Magnetic",
+    "Repulsive",
+    "Attractive"
+   ],
+   "correctIndex": 3,
+   "back": "Attractive",
+   "explanation": "Opposite signs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Coulomb’s law applies strictly to:",
+   "options": [
+    "Heated gases",
+    "Point charges at rest",
+    "Light waves",
+    "Moving magnets"
+   ],
+   "correctIndex": 1,
+   "back": "Point charges at rest",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the force between two positive charges is:",
+   "options": [
+    "Zero",
+    "Towards each other",
+    "Perpendicular",
+    "Away from each other"
+   ],
+   "correctIndex": 3,
+   "back": "Away from each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between two charges in air is about the same as in vacuum:",
+   "options": [
+    "Yes, for air",
+    "Only at zero distance",
+    "No, air blocks all force",
+    "Only in water"
+   ],
+   "correctIndex": 0,
+   "back": "Yes, for air",
+   "explanation": "Air approximates vacuum for this law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is the separation in Coulomb’s law?",
+   "options": [
+    "The mass",
+    "r, the distance between the centres",
+    "The time",
+    "The speed"
+   ],
+   "correctIndex": 1,
+   "back": "r, the distance between the centres",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A charge of 1 μC is 10 cm from another charge of 1 μC. The force is about:",
+   "options": [
+    "90 N",
+    "0.9 N",
+    "0.09 N",
+    "9 N"
+   ],
+   "correctIndex": 1,
+   "back": "0.9 N",
+   "explanation": "F = 9 × 10⁹ × 10⁻¹² / 0.01 = 0.9 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Units check: k has units of:",
+   "options": [
+    "N·m²/C²",
+    "J/C",
+    "C/N",
+    "N/C"
+   ],
+   "correctIndex": 0,
+   "back": "N·m²/C²",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tripling the distance between two charges changes the force by a factor of:",
+   "options": [
+    "1/9",
+    "1/3",
+    "3",
+    "9"
+   ],
+   "correctIndex": 0,
+   "back": "1/9",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric force between two point charges is inversely proportional to the square of their distance.",
+   "back": "True",
+   "explanation": "Coulomb’s law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force between two charges is along the line joining their centres.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force between two positive charges is attractive.",
+   "back": "False",
+   "explanation": "It is repulsive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling both charges doubles the force.",
+   "back": "False",
+   "explanation": "Doubling both charges quadruples the force.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Example 4.1 gives a force of 6.0 N.",
+   "back": "True",
+   "explanation": "Worked example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Opposite charges repel each other.",
+   "back": "False",
+   "explanation": "They attract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The constant k in Coulomb’s law is about 9 × 10⁹ N·m²/C².",
+   "back": "True",
+   "explanation": "Example 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coulomb’s law applies only to magnets.",
+   "back": "False",
+   "explanation": "It applies to electric charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The electric force between two point charges is inversely proportional to the square of the ______.",
+   "back": "separation",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of charge is the ______.",
+   "back": "coulomb",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force between two like charges is ______.",
+   "back": "repulsive",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force between opposite charges is ______.",
+   "back": "attractive",
+   "explanation": "Example 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 4.1, the force is ______ N.",
+   "back": "6.0",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The constant k in Coulomb’s law is about ______ × 10⁹ N·m²/C².",
+   "back": "9",
+   "explanation": "Example 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Doubling the separation changes the force by a factor of ______.",
+   "back": "1/4",
+   "explanation": "Inverse square law.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force acts along the line joining the ______ of the charges.",
+   "back": "centres",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State Coulomb’s law in words.",
+   "back": "The electric force between two point charges is directly proportional to the product of their magnitudes and inversely proportional to the square of their separation, acting along the line joining them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write Coulomb’s law as an equation.",
+   "back": "F = k|q₁||q₂|/r², with k ≈ 9 × 10⁹ N·m²/C².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the direction of the force between two negative charges?",
+   "back": "Repulsive, along the line joining them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the force between 5.0 μC and 12.0 μC at 30 cm (Example 4.1).",
+   "back": "About 6.0 N, attractive because the charges are opposite.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the force if the distance between two charges is tripled?",
+   "back": "It falls to one ninth of its original value.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Coulomb’s law?",
+   "back": "F = k|q₁||q₂|/r², the electric force between two point charges.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the value of k?",
+   "back": "About 9 × 10⁹ N·m²/C².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How does the force change with distance?",
+   "back": "It is inversely proportional to the square of the distance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the SI unit of charge?",
+   "back": "Coulomb (C).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Do like charges attract or repel?",
+   "back": "They repel.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

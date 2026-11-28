@@ -1,0 +1,557 @@
+{
+ "summary": "Internal structure of a leaf. The leaf has an outer layer (epidermis) and a middle layer (mesophyll). The upper epidermis is covered by a waxy cuticle that lets sunlight through for photosynthesis but reduces water loss. The lower epidermis has bean-shaped guard cells that open to form stomata (“little mouths”), which regulate O₂ release, CO₂ intake and water loss. Stomata are more abundant on the lower epidermis, reducing water loss from direct sunlight. The mesophyll has the palisade layer (columnar cells with the most chloroplasts, just under the upper epidermis) and the spongy layer (irregular cells with fewer chloroplasts and air spaces that allow gas diffusion near the stomata).",
+ "keyPoints": [
+  "Epidermis: waxy cuticle on the upper surface.",
+  "Guard cells form stomata.",
+  "Stomata control O₂, CO₂ and water vapour.",
+  "Palisade layer has the most chloroplasts.",
+  "Spongy layer has air spaces for gas diffusion."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Internal structure of a leaf. The leaf has an outer layer (epidermis) and a middle layer (mesophyll). The upper epidermis is covered by a waxy cuticle that lets sunlight through for photosynthesis but reduces water loss. The lower epidermis has bean-shaped guard cells that open to form stomata (“little mouths”), which regulate O₂ release, CO₂ intake and water loss. Stomata are more abundant on the lower epidermis, reducing water loss from direct sunlight. The mesophyll has the palisade layer (columnar cells with the most chloroplasts, just under the upper epidermis) and the spongy layer (irregular cells with fewer chloroplasts and air spaces that allow gas diffusion near the stomata)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The outer layer of a leaf is called the:",
+   "options": [
+    "mesophyll",
+    "phloem",
+    "xylem",
+    "epidermis"
+   ],
+   "correctIndex": 3,
+   "back": "epidermis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The waxy layer on the upper epidermis is the:",
+   "options": [
+    "pericycle",
+    "cuticle",
+    "cortex",
+    "pith"
+   ],
+   "correctIndex": 1,
+   "back": "cuticle",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cuticle lets sunlight through but:",
+   "options": [
+    "restricts water loss",
+    "absorbs minerals",
+    "blocks all sunlight",
+    "increases water loss"
+   ],
+   "correctIndex": 0,
+   "back": "restricts water loss",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bean-shaped cells that open and close the stomata are called:",
+   "options": [
+    "root hairs",
+    "palisade cells",
+    "spongy cells",
+    "guard cells"
+   ],
+   "correctIndex": 3,
+   "back": "guard cells",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomata regulate:",
+   "options": [
+    "O₂ release, CO₂ intake and water loss",
+    "root growth",
+    "sunlight intake only",
+    "flower colour"
+   ],
+   "correctIndex": 0,
+   "back": "O₂ release, CO₂ intake and water loss",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomata are more abundant in:",
+   "options": [
+    "the lower epidermis",
+    "the petiole",
+    "the root",
+    "the upper epidermis"
+   ],
+   "correctIndex": 0,
+   "back": "the lower epidermis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The layer with the largest number of chloroplasts per cell is the:",
+   "options": [
+    "cuticle",
+    "spongy layer",
+    "palisade layer",
+    "epidermis"
+   ],
+   "correctIndex": 2,
+   "back": "palisade layer",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The palisade layer is directly beneath the:",
+   "options": [
+    "pith",
+    "lower epidermis",
+    "root cap",
+    "upper epidermis"
+   ],
+   "correctIndex": 3,
+   "back": "upper epidermis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The spongy layer has:",
+   "options": [
+    "only thick walls",
+    "numerous air spaces",
+    "no chloroplasts at all",
+    "no air spaces"
+   ],
+   "correctIndex": 1,
+   "back": "numerous air spaces",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Air spaces in the spongy layer allow:",
+   "options": [
+    "movement of the leaf",
+    "transport of hormones only",
+    "growth of roots",
+    "diffusion of O₂, water vapour and CO₂"
+   ],
+   "correctIndex": 3,
+   "back": "diffusion of O₂, water vapour and CO₂",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mesophyll is the:",
+   "options": [
+    "outer covering only",
+    "root tissue",
+    "flower tissue",
+    "middle layer of the leaf"
+   ],
+   "correctIndex": 3,
+   "back": "middle layer of the leaf",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which layer captures most sunlight for photosynthesis?",
+   "options": [
+    "palisade layer",
+    "root hairs",
+    "spongy layer",
+    "lower epidermis"
+   ],
+   "correctIndex": 0,
+   "back": "palisade layer",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stoma”?",
+   "options": [
+    "a flower part",
+    "a vein",
+    "a root hair",
+    "a pore on the leaf surface for gas exchange"
+   ],
+   "correctIndex": 3,
+   "back": "a pore on the leaf surface for gas exchange",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “guard cell”?",
+   "options": [
+    "a cell that carries water",
+    "a cell in the root cap",
+    "a cell that makes seeds",
+    "a cell that controls the opening of a stoma"
+   ],
+   "correctIndex": 3,
+   "back": "a cell that controls the opening of a stoma",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transpiration”?",
+   "options": [
+    "formation of seeds",
+    "growth of roots",
+    "absorption of sunlight",
+    "loss of water vapour from the leaf"
+   ],
+   "correctIndex": 3,
+   "back": "loss of water vapour from the leaf",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The lower epidermis usually contains guard cells.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stomata are more abundant in the upper epidermis.",
+   "back": "False",
+   "explanation": "They are more abundant in the lower epidermis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The spongy layer has fewer chloroplasts than the palisade layer.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The waxy cuticle increases water loss.",
+   "back": "False",
+   "explanation": "It reduces water loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mesophyll is directly involved in photosynthesis.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stomata are opened and closed by ______ cells.",
+   "back": "guard",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The palisade layer is made of ______ cells.",
+   "back": "columnar",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The layer beneath the palisade is the ______ layer.",
+   "back": "spongy",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What role do stomata play in gas exchange?",
+   "back": "they let O₂ out and CO₂ in while allowing water vapour to escape.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the palisade layer contain many chloroplasts?",
+   "back": "it is near the sunlight and carries out most photosynthesis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are stomata more abundant on the lower epidermis?",
+   "back": "to reduce water loss from direct sunlight.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are stomata?",
+   "back": "pores on the leaf surface formed by guard cells.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the palisade layer?",
+   "back": "columnar mesophyll cells with the most chloroplasts.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the function of the waxy cuticle?",
+   "back": "to reduce water loss from the leaf.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The upper epidermis is covered by:",
+   "options": [
+    "xylem",
+    "pith",
+    "a waxy cuticle",
+    "root hairs"
+   ],
+   "correctIndex": 2,
+   "back": "a waxy cuticle",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The lower epidermis helps control:",
+   "options": [
+    "flower colour",
+    "gas exchange and water loss through stomata",
+    "seed dispersal",
+    "root growth"
+   ],
+   "correctIndex": 1,
+   "back": "gas exchange and water loss through stomata",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Guard cells are found in:",
+   "options": [
+    "the epidermis",
+    "the phloem",
+    "the pith",
+    "the xylem"
+   ],
+   "correctIndex": 0,
+   "back": "the epidermis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The spongy layer is below the:",
+   "options": [
+    "pith",
+    "root",
+    "epidermis",
+    "palisade layer"
+   ],
+   "correctIndex": 3,
+   "back": "palisade layer",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Palisade cells are:",
+   "options": [
+    "hollow tubes",
+    "round and loose",
+    "columnar (vertically elongated)",
+    "star-shaped"
+   ],
+   "correctIndex": 2,
+   "back": "columnar (vertically elongated)",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Spongy cells are:",
+   "options": [
+    "irregularly shaped",
+    "needle-shaped",
+    "barrel-shaped",
+    "columnar"
+   ],
+   "correctIndex": 0,
+   "back": "irregularly shaped",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mesophyll tissue is:",
+   "options": [
+    "a root part",
+    "a seed coat",
+    "dead tissue",
+    "directly or indirectly involved in photosynthesis"
+   ],
+   "correctIndex": 3,
+   "back": "directly or indirectly involved in photosynthesis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomata are described as “little mouths” because they:",
+   "options": [
+    "eat food",
+    "make sound",
+    "open and close to let gases pass",
+    "hold water in"
+   ],
+   "correctIndex": 2,
+   "back": "open and close to let gases pass",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomata release:",
+   "options": [
+    "methane",
+    "N₂ only",
+    "helium",
+    "O₂"
+   ],
+   "correctIndex": 3,
+   "back": "O₂",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomata take in:",
+   "options": [
+    "nitrogen",
+    "CO₂",
+    "water only",
+    "O₂ only"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The upper epidermis allows:",
+   "options": [
+    "no light",
+    "only air",
+    "only water",
+    "sunlight to pass for photosynthesis"
+   ],
+   "correctIndex": 3,
+   "back": "sunlight to pass for photosynthesis",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The palisade layer is beneath the upper epidermis.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Spongy cells have more chloroplasts than palisade cells.",
+   "back": "False",
+   "explanation": "Palisade cells have more.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Guard cells surround stomata.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mesophyll is on the outside of the leaf.",
+   "back": "False",
+   "explanation": "It is the middle layer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mesophyll means ______ leaf.",
+   "back": "middle",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The spongy layer has numerous ______ spaces.",
+   "back": "air",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the palisade layer lie near the upper surface?",
+   "back": "to capture most sunlight for photosynthesis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the waxy cuticle transmit and restrict?",
+   "back": "it transmits sunlight and restricts water loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the spongy layer allow?",
+   "back": "diffusion of gases such as O₂, CO₂ and water vapour.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “epidermis”?",
+   "options": [
+    "internal vascular tissue",
+    "a single outer layer of cells covering the leaf",
+    "the pith",
+    "the root hair zone"
+   ],
+   "correctIndex": 1,
+   "back": "a single outer layer of cells covering the leaf",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

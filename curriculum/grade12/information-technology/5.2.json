@@ -1,0 +1,598 @@
+{
+ "summary": "Software troubleshooting. Troubleshooting is a systematic approach to locating faults and identifying causes in computer systems. It covers hardware problems (mice, monitors, printers, modems) and software problems, including operating system and application issues and protection from viruses and worms. Troubleshooting is a learned skill refined through experience, and many common issues can be solved without professional technicians. Activity 5.2 asks learners to assess common software problems caused by viruses and worms and to discuss causes and solutions when a computer freezes and cannot be operated.",
+ "keyPoints": [
+  "Troubleshooting: systematic fault location and cause identification.",
+  "Covers hardware and software issues.",
+  "Software troubleshooting includes protection from viruses and worms.",
+  "A frozen computer needs cause and solution analysis."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Software troubleshooting. Troubleshooting is a systematic approach to locating faults and identifying causes in computer systems. It covers hardware problems (mice, monitors, printers, modems) and software problems, including operating system and application issues and protection from viruses and worms. Troubleshooting is a learned skill refined through experience, and many common issues can be solved without professional technicians. Activity 5.2 asks learners to assess common software problems caused by viruses and worms and to discuss causes and solutions when a computer freezes and cannot be operated."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Troubleshooting is:",
+   "options": [
+    "a systematic approach to locating faults and causes",
+    "random clicking",
+    "deleting files",
+    "buying new devices"
+   ],
+   "correctIndex": 0,
+   "back": "a systematic approach to locating faults and causes",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Troubleshooting covers:",
+   "options": [
+    "only batteries",
+    "only chairs",
+    "hardware and software issues",
+    "only paper"
+   ],
+   "correctIndex": 2,
+   "back": "hardware and software issues",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hardware troubleshooting includes devices such as:",
+   "options": [
+    "paper cups",
+    "food",
+    "mice, monitors, printers and modems",
+    "fabrics"
+   ],
+   "correctIndex": 2,
+   "back": "mice, monitors, printers and modems",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Software troubleshooting includes:",
+   "options": [
+    "sewing",
+    "painting walls",
+    "fixing operating system and application problems",
+    "cooking recipes"
+   ],
+   "correctIndex": 2,
+   "back": "fixing operating system and application problems",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software troubleshooting also includes protection from:",
+   "options": [
+    "rain",
+    "dust only",
+    "viruses and worms",
+    "sunshine"
+   ],
+   "correctIndex": 2,
+   "back": "viruses and worms",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Troubleshooting is described as:",
+   "options": [
+    "a learned skill",
+    "a paper process",
+    "impossible",
+    "an innate gift only"
+   ],
+   "correctIndex": 0,
+   "back": "a learned skill",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Many common issues can be fixed:",
+   "options": [
+    "never",
+    "only by buying new devices",
+    "only by technicians",
+    "without professional technicians"
+   ],
+   "correctIndex": 3,
+   "back": "without professional technicians",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The brainstorming question asks what to do after losing all files. A sensible first step is:",
+   "options": [
+    "ignore the problem",
+    "check backups and investigate the cause",
+    "sell the computer",
+    "throw the computer away"
+   ],
+   "correctIndex": 1,
+   "back": "check backups and investigate the cause",
+   "explanation": "Brainstorming 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.2 item 1 asks learners to assess:",
+   "options": [
+    "common software problems caused by viruses and worms",
+    "cake recipes",
+    "music notes",
+    "sports rules"
+   ],
+   "correctIndex": 0,
+   "back": "common software problems caused by viruses and worms",
+   "explanation": "Activity 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.2 item 2 is about a computer that becomes:",
+   "options": [
+    "too small",
+    "too quiet",
+    "completely unresponsive or frozen",
+    "too bright"
+   ],
+   "correctIndex": 2,
+   "back": "completely unresponsive or frozen",
+   "explanation": "Activity 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.3 shows:",
+   "options": [
+    "farming",
+    "hardware troubleshooting",
+    "cooking",
+    "building"
+   ],
+   "correctIndex": 1,
+   "back": "hardware troubleshooting",
+   "explanation": "Figure 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.4 shows:",
+   "options": [
+    "software troubleshooting",
+    "farming",
+    "sewing",
+    "cooking"
+   ],
+   "correctIndex": 0,
+   "back": "software troubleshooting",
+   "explanation": "Figure 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “systematic approach”?",
+   "options": [
+    "step-by-step method",
+    "copying others",
+    "ignoring steps",
+    "random guessing"
+   ],
+   "correctIndex": 0,
+   "back": "step-by-step method",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “malicious damage”?",
+   "options": [
+    "harm caused deliberately by software",
+    "backup copy",
+    "helpful upgrade",
+    "free update"
+   ],
+   "correctIndex": 0,
+   "back": "harm caused deliberately by software",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “worm”?",
+   "options": [
+    "self-replicating malicious program",
+    "a paper",
+    "a dish",
+    "a book"
+   ],
+   "correctIndex": 0,
+   "back": "self-replicating malicious program",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “virus”?",
+   "options": [
+    "a printer",
+    "a driver",
+    "malicious code attaching to files",
+    "a helpful app"
+   ],
+   "correctIndex": 2,
+   "back": "malicious code attaching to files",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Troubleshooting only applies to hardware.",
+   "back": "False",
+   "explanation": "It covers software too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses and worms are software threats.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Troubleshooting skills can improve with experience.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frozen computer cannot be investigated.",
+   "back": "False",
+   "explanation": "It can be investigated for causes and solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Printers are hardware devices in troubleshooting.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Troubleshooting locates faults and identifies their ______.",
+   "back": "causes",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mice and monitors are ______ devices.",
+   "back": "hardware",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Viruses and worms are ______ threats.",
+   "back": "malicious",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two hardware problems and two software problems.",
+   "back": "hardware: monitor, printer, mouse, modem; software: OS fault, app crash, virus (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the first step when a computer freezes?",
+   "back": "identify the cause, then try safe restart or fixes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is troubleshooting?",
+   "back": "systematic process to find and fix faults.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a worm?",
+   "back": "self-replicating malicious software.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hardware problems may appear when a device:",
+   "options": [
+    "malfunctions",
+    "is named",
+    "is painted",
+    "is cleaned"
+   ],
+   "correctIndex": 0,
+   "back": "malfunctions",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Operating system problems are part of:",
+   "options": [
+    "hardware troubleshooting only",
+    "paper work",
+    "software troubleshooting",
+    "cooking"
+   ],
+   "correctIndex": 2,
+   "back": "software troubleshooting",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Application problems are part of:",
+   "options": [
+    "hardware troubleshooting only",
+    "cooking",
+    "paper work",
+    "software troubleshooting"
+   ],
+   "correctIndex": 3,
+   "back": "software troubleshooting",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A frozen computer that cannot open or close applications needs:",
+   "options": [
+    "to be sold",
+    "to be ignored",
+    "to be painted",
+    "cause identification and solutions"
+   ],
+   "correctIndex": 3,
+   "back": "cause identification and solutions",
+   "explanation": "Activity 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Common causes of frozen systems may include:",
+   "options": [
+    "loud speakers",
+    "software conflicts or malware",
+    "ink shortage",
+    "paper jams"
+   ],
+   "correctIndex": 1,
+   "back": "software conflicts or malware",
+   "explanation": "Activity 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Troubleshooting covers protection from viruses.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hardware troubleshooting is unrelated to devices.",
+   "back": "False",
+   "explanation": "It concerns devices such as mice and printers.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A worm is a self-______ malicious program.",
+   "back": "replicating",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is hardware troubleshooting?",
+   "back": "finding and fixing faults in physical devices.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two common causes of software problems.",
+   "back": "viruses, worms, incompatible software (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fault location”?",
+   "options": [
+    "creating a problem",
+    "hiding a problem",
+    "finding where a problem is",
+    "ignoring a problem"
+   ],
+   "correctIndex": 2,
+   "back": "finding where a problem is",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cause identification”?",
+   "options": [
+    "ignoring the cause",
+    "hiding the cause",
+    "creating the cause",
+    "finding why a problem occurs"
+   ],
+   "correctIndex": 3,
+   "back": "finding why a problem occurs",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “possible solutions”?",
+   "options": [
+    "ways to add problems",
+    "ways to ignore problems",
+    "ways to fix a problem",
+    "ways to hide problems"
+   ],
+   "correctIndex": 2,
+   "back": "ways to fix a problem",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unresponsive computer”?",
+   "options": [
+    "a computer with a large screen",
+    "a computer that responds quickly",
+    "a computer that does not respond to input",
+    "a computer with new colours"
+   ],
+   "correctIndex": 2,
+   "back": "a computer that does not respond to input",
+   "explanation": "Activity 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “professional technician”?",
+   "options": [
+    "farmer",
+    "driver",
+    "trained person who fixes computers",
+    "cook"
+   ],
+   "correctIndex": 2,
+   "back": "trained person who fixes computers",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software issue”?",
+   "options": [
+    "a broken cable",
+    "a missing mouse",
+    "a dusty screen",
+    "a problem in programs"
+   ],
+   "correctIndex": 3,
+   "back": "a problem in programs",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardware issue”?",
+   "options": [
+    "a problem in networks only",
+    "a problem in physical parts",
+    "a problem in files",
+    "a problem in programs"
+   ],
+   "correctIndex": 1,
+   "back": "a problem in physical parts",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “learned skill”?",
+   "options": [
+    "a skill inherited at birth",
+    "a skill from magic",
+    "a skill improved by practice",
+    "a skill that cannot change"
+   ],
+   "correctIndex": 2,
+   "back": "a skill improved by practice",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “safe restart”?",
+   "options": [
+    "hitting the screen",
+    "restarting the computer properly",
+    "pouring water",
+    "pulling the plug while running"
+   ],
+   "correctIndex": 1,
+   "back": "restarting the computer properly",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “virus protection”?",
+   "options": [
+    "software and habits that prevent malware",
+    "turning off the internet forever",
+    "ignoring updates",
+    "deleting all programs"
+   ],
+   "correctIndex": 0,
+   "back": "software and habits that prevent malware",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hardware troubleshooting includes fixing:",
+   "options": [
+    "cooking tools",
+    "shoe laces",
+    "printers and modems",
+    "paper cups"
+   ],
+   "correctIndex": 2,
+   "back": "printers and modems",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Software troubleshooting also covers:",
+   "options": [
+    "cooking",
+    "farming",
+    "virus protection",
+    "painting"
+   ],
+   "correctIndex": 2,
+   "back": "virus protection",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,635 @@
+{
+ "summary": "Solubility depends on interparticle forces, temperature, and pressure (for gases). Most solids dissolve more at higher temperature, sodium sulphate dramatically so and sodium chloride only slightly. Gases dissolve less at higher temperature and more at higher pressure. Experiment 2.3 determines NaCl solubility by evaporating a known volume of saturated solution.",
+ "keyPoints": [
+  "Factors: forces, temperature, pressure (gases).",
+  "Solids usually dissolve more when hot.",
+  "Na₂SO₄: 49.7 g/100 g at 32.4 °C; NaCl: 36 g (25 °C) → 39 g (100 °C).",
+  "Experiment 2.3: evaporate and weigh the solute."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Practical factors that change how much solute dissolves. The section links the theory to measurements."
+  },
+  {
+   "heading": "Solid solutes and temperature",
+   "body": "The solubility of most solids increases with temperature; that is why more sugar dissolves in hot tea. Sodium sulphate rises more than tenfold from 0 °C to a maximum of 49.7 g per 100 g water at 32.4 °C. NaCl changes only from 36 g per 100 mL at 25 °C to 39 g at 100 °C."
+  },
+  {
+   "heading": "Gases",
+   "body": "Gas solubility generally falls as temperature rises and rises with pressure."
+  },
+  {
+   "heading": "Experiment 2.3 steps",
+   "body": "Weigh an evaporating dish; saturate 100 mL water with NaCl (about 20 g added, stirring, with undissolved salt left); transfer 50 mL of supernatant to the dish; evaporate to dryness; cool and weigh; calculate the solubility from the mass of salt in 50 mL."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Assuming gases behave like solids with temperature. 2. Forgetting to cool before weighing. 3. Using the wrong volume when calculating solubility per 100 mL or per 100 g."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Solubility of solids in liquids usually changes with temperature in which direction?",
+   "options": [
+    "Decreases",
+    "Increases",
+    "Stays fixed",
+    "Becomes zero"
+   ],
+   "correctIndex": 1,
+   "back": "Increases",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility of gases in water usually changes with temperature in which direction?",
+   "options": [
+    "Stays fixed",
+    "Becomes infinite",
+    "Decreases",
+    "Increases"
+   ],
+   "correctIndex": 2,
+   "back": "Decreases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure increases the solubility of:",
+   "options": [
+    "Solids in liquids",
+    "Ionic salts",
+    "Liquids in liquids",
+    "Gases in liquids"
+   ],
+   "correctIndex": 3,
+   "back": "Gases in liquids",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Interparticle forces affect solubility because:",
+   "options": [
+    "They do not matter",
+    "They only affect density",
+    "Strong solute-solvent attraction favours dissolving",
+    "They only affect colour"
+   ],
+   "correctIndex": 2,
+   "back": "Strong solute-solvent attraction favours dissolving",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is NOT a listed factor affecting solubility?",
+   "options": [
+    "Interparticle forces",
+    "Pressure for gases",
+    "Temperature",
+    "Colour of the solute"
+   ],
+   "correctIndex": 3,
+   "back": "Colour of the solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Experiment 2.3 uses 100 mL water and about:",
+   "options": [
+    "20 g NaCl initially",
+    "1 g NaCl",
+    "0.1 g NaCl",
+    "500 g NaCl"
+   ],
+   "correctIndex": 0,
+   "back": "20 g NaCl initially",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Evaporating the solvent from the 50 mL saturated sample leaves:",
+   "options": [
+    "Gas",
+    "Nothing",
+    "The dissolved NaCl",
+    "Water vapour only"
+   ],
+   "correctIndex": 2,
+   "back": "The dissolved NaCl",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solubility depends only on temperature.",
+   "back": "False",
+   "explanation": "It also depends on interparticle forces and, for gases, pressure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium sulphate solubility rises more than tenfold between 0 °C and 32.4 °C.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a notable temperature for Na₂SO₄ solubility?",
+   "back": "32.4 °C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of most solid solutes in water when temperature rises:",
+   "options": [
+    "Becomes zero",
+    "Decreases",
+    "Increases",
+    "Stays the same"
+   ],
+   "correctIndex": 2,
+   "back": "Increases",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hot tea dissolves more sugar than cold tea because:",
+   "options": [
+    "Tea is ionic",
+    "Sugar melts at room temperature",
+    "Sugar is a gas",
+    "Solid solubility is higher at higher temperature"
+   ],
+   "correctIndex": 3,
+   "back": "Solid solubility is higher at higher temperature",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium sulphate solubility rises from 0 °C to 32.4 °C by more than:",
+   "options": [
+    "Tenfold",
+    "Twofold",
+    "Fivefold",
+    "Threefold"
+   ],
+   "correctIndex": 0,
+   "back": "Tenfold",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum solubility of Na₂SO₄ in the text is:",
+   "options": [
+    "36 g per 100 mL",
+    "39 g per 100 mL",
+    "49.7 g per 100 g water",
+    "100 g per 100 g"
+   ],
+   "correctIndex": 2,
+   "back": "49.7 g per 100 g water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of NaCl at 25 °C is:",
+   "options": [
+    "0.36 g per 100 mL",
+    "49.7 g per 100 g",
+    "36 g per 100 mL",
+    "39 g per 100 mL"
+   ],
+   "correctIndex": 2,
+   "back": "36 g per 100 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of NaCl at 100 °C is:",
+   "options": [
+    "100 g per 100 mL",
+    "49.7 g per 100 g",
+    "36 g per 100 mL",
+    "39 g per 100 mL"
+   ],
+   "correctIndex": 3,
+   "back": "39 g per 100 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Between 25 °C and 100 °C, NaCl solubility changes by about:",
+   "options": [
+    "0.3 g per 100 mL",
+    "30 g per 100 mL",
+    "50 g per 100 mL",
+    "3 g per 100 mL"
+   ],
+   "correctIndex": 3,
+   "back": "3 g per 100 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which salt is more temperature-sensitive: NaCl or Na₂SO₄?",
+   "options": [
+    "NaCl",
+    "Both equal",
+    "Na₂SO₄",
+    "Neither"
+   ],
+   "correctIndex": 2,
+   "back": "Na₂SO₄",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure affects solubility significantly for:",
+   "options": [
+    "Gases",
+    "Metals",
+    "Solid salts",
+    "Liquids in liquids"
+   ],
+   "correctIndex": 0,
+   "back": "Gases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gas solubility in water usually:",
+   "options": [
+    "Increases as temperature rises",
+    "Decreases as temperature rises",
+    "Stays fixed",
+    "Becomes infinite"
+   ],
+   "correctIndex": 1,
+   "back": "Decreases as temperature rises",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing the pressure on a gas over a liquid:",
+   "options": [
+    "Turns gas to solid",
+    "Decreases the gas solubility",
+    "Has no effect",
+    "Increases the gas solubility"
+   ],
+   "correctIndex": 3,
+   "back": "Increases the gas solubility",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility depends on interparticle forces because:",
+   "options": [
+    "Forces only affect colour",
+    "Forces only affect density",
+    "Forces do not matter",
+    "Stronger solute-solvent attraction favours dissolving"
+   ],
+   "correctIndex": 3,
+   "back": "Stronger solute-solvent attraction favours dissolving",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a factor listed for solubility?",
+   "options": [
+    "Colour of the solute",
+    "Interparticle forces",
+    "Temperature",
+    "Pressure for gases"
+   ],
+   "correctIndex": 0,
+   "back": "Colour of the solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, about how much NaCl is added to 100 mL water initially?",
+   "options": [
+    "About 20 g",
+    "0.1 g",
+    "500 g",
+    "1 g"
+   ],
+   "correctIndex": 0,
+   "back": "About 20 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, the 50 mL sample taken is assumed equal to:",
+   "options": [
+    "50 g of solute",
+    "100 mL of solution",
+    "50 mL of solvent",
+    "25 mL of solvent"
+   ],
+   "correctIndex": 2,
+   "back": "50 mL of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, after evaporation the dish is:",
+   "options": [
+    "Cooled to room temperature before weighing",
+    "Filtered",
+    "Weighed while hot",
+    "Discarded"
+   ],
+   "correctIndex": 0,
+   "back": "Cooled to room temperature before weighing",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, the mass of dissolved NaCl is found by:",
+   "options": [
+    "Adding the two masses",
+    "Using density",
+    "Dividing by volume",
+    "Subtracting the empty dish mass from the dish plus salt mass"
+   ],
+   "correctIndex": 3,
+   "back": "Subtracting the empty dish mass from the dish plus salt mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, the solubility is expressed per:",
+   "options": [
+    "1 L only",
+    "1 kg only",
+    "100 mL or 100 g of solvent",
+    "1 mL only"
+   ],
+   "correctIndex": 2,
+   "back": "100 mL or 100 g of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Evaporating a saturated NaCl sample leaves:",
+   "options": [
+    "Nothing",
+    "Dry NaCl",
+    "Water only",
+    "Gas"
+   ],
+   "correctIndex": 1,
+   "back": "Dry NaCl",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dissolution of most solids that become more soluble when heated is generally:",
+   "options": [
+    "Impossible",
+    "Exothermic",
+    "Endothermic",
+    "Gaseous"
+   ],
+   "correctIndex": 2,
+   "back": "Endothermic",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A solubility curve plots:",
+   "options": [
+    "Pressure against sound",
+    "Colour against mass",
+    "Volume against time",
+    "Solubility against temperature"
+   ],
+   "correctIndex": 3,
+   "back": "Solubility against temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor decreases gas solubility?",
+   "options": [
+    "Cooling",
+    "Dissolving in a polar solvent",
+    "Increasing temperature",
+    "Increasing pressure"
+   ],
+   "correctIndex": 2,
+   "back": "Increasing temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbonated drinks stay fizzy because:",
+   "options": [
+    "They are sugar free",
+    "CO₂ solubility is high under pressure",
+    "They contain metal",
+    "They are cold only"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂ solubility is high under pressure",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When a carbonated bottle is opened, gas escapes because:",
+   "options": [
+    "Pressure falls and gas solubility decreases",
+    "Sugar dissolves",
+    "The bottle breaks",
+    "Temperature rises only"
+   ],
+   "correctIndex": 0,
+   "back": "Pressure falls and gas solubility decreases",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Solid solubility depends mainly on:",
+   "options": [
+    "Only container shape",
+    "Only pressure",
+    "Only colour",
+    "Temperature and the solute-solvent forces"
+   ],
+   "correctIndex": 3,
+   "back": "Temperature and the solute-solvent forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solid that dissolves more in hot water than in cold water:",
+   "options": [
+    "Is not affected",
+    "Has negative temperature dependence",
+    "Has positive temperature dependence",
+    "Is a gas"
+   ],
+   "correctIndex": 2,
+   "back": "Has positive temperature dependence",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sugar dissolves in water because:",
+   "options": [
+    "Sugar is a metal",
+    "Sugar is ionic",
+    "Water is nonpolar",
+    "Sugar molecules form hydrogen bonds with water"
+   ],
+   "correctIndex": 3,
+   "back": "Sugar molecules form hydrogen bonds with water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of table salt in water is:",
+   "options": [
+    "Extremely temperature dependent",
+    "Mainly unaffected by temperature compared with sodium sulphate",
+    "Zero",
+    "Infinite"
+   ],
+   "correctIndex": 1,
+   "back": "Mainly unaffected by temperature compared with sodium sulphate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An experiment to compare solubility of salt and sugar would:",
+   "options": [
+    "Keep temperature constant and use equal volumes",
+    "Vary the container",
+    "Use a gas",
+    "Ignore volume"
+   ],
+   "correctIndex": 0,
+   "back": "Keep temperature constant and use equal volumes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solubility of gases generally falls with temperature.",
+   "back": "True",
+   "explanation": "Standard behaviour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pressure is important for solubility of salts.",
+   "back": "False",
+   "explanation": "Mainly for gases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium sulphate solubility peaks at 32.4 °C in the text.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "NaCl solubility rises by about 3 g per 100 mL from 25 °C to 100 °C.",
+   "back": "True",
+   "explanation": "36 to 39 g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Table salt dissolves in water because ions are hydrated.",
+   "back": "True",
+   "explanation": "Section 2.2.2 and 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Experiment 2.3 requires weighing before and after evaporation.",
+   "back": "True",
+   "explanation": "Procedure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Solubility of NaCl at 25 °C is ______ g per 100 mL.",
+   "back": "36",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Solubility of NaCl at 100 °C is ______ g per 100 mL.",
+   "back": "39",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gas solubility increases with ______.",
+   "back": "pressure",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Solubility of most solids ______ with temperature.",
+   "back": "increases",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does sugar dissolve faster in hot tea?",
+   "back": "Higher temperature increases the particles’ energy, and most solid solubilities rise with temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

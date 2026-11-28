@@ -1,0 +1,682 @@
+{
+ "summary": "Rotational motion. Rotational motion is motion of a rigid body around a fixed axis (Earth’s rotation, a fan, car wheels). A rigid body keeps its shape. Angular displacement Δθ = θf – θ0; one revolution = 2π rad = 360°. Average angular velocity ωav = Δθ/Δt (rad/s); angular acceleration α = Δω/Δt (rad/s2). Constant angular acceleration equations: ωf = ω0 + αt; Δθ = ω0 t + ½ α t2; ωf2 = ω02 + 2αΔθ. Angular quantities are vectors; direction along the axis is given by the right-hand or clockwise/anticlockwise rule.",
+ "keyPoints": [
+  "Rigid body rotates about a fixed axis; all particles turn through the same angle.",
+  "1 revolution = 2π rad = 360°.",
+  "ωav = Δθ/Δt; α = Δω/Δt.",
+  "ωf = ω0 + αt; Δθ = ω0t + ½αt2; ωf2 = ω02 + 2αΔθ."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Rotational motion. Rotational motion is motion of a rigid body around a fixed axis (Earth’s rotation, a fan, car wheels). A rigid body keeps its shape. Angular displacement Δθ = θf – θ0; one revolution = 2π rad = 360°. Average angular velocity ωav = Δθ/Δt (rad/s); angular acceleration α = Δω/Δt (rad/s2). Constant angular acceleration equations: ωf = ω0 + αt; Δθ = ω0 t + ½ α t2; ωf2 = ω02 + 2αΔθ. Angular quantities are vectors; direction along the axis is given by the right-hand or clockwise/anticlockwise rule."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Rotational motion is motion of an object:",
+   "options": [
+    "in a straight line only",
+    "randomly",
+    "in a parabola only",
+    "in a circle around a fixed axis"
+   ],
+   "correctIndex": 3,
+   "back": "in a circle around a fixed axis",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rigid body is an object whose:",
+   "options": [
+    "shape changes easily",
+    "mass is zero",
+    "colour changes",
+    "shape does not change under any force"
+   ],
+   "correctIndex": 3,
+   "back": "shape does not change under any force",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One complete revolution equals:",
+   "options": [
+    "2π radians",
+    "4π radians",
+    "π radians",
+    "π/2 radians"
+   ],
+   "correctIndex": 0,
+   "back": "2π radians",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One revolution equals:",
+   "options": [
+    "360°",
+    "90°",
+    "180°",
+    "720°"
+   ],
+   "correctIndex": 0,
+   "back": "360°",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular velocity has units of:",
+   "options": [
+    "newtons",
+    "hertz only",
+    "metres per second",
+    "radians per second (rad/s)"
+   ],
+   "correctIndex": 3,
+   "back": "radians per second (rad/s)",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular acceleration has units of:",
+   "options": [
+    "m/s2",
+    "N",
+    "rad/s",
+    "rad/s2"
+   ],
+   "correctIndex": 3,
+   "back": "rad/s2",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Average angular velocity is defined as:",
+   "options": [
+    "Δθ/Δt",
+    "Δt/Δθ",
+    "Δθ·Δt",
+    "Δθ2/Δt"
+   ],
+   "correctIndex": 0,
+   "back": "Δθ/Δt",
+   "explanation": "Equation 2.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular acceleration is defined as:",
+   "options": [
+    "Δθ/Δt",
+    "Δω/Δθ",
+    "Δω/Δt",
+    "Δω·Δt"
+   ],
+   "correctIndex": 2,
+   "back": "Δω/Δt",
+   "explanation": "Equation 2.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A disc turns 2π rad in 4 s. Its average angular velocity is:",
+   "options": [
+    "2π rad/s",
+    "8π rad/s",
+    "π/2 rad/s",
+    "π rad/s"
+   ],
+   "correctIndex": 2,
+   "back": "π/2 rad/s",
+   "explanation": "Section 2.2 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wheel’s angular velocity increases from 0 to 10 rad/s in 5 s. Its angular acceleration is:",
+   "options": [
+    "50 rad/s2",
+    "10 rad/s2",
+    "0.5 rad/s2",
+    "2 rad/s2"
+   ],
+   "correctIndex": 3,
+   "back": "2 rad/s2",
+   "explanation": "Section 2.2 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For constant angular acceleration, ωf equals:",
+   "options": [
+    "ω0 t2",
+    "ω0 – αt",
+    "ω0 + αt",
+    "α – ω0 t"
+   ],
+   "correctIndex": 2,
+   "back": "ω0 + αt",
+   "explanation": "Section 2.2 (kinematics).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular displacement for constant α is:",
+   "options": [
+    "Δθ = ω0 + α t",
+    "Δθ = ω0t + ½ α t2",
+    "Δθ = ω0 t",
+    "Δθ = α t"
+   ],
+   "correctIndex": 1,
+   "back": "Δθ = ω0t + ½ α t2",
+   "explanation": "Section 2.2 (kinematics).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation between ωf, ω0, α and Δθ is:",
+   "options": [
+    "ωf2 = ω02 + 2αΔθ",
+    "ωf2 = ω0 – 2αΔθ",
+    "ωf = ω0 + 2αΔθ",
+    "ωf = α Δθ"
+   ],
+   "correctIndex": 0,
+   "back": "ωf2 = ω02 + 2αΔθ",
+   "explanation": "Section 2.2 (kinematics).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A fan starts from rest and reaches 20 rad/s in 4 s. Its angular acceleration is:",
+   "options": [
+    "0.2 rad/s2",
+    "20 rad/s2",
+    "5 rad/s2",
+    "80 rad/s2"
+   ],
+   "correctIndex": 2,
+   "back": "5 rad/s2",
+   "explanation": "Section 2.2 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the previous fan data, the angle turned in 4 s is:",
+   "options": [
+    "40 rad",
+    "80 rad",
+    "20 rad",
+    "10 rad"
+   ],
+   "correctIndex": 0,
+   "back": "40 rad",
+   "explanation": "Section 2.2 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "All particles of a rotating rigid disc turn through:",
+   "options": [
+    "zero angle",
+    "the same angle",
+    "different angles",
+    "random angles"
+   ],
+   "correctIndex": 1,
+   "back": "the same angle",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation can be clockwise or:",
+   "options": [
+    "sideways only",
+    "upward only",
+    "downward only",
+    "anticlockwise"
+   ],
+   "correctIndex": 3,
+   "back": "anticlockwise",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular velocity and acceleration are:",
+   "options": [
+    "scalars only",
+    "masses",
+    "vectors with magnitude and direction",
+    "colours"
+   ],
+   "correctIndex": 2,
+   "back": "vectors with magnitude and direction",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Examples of rotational motion include:",
+   "options": [
+    "a falling stone",
+    "a ball thrown horizontally",
+    "the Earth spinning on its axis and a ceiling fan",
+    "a bullet fired"
+   ],
+   "correctIndex": 2,
+   "back": "the Earth spinning on its axis and a ceiling fan",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A CD rotating about its centre is an example of:",
+   "options": [
+    "free fall",
+    "rigid-body rotation about a fixed axis",
+    "random walk",
+    "projectile motion"
+   ],
+   "correctIndex": 1,
+   "back": "rigid-body rotation about a fixed axis",
+   "explanation": "Figure 2.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A particle on a rotating disc at fixed distance r from the axis moves in:",
+   "options": [
+    "a circle of radius r",
+    "a straight line",
+    "a parabola",
+    "an ellipse only"
+   ],
+   "correctIndex": 0,
+   "back": "a circle of radius r",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle swept by the line joining a particle to the centre is:",
+   "options": [
+    "linear displacement",
+    "angular velocity",
+    "torque",
+    "angular displacement"
+   ],
+   "correctIndex": 3,
+   "back": "angular displacement",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a disc spins rapidly, the angular displacement occurs:",
+   "options": [
+    "in a long time interval",
+    "in zero time",
+    "not at all",
+    "in a short time interval"
+   ],
+   "correctIndex": 3,
+   "back": "in a short time interval",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radians are convenient in rotation because:",
+   "options": [
+    "they express angles in terms of π",
+    "they are metres",
+    "they are unitless only",
+    "they are equal to degrees"
+   ],
+   "correctIndex": 0,
+   "back": "they express angles in terms of π",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular displacement is defined as:",
+   "options": [
+    "θf – θ0",
+    "θf + θ0",
+    "θ0 / θf",
+    "θf × θ0"
+   ],
+   "correctIndex": 0,
+   "back": "θf – θ0",
+   "explanation": "Equation 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A wheel completes 3 revolutions. The angular displacement is:",
+   "options": [
+    "3π rad",
+    "6π rad",
+    "12π rad",
+    "3 rad"
+   ],
+   "correctIndex": 1,
+   "back": "6π rad",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “angular velocity”?",
+   "options": [
+    "force per mass",
+    "rate of change of linear displacement",
+    "rate of change of angular displacement",
+    "energy per time"
+   ],
+   "correctIndex": 2,
+   "back": "rate of change of angular displacement",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “angular acceleration”?",
+   "options": [
+    "rate of change of angular velocity",
+    "constant speed",
+    "energy",
+    "rate of change of linear velocity"
+   ],
+   "correctIndex": 0,
+   "back": "rate of change of angular velocity",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fixed axis”?",
+   "options": [
+    "a line of motion",
+    "a moving point",
+    "a changing shape",
+    "line about which rotation occurs"
+   ],
+   "correctIndex": 3,
+   "back": "line about which rotation occurs",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “axis of rotation”?",
+   "options": [
+    "the outer edge",
+    "the fixed line through the centre about which an object turns",
+    "the tangent line",
+    "the velocity vector"
+   ],
+   "correctIndex": 1,
+   "back": "the fixed line through the centre about which an object turns",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “clockwise”?",
+   "options": [
+    "straight motion",
+    "random motion",
+    "opposite to clock hands",
+    "rotation in the same sense as clock hands"
+   ],
+   "correctIndex": 3,
+   "back": "rotation in the same sense as clock hands",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anticlockwise”?",
+   "options": [
+    "rotation opposite to clock hands",
+    "random motion",
+    "same as clock hands",
+    "straight motion"
+   ],
+   "correctIndex": 0,
+   "back": "rotation opposite to clock hands",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “radian”?",
+   "options": [
+    "a unit of time",
+    "a unit of force",
+    "a unit of mass",
+    "angle subtending arc equal to radius"
+   ],
+   "correctIndex": 3,
+   "back": "angle subtending arc equal to radius",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rigid body”?",
+   "options": [
+    "a liquid",
+    "a gas",
+    "a body whose particles keep fixed distances",
+    "a deformable body"
+   ],
+   "correctIndex": 2,
+   "back": "a body whose particles keep fixed distances",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rotational kinematics”?",
+   "options": [
+    "description of sound",
+    "description of rotation without considering causes",
+    "description of forces only",
+    "description of heat"
+   ],
+   "correctIndex": 1,
+   "back": "description of rotation without considering causes",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “angular speed”?",
+   "options": [
+    "linear speed",
+    "magnitude of angular velocity",
+    "mass",
+    "torque"
+   ],
+   "correctIndex": 1,
+   "back": "magnitude of angular velocity",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sewing machine flywheel”?",
+   "options": [
+    "a rotating wheel storing energy",
+    "a fixed wall",
+    "a liquid tank",
+    "a stationary table"
+   ],
+   "correctIndex": 0,
+   "back": "a rotating wheel storing energy",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “car wheels”?",
+   "options": [
+    "projectiles",
+    "rigid bodies rotating about axles",
+    "gases",
+    "fluids"
+   ],
+   "correctIndex": 1,
+   "back": "rigid bodies rotating about axles",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ceiling fan”?",
+   "options": [
+    "a falling mass",
+    "a projectile",
+    "a pendulum only",
+    "a rotating body about a fixed axis"
+   ],
+   "correctIndex": 3,
+   "back": "a rotating body about a fixed axis",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Earth’s rotation”?",
+   "options": [
+    "rotation about its axis once per day",
+    "vibration",
+    "orbit around the Sun",
+    "projectile motion"
+   ],
+   "correctIndex": 0,
+   "back": "rotation about its axis once per day",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform angular acceleration”?",
+   "options": [
+    "zero α only",
+    "infinite α",
+    "constant α",
+    "varying α"
+   ],
+   "correctIndex": 2,
+   "back": "constant α",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “angular displacement per unit time”?",
+   "options": [
+    "angular velocity",
+    "angular acceleration",
+    "linear velocity",
+    "torque"
+   ],
+   "correctIndex": 0,
+   "back": "angular velocity",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rigid body changes shape when rotating.",
+   "back": "False",
+   "explanation": "Its shape does not change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One radian equals 360 degrees.",
+   "back": "False",
+   "explanation": "One revolution is 2π rad = 360°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Angular acceleration α = Δω/______.",
+   "back": "Δt",
+   "explanation": "Equation 2.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A wheel starts from rest with α = 2 rad/s2. Find ω after 3 s.",
+   "back": "ω = ω0 + αt = 0 + 2 × 3 = 6 rad/s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a rigid body in rotation?",
+   "back": "an object whose shape and particle separations stay constant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A wheel starts at ω0 = 4 rad/s with α = 2 rad/s2. Its speed after 3 s is:",
+   "options": [
+    "6 rad/s",
+    "4 rad/s",
+    "12 rad/s",
+    "10 rad/s"
+   ],
+   "correctIndex": 3,
+   "back": "10 rad/s",
+   "explanation": "Section 2.2 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The same wheel turns through an angle in 3 s of:",
+   "options": [
+    "9 rad",
+    "12 rad",
+    "6 rad",
+    "21 rad"
+   ],
+   "correctIndex": 3,
+   "back": "21 rad",
+   "explanation": "Section 2.2 (calculation: 4·3 + ½·2·9).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A wheel with α = 0 keeps constant angular velocity; it is in:",
+   "options": [
+    "uniform rotation",
+    "free fall",
+    "projectile motion",
+    "rest only"
+   ],
+   "correctIndex": 0,
+   "back": "uniform rotation",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

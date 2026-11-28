@@ -1,0 +1,554 @@
+{
+ "summary": "Any vector can be resolved into two perpendicular components along a chosen pair of axes. The components are A_x = A cos θ and A_y = A sin θ. The graphical method projects the vector onto the axes; the trigonometric method uses sine and cosine. Together, the components have the same effect as the original vector.",
+ "keyPoints": [
+  "Resolving a vector splits it into components along chosen axes.",
+  "A_x = A cos θ and A_y = A sin θ.",
+  "Graphical resolution: scale, axes, perpendicular projections, measurement.",
+  "The components together have the same effect as the original vector.",
+  "A component is never longer than the vector."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "What is resolving a vector?",
+   "options": [
+    "Splitting it into components along chosen axes",
+    "Adding two vectors head to tail",
+    "Finding the negative of a vector",
+    "Measuring a vector with a ruler only"
+   ],
+   "correctIndex": 0,
+   "back": "Splitting it into components along chosen axes",
+   "explanation": "Section 1.5 defines the method of finding components as resolving a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a rectangular coordinate system, vector A is resolved into:",
+   "options": [
+    "A zero vector and a null vector",
+    "Components A_x parallel to x and A_y parallel to y",
+    "Two equal vectors only",
+    "A scalar and a unit vector"
+   ],
+   "correctIndex": 1,
+   "back": "Components A_x parallel to x and A_y parallel to y",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The horizontal component of A is given by:",
+   "options": [
+    "A_x = A tan θ",
+    "A_x = A / cos θ",
+    "A_x = A cos θ",
+    "A_x = A sin θ"
+   ],
+   "correctIndex": 2,
+   "back": "A_x = A cos θ",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical component of A is given by:",
+   "options": [
+    "A_y = A sin θ",
+    "A_y = A cos θ",
+    "A_y = A cot θ",
+    "A_y = A tan θ"
+   ],
+   "correctIndex": 0,
+   "back": "A_y = A sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which two methods find the components of a vector?",
+   "options": [
+    "Graphical method and trigonometry",
+    "Pythagoras and Ohm’s law",
+    "Addition and subtraction",
+    "Triangle law and polygon law"
+   ],
+   "correctIndex": 0,
+   "back": "Graphical method and trigonometry",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step in the graphical method of resolution is to:",
+   "options": [
+    "Select a scale and draw the vector to scale",
+    "Measure the components with a stopwatch",
+    "Draw the perpendicular projections first",
+    "Find the resultant"
+   ],
+   "correctIndex": 0,
+   "back": "Select a scale and draw the vector to scale",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the graphical method, the components are projected from:",
+   "options": [
+    "The axes to the tail",
+    "The middle of the vector",
+    "The tail to the origin only",
+    "The arrow head perpendicular to the axes"
+   ],
+   "correctIndex": 3,
+   "back": "The arrow head perpendicular to the axes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After drawing the graphical components, how are their magnitudes found?",
+   "options": [
+    "Measure the angle only",
+    "Count the number of arrows",
+    "Measure their lengths and use the scale",
+    "Add the axis lengths"
+   ],
+   "correctIndex": 2,
+   "back": "Measure their lengths and use the scale",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How are the components of a vector related to the original vector?",
+   "options": [
+    "They are always perpendicular to the vector",
+    "They cancel to zero",
+    "Their combined effect is the same as the original vector",
+    "They are always equal to the vector"
+   ],
+   "correctIndex": 2,
+   "back": "Their combined effect is the same as the original vector",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Can a component of a vector be longer than the vector itself?",
+   "options": [
+    "Only when the vector is a unit vector",
+    "Yes, always",
+    "No, a component cannot be longer than the vector",
+    "Only when the angle is zero"
+   ],
+   "correctIndex": 2,
+   "back": "No, a component cannot be longer than the vector",
+   "explanation": "Exercise 1.8 asks whether a vector can be shorter than one of its components. A component is never longer than the vector, since A_x = A cos θ and |cos θ| ≤ 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A boy walks 3 km East then 2 km North. What is the magnitude of his displacement?",
+   "options": [
+    "5 km",
+    "1 km",
+    "6 km",
+    "About 3.6 km"
+   ],
+   "correctIndex": 3,
+   "back": "About 3.6 km",
+   "explanation": "Example 1.3: √(3² + 2²) ≈ 3.6 km.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.3, what is tan θ measured from East?",
+   "options": [
+    "2 × 3",
+    "2/3 ≈ 0.666",
+    "3/2",
+    "3 + 2"
+   ],
+   "correctIndex": 1,
+   "back": "2/3 ≈ 0.666",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.3, the displacement angle measured from East is about:",
+   "options": [
+    "45°",
+    "56.31°",
+    "90°",
+    "33.69°"
+   ],
+   "correctIndex": 3,
+   "back": "33.69°",
+   "explanation": "θ = tan⁻¹(0.666) ≈ 33.69°, north of east.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 1.3 gives the direction as 56.31° from which reference?",
+   "options": [
+    "West of South",
+    "South of East",
+    "East of North",
+    "North of West"
+   ],
+   "correctIndex": 2,
+   "back": "East of North",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which axes are used for the x and y components in Figure 1.13?",
+   "options": [
+    "A polar system only",
+    "A three-axis system only",
+    "A rectangular (x and y) coordinate system",
+    "No axes are needed"
+   ],
+   "correctIndex": 2,
+   "back": "A rectangular (x and y) coordinate system",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector is placed in a coordinate system so that it can be:",
+   "options": [
+    "Decomposed into components along the axes",
+    "Made into a null vector",
+    "Multiplied by a scalar",
+    "Changed into a scalar"
+   ],
+   "correctIndex": 0,
+   "back": "Decomposed into components along the axes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The trigonometric method of resolution relies on:",
+   "options": [
+    "Complex numbers",
+    "Logarithms",
+    "Sine, cosine and tangent",
+    "Matrices"
+   ],
+   "correctIndex": 2,
+   "back": "Sine, cosine and tangent",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 15 mm vector represents 30 m/s. How long is a vector for 20 m/s on the same scale?",
+   "options": [
+    "20 mm",
+    "10 mm",
+    "15 mm",
+    "7.5 mm"
+   ],
+   "correctIndex": 1,
+   "back": "10 mm",
+   "explanation": "End-of-unit question 1: 20/30 × 15 mm = 10 mm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 cm vector represents 5 km. How many km does a 3 cm vector of the same scale represent?",
+   "options": [
+    "3 km",
+    "8 km",
+    "5 km",
+    "15 km"
+   ],
+   "correctIndex": 3,
+   "back": "15 km",
+   "explanation": "End-of-unit question 2: 3 × 5 km.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these actions is permissible when graphically adding one vector to another?",
+   "options": [
+    "Change its length",
+    "Rotate it by any angle",
+    "Change its direction",
+    "Move the vector without changing its length or direction"
+   ],
+   "correctIndex": 3,
+   "back": "Move the vector without changing its length or direction",
+   "explanation": "End-of-unit question 4 asks which is permissible: moving the vector (parallel translation) is allowed.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity describes a component that lies along the x-axis?",
+   "options": [
+    "A_y",
+    "A_x",
+    "θ",
+    "The scale"
+   ],
+   "correctIndex": 1,
+   "back": "A_x",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of formulas gives the components of a vector?",
+   "options": [
+    "A_x = A tan θ and A_y = A cot θ",
+    "A_x = A cos θ and A_y = A sin θ",
+    "A_x = A sin θ and A_y = A cos θ",
+    "A_x = A + θ and A_y = A − θ"
+   ],
+   "correctIndex": 1,
+   "back": "A_x = A cos θ and A_y = A sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resolving a vector can be done with a ruler and protractor alone.",
+   "back": "True",
+   "explanation": "The graphical method is one of the two ways to resolve a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A_x = A cos θ is the horizontal component of A.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A_y = A cos θ is the vertical component of A.",
+   "back": "False",
+   "explanation": "The vertical component uses sine: A_y = A sin θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graphical method of resolution requires a scale.",
+   "back": "True",
+   "explanation": "Step 1 of the graphical method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector can be shorter than one of its components.",
+   "back": "False",
+   "explanation": "A component is never longer than the vector it comes from.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Example 1.3 gives the magnitude of the displacement as 3.6 km.",
+   "back": "True",
+   "explanation": "√(3² + 2²) ≈ 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resolving a vector changes its magnitude.",
+   "back": "False",
+   "explanation": "Resolving splits the vector into components; the combined effect stays the same.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The components of a vector, when combined, give the original vector.",
+   "back": "True",
+   "explanation": "The combined effect of the components equals the original vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The vertical and horizontal components are always the same length.",
+   "back": "False",
+   "explanation": "Their lengths depend on the angle θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The horizontal component of a vector A is A_x = A ______ θ.",
+   "back": "cos",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The vertical component of a vector A is A_y = A ______ θ.",
+   "back": "sin",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Resolving a vector is also called ______ the vector.",
+   "back": "decomposing",
+   "explanation": "Components along each chosen axis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the graphical method, the components are measured with a ______ and converted with the scale.",
+   "back": "ruler",
+   "explanation": "Step 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inverse tangent of 2/3 gives an angle of about ______ degrees.",
+   "back": "33.69",
+   "explanation": "Example 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The displacement in Example 1.3 is about ______ km.",
+   "back": "3.6",
+   "explanation": "Pythagoras: √(3² + 2²).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A component of a vector can never be ______ than the vector itself.",
+   "back": "longer",
+   "explanation": "Exercise 1.8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The x-axis is parallel to the ______ component of the vector.",
+   "back": "horizontal",
+   "explanation": "A_x is parallel to the x-axis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the formula for the x-component of a vector of magnitude A at angle θ.",
+   "back": "A_x = A cos θ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the formula for the y-component of a vector of magnitude A at angle θ.",
+   "back": "A_y = A sin θ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the first two steps of the graphical method of resolution.",
+   "back": "Select a scale and draw the vector to scale in its direction; extend the x- and y-axes from the tail through the whole vector.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why Example 1.3 gives two angles that describe the same direction.",
+   "back": "33.69° north of east and 56.31° east of north describe the same direction, measured from different reference lines.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A boy walks 3 km East then 2 km North. What is his displacement’s magnitude to one decimal place?",
+   "back": "3.6 km.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a vector component?",
+   "back": "The part of a vector along one chosen coordinate axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How is the vertical component of a vector found?",
+   "back": "A_y = A sin θ, where θ is the angle from the x-axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How is the horizontal component of a vector found?",
+   "back": "A_x = A cos θ, where θ is the angle from the x-axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does resolving a vector produce?",
+   "back": "Components that together have the same effect as the original vector.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the method to check resolution graphically?",
+   "back": "Use a ruler and protractor to compare with the trigonometric answer.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the trigonometric method useful when the angle is known?",
+   "back": "It gives the components exactly, without measuring a drawing.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 1.4 combined vectors into one resultant. This section does the reverse: it splits one vector into two parts along chosen axes. This is called resolving the vector, and it makes problems with vectors in different directions much easier, because each axis can be handled separately."
+  },
+  {
+   "heading": "Coordinate axes",
+   "body": "Choose a rectangular coordinate system with an x-axis (usually horizontal) and a y-axis (usually vertical) that cross at right angles. The axes are placed to suit the problem; for motion along a slope, you might choose axes along and perpendicular to the slope.\n\nThe components are the parts of the vector parallel to each axis. A_x is parallel to the x-axis and A_y is parallel to the y-axis (Figure 1.13)."
+  },
+  {
+   "heading": "Graphical resolution, step by step",
+   "body": "1. Select a scale and draw the vector to scale in its direction.\n2. Extend the x- and y-axes from the tail of the vector, past the full length of the vector.\n3. From the arrowhead, draw perpendicular lines to the x-axis and to the y-axis.\n4. Draw A_x from the tail to where the perpendicular meets the x-axis.\n5. Draw A_y from the tail to where the perpendicular meets the y-axis.\n6. Measure the components and use the scale to find their magnitudes.\n\nThe components form a rectangle with A as its diagonal, which is why the perpendicular projections are needed."
+  },
+  {
+   "heading": "Trigonometric resolution",
+   "body": "If θ is the angle between A and the x-axis, the components are:\n\nA_x = A cos θ\nA_y = A sin θ\n\nThese come from the right triangle formed by A and its components: cos θ = adjacent / hypotenuse and sin θ = opposite / hypotenuse. The method gives exact results without a drawing, which is why it is usually preferred when the angle is known."
+  },
+  {
+   "heading": "Worked Example 1.3",
+   "body": "A boy walks 3 km due East and then 2 km due North. His displacement is found by treating the two legs as perpendicular vectors.\n\nMagnitude: |S| = √(3² + 2²) = √13 ≈ 3.6 km.\nDirection: tan θ = 2/3 ≈ 0.667, so θ ≈ 33.69° measured from East towards North.\n\nSo the displacement is 3.6 km at 33.69° north of east, which is the same as 56.31° east of north. Both forms describe the same direction, measured from different reference lines. Check the result with a ruler and protractor."
+  },
+  {
+   "heading": "Going the other way: from components to the vector",
+   "body": "Resolution can be reversed. If the components A_x and A_y are known, the magnitude is |A| = √(A_x² + A_y²) and the direction is θ = tan⁻¹(A_y / A_x), taking care with the quadrant. This is the same calculation as Equations 1.8 and 1.9, applied to the components."
+  },
+  {
+   "heading": "Exercise 1.8: can a vector be shorter than its component?",
+   "body": "No. A component is the projection of the vector onto an axis, and |cos θ| ≤ 1 and |sin θ| ≤ 1, so |A_x| ≤ |A| and |A_y| ≤ |A|. A component is equal in length to the vector only when the vector lies along that axis (θ = 0° or 90° for the matching component)."
+  },
+  {
+   "heading": "End-of-unit questions",
+   "body": "Question 1: a 15 mm vector represents 30 m/s. A 20 m/s vector is 20/30 × 15 mm = 10 mm long on the same scale.\nQuestion 2: a 1 cm vector represents 5 km, so 3 cm represents 15 km.\nQuestion 4: when graphically adding vectors, moving a vector (parallel translation) is permissible; rotating it or changing its length is not, because that changes the vector."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using sin where cos is needed. The x-component uses cosine because the x-axis is adjacent to the angle.\n2. Forgetting that the angle is measured from the axis used in the formula.\n3. Confusing \"resolve\" with \"add\": resolution splits a vector; addition combines vectors.\n4. Giving a component larger than the vector itself."
+  }
+ ]
+}

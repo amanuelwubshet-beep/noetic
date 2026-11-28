@@ -1,0 +1,605 @@
+{
+ "summary": "Distance between two points. Distance is always non-negative and is the same in either direction. For points on a horizontal line the distance is |x₂ − x₁|; on a vertical line it is |y₂ − y₁|. In general, by Pythagoras: d = √((x₂ − x₁)² + (y₂ − y₁)²). Example: R(0, −1) and S(−3, 3): d = √((−3)² + 4²) = √25 = 5. Example: A = (1, −2) and B = (4, 3) horizontal and vertical differences are 3 and 5, giving √34 for the diagonal.",
+ "keyPoints": [
+  "Distance is always non-negative.",
+  "Horizontal distance: |x₂ − x₁|; vertical distance: |y₂ − y₁|.",
+  "General distance: d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+  "Distance from A to B equals distance from B to A."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Distance between two points. Distance is always non-negative and is the same in either direction. For points on a horizontal line the distance is |x₂ − x₁|; on a vertical line it is |y₂ − y₁|. In general, by Pythagoras: d = √((x₂ − x₁)² + (y₂ − y₁)²). Example: R(0, −1) and S(−3, 3): d = √((−3)² + 4²) = √25 = 5. Example: A = (1, −2) and B = (4, 3) horizontal and vertical differences are 3 and 5, giving √34 for the diagonal."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The distance between two points is always:",
+   "options": [
+    "zero only",
+    "negative",
+    "a fraction",
+    "non-negative"
+   ],
+   "correctIndex": 3,
+   "back": "non-negative",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance from A to B is the same as the distance from B to A because:",
+   "options": [
+    "distance does not depend on direction",
+    "A is always first",
+    "the formula uses a minus sign",
+    "the points are on an axis"
+   ],
+   "correctIndex": 0,
+   "back": "distance does not depend on direction",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For points on a horizontal line, the distance is:",
+   "options": [
+    "x₂ + x₁",
+    "|y₂ − y₁|",
+    "y₂ − x₁",
+    "|x₂ − x₁|"
+   ],
+   "correctIndex": 3,
+   "back": "|x₂ − x₁|",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For points on a vertical line, the distance is:",
+   "options": [
+    "|x₂ − x₁|",
+    "x₂ · y₂",
+    "|y₂ − y₁|",
+    "y₂ + y₁"
+   ],
+   "correctIndex": 2,
+   "back": "|y₂ − y₁|",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (4, 2) and (1, 2) is:",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−2, 3) and (−2, −2) is:",
+   "options": [
+    "5",
+    "−5",
+    "7",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between R(0, −1) and S(−3, 3) is:",
+   "options": [
+    "5",
+    "√7",
+    "7",
+    "√41"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Example in 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (0, 0) and (3, 4) is:",
+   "options": [
+    "7",
+    "5",
+    "√7",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (1, 1) and (4, 5) is:",
+   "options": [
+    "√7",
+    "7",
+    "3",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (2, −1) and (5, 3) is:",
+   "options": [
+    "7",
+    "√31",
+    "5",
+    "√13"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−1, −1) and (2, 3) is:",
+   "options": [
+    "5",
+    "7",
+    "√10",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (0, 0) and (5, 12) is:",
+   "options": [
+    "√119",
+    "7",
+    "13",
+    "17"
+   ],
+   "correctIndex": 2,
+   "back": "13",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (1, −2) and (4, 3) is:",
+   "options": [
+    "√34",
+    "√25",
+    "8",
+    "√16"
+   ],
+   "correctIndex": 0,
+   "back": "√34",
+   "explanation": "Section 7.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (2, 2) and (2, 9) is:",
+   "options": [
+    "11",
+    "4",
+    "7",
+    "9"
+   ],
+   "correctIndex": 2,
+   "back": "7",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−3, 0) and (0, −4) is:",
+   "options": [
+    "7",
+    "√7",
+    "12",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance formula uses:",
+   "options": [
+    "the mean value",
+    "the sine rule",
+    "the Pythagorean theorem",
+    "the area formula"
+   ],
+   "correctIndex": 2,
+   "back": "the Pythagorean theorem",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes distance between two points?",
+   "options": [
+    "the midpoint",
+    "the slope of the segment",
+    "the length of the segment joining them",
+    "the equation of a line"
+   ],
+   "correctIndex": 2,
+   "back": "the length of the segment joining them",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a horizontal segment?",
+   "options": [
+    "a segment with equal x-values",
+    "a segment with zero length",
+    "a diagonal segment",
+    "a segment with equal y-values at its endpoints"
+   ],
+   "correctIndex": 3,
+   "back": "a segment with equal y-values at its endpoints",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a vertical segment?",
+   "options": [
+    "a point",
+    "a diagonal",
+    "a segment with equal x-values at its endpoints",
+    "a segment with equal y-values"
+   ],
+   "correctIndex": 2,
+   "back": "a segment with equal x-values at its endpoints",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the distance between (0, 0) and (a, 0) is 6, then a can be:",
+   "options": [
+    "6 only",
+    "0 only",
+    "6 or −6",
+    "12 only"
+   ],
+   "correctIndex": 2,
+   "back": "6 or −6",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (x, 0) and (0, 0) is 5. Then x can be:",
+   "options": [
+    "5 only",
+    "25",
+    "0 only",
+    "5 or −5"
+   ],
+   "correctIndex": 3,
+   "back": "5 or −5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance from the origin to (6, 8) is:",
+   "options": [
+    "10",
+    "√14",
+    "100",
+    "14"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance from (3, 4) to (0, 0) is equal to:",
+   "options": [
+    "7",
+    "√7",
+    "1",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between two points with the same coordinates is:",
+   "options": [
+    "1",
+    "the x-value",
+    "0",
+    "undefined"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (1, 1) and (1, 1+d) is:",
+   "options": [
+    "1",
+    "d²",
+    "d",
+    "2d"
+   ],
+   "correctIndex": 2,
+   "back": "d",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance squared between (0, 0) and (2, 3) is:",
+   "options": [
+    "√13",
+    "13",
+    "6",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "13",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−5, 2) and (−1, 2) is:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "−4"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (7, −3) and (7, 5) is:",
+   "options": [
+    "8",
+    "−8",
+    "10",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "8",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A triangle with vertices (0, 0), (3, 0), (0, 4) has hypotenuse:",
+   "options": [
+    "12",
+    "5",
+    "7",
+    "√7"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance between two points can be negative.",
+   "back": "False",
+   "explanation": "Distance is always non-negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance from (1, 2) to (4, 2) is 3.",
+   "back": "True",
+   "explanation": "Horizontal distance |4 − 1| = 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance between (0, 0) and (3, 4) is 5.",
+   "back": "True",
+   "explanation": "√(9 + 16) = 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance from A to B is different from B to A.",
+   "back": "False",
+   "explanation": "Distance is the same in either direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance formula is a consequence of Pythagoras.",
+   "back": "True",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance between (0, 0) and (5, 12) is ______.",
+   "back": "13",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance between (2, 2) and (2, 9) is ______.",
+   "back": "7",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Distance is always ______ or zero.",
+   "back": "positive",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the distance between R(0, −1) and S(−3, 3).",
+   "back": "√((−3)² + 4²) = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the distance between (1, −2) and (4, 3).",
+   "back": "√(3² + 5²) = √34.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the distance between (2, −1) and (5, 3).",
+   "back": "√(3² + 4²) = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the distance formula?",
+   "back": "d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the distance for points on a horizontal line?",
+   "back": "|x₂ − x₁|.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (3, 1) and (3, 9) is:",
+   "options": [
+    "10",
+    "4",
+    "8",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−4, −1) and (2, −1) is:",
+   "options": [
+    "2",
+    "−6",
+    "6",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "6",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (0, 0) and (8, 6) is:",
+   "options": [
+    "√14",
+    "10",
+    "100",
+    "14"
+   ],
+   "correctIndex": 1,
+   "back": "10",
+   "explanation": "Section 7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (1, 2) and (5, 5) is:",
+   "options": [
+    "√7",
+    "3",
+    "7",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance between (−2, −3) and (1, 1) is:",
+   "options": [
+    "7",
+    "5",
+    "√7",
+    "√13"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance between (0, 5) and (0, −1) is 6.",
+   "back": "True",
+   "explanation": "|5 − (−1)| = 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance between (0, 0) and (8, 6) is ______.",
+   "back": "10",
+   "explanation": "Section 7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the distance between (1, 2) and (5, 5).",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

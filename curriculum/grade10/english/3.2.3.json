@@ -1,0 +1,583 @@
+{
+ "summary": "Using “so” and “neither”: “So do I” agrees with a positive statement (I like it. So do I.), while “Neither do I” agrees with a negative statement (I don’t like it. Neither do I.).",
+ "keyPoints": [
+  "So + auxiliary + subject: agreement with positive.",
+  "Neither + auxiliary + subject: agreement with negative.",
+  "Auxiliary matches the tense."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Using “so” and “neither”: “So do I” agrees with a positive statement (I like it. So do I.), while “Neither do I” agrees with a negative statement (I don’t like it. Neither do I.)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "“I like tea.” Reply:",
+   "options": [
+    "So am I.",
+    "So do I.",
+    "Neither am I.",
+    "Neither do I."
+   ],
+   "correctIndex": 1,
+   "back": "So do I.",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“I don’t like coffee.” Reply:",
+   "options": [
+    "Neither do I.",
+    "Neither am I.",
+    "So do I.",
+    "So am I."
+   ],
+   "correctIndex": 0,
+   "back": "Neither do I.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“I can swim.” Reply:",
+   "options": [
+    "So am I.",
+    "Neither can I.",
+    "Neither do I.",
+    "So can I."
+   ],
+   "correctIndex": 3,
+   "back": "So can I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“I can’t sing.” Reply:",
+   "options": [
+    "Neither can I.",
+    "So do I.",
+    "So am I.",
+    "So can I."
+   ],
+   "correctIndex": 0,
+   "back": "Neither can I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“She is happy.” Reply:",
+   "options": [
+    "Neither do I.",
+    "So am I.",
+    "Neither am I.",
+    "So do I."
+   ],
+   "correctIndex": 1,
+   "back": "So am I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“He won’t come.” Reply:",
+   "options": [
+    "Neither do I.",
+    "So will I.",
+    "So do I.",
+    "Neither will I."
+   ],
+   "correctIndex": 3,
+   "back": "Neither will I.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct?",
+   "options": [
+    "So do me.",
+    "So I do.",
+    "So I do too.",
+    "So do I."
+   ],
+   "correctIndex": 3,
+   "back": "So do I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "“So do I” agrees with a positive statement.",
+   "back": "True",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Neither do I” agrees with a positive statement.",
+   "back": "False",
+   "explanation": "It agrees with a negative statement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The auxiliary in the reply matches the first sentence.",
+   "back": "True",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "“I have seen it.” “So ______ I.”",
+   "back": "have",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "“She doesn’t know.” “Neither ______ I.”",
+   "back": "do",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reply to: “I love football.”",
+   "back": "So do I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reply to: “We didn’t go.”",
+   "back": "Neither did I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an auxiliary verb?",
+   "back": "A helping verb like do, be or have.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does “neither” mean here?",
+   "back": "Also not.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reply to “I am tired.”",
+   "options": [
+    "So do I.",
+    "Neither am I.",
+    "Neither do I.",
+    "So am I."
+   ],
+   "correctIndex": 3,
+   "back": "So am I.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reply to “I haven’t eaten.”",
+   "options": [
+    "Neither do I.",
+    "So do I.",
+    "Neither have I.",
+    "So have I."
+   ],
+   "correctIndex": 2,
+   "back": "Neither have I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reply to “They will win.”",
+   "options": [
+    "So do I.",
+    "So will I.",
+    "Neither do I.",
+    "Neither will I."
+   ],
+   "correctIndex": 1,
+   "back": "So will I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reply to “You aren’t late.”",
+   "options": [
+    "Neither am I.",
+    "So am I.",
+    "So do I.",
+    "Neither do I."
+   ],
+   "correctIndex": 0,
+   "back": "Neither am I.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “so”?",
+   "options": [
+    "Agreement with negative",
+    "Agreement with positive",
+    "Command",
+    "Question"
+   ],
+   "correctIndex": 1,
+   "back": "Agreement with positive",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “neither”?",
+   "options": [
+    "Question",
+    "Agreement with negative",
+    "Command",
+    "Agreement with positive"
+   ],
+   "correctIndex": 1,
+   "back": "Agreement with negative",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “agreement”?",
+   "options": [
+    "Question",
+    "Different opinion",
+    "Same opinion",
+    "Joke"
+   ],
+   "correctIndex": 2,
+   "back": "Same opinion",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reply”?",
+   "options": [
+    "Answer",
+    "Title",
+    "Command",
+    "Question"
+   ],
+   "correctIndex": 0,
+   "back": "Answer",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the tense in the reply?",
+   "options": [
+    "Always present",
+    "Matches the original sentence",
+    "Always past",
+    "Always future"
+   ],
+   "correctIndex": 1,
+   "back": "Matches the original sentence",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “so do I” structure?",
+   "options": [
+    "Subject + so",
+    "So + subject + verb",
+    "So + verb only",
+    "So + auxiliary + subject"
+   ],
+   "correctIndex": 3,
+   "back": "So + auxiliary + subject",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a negative statement?",
+   "options": [
+    "Contains a comma",
+    "Contains exclamation",
+    "Contains not or n’t",
+    "Contains question mark"
+   ],
+   "correctIndex": 2,
+   "back": "Contains not or n’t",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the purpose of these expressions?",
+   "options": [
+    "Show command",
+    "Show question",
+    "Show agreement",
+    "Show fear"
+   ],
+   "correctIndex": 2,
+   "back": "Show agreement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a positive statement?",
+   "options": [
+    "Without negative word",
+    "With never",
+    "With not",
+    "With no"
+   ],
+   "correctIndex": 0,
+   "back": "Without negative word",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“I finished the work.” Reply:",
+   "options": [
+    "So have I.",
+    "Neither have I.",
+    "Neither do I.",
+    "So do I."
+   ],
+   "correctIndex": 0,
+   "back": "So have I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“I wasn’t at school.” Reply:",
+   "options": [
+    "Neither do I.",
+    "Neither was I.",
+    "So was I.",
+    "So do I."
+   ],
+   "correctIndex": 1,
+   "back": "Neither was I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“We can go now.” Reply:",
+   "options": [
+    "Neither do we.",
+    "So can we.",
+    "Neither can we.",
+    "So do we."
+   ],
+   "correctIndex": 1,
+   "back": "So can we.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“They didn’t agree.” Reply:",
+   "options": [
+    "So do we.",
+    "Neither do we.",
+    "Neither did we.",
+    "So did we."
+   ],
+   "correctIndex": 2,
+   "back": "Neither did we.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“She has left.” Reply:",
+   "options": [
+    "Neither do I.",
+    "So do I.",
+    "So have I.",
+    "Neither have I."
+   ],
+   "correctIndex": 2,
+   "back": "So have I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“He isn’t ready.” Reply:",
+   "options": [
+    "Neither do I.",
+    "So am I.",
+    "Neither am I.",
+    "So do I."
+   ],
+   "correctIndex": 2,
+   "back": "Neither am I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“You will win.” Reply:",
+   "options": [
+    "So do I.",
+    "Neither do I.",
+    "Neither will I.",
+    "So will I."
+   ],
+   "correctIndex": 3,
+   "back": "So will I.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“I don’t drink tea.” Reply:",
+   "options": [
+    "So do I.",
+    "Neither do I.",
+    "Neither am I.",
+    "So am I."
+   ],
+   "correctIndex": 1,
+   "back": "Neither do I.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“So do I” uses the auxiliary do.",
+   "back": "True",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Neither am I” agrees with a positive statement.",
+   "back": "False",
+   "explanation": "It agrees with a negative statement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“So” is used before the auxiliary and subject.",
+   "back": "True",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Neither” is used with negatives.",
+   "back": "True",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "“I can’t swim.” “Neither ______ I.”",
+   "back": "can",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "“We went home.” “So ______ we.”",
+   "back": "did",
+   "explanation": "Unit 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reply to: “She speaks French.”",
+   "back": "So does my friend.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reply to: “They don’t smoke.”",
+   "back": "Neither do we.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an auxiliary?",
+   "back": "A helping verb.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is agreement?",
+   "back": "Saying you think the same.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “so” + subject?",
+   "options": [
+    "A question",
+    "Agreement with a negative",
+    "A command",
+    "Agreement with a positive statement"
+   ],
+   "correctIndex": 3,
+   "back": "Agreement with a positive statement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “neither” + subject?",
+   "options": [
+    "Agreement with a positive",
+    "Agreement with a negative statement",
+    "A command",
+    "A question"
+   ],
+   "correctIndex": 1,
+   "back": "Agreement with a negative statement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the tense in replies?",
+   "options": [
+    "Different tense",
+    "Same tense as the statement",
+    "Only future",
+    "Only past"
+   ],
+   "correctIndex": 1,
+   "back": "Same tense as the statement",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

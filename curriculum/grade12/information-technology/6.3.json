@@ -1,0 +1,591 @@
+{
+ "summary": "The Python interpreter. Python is an interpreted language, not a purely compiled one, although compilation is a step in its interpreter processes: source is translated into bytecode. The interpreter executes each statement sequentially and runs the script, a plain text file. Interpreters include IDLE, CPython, Jython, PyPy and IronPython, plus online editors. Source files use the .py extension. The interpreter sits between your program and computer hardware. Brainstorming 6.5 asks learners to describe the Python program writing process.",
+ "keyPoints": [
+  "Python is interpreted; bytecode compilation is a step.",
+  "The interpreter executes statements sequentially.",
+  "Interpreters: IDLE, CPython, Jython, PyPy, IronPython.",
+  "Scripts are plain text .py files."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The Python interpreter. Python is an interpreted language, not a purely compiled one, although compilation is a step in its interpreter processes: source is translated into bytecode. The interpreter executes each statement sequentially and runs the script, a plain text file. Interpreters include IDLE, CPython, Jython, PyPy and IronPython, plus online editors. Source files use the .py extension. The interpreter sits between your program and computer hardware. Brainstorming 6.5 asks learners to describe the Python program writing process."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Python is best described as:",
+   "options": [
+    "a spreadsheet",
+    "a purely hardware language",
+    "a printer driver",
+    "an interpreted language"
+   ],
+   "correctIndex": 3,
+   "back": "an interpreted language",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Compilation in Python is:",
+   "options": [
+    "a translation into bytecode",
+    "a colour change",
+    "a printing step",
+    "a deletion step"
+   ],
+   "correctIndex": 0,
+   "back": "a translation into bytecode",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The interpreter executes Python code:",
+   "options": [
+    "only at night",
+    "all at once randomly",
+    "only from the end",
+    "one statement at a time in sequence"
+   ],
+   "correctIndex": 3,
+   "back": "one statement at a time in sequence",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A Python script is:",
+   "options": [
+    "a video",
+    "a plain text file of code",
+    "a sound",
+    "a photo"
+   ],
+   "correctIndex": 1,
+   "back": "a plain text file of code",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an interpreter for Python?",
+   "options": [
+    "Excel",
+    "Word",
+    "IDLE",
+    "Paint"
+   ],
+   "correctIndex": 2,
+   "back": "IDLE",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a Python implementation listed?",
+   "options": [
+    "PyCamera",
+    "PyScreen",
+    "CPython",
+    "PyPrint"
+   ],
+   "correctIndex": 2,
+   "back": "CPython",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Other listed implementations include:",
+   "options": [
+    "Chrome and Firefox",
+    "Photoshop and Excel",
+    "Jython, PyPy and IronPython",
+    "Word and Outlook"
+   ],
+   "correctIndex": 2,
+   "back": "Jython, PyPy and IronPython",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Online Python editors are:",
+   "options": [
+    "printers",
+    "another way to write and run Python",
+    "hardware devices",
+    "fonts"
+   ],
+   "correctIndex": 1,
+   "back": "another way to write and run Python",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The interpreter can be thought of as:",
+   "options": [
+    "a monitor",
+    "a layer between your program and the hardware",
+    "a printer",
+    "a keyboard"
+   ],
+   "correctIndex": 1,
+   "back": "a layer between your program and the hardware",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Python source files typically use the extension:",
+   "options": [
+    ".mp3",
+    ".py",
+    ".doc",
+    ".jpg"
+   ],
+   "correctIndex": 1,
+   "back": ".py",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.5 asks learners to:",
+   "options": [
+    "describe the Python program writing process",
+    "sing a song",
+    "cook a meal",
+    "draw a map"
+   ],
+   "correctIndex": 0,
+   "back": "describe the Python program writing process",
+   "explanation": "Brainstorming 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bytecode is:",
+   "options": [
+    "a picture",
+    "a sound file",
+    "a spreadsheet",
+    "an intermediate form of the code"
+   ],
+   "correctIndex": 3,
+   "back": "an intermediate form of the code",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interpreted language”?",
+   "options": [
+    "code burned on a disc",
+    "code executed line by line by an interpreter",
+    "code drawn as a picture",
+    "code printed on paper"
+   ],
+   "correctIndex": 1,
+   "back": "code executed line by line by an interpreter",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compiler”?",
+   "options": [
+    "a monitor",
+    "a battery",
+    "a tool that translates code",
+    "a printer"
+   ],
+   "correctIndex": 2,
+   "back": "a tool that translates code",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “script”?",
+   "options": [
+    "a screen image",
+    "a font",
+    "a sound clip",
+    "a program file run by an interpreter"
+   ],
+   "correctIndex": 3,
+   "back": "a program file run by an interpreter",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plain text”?",
+   "options": [
+    "text with colours",
+    "text with sounds",
+    "text with images",
+    "text without formatting codes"
+   ],
+   "correctIndex": 3,
+   "back": "text without formatting codes",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IDLE”?",
+   "options": [
+    "a web browser",
+    "Python’s built-in development environment",
+    "a game",
+    "a printer model"
+   ],
+   "correctIndex": 1,
+   "back": "Python’s built-in development environment",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardware”?",
+   "options": [
+    "a comment",
+    "a Python statement",
+    "physical parts of a computer",
+    "a variable name"
+   ],
+   "correctIndex": 2,
+   "back": "physical parts of a computer",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Python is an interpreted programming language.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Python source files are plain text.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The interpreter executes all statements at once.",
+   "back": "False",
+   "explanation": "It executes them sequentially.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compilation is not a step at all in Python.",
+   "back": "False",
+   "explanation": "It is a step, producing bytecode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IDLE is a Python interpreter environment.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The interpreter runs directly on paper.",
+   "back": "False",
+   "explanation": "It runs code on the computer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Python source files use the extension ______.",
+   "back": ".py",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The interpreter translates code into ______.",
+   "back": "bytecode",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An interpreter executes Python code ______.",
+   "back": "sequentially",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three Python interpreters or implementations.",
+   "back": "IDLE, CPython, Jython, PyPy, IronPython (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is bytecode?",
+   "back": "an intermediate form produced by translating source code.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of the interpreter.",
+   "back": "it executes each line of the Python script in sequence.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an interpreter?",
+   "back": "a program that executes source code.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is CPython?",
+   "back": "the standard Python implementation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a .py file?",
+   "back": "a plain text Python source file.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “writing process”?",
+   "options": [
+    "steps from writing to running code",
+    "steps for painting",
+    "steps for printing",
+    "steps for buying"
+   ],
+   "correctIndex": 0,
+   "back": "steps from writing to running code",
+   "explanation": "Brainstorming 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “run a script”?",
+   "options": [
+    "hide the file",
+    "print the file",
+    "delete the file",
+    "execute the file with the interpreter"
+   ],
+   "correctIndex": 3,
+   "back": "execute the file with the interpreter",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “source code”?",
+   "options": [
+    "a monitor part",
+    "human-written program text",
+    "a printed photo",
+    "machine voltage"
+   ],
+   "correctIndex": 1,
+   "back": "human-written program text",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “translation to bytecode”?",
+   "options": [
+    "converting source to an intermediate format",
+    "converting sound to text",
+    "converting text to pictures",
+    "converting paper to disk"
+   ],
+   "correctIndex": 0,
+   "back": "converting source to an intermediate format",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “runtime”?",
+   "options": [
+    "the time when a program is running",
+    "the time a screen is cleaned",
+    "the time when a program is written only",
+    "the time a printer is off"
+   ],
+   "correctIndex": 0,
+   "back": "the time when a program is running",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Jython”?",
+   "options": [
+    "a web browser",
+    "a printer",
+    "a Python implementation for Java",
+    "a game"
+   ],
+   "correctIndex": 2,
+   "back": "a Python implementation for Java",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “PyPy”?",
+   "options": [
+    "a Python implementation known for speed",
+    "a monitor",
+    "a printer",
+    "a keyboard"
+   ],
+   "correctIndex": 0,
+   "back": "a Python implementation known for speed",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IronPython”?",
+   "options": [
+    "a keyboard",
+    "a monitor",
+    "a Python implementation for .NET",
+    "a printer"
+   ],
+   "correctIndex": 2,
+   "back": "a Python implementation for .NET",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interpreter layer”?",
+   "options": [
+    "software between program and hardware",
+    "a battery",
+    "a screen",
+    "a cable"
+   ],
+   "correctIndex": 0,
+   "back": "software between program and hardware",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program execution”?",
+   "options": [
+    "deleting the instructions",
+    "hiding the instructions",
+    "carrying out the instructions",
+    "printing the instructions"
+   ],
+   "correctIndex": 2,
+   "back": "carrying out the instructions",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “development environment”?",
+   "options": [
+    "a monitor stand",
+    "a printer tray",
+    "software for writing and running code",
+    "a keyboard case"
+   ],
+   "correctIndex": 2,
+   "back": "software for writing and running code",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The interpreter runs the script line by line in:",
+   "options": [
+    "reverse order",
+    "random order",
+    "sequence",
+    "no order"
+   ],
+   "correctIndex": 2,
+   "back": "sequence",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT listed as an interpreter?",
+   "options": [
+    "CPython",
+    "IDLE",
+    "PyPy",
+    "Paint"
+   ],
+   "correctIndex": 3,
+   "back": "Paint",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The source file is saved as a:",
+   "options": [
+    "sound file",
+    "video file",
+    "plain text file",
+    "picture file"
+   ],
+   "correctIndex": 2,
+   "back": "plain text file",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Jython is one of the listed Python implementations.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IronPython is a listed implementation.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Python source file extension is ______.",
+   "back": ".py",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

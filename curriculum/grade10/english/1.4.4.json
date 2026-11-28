@@ -1,0 +1,591 @@
+{
+ "summary": "Modal verbs for advice and suggestion: should (advice), ought to (advice or duty, with “to”), had better (strong advice or warning, followed by the base verb without “to”) and suggest (followed by -ing or a that-clause with should/base verb).",
+ "keyPoints": [
+  "should: general advice.",
+  "ought to: advice or duty, with to.",
+  "had better: strong advice or warning, base verb, no to.",
+  "suggest + -ing or that + should/base."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Modal verbs for advice and suggestion: should (advice), ought to (advice or duty, with “to”), had better (strong advice or warning, followed by the base verb without “to”) and suggest (followed by -ing or a that-clause with should/base verb)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which modal gives general advice?",
+   "options": [
+    "might",
+    "must",
+    "can",
+    "should"
+   ],
+   "correctIndex": 3,
+   "back": "should",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which modal is followed by “to”?",
+   "options": [
+    "can",
+    "ought to",
+    "should",
+    "had better"
+   ],
+   "correctIndex": 1,
+   "back": "ought to",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is followed by the base verb without “to”?",
+   "options": [
+    "suggest",
+    "had better",
+    "must to",
+    "ought to"
+   ],
+   "correctIndex": 1,
+   "back": "had better",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“You ______ review your notes every day.” (advice)",
+   "options": [
+    "ought",
+    "should",
+    "can to",
+    "had"
+   ],
+   "correctIndex": 1,
+   "back": "should",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“You ______ take your medicine or you will get worse.” (warning)",
+   "options": [
+    "had better",
+    "ought",
+    "suggest",
+    "should to"
+   ],
+   "correctIndex": 0,
+   "back": "had better",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“We ______ leave now to catch the bus.”",
+   "options": [
+    "ought",
+    "had better",
+    "suggest",
+    "should to"
+   ],
+   "correctIndex": 1,
+   "back": "had better",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“You ______ to respect your parents.” (duty)",
+   "options": [
+    "ought",
+    "had",
+    "should to",
+    "suggest"
+   ],
+   "correctIndex": 0,
+   "back": "ought",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“I suggest ______ the report today.”",
+   "options": [
+    "writing",
+    "write",
+    "to write",
+    "wrote"
+   ],
+   "correctIndex": 0,
+   "back": "writing",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“She suggested that he ______ a doctor.”",
+   "options": [
+    "seeing",
+    "saw",
+    "see",
+    "sees"
+   ],
+   "correctIndex": 2,
+   "back": "see",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Correct form after “had better”:",
+   "options": [
+    "had better go",
+    "had better went",
+    "had better going",
+    "had better to go"
+   ],
+   "correctIndex": 0,
+   "back": "had better go",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Correct form after “ought to”:",
+   "options": [
+    "ought to helping",
+    "ought to help",
+    "ought to helped",
+    "ought help"
+   ],
+   "correctIndex": 1,
+   "back": "ought to help",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Correct form after “should”:",
+   "options": [
+    "should study",
+    "should studied",
+    "should to study",
+    "should studying"
+   ],
+   "correctIndex": 0,
+   "back": "should study",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence gives a strong warning?",
+   "options": [
+    "You suggest stop now.",
+    "You should to stop now.",
+    "You ought stop.",
+    "You had better stop now."
+   ],
+   "correctIndex": 3,
+   "back": "You had better stop now.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a suggestion?",
+   "options": [
+    "Why don’t we go to the park?",
+    "You must go to the park.",
+    "You ought to go.",
+    "You had better go."
+   ],
+   "correctIndex": 0,
+   "back": "Why don’t we go to the park?",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct?",
+   "options": [
+    "I suggest that you applied.",
+    "I suggest you to apply.",
+    "I suggest you applying.",
+    "I suggest that you apply now."
+   ],
+   "correctIndex": 3,
+   "back": "I suggest that you apply now.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Should” expresses advice.",
+   "back": "True",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Had better” is followed by to.",
+   "back": "False",
+   "explanation": "It is followed by the base verb without to.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Ought to” expresses duty.",
+   "back": "True",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Suggest” is followed by a to-infinitive.",
+   "back": "False",
+   "explanation": "It is followed by -ing or a that-clause.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "You ______ (should / ought to / had better) see a doctor.",
+   "back": "should",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "She ______ (had better / suggest / should) study harder.",
+   "back": "should",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give advice using “should”.",
+   "back": "You should drink more water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a warning using “had better”.",
+   "back": "You had better leave before it rains.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a modal verb?",
+   "back": "A verb that expresses ability, advice or possibility.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a base verb?",
+   "back": "The verb without to, such as go.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “advice”?",
+   "options": [
+    "Command",
+    "Recommendation",
+    "Fact",
+    "Question"
+   ],
+   "correctIndex": 1,
+   "back": "Recommendation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “warning”?",
+   "options": [
+    "Question",
+    "Joke",
+    "Alert about danger",
+    "Greeting"
+   ],
+   "correctIndex": 2,
+   "back": "Alert about danger",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “duty”?",
+   "options": [
+    "Obligation",
+    "Guess",
+    "Choice",
+    "Wish"
+   ],
+   "correctIndex": 0,
+   "back": "Obligation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “suggest”?",
+   "options": [
+    "Refuse",
+    "Forbid",
+    "Propose",
+    "Ignore"
+   ],
+   "correctIndex": 2,
+   "back": "Propose",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence uses “ought to” for duty?",
+   "options": [
+    "Citizens ought to obey the law.",
+    "Citizens had better obey the law.",
+    "Citizens ought obey the law.",
+    "Citizens ought to obeyed the law."
+   ],
+   "correctIndex": 0,
+   "back": "Citizens ought to obey the law.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence uses “should” for advice?",
+   "options": [
+    "You should rest after exams.",
+    "You shoulded rest.",
+    "You should resting.",
+    "You should to rest after exams."
+   ],
+   "correctIndex": 0,
+   "back": "You should rest after exams.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “had better”?",
+   "options": [
+    "Past event",
+    "Question",
+    "Weak wish",
+    "Strong recommendation with consequence"
+   ],
+   "correctIndex": 3,
+   "back": "Strong recommendation with consequence",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the grammar after “suggest”?",
+   "options": [
+    "-ing form or that-clause",
+    "past form only",
+    "to + verb only",
+    "no verb"
+   ],
+   "correctIndex": 0,
+   "back": "-ing form or that-clause",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence is a suggestion?",
+   "options": [
+    "You must meet at noon.",
+    "Let’s meet at noon.",
+    "You had better meet at noon.",
+    "You ought meet at noon."
+   ],
+   "correctIndex": 1,
+   "back": "Let’s meet at noon.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“You ______ to bed early.” (advice)",
+   "options": [
+    "should go",
+    "can to go",
+    "must go",
+    "ought go"
+   ],
+   "correctIndex": 0,
+   "back": "should go",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Students ______ respect their teachers.” (duty)",
+   "options": [
+    "had better",
+    "ought to",
+    "suggest",
+    "might"
+   ],
+   "correctIndex": 1,
+   "back": "ought to",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“I ______ you to see a doctor.” (suggest)",
+   "options": [
+    "suggest to",
+    "suggested to",
+    "suggest you to",
+    "suggest"
+   ],
+   "correctIndex": 3,
+   "back": "suggest",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“You ______ hurry, or you will miss the bus.” (warning)",
+   "options": [
+    "suggest",
+    "should to",
+    "ought",
+    "had better"
+   ],
+   "correctIndex": 3,
+   "back": "had better",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“We ______ start early.” (advice)",
+   "options": [
+    "suggest",
+    "should",
+    "had better to",
+    "ought to start"
+   ],
+   "correctIndex": 1,
+   "back": "should",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“He ______ drink less coffee.” (advice)",
+   "options": [
+    "should",
+    "suggest",
+    "suggests",
+    "ought drinks"
+   ],
+   "correctIndex": 0,
+   "back": "should",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“They ______ apologise.” (duty)",
+   "options": [
+    "ought to",
+    "should to",
+    "suggest",
+    "had better"
+   ],
+   "correctIndex": 0,
+   "back": "ought to",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Correct: “I suggest ______ a walk.”",
+   "options": [
+    "to take",
+    "take",
+    "taking",
+    "took"
+   ],
+   "correctIndex": 2,
+   "back": "taking",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Should” is used for advice.",
+   "back": "True",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Had better” can be a threat.",
+   "back": "True",
+   "explanation": "It can express a strong warning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "You ______ (had better / suggest) finish your work now.",
+   "back": "had better",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "He ______ (ought / should) to respect the law.",
+   "back": "ought",
+   "explanation": "Unit 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a suggestion using “suggest”.",
+   "back": "I suggest going to the library.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between “should” and “had better”.",
+   "back": "Should is general advice; had better is a stronger warning with consequences.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an advice verb?",
+   "back": "A verb expressing recommendation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does “ought” express?",
+   "back": "Duty or advice.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

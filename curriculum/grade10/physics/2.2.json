@@ -1,0 +1,550 @@
+{
+ "summary": "Average velocity is the change in displacement divided by the time taken. Instantaneous velocity is the velocity at one moment, obtained as the time interval approaches zero. Average speed is total distance divided by total time, and it is not the average of two speeds.",
+ "keyPoints": [
+  "Average velocity = change in displacement ÷ time taken.",
+  "Instantaneous velocity = velocity at a specific instant (Equation 2.4).",
+  "The speedometer shows the magnitude of the instantaneous velocity.",
+  "Average speed = total distance ÷ total time, not the mean of two speeds.",
+  "Speed limits are set in km/h to control speed and reduce accidents."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Average velocity is:",
+   "options": [
+    "The speedometer reading",
+    "The change in displacement divided by the time taken",
+    "The total distance divided by time",
+    "The acceleration times time"
+   ],
+   "correctIndex": 1,
+   "back": "The change in displacement divided by the time taken",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous velocity is:",
+   "options": [
+    "The average over a whole trip",
+    "The velocity at a specific instant in time",
+    "The acceleration",
+    "The distance divided by the time"
+   ],
+   "correctIndex": 1,
+   "back": "The velocity at a specific instant in time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity does a speedometer show?",
+   "options": [
+    "The average velocity",
+    "The distance travelled in a year",
+    "The magnitude of the instantaneous velocity",
+    "The displacement"
+   ],
+   "correctIndex": 2,
+   "back": "The magnitude of the instantaneous velocity",
+   "explanation": "The magnitude of instantaneous velocity is the speed shown by the speedometer.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car averages 20 m/s on a long trip. Which statement is true?",
+   "options": [
+    "The car always travelled at exactly 20 m/s",
+    "The average is the same as the top speed",
+    "The car never went faster than 20 m/s",
+    "The car may have travelled faster and slower than 20 m/s at different instants"
+   ],
+   "correctIndex": 3,
+   "back": "The car may have travelled faster and slower than 20 m/s at different instants",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car travels 100 km at 50 km/h, then 100 km at 100 km/h. What is its average speed?",
+   "options": [
+    "50 km/h",
+    "75 km/h",
+    "100 km/h",
+    "66.7 km/h"
+   ],
+   "correctIndex": 3,
+   "back": "66.7 km/h",
+   "explanation": "Total distance 200 km ÷ total time 3 h = 66.7 km/h.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is averaging the two speeds (50 and 100 km/h) to get 75 km/h wrong?",
+   "options": [
+    "The speeds are in different units",
+    "The result must always be lower than both speeds",
+    "Speeds can never be averaged",
+    "Average speed is total distance divided by total time"
+   ],
+   "correctIndex": 3,
+   "back": "Average speed is total distance divided by total time",
+   "explanation": "The text states that the average speed is found by dividing the total distance by the total time.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The time for the first 100 km at 50 km/h is:",
+   "options": [
+    "2 h",
+    "1 h",
+    "200 h",
+    "0.5 h"
+   ],
+   "correctIndex": 0,
+   "back": "2 h",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The time for the second 100 km at 100 km/h is:",
+   "options": [
+    "2 h",
+    "0.5 h",
+    "1 h",
+    "3 h"
+   ],
+   "correctIndex": 2,
+   "back": "1 h",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation gives the instantaneous velocity?",
+   "options": [
+    "v = t/s only",
+    "v = s × t",
+    "v = s + t",
+    "v = (s − s₀)/(t − t₀) as t − t₀ approaches zero"
+   ],
+   "correctIndex": 3,
+   "back": "v = (s − s₀)/(t − t₀) as t − t₀ approaches zero",
+   "explanation": "Equation 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous velocity is the rate of change of displacement as:",
+   "options": [
+    "The change in time approaches zero",
+    "The speed becomes constant",
+    "The distance doubles",
+    "The displacement approaches zero"
+   ],
+   "correctIndex": 0,
+   "back": "The change in time approaches zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average speed is found by dividing:",
+   "options": [
+    "Speed by distance",
+    "Average velocity by mass",
+    "Total displacement by time",
+    "Total distance by total time"
+   ],
+   "correctIndex": 3,
+   "back": "Total distance by total time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Average velocity is found by dividing:",
+   "options": [
+    "Total distance by time",
+    "Velocity by velocity",
+    "Speed by displacement",
+    "Change in displacement by time taken"
+   ],
+   "correctIndex": 3,
+   "back": "Change in displacement by time taken",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The speed limit on a road sign is expressed usually in:",
+   "options": [
+    "kg",
+    "km/h",
+    "m²",
+    "°C"
+   ],
+   "correctIndex": 1,
+   "back": "km/h",
+   "explanation": "Speed limits are usually given in km/h.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the main purpose of speed limits according to the section?",
+   "options": [
+    "To measure the temperature of the road",
+    "To set the colour of the road sign",
+    "To reduce the weight of vehicles",
+    "To set the legal maximum or minimum speed and control traffic flow"
+   ],
+   "correctIndex": 3,
+   "back": "To set the legal maximum or minimum speed and control traffic flow",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is the most common in fatal road accidents in Ethiopia according to the section?",
+   "options": [
+    "Speed",
+    "Road width",
+    "Colour of vehicles",
+    "Weather alone"
+   ],
+   "correctIndex": 0,
+   "back": "Speed",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cheetah in Exercise 2.8 runs 32 m north then 46 m west in 2.7 s. What is its total distance?",
+   "options": [
+    "56 m",
+    "32 m",
+    "78 m",
+    "14 m"
+   ],
+   "correctIndex": 2,
+   "back": "78 m",
+   "explanation": "32 + 46 = 78 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the cheetah, what is the magnitude of its displacement (to the nearest metre)?",
+   "options": [
+    "46 m",
+    "78 m",
+    "56 m",
+    "14 m"
+   ],
+   "correctIndex": 2,
+   "back": "56 m",
+   "explanation": "√(32² + 46²) ≈ 56 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The average speed of the cheetah (78 m in 2.7 s) is about:",
+   "options": [
+    "2.7 m/s",
+    "56 m/s",
+    "28.9 m/s",
+    "20.8 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "28.9 m/s",
+   "explanation": "78 ÷ 2.7 ≈ 28.9 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The average velocity of the cheetah (about 56 m in 2.7 s) is about:",
+   "options": [
+    "20.8 m/s",
+    "78 m/s",
+    "28.9 m/s",
+    "2.7 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "20.8 m/s",
+   "explanation": "56 ÷ 2.7 ≈ 20.8 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Can average speed equal the magnitude of the average velocity?",
+   "options": [
+    "No, never",
+    "Yes, for motion in a straight line in one direction",
+    "Yes, always",
+    "Only when the time is zero"
+   ],
+   "correctIndex": 1,
+   "back": "Yes, for motion in a straight line in one direction",
+   "explanation": "Exercise 2.4 asks this; the average speed equals the velocity magnitude when the path is straight with no reversal.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A car travels at constant speed in a straight line. Its instantaneous velocity is:",
+   "options": [
+    "Undefined",
+    "Changing",
+    "Zero",
+    "Constant"
+   ],
+   "correctIndex": 3,
+   "back": "Constant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average speed is total distance divided by total time.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average velocity uses displacement, not distance.",
+   "back": "True",
+   "explanation": "Average velocity is the change in displacement over time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The instantaneous velocity of a car is the speedometer reading.",
+   "back": "True",
+   "explanation": "Its magnitude is the reading shown.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An average velocity of 20 m/s means the car always moved at 20 m/s.",
+   "back": "False",
+   "explanation": "It is an average; the speed can vary during the trip.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speed limits are used only to measure fuel consumption.",
+   "back": "False",
+   "explanation": "They set legal maximum or minimum speeds and control traffic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Averaging two speeds directly always gives the correct average speed.",
+   "back": "False",
+   "explanation": "Average speed is total distance over total time.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Instantaneous velocity includes direction.",
+   "back": "True",
+   "explanation": "It gives the speed and the direction of motion at each instant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The average speed of an object can be found from total distance and total time.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Average velocity is the change in displacement divided by the ______ taken.",
+   "back": "time",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Instantaneous velocity is the velocity at a specific ______.",
+   "back": "instant",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The magnitude of instantaneous velocity is the instantaneous ______.",
+   "back": "speed",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Speed limits are usually expressed in ______.",
+   "back": "km/h",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The average speed of the 200 km trip in the example is ______ km/h.",
+   "back": "66.7",
+   "explanation": "200 km ÷ 3 h.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The total time of the first 100 km at 50 km/h is ______ h.",
+   "back": "2",
+   "explanation": "100 ÷ 50.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Average speed equals total distance divided by total ______.",
+   "back": "time",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Instantaneous velocity is the rate of change of displacement as the change in ______ approaches zero.",
+   "back": "time",
+   "explanation": "Equation 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is average speed found, and why is averaging the two speeds in the example wrong?",
+   "back": "Average speed is total distance divided by total time; averaging the two speeds ignores the different times spent at each speed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does an average velocity of 20 m/s tell you about the car’s motion?",
+   "back": "It is the overall rate of change of displacement over the trip; it does not show the speed at each instant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between average velocity and instantaneous velocity?",
+   "back": "Average velocity is taken over a time interval; instantaneous velocity is the velocity at one specific instant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A cheetah runs 32 m north then 46 m west in 2.7 s. Find its average speed.",
+   "back": "About 28.9 m/s, from total distance 78 m ÷ 2.7 s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A cheetah runs 32 m north then 46 m west in 2.7 s. Find its average velocity magnitude.",
+   "back": "About 20.8 m/s, from displacement ≈ 56 m ÷ 2.7 s.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is average velocity?",
+   "back": "Change in displacement divided by time taken.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is instantaneous velocity?",
+   "back": "The velocity at a specific instant, the rate of change of displacement as the time interval approaches zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is average speed?",
+   "back": "Total distance travelled divided by total time taken.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the speedometer show?",
+   "back": "The magnitude of the instantaneous velocity, i.e. the instantaneous speed.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What unit are speed limits usually given in?",
+   "back": "km/h.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Equation 2.4, the symbol v stands for:",
+   "options": [
+    "Instantaneous velocity",
+    "Average speed",
+    "Acceleration",
+    "Total distance"
+   ],
+   "correctIndex": 0,
+   "back": "Instantaneous velocity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average speed is always greater than or equal to the magnitude of average velocity.",
+   "back": "True",
+   "explanation": "Distance travelled is at least the magnitude of displacement, so total distance over time is at least the displacement over time.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does an average velocity of 20 m/s not show the speed at each instant of a trip?",
+   "back": "Because it is averaged over the whole trip; the car may have moved faster or slower at different instants.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "A journey has an overall rate of progress (average velocity) and a rate at each moment (instantaneous velocity). This section defines both, explains why they can differ, and separates them from average speed, which uses distance instead of displacement. It also introduces the speedometer and speed limits."
+  },
+  {
+   "heading": "Average velocity",
+   "body": "Average velocity is the change in displacement divided by the time it took:\n\nv_av = Δs / Δt = (s − s₀) / (t − t₀)\n\nIt is a vector: it has a direction, the direction of the overall displacement. A trip that starts and ends at the same place has an average velocity of zero, however long it takes.\n\nThe average velocity says nothing about the motion within the time interval. A car that averages 20 m/s may have gone much faster and slower at different moments."
+  },
+  {
+   "heading": "Instantaneous velocity",
+   "body": "Instantaneous velocity is the velocity at a specific instant. It is found by making the time interval smaller and smaller:\n\nv = (s − s₀)/(t − t₀) as (t − t₀) approaches 0  (Equation 2.4)\n\nThis is the rate of change of displacement at one moment. Its magnitude is the instantaneous speed, the reading on a speedometer; its direction is the direction of motion at that instant."
+  },
+  {
+   "heading": "Average speed",
+   "body": "Average speed uses distance rather than displacement:\n\nAverage speed = total distance travelled / total time taken\n\nExample from the section: a car drives 100 km at 50 km/h, taking 2 h, then 100 km at 100 km/h, taking 1 h. Total distance 200 km, total time 3 h, so average speed = 200/3 ≈ 66.7 km/h.\n\nThe tempting answer (50 + 100)/2 = 75 km/h is wrong. The car spent more time at the slower speed, so the average must be pulled towards 50 km/h. The correct method always divides total distance by total time."
+  },
+  {
+   "heading": "Cheetah example (Exercise 2.8)",
+   "body": "A cheetah runs 32 m north, then 46 m west, in a total time of 2.7 s.\n\nAverage speed: total distance = 32 + 46 = 78 m, so speed = 78 / 2.7 ≈ 28.9 m/s.\n\nAverage velocity: displacement magnitude = √(32² + 46²) = √3140 ≈ 56.0 m. Velocity magnitude = 56.0 / 2.7 ≈ 20.8 m/s. The direction is found from tan θ = 46/32, giving about 55° west of north.\n\nThe average speed (28.9 m/s) is larger than the magnitude of the average velocity (20.8 m/s) because the path is longer than the displacement."
+  },
+  {
+   "heading": "Average speed and average velocity: when are they equal?",
+   "body": "Exercise 2.4 asks whether they can be equal. They are equal when the object moves in a straight line in one direction without turning back, so that distance equals the magnitude of displacement. In any other case, average speed is greater than or equal to the magnitude of the average velocity."
+  },
+  {
+   "heading": "Speedometer, speed limits and road safety",
+   "body": "A car speedometer shows the magnitude of instantaneous velocity. Speed limits are set in km/h and show the legal maximum (or sometimes minimum) speed for a road. The section notes that speed is the most common factor in fatal road accidents in Ethiopia, and that even a few km/h over the limit greatly increases the risk of a crash."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Dividing the average of two speeds by two instead of total distance by total time.\n2. Using distance where displacement is needed in average velocity.\n3. Thinking that a zero average velocity means the object did not move. It means the displacement is zero.\n4. Confusing the speedometer reading (magnitude) with the velocity (magnitude and direction)."
+  }
+ ]
+}

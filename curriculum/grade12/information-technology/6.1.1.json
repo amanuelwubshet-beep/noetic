@@ -1,0 +1,591 @@
+{
+ "summary": "Conditionals in Python. Sometimes a program must choose one of two or more alternatives depending on input. Example: deciding whether a number is even or odd using the modulus operator: num % 2 = 0 means even; num % 2 ≠ 0 means odd. Conditional statements (if, if-else, if-elif-else) evaluate a condition and run the matching block. Indentation marks the block that belongs to each branch. Brainstorming 6.2 asks what type of statement “If it rains, then I will take an umbrella” is (a conditional).",
+ "keyPoints": [
+  "Conditionals choose between alternatives.",
+  "num % 2 = 0 is even; otherwise odd.",
+  "if, if-else and if-elif-else are conditional forms.",
+  "Indentation defines the block."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Conditionals in Python. Sometimes a program must choose one of two or more alternatives depending on input. Example: deciding whether a number is even or odd using the modulus operator: num % 2 = 0 means even; num % 2 ≠ 0 means odd. Conditional statements (if, if-else, if-elif-else) evaluate a condition and run the matching block. Indentation marks the block that belongs to each branch. Brainstorming 6.2 asks what type of statement “If it rains, then I will take an umbrella” is (a conditional)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A conditional lets a program:",
+   "options": [
+    "repeat forever",
+    "ignore input",
+    "print only",
+    "choose one of several alternatives"
+   ],
+   "correctIndex": 3,
+   "back": "choose one of several alternatives",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The modulus operator in Python is:",
+   "options": [
+    "**",
+    "&&",
+    "%",
+    "//"
+   ],
+   "correctIndex": 2,
+   "back": "%",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An integer num is even when num % 2 equals:",
+   "options": [
+    "2",
+    "0",
+    "num",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An integer num is odd when num % 2 is:",
+   "options": [
+    "equal to 10",
+    "equal to 0",
+    "not equal to 0",
+    "equal to 2"
+   ],
+   "correctIndex": 2,
+   "back": "not equal to 0",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.2 “If it rains, then I will take an umbrella” is a:",
+   "options": [
+    "variable declaration",
+    "loop only",
+    "conditional statement",
+    "comment"
+   ],
+   "correctIndex": 2,
+   "back": "conditional statement",
+   "explanation": "Brainstorming 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The even/odd example is an expression that:",
+   "options": [
+    "changes a colour",
+    "tests a condition",
+    "prints a picture",
+    "draws a line"
+   ],
+   "correctIndex": 1,
+   "back": "tests a condition",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Divisible by two without a remainder means:",
+   "options": [
+    "even",
+    "negative",
+    "odd",
+    "prime"
+   ],
+   "correctIndex": 0,
+   "back": "even",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Divisible by two with a remainder means:",
+   "options": [
+    "zero",
+    "odd",
+    "empty",
+    "even"
+   ],
+   "correctIndex": 1,
+   "back": "odd",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An if statement runs its block:",
+   "options": [
+    "never",
+    "when the condition is true",
+    "when the condition is false only",
+    "always"
+   ],
+   "correctIndex": 1,
+   "back": "when the condition is true",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An if-else statement runs:",
+   "options": [
+    "only comments",
+    "both blocks always",
+    "one block when true and another when false",
+    "no block ever"
+   ],
+   "correctIndex": 2,
+   "back": "one block when true and another when false",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An if-elif-else statement is used for:",
+   "options": [
+    "only loops",
+    "exactly one option",
+    "more than two alternatives",
+    "no options"
+   ],
+   "correctIndex": 2,
+   "back": "more than two alternatives",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Python marks a block of code by:",
+   "options": [
+    "semicolons only",
+    "comments only",
+    "brackets only",
+    "indentation"
+   ],
+   "correctIndex": 3,
+   "back": "indentation",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A comparison operator returns:",
+   "options": [
+    "True or False",
+    "a picture",
+    "a colour",
+    "a word only"
+   ],
+   "correctIndex": 0,
+   "back": "True or False",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The equal comparison operator in Python is:",
+   "options": [
+    "!=",
+    "=",
+    "==",
+    "<>"
+   ],
+   "correctIndex": 2,
+   "back": "==",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The not-equal comparison operator is:",
+   "options": [
+    "==",
+    "!=",
+    "<=",
+    "=>"
+   ],
+   "correctIndex": 1,
+   "back": "!=",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “expression”?",
+   "options": [
+    "a combination of values and operators",
+    "a printed picture",
+    "a comment line",
+    "a file name"
+   ],
+   "correctIndex": 0,
+   "back": "a combination of values and operators",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “condition”?",
+   "options": [
+    "a colour name",
+    "a list of files",
+    "a test that gives True or False",
+    "a font"
+   ],
+   "correctIndex": 2,
+   "back": "a test that gives True or False",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alternatives”?",
+   "options": [
+    "a single fixed path",
+    "different options a program can choose",
+    "a hidden path",
+    "a repeated path"
+   ],
+   "correctIndex": 1,
+   "back": "different options a program can choose",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remainder”?",
+   "options": [
+    "what is left after division",
+    "the product",
+    "the total",
+    "the root"
+   ],
+   "correctIndex": 0,
+   "back": "what is left after division",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “block of code”?",
+   "options": [
+    "a single comment",
+    "a picture",
+    "a single number",
+    "a group of statements under one condition"
+   ],
+   "correctIndex": 3,
+   "back": "a group of statements under one condition",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The expression num % 2 = 0 means num is even.",
+   "back": "True",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An if-else statement can choose between two blocks.",
+   "back": "True",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Indentation is optional in Python blocks.",
+   "back": "False",
+   "explanation": "Indentation defines the block.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An odd number divided by two has a remainder.",
+   "back": "True",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conditionals always run every block.",
+   "back": "False",
+   "explanation": "Only the matching block runs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An if-elif-else chain can have many alternatives.",
+   "back": "True",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The modulus operator gives the quotient.",
+   "back": "False",
+   "explanation": "It gives the remainder.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comparison operators return True or False.",
+   "back": "True",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An even number has num % 2 equal to ______.",
+   "back": "0",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The modulus operator in Python is ______.",
+   "back": "%",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An if-else statement chooses between two ______.",
+   "back": "blocks",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Python uses ______ to mark blocks of code.",
+   "back": "indentation",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a condition that tests whether num is even.",
+   "back": "num % 2 == 0",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how an if-else chooses between two paths.",
+   "back": "it runs one block if the condition is true, otherwise the other block.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does “If it rains, then I will take an umbrella” count as a conditional?",
+   "back": "it chooses an action depending on a condition.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a conditional statement?",
+   "back": "a statement that runs code depending on a condition.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the modulus operator?",
+   "back": "an operator that returns the remainder after division.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an expression?",
+   "back": "a combination of values and operators evaluated to a result.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “if-elif”?",
+   "options": [
+    "a print statement",
+    "a loop over items",
+    "a comment block",
+    "a chain of alternative conditions"
+   ],
+   "correctIndex": 3,
+   "back": "a chain of alternative conditions",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nested condition”?",
+   "options": [
+    "a print inside a print",
+    "a loop inside a comment",
+    "a condition inside another condition",
+    "a comment inside a comment"
+   ],
+   "correctIndex": 2,
+   "back": "a condition inside another condition",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Boolean value”?",
+   "options": [
+    "a colour",
+    "a number of pages",
+    "True or False",
+    "a word of text"
+   ],
+   "correctIndex": 2,
+   "back": "True or False",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “truth test”?",
+   "options": [
+    "drawing a line",
+    "printing a value",
+    "saving a file",
+    "checking whether a condition holds"
+   ],
+   "correctIndex": 3,
+   "back": "checking whether a condition holds",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “even-odd check”?",
+   "options": [
+    "drawing shapes",
+    "counting letters",
+    "sorting names",
+    "deciding parity of an integer"
+   ],
+   "correctIndex": 3,
+   "back": "deciding parity of an integer",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “default branch”?",
+   "options": [
+    "title bar",
+    "else block used when no condition is true",
+    "loop body",
+    "comment line"
+   ],
+   "correctIndex": 1,
+   "back": "else block used when no condition is true",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “integer”?",
+   "options": [
+    "a fraction only",
+    "a whole number",
+    "a colour",
+    "a sentence"
+   ],
+   "correctIndex": 1,
+   "back": "a whole number",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “branch decision” in a flow chart?",
+   "options": [
+    "a line with no label",
+    "a circle with text",
+    "a diamond shape that asks a question",
+    "a square with a number"
+   ],
+   "correctIndex": 2,
+   "back": "a diamond shape that asks a question",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program choice”?",
+   "options": [
+    "reading a fixed file only",
+    "deleting all data",
+    "selecting a path based on input",
+    "printing the same line"
+   ],
+   "correctIndex": 2,
+   "back": "selecting a path based on input",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The even test uses which operator?",
+   "options": [
+    "concatenation",
+    "exponent",
+    "modulus (%)",
+    "addition"
+   ],
+   "correctIndex": 2,
+   "back": "modulus (%)",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which keyword introduces an alternative test?",
+   "options": [
+    "elif",
+    "print",
+    "import",
+    "loop"
+   ],
+   "correctIndex": 0,
+   "back": "elif",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What does num % 2 give for num = 7?",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 6.1.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

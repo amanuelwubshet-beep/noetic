@@ -1,0 +1,574 @@
+{
+ "summary": "Alkenes, alkynes and arenes (aromatic compounds) are unsaturated hydrocarbons because they contain carbon–carbon multiple bonds. Alkenes have a C=C double bond (CₙH₂ₙ), alkynes a C≡C triple bond (CₙH₂ₙ₋₂), and arenes contain aromatic rings such as benzene. Alkanes, by contrast, are saturated.",
+ "keyPoints": [
+  "Unsaturated = at least one multiple bond.",
+  "Alkenes (CₙH₂ₙ), alkynes (CₙH₂ₙ₋₂), arenes.",
+  "Alkanes are saturated."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "An overview of the unsaturated hydrocarbons."
+  },
+  {
+   "heading": "Unsaturated",
+   "body": "Alkenes (C=C), alkynes (C≡C) and arenes (aromatic rings with delocalised bonds) all contain multiple bonds, so they can take part in addition or substitution reactions."
+  },
+  {
+   "heading": "Contrast with alkanes",
+   "body": "Alkanes have only single bonds and are saturated."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Calling alkenes saturated. 2. Thinking all rings are saturated. 3. Mixing up the general formulas."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Alkenes, alkynes and arenes all contain:",
+   "options": [
+    "Metal atoms",
+    "Only single bonds",
+    "Ionic bonds",
+    "Carbon–carbon multiple bonds"
+   ],
+   "correctIndex": 3,
+   "back": "Carbon–carbon multiple bonds",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unsaturated hydrocarbons contain:",
+   "options": [
+    "Only single bonds",
+    "At least one multiple bond",
+    "Only ions",
+    "Only metals"
+   ],
+   "correctIndex": 1,
+   "back": "At least one multiple bond",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Arenes are another name for:",
+   "options": [
+    "Aromatic compounds",
+    "Alcohols",
+    "Alkanes",
+    "Alkenes"
+   ],
+   "correctIndex": 0,
+   "back": "Aromatic compounds",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which group is unsaturated?",
+   "options": [
+    "Paraffins",
+    "Cycloalkanes with single bonds only",
+    "Alkenes",
+    "Alkanes"
+   ],
+   "correctIndex": 2,
+   "back": "Alkenes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT unsaturated?",
+   "options": [
+    "Arenes",
+    "Alkynes",
+    "Alkanes",
+    "Alkenes"
+   ],
+   "correctIndex": 2,
+   "back": "Alkanes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkenes, alkynes and arenes are grouped together because they all have:",
+   "options": [
+    "Single bonds only",
+    "Metal atoms",
+    "Multiple bonds between carbons",
+    "Ionic bonds"
+   ],
+   "correctIndex": 2,
+   "back": "Multiple bonds between carbons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes are unsaturated.",
+   "back": "False",
+   "explanation": "They contain only single bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arenes contain carbon–carbon multiple bonds.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hydrocarbons with C=C or C≡C bonds are ______ hydrocarbons.",
+   "back": "unsaturated",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define unsaturated hydrocarbons.",
+   "back": "Hydrocarbons containing at least one carbon–carbon double or triple bond.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an arene?",
+   "back": "An aromatic hydrocarbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does unsaturated mean?",
+   "back": "Containing multiple bonds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkenes are generally called:",
+   "options": [
+    "Paraffins",
+    "Olefins",
+    "Aromatics",
+    "Aldehydes"
+   ],
+   "correctIndex": 1,
+   "back": "Olefins",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkyne is a hydrocarbon with:",
+   "options": [
+    "A single bond",
+    "A double bond",
+    "An ionic bond",
+    "A triple bond"
+   ],
+   "correctIndex": 3,
+   "back": "A triple bond",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Aromatic compounds are unsaturated because they:",
+   "options": [
+    "Contain ions",
+    "Contain multiple bonds in rings",
+    "Contain no carbon",
+    "Contain metal atoms"
+   ],
+   "correctIndex": 1,
+   "back": "Contain multiple bonds in rings",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkenes are unsaturated.",
+   "back": "True",
+   "explanation": "They contain a C=C bond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkynes are saturated.",
+   "back": "False",
+   "explanation": "They are unsaturated.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an olefin?",
+   "back": "Another name for an alkene.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Are arenes saturated or unsaturated?",
+   "back": "Unsaturated.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family includes benzene?",
+   "options": [
+    "Alkynes",
+    "Alkanes",
+    "Arenes (aromatic hydrocarbons)",
+    "Alkenes"
+   ],
+   "correctIndex": 2,
+   "back": "Arenes (aromatic hydrocarbons)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family has the formula CₙH₂ₙ₋₂?",
+   "options": [
+    "Cycloalkanes",
+    "Alkenes",
+    "Alkynes",
+    "Alkanes"
+   ],
+   "correctIndex": 2,
+   "back": "Alkynes",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family has the formula CₙH₂ₙ?",
+   "options": [
+    "Alkanes",
+    "Alkynes",
+    "Alkenes",
+    "Alcohols"
+   ],
+   "correctIndex": 2,
+   "back": "Alkenes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family has the formula CₙH₂ₙ₊₂?",
+   "options": [
+    "Alkenes",
+    "Arenes",
+    "Alkynes",
+    "Alkanes"
+   ],
+   "correctIndex": 3,
+   "back": "Alkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an unsaturated hydrocarbon with a triple bond?",
+   "options": [
+    "Ethyne",
+    "Ethane",
+    "Ethene",
+    "Methane"
+   ],
+   "correctIndex": 0,
+   "back": "Ethyne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is unsaturated with a double bond?",
+   "options": [
+    "Butane",
+    "Propane",
+    "Ethane",
+    "Ethene"
+   ],
+   "correctIndex": 3,
+   "back": "Ethene",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkenes have a general formula of:",
+   "options": [
+    "CₙH₂ₙ₋₄",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂"
+   ],
+   "correctIndex": 1,
+   "back": "CₙH₂ₙ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes have a general formula of:",
+   "options": [
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₄",
+    "CₙH₂ₙ₊₂"
+   ],
+   "correctIndex": 0,
+   "back": "CₙH₂ₙ₋₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An unsaturated hydrocarbon can add:",
+   "options": [
+    "Hydrogen or halogens across multiple bonds",
+    "Only salts",
+    "Only metals",
+    "Only oxygen"
+   ],
+   "correctIndex": 0,
+   "back": "Hydrogen or halogens across multiple bonds",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Saturated hydrocarbons have:",
+   "options": [
+    "Triple bonds",
+    "Benzene rings",
+    "Maximum hydrogens for carbon count",
+    "Two double bonds"
+   ],
+   "correctIndex": 2,
+   "back": "Maximum hydrogens for carbon count",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family is unsaturated and aromatic?",
+   "options": [
+    "Alkanes",
+    "Arenes",
+    "Ethers",
+    "Alcohols"
+   ],
+   "correctIndex": 1,
+   "back": "Arenes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Benzene belongs to:",
+   "options": [
+    "Alkynes",
+    "Alkenes",
+    "Alkanes",
+    "Arenes (aromatic)"
+   ],
+   "correctIndex": 3,
+   "back": "Arenes (aromatic)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An alkene differs from an alkane by:",
+   "options": [
+    "An ionic bond",
+    "A metal",
+    "A C–O bond",
+    "A C=C bond and two fewer hydrogens"
+   ],
+   "correctIndex": 3,
+   "back": "A C=C bond and two fewer hydrogens",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which family has C≡C?",
+   "options": [
+    "Cycloalkanes",
+    "Alkynes",
+    "Alkanes",
+    "Alkenes"
+   ],
+   "correctIndex": 1,
+   "back": "Alkynes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unsaturated hydrocarbons can be detected by:",
+   "options": [
+    "Dissolving metal",
+    "Decolourising bromine water",
+    "Turning litmus red",
+    "Producing salt"
+   ],
+   "correctIndex": 1,
+   "back": "Decolourising bromine water",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes do not decolourise:",
+   "options": [
+    "Water",
+    "Nothing",
+    "Bromine water",
+    "Sodium chloride"
+   ],
+   "correctIndex": 2,
+   "back": "Bromine water",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Multiple bonds allow:",
+   "options": [
+    "Metal extraction",
+    "Addition reactions",
+    "Ionic dissociation only",
+    "Electrolysis only"
+   ],
+   "correctIndex": 1,
+   "back": "Addition reactions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The term arene refers to:",
+   "options": [
+    "Aldehydes",
+    "Aromatic hydrocarbons",
+    "Alkenes",
+    "Alkanes"
+   ],
+   "correctIndex": 1,
+   "back": "Aromatic hydrocarbons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the first member of the alkyne series?",
+   "options": [
+    "Propyne",
+    "Ethyne",
+    "Ethene",
+    "Methyne"
+   ],
+   "correctIndex": 1,
+   "back": "Ethyne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unsaturated hydrocarbons contain at least one multiple bond.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arenes are saturated hydrocarbons.",
+   "back": "False",
+   "explanation": "They are unsaturated.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkenes can be called olefins.",
+   "back": "True",
+   "explanation": "Section 6.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes contain multiple bonds.",
+   "back": "False",
+   "explanation": "They contain only single bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkynes are unsaturated.",
+   "back": "True",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkenes contain a carbon–carbon ______ bond.",
+   "back": "double",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkynes contain a carbon–carbon ______ bond.",
+   "back": "triple",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Arenes contain an ______ ring.",
+   "back": "aromatic",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare alkanes and alkenes in one sentence.",
+   "back": "Alkanes are saturated with single bonds; alkenes are unsaturated with a C=C double bond.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a practical test for unsaturation?",
+   "back": "Decolourising bromine water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are alkenes and alkynes called unsaturated?",
+   "back": "They have carbon–carbon multiple bonds that can add more atoms.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the family with CₙH₂ₙ?",
+   "back": "Alkenes.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

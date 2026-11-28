@@ -1,0 +1,563 @@
+{
+ "summary": "Hands-on projects make the circuit rules concrete. Project 4.1 builds two lamps in series and shows that each sees half the voltage and that one failure stops both. Project 4.2 builds the lamps in parallel, where each sees the full voltage and the other lamp stays lit when one is removed. A house-wiring project combines series and parallel parts. A multimeter on a DC range measures voltage at each point.",
+ "keyPoints": [
+  "Series lamps share the voltage; one failure breaks the circuit.",
+  "Parallel lamps each get the full voltage; one failure leaves the others lit.",
+  "Use a multimeter on a DC range to measure voltages.",
+  "A combination circuit has series and parallel parts."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The earlier sections gave the rules of circuits. This section asks you to test them with real components. A simple lamp circuit, a parallel version, and a house-wiring project show the same ideas in practice. The projects use low-voltage batteries, so they are safe for students to build."
+  },
+  {
+   "heading": "Why build circuits",
+   "body": "Circuits produce light, sound and many other effects, and that is easy to state but hard to explain without a demonstration. Building a circuit and measuring it with a multimeter is the best way to learn the rules from Sections 4.7 to 4.10."
+  },
+  {
+   "heading": "Project 4.1: a series lamp circuit",
+   "body": "In a series connection the components are joined end to end, so current flows first through one lamp and then through the other. Two identical 3 V lamps are powered by two AA cells (total 3 V).\n\nWhat you should observe:\n- Both lamps light, but they are dim. Each lamp sees only about half the total voltage (about 1.5 V).\n- If one lamp is removed, the other goes out, because the current must pass through both to complete the circuit.\n- Measuring across one lamp gives about 1.5 V; measuring across both lamps together gives about 3 V. The sum of the voltages equals the battery voltage, as the series rule requires.\n\nKey point: in series, the voltages add to the battery voltage and the same current flows everywhere. A single failure stops the whole circuit."
+  },
+  {
+   "heading": "Project 4.2: a parallel lamp circuit",
+   "body": "Connect the two lamp holders in parallel, so that the same two wires feed each lamp. The lamps now shine brighter than in Project 4.1.\n\nWhat you should observe:\n- Removing one lamp leaves the other lit, because each branch is a separate path.\n- A multimeter across one lamp reads the full 3 V of the battery.\n\nKey point: in parallel, each branch has the full battery voltage, and the branches work independently."
+  },
+  {
+   "heading": "Project 4.3: a house-wiring model",
+   "body": "The final project builds a small model house powered by AAA, AA, D or 9 V batteries. Switches can be made from brads and paper clips. Requirements include one parallel circuit with a switch and at least three lights, and one combination circuit with two switches and at least three lights.\n\nA combination circuit has series and parallel parts. Think about which switch controls which lights, and check the voltage at each light with the multimeter."
+  },
+  {
+   "heading": "Using the multimeter safely",
+   "body": "Set the multimeter to a DC voltage range that reads at least 3 V. Touch the leads to the two sides of the component you want to measure. Red goes to the positive side and black to the negative. If an analog meter needle moves backwards, reverse the leads. Only use low-voltage battery circuits in these projects; mains voltage is dangerous (see Section 4.11)."
+  },
+  {
+   "heading": "Why the results make sense",
+   "body": "Series: current is the same through each lamp, and the voltages across them add to the battery voltage. Two identical lamps therefore each get half the voltage, so each is dim and carries a smaller current than a single lamp would.\n\nParallel: each lamp is connected across the same two points, so each gets the full voltage. Each carries a larger current and shines brighter."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking series lamps are brighter than parallel lamps. They are dimmer.\n2. Expecting one lamp to stay lit in a series circuit when the other is removed.\n3. Setting the multimeter to a current range when measuring voltage.\n4. Reversing the leads and getting a negative reading without knowing why.\n5. Forgetting to strip insulation from wire ends before connecting."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In Project 4.1, the two lamps are connected:",
+   "options": [
+    "Across the battery",
+    "In series, one after the other",
+    "In a loop with no source",
+    "In parallel"
+   ],
+   "correctIndex": 1,
+   "back": "In series, one after the other",
+   "explanation": "Project 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a series lamp circuit, if one lamp burns out:",
+   "options": [
+    "Only the broken lamp goes out",
+    "The other lamp gets brighter",
+    "Neither lamp works",
+    "The batteries recharge"
+   ],
+   "correctIndex": 2,
+   "back": "Neither lamp works",
+   "explanation": "Project 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Project 4.1, each lamp in a series circuit sees:",
+   "options": [
+    "About half the total voltage",
+    "No voltage",
+    "The full voltage",
+    "Twice the voltage"
+   ],
+   "correctIndex": 0,
+   "back": "About half the total voltage",
+   "explanation": "Project 4.1 step 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Project 4.1 with two AA batteries (3 V total), each lamp reads about:",
+   "options": [
+    "6 V",
+    "3 V",
+    "0 V",
+    "1.5 V"
+   ],
+   "correctIndex": 3,
+   "back": "1.5 V",
+   "explanation": "Project 4.1 step 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The voltage across both lamps combined in Project 4.1 is about:",
+   "options": [
+    "0 V",
+    "3 V",
+    "6 V",
+    "1.5 V"
+   ],
+   "correctIndex": 1,
+   "back": "3 V",
+   "explanation": "Project 4.1 step 11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Project 4.1, why do the lamps look dim?",
+   "options": [
+    "They are broken",
+    "They are too close",
+    "The batteries are charged",
+    "Each lamp sees only half of the total voltage"
+   ],
+   "correctIndex": 3,
+   "back": "Each lamp sees only half of the total voltage",
+   "explanation": "Project 4.1 step 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A multimeter for this project must be set to:",
+   "options": [
+    "Lowest range always",
+    "A DC voltage range that reads at least 3 V",
+    "AC current only",
+    "Ohms only"
+   ],
+   "correctIndex": 1,
+   "back": "A DC voltage range that reads at least 3 V",
+   "explanation": "Project 4.1 step 8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The black lead of a multimeter goes:",
+   "options": [
+    "To the terminal connected to the black battery lead",
+    "To the switch only",
+    "To the red battery lead",
+    "To the lamp only"
+   ],
+   "correctIndex": 0,
+   "back": "To the terminal connected to the black battery lead",
+   "explanation": "Project 4.1 step 11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Project 4.2 wires the two lamps:",
+   "options": [
+    "With a voltmeter in series",
+    "In parallel, across the same two wires",
+    "In a loop with the battery removed",
+    "In series, end to end"
+   ],
+   "correctIndex": 1,
+   "back": "In parallel, across the same two wires",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the parallel lamp project, the lamps light:",
+   "options": [
+    "With the same brightness",
+    "Dimmer than in the series project",
+    "Not at all",
+    "Brighter than in the series project"
+   ],
+   "correctIndex": 3,
+   "back": "Brighter than in the series project",
+   "explanation": "Project step 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the parallel lamp project, if one lamp is removed:",
+   "options": [
+    "The meter reads zero",
+    "The other lamp stays lit",
+    "The other lamp goes out",
+    "The batteries burn"
+   ],
+   "correctIndex": 1,
+   "back": "The other lamp stays lit",
+   "explanation": "Project step 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the parallel project, the multimeter across one lamp reads:",
+   "options": [
+    "0 V",
+    "6 V",
+    "A full 3 V",
+    "1.5 V"
+   ],
+   "correctIndex": 2,
+   "back": "A full 3 V",
+   "explanation": "Project step 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why does a series circuit with two identical lamps make them dim?",
+   "options": [
+    "The total voltage is shared between the lamps",
+    "The wires are too long",
+    "The batteries are weak",
+    "The lamps are old"
+   ],
+   "correctIndex": 0,
+   "back": "The total voltage is shared between the lamps",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do the lamps in parallel get the full battery voltage?",
+   "options": [
+    "Current flows only in one lamp",
+    "Each lamp is connected across the same two points",
+    "Lamps are magnetic",
+    "The batteries are in parallel"
+   ],
+   "correctIndex": 1,
+   "back": "Each lamp is connected across the same two points",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A house project in the text must include:",
+   "options": [
+    "Only series circuits",
+    "No switches",
+    "Only one lamp",
+    "One parallel circuit with a switch and at least three lights"
+   ],
+   "correctIndex": 3,
+   "back": "One parallel circuit with a switch and at least three lights",
+   "explanation": "Project 4.3 specifics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A house project must also include:",
+   "options": [
+    "Only batteries",
+    "Only resistors",
+    "No combination circuits",
+    "One combination circuit with two switches and at least three lights"
+   ],
+   "correctIndex": 3,
+   "back": "One combination circuit with two switches and at least three lights",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Switches in the house project can be made from:",
+   "options": [
+    "Gold only",
+    "Brads and paper clips",
+    "Glass only",
+    "Water"
+   ],
+   "correctIndex": 1,
+   "back": "Brads and paper clips",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The house in the project is powered by:",
+   "options": [
+    "A generator only",
+    "The mains only",
+    "AAA, AA, D or 9 V batteries",
+    "The sun only"
+   ],
+   "correctIndex": 2,
+   "back": "AAA, AA, D or 9 V batteries",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A combination circuit contains:",
+   "options": [
+    "No connections",
+    "Only parallel",
+    "Both series and parallel connections",
+    "Only series"
+   ],
+   "correctIndex": 2,
+   "back": "Both series and parallel connections",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why use a multimeter in these projects?",
+   "options": [
+    "To store energy",
+    "To make sound",
+    "To boil water",
+    "To measure the voltage at different points in the circuit"
+   ],
+   "correctIndex": 3,
+   "back": "To measure the voltage at different points in the circuit",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must the project avoid touching live mains voltage?",
+   "options": [
+    "Mains voltage is dangerous; the projects use low-voltage batteries",
+    "Lamps are poisonous",
+    "Batteries are dangerous",
+    "Wires are heavy"
+   ],
+   "correctIndex": 0,
+   "back": "Mains voltage is dangerous; the projects use low-voltage batteries",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strip about how much insulation from each end of the wire?",
+   "options": [
+    "2 metres",
+    "0 cm",
+    "0.5 inch",
+    "5 cm only"
+   ],
+   "correctIndex": 2,
+   "back": "0.5 inch",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The purpose of Project 4.1 is to:",
+   "options": [
+    "Build a battery",
+    "Make sound",
+    "Show how series connections behave in practice",
+    "Make a magnet"
+   ],
+   "correctIndex": 2,
+   "back": "Show how series connections behave in practice",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A parallel circuit is more practical than a series circuit in homes because:",
+   "options": [
+    "One device failing does not switch off the others",
+    "It has no switch",
+    "It uses less wire",
+    "It is cheaper to make"
+   ],
+   "correctIndex": 0,
+   "back": "One device failing does not switch off the others",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a series circuit, if one lamp burns out, the other stays lit.",
+   "back": "False",
+   "explanation": "The circuit is broken and both go out.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In parallel, each lamp receives the full battery voltage.",
+   "back": "True",
+   "explanation": "Project 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In series, two identical lamps each see half the total voltage.",
+   "back": "True",
+   "explanation": "Project 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The multimeter must read only AC in these projects.",
+   "back": "False",
+   "explanation": "It is set to DC voltage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A combination circuit includes both series and parallel parts.",
+   "back": "True",
+   "explanation": "Project 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Project 4.3 requires a house with a grounding system.",
+   "back": "False",
+   "explanation": "It requires circuits with switches and lights.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The black lead of the meter touches the black battery lead terminal.",
+   "back": "True",
+   "explanation": "Project 4.1 step 11 method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a series circuit, a failure in any one component breaks the ______.",
+   "back": "circuit",
+   "explanation": "Project 4.1 step 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Project 4.1, each lamp reads about ______ V.",
+   "back": "1.5",
+   "explanation": "Project 4.1 step 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Project 4.1, the total voltage across the lamps is ______ V.",
+   "back": "3",
+   "explanation": "Project 4.1 step 11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a parallel project, the voltage across one lamp reads a full ______ V.",
+   "back": "3",
+   "explanation": "Project 4.2 step 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Switches can be made from brads and ______.",
+   "back": "paper clips",
+   "explanation": "Project 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A combination circuit has both ______ and parallel parts.",
+   "back": "series",
+   "explanation": "Project 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A multimeter must be set to a ______ voltage range for these projects.",
+   "back": "DC",
+   "explanation": "Project 4.1 step 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The house project must include at least ______ lights per circuit.",
+   "back": "three",
+   "explanation": "Project 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the lamp go out in a series circuit when one lamp is removed?",
+   "back": "Because the current must pass through both lamps; removing one breaks the only path.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do the lamps shine brighter in parallel than in series?",
+   "back": "Each lamp receives the full battery voltage in parallel, whereas in series the voltage is shared.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you measure the voltage across one lamp with a multimeter?",
+   "back": "Set the meter to DC voltage above 3 V and touch its leads to the two terminals of that lamp holder, red to the more positive side.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the total voltage across two series lamps supplied by two 1.5 V batteries?",
+   "back": "3 V.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a series connection is less reliable than a parallel one.",
+   "back": "One broken component stops current through the whole series circuit, whereas parallel branches keep working independently.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a series connection?",
+   "back": "Components connected end to end so current flows through each in turn.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a parallel connection?",
+   "back": "Components connected across the same two points so each has the full voltage.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a combination circuit?",
+   "back": "A circuit with both series and parallel parts.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What setting does the multimeter need for these projects?",
+   "back": "DC voltage, at least 3 V range.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why are two identical series lamps dim?",
+   "back": "Each shares the total voltage.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The lamps in Project 4.1 are wired in series.",
+   "back": "True",
+   "explanation": "Project 4.1 introduces a series lamp circuit.",
+   "difficulty": "easy"
+  }
+ ]
+}

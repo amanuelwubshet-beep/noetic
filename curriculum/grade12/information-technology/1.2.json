@@ -1,0 +1,584 @@
+{
+ "summary": "Intellectual property. Intellectual property rights are intangible ownership rights over creations such as software and information systems. In Ethiopia, Proclamation No. 320/2003 defines IP as a legal right over creative work, including patents, trademarks, registration certificates and copyright. The four IP types relevant to software are trade secrets (confidential information, e.g. customer lists, source code, recipes), patents (an exclusive right for an invention, with technical details published), copyrights (protect creative expression such as software code) and trademarks (distinctive signs identifying a trader’s goods).",
+ "keyPoints": [
+  "IP rights: intangible ownership over creative work.",
+  "Four types: trade secrets, patents, copyrights, trademarks.",
+  "Patent: exclusive right for an invention; details published.",
+  "Trade secret: confidential information protected from unauthorised use."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Intellectual property. Intellectual property rights are intangible ownership rights over creations such as software and information systems. In Ethiopia, Proclamation No. 320/2003 defines IP as a legal right over creative work, including patents, trademarks, registration certificates and copyright. The four IP types relevant to software are trade secrets (confidential information, e.g. customer lists, source code, recipes), patents (an exclusive right for an invention, with technical details published), copyrights (protect creative expression such as software code) and trademarks (distinctive signs identifying a trader’s goods)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Intellectual property rights protect:",
+   "options": [
+    "weather data only",
+    "physical land only",
+    "food stocks only",
+    "intangible ownership of creations"
+   ],
+   "correctIndex": 3,
+   "back": "intangible ownership of creations",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethiopia’s IP proclamation is numbered:",
+   "options": [
+    "100/1990",
+    "250/2000",
+    "500/2010",
+    "320/2003"
+   ],
+   "correctIndex": 3,
+   "back": "320/2003",
+   "explanation": "Section 1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The four IP types relevant to software are:",
+   "options": [
+    "fruits, vegetables, grains and meat",
+    "trade secrets, patents, copyrights and trademarks",
+    "rivers, lakes, seas and oceans",
+    "cars, roads, bridges and dams"
+   ],
+   "correctIndex": 1,
+   "back": "trade secrets, patents, copyrights and trademarks",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A trade secret is:",
+   "options": [
+    "a public newspaper",
+    "a famous quote",
+    "a national anthem",
+    "confidential information that gives a commercial advantage"
+   ],
+   "correctIndex": 3,
+   "back": "confidential information that gives a commercial advantage",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An example of a trade secret is:",
+   "options": [
+    "a customer list or source code",
+    "a weather report",
+    "a school timetable",
+    "a public road map"
+   ],
+   "correctIndex": 0,
+   "back": "a customer list or source code",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A patent is:",
+   "options": [
+    "a ticket to travel",
+    "an exclusive right granted for an invention",
+    "a free public right",
+    "a teacher’s licence"
+   ],
+   "correctIndex": 1,
+   "back": "an exclusive right granted for an invention",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In exchange for a patent, the owner:",
+   "options": [
+    "pays a fine",
+    "publishes technical information about the invention",
+    "gives the invention away free",
+    "keeps all information secret forever"
+   ],
+   "correctIndex": 1,
+   "back": "publishes technical information about the invention",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A copyright protects:",
+   "options": [
+    "only physical land",
+    "only food recipes",
+    "creative works such as software code",
+    "only medicines"
+   ],
+   "correctIndex": 2,
+   "back": "creative works such as software code",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A trademark identifies:",
+   "options": [
+    "distinctive signs of a trader’s goods or services",
+    "a person’s height",
+    "the density of water",
+    "the weather"
+   ],
+   "correctIndex": 0,
+   "back": "distinctive signs of a trader’s goods or services",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unauthorised use of a trade secret is:",
+   "options": [
+    "a prize",
+    "a legal duty",
+    "a required task",
+    "an unfair practice and a violation"
+   ],
+   "correctIndex": 3,
+   "back": "an unfair practice and a violation",
+   "explanation": "Section 1.2 (WIPO definition).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Examples of patented products mentioned include:",
+   "options": [
+    "the light bulb and telephones",
+    "glass cups only",
+    "wooden chairs only",
+    "paper clips only"
+   ],
+   "correctIndex": 0,
+   "back": "the light bulb and telephones",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Who used WIPO definitions in the text?",
+   "options": [
+    "farmers",
+    "fishermen",
+    "bakers",
+    "the textbook authors"
+   ],
+   "correctIndex": 3,
+   "back": "the textbook authors",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A patent owner has the right to decide:",
+   "options": [
+    "how or whether the invention can be used by others",
+    "the price of food",
+    "the colour of the product",
+    "the weight of the product"
+   ],
+   "correctIndex": 0,
+   "back": "how or whether the invention can be used by others",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Under the law, a patent holder prevents others from:",
+   "options": [
+    "reading books",
+    "offering for sale, making or using the product",
+    "speaking languages",
+    "walking streets"
+   ],
+   "correctIndex": 1,
+   "back": "offering for sale, making or using the product",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software examples given for patents include:",
+   "options": [
+    "a school garden",
+    "Google’s page rank algorithm",
+    "a local bakery",
+    "a family photo"
+   ],
+   "correctIndex": 1,
+   "back": "Google’s page rank algorithm",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intellectual property”?",
+   "options": [
+    "public land",
+    "natural resources",
+    "legal right over a creative work of the human intellect",
+    "physical property only"
+   ],
+   "correctIndex": 2,
+   "back": "legal right over a creative work of the human intellect",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “copyright”?",
+   "options": [
+    "right protecting creative works",
+    "right to build roads",
+    "right to fish",
+    "right to sell land"
+   ],
+   "correctIndex": 0,
+   "back": "right protecting creative works",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trademark”?",
+   "options": [
+    "a mark or name identifying goods",
+    "a type of software bug",
+    "a machine part",
+    "a computer virus"
+   ],
+   "correctIndex": 0,
+   "back": "a mark or name identifying goods",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “confidential information”?",
+   "options": [
+    "public data",
+    "open-source data",
+    "information kept secret for business",
+    "advertisements"
+   ],
+   "correctIndex": 2,
+   "back": "information kept secret for business",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “invention”?",
+   "options": [
+    "a copy of a book",
+    "a new device or process",
+    "an old photo",
+    "a rumour"
+   ],
+   "correctIndex": 1,
+   "back": "a new device or process",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exclusive right”?",
+   "options": [
+    "right held by one owner only",
+    "right shared by all",
+    "right for nobody",
+    "right for thieves"
+   ],
+   "correctIndex": 0,
+   "back": "right held by one owner only",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unfair practice”?",
+   "options": [
+    "fair trade",
+    "free donation",
+    "open sharing",
+    "behaviour against honest commercial practice"
+   ],
+   "correctIndex": 3,
+   "back": "behaviour against honest commercial practice",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intangible asset”?",
+   "options": [
+    "asset without physical form",
+    "asset made of wood",
+    "asset made of gold",
+    "asset made of steel"
+   ],
+   "correctIndex": 0,
+   "back": "asset without physical form",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software process”?",
+   "options": [
+    "a dance step",
+    "a farming method",
+    "a method used in producing software (possible trade secret)",
+    "a cooking method"
+   ],
+   "correctIndex": 2,
+   "back": "a method used in producing software (possible trade secret)",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “registration certificate”?",
+   "options": [
+    "a birth certificate",
+    "a passport",
+    "official record of protected right",
+    "a driver’s licence"
+   ],
+   "correctIndex": 2,
+   "back": "official record of protected right",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Ethiopian IP Office”?",
+   "options": [
+    "a bank",
+    "body that handles intellectual property in Ethiopia",
+    "a school",
+    "a hospital"
+   ],
+   "correctIndex": 1,
+   "back": "body that handles intellectual property in Ethiopia",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “WIPO”?",
+   "options": [
+    "World Food Programme",
+    "World Health Organization",
+    "World Intellectual Property Organization",
+    "World Trade Bank"
+   ],
+   "correctIndex": 2,
+   "back": "World Intellectual Property Organization",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Intellectual property rights are physical rights.",
+   "back": "False",
+   "explanation": "They are intangible rights.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A patent publishes technical information about the invention.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Trade secrets can be legally sold or licensed.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Copyright protects creative works of the human intellect.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unauthorised use of trade secrets is acceptable.",
+   "back": "False",
+   "explanation": "It is a violation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Trademarks identify goods of a trader.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software can be protected by copyright.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Patents last forever without publication.",
+   "back": "False",
+   "explanation": "Patents publish technical information.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is an exclusive right granted for an invention.",
+   "back": "patent",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The four IP types include trade secrets, patents, copyrights and ______.",
+   "back": "trademarks",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "IP rights are ______ rights of ownership.",
+   "back": "intangible",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Trade secrets include customer ______ and source code.",
+   "back": "lists",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why source code may be a trade secret.",
+   "back": "it is confidential and gives a commercial advantage when kept secret.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a patent require the owner to publish?",
+   "back": "the technical information about the invention.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a trade secret?",
+   "back": "confidential information that gives a business advantage.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a copyright?",
+   "back": "a legal right protecting creative works such as software.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which right protects creative expression in software?",
+   "options": [
+    "copyright",
+    "patent only",
+    "trademark",
+    "trade secret only"
+   ],
+   "correctIndex": 0,
+   "back": "copyright",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which right protects a brand name or logo?",
+   "options": [
+    "patent only",
+    "copyright",
+    "trademark",
+    "trade secret"
+   ],
+   "correctIndex": 2,
+   "back": "trademark",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which right protects confidential business information?",
+   "options": [
+    "patent only",
+    "copyright only",
+    "trademark",
+    "trade secret"
+   ],
+   "correctIndex": 3,
+   "back": "trade secret",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which right is granted for an invention?",
+   "options": [
+    "patent",
+    "trademark",
+    "copyright",
+    "trade secret"
+   ],
+   "correctIndex": 0,
+   "back": "patent",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Trademarks protect confidential source code.",
+   "back": "False",
+   "explanation": "Source code is usually a trade secret or copyright.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A patent owner may prevent others from making or using the invention.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a trademark-type sign.",
+   "back": "a company logo or brand name.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

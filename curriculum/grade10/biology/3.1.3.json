@@ -1,0 +1,613 @@
+{
+ "summary": "Organic molecules. Organic molecules are built from small single units called monomers joined by strong covalent bonds into polymers. Carbohydrates are built from carbon, hydrogen and oxygen (H:O ratio 2:1) and are made of monosaccharides such as glucose, galactose and fructose (hexoses). Ribose and deoxyribose are pentoses used in RNA and DNA. Disaccharides include maltose (glucose + glucose, made when amylase breaks starch), lactose (glucose + galactose) and sucrose (glucose + fructose, the transport sugar in plants). Polysaccharides are polymers of glucose: starch, glycogen and cellulose; humans cannot digest cellulose, which needs the enzyme cellulase. Lipids are built from glycerol and fatty acids (C, H, O). Proteins are built from amino acids (C, H, O, N) and include enzymes. Nucleic acids are built from nucleotides (C, H, O, N, P); DNA contains deoxyribose and RNA contains ribose. Monomers and elements are summarised in Table 3.3.",
+ "keyPoints": [
+  "Monomers join into polymers by covalent bonds.",
+  "Carbohydrates: monosaccharides, disaccharides, polysaccharides.",
+  "Lipids: glycerol and fatty acids.",
+  "Proteins: amino acids.",
+  "Nucleic acids: nucleotides; DNA and RNA."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Organic molecules. Organic molecules are built from small single units called monomers joined by strong covalent bonds into polymers. Carbohydrates are built from carbon, hydrogen and oxygen (H:O ratio 2:1) and are made of monosaccharides such as glucose, galactose and fructose (hexoses). Ribose and deoxyribose are pentoses used in RNA and DNA. Disaccharides include maltose (glucose + glucose, made when amylase breaks starch), lactose (glucose + galactose) and sucrose (glucose + fructose, the transport sugar in plants). Polysaccharides are polymers of glucose: starch, glycogen and cellulose; humans cannot digest cellulose, which needs the enzyme cellulase. Lipids are built from glycerol and fatty acids (C, H, O). Proteins are built from amino acids (C, H, O, N) and include enzymes. Nucleic acids are built from nucleotides (C, H, O, N, P); DNA contains deoxyribose and RNA contains ribose. Monomers and elements are summarised in Table 3.3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Organic molecules are built from small units called:",
+   "options": [
+    "isotopes",
+    "monomers",
+    "ions",
+    "polymers only"
+   ],
+   "correctIndex": 1,
+   "back": "monomers",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Long chains of monomers are called:",
+   "options": [
+    "monomers",
+    "ions",
+    "lipids",
+    "polymers"
+   ],
+   "correctIndex": 3,
+   "back": "polymers",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The four main organic groups are built from monomers joined by:",
+   "options": [
+    "sound",
+    "magnetism",
+    "gravity",
+    "covalent bonds"
+   ],
+   "correctIndex": 3,
+   "back": "covalent bonds",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbohydrates contain the elements:",
+   "options": [
+    "C, H, O and N only",
+    "C and N only",
+    "C, H and O",
+    "C, H, O, N and P"
+   ],
+   "correctIndex": 2,
+   "back": "C, H and O",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The H:O ratio in carbohydrates is:",
+   "options": [
+    "1:1",
+    "1:2",
+    "2:1",
+    "2:3"
+   ],
+   "correctIndex": 2,
+   "back": "2:1",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The monomer of carbohydrates is:",
+   "options": [
+    "monosaccharide",
+    "fatty acid",
+    "nucleotide",
+    "amino acid"
+   ],
+   "correctIndex": 0,
+   "back": "monosaccharide",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Glucose, galactose and fructose are:",
+   "options": [
+    "polysaccharides",
+    "lipids",
+    "disaccharides",
+    "monosaccharides"
+   ],
+   "correctIndex": 3,
+   "back": "monosaccharides",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Maltose is made of:",
+   "options": [
+    "galactose + fructose",
+    "glucose + fructose",
+    "glucose + glucose",
+    "glucose + galactose"
+   ],
+   "correctIndex": 2,
+   "back": "glucose + glucose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactose is made of:",
+   "options": [
+    "glucose + glucose",
+    "fructose + fructose",
+    "glucose + fructose",
+    "glucose + galactose"
+   ],
+   "correctIndex": 3,
+   "back": "glucose + galactose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sucrose is made of:",
+   "options": [
+    "glucose + galactose",
+    "glucose + fructose",
+    "galactose + fructose",
+    "glucose + glucose"
+   ],
+   "correctIndex": 1,
+   "back": "glucose + fructose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Maltose is produced when starch is broken down by:",
+   "options": [
+    "pepsin",
+    "lipase",
+    "cellulase",
+    "the enzyme amylase"
+   ],
+   "correctIndex": 3,
+   "back": "the enzyme amylase",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sucrose is the transport sugar in:",
+   "options": [
+    "bacteria only",
+    "fungi only",
+    "plants",
+    "animals only"
+   ],
+   "correctIndex": 2,
+   "back": "plants",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Starch, glycogen and cellulose are:",
+   "options": [
+    "proteins",
+    "lipids",
+    "nucleic acids",
+    "polysaccharides made of glucose"
+   ],
+   "correctIndex": 3,
+   "back": "polysaccharides made of glucose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cellulose is hard for humans to digest because:",
+   "options": [
+    "it has no glucose",
+    "it is a protein",
+    "humans lack the enzyme cellulase",
+    "it is a lipid"
+   ],
+   "correctIndex": 2,
+   "back": "humans lack the enzyme cellulase",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Starch is broken down in the mouth by the enzyme:",
+   "options": [
+    "cellulase",
+    "lipase",
+    "pepsin",
+    "amylase (in saliva)"
+   ],
+   "correctIndex": 3,
+   "back": "amylase (in saliva)",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ribose and deoxyribose are:",
+   "options": [
+    "hexose sugars",
+    "fatty acids",
+    "amino acids",
+    "pentose sugars"
+   ],
+   "correctIndex": 3,
+   "back": "pentose sugars",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ribose is used to make:",
+   "options": [
+    "DNA only",
+    "cellulose only",
+    "starch only",
+    "RNA and ATP"
+   ],
+   "correctIndex": 3,
+   "back": "RNA and ATP",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Deoxyribose is used to make:",
+   "options": [
+    "starch",
+    "DNA",
+    "RNA only",
+    "cellulose"
+   ],
+   "correctIndex": 1,
+   "back": "DNA",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Lipids are made of:",
+   "options": [
+    "ribose and phosphate only",
+    "amino acids and nucleotides",
+    "glucose and fructose",
+    "glycerol and fatty acids"
+   ],
+   "correctIndex": 3,
+   "back": "glycerol and fatty acids",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Proteins are made of monomers called:",
+   "options": [
+    "nucleotides",
+    "amino acids",
+    "fatty acids",
+    "monosaccharides"
+   ],
+   "correctIndex": 1,
+   "back": "amino acids",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Nucleic acids are made of monomers called:",
+   "options": [
+    "glycerol",
+    "nucleotides",
+    "amino acids",
+    "fatty acids"
+   ],
+   "correctIndex": 1,
+   "back": "nucleotides",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Proteins contain the elements:",
+   "options": [
+    "C, H, O and N",
+    "C, H, O, N and P",
+    "C, O and S only",
+    "C and H only"
+   ],
+   "correctIndex": 0,
+   "back": "C, H, O and N",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Nucleic acids contain the elements:",
+   "options": [
+    "C, H and S only",
+    "C, H, O, N and P",
+    "C, H and O only",
+    "C and N only"
+   ],
+   "correctIndex": 1,
+   "back": "C, H, O, N and P",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA contains the sugar:",
+   "options": [
+    "glucose",
+    "deoxyribose",
+    "fructose",
+    "ribose"
+   ],
+   "correctIndex": 1,
+   "back": "deoxyribose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "RNA contains the sugar:",
+   "options": [
+    "ribose",
+    "glucose",
+    "deoxyribose",
+    "lactose"
+   ],
+   "correctIndex": 0,
+   "back": "ribose",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A phosphate group makes a lipid head:",
+   "options": [
+    "metallic",
+    "hydrophilic (water-loving)",
+    "hydrophobic only",
+    "gaseous"
+   ],
+   "correctIndex": 1,
+   "back": "hydrophilic (water-loving)",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes are a type of:",
+   "options": [
+    "lipid",
+    "protein",
+    "carbohydrate",
+    "nucleic acid"
+   ],
+   "correctIndex": 1,
+   "back": "protein",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “polymer”?",
+   "options": [
+    "a water molecule",
+    "a single monomer",
+    "a long chain of monomers",
+    "an ion"
+   ],
+   "correctIndex": 2,
+   "back": "a long chain of monomers",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “monomer”?",
+   "options": [
+    "a single small unit that links to others",
+    "a metal ion",
+    "a gas",
+    "a long chain"
+   ],
+   "correctIndex": 0,
+   "back": "a single small unit that links to others",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disaccharide”?",
+   "options": [
+    "a protein",
+    "a sugar made of two monosaccharides",
+    "a sugar made of many glucose units",
+    "a fat"
+   ],
+   "correctIndex": 1,
+   "back": "a sugar made of two monosaccharides",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “polysaccharide”?",
+   "options": [
+    "a fat",
+    "a polymer of many sugar units",
+    "an amino acid",
+    "a sugar of two units"
+   ],
+   "correctIndex": 1,
+   "back": "a polymer of many sugar units",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hexose”?",
+   "options": [
+    "a fat",
+    "a six-carbon sugar",
+    "a protein",
+    "a five-carbon sugar"
+   ],
+   "correctIndex": 1,
+   "back": "a six-carbon sugar",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pentose”?",
+   "options": [
+    "a protein",
+    "a five-carbon sugar",
+    "a six-carbon sugar",
+    "a lipid"
+   ],
+   "correctIndex": 1,
+   "back": "a five-carbon sugar",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glucose is a monosaccharide.",
+   "back": "True",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sucrose is glucose plus galactose.",
+   "back": "False",
+   "explanation": "Sucrose is glucose plus fructose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Humans can easily digest cellulose.",
+   "back": "False",
+   "explanation": "Humans lack cellulase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Proteins are made of amino acids.",
+   "back": "True",
+   "explanation": "Table 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DNA contains ribose.",
+   "back": "False",
+   "explanation": "DNA contains deoxyribose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Glucose is the monomer of ______.",
+   "back": "starch",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Lipids are built from glycerol and ______.",
+   "back": "fatty acids",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Nucleic acids are built from ______.",
+   "back": "nucleotides",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three disaccharides and their monosaccharide units.",
+   "back": "maltose (glucose + glucose), lactose (glucose + galactose), sucrose (glucose + fructose).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which monomer builds proteins?",
+   "back": "amino acids.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which sugar does DNA contain?",
+   "back": "deoxyribose.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a monosaccharide?",
+   "back": "a single sugar unit such as glucose.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polymer?",
+   "back": "a long chain of monomers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nucleotide?",
+   "back": "the monomer of nucleic acids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactose is the sugar in:",
+   "options": [
+    "milk",
+    "fruit juice only",
+    "cane sugar only",
+    "honey only"
+   ],
+   "correctIndex": 0,
+   "back": "milk",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Glycogen is a storage form of:",
+   "options": [
+    "glucose in animals",
+    "protein in plants",
+    "fat in seeds",
+    "DNA in bacteria"
+   ],
+   "correctIndex": 0,
+   "back": "glucose in animals",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Starch is a polymer of glucose.",
+   "back": "True",
+   "explanation": "Section 3.1.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

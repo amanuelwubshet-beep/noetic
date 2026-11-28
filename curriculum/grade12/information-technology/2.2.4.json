@@ -1,0 +1,577 @@
+{
+ "summary": "Types of cloud computing: public, private, hybrid and community. Public cloud: resources shared across clients from a provider (e.g. renting 10 GB of storage from a larger logically divided device). Private cloud: resources dedicated to one application or organisation, from a provider or the company’s own data centre, giving complete control over security and privacy. Hybrid cloud: a combination of public and private clouds, hosting public services publicly and confidential services privately. Community cloud: a collaborative multi-tenant platform shared by distinct organisations in the same industry with common concerns about security, compliance and performance.",
+ "keyPoints": [
+  "Four types: public, private, hybrid, community.",
+  "Public: shared resources across clients.",
+  "Private: dedicated resources and control.",
+  "Hybrid: mix of public and private; community: shared by similar organisations."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Types of cloud computing: public, private, hybrid and community. Public cloud: resources shared across clients from a provider (e.g. renting 10 GB of storage from a larger logically divided device). Private cloud: resources dedicated to one application or organisation, from a provider or the company’s own data centre, giving complete control over security and privacy. Hybrid cloud: a combination of public and private clouds, hosting public services publicly and confidential services privately. Community cloud: a collaborative multi-tenant platform shared by distinct organisations in the same industry with common concerns about security, compliance and performance."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "There are mainly how many types of cloud computing?",
+   "options": [
+    "six",
+    "four",
+    "three",
+    "two"
+   ],
+   "correctIndex": 1,
+   "back": "four",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The four types of cloud computing are:",
+   "options": [
+    "green, red, blue and yellow",
+    "fast, slow, big and small",
+    "public, private, hybrid and community",
+    "hot, cold, wet and dry"
+   ],
+   "correctIndex": 2,
+   "back": "public, private, hybrid and community",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a public cloud, resources are:",
+   "options": [
+    "kept on paper",
+    "dedicated to one user",
+    "shared across different clients",
+    "unavailable"
+   ],
+   "correctIndex": 2,
+   "back": "shared across different clients",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Renting 10 GB of public cloud storage means:",
+   "options": [
+    "getting capacity from a bigger shared device logically divided",
+    "getting a physical disk only",
+    "getting a whole data centre",
+    "getting paper storage"
+   ],
+   "correctIndex": 0,
+   "back": "getting capacity from a bigger shared device logically divided",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A private cloud has:",
+   "options": [
+    "paper resources",
+    "all resources dedicated to your application",
+    "shared resources only",
+    "no resources"
+   ],
+   "correctIndex": 1,
+   "back": "all resources dedicated to your application",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A private cloud gives:",
+   "options": [
+    "shared control only",
+    "complete control over data security and privacy",
+    "no privacy",
+    "no control"
+   ],
+   "correctIndex": 1,
+   "back": "complete control over data security and privacy",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A private cloud can be run by:",
+   "options": [
+    "only schools",
+    "only farmers",
+    "only sports clubs",
+    "a service provider or the company’s own data centre"
+   ],
+   "correctIndex": 3,
+   "back": "a service provider or the company’s own data centre",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hybrid cloud combines:",
+   "options": [
+    "public and private clouds",
+    "two paper systems",
+    "two farms",
+    "two cars"
+   ],
+   "correctIndex": 0,
+   "back": "public and private clouds",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a hybrid cloud, confidential services are hosted in:",
+   "options": [
+    "a paper folder",
+    "a radio",
+    "the private cloud",
+    "the public cloud only"
+   ],
+   "correctIndex": 2,
+   "back": "the private cloud",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A community cloud is used by:",
+   "options": [
+    "several distinct organisations sharing the same applications",
+    "one person",
+    "one shop",
+    "one farm"
+   ],
+   "correctIndex": 0,
+   "back": "several distinct organisations sharing the same applications",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Community cloud users typically:",
+   "options": [
+    "operate within the same industry or field",
+    "have no concerns",
+    "are unrelated",
+    "are random"
+   ],
+   "correctIndex": 0,
+   "back": "operate within the same industry or field",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Community clouds share common concerns about:",
+   "options": [
+    "colour and size",
+    "weight and speed",
+    "taste and smell",
+    "security, compliance and performance"
+   ],
+   "correctIndex": 3,
+   "back": "security, compliance and performance",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Essentially, a community cloud functions like:",
+   "options": [
+    "a shopping mall",
+    "a farmers market",
+    "a private cloud shared by a group",
+    "a public park"
+   ],
+   "correctIndex": 2,
+   "back": "a private cloud shared by a group",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Public cloud is described as:",
+   "options": [
+    "a standard cloud computing model",
+    "a paper model",
+    "a radio model",
+    "an unusual model"
+   ],
+   "correctIndex": 0,
+   "back": "a standard cloud computing model",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “multi-tenant platform”?",
+   "options": [
+    "platform for one user",
+    "platform for paper",
+    "platform shared by several users or organisations",
+    "platform for radio"
+   ],
+   "correctIndex": 2,
+   "back": "platform shared by several users or organisations",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “logical division”?",
+   "options": [
+    "cutting cloth",
+    "dividing storage into parts in software",
+    "cutting metal",
+    "cutting paper"
+   ],
+   "correctIndex": 1,
+   "back": "dividing storage into parts in software",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “confidential data”?",
+   "options": [
+    "public data",
+    "open data",
+    "data that must be kept private",
+    "shared data"
+   ],
+   "correctIndex": 2,
+   "back": "data that must be kept private",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compliance”?",
+   "options": [
+    "meeting rules and regulations",
+    "ignoring rules",
+    "creating rules",
+    "breaking rules"
+   ],
+   "correctIndex": 0,
+   "back": "meeting rules and regulations",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “performance”?",
+   "options": [
+    "colour of a system",
+    "size of a box",
+    "speed and efficiency of a system",
+    "weight of a box"
+   ],
+   "correctIndex": 2,
+   "back": "speed and efficiency of a system",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dedicated resources”?",
+   "options": [
+    "resources given to all",
+    "resources reserved for one user",
+    "resources shared freely",
+    "resources lost"
+   ],
+   "correctIndex": 1,
+   "back": "resources reserved for one user",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hybrid flexibility”?",
+   "options": [
+    "no model",
+    "paper model",
+    "benefit of combining models",
+    "rigid single model"
+   ],
+   "correctIndex": 2,
+   "back": "benefit of combining models",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “figure 2.19–2.22”?",
+   "options": [
+    "maps of Ethiopia",
+    "illustrations of the four cloud types",
+    "diagrams of engines",
+    "charts of rainfall"
+   ],
+   "correctIndex": 1,
+   "back": "illustrations of the four cloud types",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a public cloud, resources are shared across clients.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A private cloud offers less control than a public cloud.",
+   "back": "False",
+   "explanation": "It offers more control.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A hybrid cloud mixes public and private clouds.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A community cloud is used by one organisation only.",
+   "back": "False",
+   "explanation": "It is shared by several organisations.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Community cloud users share common security concerns.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Private clouds can be run by a company’s own data centre.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ cloud is a combination of public and private clouds.",
+   "back": "hybrid",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ cloud shares resources across different clients.",
+   "back": "public",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ cloud is shared by organisations in the same industry.",
+   "back": "community",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a private cloud in one sentence.",
+   "back": "a cloud where all resources are dedicated to one application or organisation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which type of cloud would suit a bank with sensitive data and why?",
+   "back": "private or hybrid, because it gives control over security and privacy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a public cloud?",
+   "back": "a cloud where a provider’s resources are shared across clients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hybrid cloud?",
+   "back": "a combination of public and private clouds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Public cloud resources are logically divided and distributed to:",
+   "options": [
+    "one user only",
+    "multiple isolated users",
+    "no user",
+    "paper users"
+   ],
+   "correctIndex": 1,
+   "back": "multiple isolated users",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A private cloud can offer:",
+   "options": [
+    "paper protection",
+    "an additional layer of protection for sensitive information",
+    "no protection",
+    "shared protection only"
+   ],
+   "correctIndex": 1,
+   "back": "an additional layer of protection for sensitive information",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A community cloud is a platform for organisations with:",
+   "options": [
+    "paper concerns",
+    "no concerns",
+    "common concerns about security, compliance and performance",
+    "random concerns"
+   ],
+   "correctIndex": 2,
+   "back": "common concerns about security, compliance and performance",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hybrid cloud provides a flexible and comprehensive benefit of:",
+   "options": [
+    "paper models",
+    "neither model",
+    "both public and private models",
+    "radio models"
+   ],
+   "correctIndex": 2,
+   "back": "both public and private models",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The hybrid model hosts public services in:",
+   "options": [
+    "a radio",
+    "a paper folder",
+    "a shoe box",
+    "the public cloud"
+   ],
+   "correctIndex": 3,
+   "back": "the public cloud",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bank holding confidential customer data would most likely use:",
+   "options": [
+    "a public cloud only for all data",
+    "no cloud at all",
+    "paper only",
+    "a private cloud for confidential data"
+   ],
+   "correctIndex": 3,
+   "back": "a private cloud for confidential data",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “shared applications” in a community cloud?",
+   "options": [
+    "applications used by several organisations",
+    "applications for animals",
+    "applications for one person",
+    "applications on paper"
+   ],
+   "correctIndex": 0,
+   "back": "applications used by several organisations",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A public cloud is a standard cloud computing model.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A hybrid cloud cannot host confidential services.",
+   "back": "False",
+   "explanation": "Confidential services can be hosted privately.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ cloud can be run by a company’s own data centre.",
+   "back": "private",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a multi-tenant platform?",
+   "back": "a platform shared by several customers or organisations.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one difference between public and private cloud.",
+   "back": "public cloud shares resources; private cloud dedicates resources to one user.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why might a community cloud suit government agencies?",
+   "back": "they share similar security and compliance concerns (any valid reasoning).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Community cloud works like:",
+   "options": [
+    "a private cloud shared by a group of similar organisations",
+    "a public park",
+    "a shopping street",
+    "a market"
+   ],
+   "correctIndex": 0,
+   "back": "a private cloud shared by a group of similar organisations",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Community clouds are used by a single family.",
+   "back": "False",
+   "explanation": "They are shared by similar organisations.",
+   "difficulty": "easy"
+  }
+ ]
+}

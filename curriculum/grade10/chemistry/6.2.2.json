@@ -1,0 +1,590 @@
+{
+ "summary": "Alkanes are nonpolar and held together only by dispersion forces, which grow stronger with molecular mass. Methane to butane are gases at room temperature, C₅–C₁₇ are liquids and C₁₈ and above are solids. Alkanes are less dense than water, so petroleum floats on it. Their boiling and melting points rise with chain length, and they are insoluble in water (like dissolves like).",
+ "keyPoints": [
+  "Alkanes nonpolar; dispersion forces only.",
+  "Gas C1–C4; liquid C5–C17; solid C18+.",
+  "Density < 1.00 g/mL; petroleum floats.",
+  "Boiling point rises with chain length; insoluble in water."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "How alkane physical properties follow from their structure."
+  },
+  {
+   "heading": "Polarity and forces",
+   "body": "Carbon and hydrogen have similar electronegativity, so alkanes are nonpolar. Their only intermolecular forces are dispersion forces, which increase as molecular mass increases."
+  },
+  {
+   "heading": "States at 25 °C",
+   "body": "Methane (–183 °C melting, –162 °C boiling), ethane (–172, –89), propane (–187, –42) and butane are gases. Pentane to heptadecane are liquids; C₁₈ and up are solids."
+  },
+  {
+   "heading": "Density and floating",
+   "body": "All alkanes are less dense than 1.00 g/mL, so petroleum floats on water."
+  },
+  {
+   "heading": "Solubility",
+   "body": "Like dissolves like: alkanes dissolve in nonpolar solvents but not in water."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Calling alkanes polar. 2. Thinking boiling point falls with chain length. 3. Forgetting that gases are simply those with weak forces and low mass."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "At room temperature (25 °C, 1 atm), methane to butane are:",
+   "options": [
+    "Solids",
+    "Liquids",
+    "Plasma",
+    "Gases"
+   ],
+   "correctIndex": 3,
+   "back": "Gases",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unbranched alkanes from C₅ to C₁₇ are:",
+   "options": [
+    "Plasmas",
+    "Liquids at room temperature",
+    "Gases",
+    "Solids"
+   ],
+   "correctIndex": 1,
+   "back": "Liquids at room temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unbranched alkanes with 18 or more carbons are:",
+   "options": [
+    "Solids at room temperature",
+    "Liquids",
+    "Gases",
+    "Vapours only"
+   ],
+   "correctIndex": 0,
+   "back": "Solids at room temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are the ______ dense of all organic groups.",
+   "options": [
+    "unpredictably",
+    "most",
+    "equally",
+    "least"
+   ],
+   "correctIndex": 3,
+   "back": "least",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkane densities are:",
+   "options": [
+    "Undefined",
+    "Less than 1.00 g/mL (water)",
+    "Equal to water",
+    "More than water"
+   ],
+   "correctIndex": 1,
+   "back": "Less than 1.00 g/mL (water)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Petroleum floats on water because:",
+   "options": [
+    "It is a metal",
+    "It is ionic",
+    "It dissolves water",
+    "It is less dense than water"
+   ],
+   "correctIndex": 3,
+   "back": "It is less dense than water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are nonpolar because:",
+   "options": [
+    "H is ionic",
+    "C and H have similar electronegativity",
+    "They contain oxygen",
+    "C is metallic"
+   ],
+   "correctIndex": 1,
+   "back": "C and H have similar electronegativity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The intermolecular forces in nonpolar alkanes are:",
+   "options": [
+    "Hydrogen bonds",
+    "Metallic bonds",
+    "Dispersion (London) forces",
+    "Ionic bonds"
+   ],
+   "correctIndex": 2,
+   "back": "Dispersion (London) forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dispersion forces ______ as molecular mass increases.",
+   "options": [
+    "decrease",
+    "reverse",
+    "vanish",
+    "increase"
+   ],
+   "correctIndex": 3,
+   "back": "increase",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "As carbon number increases, boiling point:",
+   "options": [
+    "Decreases",
+    "Increases",
+    "Becomes zero",
+    "Stays the same"
+   ],
+   "correctIndex": 1,
+   "back": "Increases",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "As carbon number increases, melting point:",
+   "options": [
+    "Cannot change",
+    "Becomes zero",
+    "Generally increases",
+    "Decreases"
+   ],
+   "correctIndex": 2,
+   "back": "Generally increases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are soluble in:",
+   "options": [
+    "Acid only",
+    "Nonpolar solvents (not water)",
+    "Ionic liquids",
+    "Water only"
+   ],
+   "correctIndex": 1,
+   "back": "Nonpolar solvents (not water)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are insoluble in water because:",
+   "options": [
+    "They are gases",
+    "They are metals",
+    "Like dissolves like; they are nonpolar",
+    "They are ionic"
+   ],
+   "correctIndex": 2,
+   "back": "Like dissolves like; they are nonpolar",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane’s boiling point is about:",
+   "options": [
+    "–162 °C",
+    "0 °C",
+    "200 °C",
+    "100 °C"
+   ],
+   "correctIndex": 0,
+   "back": "–162 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Propane’s boiling point is about:",
+   "options": [
+    "–162 °C",
+    "–42 °C",
+    "100 °C",
+    "0 °C"
+   ],
+   "correctIndex": 1,
+   "back": "–42 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethane’s density is about:",
+   "options": [
+    "1.00 g/mL",
+    "2.02 g/L",
+    "0.717 g/L",
+    "1.35 g/L"
+   ],
+   "correctIndex": 3,
+   "back": "1.35 g/L",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane’s melting point is about:",
+   "options": [
+    "–183 °C",
+    "0 °C",
+    "–42 °C",
+    "100 °C"
+   ],
+   "correctIndex": 0,
+   "back": "–183 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane has no isomers?",
+   "options": [
+    "Methane",
+    "Pentane",
+    "Butane",
+    "Hexane"
+   ],
+   "correctIndex": 0,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkanes are gases?",
+   "options": [
+    "Pentane to heptadecane",
+    "Octadecane and above",
+    "Methane to butane",
+    "Alkynes only"
+   ],
+   "correctIndex": 2,
+   "back": "Methane to butane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkane gases have:",
+   "options": [
+    "Weak dispersion forces",
+    "Metallic bonds",
+    "Hydrogen bonds",
+    "Strong ionic bonds"
+   ],
+   "correctIndex": 0,
+   "back": "Weak dispersion forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best description of alkane solubility?",
+   "options": [
+    "Insoluble in all solvents",
+    "Soluble in water",
+    "Soluble in nonpolar solvents",
+    "Soluble in acids only"
+   ],
+   "correctIndex": 2,
+   "back": "Soluble in nonpolar solvents",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes are polar molecules.",
+   "back": "False",
+   "explanation": "They are nonpolar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Petroleum is less dense than water.",
+   "back": "True",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Melting and boiling points generally rise with chain length.",
+   "back": "True",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes dissolve readily in water.",
+   "back": "False",
+   "explanation": "Like dissolves like: nonpolar alkanes do not dissolve in polar water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkanes are nonpolar because carbon and hydrogen have similar ______.",
+   "back": "electronegativity",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The forces between alkane molecules are ______ forces.",
+   "back": "dispersion",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why alkanes are gases at room temperature when they are short.",
+   "back": "Short alkanes have weak dispersion forces and low molar masses, so little energy is needed to separate them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why petroleum floats on water.",
+   "back": "Alkanes are less dense than 1.00 g/mL, so the mixture is lighter than water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are long-chain alkanes solids?",
+   "back": "Large molecules have stronger dispersion forces, so they are solid at room temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the solubility rule for alkanes?",
+   "back": "Like dissolves like: nonpolar alkanes dissolve in nonpolar solvents, not water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the forces in alkanes?",
+   "back": "Dispersion forces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Are alkanes polar?",
+   "back": "No, nonpolar.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the density of alkanes compared to water?",
+   "back": "Less than water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which alkanes are liquids?",
+   "back": "C₅ to C₁₇.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which alkanes are solids?",
+   "back": "C₁₈ and above.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property does a gas-phase alkane have that a solid one lacks?",
+   "options": [
+    "Hydrogen bonds",
+    "Ionic bonds",
+    "Metallic lattice",
+    "Low intermolecular attraction"
+   ],
+   "correctIndex": 3,
+   "back": "Low intermolecular attraction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane has the lowest boiling point?",
+   "options": [
+    "Nonane",
+    "Octane",
+    "Methane",
+    "Heptane"
+   ],
+   "correctIndex": 2,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane has the highest boiling point in this list?",
+   "options": [
+    "Ethane",
+    "Methane",
+    "Octane",
+    "Propane"
+   ],
+   "correctIndex": 2,
+   "back": "Octane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Octane is a liquid at room temperature.",
+   "back": "True",
+   "explanation": "C₅–C₁₇ are liquids.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dispersion forces increase with molecular mass.",
+   "back": "True",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the density of water at 4 °C?",
+   "back": "1.00 g/mL.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane is a:",
+   "options": [
+    "Solid",
+    "Gas",
+    "Plasma",
+    "Liquid at room temperature"
+   ],
+   "correctIndex": 3,
+   "back": "Liquid at room temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Octadecane (C₁₈) at room temperature is:",
+   "options": [
+    "A solid",
+    "A plasma",
+    "A gas",
+    "A liquid"
+   ],
+   "correctIndex": 0,
+   "back": "A solid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pentane is:",
+   "options": [
+    "A solid",
+    "A gas",
+    "A metal",
+    "A liquid at room temperature"
+   ],
+   "correctIndex": 3,
+   "back": "A liquid at room temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane is a gas at room temperature?",
+   "options": [
+    "Decane",
+    "Propane",
+    "Octane",
+    "Hexane"
+   ],
+   "correctIndex": 1,
+   "back": "Propane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The least dense of all organic compounds are:",
+   "options": [
+    "Alkanes",
+    "Amines",
+    "Alcohols",
+    "Acids"
+   ],
+   "correctIndex": 0,
+   "back": "Alkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes boil at higher temperatures as chains lengthen.",
+   "back": "True",
+   "explanation": "Section 6.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Petroleum sinks in water.",
+   "back": "False",
+   "explanation": "It floats.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which alkane is the first liquid in the series?",
+   "back": "Pentane.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

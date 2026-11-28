@@ -1,0 +1,591 @@
+{
+ "summary": "Basic network problems. Network problems include slow transmission and no connection at all. Causes: cable problems (a cable faulty, shortened or physically damaged); connectivity problems (a port or interface physically down or faulty, so hosts cannot communicate); out-of-reach issues on wireless networks (host too far from the access point or an obstruction); configuration issues (wrong routing or other settings); software issues (compatibility or version mismatch interrupting IP packets); and traffic overload (a device exceeding its carrying capacity and behaving abnormally). Figures 5.15 and 5.16 show a cable problem and LAN ports.",
+ "keyPoints": [
+  "Causes: cable, connectivity, out-of-reach, configuration, software, overload.",
+  "Cable problems: faulty, shortened or damaged cables.",
+  "Wireless issues: too far or obstructed.",
+  "Overload: capacity exceeded."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Basic network problems. Network problems include slow transmission and no connection at all. Causes: cable problems (a cable faulty, shortened or physically damaged); connectivity problems (a port or interface physically down or faulty, so hosts cannot communicate); out-of-reach issues on wireless networks (host too far from the access point or an obstruction); configuration issues (wrong routing or other settings); software issues (compatibility or version mismatch interrupting IP packets); and traffic overload (a device exceeding its carrying capacity and behaving abnormally). Figures 5.15 and 5.16 show a cable problem and LAN ports."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Network problems include:",
+   "options": [
+    "larger screens",
+    "better colours",
+    "slow transmission and no connection",
+    "faster speeds only"
+   ],
+   "correctIndex": 2,
+   "back": "slow transmission and no connection",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cable problem means the cable is:",
+   "options": [
+    "too quiet",
+    "too bright",
+    "too new",
+    "faulty, shortened or physically damaged"
+   ],
+   "correctIndex": 3,
+   "back": "faulty, shortened or physically damaged",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A connectivity problem occurs when:",
+   "options": [
+    "the port or interface is physically down or faulty",
+    "the keyboard is wireless",
+    "the screen is dark",
+    "the printer is full"
+   ],
+   "correctIndex": 0,
+   "back": "the port or interface is physically down or faulty",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An out-of-reach issue applies to:",
+   "options": [
+    "wired networks only",
+    "screens only",
+    "wireless networks",
+    "printers only"
+   ],
+   "correctIndex": 2,
+   "back": "wireless networks",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Out-of-reach causes include:",
+   "options": [
+    "the host being silent",
+    "the host being painted",
+    "the host being too close",
+    "the host being too far from the access point"
+   ],
+   "correctIndex": 3,
+   "back": "the host being too far from the access point",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An obstructing object can:",
+   "options": [
+    "block signal between the access point and host",
+    "change colour",
+    "repair cables",
+    "improve signal"
+   ],
+   "correctIndex": 0,
+   "back": "block signal between the access point and host",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A configuration issue example is:",
+   "options": [
+    "a paint colour",
+    "a font size",
+    "a paper tray",
+    "a routing problem"
+   ],
+   "correctIndex": 3,
+   "back": "a routing problem",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software issues can be caused by:",
+   "options": [
+    "compatibility problems and version mismatch",
+    "clean screens",
+    "loud speakers",
+    "new keyboards"
+   ],
+   "correctIndex": 0,
+   "back": "compatibility problems and version mismatch",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software issues can interrupt:",
+   "options": [
+    "the printer tray",
+    "IP data packets between source and destination",
+    "the monitor power",
+    "the mouse colour"
+   ],
+   "correctIndex": 1,
+   "back": "IP data packets between source and destination",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Traffic overload means:",
+   "options": [
+    "the device carries more than its capacity",
+    "the device is turned off",
+    "the device has no traffic",
+    "the device is painted"
+   ],
+   "correctIndex": 0,
+   "back": "the device carries more than its capacity",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An overloaded device may:",
+   "options": [
+    "become silent",
+    "behave abnormally",
+    "run perfectly always",
+    "turn into a printer"
+   ],
+   "correctIndex": 1,
+   "back": "behave abnormally",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.15 shows:",
+   "options": [
+    "a painted wall",
+    "a map",
+    "a cooking pot",
+    "a cable problem"
+   ],
+   "correctIndex": 3,
+   "back": "a cable problem",
+   "explanation": "Figure 5.15.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.16 shows:",
+   "options": [
+    "a bicycle",
+    "LAN ports",
+    "a kitchen",
+    "a sunrise"
+   ],
+   "correctIndex": 1,
+   "back": "LAN ports",
+   "explanation": "Figure 5.16.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transmission”?",
+   "options": [
+    "hiding data",
+    "printing data",
+    "deleting data",
+    "sending data between devices"
+   ],
+   "correctIndex": 3,
+   "back": "sending data between devices",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “access point”?",
+   "options": [
+    "a mouse pad",
+    "a printer tray",
+    "device letting wireless hosts connect",
+    "a screen cable"
+   ],
+   "correctIndex": 2,
+   "back": "device letting wireless hosts connect",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wireless host”?",
+   "options": [
+    "device connected by cable",
+    "a keyboard",
+    "device connected wirelessly",
+    "a printer"
+   ],
+   "correctIndex": 2,
+   "back": "device connected wirelessly",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “routing”?",
+   "options": [
+    "choosing the path for data",
+    "choosing a font",
+    "choosing a file name",
+    "choosing a colour"
+   ],
+   "correctIndex": 0,
+   "back": "choosing the path for data",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “carrying capacity”?",
+   "options": [
+    "the colour of the device",
+    "the weight of the device",
+    "the price of the device",
+    "the maximum load a device can handle"
+   ],
+   "correctIndex": 3,
+   "back": "the maximum load a device can handle",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A shortened cable can cause a network problem.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Traffic overload is never a cause of problems.",
+   "back": "False",
+   "explanation": "It can make a device misbehave.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wireless hosts far away can lose connection.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software version mismatch can interrupt data transmission.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A physically down port can block communication.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cable can be faulty, shortened or physically ______.",
+   "back": "damaged",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Overload occurs when traffic exceeds the device’s carrying ______.",
+   "back": "capacity",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Wireless hosts may be too far from the access ______.",
+   "back": "point",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two causes of network problems.",
+   "back": "cable, connectivity, out-of-reach, configuration, software, overload (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why might a wireless host lose connection?",
+   "back": "it is too far from the access point or an object obstructs the signal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a connectivity problem?",
+   "back": "a port or interface that is down or faulty, stopping communication.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is traffic overload?",
+   "back": "more traffic on a device than its carrying capacity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A network problem can be a slow transmission of data, meaning:",
+   "options": [
+    "data moves instantly",
+    "data is printed",
+    "data is hidden",
+    "data moves slowly"
+   ],
+   "correctIndex": 3,
+   "back": "data moves slowly",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cable problems can cause:",
+   "options": [
+    "better sound",
+    "no connection at all",
+    "brighter screens",
+    "faster speeds"
+   ],
+   "correctIndex": 1,
+   "back": "no connection at all",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Connectivity problems prevent:",
+   "options": [
+    "painting",
+    "the source host communicating with the destination",
+    "printing",
+    "sleeping"
+   ],
+   "correctIndex": 1,
+   "back": "the source host communicating with the destination",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wireless host may be affected by:",
+   "options": [
+    "distance from the access point",
+    "paper weight",
+    "keyboard layout",
+    "screen colour"
+   ],
+   "correctIndex": 0,
+   "back": "distance from the access point",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Configuration issues can cause:",
+   "options": [
+    "lighter cables",
+    "new fonts",
+    "bigger screens",
+    "network services to be affected"
+   ],
+   "correctIndex": 3,
+   "back": "network services to be affected",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software issues interrupt:",
+   "options": [
+    "mouse speed",
+    "speaker volume",
+    "data packet transmission",
+    "screen brightness"
+   ],
+   "correctIndex": 2,
+   "back": "data packet transmission",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Overloaded links are described as:",
+   "options": [
+    "over-utilised",
+    "broken paper",
+    "unused",
+    "empty"
+   ],
+   "correctIndex": 0,
+   "back": "over-utilised",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “link”?",
+   "options": [
+    "a connection between devices",
+    "a paper clip",
+    "a colour",
+    "a font"
+   ],
+   "correctIndex": 0,
+   "back": "a connection between devices",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “physical damage”?",
+   "options": [
+    "a new colour",
+    "harm to hardware",
+    "a new feature",
+    "a new font"
+   ],
+   "correctIndex": 1,
+   "back": "harm to hardware",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “capacity”?",
+   "options": [
+    "the weight of paper",
+    "the colour of a device",
+    "the shape of a box",
+    "the maximum amount a device can carry"
+   ],
+   "correctIndex": 3,
+   "back": "the maximum amount a device can carry",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “version mismatch”?",
+   "options": [
+    "a font error",
+    "a colour error",
+    "software versions that do not match",
+    "matching versions"
+   ],
+   "correctIndex": 2,
+   "back": "software versions that do not match",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interface”?",
+   "options": [
+    "a screen frame",
+    "a keyboard cap",
+    "the point where a device connects",
+    "a paper edge"
+   ],
+   "correctIndex": 2,
+   "back": "the point where a device connects",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “obstruction”?",
+   "options": [
+    "something blocking a signal",
+    "a new port",
+    "a boost",
+    "a clear path"
+   ],
+   "correctIndex": 0,
+   "back": "something blocking a signal",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “abnormal behaviour”?",
+   "options": [
+    "unusual or faulty operation",
+    "new feature",
+    "normal operation",
+    "planned upgrade"
+   ],
+   "correctIndex": 0,
+   "back": "unusual or faulty operation",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A physically down port can cause a connectivity problem.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wireless obstructions have no effect on signal.",
+   "back": "False",
+   "explanation": "They can block the signal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wrong routing is a configuration issue.",
+   "back": "True",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Overloaded devices always work perfectly.",
+   "back": "False",
+   "explanation": "They may behave abnormally.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A physically ______ port cannot communicate.",
+   "back": "down",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Wireless networks can have ______ issues if hosts are far away.",
+   "back": "reach",
+   "explanation": "Section 5.4.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

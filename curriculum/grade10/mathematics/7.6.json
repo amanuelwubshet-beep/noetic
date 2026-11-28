@@ -1,0 +1,612 @@
+{
+ "summary": "Applications of coordinate geometry and the general equation of a circle. The general form x² + y² + Dx + Ey + F = 0 is converted to standard form by completing the square: centre (−D/2, −E/2) and r² = D²/4 + E²/4 − F. Examples: x² + y² − 10x + 14y + 38 = 0 gives centre (5, −7) and r² = 36, so r = 6; x² + y² + 6x + 8y + 9 = 0 gives centre (−3, −4) and r = 4. The circle with centre (−1, 6) and radius 3 has general form x² + y² + 2x − 12y + 28 = 0. The area of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) is A = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|; for (0, 0), (4, 0), (0, 3) it is 6.",
+ "keyPoints": [
+  "General form x² + y² + Dx + Ey + F = 0.",
+  "Centre (−D/2, −E/2).",
+  "Radius from r² = D²/4 + E²/4 − F.",
+  "Triangle area by coordinates: ½|…|."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of coordinate geometry and the general equation of a circle. The general form x² + y² + Dx + Ey + F = 0 is converted to standard form by completing the square: centre (−D/2, −E/2) and r² = D²/4 + E²/4 − F. Examples: x² + y² − 10x + 14y + 38 = 0 gives centre (5, −7) and r² = 36, so r = 6; x² + y² + 6x + 8y + 9 = 0 gives centre (−3, −4) and r = 4. The circle with centre (−1, 6) and radius 3 has general form x² + y² + 2x − 12y + 28 = 0. The area of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) is A = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|; for (0, 0), (4, 0), (0, 3) it is 6."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The centre of x² + y² + Dx + Ey + F = 0 is:",
+   "options": [
+    "(D/2, E/2)",
+    "(D, E)",
+    "(−D/2, −E/2)",
+    "(−D, −E)"
+   ],
+   "correctIndex": 2,
+   "back": "(−D/2, −E/2)",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 10x + 14y + 38 = 0, the centre is:",
+   "options": [
+    "(−5, 7)",
+    "(10, −14)",
+    "(5, 7)",
+    "(5, −7)"
+   ],
+   "correctIndex": 3,
+   "back": "(5, −7)",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 10x + 14y + 38 = 0, r² equals:",
+   "options": [
+    "38",
+    "49",
+    "25",
+    "36"
+   ],
+   "correctIndex": 3,
+   "back": "36",
+   "explanation": "Example in 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 10x + 14y + 38 = 0, the radius is:",
+   "options": [
+    "√38",
+    "12",
+    "36",
+    "6"
+   ],
+   "correctIndex": 3,
+   "back": "6",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² + 6x + 8y + 9 = 0, the centre is:",
+   "options": [
+    "(6, 8)",
+    "(−3, −4)",
+    "(−6, −8)",
+    "(3, 4)"
+   ],
+   "correctIndex": 1,
+   "back": "(−3, −4)",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² + 6x + 8y + 9 = 0, the radius is:",
+   "options": [
+    "16",
+    "√9",
+    "9",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The general form of the circle with centre (−1, 6) and radius 3 is:",
+   "options": [
+    "x² + y² + 2x − 12y + 9 = 0",
+    "x² + y² − 2x + 12y + 28 = 0",
+    "x² + y² + 2x − 12y + 28 = 0",
+    "x² + y² + 2x − 12y − 28 = 0"
+   ],
+   "correctIndex": 2,
+   "back": "x² + y² + 2x − 12y + 28 = 0",
+   "explanation": "Exercise in 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (3, 1) through (7, −3) has equation:",
+   "options": [
+    "(x − 3)² + (y − 1)² = 32",
+    "(x + 3)² + (y + 1)² = 32",
+    "(x − 3)² + (y − 1)² = 4",
+    "(x − 3)² + (y − 1)² = 16"
+   ],
+   "correctIndex": 0,
+   "back": "(x − 3)² + (y − 1)² = 32",
+   "explanation": "Exercise in 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (−3, 2) through the origin has equation:",
+   "options": [
+    "(x + 3)² + (y − 2)² = 13",
+    "(x + 3)² + (y − 2)² = 5",
+    "x² + y² = 13",
+    "(x − 3)² + (y + 2)² = 13"
+   ],
+   "correctIndex": 0,
+   "back": "(x + 3)² + (y − 2)² = 13",
+   "explanation": "Exercise in 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The equation x² + y² + 8x − 2y − 8 = 0 has centre:",
+   "options": [
+    "(4, −1)",
+    "(8, −2)",
+    "(−4, 1)",
+    "(−8, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(−4, 1)",
+   "explanation": "Exercise in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equation x² + y² + 8x − 2y − 8 = 0 has radius:",
+   "options": [
+    "5",
+    "25",
+    "√33",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Exercise in 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the triangle with vertices (0, 0), (4, 0), (0, 3) is:",
+   "options": [
+    "3.5",
+    "6",
+    "7",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area formula for a triangle uses:",
+   "options": [
+    "the sum of the coordinates only",
+    "the distance from the origin",
+    "the product of the coordinates only",
+    "absolute value of a determinant-like sum"
+   ],
+   "correctIndex": 3,
+   "back": "absolute value of a determinant-like sum",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the triangle with vertices (0, 0), (6, 0), (0, 4) is:",
+   "options": [
+    "24",
+    "6",
+    "12",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "12",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the triangle with vertices (1, 1), (4, 1), (1, 5) is:",
+   "options": [
+    "6",
+    "3",
+    "7.5",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "Section 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A square with vertices (0, 0), (3, 0), (3, 3), (0, 3) has area:",
+   "options": [
+    "6",
+    "9",
+    "12",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle with corners (0, 0), (5, 0), (5, 2), (0, 2) has area:",
+   "options": [
+    "14",
+    "7",
+    "20",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance from (0, 0) to the circle centre (3, 4) is:",
+   "options": [
+    "12",
+    "5",
+    "1",
+    "7"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle with centre (0, 0) and radius 10 contains the point (6, 8) on:",
+   "options": [
+    "its circumference",
+    "the outside",
+    "the inside",
+    "the centre"
+   ],
+   "correctIndex": 0,
+   "back": "its circumference",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A circular garden with centre (2, 3) and radius 4 has equation:",
+   "options": [
+    "(x − 2)² + (y − 3)² = 16",
+    "(x + 2)² + (y + 3)² = 16",
+    "x² + y² = 16",
+    "(x − 2)² + (y − 3)² = 4"
+   ],
+   "correctIndex": 0,
+   "back": "(x − 2)² + (y − 3)² = 16",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A path from (0, 0) to (3, 4) has length:",
+   "options": [
+    "12",
+    "7",
+    "5",
+    "√7"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ship at (0, 0) and a port at (6, 8) are separated by distance:",
+   "options": [
+    "10",
+    "100",
+    "2",
+    "14"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint between a ship at (2, 3) and a port at (8, 7) is:",
+   "options": [
+    "(3, 2)",
+    "(10, 10)",
+    "(6, 4)",
+    "(5, 5)"
+   ],
+   "correctIndex": 3,
+   "back": "(5, 5)",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A road from (1, 2) to (7, 10) has midpoint:",
+   "options": [
+    "(3, 4)",
+    "(6, 8)",
+    "(4, 6)",
+    "(8, 12)"
+   ],
+   "correctIndex": 2,
+   "back": "(4, 6)",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A straight fence from (0, 0) with slope 2 passes through (3, 6). This is consistent because:",
+   "options": [
+    "6 = 2 ÷ 3",
+    "6 = 2 + 3",
+    "6 = 3 − 2",
+    "6 = 2 × 3"
+   ],
+   "correctIndex": 3,
+   "back": "6 = 2 × 3",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a general form equation?",
+   "options": [
+    "an equation with no variables",
+    "an equation in x, y with x², y² and linear terms",
+    "a graph",
+    "an equation in one variable only"
+   ],
+   "correctIndex": 1,
+   "back": "an equation in x, y with x², y² and linear terms",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes completing the square?",
+   "options": [
+    "multiplying by 2",
+    "rewriting a quadratic as a squared term plus a constant",
+    "adding the coefficients",
+    "dividing by the centre"
+   ],
+   "correctIndex": 1,
+   "back": "rewriting a quadratic as a squared term plus a constant",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The centre of x² + y² + Dx + Ey + F = 0 is (−D/2, −E/2).",
+   "back": "True",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The radius of x² + y² − 10x + 14y + 38 = 0 is 6.",
+   "back": "True",
+   "explanation": "Example in 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The triangle with vertices (0, 0), (4, 0), (0, 3) has area 12.",
+   "back": "False",
+   "explanation": "Its area is 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance and midpoint formulas are used in coordinate applications.",
+   "back": "True",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The circle x² + y² + 6x + 8y + 9 = 0 has radius 9.",
+   "back": "False",
+   "explanation": "Its radius is 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The centre of x² + y² + 6x + 8y + 9 = 0 is (−3, ______).",
+   "back": "−4",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The radius of x² + y² + 6x + 8y + 9 = 0 is ______.",
+   "back": "4",
+   "explanation": "Example in 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The triangle area for (0, 0), (4, 0), (0, 3) is ______.",
+   "back": "6",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the centre and radius of x² + y² + 6x + 8y + 9 = 0.",
+   "back": "centre (−3, −4); radius 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the general form of the circle with centre (−1, 6) and radius 3.",
+   "back": "x² + y² + 2x − 12y + 28 = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the area of the triangle with vertices (0, 0), (4, 0), (0, 3).",
+   "back": "6 square units.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you find the centre from the general form?",
+   "back": "(−D/2, −E/2).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the triangle area formula using coordinates?",
+   "back": "A = ½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² + 4x − 6y + 9 = 0, the centre is:",
+   "options": [
+    "(−4, 6)",
+    "(2, −3)",
+    "(4, −6)",
+    "(−2, 3)"
+   ],
+   "correctIndex": 3,
+   "back": "(−2, 3)",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² + 4x − 6y + 9 = 0, r² equals:",
+   "options": [
+    "4",
+    "13",
+    "9",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Section 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 4x + 2y − 4 = 0, the centre is:",
+   "options": [
+    "(4, −2)",
+    "(2, 1)",
+    "(−2, 1)",
+    "(2, −1)"
+   ],
+   "correctIndex": 3,
+   "back": "(2, −1)",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 4x + 2y − 4 = 0, r² equals:",
+   "options": [
+    "1",
+    "9",
+    "4",
+    "16"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Section 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For x² + y² − 4x + 2y − 4 = 0, the radius is:",
+   "options": [
+    "9",
+    "√5",
+    "3",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the triangle (0, 0), (2, 0), (0, 2) is:",
+   "options": [
+    "2",
+    "8",
+    "4",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the triangle (1, 0), (4, 0), (1, 6) is:",
+   "options": [
+    "18",
+    "9",
+    "6",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Section 7.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle centred at (5, 5) through the origin has radius:",
+   "options": [
+    "√10",
+    "5",
+    "√50",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "√50",
+   "explanation": "Section 7.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "x² + y² = 1 is a circle centred at the origin.",
+   "back": "True",
+   "explanation": "Section 7.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the centre and radius of x² + y² − 4x + 2y − 4 = 0.",
+   "back": "centre (2, −1); radius 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

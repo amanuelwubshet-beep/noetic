@@ -1,0 +1,567 @@
+{
+ "summary": "Magnetism is used in many devices: hard drives and credit-card strips store data by magnetizing segments; generators and motors convert between mechanical and electrical energy; loudspeakers convert signals into sound; MRI machines use strong fields; and industries use magnets to lift metal, sort ores, and remove metal from food. Early compasses used lodestone.",
+ "keyPoints": [
+  "Storage: hard drives and credit-card strips.",
+  "Motors and generators: energy conversion.",
+  "Speakers and doorbells: coils and magnets.",
+  "Industry, medicine and navigation."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Magnetism is part of ordinary life: in toys, computers, credit cards, MRI machines and business equipment. This section surveys the main applications and links each one to a principle studied in this unit."
+  },
+  {
+   "heading": "Everyday devices",
+   "body": "Simple toys, phones, doorbells and children’s toys all contain magnets. The dark strip on a credit card stores data in a magnetic pattern, much as a hard drive does. Vacuum cleaners, blenders and washing machines use electric motors, which work on the force on a current-carrying coil in a magnetic field (Section 5.6)."
+  },
+  {
+   "heading": "Computers and electronics",
+   "body": "Hard drives store data by changing the direction of magnetic material in small segments on a disk. The computer reads the direction of each segment to recover the data. Speakers in computers, televisions and radios contain a wire coil and a magnet: the electrical signal makes the coil move, which moves the cone and produces sound."
+  },
+  {
+   "heading": "Electric power and industry",
+   "body": "Generators use magnets to turn mechanical energy into electricity, and motors use magnets to turn electricity back into mechanical work. Cranes with electromagnets grab and move heavy pieces of scrap metal in recycling. Mines use magnetic sorting machines to separate metallic ores from crushed rock. Food processors use magnets to remove small metal bits from grain."
+  },
+  {
+   "heading": "Farming",
+   "body": "Farmers use magnets to catch metal pieces that cows eat in the field. The magnet is swallowed with the food and traps metal fragments as it moves through the digestive system, protecting the animal."
+  },
+  {
+   "heading": "Compasses and navigation",
+   "body": "People have used magnetic compasses for navigation for centuries. The earliest compasses used lodestone, a naturally magnetic mineral, because artificial magnets were not yet available. The compass needle aligns with the Earth’s field and shows the direction of magnetic north (Section 5.3)."
+  },
+  {
+   "heading": "Medicine",
+   "body": "MRI machines use very strong magnetic fields, together with radio waves, to produce detailed images of the inside of the body without surgery."
+  },
+  {
+   "heading": "End of unit summary",
+   "body": "The unit summary restates the key ideas: every magnet has two inseparable poles; like poles repel and unlike poles attract; the Earth has a magnetic field; a compass finds magnetic north; a current produces a field around it, found with the right-hand rule; a conductor in a field feels a force; and the force on a moving charge is F = qvB sin θ."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking magnets only attract iron. Their field acts on moving charges too.\n2. Thinking the magnetic strip on a card holds the money. It stores data.\n3. Thinking electromagnets are permanent magnets.\n4. Forgetting that generators and motors are the same machine run in opposite directions.\n5. Thinking lodestone is artificial."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which is an application of magnetism in the computer industry?",
+   "options": [
+    "Hard drives that store data by magnetizing segments",
+    "Paper printers",
+    "Wooden keyboards",
+    "Glass screens"
+   ],
+   "correctIndex": 0,
+   "back": "Hard drives that store data by magnetizing segments",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A credit card’s dark strip stores data in:",
+   "options": [
+    "A magnetic pattern, similar to a hard drive",
+    "Heat",
+    "Light waves",
+    "Sound only"
+   ],
+   "correctIndex": 0,
+   "back": "A magnetic pattern, similar to a hard drive",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The compass, the speaker and the electric motor are all examples of:",
+   "options": [
+    "Electric heaters",
+    "Applications of magnetism",
+    "Light sources",
+    "Chemical batteries"
+   ],
+   "correctIndex": 1,
+   "back": "Applications of magnetism",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a loudspeaker, a wire coil and magnet convert:",
+   "options": [
+    "Electronic signals into sound vibrations",
+    "Light into heat",
+    "Mass into energy",
+    "Heat into light"
+   ],
+   "correctIndex": 0,
+   "back": "Electronic signals into sound vibrations",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electric generator uses magnets to turn:",
+   "options": [
+    "Sound into light",
+    "Electricity into light",
+    "Heat into sound",
+    "Mechanical energy into electricity"
+   ],
+   "correctIndex": 3,
+   "back": "Mechanical energy into electricity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric motors in vacuum cleaners and washing machines work on:",
+   "options": [
+    "Chemical reactions",
+    "Gravity only",
+    "Light",
+    "Magnetic principles"
+   ],
+   "correctIndex": 3,
+   "back": "Magnetic principles",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic cranes in recycling yards are used to:",
+   "options": [
+    "Heat the metal",
+    "Paint the metal",
+    "Weigh the metal",
+    "Grab and move large pieces of metal"
+   ],
+   "correctIndex": 3,
+   "back": "Grab and move large pieces of metal",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mines use magnetic sorting machines to:",
+   "options": [
+    "Dig tunnels",
+    "Heat the rock",
+    "Make gold",
+    "Separate metallic ores from crushed rock"
+   ],
+   "correctIndex": 3,
+   "back": "Separate metallic ores from crushed rock",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In food processing, magnets are used to:",
+   "options": [
+    "Sort the food by colour",
+    "Remove small metal bits from grains and food",
+    "Add flavour",
+    "Cook the food"
+   ],
+   "correctIndex": 1,
+   "back": "Remove small metal bits from grains and food",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Farmers use magnets to:",
+   "options": [
+    "Count the cattle",
+    "Feed the cattle",
+    "Heat the fields",
+    "Catch metal pieces that cattle have swallowed"
+   ],
+   "correctIndex": 3,
+   "back": "Catch metal pieces that cattle have swallowed",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Early compasses were made from:",
+   "options": [
+    "Plastic",
+    "Wood only",
+    "Glass",
+    "Lodestone, a naturally magnetic mineral"
+   ],
+   "correctIndex": 3,
+   "back": "Lodestone, a naturally magnetic mineral",
+   "explanation": "Lodestone is naturally magnetic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI machines use:",
+   "options": [
+    "Strong magnetic fields to image the body",
+    "X-rays only",
+    "Sound waves only",
+    "Heat only"
+   ],
+   "correctIndex": 0,
+   "back": "Strong magnetic fields to image the body",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnet in a doorbell:",
+   "options": [
+    "Heats the door",
+    "Glows",
+    "Pulls a metal part when current flows through a coil",
+    "Changes colour"
+   ],
+   "correctIndex": 2,
+   "back": "Pulls a metal part when current flows through a coil",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Children’s toys use magnets to:",
+   "options": [
+    "Emit light",
+    "Hold pieces together or move parts",
+    "Make the toy hot",
+    "Heat the toy"
+   ],
+   "correctIndex": 1,
+   "back": "Hold pieces together or move parts",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic compasses used for navigation rely on:",
+   "options": [
+    "The Earth’s magnetic field",
+    "The Sun’s heat",
+    "The Moon’s gravity",
+    "The wind"
+   ],
+   "correctIndex": 0,
+   "back": "The Earth’s magnetic field",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnetic stripe on a card stores data in:",
+   "options": [
+    "Heat",
+    "Sound",
+    "Changes in the direction of magnetic domains",
+    "Colour patterns"
+   ],
+   "correctIndex": 2,
+   "back": "Changes in the direction of magnetic domains",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electromagnets in cranes are useful because:",
+   "options": [
+    "They are permanent",
+    "They need no electricity",
+    "They can be switched on and off",
+    "They are heavy"
+   ],
+   "correctIndex": 2,
+   "back": "They can be switched on and off",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric generators convert:",
+   "options": [
+    "Mechanical to electrical energy",
+    "Sound to light",
+    "Light to heat",
+    "Electrical to mechanical energy"
+   ],
+   "correctIndex": 0,
+   "back": "Mechanical to electrical energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric motors convert:",
+   "options": [
+    "Light to sound",
+    "Mechanical to electrical energy",
+    "Electrical to mechanical energy",
+    "Heat to light"
+   ],
+   "correctIndex": 2,
+   "back": "Electrical to mechanical energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "End of unit summary: a magnet has two poles that are:",
+   "options": [
+    "Separable into single poles",
+    "Inseparable, so cutting does not isolate them",
+    "Only North poles",
+    "Only South poles"
+   ],
+   "correctIndex": 1,
+   "back": "Inseparable, so cutting does not isolate them",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "End of unit summary: the magnetic force on a moving charge is:",
+   "options": [
+    "F = qvB sin θ",
+    "F = qB/v",
+    "F = qv/B",
+    "F = q + v + B"
+   ],
+   "correctIndex": 0,
+   "back": "F = qvB sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit summary says a current-carrying conductor produces:",
+   "options": [
+    "An electric field only",
+    "A magnetic field around it",
+    "Heat only",
+    "Light only"
+   ],
+   "correctIndex": 1,
+   "back": "A magnetic field around it",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit summary says a compass needle can be used to:",
+   "options": [
+    "Measure voltage",
+    "Measure mass",
+    "Find the Earth’s magnetic North",
+    "Measure temperature"
+   ],
+   "correctIndex": 2,
+   "back": "Find the Earth’s magnetic North",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit summary says a conductor in a magnetic field:",
+   "options": [
+    "Melts",
+    "Becomes a magnet only",
+    "Experiences a magnetic force",
+    "Becomes a battery"
+   ],
+   "correctIndex": 2,
+   "back": "Experiences a magnetic force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnets are used in electric generators.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Computers use magnets to store data.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic sorting is used in mines.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Early compasses used lodestone.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnets are used to remove metal from food.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric motors do not use magnetic principles.",
+   "back": "False",
+   "explanation": "They do.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doorbells use magnets.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speakers use magnets and coils.",
+   "back": "True",
+   "explanation": "Section 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hard drives store data by changing the ______ of magnetic material.",
+   "back": "direction",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic compasses are used for ______.",
+   "back": "navigation",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In recycling, electric magnets in cranes lift large pieces of ______.",
+   "back": "metal",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Farmers use magnets to catch metal that cows ______.",
+   "back": "swallow",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Early compasses were made of ______.",
+   "back": "lodestone",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "MRI machines use strong ______ fields.",
+   "back": "magnetic",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Generators turn ______ energy into electricity.",
+   "back": "mechanical",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnets in mines separate useful ______ from rock.",
+   "back": "ores",
+   "explanation": "Section 5.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three applications of magnetism in homes.",
+   "back": "Motors in vacuum cleaners and washing machines, speakers, and doorbells (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how a hard disk stores and reads data using magnetism.",
+   "back": "Magnets change the direction of magnetic material in segments to represent data; the computer reads the direction of each segment.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a magnet help farmers?",
+   "back": "It traps metal fragments that cows swallow, as they pass through the digestive system.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How are magnets used in industry to generate power?",
+   "back": "Generators use magnets to turn mechanical energy into electricity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are electromagnets useful in cranes?",
+   "back": "Their magnetism can be switched on and off to grab and release metal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do generators do?",
+   "back": "They convert mechanical energy to electricity using magnets.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do motors do?",
+   "back": "They convert electricity to mechanical work using magnetic forces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is lodestone?",
+   "back": "A naturally magnetic mineral used in early compasses.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does an MRI machine use?",
+   "back": "Strong magnetic fields.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How does a hard disk store data using magnets?",
+   "back": "By changing the direction of magnetic segments.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

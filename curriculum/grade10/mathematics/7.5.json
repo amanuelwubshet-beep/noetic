@@ -1,0 +1,584 @@
+{
+ "summary": "Equation of a circle and equations of lines through points. A circle with centre (h, k) and radius r has equation (x − h)² + (y − k)² = r². Example: centre (3, 4) through P(5, 6): r² = (5 − 3)² + (6 − 4)² = 8, so (x − 3)² + (y − 4)² = 8. Perpendicular lines: a line perpendicular to y = −3x + 5 has slope 1/3; through (7, 2) its equation is y − 2 = (1/3)(x − 7), i.e. x − 3y − 1 = 0. A line perpendicular to y = 4x + 5 through (−7, 2) has slope −1/4, giving y = −x/4 + 1/4.",
+ "keyPoints": [
+  "Circle: (x − h)² + (y − k)² = r².",
+  "Centre (h, k) and radius r define the circle.",
+  "A point on the circle gives r².",
+  "Perpendicular slope is the negative reciprocal."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Equation of a circle and equations of lines through points. A circle with centre (h, k) and radius r has equation (x − h)² + (y − k)² = r². Example: centre (3, 4) through P(5, 6): r² = (5 − 3)² + (6 − 4)² = 8, so (x − 3)² + (y − 4)² = 8. Perpendicular lines: a line perpendicular to y = −3x + 5 has slope 1/3; through (7, 2) its equation is y − 2 = (1/3)(x − 7), i.e. x − 3y − 1 = 0. A line perpendicular to y = 4x + 5 through (−7, 2) has slope −1/4, giving y = −x/4 + 1/4."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The equation of a circle with centre (h, k) and radius r is:",
+   "options": [
+    "(x − h)² + (y − k)² = r²",
+    "(x − h) + (y − k) = r²",
+    "(x + h)² + (y + k)² = r",
+    "x² + y² = r"
+   ],
+   "correctIndex": 0,
+   "back": "(x − h)² + (y − k)² = r²",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (0, 0) and radius 5 has equation:",
+   "options": [
+    "x² + y² = 10",
+    "x² + y² = 5",
+    "x + y = 25",
+    "x² + y² = 25"
+   ],
+   "correctIndex": 3,
+   "back": "x² + y² = 25",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (3, 4) through (5, 6) has r² equal to:",
+   "options": [
+    "√8",
+    "8",
+    "4",
+    "16"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "Example in 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (3, 4) through (5, 6) has equation:",
+   "options": [
+    "(x + 3)² + (y + 4)² = 8",
+    "x² + y² = 8",
+    "(x − 3)² + (y − 4)² = 4",
+    "(x − 3)² + (y − 4)² = 8"
+   ],
+   "correctIndex": 3,
+   "back": "(x − 3)² + (y − 4)² = 8",
+   "explanation": "Example in 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (2, −1) and radius 3 has equation:",
+   "options": [
+    "(x − 2)² + (y + 1)² = 3",
+    "(x − 2)² + (y + 1)² = 9",
+    "(x + 2)² + (y − 1)² = 9",
+    "x² + y² = 9"
+   ],
+   "correctIndex": 1,
+   "back": "(x − 2)² + (y + 1)² = 9",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The centre of (x − 4)² + (y + 2)² = 16 is:",
+   "options": [
+    "(4, 2)",
+    "(−2, 4)",
+    "(4, −2)",
+    "(−4, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(4, −2)",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The radius of (x − 4)² + (y + 2)² = 16 is:",
+   "options": [
+    "16",
+    "4",
+    "2",
+    "√2"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (5, 0) lies on x² + y² = 25 because:",
+   "options": [
+    "5 · 0 = 25",
+    "5 + 0 = 25",
+    "5² + 0² = 25",
+    "5² = 0"
+   ],
+   "correctIndex": 2,
+   "back": "5² + 0² = 25",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (0, 0) lies on (x − 3)² + (y − 4)² = 25 because:",
+   "options": [
+    "3 + 4 = 25",
+    "0 = 25",
+    "0² = 3",
+    "(−3)² + (−4)² = 25"
+   ],
+   "correctIndex": 3,
+   "back": "(−3)² + (−4)² = 25",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (0, 0) through (3, 4) has equation:",
+   "options": [
+    "x² + y² = 7",
+    "x² + y² = 12",
+    "x² + y² = 25",
+    "x² + y² = 3"
+   ],
+   "correctIndex": 2,
+   "back": "x² + y² = 25",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A line perpendicular to y = −3x + 5 has slope:",
+   "options": [
+    "−3",
+    "3",
+    "1/3",
+    "−1/3"
+   ],
+   "correctIndex": 2,
+   "back": "1/3",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A line perpendicular to y = −3x + 5 through (7, 2) has equation:",
+   "options": [
+    "x + 3y − 13 = 0",
+    "x − 3y − 1 = 0",
+    "3x − y − 19 = 0",
+    "x − 3y + 1 = 0"
+   ],
+   "correctIndex": 1,
+   "back": "x − 3y − 1 = 0",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A line perpendicular to y = 4x + 5 through (−7, 2) has slope:",
+   "options": [
+    "1/4",
+    "−1/4",
+    "4",
+    "−4"
+   ],
+   "correctIndex": 1,
+   "back": "−1/4",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A line perpendicular to y = 4x + 5 through (−7, 2) has y-intercept:",
+   "options": [
+    "−1/4",
+    "−2",
+    "1/4",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "1/4",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A line parallel to y = −7x + 5 has slope:",
+   "options": [
+    "−1/7",
+    "−7",
+    "7",
+    "1/7"
+   ],
+   "correctIndex": 1,
+   "back": "−7",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle centred at (1, 2) with radius 0 is:",
+   "options": [
+    "a circle of radius 2",
+    "empty",
+    "a line",
+    "a point"
+   ],
+   "correctIndex": 3,
+   "back": "a point",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The set of points at a fixed distance from a fixed point is:",
+   "options": [
+    "a square",
+    "a parabola",
+    "a circle",
+    "a line"
+   ],
+   "correctIndex": 2,
+   "back": "a circle",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (−1, 6) and radius 3 is:",
+   "options": [
+    "x² + y² = 9",
+    "(x + 1)² + (y − 6)² = 3",
+    "(x + 1)² + (y − 6)² = 9",
+    "(x − 1)² + (y + 6)² = 9"
+   ],
+   "correctIndex": 2,
+   "back": "(x + 1)² + (y − 6)² = 9",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a circle has equation (x − 2)² + (y − 3)² = 36, its radius is:",
+   "options": [
+    "√6",
+    "18",
+    "6",
+    "36"
+   ],
+   "correctIndex": 2,
+   "back": "6",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a circle has equation (x − 2)² + (y − 3)² = 36, its centre is:",
+   "options": [
+    "(2, −3)",
+    "(3, 2)",
+    "(2, 3)",
+    "(−2, −3)"
+   ],
+   "correctIndex": 2,
+   "back": "(2, 3)",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle passes through (3, 0) with centre (0, 0). Its equation is:",
+   "options": [
+    "x² + y² = 3",
+    "x² + y² = 6",
+    "x² + y² = 0",
+    "x² + y² = 9"
+   ],
+   "correctIndex": 3,
+   "back": "x² + y² = 9",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A point (1, 1) lies inside x² + y² = 9 because:",
+   "options": [
+    "1 + 1 = 0",
+    "1 + 1 < 9",
+    "1 + 1 = 9",
+    "1 + 1 > 9"
+   ],
+   "correctIndex": 1,
+   "back": "1 + 1 < 9",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A point (4, 0) lies outside x² + y² = 9 because:",
+   "options": [
+    "16 = 9",
+    "16 > 9",
+    "0 > 9",
+    "16 < 9"
+   ],
+   "correctIndex": 1,
+   "back": "16 > 9",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the centre of a circle?",
+   "options": [
+    "the midpoint of a chord always",
+    "a point on the circle",
+    "the point equidistant from every point on the circle",
+    "the origin always"
+   ],
+   "correctIndex": 2,
+   "back": "the point equidistant from every point on the circle",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the radius in the circle equation?",
+   "options": [
+    "the x-intercept",
+    "the square root of the right-hand side",
+    "the square of the right-hand side",
+    "the centre coordinates"
+   ],
+   "correctIndex": 1,
+   "back": "the square root of the right-hand side",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation (x − h)² + (y − k)² = r² describes a circle with centre (h, k).",
+   "back": "True",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The circle x² + y² = 25 has radius 25.",
+   "back": "False",
+   "explanation": "Its radius is 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A point on a circle satisfies its equation.",
+   "back": "True",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A line perpendicular to y = −3x + 5 has slope −3.",
+   "back": "False",
+   "explanation": "Its slope is 1/3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The circle centred at (3, 4) through (5, 6) has r² = 8.",
+   "back": "True",
+   "explanation": "Example in 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The circle (x − 4)² + (y + 2)² = 16 has radius ______.",
+   "back": "4",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The circle x² + y² = 25 has centre ______.",
+   "back": "(0, 0)",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A line perpendicular to slope −3 has slope ______.",
+   "back": "1/3",
+   "explanation": "Exercise in 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the circle with centre (2, −1) and radius 3.",
+   "back": "(x − 2)² + (y + 1)² = 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the centre and radius of (x − 4)² + (y + 2)² = 16.",
+   "back": "centre (4, −2); radius 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the equation of the line perpendicular to y = −3x + 5 through (7, 2).",
+   "back": "x − 3y − 1 = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the standard form of a circle?",
+   "back": "(x − h)² + (y − k)² = r².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the centre of (x − h)² + (y − k)² = r²?",
+   "back": "(h, k).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (0, 0) and radius 2 has equation:",
+   "options": [
+    "x² + y² = 4",
+    "x + y = 4",
+    "x² + y² = 16",
+    "x² + y² = 2"
+   ],
+   "correctIndex": 0,
+   "back": "x² + y² = 4",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circle with centre (1, −2) and radius 4 has equation:",
+   "options": [
+    "(x − 1)² + (y + 2)² = 16",
+    "(x − 1)² + (y − 2)² = 16",
+    "(x − 1)² + (y + 2)² = 4",
+    "(x + 1)² + (y − 2)² = 16"
+   ],
+   "correctIndex": 0,
+   "back": "(x − 1)² + (y + 2)² = 16",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (3, 4) lies on x² + y² = 25 because:",
+   "options": [
+    "9 − 16 = 25",
+    "3 + 4 = 25",
+    "3 · 4 = 25",
+    "9 + 16 = 25"
+   ],
+   "correctIndex": 3,
+   "back": "9 + 16 = 25",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (1, 2) lies outside x² + y² = 4 because:",
+   "options": [
+    "1 + 4 = 4",
+    "1 + 4 > 4",
+    "1 + 4 < 4",
+    "1 + 2 = 4"
+   ],
+   "correctIndex": 1,
+   "back": "1 + 4 > 4",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The centre of (x + 2)² + (y − 5)² = 9 is:",
+   "options": [
+    "(−2, −5)",
+    "(−2, 5)",
+    "(2, 5)",
+    "(2, −5)"
+   ],
+   "correctIndex": 1,
+   "back": "(−2, 5)",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The radius of (x + 2)² + (y − 5)² = 9 is:",
+   "options": [
+    "√3",
+    "9",
+    "81",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The circle (x − 1)² + (y − 1)² = 1 has radius 1.",
+   "back": "True",
+   "explanation": "Section 7.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The point (0, 3) lies on x² + (y − 3)² = 0.",
+   "back": "True",
+   "explanation": "0 + 0 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The circle (x + 2)² + (y − 5)² = 9 has centre (−2, ______).",
+   "back": "5",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A circle with centre (0, 0) and radius 6 has equation x² + y² = ______.",
+   "back": "36",
+   "explanation": "Section 7.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the circle with centre (1, −2) and radius 4.",
+   "back": "(x − 1)² + (y + 2)² = 16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a point (x, y) on the circle satisfy?",
+   "back": "(x − h)² + (y − k)² = r².",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

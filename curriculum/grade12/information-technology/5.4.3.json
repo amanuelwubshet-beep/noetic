@@ -1,0 +1,584 @@
+{
+ "summary": "Network troubleshooting tools. Tools may be built into the OS, stand-alone software, or hardware devices. Command-line tools on Windows open via cmd in the Run window or Start search (Figure 5.18). ipconfig verifies network settings and shows IP address, subnet mask and default gateway. ping sends a datagram to a host and waits for a return to check connectivity (e.g. the default gateway 192.168.0.1 in Figure 5.20). Other commands reveal network status; learners check their own gateway and ping it.",
+ "keyPoints": [
+  "Tools: built into OS, stand-alone software, hardware.",
+  "Open the command prompt with cmd.",
+  "ipconfig: IP address, subnet mask, default gateway.",
+  "ping: test connectivity by sending datagrams."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Network troubleshooting tools. Tools may be built into the OS, stand-alone software, or hardware devices. Command-line tools on Windows open via cmd in the Run window or Start search (Figure 5.18). ipconfig verifies network settings and shows IP address, subnet mask and default gateway. ping sends a datagram to a host and waits for a return to check connectivity (e.g. the default gateway 192.168.0.1 in Figure 5.20). Other commands reveal network status; learners check their own gateway and ping it."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Network troubleshooting tools may be:",
+   "options": [
+    "built into the OS, stand-alone software or hardware",
+    "only photos",
+    "only sound",
+    "only paper"
+   ],
+   "correctIndex": 0,
+   "back": "built into the OS, stand-alone software or hardware",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "On Windows, the command prompt can be opened by typing:",
+   "options": [
+    "paint in Run",
+    "cmd in the Run window",
+    "word in Run",
+    "calc in Run"
+   ],
+   "correctIndex": 1,
+   "back": "cmd in the Run window",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.18 shows:",
+   "options": [
+    "a kitchen",
+    "a bicycle",
+    "a map",
+    "the Windows Command Prompt"
+   ],
+   "correctIndex": 3,
+   "back": "the Windows Command Prompt",
+   "explanation": "Figure 5.18.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ipconfig is a utility that:",
+   "options": [
+    "plays music",
+    "paints screens",
+    "verifies network settings and connections",
+    "prints pages"
+   ],
+   "correctIndex": 2,
+   "back": "verifies network settings and connections",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ipconfig can show:",
+   "options": [
+    "IP address, subnet mask and default gateway",
+    "the weight of the case",
+    "the price of the mouse",
+    "the colour of the screen"
+   ],
+   "correctIndex": 0,
+   "back": "IP address, subnet mask and default gateway",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ping is used to:",
+   "options": [
+    "draw a chart",
+    "transmit a datagram to another host and check the reply",
+    "print a document",
+    "change a font"
+   ],
+   "correctIndex": 1,
+   "back": "transmit a datagram to another host and check the reply",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the network works, a ping receives:",
+   "options": [
+    "nothing ever",
+    "the datagram back from the host",
+    "a colour",
+    "a printed page"
+   ],
+   "correctIndex": 1,
+   "back": "the datagram back from the host",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The example ping target in Figure 5.20 is:",
+   "options": [
+    "a website name only",
+    "a phone number",
+    "the default gateway 192.168.0.1",
+    "a printer name"
+   ],
+   "correctIndex": 2,
+   "back": "the default gateway 192.168.0.1",
+   "explanation": "Figure 5.20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "To find your default gateway, you can use:",
+   "options": [
+    "Word",
+    "Paint",
+    "ipconfig",
+    "Notepad"
+   ],
+   "correctIndex": 2,
+   "back": "ipconfig",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “TCP/IP utility”?",
+   "options": [
+    "a network tool that uses TCP/IP",
+    "a sound tool",
+    "a paint tool",
+    "a printer driver"
+   ],
+   "correctIndex": 0,
+   "back": "a network tool that uses TCP/IP",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “subnet mask”?",
+   "options": [
+    "a colour code",
+    "a font size",
+    "a value that separates network from host parts",
+    "a screen resolution"
+   ],
+   "correctIndex": 2,
+   "back": "a value that separates network from host parts",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “default gateway”?",
+   "options": [
+    "the router a host sends traffic to beyond its network",
+    "a mouse button",
+    "a printer tray",
+    "a screen cable"
+   ],
+   "correctIndex": 0,
+   "back": "the router a host sends traffic to beyond its network",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “command-line tool”?",
+   "options": [
+    "a tool used by typing commands",
+    "a tool used by speaking only",
+    "a tool used by drawing",
+    "a tool used by printing"
+   ],
+   "correctIndex": 0,
+   "back": "a tool used by typing commands",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “datagram”?",
+   "options": [
+    "a paper form",
+    "a sound clip",
+    "a printed image",
+    "a unit of data sent across a network"
+   ],
+   "correctIndex": 3,
+   "back": "a unit of data sent across a network",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IP address”?",
+   "options": [
+    "a numeric address identifying a host",
+    "a file size",
+    "a colour name",
+    "a font name"
+   ],
+   "correctIndex": 0,
+   "back": "a numeric address identifying a host",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Run window”?",
+   "options": [
+    "a picture frame",
+    "a printer tray",
+    "a keyboard",
+    "a Windows box for launching commands"
+   ],
+   "correctIndex": 3,
+   "back": "a Windows box for launching commands",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ipconfig shows the default gateway.",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ping can test whether a host responds.",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network tools exist only as hardware.",
+   "back": "False",
+   "explanation": "They can be built into the OS or software.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The command prompt is opened by typing cmd.",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A subnet mask is a font setting.",
+   "back": "False",
+   "explanation": "It is a network value.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "ipconfig reports the IP address, subnet mask and default ______.",
+   "back": "gateway",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ping sends a ______ to another host.",
+   "back": "datagram",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "On Windows, type ______ in the Run window to open the command prompt.",
+   "back": "cmd",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one command that tests connectivity and one that shows settings.",
+   "back": "ping tests connectivity; ipconfig shows settings.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a working network return to ping?",
+   "back": "the datagram sent back by the receiving host.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ipconfig?",
+   "back": "a Windows TCP/IP utility that shows network settings.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ping?",
+   "back": "a utility that sends datagrams to test a host.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Windows Run window opens with:",
+   "options": [
+    "Ctrl and P",
+    "Windows key and R",
+    "Shift and Tab",
+    "Alt and F4"
+   ],
+   "correctIndex": 1,
+   "back": "Windows key and R",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The command prompt can also be opened by:",
+   "options": [
+    "closing the window",
+    "clicking the printer",
+    "opening the Paint app",
+    "searching for it in the Start menu"
+   ],
+   "correctIndex": 3,
+   "back": "searching for it in the Start menu",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ipconfig checks:",
+   "options": [
+    "paint thickness",
+    "font weight",
+    "network settings and connections",
+    "photo colours"
+   ],
+   "correctIndex": 2,
+   "back": "network settings and connections",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ipconfig is a:",
+   "options": [
+    "photo tool",
+    "paint tool",
+    "sound tool",
+    "Windows TCP/IP utility"
+   ],
+   "correctIndex": 3,
+   "back": "Windows TCP/IP utility",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ping is a:",
+   "options": [
+    "TCP/IP utility",
+    "printer tool",
+    "cooking tool",
+    "paper tool"
+   ],
+   "correctIndex": 0,
+   "back": "TCP/IP utility",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ping sends a datagram to:",
+   "options": [
+    "a specified host",
+    "the screen only",
+    "a random host",
+    "the printer only"
+   ],
+   "correctIndex": 0,
+   "back": "a specified host",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.20 shows:",
+   "options": [
+    "a sunset",
+    "a kitchen",
+    "ping of the default gateway",
+    "a bicycle"
+   ],
+   "correctIndex": 2,
+   "back": "ping of the default gateway",
+   "explanation": "Figure 5.20.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Learners are asked to ping:",
+   "options": [
+    "a stranger’s phone",
+    "a printer only",
+    "their own default gateway",
+    "a random website only"
+   ],
+   "correctIndex": 2,
+   "back": "their own default gateway",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “TCP/IP”?",
+   "options": [
+    "a paint format",
+    "a sound format",
+    "the protocol suite used on networks",
+    "a font"
+   ],
+   "correctIndex": 2,
+   "back": "the protocol suite used on networks",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “host”?",
+   "options": [
+    "a device on a network",
+    "a keyboard",
+    "a paper form",
+    "a printer tray"
+   ],
+   "correctIndex": 0,
+   "back": "a device on a network",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “connection check”?",
+   "options": [
+    "breaking a link",
+    "hiding a link",
+    "painting a link",
+    "verifying a link works"
+   ],
+   "correctIndex": 3,
+   "back": "verifying a link works",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network status”?",
+   "options": [
+    "the price of the router",
+    "the paper size",
+    "current state of the network",
+    "the paint colour"
+   ],
+   "correctIndex": 2,
+   "back": "current state of the network",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software tools”?",
+   "options": [
+    "paper tools",
+    "programs used to troubleshoot",
+    "hand tools",
+    "kitchen tools"
+   ],
+   "correctIndex": 1,
+   "back": "programs used to troubleshoot",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardware tools”?",
+   "options": [
+    "physical devices used to troubleshoot",
+    "software programs",
+    "files",
+    "songs"
+   ],
+   "correctIndex": 0,
+   "back": "physical devices used to troubleshoot",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “built-in tool”?",
+   "options": [
+    "tool sold in shops",
+    "tool painted on paper",
+    "tool included in the operating system",
+    "tool bought separately"
+   ],
+   "correctIndex": 2,
+   "back": "tool included in the operating system",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ipconfig is a stand-alone hardware device.",
+   "back": "False",
+   "explanation": "It is a Windows command-line utility.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ping can help check connectivity.",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The command prompt can be opened with cmd.",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ipconfig shows the default gateway. (2)",
+   "back": "True",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ping never returns a reply.",
+   "back": "False",
+   "explanation": "A working network returns the datagram.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "ping tests whether a host ______.",
+   "back": "responds",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ipconfig shows the ______ address.",
+   "back": "IP",
+   "explanation": "Section 5.4.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

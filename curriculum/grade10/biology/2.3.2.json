@@ -1,0 +1,571 @@
+{
+ "summary": "Internal structure of a dicot stem. From the outside inward: the epidermis has greatly thickened outer walls with a cuticle that reduces transpiration and protects against injury and harmful organisms. The hypodermis lies beneath the epidermis and is made of collenchyma, thickened at the corners by cellulose, giving mechanical strength. The cortex has thin-walled, large round or oval cells with intercellular spaces that store food. The endodermis is the innermost layer of the cortex, with compact cells that often contain starch grains (a “starch sheath”). Vascular bundles are strands of xylem and phloem arranged in a ring around the central pith; xylem faces the pith and phloem faces the endodermis, with a strip of actively dividing cambium between them.",
+ "keyPoints": [
+  "Epidermis has a thick cuticle to reduce transpiration.",
+  "Hypodermis of collenchyma gives mechanical strength.",
+  "Cortex stores food.",
+  "Endodermis is a starch sheath.",
+  "Vascular bundles are arranged in a ring around the pith."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Internal structure of a dicot stem. From the outside inward: the epidermis has greatly thickened outer walls with a cuticle that reduces transpiration and protects against injury and harmful organisms. The hypodermis lies beneath the epidermis and is made of collenchyma, thickened at the corners by cellulose, giving mechanical strength. The cortex has thin-walled, large round or oval cells with intercellular spaces that store food. The endodermis is the innermost layer of the cortex, with compact cells that often contain starch grains (a “starch sheath”). Vascular bundles are strands of xylem and phloem arranged in a ring around the central pith; xylem faces the pith and phloem faces the endodermis, with a strip of actively dividing cambium between them."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The outermost layer of a dicot stem is the:",
+   "options": [
+    "cambium",
+    "epidermis",
+    "xylem",
+    "pith"
+   ],
+   "correctIndex": 1,
+   "back": "epidermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cuticle of the stem epidermis helps to:",
+   "options": [
+    "increase transpiration",
+    "make the stem flexible",
+    "produce food",
+    "minimise transpiration"
+   ],
+   "correctIndex": 3,
+   "back": "minimise transpiration",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The hypodermis is mainly made of:",
+   "options": [
+    "phloem sieve tubes",
+    "xylem vessels",
+    "starch grains",
+    "collenchyma cells"
+   ],
+   "correctIndex": 3,
+   "back": "collenchyma cells",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Collenchyma is thickened at the corners with:",
+   "options": [
+    "protein",
+    "cellulose",
+    "wax",
+    "salt"
+   ],
+   "correctIndex": 1,
+   "back": "cellulose",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cortex of a stem is mainly for:",
+   "options": [
+    "water conduction only",
+    "photosynthesis only",
+    "reproduction",
+    "storage of food"
+   ],
+   "correctIndex": 3,
+   "back": "storage of food",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The innermost layer of the cortex is the:",
+   "options": [
+    "endodermis",
+    "pith",
+    "epidermis",
+    "cambium"
+   ],
+   "correctIndex": 0,
+   "back": "endodermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The endodermis is called a starch sheath because it:",
+   "options": [
+    "produces water",
+    "makes flowers",
+    "contains starch grains and serves as a food reserve",
+    "makes roots"
+   ],
+   "correctIndex": 2,
+   "back": "contains starch grains and serves as a food reserve",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Vascular bundles consist of:",
+   "options": [
+    "epidermis and hypodermis",
+    "xylem and phloem",
+    "pith and root hairs",
+    "cuticle and cortex"
+   ],
+   "correctIndex": 1,
+   "back": "xylem and phloem",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a vascular bundle, the xylem faces the:",
+   "options": [
+    "outer air",
+    "endodermis",
+    "epidermis",
+    "pith"
+   ],
+   "correctIndex": 3,
+   "back": "pith",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a vascular bundle, the phloem faces the:",
+   "options": [
+    "endodermis",
+    "pith",
+    "centre of the root",
+    "leaf surface"
+   ],
+   "correctIndex": 0,
+   "back": "endodermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The vascular bundles are arranged:",
+   "options": [
+    "only at the surface",
+    "in a ring around the central pith",
+    "in a straight line",
+    "randomly in the centre"
+   ],
+   "correctIndex": 1,
+   "back": "in a ring around the central pith",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strip of actively dividing cells between xylem and phloem is the:",
+   "options": [
+    "cuticle",
+    "cortex",
+    "endodermis",
+    "cambium"
+   ],
+   "correctIndex": 3,
+   "back": "cambium",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collenchyma”?",
+   "options": [
+    "supporting tissue with thickened corners",
+    "tissue that stores water only",
+    "tissue of root hairs",
+    "tissue that makes seeds"
+   ],
+   "correctIndex": 0,
+   "back": "supporting tissue with thickened corners",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pith”?",
+   "options": [
+    "root hair zone",
+    "central tissue of the stem",
+    "leaf surface",
+    "outer covering"
+   ],
+   "correctIndex": 1,
+   "back": "central tissue of the stem",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “xylem”?",
+   "options": [
+    "tissue that carries sugars down",
+    "tissue that absorbs light",
+    "tissue that conducts water and minerals",
+    "tissue that makes flowers"
+   ],
+   "correctIndex": 2,
+   "back": "tissue that conducts water and minerals",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phloem”?",
+   "options": [
+    "tissue that transports water only",
+    "outer protective tissue",
+    "tissue that transports food",
+    "storage of starch"
+   ],
+   "correctIndex": 2,
+   "back": "tissue that transports food",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The stem epidermis has a cuticle.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cortex has thick-walled cells only.",
+   "back": "False",
+   "explanation": "It has thin-walled cells.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The endodermis often contains starch grains.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The vascular bundles are scattered randomly.",
+   "back": "False",
+   "explanation": "They are arranged in a ring.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Collenchyma gives mechanical strength.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The innermost layer of the cortex is the ______.",
+   "back": "endodermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The central tissue of the stem is the ______.",
+   "back": "pith",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Xylem is found towards the ______ in a vascular bundle.",
+   "back": "pith",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of the cortex in a stem.",
+   "back": "storage of food in thin-walled, large cells with intercellular spaces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What tissue gives mechanical strength to a dicot stem?",
+   "back": "collenchyma in the hypodermis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how the cuticle helps a stem.",
+   "back": "it reduces transpiration and protects against injury and harmful organisms.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the cambium?",
+   "back": "a strip of actively dividing cells between xylem and phloem.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a vascular bundle?",
+   "back": "a strand of xylem and phloem conducting materials.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The thick cuticle of the stem reduces:",
+   "options": [
+    "respiration",
+    "photosynthesis",
+    "seed production",
+    "transpiration"
+   ],
+   "correctIndex": 3,
+   "back": "transpiration",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The stem epidermis protects against:",
+   "options": [
+    "mechanical injury and harmful organisms",
+    "gravity",
+    "water",
+    "sunlight only"
+   ],
+   "correctIndex": 0,
+   "back": "mechanical injury and harmful organisms",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The hypodermis lies:",
+   "options": [
+    "inside the pith",
+    "above the leaf",
+    "below the epidermis",
+    "inside the xylem"
+   ],
+   "correctIndex": 2,
+   "back": "below the epidermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cortex cells are:",
+   "options": [
+    "very thick-walled",
+    "thin-walled, large, round or oval",
+    "dead and hollow",
+    "needle-shaped"
+   ],
+   "correctIndex": 1,
+   "back": "thin-walled, large, round or oval",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Intercellular spaces in the cortex are for:",
+   "options": [
+    "making flowers",
+    "producing light",
+    "building bones",
+    "storage and gas movement"
+   ],
+   "correctIndex": 3,
+   "back": "storage and gas movement",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The endodermis separates the cortex from the:",
+   "options": [
+    "epidermis",
+    "vascular bundles",
+    "pith only",
+    "cuticle"
+   ],
+   "correctIndex": 1,
+   "back": "vascular bundles",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Starch grains are stored in the:",
+   "options": [
+    "cuticle",
+    "endodermis",
+    "root cap",
+    "xylem vessels"
+   ],
+   "correctIndex": 1,
+   "back": "endodermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Xylem conducts:",
+   "options": [
+    "air",
+    "light",
+    "sugars only",
+    "water and minerals"
+   ],
+   "correctIndex": 3,
+   "back": "water and minerals",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Phloem conducts:",
+   "options": [
+    "water only",
+    "light",
+    "food (sugars)",
+    "air"
+   ],
+   "correctIndex": 2,
+   "back": "food (sugars)",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The central pith of the stem is:",
+   "options": [
+    "the outer skin",
+    "storage tissue",
+    "a petal",
+    "a root hair"
+   ],
+   "correctIndex": 1,
+   "back": "storage tissue",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vascular bundles are:",
+   "options": [
+    "round spheres",
+    "loose powder",
+    "longitudinal strands",
+    "horizontal sheets"
+   ],
+   "correctIndex": 2,
+   "back": "longitudinal strands",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The phloem in a vascular bundle faces the:",
+   "options": [
+    "endodermis",
+    "leaf surface",
+    "centre of the root",
+    "pith"
+   ],
+   "correctIndex": 0,
+   "back": "endodermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cortex stores food.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The pith is in the centre of the stem.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Collenchyma is found in the hypodermis.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The endodermis contains starch grains.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Xylem is found towards the endodermis.",
+   "back": "False",
+   "explanation": "Xylem faces the pith.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The stem outer layer is the ______.",
+   "back": "epidermis",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The vascular bundles form a ______ around the pith.",
+   "back": "ring",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the stem epidermis thickened by cuticle?",
+   "back": "to minimise transpiration and protect the stem.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transpiration”?",
+   "options": [
+    "storage of starch",
+    "absorption of light",
+    "production of seeds",
+    "loss of water vapour from the plant"
+   ],
+   "correctIndex": 3,
+   "back": "loss of water vapour from the plant",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

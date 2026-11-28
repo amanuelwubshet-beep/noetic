@@ -1,0 +1,558 @@
+{
+ "summary": "Physical quantities are either scalars or vectors. Vectors are written algebraically (a bold letter, or a letter with an arrow) and represented graphically as arrows drawn to a scale. Several special vectors are defined: the zero (null) vector, the unit vector, equal vectors and the negative of a vector.",
+ "keyPoints": [
+  "Scalars are specified by magnitude only; vectors by magnitude and direction.",
+  "Algebraically, a vector is a bold letter or a letter with an arrow over it.",
+  "Graphically, the arrow length gives the magnitude and the arrowhead gives the direction.",
+  "A vector drawn to scale needs a stated scale, such as 1 cm = 4 km.",
+  "Zero (null) vector: zero magnitude, no direction. Unit vector: magnitude one.",
+  "Equal vectors share magnitude and direction; a negative vector has equal magnitude and opposite direction."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which of these is a vector quantity?",
+   "options": [
+    "Temperature",
+    "Age",
+    "Force",
+    "Volume"
+   ],
+   "correctIndex": 2,
+   "back": "Force",
+   "explanation": "Force has a magnitude and a direction; the other three are specified by magnitude alone.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a scalar quantity?",
+   "options": [
+    "Force",
+    "Displacement",
+    "Temperature",
+    "Velocity"
+   ],
+   "correctIndex": 2,
+   "back": "Temperature",
+   "explanation": "A scalar is specified only by its magnitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector is specified by:",
+   "options": [
+    "Magnitude only",
+    "Direction only",
+    "Magnitude and direction",
+    "Colour and shape"
+   ],
+   "correctIndex": 2,
+   "back": "Magnitude and direction",
+   "explanation": "Section 1.1 defines a vector by both magnitude and direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A scalar is specified by:",
+   "options": [
+    "Magnitude and direction",
+    "Direction only",
+    "Magnitude only",
+    "Position only"
+   ],
+   "correctIndex": 2,
+   "back": "Magnitude only",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which notation writes a vector algebraically?",
+   "options": [
+    "A bold letter such as A, or an arrow over the letter",
+    "A number with a unit only",
+    "A plain letter with no mark",
+    "A letter in brackets"
+   ],
+   "correctIndex": 0,
+   "back": "A bold letter such as A, or an arrow over the letter",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In S = 50 km, Southwest, what does the expression \"S = 50 km\" designate?",
+   "options": [
+    "Only the direction",
+    "Both magnitude and direction",
+    "The position of the object",
+    "Only the magnitude of the vector"
+   ],
+   "correctIndex": 3,
+   "back": "Only the magnitude of the vector",
+   "explanation": "The text states that S = 50 km designates only the magnitude; the direction is given separately as Southwest.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a graphical vector, what does the length of the arrow represent?",
+   "options": [
+    "The scale only",
+    "The direction",
+    "The time taken",
+    "The magnitude"
+   ],
+   "correctIndex": 3,
+   "back": "The magnitude",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a graphical vector, what does the arrowhead represent?",
+   "options": [
+    "The scale",
+    "The starting point",
+    "The magnitude",
+    "The direction of the vector"
+   ],
+   "correctIndex": 3,
+   "back": "The direction of the vector",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "With the scale 1 cm = 4 km, how long is a 16 km vector on paper?",
+   "options": [
+    "1 cm",
+    "16 cm",
+    "4 cm",
+    "8 cm"
+   ],
+   "correctIndex": 2,
+   "back": "4 cm",
+   "explanation": "16 km ÷ 4 km per cm = 4 cm (Example 1.1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "With the scale 1 cm = 4 km, how long is a 24 km vector on paper?",
+   "options": [
+    "8 cm",
+    "4 cm",
+    "6 cm",
+    "24 cm"
+   ],
+   "correctIndex": 2,
+   "back": "6 cm",
+   "explanation": "24 ÷ 4 = 6 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "With the scale 1 cm = 4 km, how long is an 8 km vector on paper?",
+   "options": [
+    "4 cm",
+    "1 cm",
+    "2 cm",
+    "8 cm"
+   ],
+   "correctIndex": 2,
+   "back": "2 cm",
+   "explanation": "8 ÷ 4 = 2 cm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector has zero magnitude and no direction?",
+   "options": [
+    "An equal vector",
+    "The negative vector",
+    "The unit vector",
+    "The zero (null) vector"
+   ],
+   "correctIndex": 3,
+   "back": "The zero (null) vector",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A unit vector has a magnitude equal to:",
+   "options": [
+    "One",
+    "Ten",
+    "The scale used",
+    "Zero"
+   ],
+   "correctIndex": 0,
+   "back": "One",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two vectors are equal when they have:",
+   "options": [
+    "The same magnitude only",
+    "Opposite directions",
+    "The same direction only",
+    "The same magnitude and the same direction"
+   ],
+   "correctIndex": 3,
+   "back": "The same magnitude and the same direction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two vectors have the same magnitude but opposite directions. Each one is called the ______ of the other.",
+   "options": [
+    "Unit vector",
+    "Null vector",
+    "Equal vector",
+    "Negative"
+   ],
+   "correctIndex": 3,
+   "back": "Negative",
+   "explanation": "The negative of a vector has the same magnitude and the opposite direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is NOT one of the types of vectors listed in the section?",
+   "options": [
+    "Zero vector",
+    "Equal vectors",
+    "Unit vector",
+    "Scalar vector"
+   ],
+   "correctIndex": 3,
+   "back": "Scalar vector",
+   "explanation": "The section lists zero, unit, equal and negative vectors.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tools are used to draw a vector to scale in Activity 1.1?",
+   "options": [
+    "A ruler, a protractor and squared paper",
+    "A thermometer and a balance",
+    "A compass and a calculator",
+    "A ruler only"
+   ],
+   "correctIndex": 0,
+   "back": "A ruler, a protractor and squared paper",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is a scale chosen before drawing a vector to scale?",
+   "options": [
+    "So that the vector points north",
+    "So that the arrow has no head",
+    "So that the vector becomes a scalar",
+    "So that lengths on paper are proportional to real magnitudes"
+   ],
+   "correctIndex": 3,
+   "back": "So that lengths on paper are proportional to real magnitudes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair fully describes a vector?",
+   "options": [
+    "Magnitude 50 km only",
+    "Temperature 50 °C",
+    "Magnitude 50 km and direction Southwest",
+    "Direction Southwest only"
+   ],
+   "correctIndex": 2,
+   "back": "Magnitude 50 km and direction Southwest",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bold letter A, or an arrow over A, is used to represent:",
+   "options": [
+    "A unit vector only",
+    "A scale factor",
+    "A vector algebraically",
+    "A scalar graphically"
+   ],
+   "correctIndex": 2,
+   "back": "A vector algebraically",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which description matches a vector drawn to scale?",
+   "options": [
+    "An arrow whose length shows magnitude and whose head shows direction",
+    "A line of fixed length with no head",
+    "A circle whose radius shows direction",
+    "A number written with a unit"
+   ],
+   "correctIndex": 0,
+   "back": "An arrow whose length shows magnitude and whose head shows direction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A scalar quantity is specified by magnitude and direction.",
+   "back": "False",
+   "explanation": "A scalar has magnitude only; a vector has magnitude and direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The length of a vector arrow in a diagram represents its magnitude.",
+   "back": "True",
+   "explanation": "Geometrically, length is the magnitude and the arrowhead is the direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A unit vector has a magnitude of zero.",
+   "back": "False",
+   "explanation": "A unit vector has a magnitude equal to one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The negative of a vector has the same magnitude but the opposite direction.",
+   "back": "True",
+   "explanation": "That is the definition given in the section.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Age is a vector quantity.",
+   "back": "False",
+   "explanation": "Age is a scalar: it has magnitude only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The expression S = 50 km shows the direction of the displacement.",
+   "back": "False",
+   "explanation": "S = 50 km designates only the magnitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal vectors must have the same magnitude and the same direction.",
+   "back": "True",
+   "explanation": "Equal vectors are defined by these two properties.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A null vector has zero magnitude and no direction.",
+   "back": "True",
+   "explanation": "Zero vector or null vector: zero magnitude and no direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector can be written algebraically with a bold letter.",
+   "back": "True",
+   "explanation": "Algebraically, a vector is represented by a bold letter or an arrow over the letter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume is a vector quantity.",
+   "back": "False",
+   "explanation": "Volume is a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity is a scalar quantity.",
+   "back": "False",
+   "explanation": "Velocity has magnitude and direction, so it is a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A scale must be chosen before a vector is drawn to scale.",
+   "back": "True",
+   "explanation": "Example 1.1 begins by deciding on the scale, for example 1 cm = 4 km.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A vector is specified by its ______ and direction.",
+   "back": "magnitude",
+   "explanation": "A vector has both a magnitude and a direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A scalar is specified only by its ______.",
+   "back": "magnitude",
+   "explanation": "Scalars carry no direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The arrowhead of a graphical vector shows the vector’s ______.",
+   "back": "direction",
+   "explanation": "In a graphical vector, the arrow length is the magnitude and the arrowhead is the direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A vector whose magnitude equals one is called a ______ vector.",
+   "back": "unit",
+   "explanation": "The unit vector has a magnitude of one.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A vector with zero magnitude and no direction is the zero or ______ vector.",
+   "back": "null",
+   "explanation": "Zero vector and null vector are two names for the same vector.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Algebraically, a vector is written with a ______ letter or an arrow over the letter.",
+   "back": "bold",
+   "explanation": "Example: A, written in bold.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "If 1 cm = 4 km, then 16 km is drawn as ______ cm.",
+   "back": "4",
+   "explanation": "16 ÷ 4 = 4 cm, as in Example 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two vectors with the same magnitude and opposite directions are ______ of each other.",
+   "back": "negatives",
+   "explanation": "Each is the negative of the other.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a scalar differ from a vector?",
+   "back": "A scalar is specified only by its magnitude. A vector is specified by its magnitude and its direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two examples of vector quantities.",
+   "back": "Any two of: force, velocity, displacement, weight.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two examples of scalar quantities.",
+   "back": "Any two of: temperature, volume, age.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is a vector represented graphically?",
+   "back": "As an arrow: the length of the arrow shows the magnitude and the arrowhead shows the direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What must a scaled vector diagram state?",
+   "back": "The scale that was used, so the lengths on paper can be converted to real magnitudes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Using the scale 1 cm = 4 km, what does a 3 cm vector represent?",
+   "back": "3 cm × 4 km per cm = 12 km.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these quantities is a vector?",
+   "options": [
+    "Speed of a car",
+    "Displacement of a car",
+    "Mass of a car",
+    "Age of a car"
+   ],
+   "correctIndex": 1,
+   "back": "Displacement of a car",
+   "explanation": "Displacement has magnitude and direction; the others are magnitude only.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these quantities is a scalar?",
+   "options": [
+    "Velocity",
+    "Weight",
+    "Volume",
+    "Force"
+   ],
+   "correctIndex": 2,
+   "back": "Volume",
+   "explanation": "Volume is specified by its magnitude alone.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector arrow shows its direction by the way its head points.",
+   "back": "True",
+   "explanation": "The arrowhead represents the direction of the vector.",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Every quantity in physics is either a scalar or a vector. This section explains how to tell them apart, how to write vectors in symbols, how to draw them on paper, and the special kinds of vectors you will use in the rest of the unit. The skills here are the foundation for vector addition, resolution and motion in two dimensions."
+  },
+  {
+   "heading": "Scalars and vectors",
+   "body": "A scalar is a quantity that has a size (magnitude) only. Temperature, volume, mass and age are scalars: 25 °C, 2 litres and 16 years are complete descriptions on their own.\n\nA vector is a quantity that needs both a magnitude and a direction. Velocity, force, weight and displacement are vectors. Saying \"a car moves at 60 km/h\" is incomplete as a vector statement; \"60 km/h north\" is a complete one.\n\nA useful test: ask whether the answer changes if you turn the object around. Speed does not change; velocity does."
+  },
+  {
+   "heading": "Algebraic notation",
+   "body": "In a textbook, a vector is printed in bold, A, or written as a letter with an arrow above it, A⃗. When you write by hand, the arrow is the usual form.\n\nThe magnitude of a vector is written |A| or simply A without the bold or arrow. For the displacement S = 50 km, Southwest, the expression \"S = 50 km\" gives only the magnitude; the direction is stated separately in words. Writing \"50 km Southwest\" keeps both pieces of information together."
+  },
+  {
+   "heading": "Graphical representation",
+   "body": "A vector is drawn as an arrow. The length of the arrow shows the magnitude, drawn to a chosen scale. The arrowhead shows the direction, and the tail is the starting point.\n\nTo draw a vector to scale:\n1. Choose a scale, for example 1 cm = 4 km.\n2. Convert the magnitude into paper length: 16 km ÷ 4 km per cm = 4 cm.\n3. Draw a straight line of that length in the required direction, using a protractor for angles.\n4. Add the arrowhead and label the vector with its magnitude.\n\nExample 1.1 uses exactly this method for 16 km East. The scale must always be written on the diagram, otherwise the lengths cannot be converted back into real quantities."
+  },
+  {
+   "heading": "Special vectors",
+   "body": "Zero (null) vector: magnitude zero and no direction. It is written 0 and has no arrow length.\n\nUnit vector: a vector whose magnitude is one. A unit vector is used only to show direction, so it has no units of its own.\n\nEqual vectors: vectors with the same magnitude and the same direction. They can be placed anywhere on the diagram; drawing two equal vectors in different positions does not make them different.\n\nNegative of a vector: a vector with the same magnitude as the original but opposite direction. The negative of A is written −A. Negative vectors are essential for subtraction in the next section."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting the scale. A drawn arrow with no scale tells you a direction but no size.\n2. Confusing the magnitude with the vector. The letter A without bold is only the size.\n3. Thinking that equal vectors must start at the same point. They only need the same length and direction.\n4. Calling a vector \"faster\" or \"bigger\" when only its magnitude changes. Changing the direction also changes the vector.\n5. Drawing the arrowhead at the tail. The head always marks the direction the vector points."
+  },
+  {
+   "heading": "Worked idea: sorting quantities",
+   "body": "Review question 2 asks which of force, temperature, volume, velocity, age and weight are vectors. Force, velocity and weight are vectors because each has a direction (a push or pull, a motion, or a downward pull). Temperature, volume and age are scalars. Weight is a vector because it points toward the centre of the Earth."
+  },
+  {
+   "heading": "Why it matters later",
+   "body": "Every later topic in this unit relies on this section. Adding vectors (1.3, 1.4) needs the negative vector and the drawing rules. Resolving vectors into components (1.5) uses the same scale and direction ideas. Two-dimensional motion in Unit 2 uses displacement and velocity as vectors."
+  }
+ ]
+}

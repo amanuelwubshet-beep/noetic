@@ -1,0 +1,555 @@
+{
+ "summary": "A voltmeter measures potential difference and is connected in parallel with the component, with a high resistance so it draws little current. An ammeter measures current and is connected in series, with a low resistance so it does not reduce the current. Interchanging them causes errors or damage.",
+ "keyPoints": [
+  "Voltmeter: parallel, high resistance, measures volts.",
+  "Ammeter: series, low resistance, measures amperes.",
+  "Wrong placement: voltmeter in series reads almost nothing; ammeter in parallel may be damaged."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Knowing the circuit rules is only half of the work: you also need instruments to measure the quantities in a circuit. This section explains how to connect a voltmeter and an ammeter so they measure correctly and do not disturb the circuit. The correct placement is one of the most common exam questions."
+  },
+  {
+   "heading": "The voltmeter",
+   "body": "A voltmeter measures the potential difference across a resistor or any other component with a voltage drop. In the water analogy, a voltmeter is a pressure gauge: it measures the pressure difference between two points, not the flow.\n\nTo measure the potential difference between two points, the voltmeter must be connected in parallel with the part of the circuit being measured. Objects in parallel experience the same potential difference, so the meter reads the voltage across that part. The voltmeter also has a high resistance, so it draws only a tiny current from the main circuit and does not change the voltage it is measuring.\n\nIf a voltmeter were connected in series instead, it would add a very large resistance to the circuit. Almost no current would flow, and the reading would be meaningless (Figure 4.21 shows the correct placement)."
+  },
+  {
+   "heading": "The ammeter",
+   "body": "An ammeter measures the current in a branch. To measure current, the ammeter is connected in series so that the same current that flows through the circuit passes through it. The ammeter has a low resistance so that it does not reduce the current it is measuring.\n\nIf an ammeter were connected in parallel across a source, it would give a path of very low resistance. A large current would flow through the meter, which could damage it and would give no useful reading of the component."
+  },
+  {
+   "heading": "Interchanging the instruments",
+   "body": "Exercise 4.24 asks what happens if the positions of the two instruments are interchanged. The answer:\n- Voltmeter in series: the circuit is almost broken because of its high resistance; current almost stops and the reading is near zero.\n- Ammeter in parallel: a short path forms; large current flows through the meter and it may be damaged.\nEither mistake gives a wrong reading, and the second can cause damage."
+  },
+  {
+   "heading": "Positions in Figure 4.25 (review question 4)",
+   "body": "In a circuit with four possible meter positions, an ammeter belongs in a position in series with the component it is measuring, where the whole branch current passes through it. A voltmeter belongs in a position in parallel with the component whose voltage is needed, across the two points of interest. Check any answer by asking: does the meter carry the current (series) or sit across the voltage (parallel)?"
+  },
+  {
+   "heading": "Multimeters and display types",
+   "body": "A multimeter combines voltmeter, ammeter and ohmmeter functions in one instrument (Figure 4.24). Analog voltmeters show a needle on a scale (Figure 4.22a), and digital voltmeters show the reading as numbers (Figure 4.22b). The symbol for a voltmeter is a circle with V inside, and for an ammeter a circle with A inside (Figure 4.22c)."
+  },
+  {
+   "heading": "Ideal and real meters",
+   "body": "An ideal voltmeter has infinite resistance and an ideal ammeter has zero resistance, so neither changes the circuit. Real meters approximate these values: a good voltmeter has very high resistance and a good ammeter very low resistance. These ideals make the placement rules important."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Putting the ammeter in parallel (dangerous) or the voltmeter in series (no reading).\n2. Forgetting that the voltmeter measures across a component, not through it.\n3. Thinking that a meter’s resistance is unimportant. It matters because it changes what is measured.\n4. Confusing the symbols: V for voltmeter, A for ammeter.\n5. Connecting an ammeter directly across a battery."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A voltmeter measures:",
+   "options": [
+    "Current through a component",
+    "Power of a component",
+    "Resistance of a component",
+    "Potential difference across a component"
+   ],
+   "correctIndex": 3,
+   "back": "Potential difference across a component",
+   "explanation": "Section 4.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An ammeter measures:",
+   "options": [
+    "Charge stored",
+    "Current through a branch",
+    "Potential difference",
+    "Resistance"
+   ],
+   "correctIndex": 1,
+   "back": "Current through a branch",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A voltmeter is connected:",
+   "options": [
+    "Across nothing",
+    "In series with the component",
+    "In series with the battery",
+    "In parallel with the component being measured"
+   ],
+   "correctIndex": 3,
+   "back": "In parallel with the component being measured",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An ammeter is connected:",
+   "options": [
+    "In series with the branch",
+    "In parallel across the battery",
+    "In parallel with the resistor only",
+    "Across the voltmeter"
+   ],
+   "correctIndex": 0,
+   "back": "In series with the branch",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must a voltmeter have a high resistance?",
+   "options": [
+    "So that it is heavy",
+    "So that it glows",
+    "So that it draws minimal current and does not change the circuit",
+    "So that it is cheap"
+   ],
+   "correctIndex": 2,
+   "back": "So that it draws minimal current and does not change the circuit",
+   "explanation": "Section 4.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must an ammeter have a low resistance?",
+   "options": [
+    "So that it glows",
+    "So that it is cheap",
+    "So that it does not reduce the current it measures",
+    "So that it is heavy"
+   ],
+   "correctIndex": 2,
+   "back": "So that it does not reduce the current it measures",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a voltmeter were connected in series, the equivalent resistance would:",
+   "options": [
+    "Become zero",
+    "Stay the same",
+    "Decrease sharply",
+    "Increase and almost no current would flow"
+   ],
+   "correctIndex": 3,
+   "back": "Increase and almost no current would flow",
+   "explanation": "Section text.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If an ammeter were connected in parallel across a battery, it would:",
+   "options": [
+    "Measure the voltage",
+    "Glow",
+    "Measure zero current",
+    "Carry a very large current and could be damaged"
+   ],
+   "correctIndex": 3,
+   "back": "Carry a very large current and could be damaged",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Objects in parallel experience:",
+   "options": [
+    "The same potential difference",
+    "Different voltages always",
+    "The same current",
+    "Zero potential difference"
+   ],
+   "correctIndex": 0,
+   "back": "The same potential difference",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 3: what happens if an ammeter is connected in parallel and a voltmeter in series?",
+   "options": [
+    "Nothing happens",
+    "Both read the same",
+    "Both work normally",
+    "The ammeter may be damaged or read wrongly, and the voltmeter reads almost nothing"
+   ],
+   "correctIndex": 3,
+   "back": "The ammeter may be damaged or read wrongly, and the voltmeter reads almost nothing",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the circuit of Figure 4.25, which position is appropriate for an ammeter?",
+   "options": [
+    "A position in series with the resistor",
+    "Any position",
+    "A position across the battery",
+    "A position in parallel with the resistor only"
+   ],
+   "correctIndex": 0,
+   "back": "A position in series with the resistor",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the circuit of Figure 4.25, which position is appropriate for a voltmeter?",
+   "options": [
+    "A position in series with the battery",
+    "A position in series with the resistor",
+    "A position in parallel with the resistor",
+    "Any position"
+   ],
+   "correctIndex": 2,
+   "back": "A position in parallel with the resistor",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Voltmeters measure in:",
+   "options": [
+    "Ohms",
+    "Coulombs",
+    "Amperes",
+    "Volts"
+   ],
+   "correctIndex": 3,
+   "back": "Volts",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The analogy of a voltmeter in a water circuit is:",
+   "options": [
+    "A flow meter in series",
+    "A tap",
+    "A pump",
+    "A pressure gauge, measuring pressure difference"
+   ],
+   "correctIndex": 3,
+   "back": "A pressure gauge, measuring pressure difference",
+   "explanation": "Section 4.10 text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ideal voltmeter has:",
+   "options": [
+    "Infinite resistance",
+    "No resistance or current",
+    "Zero resistance",
+    "Resistance equal to the circuit"
+   ],
+   "correctIndex": 0,
+   "back": "Infinite resistance",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An ideal ammeter has:",
+   "options": [
+    "Zero resistance",
+    "A large resistance",
+    "Infinite resistance",
+    "The same resistance as the circuit"
+   ],
+   "correctIndex": 0,
+   "back": "Zero resistance",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which instrument should be placed in series?",
+   "options": [
+    "Neither",
+    "The voltmeter",
+    "The ammeter",
+    "Both"
+   ],
+   "correctIndex": 2,
+   "back": "The ammeter",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which instrument should be placed in parallel?",
+   "options": [
+    "The ammeter",
+    "Neither",
+    "Both",
+    "The voltmeter"
+   ],
+   "correctIndex": 3,
+   "back": "The voltmeter",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Connecting an ammeter in series changes the current:",
+   "options": [
+    "Not at all",
+    "A lot, because its resistance is large",
+    "To zero",
+    "Only slightly, because its resistance is small"
+   ],
+   "correctIndex": 3,
+   "back": "Only slightly, because its resistance is small",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Connecting a voltmeter in parallel changes the potential difference:",
+   "options": [
+    "A lot",
+    "Only slightly, because its resistance is large",
+    "To zero",
+    "Not at all"
+   ],
+   "correctIndex": 1,
+   "back": "Only slightly, because its resistance is large",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.24: how should the ammeter and voltmeter be connected in a circuit?",
+   "options": [
+    "Ammeter in parallel, voltmeter in series",
+    "Ammeter in series, voltmeter in parallel",
+    "Both in series",
+    "Both in parallel"
+   ],
+   "correctIndex": 1,
+   "back": "Ammeter in series, voltmeter in parallel",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol of a voltmeter is:",
+   "options": [
+    "A square",
+    "A circle with A inside",
+    "A circle with V inside",
+    "A zigzag line"
+   ],
+   "correctIndex": 2,
+   "back": "A circle with V inside",
+   "explanation": "Figure 4.22(c).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A voltmeter is connected in parallel.",
+   "back": "True",
+   "explanation": "Section 4.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An ammeter is connected in parallel with the component.",
+   "back": "False",
+   "explanation": "It is connected in series.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A voltmeter should have low resistance.",
+   "back": "False",
+   "explanation": "It should have high resistance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An ammeter should have low resistance.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Connecting an ammeter in parallel across a battery is safe.",
+   "back": "False",
+   "explanation": "It can carry a very large current and be damaged.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A multimeter can measure several electrical quantities.",
+   "back": "True",
+   "explanation": "Figure 4.24.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Voltmeters measure current.",
+   "back": "False",
+   "explanation": "They measure potential difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ammeters measure current.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A voltmeter must be connected in ______ with the component.",
+   "back": "parallel",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ammeter must be connected in ______ with the branch.",
+   "back": "series",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A voltmeter should have a ______ resistance.",
+   "back": "high",
+   "explanation": "Section 4.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ammeter should have a ______ resistance.",
+   "back": "low",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Voltmeters measure voltage in ______.",
+   "back": "volts",
+   "explanation": "Section 4.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ammeters measure current in ______.",
+   "back": "amperes",
+   "explanation": "Section 4.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ can measure several electrical quantities.",
+   "back": "multimeter",
+   "explanation": "Figure 4.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the water analogy, a voltmeter is like a ______ gauge.",
+   "back": "pressure",
+   "explanation": "Section 4.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a voltmeter is connected in parallel with a resistor.",
+   "back": "Objects in parallel share the same potential difference, so the voltmeter reads the voltage across the resistor; its high resistance draws little current from the circuit.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why an ammeter is connected in series with a resistor.",
+   "back": "The same current must pass through the ammeter as through the resistor, so it measures the true current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens if an ammeter is connected in parallel?",
+   "back": "It provides a low-resistance path, so most current bypasses the component and a large current may flow through the meter, which can damage it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a voltmeter placed in series barely read anything?",
+   "back": "Its high resistance makes the total resistance very large, so almost no current flows.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between a voltmeter and an ammeter?",
+   "back": "A voltmeter measures potential difference and is placed in parallel with high resistance; an ammeter measures current and is placed in series with low resistance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where does a voltmeter go?",
+   "back": "In parallel with the component.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where does an ammeter go?",
+   "back": "In series with the branch.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why does a voltmeter need high resistance?",
+   "back": "To draw minimal current and not change the circuit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why does an ammeter need low resistance?",
+   "back": "So it does not reduce the current it measures.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What can a multimeter measure?",
+   "back": "Several electrical properties, such as voltage, current and resistance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A voltmeter across a 6 Ω resistor reads 12 V. The current through the resistor is:",
+   "options": [
+    "0.5 A",
+    "72 A",
+    "2 A",
+    "6 A"
+   ],
+   "correctIndex": 2,
+   "back": "2 A",
+   "explanation": "I = V/R = 12/6 = 2 A (the voltmeter itself does not measure current).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A meter connected correctly does not change the circuit much.",
+   "back": "True",
+   "explanation": "A voltmeter has high resistance and an ammeter low resistance.",
+   "difficulty": "easy"
+  }
+ ]
+}

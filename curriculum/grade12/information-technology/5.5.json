@@ -1,0 +1,584 @@
+{
+ "summary": "Network maintenance tools (hardware). Some network problems have hardware causes and solutions. Hardware tools: wire crimpers attach media connectors to cable ends (Figure 5.23); cable testers verify a signal passes through a cable (Figure 5.24); punch-down tools connect wires to a patch panel or punch-down block in a wiring closet (Figure 5.25); tone generators send an electrical signal through one UTP pair to verify signals, often used to confirm phone connectivity (Figure 5.26).",
+ "keyPoints": [
+  "Wire crimper: attach connectors to cables.",
+  "Cable tester: verify a signal passes.",
+  "Punch-down tool: connect wires to a patch panel.",
+  "Tone generator: send signal through a UTP pair."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Network maintenance tools (hardware). Some network problems have hardware causes and solutions. Hardware tools: wire crimpers attach media connectors to cable ends (Figure 5.23); cable testers verify a signal passes through a cable (Figure 5.24); punch-down tools connect wires to a patch panel or punch-down block in a wiring closet (Figure 5.25); tone generators send an electrical signal through one UTP pair to verify signals, often used to confirm phone connectivity (Figure 5.26)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A wire crimper is used to:",
+   "options": [
+    "cut paper",
+    "paint walls",
+    "attach media connectors to cable ends",
+    "clean screens"
+   ],
+   "correctIndex": 2,
+   "back": "attach media connectors to cable ends",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cable tester is used to:",
+   "options": [
+    "verify that a signal is transmitted by a cable",
+    "print documents",
+    "charge phones",
+    "cool a room"
+   ],
+   "correctIndex": 0,
+   "back": "verify that a signal is transmitted by a cable",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A punch-down tool is used in:",
+   "options": [
+    "a car park",
+    "a kitchen",
+    "a wiring closet",
+    "a classroom sink"
+   ],
+   "correctIndex": 2,
+   "back": "a wiring closet",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A punch-down tool connects wires to:",
+   "options": [
+    "a speaker",
+    "a keyboard",
+    "a patch panel or punch-down block",
+    "a monitor"
+   ],
+   "correctIndex": 2,
+   "back": "a patch panel or punch-down block",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tone generator sends a signal through:",
+   "options": [
+    "a glass jar",
+    "a water pipe",
+    "a paper box",
+    "one pair of UTP wires"
+   ],
+   "correctIndex": 3,
+   "back": "one pair of UTP wires",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tone generators are often used to confirm:",
+   "options": [
+    "paint colours",
+    "phone connectivity",
+    "room temperature",
+    "printer ink"
+   ],
+   "correctIndex": 1,
+   "back": "phone connectivity",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.23 shows:",
+   "options": [
+    "a flower",
+    "a wire crimper",
+    "a teapot",
+    "a shoe"
+   ],
+   "correctIndex": 1,
+   "back": "a wire crimper",
+   "explanation": "Figure 5.23.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.24 shows:",
+   "options": [
+    "a UTP cable tester",
+    "a camera",
+    "a bicycle",
+    "a radio"
+   ],
+   "correctIndex": 0,
+   "back": "a UTP cable tester",
+   "explanation": "Figure 5.24.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.25 shows:",
+   "options": [
+    "a cable puncher",
+    "a bowl",
+    "a fish",
+    "a leaf"
+   ],
+   "correctIndex": 0,
+   "back": "a cable puncher",
+   "explanation": "Figure 5.25.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.26 shows:",
+   "options": [
+    "a clock",
+    "a sunrise",
+    "a tone generator",
+    "a drum"
+   ],
+   "correctIndex": 2,
+   "back": "a tone generator",
+   "explanation": "Figure 5.26.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Command-line tools are:",
+   "options": [
+    "only paper tools",
+    "only hardware",
+    "software tools for troubleshooting",
+    "only colours"
+   ],
+   "correctIndex": 2,
+   "back": "software tools for troubleshooting",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Some network problems have:",
+   "options": [
+    "hardware causes and solutions",
+    "only font causes",
+    "no causes",
+    "only colour causes"
+   ],
+   "correctIndex": 0,
+   "back": "hardware causes and solutions",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “media connector”?",
+   "options": [
+    "a printer ink",
+    "a monitor stand",
+    "a keyboard key",
+    "a plug attached to a cable end"
+   ],
+   "correctIndex": 3,
+   "back": "a plug attached to a cable end",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “UTP”?",
+   "options": [
+    "a font type",
+    "unshielded twisted pair cable",
+    "a monitor size",
+    "a printer model"
+   ],
+   "correctIndex": 1,
+   "back": "unshielded twisted pair cable",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “patch panel”?",
+   "options": [
+    "a board where cables are connected in a wiring closet",
+    "a sports board",
+    "a kitchen board",
+    "a painting board"
+   ],
+   "correctIndex": 0,
+   "back": "a board where cables are connected in a wiring closet",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “line tester”?",
+   "options": [
+    "another name for a cable tester",
+    "a mouse",
+    "a paper cutter",
+    "a printer"
+   ],
+   "correctIndex": 0,
+   "back": "another name for a cable tester",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A wire crimper attaches connectors to cables.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A cable tester can find whether cables function.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A punch-down tool is used on a monitor.",
+   "back": "False",
+   "explanation": "It is used on patch panels or blocks.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tone generator sends a signal through UTP wires.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hardware tools cannot help with network problems.",
+   "back": "False",
+   "explanation": "They help diagnose and fix them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cable ______ verifies that a signal is transmitted.",
+   "back": "tester",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ crimper attaches connectors to cables.",
+   "back": "wire",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A punch-down tool is used in a ______ closet.",
+   "back": "wiring",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two hardware network tools and their uses.",
+   "back": "wire crimper (attaches connectors) and cable tester (checks signal).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When would you use a cable tester?",
+   "back": "when diagnosing connectivity problems.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tone generator?",
+   "back": "a device sending a signal through a UTP pair to check wiring.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a punch-down tool?",
+   "back": "a tool connecting wires to a patch panel or punch-down block.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cable crimping is used to:",
+   "options": [
+    "clean keyboards",
+    "cut paper",
+    "make or modify network cables",
+    "paint cables"
+   ],
+   "correctIndex": 2,
+   "back": "make or modify network cables",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A line tester is another name for:",
+   "options": [
+    "cable tester",
+    "tone generator",
+    "punch-down tool",
+    "wire crimper"
+   ],
+   "correctIndex": 0,
+   "back": "cable tester",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Wire crimpers are shown in:",
+   "options": [
+    "Figure 5.23",
+    "Figure 5.20",
+    "Figure 5.5",
+    "Figure 5.17"
+   ],
+   "correctIndex": 0,
+   "back": "Figure 5.23",
+   "explanation": "Figure 5.23.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cable testers are shown in:",
+   "options": [
+    "Figure 5.24",
+    "Figure 5.25",
+    "Figure 5.26",
+    "Figure 5.15"
+   ],
+   "correctIndex": 0,
+   "back": "Figure 5.24",
+   "explanation": "Figure 5.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Punch-down tools are shown in:",
+   "options": [
+    "Figure 5.20",
+    "Figure 5.23",
+    "Figure 5.24",
+    "Figure 5.25"
+   ],
+   "correctIndex": 3,
+   "back": "Figure 5.25",
+   "explanation": "Figure 5.25.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tone generators are shown in:",
+   "options": [
+    "Figure 5.23",
+    "Figure 5.15",
+    "Figure 5.24",
+    "Figure 5.26"
+   ],
+   "correctIndex": 3,
+   "back": "Figure 5.26",
+   "explanation": "Figure 5.26.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tone generator is used to:",
+   "options": [
+    "print pages",
+    "verify signals pass through wires",
+    "cool computers",
+    "paint walls"
+   ],
+   "correctIndex": 1,
+   "back": "verify signals pass through wires",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Punch-down tools make wiring:",
+   "options": [
+    "harder",
+    "slower",
+    "impossible",
+    "easier than doing it by hand"
+   ],
+   "correctIndex": 3,
+   "back": "easier than doing it by hand",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cable testers help diagnose:",
+   "options": [
+    "paint issues",
+    "connectivity issues",
+    "sound issues",
+    "font issues"
+   ],
+   "correctIndex": 1,
+   "back": "connectivity issues",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “media connector”? (2)",
+   "options": [
+    "a printer tray",
+    "a fitting at the end of a cable",
+    "a paint brush",
+    "a screen cover"
+   ],
+   "correctIndex": 1,
+   "back": "a fitting at the end of a cable",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wiring closet”?",
+   "options": [
+    "a sports store",
+    "a paint shop",
+    "a kitchen cupboard",
+    "room where network wiring is terminated"
+   ],
+   "correctIndex": 3,
+   "back": "room where network wiring is terminated",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “signal transmission”?",
+   "options": [
+    "painting a cable",
+    "cutting a cable",
+    "passing a signal along a cable",
+    "folding a cable"
+   ],
+   "correctIndex": 2,
+   "back": "passing a signal along a cable",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardware diagnosis”?",
+   "options": [
+    "finding faults in physical parts",
+    "finding faults in music",
+    "finding faults in paper",
+    "finding faults in food"
+   ],
+   "correctIndex": 0,
+   "back": "finding faults in physical parts",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phone connectivity”?",
+   "options": [
+    "a phone line working correctly",
+    "a phone with no screen",
+    "a phone with no case",
+    "a phone with no battery"
+   ],
+   "correctIndex": 0,
+   "back": "a phone line working correctly",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cable repair”?",
+   "options": [
+    "painting cables",
+    "fixing damaged cables",
+    "folding cables",
+    "hiding cables"
+   ],
+   "correctIndex": 1,
+   "back": "fixing damaged cables",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tone generators can confirm phone connectivity.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wire crimpers are used to test signals.",
+   "back": "False",
+   "explanation": "Cable testers test signals.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cable testers can find whether cables function.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A punch-down block is a wiring tool.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hardware tools have no network role.",
+   "back": "False",
+   "explanation": "They diagnose and fix hardware causes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ generator sends a signal through a UTP pair.",
+   "back": "tone",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A punch-down tool is used to connect wires to a ______ panel.",
+   "back": "patch",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  }
+ ]
+}

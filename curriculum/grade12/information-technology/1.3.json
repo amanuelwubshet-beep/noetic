@@ -1,0 +1,584 @@
+{
+ "summary": "Digital identity management. A digital identity is all information about an individual, organisation or electronic device that exists online, which can be used to create a digital image of a person. Everyone should have a trusted, secure digital identity to access financial, mobile, health and education services. Management involves limiting data given out, avoiding excessive storage, checking and correcting personal data and avoiding redundancy. Identity can be verified through database checks, document checks, biometrics and identity verification. Ethiopia’s National ID project, part of the Digital Ethiopia 2025 strategy, provides a reliable digital identification for all Ethiopians and legal residents.",
+ "keyPoints": [
+  "Digital identity: information about a person or device online.",
+  "Manage identity: limit data, check and correct records.",
+  "Verification: database, document, biometric checks.",
+  "National ID: part of Digital Ethiopia 2025."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Digital identity management. A digital identity is all information about an individual, organisation or electronic device that exists online, which can be used to create a digital image of a person. Everyone should have a trusted, secure digital identity to access financial, mobile, health and education services. Management involves limiting data given out, avoiding excessive storage, checking and correcting personal data and avoiding redundancy. Identity can be verified through database checks, document checks, biometrics and identity verification. Ethiopia’s National ID project, part of the Digital Ethiopia 2025 strategy, provides a reliable digital identification for all Ethiopians and legal residents."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A digital identity is:",
+   "options": [
+    "a collection of information about a person that exists online",
+    "a tree",
+    "a paper passport",
+    "a bank vault"
+   ],
+   "correctIndex": 0,
+   "back": "a collection of information about a person that exists online",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital identity can also describe:",
+   "options": [
+    "only a cloud",
+    "an organisation or an electronic device",
+    "only a planet",
+    "only a rock"
+   ],
+   "correctIndex": 1,
+   "back": "an organisation or an electronic device",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Every individual should have a trusted digital identity to access:",
+   "options": [
+    "fundamental services such as financial, health and education",
+    "only cinemas",
+    "only sports events",
+    "only parks"
+   ],
+   "correctIndex": 0,
+   "back": "fundamental services such as financial, health and education",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Managing digital identity includes:",
+   "options": [
+    "publishing passwords",
+    "giving out all data",
+    "limiting the data a person gives out",
+    "sharing bank PINs"
+   ],
+   "correctIndex": 2,
+   "back": "limiting the data a person gives out",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Avoiding redundant data helps to:",
+   "options": [
+    "lose records",
+    "reduce duplicated and unnecessary records",
+    "raise costs",
+    "increase clutter"
+   ],
+   "correctIndex": 1,
+   "back": "reduce duplicated and unnecessary records",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Users should check:",
+   "options": [
+    "what data is stored about them",
+    "nothing about their data",
+    "only their shoe size",
+    "only their hair colour"
+   ],
+   "correctIndex": 0,
+   "back": "what data is stored about them",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Incorrect personal data should be:",
+   "options": [
+    "corrected",
+    "copied",
+    "ignored",
+    "published"
+   ],
+   "correctIndex": 0,
+   "back": "corrected",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital identity verification includes:",
+   "options": [
+    "car washing",
+    "garden watering",
+    "biometric verification",
+    "bread baking"
+   ],
+   "correctIndex": 2,
+   "back": "biometric verification",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A user can access internet services such as banking after:",
+   "options": [
+    "making a donation",
+    "writing an essay",
+    "joining a club",
+    "proving their identity"
+   ],
+   "correctIndex": 3,
+   "back": "proving their identity",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethiopia’s national digital ID project is part of:",
+   "options": [
+    "a sports league",
+    "a school timetable",
+    "Digital Ethiopia 2025 strategy",
+    "a farming plan"
+   ],
+   "correctIndex": 2,
+   "back": "Digital Ethiopia 2025 strategy",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The National ID aims to provide:",
+   "options": [
+    "a robust and reliable digital identification process",
+    "anonymous identities",
+    "temporary identities",
+    "random identities"
+   ],
+   "correctIndex": 0,
+   "back": "a robust and reliable digital identification process",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For almost every organisation, digital identity management presents:",
+   "options": [
+    "no risks",
+    "only costs",
+    "no opportunities",
+    "significant opportunities and associated risks"
+   ],
+   "correctIndex": 3,
+   "back": "significant opportunities and associated risks",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fingerprint controlled devices are an example of:",
+   "options": [
+    "biometric identity use",
+    "cooking",
+    "painting",
+    "paper filing"
+   ],
+   "correctIndex": 0,
+   "back": "biometric identity use",
+   "explanation": "Section 1.3 figure 1.18.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Identity verification may use:",
+   "options": [
+    "weather apps",
+    "horoscope readings",
+    "database checks and document checks",
+    "fashion catalogues"
+   ],
+   "correctIndex": 2,
+   "back": "database checks and document checks",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital identity management”?",
+   "options": [
+    "growing plants",
+    "controlling how personal online data is used",
+    "cooking food",
+    "building houses"
+   ],
+   "correctIndex": 1,
+   "back": "controlling how personal online data is used",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biometric verification”?",
+   "options": [
+    "identity check using body features",
+    "sound only",
+    "password only",
+    "paper card only"
+   ],
+   "correctIndex": 0,
+   "back": "identity check using body features",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data minimisation”?",
+   "options": [
+    "giving out all data",
+    "publishing data",
+    "sharing every detail",
+    "giving out only necessary data"
+   ],
+   "correctIndex": 3,
+   "back": "giving out only necessary data",
+   "explanation": "Section 1.3 (limiting data).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital footprint”?",
+   "options": [
+    "trail of data a person leaves online",
+    "a shoe print",
+    "a footprint on mud",
+    "a map"
+   ],
+   "correctIndex": 0,
+   "back": "trail of data a person leaves online",
+   "explanation": "Section 1.3 (related idea).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trusted identity”?",
+   "options": [
+    "identity that is hidden",
+    "identity that others can rely on",
+    "identity that is fake",
+    "identity that changes daily"
+   ],
+   "correctIndex": 1,
+   "back": "identity that others can rely on",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “access to services”?",
+   "options": [
+    "being able to use services after identification",
+    "paying fines",
+    "being blocked from services",
+    "losing data"
+   ],
+   "correctIndex": 0,
+   "back": "being able to use services after identification",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “national ID project”?",
+   "options": [
+    "a school club",
+    "a farm",
+    "a sports event",
+    "government programme for citizen identity"
+   ],
+   "correctIndex": 3,
+   "back": "government programme for citizen identity",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital image of a person”?",
+   "options": [
+    "data profile created from online information",
+    "sculpture",
+    "painting",
+    "photo album"
+   ],
+   "correctIndex": 0,
+   "back": "data profile created from online information",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “legal resident”?",
+   "options": [
+    "a visitor from space",
+    "foreign person allowed to live in a country",
+    "a tourist without papers",
+    "a criminal"
+   ],
+   "correctIndex": 1,
+   "back": "foreign person allowed to live in a country",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “citizen digital management”?",
+   "options": [
+    "private sport",
+    "food festival",
+    "national-level effort to improve identity practices",
+    "personal hobby"
+   ],
+   "correctIndex": 2,
+   "back": "national-level effort to improve identity practices",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “security concern”?",
+   "options": [
+    "risk that identity data is misused",
+    "benefit of identity",
+    "proof of height",
+    "proof of wealth"
+   ],
+   "correctIndex": 0,
+   "back": "risk that identity data is misused",
+   "explanation": "Activity 1.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The brainstorming question asks what makes online identities different from physical identities. A key difference is:",
+   "options": [
+    "online identities are collections of data that exist online",
+    "online identities are physical objects",
+    "online identities are fixed for ever",
+    "online identities are paper cards"
+   ],
+   "correctIndex": 0,
+   "back": "online identities are collections of data that exist online",
+   "explanation": "Brainstorming 1.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A digital identity can describe an electronic device.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital identity management should ignore incorrect data.",
+   "back": "False",
+   "explanation": "Incorrect data should be corrected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biometric checks are one way to verify identity.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Users should avoid excessive data storage.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital identity is only for banks.",
+   "back": "False",
+   "explanation": "It also covers health, education and more.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The National ID project serves only foreigners.",
+   "back": "False",
+   "explanation": "It serves all Ethiopians and legal residents.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Redundant data is helpful for identity.",
+   "back": "False",
+   "explanation": "Redundant data should be avoided.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital identity can be verified through document checks.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A digital identity is all information about an individual that exists ______.",
+   "back": "online",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Management involves limiting the data a person gives ______.",
+   "back": "out",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The National ID project started under the Digital Ethiopia ______ strategy.",
+   "back": "2025",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Digital identification can be checked using ______ checks.",
+   "back": "database",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two ways to manage your digital identity safely.",
+   "back": "limit data given, check stored data, correct errors, avoid redundancy (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of the national digital identity programme.",
+   "back": "improves access and quality of digital services (any valid answer).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a digital identity?",
+   "back": "a collection of information about a person, organisation or device that exists online.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is biometric verification?",
+   "back": "identity checking using physical features such as fingerprints.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a digital identity verification method?",
+   "options": [
+    "postal stamping",
+    "paper folding",
+    "bell ringing",
+    "biometric verification"
+   ],
+   "correctIndex": 3,
+   "back": "biometric verification",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The digital identity of a device can be used to:",
+   "options": [
+    "grow plants",
+    "manage and recognise the device online",
+    "bake bread",
+    "build walls"
+   ],
+   "correctIndex": 1,
+   "back": "manage and recognise the device online",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The National ID project is for:",
+   "options": [
+    "only foreign visitors",
+    "only students",
+    "only government staff",
+    "all Ethiopians and legal residents"
+   ],
+   "correctIndex": 3,
+   "back": "all Ethiopians and legal residents",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital identity management includes avoiding:",
+   "options": [
+    "any storage",
+    "encryption",
+    "excessive use of storage",
+    "backups"
+   ],
+   "correctIndex": 2,
+   "back": "excessive use of storage",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A bank checks a customer’s identity to:",
+   "options": [
+    "sell customers’ data",
+    "delete accounts",
+    "protect services and accounts",
+    "lose records"
+   ],
+   "correctIndex": 2,
+   "back": "protect services and accounts",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital identity is only a passport number.",
+   "back": "False",
+   "explanation": "It is a collection of information about a person.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "National digital ID supports access to services.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one risk of poor digital identity management.",
+   "back": "misuse of personal data or identity theft.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "summary": "Acceleration is the rate of change of velocity. Average acceleration is the change in velocity divided by the time taken, in m/s². It is non-zero whenever speed or direction changes. Instantaneous acceleration is found the same way as instantaneous velocity.",
+ "keyPoints": [
+  "a_av = (v − v₀)/(t − t₀), in m/s².",
+  "Acceleration occurs when speed or direction changes.",
+  "Speeding up: acceleration along the motion. Slowing down: acceleration opposite the motion.",
+  "Instantaneous acceleration is the limit of Δv/Δt as Δt → 0.",
+  "For uniformly accelerated motion, average and instantaneous acceleration are equal."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Average acceleration is defined as:",
+   "options": [
+    "The change in velocity divided by the time taken",
+    "Distance divided by speed",
+    "The change in displacement divided by time",
+    "Velocity multiplied by time"
+   ],
+   "correctIndex": 0,
+   "back": "The change in velocity divided by the time taken",
+   "explanation": "Equation 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Equation 2.5, what does v₀ stand for?",
+   "options": [
+    "The displacement",
+    "The average velocity",
+    "The final velocity",
+    "The initial velocity"
+   ],
+   "correctIndex": 3,
+   "back": "The initial velocity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Equation 2.5, what does t − t₀ represent?",
+   "options": [
+    "The final position",
+    "The total distance",
+    "The average speed",
+    "The time over which the velocity changes"
+   ],
+   "correctIndex": 3,
+   "back": "The time over which the velocity changes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In SI units, acceleration is measured in:",
+   "options": [
+    "m/s",
+    "m",
+    "km/h only",
+    "m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "m/s²",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of average acceleration is:",
+   "options": [
+    "Always opposite to motion",
+    "The direction of the change in velocity",
+    "Always the direction of motion",
+    "Always upward"
+   ],
+   "correctIndex": 1,
+   "back": "The direction of the change in velocity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object speeds up. Its acceleration is:",
+   "options": [
+    "Zero",
+    "Perpendicular to its motion",
+    "Opposite to its motion",
+    "In the direction the object is moving"
+   ],
+   "correctIndex": 3,
+   "back": "In the direction the object is moving",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object slows down. Its acceleration is:",
+   "options": [
+    "Perpendicular to the motion",
+    "In the direction it is moving",
+    "Zero",
+    "Opposite to the direction it is moving"
+   ],
+   "correctIndex": 3,
+   "back": "Opposite to the direction it is moving",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the common name for slowing down?",
+   "options": [
+    "Deceleration",
+    "Friction",
+    "Acceleration in the same direction",
+    "Inertia"
+   ],
+   "correctIndex": 0,
+   "back": "Deceleration",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Acceleration occurs whenever an object:",
+   "options": [
+    "Moves at constant velocity",
+    "Has zero mass",
+    "Speeds up, slows down or changes direction",
+    "Is at rest"
+   ],
+   "correctIndex": 2,
+   "back": "Speeds up, slows down or changes direction",
+   "explanation": "Key concept in 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The light train in Figure 2.5 decelerates as it enters a station. Its acceleration is:",
+   "options": [
+    "Zero",
+    "In its direction of motion",
+    "Opposite to its direction of motion",
+    "Perpendicular"
+   ],
+   "correctIndex": 2,
+   "back": "Opposite to its direction of motion",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous acceleration is found by:",
+   "options": [
+    "Dividing distance by mass",
+    "Multiplying velocity by time",
+    "Letting Δt approach zero in Δv/Δt",
+    "Adding the velocities"
+   ],
+   "correctIndex": 2,
+   "back": "Letting Δt approach zero in Δv/Δt",
+   "explanation": "Equation 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For uniformly accelerated motion, the average and instantaneous acceleration are:",
+   "options": [
+    "Opposite in sign",
+    "The same",
+    "Always different",
+    "Always zero"
+   ],
+   "correctIndex": 1,
+   "back": "The same",
+   "explanation": "Exercise 2.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car accelerates from rest to 75 km/h in 5 s. What is its average acceleration in km/h per second?",
+   "options": [
+    "15 km/h per s",
+    "0.2 km/h per s",
+    "75 km/h per s",
+    "5 km/h per s"
+   ],
+   "correctIndex": 0,
+   "back": "15 km/h per s",
+   "explanation": "Example 2.5: (75 − 0)/5 = 15 km/h per s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "75 km/h is equal to about:",
+   "options": [
+    "270 m/s",
+    "21 m/s",
+    "5 m/s",
+    "75 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "21 m/s",
+   "explanation": "75 km/h × 1000/3600 ≈ 20.8 m/s, rounded to 21 m/s in the text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The car in Example 2.5 has an average acceleration of about:",
+   "options": [
+    "0.2 m/s²",
+    "4.2 m/s²",
+    "21 m/s²",
+    "15 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "4.2 m/s²",
+   "explanation": "21 m/s ÷ 5 s ≈ 4.2 m/s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A race horse goes from rest to 15.0 m/s due west in 1.80 s. Its average acceleration is about:",
+   "options": [
+    "8.3 m/s² west",
+    "15 m/s² east",
+    "0.12 m/s² west",
+    "27 m/s² west"
+   ],
+   "correctIndex": 0,
+   "back": "8.3 m/s² west",
+   "explanation": "15.0 ÷ 1.80 ≈ 8.3 m/s², in the direction of motion (west).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity changes when an object accelerates?",
+   "options": [
+    "Mass",
+    "Velocity",
+    "Reference point",
+    "Time"
+   ],
+   "correctIndex": 1,
+   "back": "Velocity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If an object moves at constant velocity, its acceleration is:",
+   "options": [
+    "Negative",
+    "Equal to velocity",
+    "Zero",
+    "Positive"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A car moving in the positive x direction speeds up. The sign of its acceleration is:",
+   "options": [
+    "Undefined",
+    "Negative",
+    "Zero",
+    "Positive"
+   ],
+   "correctIndex": 3,
+   "back": "Positive",
+   "explanation": "Review question 2 (a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car moving in the positive x direction slows down. The sign of its acceleration is:",
+   "options": [
+    "Undefined",
+    "Zero",
+    "Positive",
+    "Negative"
+   ],
+   "correctIndex": 3,
+   "back": "Negative",
+   "explanation": "Review question 2 (b).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a unit of acceleration?",
+   "options": [
+    "m/s²",
+    "m/s",
+    "kg",
+    "km/h only"
+   ],
+   "correctIndex": 0,
+   "back": "m/s²",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous acceleration is:",
+   "options": [
+    "The distance over time",
+    "The average over a whole trip",
+    "The acceleration at a specific instant",
+    "The velocity alone"
+   ],
+   "correctIndex": 2,
+   "back": "The acceleration at a specific instant",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is the rate of change of velocity.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration occurs only when an object speeds up.",
+   "back": "False",
+   "explanation": "It also occurs when an object slows down or changes direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A car moving at constant speed around a bend is accelerating.",
+   "back": "True",
+   "explanation": "Changing direction is a change in velocity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Deceleration is acceleration opposite to the direction of motion.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The SI unit of acceleration is m/s.",
+   "back": "False",
+   "explanation": "It is m/s².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For uniformly accelerated motion, average and instantaneous acceleration are equal.",
+   "back": "True",
+   "explanation": "Exercise 2.11 answer in the text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The direction of average acceleration is the direction of the change in velocity.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object at rest can have acceleration.",
+   "back": "True",
+   "explanation": "When it starts to move, it accelerates from rest (as in Example 2.5).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Average acceleration is the change in velocity divided by the time ______.",
+   "back": "taken",
+   "explanation": "Equation 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of acceleration is metres per second ______.",
+   "back": "squared",
+   "explanation": "m/s².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When an object slows down, its acceleration is ______ to its direction of motion.",
+   "back": "opposite",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The process of slowing down is called ______.",
+   "back": "deceleration",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Instantaneous acceleration is found by making Δt approach ______.",
+   "back": "zero",
+   "explanation": "Equation 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 2.5, the car goes from rest to 75 km/h in ______ seconds.",
+   "back": "5",
+   "explanation": "Given in the example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "75 km/h is about ______ m/s.",
+   "back": "21",
+   "explanation": "Text value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An object at constant velocity has an acceleration of ______.",
+   "back": "zero",
+   "explanation": "No change in velocity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between average and instantaneous acceleration?",
+   "back": "Average acceleration uses the change in velocity over a time interval; instantaneous acceleration is the value at one instant, found as Δt tends to zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the train in Figure 2.5 accelerating even though it is slowing down?",
+   "back": "Acceleration is any change in velocity, including slowing down, so its acceleration points opposite to its motion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A car goes from rest to 75 km/h in 5 s. Find its average acceleration in m/s².",
+   "back": "About 4.2 m/s², from 20.8 m/s ÷ 5 s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A horse goes from rest to 15.0 m/s west in 1.80 s. Find its average acceleration.",
+   "back": "About 8.3 m/s² west.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What sign is the acceleration of a car moving in the positive direction when it slows down?",
+   "back": "Negative, because the acceleration is opposite to the direction of motion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is acceleration?",
+   "back": "The rate of change of velocity in a given time interval.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Equation 2.5?",
+   "back": "a_av = Δv/Δt = (v − v₀)/(t − t₀).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is deceleration?",
+   "back": "Acceleration opposite to the direction of motion, which slows an object down.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When does an object accelerate?",
+   "back": "Whenever it speeds up, slows down or changes direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is instantaneous acceleration?",
+   "back": "The acceleration at a specific instant, the limit of Δv/Δt as Δt approaches zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A car’s velocity changes from 10 m/s to 20 m/s in 2 s. Its average acceleration is:",
+   "options": [
+    "5 m/s²",
+    "15 m/s²",
+    "10 m/s²",
+    "0.1 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "5 m/s²",
+   "explanation": "(20 − 10)/2 = 5 m/s².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration and velocity must always point in the same direction.",
+   "back": "False",
+   "explanation": "Acceleration can point opposite to the velocity when an object slows down.",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Velocity describes how position changes. Acceleration describes how velocity changes. This section defines acceleration, explains why it can mean speeding up, slowing down or turning, and gives the units and worked examples that are used in the equations of section 2.4."
+  },
+  {
+   "heading": "Average acceleration",
+   "body": "Average acceleration is the change in velocity divided by the time interval over which the change happens:\n\na_av = Δv / Δt = (v − v₀) / (t − t₀)  (Equation 2.5)\n\nwhere v₀ is the initial velocity and v the final velocity. The SI unit is metres per second squared (m/s²), because velocity is in m/s and time in s.\n\nBecause velocity is a vector, a change in velocity can come from a change in speed, a change in direction, or both."
+  },
+  {
+   "heading": "Direction of acceleration",
+   "body": "The direction of acceleration is the direction of the change in velocity, not necessarily the direction of motion.\n\n- Speeding up: acceleration points the same way as the motion. A cyclist who starts pedalling accelerates forward.\n- Slowing down (deceleration): acceleration points opposite to the motion. The light train in Figure 2.5 decelerates as it enters the station, so its acceleration points back, against its direction of travel.\n- Changing direction: even at constant speed, a turning object accelerates, because its velocity vector changes direction."
+  },
+  {
+   "heading": "Instantaneous acceleration",
+   "body": "Instantaneous acceleration is the acceleration at one moment. It is found by making the time interval shrink towards zero:\n\na = Δv / Δt as Δt → 0  (Equation 2.6)\n\nThis is the same process used for instantaneous velocity in section 2.2. For uniformly accelerated motion, the acceleration is constant, so the average and instantaneous accelerations are equal (Exercise 2.11)."
+  },
+  {
+   "heading": "Example 2.5: a car from rest",
+   "body": "A car starts from rest and reaches 75 km/h in 5 s.\n\nAverage acceleration = (75 − 0) km/h / 5 s = 15 km/h per second. This means the velocity increases by 15 km/h each second on average.\n\nTo use SI units, convert: 75 km/h × (1000 m / 1 km) × (1 h / 3600 s) ≈ 20.8 m/s, which the text rounds to 21 m/s. Then a = 20.8 / 5 ≈ 4.2 m/s²."
+  },
+  {
+   "heading": "Example: race horse (review question 3)",
+   "body": "A horse goes from rest to 15.0 m/s due west in 1.80 s. Its average acceleration is 15.0 / 1.80 ≈ 8.3 m/s², directed west, the same direction as its velocity."
+  },
+  {
+   "heading": "Signs and direction",
+   "body": "Choose a positive direction first. A car moving in the positive x direction has:\n- positive acceleration when it speeds up (review question 2a)\n- negative acceleration when it slows down (review question 2b)\n\nNegative acceleration does not always mean slowing down. If the velocity itself is negative and the object speeds up, the acceleration is negative. Always check the sign of the velocity as well."
+  },
+  {
+   "heading": "Activity 2.3",
+   "body": "Estimate your maximum running speed and the average acceleration you need to reach it from rest. Then design an experiment to test your estimate, including the equations you would use. This activity links acceleration to the equations in section 2.4."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Saying acceleration is always in the direction of motion. It is only when speeding up.\n2. Forgetting to convert km/h into m/s when the answer must be in SI units.\n3. Treating zero acceleration as zero velocity. A moving object at constant velocity has zero acceleration.\n4. Thinking that an object at constant speed around a bend has zero acceleration."
+  }
+ ]
+}

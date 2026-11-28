@@ -1,0 +1,593 @@
+{
+ "summary": "The oxidation-number-change method balances redox equations by electron bookkeeping: assign oxidation numbers, find the atoms that change, connect them and record the change, scale the coefficients so total increase equals total decrease, then balance the remaining elements.",
+ "keyPoints": [
+  "Assign oxidation numbers to every atom.",
+  "Connect the changing atoms and record the change.",
+  "Multiply to equalise total increase and total decrease.",
+  "Finish by balancing other elements and checking."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Some redox equations are difficult to balance by inspection. This method uses the change in oxidation number to find the coefficients systematically."
+  },
+  {
+   "heading": "The five steps",
+   "body": "1. Assign oxidation numbers above every atom. 2. Identify the atoms oxidised and reduced. 3. Connect the changing atoms with a line and write the change. 4. Use coefficients so that the total increase equals the total decrease, using the least common multiple of the changes. 5. Balance remaining elements and check."
+  },
+  {
+   "heading": "Worked example: Fe₂O₃ + CO",
+   "body": "Fe goes from +3 to 0 (decrease 3 per atom, 2 atoms, total 6). C goes from +2 to +4 (increase 2 per atom). The LCM of 2 and 3 is 6, so CO is multiplied by 3 and the iron product by 2. The result is Fe₂O₃ + 3CO → 2Fe + 3CO₂, which balances iron, carbon and oxygen."
+  },
+  {
+   "heading": "Remaining elements",
+   "body": "Once the redox species are balanced, check other elements such as oxygen. Sometimes a species not involved in the redox change needs a coefficient."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using a wrong oxidation number in the first step. 2. Multiplying the wrong side. 3. Changing a subscript. 4. Forgetting to recheck the atoms that were not involved."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The oxidation number of an element in its elemental form is always:",
+   "options": [
+    "+1",
+    "−1",
+    "Zero",
+    "Variable"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the oxidation-number-change method, the first step after assigning numbers is:",
+   "options": [
+    "Identify the atoms oxidised and reduced",
+    "Count mass",
+    "Add water",
+    "Balance hydrogen"
+   ],
+   "correctIndex": 0,
+   "back": "Identify the atoms oxidised and reduced",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A line in the oxidation-number-change method connects:",
+   "options": [
+    "Any two atoms",
+    "Products only",
+    "The atoms that change oxidation number",
+    "Molecules only"
+   ],
+   "correctIndex": 2,
+   "back": "The atoms that change oxidation number",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Fe₂O₃ + CO, the increase for C is multiplied by 3 and the decrease for Fe by 2 because:",
+   "options": [
+    "It is a convention",
+    "Fe needs 3 atoms",
+    "CO needs 2 molecules",
+    "The LCM of 2 and 3 is 6, making both totals 6"
+   ],
+   "correctIndex": 3,
+   "back": "The LCM of 2 and 3 is 6, making both totals 6",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "After coefficients are placed in an oxidation-number-change balance, you must:",
+   "options": [
+    "Remove the coefficients",
+    "Add a new product",
+    "Check each element is balanced",
+    "Stop immediately"
+   ],
+   "correctIndex": 2,
+   "back": "Check each element is balanced",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A coefficient may be needed for a species not involved in the redox change to:",
+   "options": [
+    "Change the oxidation numbers",
+    "Change the mass",
+    "Remove a product",
+    "Balance the remaining atoms"
+   ],
+   "correctIndex": 3,
+   "back": "Balance the remaining atoms",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, the coefficient of Fe is 2 because:",
+   "options": [
+    "Carbon is 3",
+    "Fe₂O₃ has two oxygens",
+    "The iron count on the right must match the 2 Fe on the left",
+    "It is always 2"
+   ],
+   "correctIndex": 2,
+   "back": "The iron count on the right must match the 2 Fe on the left",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The subscript 2 in Fe₂O₃ indicates:",
+   "options": [
+    "Two electrons",
+    "Two formula units",
+    "Two iron atoms per formula unit",
+    "Two oxygen molecules"
+   ],
+   "correctIndex": 2,
+   "back": "Two iron atoms per formula unit",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the oxidation-number-change method, the oxidation increase must be matched with the reduction decrease.",
+   "back": "True",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coefficients are placed in front of formulas, not in subscripts.",
+   "back": "True",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The oxidation number of carbon changes from +2 to ______ in CO → CO₂.",
+   "back": "+4",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Balance Mg + HCl → MgCl₂ + H₂ by the oxidation-number-change method.",
+   "back": "Mg + 2HCl → MgCl₂ + H₂. Mg increases by 2, H decreases by 1 per atom, two H atoms are reduced, so the coefficient of HCl is 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the subscript of a formula never changed during balancing?",
+   "back": "Because changing it would change the substance itself; only coefficients may be changed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the oxidation-number-change method?",
+   "back": "A method for balancing redox reactions using oxidation number changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an atom that is oxidised?",
+   "back": "An atom whose oxidation number increases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an atom that is reduced?",
+   "back": "An atom whose oxidation number decreases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the oxidation-number-change method, the first step is:",
+   "options": [
+    "Remove oxygen",
+    "Multiply all coefficients",
+    "Add H₂O",
+    "Assign oxidation numbers to each atom"
+   ],
+   "correctIndex": 3,
+   "back": "Assign oxidation numbers to each atom",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For Fe₂O₃ + CO → Fe + CO₂, the C atom changes from +2 to +4. Its increase per atom is:",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Fe₂O₃ + CO → Fe + CO₂, the Fe atom changes from +3 to 0. Its decrease per atom is:",
+   "options": [
+    "6",
+    "2",
+    "1",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Fe₂O₃ + CO, the LCM used to equalise changes is:",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Fe₂O₃ + CO, the coefficient placed in front of CO is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Fe₂O₃ + CO, the coefficient placed in front of Fe is:",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Balanced: Fe₂O₃ + 3CO → 2Fe + 3CO₂. How many O atoms are on each side?",
+   "options": [
+    "6 on the left (3 in Fe₂O₃ + 3 in CO) and 6 on the right (3 × 2 in CO₂)",
+    "4 each side",
+    "3 each side",
+    "9 each side"
+   ],
+   "correctIndex": 0,
+   "back": "6 on the left (3 in Fe₂O₃ + 3 in CO) and 6 on the right (3 × 2 in CO₂)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O, copper changes from 0 to +2. Its increase per atom is:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In that equation, nitrogen in HNO₃ (+5) changes to NO (+2). Its decrease per atom is:",
+   "options": [
+    "3",
+    "5",
+    "1",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The LCM of 2 and 3 used in the Cu + HNO₃ balance is:",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "6"
+   ],
+   "correctIndex": 3,
+   "back": "6",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O, the coefficient of Cu is:",
+   "options": [
+    "8",
+    "1",
+    "2",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In that balanced equation, the coefficient of HNO₃ is:",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In that balanced equation, the coefficient of NO is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced equation, the coefficient of H₂O is:",
+   "options": [
+    "8",
+    "4",
+    "2",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In MnO₂ + HCl → MnCl₂ + Cl₂ + H₂O, manganese changes from +4 to +2. Its decrease per atom is:",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In that equation, chlorine in HCl (−1) changes to Cl₂ (0). Its increase per Cl atom is:",
+   "options": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O, the coefficient of HCl is:",
+   "options": [
+    "8",
+    "1",
+    "4",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In I₂ + H₂S → S + 2HI, sulphur changes from −2 to 0. Its increase per atom is:",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In I₂ + H₂S → S + 2HI, iodine changes from 0 to −1. Its decrease per atom is:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Balancing I₂ + H₂S → S + 2HI requires the LCM of 2 and 1, which is:",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced equation I₂ + H₂S → S + 2HI, the coefficient of I₂ is:",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced equation I₂ + H₂S → S + 2HI, the coefficient of H₂S is:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The oxidation-number-change method is based on the difference in oxidation numbers.",
+   "back": "True",
+   "explanation": "Section 1.4.4 first sentence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coefficients from the method must be applied to the whole formula, including the other elements.",
+   "back": "True",
+   "explanation": "Section 1.4.4 example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "After the method, other elements may still need coefficients.",
+   "back": "True",
+   "explanation": "Section 1.4.4 step 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The LCM of the two changes is used to scale the two half-changes.",
+   "back": "True",
+   "explanation": "Section 1.4.4 step 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation number changes can be fractional in this method.",
+   "back": "False",
+   "explanation": "Typical changes here are whole numbers.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the balanced Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O, the coefficient of nitric acid is ______.",
+   "back": "8",
+   "explanation": "Balanced example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For Fe₂O₃ + CO, the LCM used is ______.",
+   "back": "6",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The increase for carbon in CO → CO₂ is ______ per atom.",
+   "back": "2",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Balance Fe₂O₃ + CO → Fe + CO₂ using the oxidation-number-change method and state the result.",
+   "back": "Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the LCM of the changes used rather than the changes themselves?",
+   "back": "To find the smallest common total of electrons transferred, so both sides match with whole-number coefficients.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "After scaling, what must you check?",
+   "back": "That every element, including those not involved in the redox change, has equal atoms on both sides.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain step 3 of the method.",
+   "back": "Connect the atoms that change oxidation number with a line and write the change on it.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

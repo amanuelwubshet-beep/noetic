@@ -1,0 +1,585 @@
+{
+ "summary": "Angle properties of circles. Central angle: vertex at the centre; its measure equals the measure of its intercepted arc. Inscribed angle: vertex on the circle. Theorem 5.6: an inscribed angle is half the central angle intercepting the same arc, so θ = 2a. Consequences: inscribed angles on the same arc are equal; an angle in a semicircle is 90°; opposite angles of a cyclic quadrilateral sum to 180°. Example: a minor arc of 82° is subtended by a central angle of 82° and an inscribed angle of 41°. Tangent: a tangent to a circle is perpendicular to the radius at the point of contact. Major arc and minor arc are the two parts of a circle between two points.",
+ "keyPoints": [
+  "Central angle equals its arc measure.",
+  "Inscribed angle is half the central angle on the same arc.",
+  "Inscribed angles on the same arc are equal.",
+  "Angle in a semicircle is 90°.",
+  "Opposite angles of a cyclic quadrilateral sum to 180°."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Angle properties of circles. Central angle: vertex at the centre; its measure equals the measure of its intercepted arc. Inscribed angle: vertex on the circle. Theorem 5.6: an inscribed angle is half the central angle intercepting the same arc, so θ = 2a. Consequences: inscribed angles on the same arc are equal; an angle in a semicircle is 90°; opposite angles of a cyclic quadrilateral sum to 180°. Example: a minor arc of 82° is subtended by a central angle of 82° and an inscribed angle of 41°. Tangent: a tangent to a circle is perpendicular to the radius at the point of contact. Major arc and minor arc are the two parts of a circle between two points."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A central angle has its vertex at:",
+   "options": [
+    "the centre of the circle",
+    "outside the circle",
+    "a point on the circle",
+    "the midpoint of a chord"
+   ],
+   "correctIndex": 0,
+   "back": "the centre of the circle",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An inscribed angle has its vertex:",
+   "options": [
+    "at the centre",
+    "on the circle",
+    "outside the circle",
+    "at the midpoint of the arc"
+   ],
+   "correctIndex": 1,
+   "back": "on the circle",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The measure of a central angle equals the measure of:",
+   "options": [
+    "twice the arc",
+    "half the arc",
+    "its intercepted arc",
+    "the chord"
+   ],
+   "correctIndex": 2,
+   "back": "its intercepted arc",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An inscribed angle is ______ the central angle on the same arc.",
+   "options": [
+    "three times",
+    "equal to",
+    "half",
+    "twice"
+   ],
+   "correctIndex": 2,
+   "back": "half",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a minor arc measures 82°, the inscribed angle on it measures:",
+   "options": [
+    "164°",
+    "82°",
+    "98°",
+    "41°"
+   ],
+   "correctIndex": 3,
+   "back": "41°",
+   "explanation": "Example in 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If an inscribed angle measures 35°, the central angle on the same arc measures:",
+   "options": [
+    "17.5°",
+    "70°",
+    "145°",
+    "35°"
+   ],
+   "correctIndex": 1,
+   "back": "70°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle inscribed in a semicircle measures:",
+   "options": [
+    "60°",
+    "45°",
+    "180°",
+    "90°"
+   ],
+   "correctIndex": 3,
+   "back": "90°",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Inscribed angles subtending the same arc are:",
+   "options": [
+    "always 90°",
+    "equal",
+    "complementary",
+    "supplementary"
+   ],
+   "correctIndex": 1,
+   "back": "equal",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Opposite angles of a cyclic quadrilateral sum to:",
+   "options": [
+    "270°",
+    "180°",
+    "360°",
+    "90°"
+   ],
+   "correctIndex": 1,
+   "back": "180°",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tangent to a circle is perpendicular to:",
+   "options": [
+    "the radius at the point of contact",
+    "the diameter at the centre",
+    "the other tangent",
+    "the chord"
+   ],
+   "correctIndex": 0,
+   "back": "the radius at the point of contact",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A major arc is:",
+   "options": [
+    "the shorter arc",
+    "a radius",
+    "the longer arc between two endpoints",
+    "a chord"
+   ],
+   "correctIndex": 2,
+   "back": "the longer arc between two endpoints",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A minor arc is:",
+   "options": [
+    "a diameter",
+    "a tangent",
+    "the shorter arc between two endpoints",
+    "the longer arc"
+   ],
+   "correctIndex": 2,
+   "back": "the shorter arc between two endpoints",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a central angle measures 120°, the inscribed angle on the same arc measures:",
+   "options": [
+    "120°",
+    "60°",
+    "30°",
+    "240°"
+   ],
+   "correctIndex": 1,
+   "back": "60°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a central angle measures 100°, the inscribed angle on the same arc measures:",
+   "options": [
+    "50°",
+    "200°",
+    "100°",
+    "25°"
+   ],
+   "correctIndex": 0,
+   "back": "50°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a cyclic quadrilateral one angle is 70°. The opposite angle is:",
+   "options": [
+    "70°",
+    "20°",
+    "110°",
+    "290°"
+   ],
+   "correctIndex": 2,
+   "back": "110°",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a cyclic quadrilateral one angle is 95°. The opposite angle is:",
+   "options": [
+    "85°",
+    "175°",
+    "95°",
+    "265°"
+   ],
+   "correctIndex": 0,
+   "back": "85°",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two inscribed angles on the same arc are 48° and x. The value of x is:",
+   "options": [
+    "48°",
+    "96°",
+    "24°",
+    "132°"
+   ],
+   "correctIndex": 0,
+   "back": "48°",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A triangle inscribed with a diameter as one side has angle at the third vertex equal to:",
+   "options": [
+    "60°",
+    "90°",
+    "180°",
+    "45°"
+   ],
+   "correctIndex": 1,
+   "back": "90°",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle between a tangent and radius at the point of contact is:",
+   "options": [
+    "180°",
+    "90°",
+    "60°",
+    "45°"
+   ],
+   "correctIndex": 1,
+   "back": "90°",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the central angle is 180°, the arc is:",
+   "options": [
+    "a major arc of 360°",
+    "a minor arc",
+    "a chord",
+    "a semicircle"
+   ],
+   "correctIndex": 3,
+   "back": "a semicircle",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inscribed angle on a semicircle is:",
+   "options": [
+    "a right angle",
+    "acute",
+    "obtuse",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "a right angle",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a central angle?",
+   "options": [
+    "an angle with vertex on the circle",
+    "an angle formed by two radii",
+    "an angle formed by two chords outside",
+    "an angle formed by a tangent and chord"
+   ],
+   "correctIndex": 1,
+   "back": "an angle formed by two radii",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an inscribed angle?",
+   "options": [
+    "an angle of a tangent",
+    "an angle formed by two chords meeting on the circle",
+    "an angle at the centre",
+    "an angle outside the circle"
+   ],
+   "correctIndex": 1,
+   "back": "an angle formed by two chords meeting on the circle",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a cyclic quadrilateral?",
+   "options": [
+    "a square only",
+    "a quadrilateral with two parallel sides only",
+    "a quadrilateral with all vertices on a circle",
+    "a quadrilateral with a circle inside it"
+   ],
+   "correctIndex": 2,
+   "back": "a quadrilateral with all vertices on a circle",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a central angle is x and the inscribed angle on the same arc is y, then:",
+   "options": [
+    "x = 2y",
+    "y = 2x",
+    "x = y",
+    "x + y = 180"
+   ],
+   "correctIndex": 0,
+   "back": "x = 2y",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An inscribed angle is half its central angle on the same arc.",
+   "back": "True",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An angle in a semicircle is 45°.",
+   "back": "False",
+   "explanation": "It is 90°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tangent is perpendicular to the radius at the point of contact.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Opposite angles of a cyclic quadrilateral are equal.",
+   "back": "False",
+   "explanation": "They sum to 180°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inscribed angles on the same arc are equal.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inscribed angle on an arc of 82° is ______°.",
+   "back": "41",
+   "explanation": "Example in 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inscribed angle in a semicircle is ______°.",
+   "back": "90",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Opposite angles of a cyclic quadrilateral sum to ______°.",
+   "back": "180",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "An inscribed angle is 35°. Find the central angle on the same arc.",
+   "back": "70°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find x in a cyclic quadrilateral with one angle 95° and the opposite angle x.",
+   "back": "x = 85°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inscribed angle on a 120° arc.",
+   "back": "60°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Theorem 5.6?",
+   "back": "an inscribed angle is half the central angle intercepting the same arc.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What angle does a tangent make with the radius at contact?",
+   "back": "90°.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inscribed angle on an arc of 140° is:",
+   "options": [
+    "40°",
+    "280°",
+    "70°",
+    "140°"
+   ],
+   "correctIndex": 2,
+   "back": "70°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inscribed angle on an arc of 50° is:",
+   "options": [
+    "25°",
+    "40°",
+    "50°",
+    "100°"
+   ],
+   "correctIndex": 0,
+   "back": "25°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a cyclic quadrilateral, if angle A is 80°, the opposite angle C is:",
+   "options": [
+    "180°",
+    "100°",
+    "80°",
+    "260°"
+   ],
+   "correctIndex": 1,
+   "back": "100°",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two inscribed angles on the same arc are 3x and 60°. The value of x is:",
+   "options": [
+    "20",
+    "180",
+    "60",
+    "30"
+   ],
+   "correctIndex": 0,
+   "back": "20",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A central angle is 90°. The inscribed angle on the same arc is:",
+   "options": [
+    "180°",
+    "90°",
+    "45°",
+    "22.5°"
+   ],
+   "correctIndex": 2,
+   "back": "45°",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An inscribed angle is 3x and the central angle on the same arc is 90°. Then x equals:",
+   "options": [
+    "30",
+    "90",
+    "45",
+    "15"
+   ],
+   "correctIndex": 3,
+   "back": "15",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "All inscribed angles on the same arc are equal.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tangent is parallel to the radius at the point of contact.",
+   "back": "False",
+   "explanation": "A tangent is perpendicular to the radius.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The angle at the centre is ______ times the inscribed angle on the same arc.",
+   "back": "two",
+   "explanation": "Theorem 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inscribed angle on a 140° arc.",
+   "back": "70°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the central angle on an arc whose inscribed angle is 42°.",
+   "back": "84°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a major arc?",
+   "back": "the longer arc between two endpoints.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

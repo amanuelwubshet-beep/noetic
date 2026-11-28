@@ -1,0 +1,556 @@
+{
+ "summary": "Publishing a website with XML. XML stores structured data and does not style pages; browsers show “This XML file does not appear to have any style information associated with it” unless a style sheet is linked. To display XML, write a program or style sheet. Step by step, learners design an XML document for a college: start with an XML declaration (<?xml version=\"1.0\" encoding=\"UTF-8\"?>), use a root element such as <College> instead of <html>, then organise college data with custom tags, saving and updating after each step. Combine XML design with web design and publishing skills learned in Grade 11.",
+ "keyPoints": [
+  "XML stores data; styling needs XSL or another style sheet.",
+  "Start with an XML declaration and a root element (College).",
+  "Organise content with custom tags.",
+  "Save and update after each step."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Publishing a website with XML. XML stores structured data and does not style pages; browsers show “This XML file does not appear to have any style information associated with it” unless a style sheet is linked. To display XML, write a program or style sheet. Step by step, learners design an XML document for a college: start with an XML declaration (<?xml version=\"1.0\" encoding=\"UTF-8\"?>), use a root element such as <College> instead of <html>, then organise college data with custom tags, saving and updating after each step. Combine XML design with web design and publishing skills learned in Grade 11."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "XML is primarily used for:",
+   "options": [
+    "printing only",
+    "styling pages only",
+    "playing video",
+    "storing structured data, not styling documents"
+   ],
+   "correctIndex": 3,
+   "back": "storing structured data, not styling documents",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The message “This XML file does not appear to have any style information” appears because:",
+   "options": [
+    "no style information is linked",
+    "the file is empty",
+    "the file is encrypted",
+    "the file is HTML"
+   ],
+   "correctIndex": 0,
+   "back": "no style information is linked",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To start the college XML, you write:",
+   "options": [
+    "a SQL query",
+    "a CSS file",
+    "a DOCTYPE for HTML only",
+    "an XML declaration"
+   ],
+   "correctIndex": 3,
+   "back": "an XML declaration",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Instead of <html>, the root for the college XML is:",
+   "options": [
+    "<div>",
+    "<head>",
+    "<College>",
+    "<body>"
+   ],
+   "correctIndex": 2,
+   "back": "<College>",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The XML declaration used is:",
+   "options": [
+    "<html version=\"1.0\">",
+    "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+    "<body>",
+    "<style>"
+   ],
+   "correctIndex": 1,
+   "back": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Custom tag names are used in XML because:",
+   "options": [
+    "HTML tags are not understood by XML",
+    "XML needs HTML tags",
+    "custom tags are illegal",
+    "custom tags are printed"
+   ],
+   "correctIndex": 0,
+   "back": "HTML tags are not understood by XML",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Learners should save their document as:",
+   "options": [
+    "yourname.exe",
+    "yourname.xml",
+    "yourname.html only",
+    "yourname.txt only"
+   ],
+   "correctIndex": 1,
+   "back": "yourname.xml",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The next step after the root element is:",
+   "options": [
+    "organising the college data",
+    "closing the editor",
+    "deleting the root",
+    "printing the file"
+   ],
+   "correctIndex": 0,
+   "back": "organising the college data",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Different colleges may have:",
+   "options": [
+    "identical structures always",
+    "no structures",
+    "different structures or organisations",
+    "only one structure"
+   ],
+   "correctIndex": 2,
+   "back": "different structures or organisations",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML Notepad’s view of the college document is shown in:",
+   "options": [
+    "Figure 3.4",
+    "Figure 2.1",
+    "Figure 4.12",
+    "Figure 5.2"
+   ],
+   "correctIndex": 2,
+   "back": "Figure 4.12",
+   "explanation": "Figure 4.12.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “publishing a website”?",
+   "options": [
+    "writing a letter",
+    "cooking a meal",
+    "printing a book",
+    "making web content available online"
+   ],
+   "correctIndex": 3,
+   "back": "making web content available online",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML styling”?",
+   "options": [
+    "removing data",
+    "applying presentation to XML data",
+    "hiding tags",
+    "deleting tags"
+   ],
+   "correctIndex": 1,
+   "back": "applying presentation to XML data",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “college document”?",
+   "options": [
+    "shopping list",
+    "structured document about college data",
+    "picture album",
+    "music list"
+   ],
+   "correctIndex": 1,
+   "back": "structured document about college data",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “custom environment”? #1",
+   "options": [
+    "a specific setting like a college",
+    "an imaginary place",
+    "a secret place",
+    "a random place"
+   ],
+   "correctIndex": 0,
+   "back": "a specific setting like a college",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “step-by-step design”?",
+   "options": [
+    "finishing in one step",
+    "skipping steps",
+    "random steps",
+    "building a document in stages"
+   ],
+   "correctIndex": 3,
+   "back": "building a document in stages",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML uses custom tag names for a specific environment.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML does not need an XML declaration.",
+   "back": "False",
+   "explanation": "It begins with one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learners should update and save after each step.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML is primarily a styling language.",
+   "back": "False",
+   "explanation": "It stores structured data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The college example uses <College> as root.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Publishing skills from Grade 11 are reused here.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The XML declaration uses version 1.0 and encoding ______.",
+   "back": "UTF-8",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The root for the college example is ______.",
+   "back": "College",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML stores data and does not style ______.",
+   "back": "pages",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the start of an XML document for a college.",
+   "back": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><College></College>",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the browser warn that there is no style information?",
+   "back": "because XML is only data and needs a style sheet or program to display it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a root element in the college example?",
+   "back": "the College element containing all college data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a style sheet?",
+   "back": "a file defining how content should look.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML files cannot be linked to style sheets.",
+   "back": "False",
+   "explanation": "They can be linked to style sheets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The XML example begins with an XML declaration.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learners should reuse XML design knowledge in publishing.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A college XML can have custom tags for courses.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stage-by-stage XML design is called ______.",
+   "back": "step-by-step",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The college root element is ______.",
+   "back": "College",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two steps in designing the college XML.",
+   "back": "write declaration, set root element, organise data with custom tags (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why save the XML after each step?",
+   "back": "to keep progress and avoid losing work.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is publishing a website?",
+   "back": "making a website available to users online.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a custom tag in the college example?",
+   "back": "a tag name chosen for college data such as course or student.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data organisation”?",
+   "options": [
+    "random placement",
+    "hiding data",
+    "deleting data",
+    "arranging data into tags and structure"
+   ],
+   "correctIndex": 3,
+   "back": "arranging data into tags and structure",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “publishing concept”?",
+   "options": [
+    "hiding content",
+    "deleting content",
+    "burning content",
+    "a principle of making content available"
+   ],
+   "correctIndex": 3,
+   "back": "a principle of making content available",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “web design”?",
+   "options": [
+    "building boats",
+    "cooking meals",
+    "growing crops",
+    "creating look and layout of web content"
+   ],
+   "correctIndex": 3,
+   "back": "creating look and layout of web content",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “college environment”?",
+   "options": [
+    "a context for designing the XML example",
+    "a hospital",
+    "a factory",
+    "a farm"
+   ],
+   "correctIndex": 0,
+   "back": "a context for designing the XML example",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML declaration statement”?",
+   "options": [
+    "a closing tag",
+    "opening statement describing the XML version and encoding",
+    "a picture",
+    "a sound"
+   ],
+   "correctIndex": 1,
+   "back": "opening statement describing the XML version and encoding",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “yourname.xml”?",
+   "options": [
+    "an example file name ending in .xml",
+    "a web page",
+    "a picture file",
+    "a sound file"
+   ],
+   "correctIndex": 0,
+   "back": "an example file name ending in .xml",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML Notepad view of college”?",
+   "options": [
+    "a map of roads",
+    "a structured view of the college tags",
+    "a menu of food",
+    "a photo gallery"
+   ],
+   "correctIndex": 1,
+   "back": "a structured view of the college tags",
+   "explanation": "Figure 4.12.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “style information” missing?",
+   "options": [
+    "no style sheet linked to the XML",
+    "too many styles",
+    "no data",
+    "wrong colours"
+   ],
+   "correctIndex": 0,
+   "back": "no style sheet linked to the XML",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “college data”?",
+   "options": [
+    "football scores",
+    "mobile phone prices",
+    "weather data",
+    "information about a college’s structure and contents"
+   ],
+   "correctIndex": 3,
+   "back": "information about a college’s structure and contents",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “HTML tags not understood by XML”?",
+   "options": [
+    "HTML tags are colours",
+    "HTML tags are required in XML",
+    "HTML tags have no special meaning in XML",
+    "HTML tags are sounds"
+   ],
+   "correctIndex": 2,
+   "back": "HTML tags have no special meaning in XML",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “customised tag names”?",
+   "options": [
+    "tags copied from HTML",
+    "tags removed from XML",
+    "tags chosen randomly",
+    "tags chosen for a specific environment"
+   ],
+   "correctIndex": 3,
+   "back": "tags chosen for a specific environment",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “custom environment”? #2",
+   "options": [
+    "a secret environment",
+    "a random environment",
+    "an imaginary environment",
+    "the specific setting for which tags are created"
+   ],
+   "correctIndex": 3,
+   "back": "the specific setting for which tags are created",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

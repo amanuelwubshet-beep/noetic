@@ -1,0 +1,574 @@
+{
+ "summary": "A plane mirror forms a virtual, upright, same-size image as far behind the mirror as the object is in front, with left and right reversed. Spherical mirrors and lenses form real or virtual images depending on where the object is. Key terms: centre of curvature C, radius R, pole P, principal axis and focal length f = R/2. The mirror equation is 1/f = 1/u + 1/v and the magnification m = −v/u.",
+ "keyPoints": [
+  "Plane mirror: virtual, upright, same size, laterally inverted.",
+  "Spherical mirrors: C, R, P, principal axis, f = R/2.",
+  "Mirror equation: 1/f = 1/u + 1/v; magnification m = −v/u.",
+  "Real images can be projected; virtual images cannot."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Mirrors and lenses form images, and their behaviour follows directly from the laws of reflection and refraction in Section 6.4. This section describes the image in a plane mirror, defines the parts of a spherical mirror, and gives the equations for finding where an image forms and how large it is."
+  },
+  {
+   "heading": "Plane mirrors",
+   "body": "A mirror is a reflective surface that does not allow light to pass and bounces it back. A plane mirror is flat. To find the image of an arrow (Figure 6.16): take two rays from the arrowhead. Ray A hits the mirror at zero incidence and reflects straight back. Ray B hits at an angle and reflects with θᵢ = θᵣ. The reflected rays diverge, so they do not meet. Extend them backwards behind the mirror, and they appear to come from a point. That point is the image, and it is virtual.\n\nProperties of the plane mirror image:\n- virtual (rays appear to come from it, but they do not really pass through it);\n- the same distance behind the mirror as the object is in front;\n- the same height and upright;\n- laterally inverted: left and right are swapped, so a right hand appears as a left hand."
+  },
+  {
+   "heading": "Two inclined plane mirrors",
+   "body": "If two plane mirrors are inclined at an angle θ, the number of images is about 360°/θ − 1 when 360°/θ is an even integer, and about 360°/θ when it is an odd integer. This is the reason for the multiple images in a pair of mirrors at an angle, such as in a shop changing room."
+  },
+  {
+   "heading": "Spherical mirrors: the parts",
+   "body": "A spherical mirror is part of a sphere. Its terms (Figure 6.17):\n- Centre of curvature C: the centre of the sphere.\n- Radius of curvature R: the radius of that sphere.\n- Pole P: the middle point of the reflecting surface.\n- Principal axis: the straight line through C and P.\n- Aperture: the circular outline of the mirror, a measure of its size.\n\nA beam parallel to the principal axis converges to, or appears to diverge from, a point called the focus F, midway between P and C. The focal length is f = R/2."
+  },
+  {
+   "heading": "Mirror equation and magnification",
+   "body": "For a spherical mirror, with object distance u, image distance v and focal length f:\n\n1/f = 1/u + 1/v\n\nThe magnification m is the ratio of image height to object height, and it equals −v/u. A negative m means the image is inverted; a positive m means upright.\n\nWorked: a concave mirror of focal length 10 cm with an object 30 cm away. 1/v = 1/10 − 1/30 = 2/30, so v = 15 cm (real, in front of the mirror). m = −15/30 = −0.5: the image is half-size and inverted."
+  },
+  {
+   "heading": "Concave and convex mirrors",
+   "body": "A concave mirror curves inwards and converges parallel rays to F. It can form real images, which are inverted, or virtual enlarged images (used as shaving and make-up mirrors). A convex mirror bulges outwards and diverges parallel rays. Its images are always virtual, upright and smaller, but its field of view is wider, which is why it is used as a security or driving mirror."
+  },
+  {
+   "heading": "Lenses",
+   "body": "A lens refracts light at two surfaces. A converging (convex) lens is thicker in the middle and brings parallel rays to a focus. A diverging (concave) lens is thinner in the middle and spreads parallel rays apart. The same kind of ray diagram and lens equation are used for lenses, with the refraction laws from Section 6.4 replacing the reflection law."
+  },
+  {
+   "heading": "Real and virtual images",
+   "body": "A real image is formed where light rays actually meet. It can be projected onto a screen, as in a camera or a projector. A virtual image is one that the eye perceives where the rays appear to come from; it cannot be projected. The plane mirror image is virtual; a concave mirror forming an image beyond its focus gives a real one."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking the plane mirror image is behind the glass in a physical sense. It is a virtual image at a distance behind the mirror.\n2. Forgetting that a plane mirror image is laterally inverted, not upside down.\n3. Mixing up f = R/2 with f = R.\n4. Using the wrong sign for v or u in the mirror equation.\n5. Assuming all images in mirrors are real."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A plane mirror produces an image that is:",
+   "options": [
+    "Smaller than the object",
+    "Real and inverted",
+    "Larger than the object",
+    "Virtual, upright and the same size"
+   ],
+   "correctIndex": 3,
+   "back": "Virtual, upright and the same size",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A plane mirror laterally inverts an image, so:",
+   "options": [
+    "The image is upside down",
+    "The image is blurred",
+    "The image is larger",
+    "A right hand appears as a left hand"
+   ],
+   "correctIndex": 3,
+   "back": "A right hand appears as a left hand",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A virtual image is one that:",
+   "options": [
+    "Cannot be projected onto a screen; rays appear to come from it",
+    "Can be projected onto a screen",
+    "Is always enlarged",
+    "Is always inverted"
+   ],
+   "correctIndex": 0,
+   "back": "Cannot be projected onto a screen; rays appear to come from it",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A real image is one that:",
+   "options": [
+    "Can be formed on a screen by real rays",
+    "Cannot be projected",
+    "Is always upright",
+    "Is always behind the mirror"
+   ],
+   "correctIndex": 0,
+   "back": "Can be formed on a screen by real rays",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 6.16, the rays from the arrowhead are labelled:",
+   "options": [
+    "P and Q",
+    "R and S",
+    "X and Y",
+    "A and B, with reflected rays A′ and B′"
+   ],
+   "correctIndex": 3,
+   "back": "A and B, with reflected rays A′ and B′",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ray A hits a plane mirror at zero angle of incidence. It reflects:",
+   "options": [
+    "To one side",
+    "Directly back along its path",
+    "Not at all",
+    "Through the mirror"
+   ],
+   "correctIndex": 1,
+   "back": "Directly back along its path",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reflected rays from a plane mirror diverge. The image is found by:",
+   "options": [
+    "Ignoring them",
+    "Extending them forward",
+    "Extending the reflected rays backward",
+    "Measuring the mirror’s width"
+   ],
+   "correctIndex": 2,
+   "back": "Extending the reflected rays backward",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two plane mirrors inclined at an angle θ form a number of images given by roughly:",
+   "options": [
+    "360°/θ − 1 when 360°/θ is an even integer",
+    "θ/360° − 1",
+    "360°/θ always",
+    "Infinite"
+   ],
+   "correctIndex": 0,
+   "back": "360°/θ − 1 when 360°/θ is an even integer",
+   "explanation": "Section text formula.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The centre of the sphere of which a spherical mirror is part is called:",
+   "options": [
+    "The focus F",
+    "The aperture",
+    "The pole P",
+    "The centre of curvature C"
+   ],
+   "correctIndex": 3,
+   "back": "The centre of curvature C",
+   "explanation": "Figure 6.17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The middle point of a spherical mirror’s reflecting surface is:",
+   "options": [
+    "The pole P",
+    "The focus",
+    "The centre of curvature",
+    "The aperture"
+   ],
+   "correctIndex": 0,
+   "back": "The pole P",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The straight line through the centre of curvature and the pole is the:",
+   "options": [
+    "Aperture",
+    "Principal axis",
+    "Radius",
+    "Normal to nothing"
+   ],
+   "correctIndex": 1,
+   "back": "Principal axis",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A beam parallel to the principal axis of a concave mirror converges to:",
+   "options": [
+    "The pole",
+    "The focus, at a distance f = R/2 from the mirror",
+    "The centre of curvature only",
+    "Infinity"
+   ],
+   "correctIndex": 1,
+   "back": "The focus, at a distance f = R/2 from the mirror",
+   "explanation": "Standard result f = R/2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The focal length of a spherical mirror is:",
+   "options": [
+    "Zero",
+    "Equal to the radius",
+    "Twice the radius",
+    "Half the radius of curvature"
+   ],
+   "correctIndex": 3,
+   "back": "Half the radius of curvature",
+   "explanation": "f = R/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A concave mirror is:",
+   "options": [
+    "Diverging",
+    "Converging, bulging inwards",
+    "Plane",
+    "Convex"
+   ],
+   "correctIndex": 1,
+   "back": "Converging, bulging inwards",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A convex mirror is:",
+   "options": [
+    "Diverging, bulging outwards",
+    "Plane",
+    "Converging",
+    "Concave"
+   ],
+   "correctIndex": 0,
+   "back": "Diverging, bulging outwards",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A convex mirror produces images that are:",
+   "options": [
+    "Virtual and enlarged only",
+    "Real and inverted",
+    "Real and enlarged",
+    "Virtual, upright and smaller"
+   ],
+   "correctIndex": 3,
+   "back": "Virtual, upright and smaller",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mirror equation relates:",
+   "options": [
+    "Colour, frequency and speed",
+    "Mass, speed and force",
+    "Current, voltage and resistance",
+    "Object distance, image distance and focal length"
+   ],
+   "correctIndex": 3,
+   "back": "Object distance, image distance and focal length",
+   "explanation": "1/f = 1/u + 1/v.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "With u = 30 cm and f = 10 cm for a concave mirror, the image distance v is:",
+   "options": [
+    "5 cm",
+    "30 cm",
+    "15 cm",
+    "10 cm"
+   ],
+   "correctIndex": 2,
+   "back": "15 cm",
+   "explanation": "1/v = 1/10 − 1/30 = 2/30, v = 15 cm.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnification of a mirror is m = −v/u. For v = 15 cm and u = 30 cm:",
+   "options": [
+    "2",
+    "−2",
+    "0.5",
+    "−0.5"
+   ],
+   "correctIndex": 3,
+   "back": "−0.5",
+   "explanation": "The image is half the size and inverted.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A concave (diverging) lens is thinner at its:",
+   "options": [
+    "Middle",
+    "Centre only",
+    "Edges",
+    "Corners only"
+   ],
+   "correctIndex": 0,
+   "back": "Middle",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 6.16 asks you to recall glancing in a mirror. The image you see is:",
+   "options": [
+    "Real and inverted",
+    "Virtual and inverted",
+    "Virtual, upright and laterally inverted",
+    "Real and upright"
+   ],
+   "correctIndex": 2,
+   "back": "Virtual, upright and laterally inverted",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property of a plane mirror image is NOT true?",
+   "options": [
+    "It is upright",
+    "It is real",
+    "It is the same size",
+    "It is virtual"
+   ],
+   "correctIndex": 1,
+   "back": "It is real",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A plane mirror with an object 2 m in front of it: the image is located:",
+   "options": [
+    "4 m behind",
+    "At the mirror",
+    "2 m behind the mirror",
+    "1 m behind"
+   ],
+   "correctIndex": 2,
+   "back": "2 m behind the mirror",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a concave mirror, an object placed beyond the centre of curvature forms an image that is:",
+   "options": [
+    "Virtual and enlarged",
+    "Virtual and upright",
+    "Real and upright",
+    "Real, inverted and between F and C"
+   ],
+   "correctIndex": 3,
+   "back": "Real, inverted and between F and C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A spherical mirror with R = 20 cm has focal length:",
+   "options": [
+    "40 cm",
+    "10 cm",
+    "20 cm",
+    "5 cm"
+   ],
+   "correctIndex": 1,
+   "back": "10 cm",
+   "explanation": "f = R/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A plane mirror image is virtual.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A plane mirror inverts left and right.",
+   "back": "True",
+   "explanation": "Lateral inversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The image in a plane mirror is larger than the object.",
+   "back": "False",
+   "explanation": "It is the same size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The image distance behind a plane mirror equals the object distance in front.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A real image can be projected onto a screen.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The focal length of a spherical mirror is half its radius of curvature.",
+   "back": "True",
+   "explanation": "f = R/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A convex mirror produces real images.",
+   "back": "False",
+   "explanation": "Convex mirrors produce virtual images.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The image formed by a plane mirror is ______.",
+   "back": "virtual",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The centre of curvature of a spherical mirror is written as ______.",
+   "back": "C",
+   "explanation": "Figure 6.17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The middle point of a spherical mirror is called the ______.",
+   "back": "pole",
+   "explanation": "Figure 6.17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The line through the centre of curvature and the pole is the ______ axis.",
+   "back": "principal",
+   "explanation": "Figure 6.17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The focal length of a spherical mirror is R divided by ______.",
+   "back": "2",
+   "explanation": "f = R/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A plane mirror image is the same ______ as the object.",
+   "back": "size",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A plane mirror inverts images from ______ to side.",
+   "back": "side",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The image formed on a screen is called a ______ image.",
+   "back": "real",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the image formed by a plane mirror.",
+   "back": "Virtual, upright, the same size as the object, the same distance behind the mirror, and laterally inverted.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between a real and a virtual image?",
+   "back": "A real image is formed where rays actually meet and can be projected onto a screen; a virtual image is where rays appear to come from and cannot be projected.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define the principal axis and the pole of a spherical mirror.",
+   "back": "The principal axis is the straight line through the centre of curvature and the pole; the pole is the middle point of the reflecting surface.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image distance for a concave mirror with f = 10 cm and object distance 30 cm.",
+   "back": "15 cm, from 1/v = 1/f − 1/u.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a convex mirror give a wider field of view?",
+   "back": "Its surface curves outward, so it reflects light from a wider area into the eye.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a plane mirror produce?",
+   "back": "A virtual, upright, same-size image.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a real image?",
+   "back": "An image formed where real rays meet, and it can be projected.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the focal length of a spherical mirror?",
+   "back": "f = R/2.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mirror equation?",
+   "back": "1/f = 1/u + 1/v.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How is the magnification of a mirror defined?",
+   "back": "m = −v/u.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

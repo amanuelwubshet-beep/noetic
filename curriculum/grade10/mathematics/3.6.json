@@ -1,0 +1,577 @@
+{
+ "summary": "Applications of exponential and logarithmic functions. Compound interest: if P is the principal, r the annual rate, A(t) = P(1 + r)ᵗ after t years with yearly compounding. General formula: A(t) = P(1 + r/n)ⁿᵗ, with n compoundings per year. Example: P = 20000, r = 7%, t = 5. Annual (n = 1): A = 20000(1.07)⁵ ≈ 28051.03. Semi-annual (n = 2): A = 20000(1.035)¹⁰ ≈ 28211.98. Quarterly (n = 4): A = 20000(1.0175)²⁰ ≈ 28295.56. More frequent compounding gives a larger amount. Exponential models also describe growth and decay.",
+ "keyPoints": [
+  "A(t) = P(1 + r)ᵗ for yearly compounding.",
+  "A(t) = P(1 + r/n)ⁿᵗ for n compoundings per year.",
+  "More frequent compounding gives more money.",
+  "Exponential models describe growth and decay."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of exponential and logarithmic functions. Compound interest: if P is the principal, r the annual rate, A(t) = P(1 + r)ᵗ after t years with yearly compounding. General formula: A(t) = P(1 + r/n)ⁿᵗ, with n compoundings per year. Example: P = 20000, r = 7%, t = 5. Annual (n = 1): A = 20000(1.07)⁵ ≈ 28051.03. Semi-annual (n = 2): A = 20000(1.035)¹⁰ ≈ 28211.98. Quarterly (n = 4): A = 20000(1.0175)²⁰ ≈ 28295.56. More frequent compounding gives a larger amount. Exponential models also describe growth and decay."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Compound interest is an example of:",
+   "options": [
+    "a constant function",
+    "a quadratic function",
+    "an exponential function",
+    "a linear function"
+   ],
+   "correctIndex": 2,
+   "back": "an exponential function",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "After one year with principal P and rate r, the amount is:",
+   "options": [
+    "P + r",
+    "P(1 + r²)",
+    "P(1 + r)",
+    "P·r"
+   ],
+   "correctIndex": 2,
+   "back": "P(1 + r)",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "After t years with yearly compounding, A(t) equals:",
+   "options": [
+    "P(1 + t)ʳ",
+    "P + rt",
+    "P(1 + r)ᵗ",
+    "P·r·t"
+   ],
+   "correctIndex": 2,
+   "back": "P(1 + r)ᵗ",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The general compound formula is A(t) = P(1 + r/n)^(nt) where n is:",
+   "options": [
+    "the number of compoundings per year",
+    "the number of years",
+    "the principal",
+    "the rate"
+   ],
+   "correctIndex": 0,
+   "back": "the number of compoundings per year",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For P = 20000, r = 0.07, n = 1, t = 5, the amount is about:",
+   "options": [
+    "28295.56",
+    "20000",
+    "28211.98",
+    "28051.03"
+   ],
+   "correctIndex": 3,
+   "back": "28051.03",
+   "explanation": "Example of 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For P = 20000, r = 0.07, n = 2, t = 5, the amount is about:",
+   "options": [
+    "28295.56",
+    "28211.98",
+    "28051.03",
+    "34000"
+   ],
+   "correctIndex": 1,
+   "back": "28211.98",
+   "explanation": "Example of 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For P = 20000, r = 0.07, n = 4, t = 5, the amount is about:",
+   "options": [
+    "28211.98",
+    "27000",
+    "28295.56",
+    "28051.03"
+   ],
+   "correctIndex": 2,
+   "back": "28295.56",
+   "explanation": "Example of 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compounding frequency gives the largest amount in the example?",
+   "options": [
+    "no interest",
+    "annually",
+    "semi-annually",
+    "quarterly"
+   ],
+   "correctIndex": 3,
+   "back": "quarterly",
+   "explanation": "Example of 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The amount after 3 years of P = 1000 at 10% yearly is:",
+   "options": [
+    "1100",
+    "1030",
+    "1331",
+    "1300"
+   ],
+   "correctIndex": 2,
+   "back": "1331",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The amount after 2 years of P = 500 at 20% yearly is:",
+   "options": [
+    "600",
+    "700",
+    "540",
+    "720"
+   ],
+   "correctIndex": 3,
+   "back": "720",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The amount after 1 year of P = 800 at 5% yearly is:",
+   "options": [
+    "805",
+    "840",
+    "800",
+    "4000"
+   ],
+   "correctIndex": 1,
+   "back": "840",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The growth factor per year at 7% is:",
+   "options": [
+    "1.7",
+    "1.07",
+    "0.07",
+    "7"
+   ],
+   "correctIndex": 1,
+   "back": "1.07",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a rate of 3% per year, the yearly growth factor is:",
+   "options": [
+    "3",
+    "0.97",
+    "0.03",
+    "1.03"
+   ],
+   "correctIndex": 3,
+   "back": "1.03",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An exponential decay model has a base:",
+   "options": [
+    "greater than 1",
+    "negative",
+    "between 0 and 1",
+    "equal to 1"
+   ],
+   "correctIndex": 2,
+   "back": "between 0 and 1",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A quantity that doubles every period follows:",
+   "options": [
+    "exponential growth with base 2",
+    "linear growth",
+    "decay",
+    "a constant"
+   ],
+   "correctIndex": 0,
+   "back": "exponential growth with base 2",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If P = 1000 and A = 1331 after 3 years at yearly compounding, the rate r satisfies:",
+   "options": [
+    "(1 + r)³ = 1331",
+    "3r = 331",
+    "r = 331",
+    "(1 + r)³ = 1.331"
+   ],
+   "correctIndex": 3,
+   "back": "(1 + r)³ = 1.331",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate in the last question is:",
+   "options": [
+    "33%",
+    "10%",
+    "1%",
+    "3%"
+   ],
+   "correctIndex": 1,
+   "back": "10%",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using logs, to solve 1.07ᵗ = 2 for t you take:",
+   "options": [
+    "the square of both sides",
+    "the reciprocal",
+    "the sum",
+    "log of both sides"
+   ],
+   "correctIndex": 3,
+   "back": "log of both sides",
+   "explanation": "Section 3.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The time for P to double at 7% yearly satisfies 1.07ᵗ = 2, giving t about:",
+   "options": [
+    "2 years",
+    "7 years",
+    "20 years",
+    "10.2 years"
+   ],
+   "correctIndex": 3,
+   "back": "10.2 years",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the principal P?",
+   "options": [
+    "the initial amount invested",
+    "the interest rate",
+    "the number of years",
+    "the final amount"
+   ],
+   "correctIndex": 0,
+   "back": "the initial amount invested",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In A = P(1 + r/n)^(nt), the letter t stands for:",
+   "options": [
+    "the compounding count",
+    "number of years",
+    "the rate",
+    "the principal"
+   ],
+   "correctIndex": 1,
+   "back": "number of years",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes exponential decay?",
+   "options": [
+    "quantity stays the same",
+    "quantity becomes infinite",
+    "quantity increases by a fixed amount",
+    "quantity multiplied by a factor less than 1 each period"
+   ],
+   "correctIndex": 3,
+   "back": "quantity multiplied by a factor less than 1 each period",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compound interest uses an exponential formula.",
+   "back": "True",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quarterly compounding gives a smaller amount than annual compounding.",
+   "back": "False",
+   "explanation": "It gives a larger amount.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For 7% yearly, the growth factor is 1.07.",
+   "back": "True",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A(t) = P(1 + r)ᵗ is a linear function of t.",
+   "back": "False",
+   "explanation": "It is exponential in t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The base of the exponential in compound interest is 1 + r.",
+   "back": "True",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The amount after 5 years at 7% yearly on 20000 is about ______.",
+   "back": "28051.03",
+   "explanation": "Example of 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The yearly growth factor for 7% interest is ______.",
+   "back": "1.07",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In A = P(1 + r/n)^(nt), n is the number of ______ per year.",
+   "back": "compoundings",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute 20000(1.07)⁵ to the nearest cent.",
+   "back": "28051.03.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does quarterly compounding give more than annual?",
+   "back": "interest is added more often, so it earns interest on interest sooner.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is A(t) for yearly compounding?",
+   "back": "P(1 + r)ᵗ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the general compound interest formula?",
+   "back": "A = P(1 + r/n)^(nt).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P = 1000 at 5% yearly, amount after 1 year:",
+   "options": [
+    "1050",
+    "1100",
+    "1500",
+    "1005"
+   ],
+   "correctIndex": 0,
+   "back": "1050",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P = 1000 at 5% yearly, amount after 2 years:",
+   "options": [
+    "1050",
+    "1102.50",
+    "1200",
+    "1100"
+   ],
+   "correctIndex": 1,
+   "back": "1102.50",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P = 2000 at 10% yearly, amount after 3 years:",
+   "options": [
+    "2420",
+    "2662",
+    "2600",
+    "2200"
+   ],
+   "correctIndex": 1,
+   "back": "2662",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "P = 5000 at 2% yearly, amount after 10 years (about):",
+   "options": [
+    "6000",
+    "6094.97",
+    "10000",
+    "5200"
+   ],
+   "correctIndex": 1,
+   "back": "6094.97",
+   "explanation": "Section 3.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Interest compounded more often grows faster for the same rate.",
+   "back": "True",
+   "explanation": "More compounding periods per year.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "With n = 1, A = P(1 + r)ᵗ.",
+   "back": "True",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exponential growth has a constant ratio between consecutive periods.",
+   "back": "True",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The yearly growth factor for 3% is ______.",
+   "back": "1.03",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For n = 12, the formula uses (1 + r/12)^(______ t).",
+   "back": "12",
+   "explanation": "Theorem 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A for P = 1000, r = 5%, t = 2 yearly.",
+   "back": "1102.50.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does n mean in the compound formula?",
+   "back": "the number of times interest is compounded per year.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A population of 100 doubles every year; after 3 years it is:",
+   "options": [
+    "800",
+    "400",
+    "300",
+    "600"
+   ],
+   "correctIndex": 0,
+   "back": "800",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A quantity of 80 halves every year; after 2 years it is:",
+   "options": [
+    "20",
+    "10",
+    "40",
+    "160"
+   ],
+   "correctIndex": 0,
+   "back": "20",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The growth factor for 12% per year is:",
+   "options": [
+    "12",
+    "1.12",
+    "1.2",
+    "0.12"
+   ],
+   "correctIndex": 1,
+   "back": "1.12",
+   "explanation": "Section 3.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation models 6% yearly growth?",
+   "options": [
+    "A = P(1.6)ᵗ",
+    "A = P + 0.06t",
+    "A = P(0.06)ᵗ",
+    "A = P(1.06)ᵗ"
+   ],
+   "correctIndex": 3,
+   "back": "A = P(1.06)ᵗ",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is exponential decay?",
+   "back": "a quantity multiplied by a factor between 0 and 1 each period.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

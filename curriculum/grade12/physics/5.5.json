@@ -1,0 +1,633 @@
+{
+ "summary": "Integrated circuits. An integrated circuit (IC, chip or microchip) is a set of electronic circuits on one small flat piece of semiconductor, usually silicon. It contains diodes, transistors, resistors and capacitors, made with the same technology as transistors. Invented by Jack Kilby and Robert Noyce, ICs revolutionised electronics: computers, mobile phones, MP3 players, fans, traffic lights and DVDs. Their chief advantage is small size and low power consumption; most of the area is taken by resistors and capacitors, while diodes and transistors take very little. ICs are used extensively in military and aerospace programmes.",
+ "keyPoints": [
+  "IC: many components on one silicon chip.",
+  "Components: diodes, transistors, resistors, capacitors.",
+  "Invented by Jack Kilby and Robert Noyce.",
+  "Main advantage: small size and low power."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Integrated circuits. An integrated circuit (IC, chip or microchip) is a set of electronic circuits on one small flat piece of semiconductor, usually silicon. It contains diodes, transistors, resistors and capacitors, made with the same technology as transistors. Invented by Jack Kilby and Robert Noyce, ICs revolutionised electronics: computers, mobile phones, MP3 players, fans, traffic lights and DVDs. Their chief advantage is small size and low power consumption; most of the area is taken by resistors and capacitors, while diodes and transistors take very little. ICs are used extensively in military and aerospace programmes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An integrated circuit is:",
+   "options": [
+    "a set of electronic circuits on one small semiconductor chip",
+    "a battery",
+    "a magnet",
+    "a large metal box"
+   ],
+   "correctIndex": 0,
+   "back": "a set of electronic circuits on one small semiconductor chip",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An integrated circuit is also called:",
+   "options": [
+    "a relay",
+    "a coil",
+    "a chip or microchip",
+    "a fuse"
+   ],
+   "correctIndex": 2,
+   "back": "a chip or microchip",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The integrated circuit was invented by:",
+   "options": [
+    "Blaise Pascal and Archimedes",
+    "Jack Kilby and Robert Noyce",
+    "Roentgen and Bloch",
+    "Michael Faraday and Henry"
+   ],
+   "correctIndex": 1,
+   "back": "Jack Kilby and Robert Noyce",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Integrated circuits are usually made of:",
+   "options": [
+    "rubber",
+    "silicon",
+    "paper",
+    "wood"
+   ],
+   "correctIndex": 1,
+   "back": "silicon",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An integrated circuit contains:",
+   "options": [
+    "diodes, transistors, resistors and capacitors",
+    "only magnets",
+    "only batteries",
+    "only fuses"
+   ],
+   "correctIndex": 0,
+   "back": "diodes, transistors, resistors and capacitors",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main advantage of integrated circuits is:",
+   "options": [
+    "their large size",
+    "their small size and low power consumption",
+    "their metal casing",
+    "their high cost only"
+   ],
+   "correctIndex": 1,
+   "back": "their small size and low power consumption",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Among the components in an IC, the space occupied is mostly by:",
+   "options": [
+    "pins only",
+    "diodes and transistors",
+    "wires only",
+    "resistors and capacitors"
+   ],
+   "correctIndex": 3,
+   "back": "resistors and capacitors",
+   "explanation": "Section 5.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The integrated circuit was designed to:",
+   "options": [
+    "make circuits larger",
+    "replace separate components with a single device",
+    "remove transistors",
+    "increase separation between components"
+   ],
+   "correctIndex": 1,
+   "back": "replace separate components with a single device",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An IC can perform functions such as:",
+   "options": [
+    "amplification, switching, timing and memory",
+    "only sound production",
+    "only heating",
+    "only lighting"
+   ],
+   "correctIndex": 0,
+   "back": "amplification, switching, timing and memory",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ICs have transformed devices such as:",
+   "options": [
+    "paper planes",
+    "glass cups",
+    "wooden tables",
+    "calculators and computers"
+   ],
+   "correctIndex": 3,
+   "back": "calculators and computers",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Integrated circuits are used extensively in:",
+   "options": [
+    "farming only",
+    "cooking only",
+    "military and aerospace programs",
+    "fishing only"
+   ],
+   "correctIndex": 2,
+   "back": "military and aerospace programs",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The IC chip is approximately:",
+   "options": [
+    "one kilometre wide",
+    "one-eighth of an inch square (in the text)",
+    "one millimetre wide only",
+    "one metre square"
+   ],
+   "correctIndex": 1,
+   "back": "one-eighth of an inch square (in the text)",
+   "explanation": "Section 5.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "ICs are produced using the same technology as:",
+   "options": [
+    "wood carving",
+    "glass blowing only",
+    "brick making",
+    "transistors and other semiconductor devices"
+   ],
+   "correctIndex": 3,
+   "back": "transistors and other semiconductor devices",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 5.4 asks how components are connected to perform a task. The answer is:",
+   "options": [
+    "random placement",
+    "no connections",
+    "circuits with components wired to perform a function",
+    "magnetic only"
+   ],
+   "correctIndex": 2,
+   "back": "circuits with components wired to perform a function",
+   "explanation": "Brainstorming 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chip”?",
+   "options": [
+    "metal wire",
+    "wooden board",
+    "glass pane",
+    "small piece of semiconductor carrying a circuit"
+   ],
+   "correctIndex": 3,
+   "back": "small piece of semiconductor carrying a circuit",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “microprocessor”?",
+   "options": [
+    "IC that performs computing tasks",
+    "a magnet",
+    "a light bulb",
+    "a simple fuse"
+   ],
+   "correctIndex": 0,
+   "back": "IC that performs computing tasks",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “timer IC”?",
+   "options": [
+    "IC that cooks food",
+    "IC that stores water",
+    "IC that measures time intervals",
+    "IC that heats water"
+   ],
+   "correctIndex": 2,
+   "back": "IC that measures time intervals",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “computer memory IC”?",
+   "options": [
+    "IC that heats the room",
+    "IC that opens doors",
+    "IC that stores data",
+    "IC that lights the room"
+   ],
+   "correctIndex": 2,
+   "back": "IC that stores data",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “low power consumption”?",
+   "options": [
+    "uses only light",
+    "uses only heat",
+    "uses large amounts of energy",
+    "uses little electrical energy"
+   ],
+   "correctIndex": 3,
+   "back": "uses little electrical energy",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “miniaturisation”?",
+   "options": [
+    "painting devices",
+    "making devices smaller",
+    "making devices larger",
+    "removing all devices"
+   ],
+   "correctIndex": 1,
+   "back": "making devices smaller",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital technology”?",
+   "options": [
+    "technology using heat only",
+    "technology using sound only",
+    "technology using binary signals",
+    "technology using only analogue signals"
+   ],
+   "correctIndex": 2,
+   "back": "technology using binary signals",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DVD player” use of ICs?",
+   "options": [
+    "ICs control reading and decoding",
+    "ICs are absent",
+    "ICs only give light",
+    "ICs only give heat"
+   ],
+   "correctIndex": 0,
+   "back": "ICs control reading and decoding",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “traffic light” electronics?",
+   "options": [
+    "no electronics",
+    "ICs can control timing and switching",
+    "magnetic only",
+    "fuel only"
+   ],
+   "correctIndex": 1,
+   "back": "ICs can control timing and switching",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “capacitor”?",
+   "options": [
+    "a component storing electric charge",
+    "a source of current",
+    "a light source",
+    "a magnet"
+   ],
+   "correctIndex": 0,
+   "back": "a component storing electric charge",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resistor”?",
+   "options": [
+    "a light source",
+    "a source of voltage",
+    "a magnet",
+    "a component limiting current"
+   ],
+   "correctIndex": 3,
+   "back": "a component limiting current",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silicon chip”?",
+   "options": [
+    "a chip made of paper",
+    "a chip made of wood",
+    "a chip made of glass only",
+    "a chip made of silicon"
+   ],
+   "correctIndex": 3,
+   "back": "a chip made of silicon",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “integrated component advantage”?",
+   "options": [
+    "reduced wiring and size",
+    "increased wiring",
+    "increased size",
+    "increased separation"
+   ],
+   "correctIndex": 0,
+   "back": "reduced wiring and size",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “separation of components and circuits”?",
+   "options": [
+    "increased in an IC",
+    "eliminated in an IC",
+    "maintained in an IC",
+    "used in an IC only"
+   ],
+   "correctIndex": 1,
+   "back": "eliminated in an IC",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “revolution in electronics”?",
+   "options": [
+    "pause in progress",
+    "end of electronics",
+    "return to valves",
+    "major change in electronics technology"
+   ],
+   "correctIndex": 3,
+   "back": "major change in electronics technology",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An integrated circuit contains many components on one chip.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Integrated circuits are made of metal boxes.",
+   "back": "False",
+   "explanation": "They are made on silicon chips.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Jack Kilby and Robert Noyce invented the integrated circuit.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resistors and capacitors take little space in an IC.",
+   "back": "False",
+   "explanation": "They occupy most of the space.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Integrated circuits are used in mobile phones.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An integrated circuit is also called a chip or a ______.",
+   "back": "microchip",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ICs are usually made of ______.",
+   "back": "silicon",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The main advantage of ICs is small size and low ______ consumption.",
+   "back": "power",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an integrated circuit?",
+   "back": "a set of electronic circuits on one small semiconductor chip.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Who invented the integrated circuit?",
+   "back": "Jack Kilby and Robert Noyce.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three components found inside an integrated circuit.",
+   "back": "diodes, transistors, resistors, capacitors (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of integrated circuits.",
+   "back": "small size and low power consumption.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a digital device using ICs?",
+   "options": [
+    "computer",
+    "wooden chair",
+    "glass window",
+    "metal fork"
+   ],
+   "correctIndex": 0,
+   "back": "computer",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which device uses ICs for timing?",
+   "options": [
+    "sundial",
+    "hand watch with gears",
+    "traffic light controller",
+    "hourglass"
+   ],
+   "correctIndex": 2,
+   "back": "traffic light controller",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An IC used as an amplifier is designed to:",
+   "options": [
+    "cool air",
+    "produce gas",
+    "store water",
+    "amplify signals"
+   ],
+   "correctIndex": 3,
+   "back": "amplify signals",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The IC replaced separate components by:",
+   "options": [
+    "more separate wires",
+    "bigger boxes",
+    "a single device performing a function",
+    "heavier circuits"
+   ],
+   "correctIndex": 2,
+   "back": "a single device performing a function",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ICs help digital technologies such as:",
+   "options": [
+    "wooden clocks",
+    "MP3 players and DVDs",
+    "paper calendars",
+    "stone tools"
+   ],
+   "correctIndex": 1,
+   "back": "MP3 players and DVDs",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silicon wafer”?",
+   "options": [
+    "glass sheet only",
+    "thin slice of silicon used to make ICs",
+    "wooden plank",
+    "metal sheet"
+   ],
+   "correctIndex": 1,
+   "back": "thin slice of silicon used to make ICs",
+   "explanation": "Section 5.5 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IC advantage over discrete circuits”?",
+   "options": [
+    "more separate wires",
+    "compact size and reliability",
+    "high power demand",
+    "bulky size"
+   ],
+   "correctIndex": 1,
+   "back": "compact size and reliability",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “integrated components”?",
+   "options": [
+    "components made of wood",
+    "components in a bag",
+    "components separated in boxes",
+    "components fabricated together on one chip"
+   ],
+   "correctIndex": 3,
+   "back": "components fabricated together on one chip",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An integrated circuit reduces power by using:",
+   "options": [
+    "small semiconductor devices",
+    "motors",
+    "heaters",
+    "large bulbs"
+   ],
+   "correctIndex": 0,
+   "back": "small semiconductor devices",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "summary": "Creating XML documents. An XML file can be opened and edited in any text editor, viewed in a browser, or inspected in applications such as Oxygen or XML Notepad. XML is information wrapped in tags and needs a program to send, receive, store or display it. Browsers show XML with colour-coded elements and expandable plus/minus controls; “View Source” reveals the code. XML Notepad shows a tree view and an XSL output view. XSL is a style sheet for XML as CSS is for HTML: XSL transforms and renders XML documents. Save XML files with the .xml extension.",
+ "keyPoints": [
+  "Create and edit XML in any text editor; save with .xml.",
+  "XML is information wrapped in tags; a program is needed to use it.",
+  "Browsers show colour-coded, expandable elements.",
+  "XSL is the style sheet for XML."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Creating XML documents. An XML file can be opened and edited in any text editor, viewed in a browser, or inspected in applications such as Oxygen or XML Notepad. XML is information wrapped in tags and needs a program to send, receive, store or display it. Browsers show XML with colour-coded elements and expandable plus/minus controls; “View Source” reveals the code. XML Notepad shows a tree view and an XSL output view. XSL is a style sheet for XML as CSS is for HTML: XSL transforms and renders XML documents. Save XML files with the .xml extension."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An XML file can be created in:",
+   "options": [
+    "only a music player",
+    "only a photo viewer",
+    "any text editor",
+    "only a camera app"
+   ],
+   "correctIndex": 2,
+   "back": "any text editor",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML files should be saved with the extension:",
+   "options": [
+    ".xml",
+    ".txt only",
+    ".doc only",
+    ".html only"
+   ],
+   "correctIndex": 0,
+   "back": ".xml",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML Notepad is used to:",
+   "options": [
+    "print photos",
+    "burn CDs",
+    "edit sounds",
+    "see the structure of XML files"
+   ],
+   "correctIndex": 3,
+   "back": "see the structure of XML files",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Other applications that show XML structure include:",
+   "options": [
+    "Oxygen",
+    "Adobe Photoshop",
+    "VLC Player",
+    "Microsoft Excel only"
+   ],
+   "correctIndex": 0,
+   "back": "Oxygen",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML by itself does nothing because:",
+   "options": [
+    "it is a printer driver",
+    "it is a game",
+    "it is just information wrapped in tags",
+    "it has pictures only"
+   ],
+   "correctIndex": 2,
+   "back": "it is just information wrapped in tags",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A piece of program is needed to:",
+   "options": [
+    "hide XML data",
+    "make XML colourful only",
+    "send, receive, store or display XML data",
+    "delete XML data"
+   ],
+   "correctIndex": 2,
+   "back": "send, receive, store or display XML data",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Browsers display XML with:",
+   "options": [
+    "only black text",
+    "only sounds",
+    "colour-coded elements",
+    "no colours at all"
+   ],
+   "correctIndex": 2,
+   "back": "colour-coded elements",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The plus or minus sign in a browser view:",
+   "options": [
+    "deletes the file",
+    "prints the file",
+    "expands or collapses element structure",
+    "changes colour"
+   ],
+   "correctIndex": 2,
+   "back": "expands or collapses element structure",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To view XML source code in a browser, select:",
+   "options": [
+    "Save as image",
+    "Print",
+    "View Page Source or View Source",
+    "Delete"
+   ],
+   "correctIndex": 2,
+   "back": "View Page Source or View Source",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML Notepad shows:",
+   "options": [
+    "a music list only",
+    "a tree view and an XSL output view",
+    "a calendar only",
+    "a map only"
+   ],
+   "correctIndex": 1,
+   "back": "a tree view and an XSL output view",
+   "explanation": "Figure 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XSL is:",
+   "options": [
+    "a picture format",
+    "a style sheet for XML",
+    "a database language",
+    "a sound format"
+   ],
+   "correctIndex": 1,
+   "back": "a style sheet for XML",
+   "explanation": "Section 4.1.2 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CSS is the style sheet for:",
+   "options": [
+    "HTML",
+    "Python",
+    "SQL",
+    "XML only"
+   ],
+   "correctIndex": 0,
+   "back": "HTML",
+   "explanation": "Section 4.1.2 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XSL is used to:",
+   "options": [
+    "delete XML files",
+    "encrypt XML files",
+    "compress XML files only",
+    "transform and render XML documents"
+   ],
+   "correctIndex": 3,
+   "back": "transform and render XML documents",
+   "explanation": "Section 4.1.2 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 4.5 compares XML on:",
+   "options": [
+    "printers and scanners",
+    "keyboards and mice",
+    "Mozilla and Internet Explorer",
+    "Windows and Linux only"
+   ],
+   "correctIndex": 2,
+   "back": "Mozilla and Internet Explorer",
+   "explanation": "Figure 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 4.6 shows XML in:",
+   "options": [
+    "XML Notepad",
+    "Paint",
+    "Excel",
+    "Microsoft Word"
+   ],
+   "correctIndex": 0,
+   "back": "XML Notepad",
+   "explanation": "Figure 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “colour-coded elements”?",
+   "options": [
+    "visual highlighting of element types",
+    "invisible tags",
+    "hidden text",
+    "plain black text only"
+   ],
+   "correctIndex": 0,
+   "back": "visual highlighting of element types",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tree view”?",
+   "options": [
+    "a forest picture",
+    "a calendar",
+    "a map",
+    "hierarchical view of elements"
+   ],
+   "correctIndex": 3,
+   "back": "hierarchical view of elements",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XSL output”?",
+   "options": [
+    "raw code only",
+    "a sound file",
+    "rendered result of transforming XML",
+    "a password"
+   ],
+   "correctIndex": 2,
+   "back": "rendered result of transforming XML",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “text editor”?",
+   "options": [
+    "a game",
+    "a spreadsheet only",
+    "a camera app",
+    "software for editing plain text"
+   ],
+   "correctIndex": 3,
+   "back": "software for editing plain text",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “view source”?",
+   "options": [
+    "hiding code",
+    "deleting code",
+    "printing photos",
+    "showing the underlying code of a page"
+   ],
+   "correctIndex": 3,
+   "back": "showing the underlying code of a page",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML files can be viewed in a web browser.",
+   "back": "True",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A text editor cannot open XML files.",
+   "back": "False",
+   "explanation": "It can open and edit them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XSL is a style sheet for HTML.",
+   "back": "False",
+   "explanation": "XSL is for XML; CSS is for HTML.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Browsers show XML elements with plus or minus controls.",
+   "back": "True",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML needs no program to be displayed.",
+   "back": "False",
+   "explanation": "A program is needed to display it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML Notepad shows XSL output.",
+   "back": "True",
+   "explanation": "Figure 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML files are saved with the extension ______.",
+   "back": ".xml",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XSL is the style sheet for ______.",
+   "back": "XML",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "CSS is the style sheet for ______.",
+   "back": "HTML",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two ways to open an XML file.",
+   "back": "any text editor or a web browser (or Oxygen/XML Notepad).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does an XML file alone not display its data?",
+   "back": "XML is only tagged information; a program must process it for display.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is XML Notepad?",
+   "back": "an application for viewing and editing XML document structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is XSL?",
+   "back": "a style sheet language that transforms and renders XML.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using XML Notepad, the structure is viewed as:",
+   "options": [
+    "a calendar",
+    "a list of photos",
+    "a map",
+    "a tree"
+   ],
+   "correctIndex": 3,
+   "back": "a tree",
+   "explanation": "Figure 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A browser can show XML document structure with:",
+   "options": [
+    "printer controls",
+    "expand and collapse controls",
+    "camera controls",
+    "sound controls"
+   ],
+   "correctIndex": 1,
+   "back": "expand and collapse controls",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML Notepad shows the XSL output for:",
+   "options": [
+    "raw binary",
+    "rendered view of an XML file",
+    "video",
+    "audio"
+   ],
+   "correctIndex": 1,
+   "back": "rendered view of an XML file",
+   "explanation": "Figure 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XSL transforms XML into:",
+   "options": [
+    "a printer driver",
+    "a sound file",
+    "a binary file",
+    "a rendered presentation"
+   ],
+   "correctIndex": 3,
+   "back": "a rendered presentation",
+   "explanation": "Section 4.1.2 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Opening an XML file in a text editor shows:",
+   "options": [
+    "only a sound",
+    "a blank page",
+    "a moving picture",
+    "the tags and text"
+   ],
+   "correctIndex": 3,
+   "back": "the tags and text",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which program is named as used for demonstration?",
+   "options": [
+    "Word",
+    "PowerPoint",
+    "Excel",
+    "XML Notepad"
+   ],
+   "correctIndex": 3,
+   "back": "XML Notepad",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML Notepad is used for demonstration in this section.",
+   "back": "True",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML files cannot be edited in a text editor.",
+   "back": "False",
+   "explanation": "They can be edited in any text editor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Browsers can display XML with colour-coded elements.",
+   "back": "True",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "View Page Source is found in the browser ______.",
+   "back": "menu",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Oxygen?",
+   "back": "an application for viewing XML structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to view XML source code in a browser.",
+   "back": "select View Page Source or View Source from the menu.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collapse”?",
+   "options": [
+    "hide child elements",
+    "show child elements",
+    "delete elements",
+    "copy elements"
+   ],
+   "correctIndex": 0,
+   "back": "hide child elements",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “expand”?",
+   "options": [
+    "hide child elements",
+    "delete elements",
+    "copy elements",
+    "show child elements"
+   ],
+   "correctIndex": 3,
+   "back": "show child elements",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “save with .xml”?",
+   "options": [
+    "make it an executable",
+    "make it a sound",
+    "make it a picture",
+    "make the file an XML document"
+   ],
+   "correctIndex": 3,
+   "back": "make the file an XML document",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML viewer”?",
+   "options": [
+    "tool to see XML structure",
+    "tool to edit music",
+    "tool to print photos",
+    "tool to play games"
+   ],
+   "correctIndex": 0,
+   "back": "tool to see XML structure",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML editor”?",
+   "options": [
+    "tool to paint walls",
+    "tool to create or change XML",
+    "tool to cook food",
+    "tool to sew cloth"
+   ],
+   "correctIndex": 1,
+   "back": "tool to create or change XML",
+   "explanation": "Section 4.1.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

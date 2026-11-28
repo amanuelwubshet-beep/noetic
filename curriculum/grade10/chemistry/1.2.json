@@ -1,0 +1,573 @@
+{
+ "summary": "A chemical equation is a shorthand for a reaction, written with formulas, state symbols and coefficients. Reactants go on the left, products on the right, and an arrow shows the change. A balanced equation obeys conservation of mass and has qualitative and quantitative meanings.",
+ "keyPoints": [
+  "Reactants → products; the arrow means \"to produce\".",
+  "State symbols: (s), (l), (g), (aq).",
+  "Diatomic elements: H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂.",
+  "A balanced equation has equal atoms of each element on both sides."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Chemistry is written as equations. This section explains the conventions: reactants and products, arrows, state symbols and the diatomic elements, and why an equation must be balanced."
+  },
+  {
+   "heading": "Reactants and products",
+   "body": "A chemical equation is a shorthand for a real reaction. The starting substances are reactants and are written on the left. The new substances are products and are written on the right, with an arrow between them meaning the reactants change into products."
+  },
+  {
+   "heading": "State symbols",
+   "body": "The physical state of each substance is given by a symbol placed after its formula: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution (dissolved in water). Ionic compounds often react in aqueous solution."
+  },
+  {
+   "heading": "Diatomic elements",
+   "body": "Hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine and iodine exist as diatomic molecules (H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂). They must be written as molecules in an equation, not as single atoms."
+  },
+  {
+   "heading": "Conditions for a valid equation",
+   "body": "An equation must represent a true and possible reaction. Formulas must be correct. The equation must be balanced, so that the number of atoms of each element is the same on both sides."
+  },
+  {
+   "heading": "Qualitative and quantitative meaning",
+   "body": "Qualitatively, an equation names the types of reactants and products: 2H₂ + O₂ → 2H₂O says hydrogen and oxygen form water. Quantitatively, it gives the relative amounts: two units of hydrogen combine with one unit of oxygen to give two units of water. These units can be moles, molecules or grams."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Writing products on the left. 2. Forgetting state symbols when they are asked for. 3. Writing diatomic elements as single atoms. 4. Thinking that changing a formula’s subscript is the same as adding a coefficient. 5. Thinking that an unbalanced equation is a correct equation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In a chemical equation, the starting substances are called:",
+   "options": [
+    "Reactants",
+    "Products",
+    "Catalysts",
+    "Solvents"
+   ],
+   "correctIndex": 0,
+   "back": "Reactants",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The new substances produced in a reaction are called:",
+   "options": [
+    "Reactants",
+    "Indicators",
+    "Solvents",
+    "Products"
+   ],
+   "correctIndex": 3,
+   "back": "Products",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a chemical equation, reactants are written:",
+   "options": [
+    "On the left side",
+    "Below the arrow",
+    "On the right side",
+    "Above the arrow"
+   ],
+   "correctIndex": 0,
+   "back": "On the left side",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The arrow in a chemical equation means:",
+   "options": [
+    "Measurement",
+    "Heating only",
+    "Transformation of reactants into products",
+    "Equality"
+   ],
+   "correctIndex": 2,
+   "back": "Transformation of reactants into products",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol (s) after a formula means:",
+   "options": [
+    "Liquid",
+    "Solid",
+    "Aqueous solution",
+    "Gas"
+   ],
+   "correctIndex": 1,
+   "back": "Solid",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol (l) after a formula means:",
+   "options": [
+    "Gas",
+    "Liquid",
+    "Aqueous solution",
+    "Solid"
+   ],
+   "correctIndex": 1,
+   "back": "Liquid",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol (g) after a formula means:",
+   "options": [
+    "Liquid",
+    "Aqueous solution",
+    "Gas",
+    "Solid"
+   ],
+   "correctIndex": 2,
+   "back": "Gas",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol (aq) after a formula means:",
+   "options": [
+    "Aqueous solution (dissolved in water)",
+    "Solid",
+    "Gas",
+    "Liquid"
+   ],
+   "correctIndex": 0,
+   "back": "Aqueous solution (dissolved in water)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a word equation, the \"+\" sign is read as:",
+   "options": [
+    "Reacts with",
+    "Equals",
+    "Produces only",
+    "Minus"
+   ],
+   "correctIndex": 0,
+   "back": "Reacts with",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The arrow in a word equation can be read as:",
+   "options": [
+    "Is equal to",
+    "To produce, to form, to give or to yield",
+    "Is smaller than",
+    "Is heavier than"
+   ],
+   "correctIndex": 1,
+   "back": "To produce, to form, to give or to yield",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element exists as a diatomic molecule?",
+   "options": [
+    "Hydrogen (H₂)",
+    "Argon",
+    "Neon",
+    "Helium"
+   ],
+   "correctIndex": 0,
+   "back": "Hydrogen (H₂)",
+   "explanation": "Hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine and iodine are diatomic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is NOT one of the diatomic elements listed in the section?",
+   "options": [
+    "Chlorine",
+    "Hydrogen",
+    "Nitrogen",
+    "Helium"
+   ],
+   "correctIndex": 3,
+   "back": "Helium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A balanced chemical equation has:",
+   "options": [
+    "No atoms",
+    "More atoms on the left",
+    "The same number of atoms of each element on both sides",
+    "More atoms on the right"
+   ],
+   "correctIndex": 2,
+   "back": "The same number of atoms of each element on both sides",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The law that a balanced equation obeys is:",
+   "options": [
+    "Boyle’s law",
+    "Ohm’s law",
+    "Newton’s second law",
+    "Law of conservation of mass"
+   ],
+   "correctIndex": 3,
+   "back": "Law of conservation of mass",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Qualitatively, a chemical equation shows:",
+   "options": [
+    "Only the temperature",
+    "Only the volume",
+    "Only the masses",
+    "The types of reactants and products"
+   ],
+   "correctIndex": 3,
+   "back": "The types of reactants and products",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Quantitatively, a chemical equation shows:",
+   "options": [
+    "The relative numbers of moles, molecules or masses",
+    "The smell only",
+    "The density of the substances",
+    "The colours of the substances"
+   ],
+   "correctIndex": 0,
+   "back": "The relative numbers of moles, molecules or masses",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, two units of hydrogen combine with:",
+   "options": [
+    "One unit of oxygen",
+    "Two units of oxygen",
+    "No oxygen",
+    "Four units of oxygen"
+   ],
+   "correctIndex": 0,
+   "back": "One unit of oxygen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word equation \"Hydrogen + Nitrogen → Ammonia\" becomes, when balanced:",
+   "options": [
+    "3H₂ + N₂ → NH₃",
+    "H₂ + N₂ → NH₃",
+    "H₂ + N₂ → 2NH₃",
+    "3H₂ + N₂ → 2NH₃"
+   ],
+   "correctIndex": 3,
+   "back": "3H₂ + N₂ → 2NH₃",
+   "explanation": "Example in section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 1.1: calcium carbonate reacts with sulphuric acid to give calcium sulphate, water and:",
+   "options": [
+    "Carbon dioxide",
+    "Hydrogen",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "correctIndex": 0,
+   "back": "Carbon dioxide",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The correct state symbol for calcium sulphate in Example 1.1 is:",
+   "options": [
+    "(g)",
+    "(aq)",
+    "(s)",
+    "(l)"
+   ],
+   "correctIndex": 2,
+   "back": "(s)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.2, silver nitrate and sodium chloride give silver chloride and:",
+   "options": [
+    "Sodium nitrate",
+    "Sodium sulphate",
+    "Sodium hydroxide",
+    "Silver oxide"
+   ],
+   "correctIndex": 0,
+   "back": "Sodium nitrate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An equation must represent:",
+   "options": [
+    "A true and possible chemical reaction",
+    "Any imagined reaction",
+    "Only a mixture",
+    "Only a physical change"
+   ],
+   "correctIndex": 0,
+   "back": "A true and possible chemical reaction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step in writing a chemical equation is:",
+   "options": [
+    "Write the state symbols",
+    "Count the atoms",
+    "Balance the equation",
+    "Write a word equation"
+   ],
+   "correctIndex": 3,
+   "back": "Write a word equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The second step after the word equation is:",
+   "options": [
+    "Write the symbols and formulas of reactants and products",
+    "Heat the mixture",
+    "Measure the mass",
+    "Add coefficients"
+   ],
+   "correctIndex": 0,
+   "back": "Write the symbols and formulas of reactants and products",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct description of an unbalanced equation?",
+   "options": [
+    "One with unequal numbers of atoms on the two sides",
+    "One with no formulas",
+    "One with equal numbers of atoms",
+    "One with no arrow"
+   ],
+   "correctIndex": 0,
+   "back": "One with unequal numbers of atoms on the two sides",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is the most complete chemical equation?",
+   "options": [
+    "Including formulas, state symbols and coefficients",
+    "Only a word equation",
+    "Only the products",
+    "Only the reactants"
+   ],
+   "correctIndex": 0,
+   "back": "Including formulas, state symbols and coefficients",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A chemical equation is a shorthand representation of a reaction.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Products are written on the left of the equation.",
+   "back": "False",
+   "explanation": "Products are on the right.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The arrow shows the transformation of reactants into products.",
+   "back": "True",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The state symbol (aq) means dissolved in water.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrogen, nitrogen and oxygen exist as diatomic molecules.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Helium exists as a diatomic molecule.",
+   "back": "False",
+   "explanation": "Helium is monatomic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A balanced equation must be balanced to be correct.",
+   "back": "True",
+   "explanation": "Condition B in section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The coefficient of a formula changes its chemical identity.",
+   "back": "False",
+   "explanation": "It changes only the number of units.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a chemical equation, the starting substances are called ______.",
+   "back": "reactants",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The state symbol for a gas is ______.",
+   "back": "(g)",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The \"+\" sign in a word equation is read as \"______ with\".",
+   "back": "reacts",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hydrogen, nitrogen, oxygen, fluorine, chlorine, bromine and iodine exist as ______ molecules.",
+   "back": "diatomic",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A balanced equation has the same number of ______ of each element on both sides.",
+   "back": "atoms",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In 3H₂ + N₂ → 2NH₃, the coefficient of N₂ is ______.",
+   "back": "1",
+   "explanation": "Balanced equation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between a chemical equation and a chemical reaction?",
+   "back": "A chemical reaction is the change itself; a chemical equation is its shorthand written with symbols and formulas.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the qualitative meaning of 2H₂ + O₂ → 2H₂O?",
+   "back": "Hydrogen and oxygen react to form water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the quantitative meaning of 2H₂ + O₂ → 2H₂O?",
+   "back": "Two units of hydrogen combine with one unit of oxygen to give two units of water (in moles, molecules or masses).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What law does balancing an equation obey?",
+   "back": "The law of conservation of mass: atoms are neither created nor destroyed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the balanced equation for ammonia from hydrogen and nitrogen.",
+   "back": "3H₂ + N₂ → 2NH₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reactant?",
+   "back": "A starting substance in a reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a product?",
+   "back": "A new substance formed in a reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does (aq) mean?",
+   "back": "Aqueous solution, dissolved in water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which law is applied when balancing?",
+   "back": "Conservation of mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name two diatomic elements.",
+   "back": "Hydrogen (H₂) and oxygen (O₂).",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "summary": "A charged particle moving in a magnetic field feels a force F = qvB sin θ, where θ is the angle between v and B. The force is zero when the motion is parallel to the field, largest when perpendicular, and perpendicular to the plane of v and B. Because it is always perpendicular to velocity, the magnetic force changes direction but not speed.",
+ "keyPoints": [
+  "F = qvB sin θ.",
+  "Zero when v ∥ B; maximum when v ⊥ B.",
+  "Force perpendicular to the plane of v and B.",
+  "No work is done: the speed stays the same."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Magnetic fields push on moving charges, and that is how electric motors, loudspeakers and particle accelerators work. This section gives the force on a single moving charge, its size, its direction and what it does to the motion."
+  },
+  {
+   "heading": "Force on a moving charge",
+   "body": "A charged particle at rest in a magnetic field feels no magnetic force. Once it moves, the field pushes on it. The force depends on the charge q, its speed v, the strength B of the uniform field, and the angle θ between the velocity and the field:\n\nF = q v B sin θ  (Equation 5.2)\n\nThe magnitude is directly proportional to the charge, to the velocity component perpendicular to the field, and to the field strength."
+  },
+  {
+   "heading": "Uniform field",
+   "body": "A uniform (steady) magnetic field has the same magnitude and direction at every point in a region. It is an idealisation, but it is a good approximation between the poles of a large magnet. Equation 5.2 applies directly in a uniform field."
+  },
+  {
+   "heading": "Angle and size of the force",
+   "body": "Only the component of velocity perpendicular to the field matters, because sin θ carries the angle:\n- θ = 0° or 180° (parallel or antiparallel): sin θ = 0, so F = 0. The particle moves straight on.\n- θ = 90° (perpendicular): sin θ = 1, so F = qvB is maximum.\n\nSo the force is zero for motion along the field and largest for motion across it."
+  },
+  {
+   "heading": "Direction of the force",
+   "body": "The force is perpendicular to the plane formed by v and B. For a positive charge, the right-hand rule gives the direction: point the fingers along v and curl them towards B; the thumb then points along the force. For a negative charge, the force is in the opposite direction."
+  },
+  {
+   "heading": "Worked example: electron (review question 2)",
+   "body": "An electron moves at 7.5 × 10⁶ m/s perpendicular to a field of 1.0 × 10⁻⁵ T (about the value of the Earth’s field at high altitude). Taking q = 1.6 × 10⁻¹⁹ C:\n\nF = qvB sin 90° = (1.6 × 10⁻¹⁹)(7.5 × 10⁶)(1.0 × 10⁻⁵) = 1.2 × 10⁻¹⁷ N.\n\nThe force is tiny, but it acts continuously and changes the electron’s path."
+  },
+  {
+   "heading": "Review question 1",
+   "body": "Yes, the force can be zero. This happens when the charge moves parallel (or antiparallel) to the field, because sin θ = 0."
+  },
+  {
+   "heading": "Work and speed",
+   "body": "The magnetic force is always perpendicular to the velocity. A force perpendicular to the motion changes only the direction of motion, not the speed, and does no work on the particle. A charged particle in a uniform field therefore moves in a circle or helix, with its kinetic energy unchanged."
+  },
+  {
+   "heading": "Magnets pushing magnets (Exercise 5.9)",
+   "body": "Exercise 5.9 asks how one magnet exerts a force on another. The mechanism is the interaction of moving charges: the electrons in the atoms of each magnet are in motion, and their combined motions create fields that act on the other magnet. This links magnetic forces to the moving-charge force just described."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using cos θ instead of sin θ. The force is zero when the motion is parallel to the field.\n2. Forgetting that the force is perpendicular to both v and B.\n3. Thinking a stationary charge feels a magnetic force.\n4. Forgetting the sign of the charge when finding direction.\n5. Thinking the magnetic force changes the speed of the particle."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A charged particle at rest in a magnetic field experiences:",
+   "options": [
+    "A large force",
+    "No magnetic force",
+    "A force opposite to gravity",
+    "A force along B"
+   ],
+   "correctIndex": 1,
+   "back": "No magnetic force",
+   "explanation": "Section 5.5: at rest, particles are unaffected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A moving charged particle in a magnetic field feels a force that is:",
+   "options": [
+    "Gravitational",
+    "Electric from the field",
+    "Magnetic force, F = qvB sin θ",
+    "Zero always"
+   ],
+   "correctIndex": 2,
+   "back": "Magnetic force, F = qvB sin θ",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A uniform magnetic field is one where:",
+   "options": [
+    "The strength and direction are the same at every point",
+    "It is zero",
+    "It only exists at the poles",
+    "It varies with position"
+   ],
+   "correctIndex": 0,
+   "back": "The strength and direction are the same at every point",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic force on a moving charge is directly proportional to:",
+   "options": [
+    "The inverse of the charge",
+    "The square of the charge",
+    "The magnitude of the charge",
+    "The mass of the particle"
+   ],
+   "correctIndex": 2,
+   "back": "The magnitude of the charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic force depends on the velocity component:",
+   "options": [
+    "Equal to zero always",
+    "Parallel to the field",
+    "Along the charge",
+    "Perpendicular to the field"
+   ],
+   "correctIndex": 3,
+   "back": "Perpendicular to the field",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 5.2 is:",
+   "options": [
+    "F = qv + B",
+    "F = q/vB",
+    "F = qvB sin θ",
+    "F = qvB cos θ only"
+   ],
+   "correctIndex": 2,
+   "back": "F = qvB sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When the velocity is parallel to B (θ = 0°), the magnetic force is:",
+   "options": [
+    "Zero",
+    "Equal to qvB",
+    "Infinite",
+    "Maximum"
+   ],
+   "correctIndex": 0,
+   "back": "Zero",
+   "explanation": "sin 0° = 0.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When the velocity is perpendicular to B (θ = 90°), the magnetic force is:",
+   "options": [
+    "Zero",
+    "Equal to mg",
+    "Maximum, qvB",
+    "Half of qvB"
+   ],
+   "correctIndex": 2,
+   "back": "Maximum, qvB",
+   "explanation": "sin 90° = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic force on a moving charge acts:",
+   "options": [
+    "Along v",
+    "Along B",
+    "Opposite to v only",
+    "Perpendicular to the plane formed by v and B"
+   ],
+   "correctIndex": 3,
+   "back": "Perpendicular to the plane formed by v and B",
+   "explanation": "Section 5.6 summary.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Any moving charged particle:",
+   "options": [
+    "Creates no magnetic field",
+    "Creates its own magnetic field and is affected by another field",
+    "Cannot be deflected",
+    "Is always neutral"
+   ],
+   "correctIndex": 1,
+   "back": "Creates its own magnetic field and is affected by another field",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: can the magnetic force on a charge moving in a magnetic field be zero?",
+   "options": [
+    "Yes, if the velocity is parallel to the field",
+    "Only in vacuum",
+    "Only if the charge is zero",
+    "No, never"
+   ],
+   "correctIndex": 0,
+   "back": "Yes, if the velocity is parallel to the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: an electron moves at 7.5 × 10⁶ m/s perpendicular to a 1.0 × 10⁻⁵ T field. The magnetic force is:",
+   "options": [
+    "About 1.6 × 10⁻¹⁹ N",
+    "About 1.2 × 10⁻⁵ N",
+    "About 1.2 × 10⁻¹⁷ N",
+    "About 7.5 × 10⁶ N"
+   ],
+   "correctIndex": 2,
+   "back": "About 1.2 × 10⁻¹⁷ N",
+   "explanation": "F = qvB = 1.6 × 10⁻¹⁹ × 7.5 × 10⁶ × 1.0 × 10⁻⁵ = 1.2 × 10⁻¹⁷ N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The charge of an electron has magnitude:",
+   "options": [
+    "1.6 × 10⁻¹⁹ C",
+    "9.8 C",
+    "1.6 × 10⁻⁶ C",
+    "1.6 C"
+   ],
+   "correctIndex": 0,
+   "back": "1.6 × 10⁻¹⁹ C",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A proton moving perpendicular to a field experiences a force that is:",
+   "options": [
+    "Zero",
+    "In the direction given by the right-hand rule for positive charges",
+    "Always downward",
+    "Along the field"
+   ],
+   "correctIndex": 1,
+   "back": "In the direction given by the right-hand rule for positive charges",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of magnetic force is:",
+   "options": [
+    "Volt",
+    "Coulomb",
+    "Newton",
+    "Tesla"
+   ],
+   "correctIndex": 2,
+   "back": "Newton",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 5.9 asks how one magnet exerts a force on another. The mechanism is:",
+   "options": [
+    "Gravity between the magnets",
+    "Heat flow",
+    "Moving charges within each magnet interacting with the other’s field",
+    "Light pressure"
+   ],
+   "correctIndex": 2,
+   "back": "Moving charges within each magnet interacting with the other’s field",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor does NOT appear in F = qvB sin θ?",
+   "options": [
+    "Charge",
+    "Mass of the particle",
+    "Velocity",
+    "Magnetic field"
+   ],
+   "correctIndex": 1,
+   "back": "Mass of the particle",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A particle moving with velocity parallel to the field:",
+   "options": [
+    "Accelerates strongly",
+    "Continues without deflection",
+    "Curves in a circle",
+    "Stops"
+   ],
+   "correctIndex": 1,
+   "back": "Continues without deflection",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a moving positive charge in a field is largest when:",
+   "options": [
+    "The velocity is perpendicular to the field",
+    "The velocity is zero",
+    "The velocity is parallel to the field",
+    "The charge is zero"
+   ],
+   "correctIndex": 0,
+   "back": "The velocity is perpendicular to the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A charge of 2 μC moves at 3 × 10⁴ m/s perpendicular to a 0.5 T field. Its force is:",
+   "options": [
+    "3 × 10⁻⁵ N",
+    "0.03 N",
+    "0.3 N",
+    "0.003 N"
+   ],
+   "correctIndex": 1,
+   "back": "0.03 N",
+   "explanation": "F = 2 × 10⁻⁶ × 3 × 10⁴ × 0.5 = 0.03 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the speed of a charge moving perpendicular to a field:",
+   "options": [
+    "Does not change the force",
+    "Halves the force",
+    "Doubles the force",
+    "Quadruples the force"
+   ],
+   "correctIndex": 2,
+   "back": "Doubles the force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the field strength:",
+   "options": [
+    "Has no effect",
+    "Quadruples it",
+    "Halves the force",
+    "Doubles the magnetic force"
+   ],
+   "correctIndex": 3,
+   "back": "Doubles the magnetic force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the magnetic force on a moving charge can be found with:",
+   "options": [
+    "The right-hand rule",
+    "The ohmmeter",
+    "The ammeter",
+    "The voltmeter"
+   ],
+   "correctIndex": 0,
+   "back": "The right-hand rule",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic force on a moving charge does work on it:",
+   "options": [
+    "Only if the charge is negative",
+    "Yes, always",
+    "No, because the force is perpendicular to the velocity",
+    "Only at high speed"
+   ],
+   "correctIndex": 2,
+   "back": "No, because the force is perpendicular to the velocity",
+   "explanation": "Force perpendicular to velocity changes direction, not speed.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A charged particle at rest feels a magnetic force.",
+   "back": "False",
+   "explanation": "Only moving charges do.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic force on a moving charge is perpendicular to the plane of v and B.",
+   "back": "True",
+   "explanation": "Section 5.6 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "When v is parallel to B, the magnetic force is zero.",
+   "back": "True",
+   "explanation": "sin 0° = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic force depends on the mass of the particle.",
+   "back": "False",
+   "explanation": "It depends on q, v, B and θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A uniform magnetic field has the same strength and direction everywhere.",
+   "back": "True",
+   "explanation": "Section 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Any moving charged particle creates its own magnetic field.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic force is maximum when v is parallel to B.",
+   "back": "False",
+   "explanation": "It is maximum when v is perpendicular to B.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic force on a moving charge does no work.",
+   "back": "True",
+   "explanation": "It acts perpendicular to the velocity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The magnetic force on a moving charge is F = q v B sin ______.",
+   "back": "θ",
+   "explanation": "Equation 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When θ = 90°, sin θ = ______.",
+   "back": "1",
+   "explanation": "Standard value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The magnetic force is zero when the velocity is ______ to the field.",
+   "back": "parallel",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of magnetic field is the ______.",
+   "back": "tesla",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A uniform magnetic field has the same ______ and direction at each point.",
+   "back": "strength",
+   "explanation": "Section 5.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The magnetic force on a moving charge acts perpendicular to the plane of v and ______.",
+   "back": "B",
+   "explanation": "Section 5.6 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force on an electron at 7.5 × 10⁶ m/s in 1.0 × 10⁻⁵ T is ______ × 10⁻¹⁷ N.",
+   "back": "1.2",
+   "explanation": "Review question 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A moving charge creates its own ______ field.",
+   "back": "magnetic",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When is the magnetic force on a moving charge zero?",
+   "back": "When the velocity is parallel (or antiparallel) to the magnetic field, since sin θ = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What factors does the magnetic force on a moving charge depend on?",
+   "back": "The charge, the speed, the magnetic field strength and the angle between the velocity and the field.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a uniform magnetic field?",
+   "back": "A field with the same magnitude and direction at every point.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the magnetic force not change the speed of a charged particle?",
+   "back": "Because the force is perpendicular to its velocity, so it changes only the direction of motion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the magnetic force on an electron at 7.5 × 10⁶ m/s perpendicular to a 1.0 × 10⁻⁵ T field.",
+   "back": "About 1.2 × 10⁻¹⁷ N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula for magnetic force on a moving charge?",
+   "back": "F = qvB sin θ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is the force on a moving charge largest?",
+   "back": "When v is perpendicular to B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is the force zero?",
+   "back": "When v is parallel to B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a uniform field mean?",
+   "back": "Same strength and direction at every point.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is the magnetic force perpendicular to the velocity?",
+   "back": "Yes, always.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

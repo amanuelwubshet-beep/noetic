@@ -1,0 +1,626 @@
+{
+ "summary": "Applications of relations and functions. Real situations use linear relations, such as a forensic model that estimates height from femur length: y = 2.47x + 54 (x in cm, y in cm), giving 162.68 cm for x = 44 and 179.97 cm for x = 51. Area problems give quadratic functions: a rectangle with a perimeter of 8 m and length x has width 4 − x and area S = x(4 − x), which is maximised at x = 2 (S = 4). Quadratic functions f(x) = (x − k)² + c have vertex (k, c) and axis x = k; they open upward when the leading coefficient is positive and downward when it is negative. A quadratic reaches a minimum or maximum at its vertex.",
+ "keyPoints": [
+  "Linear models give predictions, e.g. y = 2.47x + 54.",
+  "Area of a shape can be a quadratic function of a side.",
+  "The vertex (k, c) of (x − k)² + c gives the maximum or minimum.",
+  "Axis of symmetry: x = k."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of relations and functions. Real situations use linear relations, such as a forensic model that estimates height from femur length: y = 2.47x + 54 (x in cm, y in cm), giving 162.68 cm for x = 44 and 179.97 cm for x = 51. Area problems give quadratic functions: a rectangle with a perimeter of 8 m and length x has width 4 − x and area S = x(4 − x), which is maximised at x = 2 (S = 4). Quadratic functions f(x) = (x − k)² + c have vertex (k, c) and axis x = k; they open upward when the leading coefficient is positive and downward when it is negative. A quadratic reaches a minimum or maximum at its vertex."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In the femur model y = 2.47x + 54, the variable x represents:",
+   "options": [
+    "weight in kg",
+    "height in cm",
+    "femur length in cm",
+    "age in years"
+   ],
+   "correctIndex": 2,
+   "back": "femur length in cm",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the femur model, the estimated height when x = 44 is:",
+   "options": [
+    "about 180 cm",
+    "about 154 cm",
+    "about 44 cm",
+    "about 163 cm"
+   ],
+   "correctIndex": 3,
+   "back": "about 163 cm",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the femur model, the estimated height when x = 51 is:",
+   "options": [
+    "about 51 cm",
+    "about 190 cm",
+    "about 180 cm",
+    "about 170 cm"
+   ],
+   "correctIndex": 2,
+   "back": "about 180 cm",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using y = 2.47x + 54, the value for x = 50 is:",
+   "options": [
+    "177.5",
+    "176.5",
+    "124.0",
+    "178.5"
+   ],
+   "correctIndex": 0,
+   "back": "177.5",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle has perimeter 8 m and length x. Its width is:",
+   "options": [
+    "8 − 2x",
+    "4 − x",
+    "8 − x",
+    "x − 4"
+   ],
+   "correctIndex": 1,
+   "back": "4 − x",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle with perimeter 8 m and length x has area S equal to:",
+   "options": [
+    "x(8 − x)",
+    "x(4 − x)",
+    "x + (4 − x)",
+    "8x"
+   ],
+   "correctIndex": 1,
+   "back": "x(4 − x)",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area S = x(4 − x) is largest when x equals:",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The largest area S = x(4 − x) equals:",
+   "options": [
+    "4",
+    "16",
+    "2",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = (x − 3)² + 1, the vertex is:",
+   "options": [
+    "(1, 3)",
+    "(3, 1)",
+    "(−3, 1)",
+    "(3, −1)"
+   ],
+   "correctIndex": 1,
+   "back": "(3, 1)",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = (x − 3)² + 1, the axis of symmetry is:",
+   "options": [
+    "x = 3",
+    "x = 1",
+    "y = 1",
+    "y = 3"
+   ],
+   "correctIndex": 0,
+   "back": "x = 3",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = (x − 3)² + 1, the graph opens:",
+   "options": [
+    "upward",
+    "right",
+    "downward",
+    "left"
+   ],
+   "correctIndex": 0,
+   "back": "upward",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = −(x + 2)² − 5, the vertex is:",
+   "options": [
+    "(2, 5)",
+    "(−2, −5)",
+    "(2, −5)",
+    "(−2, 5)"
+   ],
+   "correctIndex": 1,
+   "back": "(−2, −5)",
+   "explanation": "Note in 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = −(x + 2)² − 5, the graph opens:",
+   "options": [
+    "downward",
+    "left",
+    "upward",
+    "right"
+   ],
+   "correctIndex": 0,
+   "back": "downward",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = x² − 4x + 1 has its minimum at x equal to:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "−2"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The minimum value of f(x) = x² − 4x + 1 is:",
+   "options": [
+    "−3",
+    "−1",
+    "1",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "−3",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum of f(x) = −x² + 6x is at x equal to:",
+   "options": [
+    "2",
+    "6",
+    "3",
+    "−3"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum value of f(x) = −x² + 6x is:",
+   "options": [
+    "12",
+    "9",
+    "6",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic function has a vertex that is:",
+   "options": [
+    "a maximum or minimum point",
+    "always on the x-axis",
+    "always a line",
+    "always at the origin"
+   ],
+   "correctIndex": 0,
+   "back": "a maximum or minimum point",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical line through the vertex of a parabola is the:",
+   "options": [
+    "tangent",
+    "asymptote",
+    "axis of symmetry",
+    "directrix"
+   ],
+   "correctIndex": 2,
+   "back": "axis of symmetry",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A parabola with a negative leading coefficient has a:",
+   "options": [
+    "minimum",
+    "line of asymmetry",
+    "no vertex",
+    "maximum"
+   ],
+   "correctIndex": 3,
+   "back": "maximum",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A parabola with a positive leading coefficient has a:",
+   "options": [
+    "maximum",
+    "horizontal axis",
+    "no vertex",
+    "minimum"
+   ],
+   "correctIndex": 3,
+   "back": "minimum",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the isosceles triangle with height 4 cm and base b, the area S is:",
+   "options": [
+    "2b",
+    "4b",
+    "b/4",
+    "b²"
+   ],
+   "correctIndex": 0,
+   "back": "2b",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If a square has side length x + 9, its perimeter is:",
+   "options": [
+    "4x + 9",
+    "4x + 36",
+    "2x + 18",
+    "x² + 81"
+   ],
+   "correctIndex": 1,
+   "back": "4x + 36",
+   "explanation": "Example 2 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If (x + 9)² is the area of a square, then the perimeter at x = 10 is:",
+   "options": [
+    "81",
+    "361",
+    "40",
+    "76"
+   ],
+   "correctIndex": 3,
+   "back": "76",
+   "explanation": "Example 2 of 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A square has side length x. Its area is:",
+   "options": [
+    "4x",
+    "2x",
+    "x²",
+    "x + 4"
+   ],
+   "correctIndex": 2,
+   "back": "x²",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A linear model y = mx + b with m = 2.47 means that height increases by ______ cm for each 1 cm of femur length.",
+   "options": [
+    "2.47",
+    "54",
+    "1",
+    "0.47"
+   ],
+   "correctIndex": 0,
+   "back": "2.47",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In y = 2.47x + 54, the constant 54 is the:",
+   "options": [
+    "x-intercept",
+    "slope",
+    "vertex",
+    "y-intercept"
+   ],
+   "correctIndex": 3,
+   "back": "y-intercept",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In y = 2.47x + 54, the constant 2.47 is the:",
+   "options": [
+    "y-intercept",
+    "axis",
+    "vertex",
+    "slope"
+   ],
+   "correctIndex": 3,
+   "back": "slope",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic function f(x) = a(x − k)² + c has its vertex at:",
+   "options": [
+    "(c, k)",
+    "(k, a)",
+    "(k, c)",
+    "(a, c)"
+   ],
+   "correctIndex": 2,
+   "back": "(k, c)",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a minimum of a function?",
+   "options": [
+    "the value at x = 0 always",
+    "the largest value",
+    "the average value",
+    "the smallest value the function takes"
+   ],
+   "correctIndex": 3,
+   "back": "the smallest value the function takes",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a maximum of a function?",
+   "options": [
+    "the average value",
+    "the value at x = 0 always",
+    "the largest value the function takes",
+    "the smallest value"
+   ],
+   "correctIndex": 2,
+   "back": "the largest value the function takes",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A stone thrown upward reaches its highest point at:",
+   "options": [
+    "the turning point of its path",
+    "the x-intercept",
+    "x = 0 always",
+    "the origin"
+   ],
+   "correctIndex": 0,
+   "back": "the turning point of its path",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An area model S = x(4 − x) is an example of a:",
+   "options": [
+    "quadratic function",
+    "constant function",
+    "exponential function",
+    "linear function"
+   ],
+   "correctIndex": 0,
+   "back": "quadratic function",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The femur model y = 2.47x + 54 is linear.",
+   "back": "True",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The function x(4 − x) has a maximum.",
+   "back": "True",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The vertex of f(x) = (x − 3)² + 1 is (−3, 1).",
+   "back": "False",
+   "explanation": "The vertex is (3, 1).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of f(x) = −x² opens downward.",
+   "back": "True",
+   "explanation": "Note in 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A quadratic function can have a minimum and a maximum at once.",
+   "back": "False",
+   "explanation": "It has one turning point (vertex).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a femur length of 44 cm, the height is about ______ cm.",
+   "back": "163",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The axis of symmetry of (x − k)² + c is x = ______.",
+   "back": "k",
+   "explanation": "Note in 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum of S = x(4 − x) occurs at x = ______.",
+   "back": "2",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the height for a femur of 51 cm using y = 2.47x + 54.",
+   "back": "y = 2.47(51) + 54 = 179.97, about 180 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the vertex and the axis of f(x) = (x − 3)² + 1.",
+   "back": "vertex (3, 1); axis x = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the maximum area of a rectangle with perimeter 8 m.",
+   "back": "4 m² (when length = width = 2 m).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the vertex of (x − k)² + c?",
+   "back": "the point (k, c).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a negative leading coefficient give for a parabola?",
+   "back": "a maximum (opens downward).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If x = 40 cm in the femur model, the estimated height is:",
+   "options": [
+    "54 cm",
+    "152.8 cm",
+    "194 cm",
+    "98.8 cm"
+   ],
+   "correctIndex": 1,
+   "back": "152.8 cm",
+   "explanation": "Example 1 of 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = x² − 6x + 9 has its vertex at:",
+   "options": [
+    "(3, 0)",
+    "(3, 9)",
+    "(6, 9)",
+    "(−3, 0)"
+   ],
+   "correctIndex": 0,
+   "back": "(3, 0)",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = x² − 2x has its minimum value at x equal to:",
+   "options": [
+    "2",
+    "0",
+    "−1",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The rectangle with perimeter 8 m and width 4 − x has area S. Which x gives S = 0?",
+   "options": [
+    "x = 0 or x = 4",
+    "x = 8",
+    "x = 1",
+    "x = 2 only"
+   ],
+   "correctIndex": 0,
+   "back": "x = 0 or x = 4",
+   "explanation": "Exercise 1.24.",
+   "difficulty": "hard"
+  }
+ ]
+}

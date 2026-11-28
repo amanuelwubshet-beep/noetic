@@ -1,0 +1,588 @@
+{
+ "summary": "Chemical reactions are grouped into four basic types: combination (A + B → AB), decomposition (AB → A + B), single displacement (A + BC → AB + C) and double displacement (AB + CD → AD + BC). Many reactions fit more than one category, and recognising the type helps predict products.",
+ "keyPoints": [
+  "Combination: A + B → AB.",
+  "Decomposition: AB → A + B.",
+  "Single displacement: A + BC → AB + C.",
+  "Double displacement: AB + CD → AD + BC."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Reactions can be sorted by the pattern of reactants and products. Knowing the type helps predict the products of a reaction you have not seen before."
+  },
+  {
+   "heading": "The four types",
+   "body": "Figure 1.1 shows the four general patterns: direct combination A + B → AB; decomposition AB → A + B; single displacement A + BC → AB + C; double displacement AB + CD → AD + BC."
+  },
+  {
+   "heading": "Combination reactions",
+   "body": "Two elements, two compounds, or an element and a compound react to form a single compound. Example: 2Mg + O₂ → 2MgO. Combination reactions are often exothermic, releasing heat."
+  },
+  {
+   "heading": "Decomposition reactions",
+   "body": "A single compound breaks into two or more simpler substances, usually when heated or given energy. Example: CaCO₃ → CaO + CO₂ (limestone heated), or 2HgO → 2Hg + O₂."
+  },
+  {
+   "heading": "Single displacement reactions",
+   "body": "A more reactive element displaces a less reactive element from a compound. Example: Zn + CuSO₄ → ZnSO₄ + Cu, where zinc displaces copper. Experiments with metals and salt solutions show which metal is more reactive."
+  },
+  {
+   "heading": "Double displacement reactions",
+   "body": "Two compounds exchange partners. Example: AgNO₃ + NaCl → AgCl + NaNO₃. Often an insoluble solid (a precipitate) or water or a gas is formed, which drives the reaction."
+  },
+  {
+   "heading": "Biological and everyday examples (discussion questions)",
+   "body": "Protein and starch digestion breaks large molecules into smaller ones: a breaking-down process. Photosynthesis builds glucose from carbon dioxide and water, a building-up process. Cellular respiration is the reverse, breaking glucose down. Fermentation of Teji or Tella produces alcohol (ethanol) and carbon dioxide. Burning kerosene breaks it down with oxygen into carbon dioxide and water."
+  },
+  {
+   "heading": "Reactions in more than one category",
+   "body": "A reaction can fit more than one category; classify by the main change. Check the reactants and products carefully before naming the type."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Calling every reaction a combination. 2. Confusing decomposition with single displacement, which needs a reactant element. 3. Thinking double displacement requires two elements. 4. Forgetting that photosynthesis builds up molecules. 5. Naming the type from the words in the equation rather than the pattern of change."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "How many basic types of chemical reactions are described in section 1.3?",
+   "options": [
+    "Two",
+    "Six",
+    "Three",
+    "Four"
+   ],
+   "correctIndex": 3,
+   "back": "Four",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The four basic types are:",
+   "options": [
+    "Combination, decomposition, single displacement and double displacement",
+    "Acid, base, salt and oxide",
+    "Fusion, fission, combustion and fermentation",
+    "Oxidation, reduction, hydrolysis and ionisation"
+   ],
+   "correctIndex": 0,
+   "back": "Combination, decomposition, single displacement and double displacement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A combination reaction has the general form:",
+   "options": [
+    "A + BC → AB + C",
+    "AB → A + B",
+    "AB + CD → AD + BC",
+    "A + B → AB"
+   ],
+   "correctIndex": 3,
+   "back": "A + B → AB",
+   "explanation": "Figure 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A decomposition reaction has the general form:",
+   "options": [
+    "A + BC → AB + C",
+    "AB → A + B",
+    "A + B → AB",
+    "AB + CD → AD + BC"
+   ],
+   "correctIndex": 1,
+   "back": "AB → A + B",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A single-displacement reaction has the general form:",
+   "options": [
+    "A + B → AB",
+    "AB → A + B",
+    "A + BC → AB + C",
+    "AB + CD → AD + BC"
+   ],
+   "correctIndex": 2,
+   "back": "A + BC → AB + C",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A double-displacement reaction has the general form:",
+   "options": [
+    "AB → A + B",
+    "A + B → AB",
+    "AB + CD → AD + BC",
+    "A + BC → AB + C"
+   ],
+   "correctIndex": 2,
+   "back": "AB + CD → AD + BC",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a combination reaction, the product is:",
+   "options": [
+    "A single compound",
+    "Only gases",
+    "Only water",
+    "Two or more elements"
+   ],
+   "correctIndex": 0,
+   "back": "A single compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a combination reaction?",
+   "options": [
+    "2Mg + O₂ → 2MgO",
+    "NaCl + AgNO₃ → AgCl + NaNO₃",
+    "2HgO → 2Hg + O₂",
+    "Zn + CuSO₄ → ZnSO₄ + Cu"
+   ],
+   "correctIndex": 0,
+   "back": "2Mg + O₂ → 2MgO",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a decomposition reaction?",
+   "options": [
+    "Zn + CuSO₄ → ZnSO₄ + Cu",
+    "CaCO₃ → CaO + CO₂",
+    "HCl + NaOH → NaCl + H₂O",
+    "Mg + O₂ → MgO"
+   ],
+   "correctIndex": 1,
+   "back": "CaCO₃ → CaO + CO₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a single displacement reaction, an element displaces:",
+   "options": [
+    "Another element from a compound",
+    "Nothing",
+    "A gas only",
+    "A solution only"
+   ],
+   "correctIndex": 0,
+   "back": "Another element from a compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a single displacement reaction?",
+   "options": [
+    "CaO + CO₂ → CaCO₃",
+    "Zn + CuSO₄ → ZnSO₄ + Cu",
+    "2H₂ + O₂ → 2H₂O",
+    "AgNO₃ + NaCl → AgCl + NaNO₃"
+   ],
+   "correctIndex": 1,
+   "back": "Zn + CuSO₄ → ZnSO₄ + Cu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a double displacement reaction:",
+   "options": [
+    "One compound breaks down",
+    "Two compounds exchange partners",
+    "No exchange occurs",
+    "Two elements combine"
+   ],
+   "correctIndex": 1,
+   "back": "Two compounds exchange partners",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a double displacement reaction?",
+   "options": [
+    "AgNO₃ + NaCl → AgCl + NaNO₃",
+    "N₂ + 3H₂ → 2NH₃",
+    "Zn + CuSO₄ → ZnSO₄ + Cu",
+    "2H₂O → 2H₂ + O₂"
+   ],
+   "correctIndex": 0,
+   "back": "AgNO₃ + NaCl → AgCl + NaNO₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Digestion of protein and starch is an example of:",
+   "options": [
+    "A breaking-down (decomposition-type) process",
+    "A physical change only",
+    "A building-up process only",
+    "Only combination"
+   ],
+   "correctIndex": 0,
+   "back": "A breaking-down (decomposition-type) process",
+   "explanation": "Section 1.3 discussion questions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photosynthesis is a:",
+   "options": [
+    "Nuclear process",
+    "Physical change",
+    "Building-up process that uses light energy",
+    "Breaking-down process only"
+   ],
+   "correctIndex": 2,
+   "back": "Building-up process that uses light energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cellular respiration, compared with photosynthesis, is:",
+   "options": [
+    "Nuclear",
+    "A building-up process",
+    "A breaking-down process",
+    "A physical change"
+   ],
+   "correctIndex": 2,
+   "back": "A breaking-down process",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alcohol fermentation of Teji or Tella produces:",
+   "options": [
+    "Ethanol and carbon dioxide",
+    "Salt and water",
+    "Hydrogen and nitrogen",
+    "Oxygen and water"
+   ],
+   "correctIndex": 0,
+   "back": "Ethanol and carbon dioxide",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main reactant of photosynthesis is:",
+   "options": [
+    "Oxygen and glucose",
+    "Nitrogen and hydrogen",
+    "Salt and acid",
+    "Carbon dioxide and water"
+   ],
+   "correctIndex": 3,
+   "back": "Carbon dioxide and water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Combustion of kerosene produces:",
+   "options": [
+    "Carbon dioxide and water",
+    "Oxygen only",
+    "Salt and water",
+    "Hydrogen and nitrogen"
+   ],
+   "correctIndex": 0,
+   "back": "Carbon dioxide and water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A single reaction can sometimes belong to:",
+   "options": [
+    "Only one category always",
+    "Only the decomposition category",
+    "More than one category",
+    "No category"
+   ],
+   "correctIndex": 2,
+   "back": "More than one category",
+   "explanation": "Section 1.3 text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reaction type is the reverse of combination?",
+   "options": [
+    "Decomposition",
+    "Neutralisation only",
+    "Double displacement",
+    "Single displacement"
+   ],
+   "correctIndex": 0,
+   "back": "Decomposition",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reaction 2HgO → 2Hg + O₂ is:",
+   "options": [
+    "Single displacement",
+    "Double displacement",
+    "Combination",
+    "Decomposition"
+   ],
+   "correctIndex": 3,
+   "back": "Decomposition",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reaction Zn + 2HCl → ZnCl₂ + H₂ is:",
+   "options": [
+    "Double displacement",
+    "Decomposition",
+    "Single displacement",
+    "Combination"
+   ],
+   "correctIndex": 2,
+   "back": "Single displacement",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reaction NaOH + HCl → NaCl + H₂O is:",
+   "options": [
+    "Double displacement",
+    "Combination",
+    "Decomposition",
+    "Single displacement"
+   ],
+   "correctIndex": 0,
+   "back": "Double displacement",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reaction 2Na + Cl₂ → 2NaCl is:",
+   "options": [
+    "Combination",
+    "Decomposition",
+    "Double displacement",
+    "Single displacement"
+   ],
+   "correctIndex": 0,
+   "back": "Combination",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which type of reaction produces a precipitate often?",
+   "options": [
+    "Decomposition of salts only",
+    "Combination of gases only",
+    "Double displacement",
+    "Single displacement of gases only"
+   ],
+   "correctIndex": 2,
+   "back": "Double displacement",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A combination reaction joins two or more substances into one.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A decomposition reaction forms two or more products from one reactant.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a double displacement reaction, the two compounds swap partners.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digestion is a building-up process.",
+   "back": "False",
+   "explanation": "It is a breaking-down process.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Photosynthesis is a building-up process.",
+   "back": "True",
+   "explanation": "It makes glucose from CO₂ and water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Single displacement involves an element replacing another in a compound.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All reactions belong to only one of the four types.",
+   "back": "False",
+   "explanation": "Some reactions belong to more than one type.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combustion of kerosene is a breaking-down process.",
+   "back": "True",
+   "explanation": "Fuel breaks down with oxygen to form CO₂ and water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A combination reaction has the form A + B → ______.",
+   "back": "AB",
+   "explanation": "Figure 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A decomposition reaction has the form AB → A + ______.",
+   "back": "B",
+   "explanation": "Figure 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a single displacement reaction, A + BC → AB + ______.",
+   "back": "C",
+   "explanation": "Figure 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a double displacement reaction, AB + CD → AD + ______.",
+   "back": "BC",
+   "explanation": "Figure 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Photosynthesis uses carbon dioxide and ______ as reactants.",
+   "back": "water",
+   "explanation": "Section 1.3 discussion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alcohol fermentation of Teji produces ethanol and ______.",
+   "back": "carbon dioxide",
+   "explanation": "Section 1.3 discussion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a combination reaction? Give an example.",
+   "back": "Two or more substances react to form a single compound, for example 2Mg + O₂ → 2MgO.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a decomposition reaction? Give an example.",
+   "back": "One compound breaks into simpler substances, for example CaCO₃ → CaO + CO₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a single displacement reaction? Give an example.",
+   "back": "An element replaces another element in a compound, for example Zn + CuSO₄ → ZnSO₄ + Cu.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a double displacement reaction? Give an example.",
+   "back": "Two compounds exchange partners, for example AgNO₃ + NaCl → AgCl + NaNO₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare photosynthesis with cellular respiration.",
+   "back": "Photosynthesis builds glucose from carbon dioxide and water using light; respiration breaks glucose down to release energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the reaction CaO + CO₂ → CaCO₃, the type is:",
+   "options": [
+    "Combination",
+    "Single displacement",
+    "Double displacement",
+    "Decomposition"
+   ],
+   "correctIndex": 0,
+   "back": "Combination",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Writing a balanced equation is needed to classify a reaction.",
+   "back": "False",
+   "explanation": "Classification depends on how reactants change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a combination reaction?",
+   "back": "Two or more reactants forming one product.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a decomposition reaction?",
+   "back": "One reactant breaking into two or more products.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is single displacement?",
+   "back": "An element replaces another element in a compound.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

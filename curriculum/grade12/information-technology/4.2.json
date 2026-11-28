@@ -1,0 +1,584 @@
+{
+ "summary": "HTML versus XML. HTML designs and displays web content with predefined tags and attributes; its files use .htm or .html and it is format driven. XML is designed to store and transfer data; it is case sensitive, lets you define custom markup elements, and uses .xml files. Table 4.2 compares them: XML is a framework for markup languages while HTML is predefined; XML provides structural details and is for transferring data, while HTML is for display; XML requires correct nesting and no coding errors are allowed, while HTML ignores small errors; XML allows whitespace in code, HTML does not; XML is content driven and harder to learn (XPath, XML Schema, DOM), while HTML is simpler.",
+ "keyPoints": [
+  "HTML: predefined tags for display; .html; format driven.",
+  "XML: custom tags for data transfer; .xml; case sensitive.",
+  "XML requires correct nesting; HTML tolerates small errors.",
+  "XML is content driven; HTML is format driven."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "HTML versus XML. HTML designs and displays web content with predefined tags and attributes; its files use .htm or .html and it is format driven. XML is designed to store and transfer data; it is case sensitive, lets you define custom markup elements, and uses .xml files. Table 4.2 compares them: XML is a framework for markup languages while HTML is predefined; XML provides structural details and is for transferring data, while HTML is for display; XML requires correct nesting and no coding errors are allowed, while HTML ignores small errors; XML allows whitespace in code, HTML does not; XML is content driven and harder to learn (XPath, XML Schema, DOM), while HTML is simpler."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "HTML is primarily used to:",
+   "options": [
+    "encrypt data",
+    "create and design web content for display",
+    "store data only",
+    "transfer data only"
+   ],
+   "correctIndex": 1,
+   "back": "create and design web content for display",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is designed to:",
+   "options": [
+    "store and transfer data",
+    "draw pictures",
+    "display only",
+    "play music"
+   ],
+   "correctIndex": 0,
+   "back": "store and transfer data",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML file extensions are:",
+   "options": [
+    ".doc only",
+    ".xml only",
+    ".mp3 only",
+    ".htm or .html"
+   ],
+   "correctIndex": 3,
+   "back": ".htm or .html",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML file extension is:",
+   "options": [
+    ".htm",
+    ".xml",
+    ".txt only",
+    ".html"
+   ],
+   "correctIndex": 1,
+   "back": ".xml",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is case sensitive. HTML is:",
+   "options": [
+    "case insensitive",
+    "case sensitive",
+    "binary only",
+    "not text-based"
+   ],
+   "correctIndex": 0,
+   "back": "case insensitive",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is described as a framework for:",
+   "options": [
+    "driving cars",
+    "selling clothes",
+    "cooking recipes",
+    "specifying markup languages"
+   ],
+   "correctIndex": 3,
+   "back": "specifying markup languages",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML is described as:",
+   "options": [
+    "a predefined markup language",
+    "a sound format",
+    "a binary code",
+    "a custom language only"
+   ],
+   "correctIndex": 0,
+   "back": "a predefined markup language",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is content driven; HTML is:",
+   "options": [
+    "random driven",
+    "content driven",
+    "data driven only",
+    "format driven"
+   ],
+   "correctIndex": 3,
+   "back": "format driven",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Small errors in XML are:",
+   "options": [
+    "fixed automatically",
+    "used as features",
+    "ignored always",
+    "not ignored; no coding errors are allowed"
+   ],
+   "correctIndex": 3,
+   "back": "not ignored; no coding errors are allowed",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Small errors in HTML are:",
+   "options": [
+    "ignored by browsers",
+    "fatal always",
+    "fixed automatically",
+    "not allowed at all"
+   ],
+   "correctIndex": 0,
+   "back": "ignored by browsers",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Whitespace can be used in:",
+   "options": [
+    "HTML code only as text",
+    "neither",
+    "XML code",
+    "no code"
+   ],
+   "correctIndex": 2,
+   "back": "XML code",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Learning XML requires technologies such as:",
+   "options": [
+    "only HTML tags",
+    "XPath, XML Schema and DOM",
+    "only colours",
+    "only fonts"
+   ],
+   "correctIndex": 1,
+   "back": "XPath, XML Schema and DOM",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML is a simple technology stack familiar to:",
+   "options": [
+    "no one",
+    "developers",
+    "only artists",
+    "only children"
+   ],
+   "correctIndex": 1,
+   "back": "developers",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML documents are mostly lengthy when:",
+   "options": [
+    "very short",
+    "colour coded",
+    "empty",
+    "an element-centric approach is used"
+   ],
+   "correctIndex": 3,
+   "back": "an element-centric approach is used",
+   "explanation": "Table 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 4.2 asks to compare HTML and XML. A key difference is:",
+   "options": [
+    "neither is used",
+    "both only display",
+    "both only store",
+    "HTML displays and XML stores data"
+   ],
+   "correctIndex": 3,
+   "back": "HTML displays and XML stores data",
+   "explanation": "Brainstorming 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “case sensitive”?",
+   "options": [
+    "all letters are the same",
+    "only numbers are checked",
+    "uppercase and lowercase letters are different",
+    "only spaces are checked"
+   ],
+   "correctIndex": 2,
+   "back": "uppercase and lowercase letters are different",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nesting”?",
+   "options": [
+    "placing tags correctly inside other tags",
+    "placing tags outside all text",
+    "adding colour",
+    "removing tags"
+   ],
+   "correctIndex": 0,
+   "back": "placing tags correctly inside other tags",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “predefined tags”?",
+   "options": [
+    "tags with no meaning",
+    "tags for sound only",
+    "tags that the language already provides",
+    "tags the user invents"
+   ],
+   "correctIndex": 2,
+   "back": "tags that the language already provides",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “custom markup”?",
+   "options": [
+    "tags for paper only",
+    "tags the author invents",
+    "tags for sound only",
+    "tags supplied by the browser only"
+   ],
+   "correctIndex": 1,
+   "back": "tags the author invents",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XPath”?",
+   "options": [
+    "a colour code",
+    "a language for navigating XML",
+    "a web browser",
+    "a text editor"
+   ],
+   "correctIndex": 1,
+   "back": "a language for navigating XML",
+   "explanation": "Table 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DOM”?",
+   "options": [
+    "a printer",
+    "document object model for accessing documents",
+    "a camera",
+    "a database"
+   ],
+   "correctIndex": 1,
+   "back": "document object model for accessing documents",
+   "explanation": "Table 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML documents use the .html extension.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML is designed mainly to display formatted pages.",
+   "back": "False",
+   "explanation": "XML stores and transfers data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML documents must have correct nesting.",
+   "back": "True",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML allows errors to be ignored by browsers.",
+   "back": "True",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML is format driven.",
+   "back": "False",
+   "explanation": "XML is content driven.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML is case insensitive.",
+   "back": "True",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "HTML is format ______.",
+   "back": "driven",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML is content ______.",
+   "back": "driven",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML is used for the transfer of ______.",
+   "back": "data",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two differences between HTML and XML.",
+   "back": "XML stores data and is case sensitive; HTML displays data and is case insensitive (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must XML be written carefully?",
+   "back": "because no coding errors are allowed in XML.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is HTML?",
+   "back": "a predefined markup language for creating and displaying web content.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is XML?",
+   "back": "a markup framework for storing and transferring data with custom tags.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML is case sensitive, so <Name> and <name> are:",
+   "options": [
+    "a comment",
+    "an error-free duplicate",
+    "the same tag",
+    "different tags"
+   ],
+   "correctIndex": 3,
+   "back": "different tags",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML formats data using tags such as:",
+   "options": [
+    "root and person only",
+    "name and first only",
+    "p and head",
+    "College only"
+   ],
+   "correctIndex": 2,
+   "back": "p and head",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The HTML example <p>Motherland Ethiopia</p> is used to:",
+   "options": [
+    "define a root",
+    "store a person record",
+    "display text as a paragraph",
+    "declare encoding"
+   ],
+   "correctIndex": 2,
+   "back": "display text as a paragraph",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The XML example <Name>Motherland Ethiopia</Name> is used to:",
+   "options": [
+    "play sound",
+    "draw a line",
+    "display a paragraph",
+    "store data as a named element"
+   ],
+   "correctIndex": 3,
+   "back": "store data as a named element",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML whitespace in code is:",
+   "options": [
+    "forbidden",
+    "not allowed",
+    "allowed",
+    "an error"
+   ],
+   "correctIndex": 2,
+   "back": "allowed",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "HTML whitespace in code is:",
+   "options": [
+    "not allowed as an effect in code",
+    "always part of the output",
+    "required",
+    "ignored by XML"
+   ],
+   "correctIndex": 0,
+   "back": "not allowed as an effect in code",
+   "explanation": "Table 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML provides structural details.",
+   "back": "True",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML provides structural details to the data.",
+   "back": "False",
+   "explanation": "Table 4.2 says HTML does not provide them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HTML nesting has no effect on the code.",
+   "back": "True",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML documents use the extension ______.",
+   "back": ".xml",
+   "explanation": "Table 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is nesting?",
+   "back": "placing one element inside another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two parameters where HTML and XML differ.",
+   "back": "purpose, nesting, case sensitivity, extension (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “element-centric approach”?",
+   "options": [
+    "no formatting",
+    "formatting using elements, making documents lengthy",
+    "formatting using colours only",
+    "formatting using sounds only"
+   ],
+   "correctIndex": 1,
+   "back": "formatting using elements, making documents lengthy",
+   "explanation": "Table 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “learning curve”?",
+   "options": [
+    "height of a hill",
+    "speed of a screen",
+    "colour of a file",
+    "effort needed to learn a technology"
+   ],
+   "correctIndex": 3,
+   "back": "effort needed to learn a technology",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “coding errors”?",
+   "options": [
+    "good features",
+    "mistakes that break code",
+    "colour rules",
+    "design styles"
+   ],
+   "correctIndex": 1,
+   "back": "mistakes that break code",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “displaying formatted text”?",
+   "options": [
+    "printer purpose",
+    "HTML’s purpose",
+    "SQL’s purpose",
+    "XML’s main purpose"
+   ],
+   "correctIndex": 1,
+   "back": "HTML’s purpose",
+   "explanation": "Table 4.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

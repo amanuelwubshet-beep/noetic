@@ -1,0 +1,571 @@
+{
+ "summary": "Light obeys the law of reflection (θᵢ = θᵣ, with the rays and the normal in one plane) at every surface. Refraction is the bending of light when its speed changes between media; Snell’s law gives sinθ₁/sinθ₂ = constant, and the refractive index n = c/v measures how much a medium slows light.",
+ "keyPoints": [
+  "Law of reflection: θᵢ = θᵣ, same plane.",
+  "Specular (smooth) and diffuse (rough) reflection.",
+  "Refraction from a change of speed; Snell’s law.",
+  "n = c/v; light bends towards the normal entering a denser medium."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Light changes direction when it reflects from a surface or passes between two transparent materials. This section gives the two laws that describe those changes, the difference between smooth and rough reflection, and the refractive index that measures how strongly a material bends light. These laws are the basis for mirrors, lenses, prisms and optical fibres."
+  },
+  {
+   "heading": "The law of reflection",
+   "body": "When a light ray strikes a surface, the angle between the incident ray and the normal (the line perpendicular to the surface at the point of incidence) is the angle of incidence θᵢ. The reflected ray makes an angle θᵣ with the normal on the same side. The law of reflection states:\n\n1. θᵢ = θᵣ.\n2. The incident ray, the normal and the reflected ray all lie in the same plane.\n\nThe laws apply to every surface, smooth or rough. Exercise 6.10 notes that the law holds for any surface, but parallel rays stay parallel only when the surface is smooth (see below)."
+  },
+  {
+   "heading": "Specular and diffuse reflection",
+   "body": "Specular reflection happens from a smooth, shiny surface (Figure 6.7a). All the reflected rays move in the same direction, so a mirror forms a clear image. Diffuse reflection happens from a rough surface (Figure 6.7b). The surface is uneven at the scale of the light’s wavelength, so each part reflects its rays in a different direction. This is why you can see a page from any angle, but cannot see your face in it. The text’s example: wet road surfaces become smooth water layers, so headlights reflect specularly."
+  },
+  {
+   "heading": "Refraction: bending at a boundary",
+   "body": "Light seems to travel in straight lines in a uniform transparent medium. At the boundary between two media, however, it bends. This happens because its speed changes: light is slower in water than in air, and slower again in glass than in water.\n\n- Going from a faster medium to a slower one (air to glass): the ray bends towards the normal (Figure 6.10a).\n- Going from a slower medium to a faster one (glass to air): the ray bends away from the normal (Figure 6.10b).\n- A ray along the normal is not bent, because it has no component across the boundary to change.\n\nRefraction is the bending of light as it travels from one medium to another, and it occurs when the light’s speed changes (Exercise 6.12)."
+  },
+  {
+   "heading": "Snell’s law",
+   "body": "The laws of refraction are:\n1. The incident ray, the refracted ray and the normal to the interface lie in one plane.\n2. The ratio of the sine of the angle of incidence to the sine of the angle of refraction is constant:\n\nsin θ₁ / sin θ₂ = constant  (Equation 6.2, Snell’s law)\n\nThe constant is the refractive index of the second medium relative to the first. For light crossing from medium 1 to medium 2, n₁₂ = v₁/v₂ (Equation 6.4), where v₁ and v₂ are the speeds in each medium."
+  },
+  {
+   "heading": "Absolute refractive index",
+   "body": "When medium 1 is vacuum (or air, which is almost the same), the index of a material is called its absolute refractive index, n:\n\nn = c / v  (Equation 6.5)\n\nwhere c is the speed of light in vacuum and v its speed in the material. Since light is always slower in a material than in vacuum, n is always greater than 1 for real materials. Table 6.1 lists values: water about 1.33 and common glass about 1.5. A higher index means the light slows more and bends more.\n\nWorked: in a material of index 1.5, v = c/1.5 = (3 × 10⁸)/1.5 = 2 × 10⁸ m/s, two-thirds of the speed in vacuum."
+  },
+  {
+   "heading": "Why refraction happens: frequency and wavelength",
+   "body": "The frequency of light is set by its source and does not change when it enters a new medium. Speed and wavelength both change: v = fλ in the medium, so a slower light has a shorter wavelength. The bending is a consequence of the change in speed across the boundary (Exercise 6.12)."
+  },
+  {
+   "heading": "Prisms and dispersion",
+   "body": "Different colours have slightly different speeds in glass, so they refract by different amounts. Violet light bends the most and red the least when white light passes through a prism. This is why a prism splits white light into a spectrum (review question 14)."
+  },
+  {
+   "heading": "Total internal reflection (preview)",
+   "body": "When light tries to leave a dense medium for a less dense one at a steep angle, it can be reflected completely instead of refracted. This is total internal reflection, and it is explained by the critical angle. The next sections use it for diamonds and optical fibres."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Measuring angles from the surface instead of the normal.\n2. Saying light bends towards the normal when leaving glass. It bends away.\n3. Thinking refraction changes the frequency of light. It changes the speed and wavelength.\n4. Thinking a rough surface breaks the law of reflection. It obeys the law but scatters the rays.\n5. Forgetting that n is defined with the speed in vacuum in the numerator."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The law of reflection states that:",
+   "options": [
+    "Reflection angles are always 90°",
+    "The angle of incidence equals the angle of reflection",
+    "Light never reflects",
+    "The angle of incidence is twice the reflection angle"
+   ],
+   "correctIndex": 1,
+   "back": "The angle of incidence equals the angle of reflection",
+   "explanation": "θᵢ = θᵣ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The incident ray, the normal and the reflected ray all lie:",
+   "options": [
+    "In the same plane",
+    "In different planes",
+    "Parallel to the mirror",
+    "On a circle"
+   ],
+   "correctIndex": 0,
+   "back": "In the same plane",
+   "explanation": "Second part of the law of reflection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection from a smooth shiny surface is called:",
+   "options": [
+    "Refraction",
+    "Specular reflection",
+    "Absorption",
+    "Diffuse reflection"
+   ],
+   "correctIndex": 1,
+   "back": "Specular reflection",
+   "explanation": "Figure 6.7(a).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection from a rough surface is called:",
+   "options": [
+    "Refraction",
+    "Dispersion",
+    "Specular reflection",
+    "Diffuse reflection"
+   ],
+   "correctIndex": 3,
+   "back": "Diffuse reflection",
+   "explanation": "Figure 6.7(b).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The headlights reflecting from a wet road undergo:",
+   "options": [
+    "Specular reflection",
+    "Refraction",
+    "No reflection",
+    "Diffuse reflection"
+   ],
+   "correctIndex": 0,
+   "back": "Specular reflection",
+   "explanation": "Water makes the road smooth.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Refraction is:",
+   "options": [
+    "Reflection from a mirror",
+    "The spreading of light in a vacuum",
+    "The bending of light as it passes from one medium to another",
+    "Absorption by a surface"
+   ],
+   "correctIndex": 2,
+   "back": "The bending of light as it passes from one medium to another",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Refraction occurs because:",
+   "options": [
+    "The speed of light changes between media",
+    "The light becomes heavier",
+    "The light changes colour",
+    "The light stops"
+   ],
+   "correctIndex": 0,
+   "back": "The speed of light changes between media",
+   "explanation": "Exercise 6.12.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When light goes from air into glass (slower medium), the ray:",
+   "options": [
+    "Goes straight",
+    "Bends away from the normal",
+    "Reflects only",
+    "Bends towards the normal"
+   ],
+   "correctIndex": 3,
+   "back": "Bends towards the normal",
+   "explanation": "Figure 6.10(a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When light goes from glass into air, the ray:",
+   "options": [
+    "Stops",
+    "Goes straight",
+    "Bends towards the normal",
+    "Bends away from the normal"
+   ],
+   "correctIndex": 3,
+   "back": "Bends away from the normal",
+   "explanation": "Figure 6.10(b).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a ray is incident along the normal:",
+   "options": [
+    "It is bent by 90°",
+    "It reflects backwards only",
+    "It is absorbed",
+    "It is not bent"
+   ],
+   "correctIndex": 3,
+   "back": "It is not bent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The speed of light is highest in:",
+   "options": [
+    "Diamond",
+    "Vacuum",
+    "Water",
+    "Glass"
+   ],
+   "correctIndex": 1,
+   "back": "Vacuum",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The speed of light is less in water than in air, and less in glass than in water. The order of speeds from highest to lowest is:",
+   "options": [
+    "Air, water, glass",
+    "Water, air, glass",
+    "Glass, water, air",
+    "Air, glass, water"
+   ],
+   "correctIndex": 0,
+   "back": "Air, water, glass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Snell’s law states that the ratio of sin θ₁ to sin θ₂ is:",
+   "options": [
+    "Infinite",
+    "Zero",
+    "Equal to 1 always",
+    "Constant"
+   ],
+   "correctIndex": 3,
+   "back": "Constant",
+   "explanation": "Equation 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The constant in Snell’s law is called:",
+   "options": [
+    "The speed of light",
+    "The focal length",
+    "The refractive index of the second medium relative to the first",
+    "The wavelength"
+   ],
+   "correctIndex": 2,
+   "back": "The refractive index of the second medium relative to the first",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The absolute refractive index is defined as:",
+   "options": [
+    "n = v/c",
+    "n = c + v",
+    "n = c/v",
+    "n = c × v"
+   ],
+   "correctIndex": 2,
+   "back": "n = c/v",
+   "explanation": "Equation 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The refractive index of a material is always:",
+   "options": [
+    "Negative",
+    "Greater than or equal to 1",
+    "Zero",
+    "Less than 1"
+   ],
+   "correctIndex": 1,
+   "back": "Greater than or equal to 1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A refractive index of 1.5 means that light travels in the material at:",
+   "options": [
+    "2/3 of its speed in vacuum",
+    "1.5 times the speed in vacuum",
+    "The same speed as in vacuum",
+    "Twice the speed"
+   ],
+   "correctIndex": 0,
+   "back": "2/3 of its speed in vacuum",
+   "explanation": "v = c/n = c/1.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Water has a refractive index of about:",
+   "options": [
+    "2.42",
+    "1.00",
+    "0.75",
+    "1.33"
+   ],
+   "correctIndex": 3,
+   "back": "1.33",
+   "explanation": "Standard value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Glass has a refractive index of about:",
+   "options": [
+    "1.0",
+    "0.67",
+    "1.5",
+    "3.0"
+   ],
+   "correctIndex": 2,
+   "back": "1.5",
+   "explanation": "Typical value for common glass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 6.10 asks whether parallel rays stay parallel after reflection from any surface. The answer is:",
+   "options": [
+    "No, they always converge",
+    "Not necessarily; a rough surface scatters them",
+    "Yes, always",
+    "They always diverge"
+   ],
+   "correctIndex": 1,
+   "back": "Not necessarily; a rough surface scatters them",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the spectrum refracts the most in a prism?",
+   "options": [
+    "Green",
+    "Red",
+    "Yellow",
+    "Violet"
+   ],
+   "correctIndex": 3,
+   "back": "Violet",
+   "explanation": "Review question 14 in the text; violet bends the most.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the spectrum refracts the least in a prism?",
+   "options": [
+    "Blue",
+    "Green",
+    "Violet",
+    "Red"
+   ],
+   "correctIndex": 3,
+   "back": "Red",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A light ray travels from water into air. Which way does it bend?",
+   "options": [
+    "Upward",
+    "Straight",
+    "Towards the normal",
+    "Away from the normal"
+   ],
+   "correctIndex": 3,
+   "back": "Away from the normal",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The frequency of light is unchanged by refraction because:",
+   "options": [
+    "Light has no frequency",
+    "Light is massless",
+    "The source does not change",
+    "Light stops in glass"
+   ],
+   "correctIndex": 2,
+   "back": "The source does not change",
+   "explanation": "Frequency is set by the source; speed and wavelength change.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The angle of incidence equals the angle of reflection.",
+   "back": "True",
+   "explanation": "Law of reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The incident ray, normal and reflected ray lie in the same plane.",
+   "back": "True",
+   "explanation": "Second law of reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specular reflection happens on rough surfaces.",
+   "back": "False",
+   "explanation": "Specular reflection happens on smooth surfaces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Refraction occurs when light changes speed.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light bends away from the normal when it enters a slower medium.",
+   "back": "False",
+   "explanation": "It bends towards the normal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A ray along the normal is not bent.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The refractive index of vacuum is 1.",
+   "back": "True",
+   "explanation": "n = c/v with v = c.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Refractive index is the ratio of speed in vacuum to speed in the medium.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The angle of incidence equals the angle of ______.",
+   "back": "reflection",
+   "explanation": "Law of reflection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Reflection from a smooth surface is called ______ reflection.",
+   "back": "specular",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Refraction is the bending of light as it passes between ______.",
+   "back": "media",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Snell’s law: sin θ₁ / sin θ₂ = ______.",
+   "back": "constant",
+   "explanation": "Equation 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The absolute refractive index is n = c/______.",
+   "back": "v",
+   "explanation": "Equation 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The refractive index of water is about ______.",
+   "back": "1.33",
+   "explanation": "Standard value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When light goes from air to glass it bends ______ the normal.",
+   "back": "towards",
+   "explanation": "Figure 6.10(a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The speed of light is highest in ______.",
+   "back": "vacuum",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the law of reflection.",
+   "back": "The angle of incidence equals the angle of reflection, and the incident ray, normal and reflected ray lie in the same plane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between specular and diffuse reflection?",
+   "back": "Specular reflection is from a smooth surface and keeps the reflected rays parallel; diffuse reflection is from a rough surface and scatters them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does light refract when it enters glass?",
+   "back": "Because its speed changes in the glass, so the ray changes direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the speed of light in a medium of refractive index 1.5.",
+   "back": "v = c/n = 3 × 10⁸ / 1.5 = 2 × 10⁸ m/s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a ray bends towards the normal when entering a denser medium.",
+   "back": "Its speed decreases, so the wavefront slows on one side first, which turns the ray towards the normal.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the law of reflection?",
+   "back": "θᵢ = θᵣ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is specular reflection?",
+   "back": "Reflection from a smooth surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is refraction?",
+   "back": "Bending of light at a boundary between media, because its speed changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Snell’s law relate?",
+   "back": "The angles of incidence and refraction through the ratio of sines.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define refractive index.",
+   "back": "n = c/v, the speed of light in vacuum divided by its speed in the medium.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

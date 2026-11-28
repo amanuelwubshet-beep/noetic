@@ -1,0 +1,611 @@
+{
+ "summary": "Pronunciation practice: matching words with short vowels (such as [æ], [ɪ], [ɒ]) and long vowels (such as [ɑ:], [i:], [ɔ:]), for example after, lack, beast, limit, nose and long.",
+ "keyPoints": [
+  "Short [æ] as in “after”? compare with long [ɑ:] as in “ask”.",
+  "Short [ɪ] as in “limit”; long [i:] as in “beast”.",
+  "Short [ɒ] as in “lot”; long [ɔ:] as in “more”."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Pronunciation practice: matching words with short vowels (such as [æ], [ɪ], [ɒ]) and long vowels (such as [ɑ:], [i:], [ɔ:]), for example after, lack, beast, limit, nose and long."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which word has a short [ɪ]?",
+   "options": [
+    "after",
+    "beast",
+    "limit",
+    "nose"
+   ],
+   "correctIndex": 2,
+   "back": "limit",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has a long [i:]?",
+   "options": [
+    "lack",
+    "limit",
+    "long",
+    "beast"
+   ],
+   "correctIndex": 3,
+   "back": "beast",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has a long [ɔ:]?",
+   "options": [
+    "lack",
+    "lot",
+    "limit",
+    "more"
+   ],
+   "correctIndex": 3,
+   "back": "more",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has a short [æ]?",
+   "options": [
+    "beast",
+    "long",
+    "lack",
+    "nose"
+   ],
+   "correctIndex": 2,
+   "back": "lack",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has a long [o:]?",
+   "options": [
+    "long",
+    "limit",
+    "lack",
+    "lot"
+   ],
+   "correctIndex": 0,
+   "back": "long",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair contrasts short and long vowels?",
+   "options": [
+    "sit / seat",
+    "sun / moon",
+    "cat / dog",
+    "pen / book"
+   ],
+   "correctIndex": 0,
+   "back": "sit / seat",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Nose” contains which vowel?",
+   "options": [
+    "short [ɪ]",
+    "long [i:]",
+    "long [əʊ] (diphthong)",
+    "short [æ]"
+   ],
+   "correctIndex": 2,
+   "back": "long [əʊ] (diphthong)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Beast” has a long vowel.",
+   "back": "True",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Limit” has a long vowel.",
+   "back": "False",
+   "explanation": "It has a short vowel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In “beast” the vowel is ______.",
+   "back": "long",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a short and a long vowel word.",
+   "back": "“bit” (short) and “beat” (long).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a short vowel?",
+   "back": "A brief vowel sound.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a long vowel?",
+   "back": "A held-out vowel sound.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes matching?",
+   "options": [
+    "Connecting items",
+    "Breaking items",
+    "Mixing items",
+    "Hiding items"
+   ],
+   "correctIndex": 0,
+   "back": "Connecting items",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dictation”?",
+   "options": [
+    "Drawing",
+    "Writing what is spoken",
+    "Reading silently",
+    "Singing"
+   ],
+   "correctIndex": 1,
+   "back": "Writing what is spoken",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a vowel?",
+   "options": [
+    "Consonant",
+    "Open speech sound",
+    "Number",
+    "Punctuation"
+   ],
+   "correctIndex": 1,
+   "back": "Open speech sound",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diphthong”?",
+   "options": [
+    "Single sound",
+    "Silent letter",
+    "Consonant",
+    "Two vowel sounds glided"
+   ],
+   "correctIndex": 3,
+   "back": "Two vowel sounds glided",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [aɪ]?",
+   "options": [
+    "lift",
+    "list",
+    "lot",
+    "life"
+   ],
+   "correctIndex": 3,
+   "back": "life",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [ʊ]?",
+   "options": [
+    "could",
+    "cold",
+    "coal",
+    "cool"
+   ],
+   "correctIndex": 0,
+   "back": "could",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [u:]?",
+   "options": [
+    "food",
+    "put",
+    "bit",
+    "foot"
+   ],
+   "correctIndex": 0,
+   "back": "food",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [ʌ]?",
+   "options": [
+    "cook",
+    "cope",
+    "cup",
+    "coop"
+   ],
+   "correctIndex": 2,
+   "back": "cup",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [e]?",
+   "options": [
+    "bed",
+    "bade",
+    "bid",
+    "bead"
+   ],
+   "correctIndex": 0,
+   "back": "bed",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [ɜ:]?",
+   "options": [
+    "bread",
+    "bard",
+    "bird",
+    "board"
+   ],
+   "correctIndex": 2,
+   "back": "bird",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has [ɔ:]?",
+   "options": [
+    "dorm",
+    "dour",
+    "dose",
+    "door"
+   ],
+   "correctIndex": 3,
+   "back": "door",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the use of a dictionary?",
+   "options": [
+    "Draw pictures",
+    "Check pronunciation",
+    "Hide words",
+    "Count pages"
+   ],
+   "correctIndex": 1,
+   "back": "Check pronunciation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “cat”?",
+   "options": [
+    "diphthong [aɪ]",
+    "long [ɑ:]",
+    "short [ɪ]",
+    "short [æ]"
+   ],
+   "correctIndex": 3,
+   "back": "short [æ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “father”?",
+   "options": [
+    "long [i:]",
+    "short [ʌ]",
+    "short [æ]",
+    "long [ɑ:]"
+   ],
+   "correctIndex": 3,
+   "back": "long [ɑ:]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “sheep”?",
+   "options": [
+    "long [u:]",
+    "short [e]",
+    "long [i:]",
+    "short [ɪ]"
+   ],
+   "correctIndex": 2,
+   "back": "long [i:]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “ship”?",
+   "options": [
+    "short [ɪ]",
+    "diphthong [aɪ]",
+    "long [i:]",
+    "short [e]"
+   ],
+   "correctIndex": 0,
+   "back": "short [ɪ]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “hot”?",
+   "options": [
+    "long [u:]",
+    "long [ɔ:]",
+    "short [ɒ]",
+    "short [ʌ]"
+   ],
+   "correctIndex": 2,
+   "back": "short [ɒ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “door”?",
+   "options": [
+    "long [ɔ:]",
+    "short [ɒ]",
+    "long [ɑ:]",
+    "short [ɔ]"
+   ],
+   "correctIndex": 0,
+   "back": "long [ɔ:]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “pen”?",
+   "options": [
+    "long [i:]",
+    "short [e]",
+    "long [ɜ:]",
+    "short [æ]"
+   ],
+   "correctIndex": 1,
+   "back": "short [e]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “bed”?",
+   "options": [
+    "long [e:]",
+    "short [ɪ]",
+    "short [e]",
+    "long [æ]"
+   ],
+   "correctIndex": 2,
+   "back": "short [e]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “moon”?",
+   "options": [
+    "short [ʊ]",
+    "short [ʌ]",
+    "long [ɔ:]",
+    "long [u:]"
+   ],
+   "correctIndex": 3,
+   "back": "long [u:]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “book”?",
+   "options": [
+    "long [ɔ:]",
+    "short [ʊ]",
+    "long [u:]",
+    "short [ʌ]"
+   ],
+   "correctIndex": 1,
+   "back": "short [ʊ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “run”?",
+   "options": [
+    "long [u:]",
+    "short [ʊ]",
+    "long [ɑ:]",
+    "short [ʌ]"
+   ],
+   "correctIndex": 3,
+   "back": "short [ʌ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “bird”?",
+   "options": [
+    "long [ɜ:]",
+    "long [ɑ:]",
+    "short [ɒ]",
+    "short [ɪ]"
+   ],
+   "correctIndex": 0,
+   "back": "long [ɜ:]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “hair”?",
+   "options": [
+    "short [ɪ]",
+    "diphthong [eə]",
+    "long [i:]",
+    "short [æ]"
+   ],
+   "correctIndex": 1,
+   "back": "diphthong [eə]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “go”?",
+   "options": [
+    "long [ɔ:]",
+    "diphthong [əʊ]",
+    "short [ʌ]",
+    "short [ɒ]"
+   ],
+   "correctIndex": 1,
+   "back": "diphthong [əʊ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “day”?",
+   "options": [
+    "diphthong [eɪ]",
+    "short [e]",
+    "short [ɪ]",
+    "long [i:]"
+   ],
+   "correctIndex": 0,
+   "back": "diphthong [eɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the vowel in “hear”?",
+   "options": [
+    "short [e]",
+    "long [ɪə] diphthong",
+    "long [i:]",
+    "short [ɪ]"
+   ],
+   "correctIndex": 1,
+   "back": "long [ɪə] diphthong",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Sheep” has a long vowel.",
+   "back": "True",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Ship” has a long vowel.",
+   "back": "False",
+   "explanation": "It has a short vowel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Book” has a short vowel.",
+   "back": "True",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Moon” has a short vowel.",
+   "back": "False",
+   "explanation": "It has a long vowel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Day” has a diphthong.",
+   "back": "True",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "“Sheep” contains a ______ vowel.",
+   "back": "long",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "“Ship” contains a ______ vowel.",
+   "back": "short",
+   "explanation": "Unit 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one long and one short vowel word.",
+   "back": "long: “see”; short: “sit”.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which word is a diphthong: “cup” or “boy”?",
+   "back": "“boy”.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

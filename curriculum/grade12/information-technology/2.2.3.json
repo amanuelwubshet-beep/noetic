@@ -1,0 +1,577 @@
+{
+ "summary": "Limitations of cloud computing. Weigh benefits and limitations before adopting a service. Server downtime: no provider guarantees uninterrupted service, and cloud access depends on the internet. Security and privacy: intruders keep trying to break into provider systems, so cloud services are not completely safe. Data ownership and transparency: companies may ask whether uploaded data becomes the provider’s property and how it is managed. Inflexibility: some providers require their own applications and formats and have complete control over the infrastructure.",
+ "keyPoints": [
+  "Downtime: no guarantee of uninterrupted service.",
+  "Security and privacy risks from intruders.",
+  "Data ownership and transparency concerns.",
+  "Inflexibility: provider-specific applications and formats."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Limitations of cloud computing. Weigh benefits and limitations before adopting a service. Server downtime: no provider guarantees uninterrupted service, and cloud access depends on the internet. Security and privacy: intruders keep trying to break into provider systems, so cloud services are not completely safe. Data ownership and transparency: companies may ask whether uploaded data becomes the provider’s property and how it is managed. Inflexibility: some providers require their own applications and formats and have complete control over the infrastructure."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which is a limitation of cloud computing?",
+   "options": [
+    "unlimited uptime",
+    "free security forever",
+    "no internet needed",
+    "server downtime"
+   ],
+   "correctIndex": 3,
+   "back": "server downtime",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud access depends on:",
+   "options": [
+    "a telegraph",
+    "a radio only",
+    "a paper record",
+    "an internet connection"
+   ],
+   "correctIndex": 3,
+   "back": "an internet connection",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the internet goes down, cloud services:",
+   "options": [
+    "continue as normal",
+    "also go down",
+    "become free",
+    "speed up"
+   ],
+   "correctIndex": 1,
+   "back": "also go down",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "No cloud provider can guarantee:",
+   "options": [
+    "data safety forever",
+    "zero updates",
+    "zero cost",
+    "no service interruptions"
+   ],
+   "correctIndex": 3,
+   "back": "no service interruptions",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Companies are concerned about:",
+   "options": [
+    "the weight of servers",
+    "the colour of the logo",
+    "how safe and private sensitive data is in the cloud",
+    "the font of the website"
+   ],
+   "correctIndex": 2,
+   "back": "how safe and private sensitive data is in the cloud",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Intruders constantly attempt to:",
+   "options": [
+    "update cloud systems only",
+    "repair cloud systems",
+    "print cloud data",
+    "break into cloud providers’ systems"
+   ],
+   "correctIndex": 3,
+   "back": "break into cloud providers’ systems",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud services are described as not completely safe because:",
+   "options": [
+    "there is still a risk of intruders",
+    "the internet is always safe",
+    "providers never protect data",
+    "data is printed"
+   ],
+   "correctIndex": 0,
+   "back": "there is still a risk of intruders",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data ownership concern asks whether uploaded data:",
+   "options": [
+    "is destroyed at once",
+    "is sold to the government",
+    "becomes the cloud provider’s property",
+    "is printed automatically"
+   ],
+   "correctIndex": 2,
+   "back": "becomes the cloud provider’s property",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lack of data openness concerns:",
+   "options": [
+    "how company data is managed and whether it is compromised",
+    "the size of data",
+    "the colour of data",
+    "the speed of printing"
+   ],
+   "correctIndex": 0,
+   "back": "how company data is managed and whether it is compromised",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inflexibility means providers may:",
+   "options": [
+    "offer no formats",
+    "require their own applications and data formats",
+    "remove all formats",
+    "allow any format"
+   ],
+   "correctIndex": 1,
+   "back": "require their own applications and data formats",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A provider with complete control over infrastructure can:",
+   "options": [
+    "give control to users only",
+    "remove all control",
+    "let users do anything",
+    "limit what a corporation can upload"
+   ],
+   "correctIndex": 3,
+   "back": "limit what a corporation can upload",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "It is critical to weigh benefits and limitations because:",
+   "options": [
+    "the service is always perfect",
+    "the service may not be the best fit",
+    "benefits are fake",
+    "limitations are fake"
+   ],
+   "correctIndex": 1,
+   "back": "the service may not be the best fit",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “downtime”?",
+   "options": [
+    "period when a service is updated",
+    "period when a service is fast",
+    "period when a service is free",
+    "period when a service is not available"
+   ],
+   "correctIndex": 3,
+   "back": "period when a service is not available",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data ownership”?",
+   "options": [
+    "who sizes data",
+    "who legally owns data",
+    "who prints data",
+    "who colours data"
+   ],
+   "correctIndex": 1,
+   "back": "who legally owns data",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transparency”?",
+   "options": [
+    "secret handling",
+    "hidden handling",
+    "openness about how data is handled",
+    "no handling"
+   ],
+   "correctIndex": 2,
+   "back": "openness about how data is handled",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vendor lock-in” idea in inflexibility?",
+   "options": [
+    "being tied to one provider’s formats",
+    "freedom to switch easily",
+    "no provider",
+    "free data export"
+   ],
+   "correctIndex": 0,
+   "back": "being tied to one provider’s formats",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensitive data”?",
+   "options": [
+    "public weather data",
+    "open maps",
+    "road signs",
+    "data that could harm if exposed"
+   ],
+   "correctIndex": 3,
+   "back": "data that could harm if exposed",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intruder”?",
+   "options": [
+    "unauthorised person entering systems",
+    "technician",
+    "system owner",
+    "authorised user"
+   ],
+   "correctIndex": 0,
+   "back": "unauthorised person entering systems",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “service interruption”?",
+   "options": [
+    "break in service availability",
+    "cheaper price",
+    "added features",
+    "improved speed"
+   ],
+   "correctIndex": 0,
+   "back": "break in service availability",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “application format”?",
+   "options": [
+    "the structure of a file or program",
+    "the weight of a cable",
+    "the colour of a screen",
+    "the size of a box"
+   ],
+   "correctIndex": 0,
+   "back": "the structure of a file or program",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “security process”?",
+   "options": [
+    "steps to delete systems",
+    "steps to print data",
+    "steps taken to protect systems",
+    "steps to ignore threats"
+   ],
+   "correctIndex": 2,
+   "back": "steps taken to protect systems",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “privacy risk”?",
+   "options": [
+    "chance that data is shared with consent",
+    "chance that personal data is exposed",
+    "chance of no data",
+    "chance of zero risk"
+   ],
+   "correctIndex": 1,
+   "back": "chance that personal data is exposed",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evaluation of new services”?",
+   "options": [
+    "assessing fit before choosing",
+    "choosing without checking",
+    "never choosing",
+    "choosing at random"
+   ],
+   "correctIndex": 0,
+   "back": "assessing fit before choosing",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud providers can guarantee zero downtime.",
+   "back": "False",
+   "explanation": "No provider can guarantee it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing depends on an internet connection.",
+   "back": "True",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud services are completely safe from intruders.",
+   "back": "False",
+   "explanation": "They are not completely safe.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Companies may question data ownership in the cloud.",
+   "back": "True",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some providers require specific application formats.",
+   "back": "True",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inflexibility means providers always allow any format.",
+   "back": "False",
+   "explanation": "They may restrict formats.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud services may be interrupted because of server ______.",
+   "back": "downtime",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Intruders attempt to break into cloud ______ systems.",
+   "back": "providers’",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Companies worry about data ______ and transparency.",
+   "back": "ownership",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two limitations of cloud computing.",
+   "back": "downtime, security and privacy, ownership, inflexibility (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is data transparency a concern?",
+   "back": "companies want to know how their data is managed and whether it is compromised.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is server downtime?",
+   "back": "a period when cloud services are unavailable.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is inflexibility in cloud computing?",
+   "back": "limits set by providers on applications and data formats.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of inflexibility in cloud?",
+   "options": [
+    "paper formats",
+    "no formats",
+    "provider-specific file formats required",
+    "free formats for all"
+   ],
+   "correctIndex": 2,
+   "back": "provider-specific file formats required",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which concern arises from intruders?",
+   "options": [
+    "size of files",
+    "colour of files",
+    "font of files",
+    "security of cloud data"
+   ],
+   "correctIndex": 3,
+   "back": "security of cloud data",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A company should weigh cloud benefits against:",
+   "options": [
+    "its weight",
+    "its limitations before adoption",
+    "its colour",
+    "its age"
+   ],
+   "correctIndex": 1,
+   "back": "its limitations before adoption",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dependence on the internet causes:",
+   "options": [
+    "service loss when the connection fails",
+    "lower costs always",
+    "free access always",
+    "faster access always"
+   ],
+   "correctIndex": 0,
+   "back": "service loss when the connection fails",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transparency concerns ask companies to know:",
+   "options": [
+    "the age of staff",
+    "how their data is managed",
+    "the colour of servers",
+    "the shape of routers"
+   ],
+   "correctIndex": 1,
+   "back": "how their data is managed",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vendor lock-in”?",
+   "options": [
+    "open standards",
+    "freedom to move data",
+    "free export",
+    "being tied to one provider"
+   ],
+   "correctIndex": 3,
+   "back": "being tied to one provider",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data compromise”?",
+   "options": [
+    "data being printed",
+    "data being improved",
+    "data being exposed or altered improperly",
+    "data being archived"
+   ],
+   "correctIndex": 2,
+   "back": "data being exposed or altered improperly",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud providers always protect data perfectly.",
+   "back": "False",
+   "explanation": "They try, but risks remain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Interruptions can stop access to files stored in the cloud.",
+   "back": "True",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data uploaded to the cloud is always owned by the customer.",
+   "back": "False",
+   "explanation": "Companies question this; ownership must be checked.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud services depend on an internet ______.",
+   "back": "connection",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a service interruption?",
+   "back": "a break in the availability of a cloud service.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why might a company hesitate to use a cloud provider with strict formats?",
+   "back": "it may be locked in and unable to use its own preferred formats.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one way a company can reduce cloud security risk.",
+   "back": "use strong security processes and check provider protection (any valid answer).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

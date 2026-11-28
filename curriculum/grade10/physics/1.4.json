@@ -1,0 +1,565 @@
+{
+ "summary": "Vectors can be added graphically with the triangle law (head-to-tail method), the parallelogram method, or the polygon method for more than two vectors. For vectors in the same direction the magnitudes add; in opposite directions they subtract. For perpendicular vectors the magnitude is √(A² + B²) and the direction is θ = tan⁻¹(B/A).",
+ "keyPoints": [
+  "Triangle law: place the head of one vector at the tail of the other.",
+  "Polygon method: add several vectors head to tail; the resultant runs from the first tail to the last head.",
+  "Same direction: magnitudes add. Opposite direction: magnitudes subtract.",
+  "Perpendicular vectors: |R| = √(A² + B²) and θ = tan⁻¹(B/A).",
+  "Vector addition is commutative and associative."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which law adds two vectors by joining the head of one to the tail of the other?",
+   "options": [
+    "The triangle law (head-to-tail method)",
+    "The law of cosines only",
+    "The polygon law only",
+    "The scalar law"
+   ],
+   "correctIndex": 0,
+   "back": "The triangle law (head-to-tail method)",
+   "explanation": "Figure 1.7 and the triangle law section.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the triangle law, the resultant is the third side of the triangle taken in which order?",
+   "options": [
+    "Half the perimeter",
+    "Perpendicular to both sides",
+    "The opposite order",
+    "The same order"
+   ],
+   "correctIndex": 2,
+   "back": "The opposite order",
+   "explanation": "The resultant is the third side, taken in the opposite order to the first two.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The triangle law is also called:",
+   "options": [
+    "The head-to-tail method",
+    "The tail-to-tail method",
+    "The subtraction method",
+    "The scale method"
+   ],
+   "correctIndex": 0,
+   "back": "The head-to-tail method",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For the polygon method, the vectors are placed:",
+   "options": [
+    "In opposite directions",
+    "All with tails at one point",
+    "Head to tail, one after another",
+    "Side by side"
+   ],
+   "correctIndex": 2,
+   "back": "Head to tail, one after another",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the polygon method, the resultant is drawn from:",
+   "options": [
+    "The tail of the first to the tail of the last",
+    "The tail of the first vector to the head of the last vector",
+    "The head of the first to the tail of the last",
+    "The middle of the drawing"
+   ],
+   "correctIndex": 1,
+   "back": "The tail of the first vector to the head of the last vector",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Four vectors A, B, C and D are added. Which statement holds?",
+   "options": [
+    "Only B and C can be swapped",
+    "The resultant is the same whichever vector is drawn first",
+    "Only A must be first",
+    "The result depends on the order"
+   ],
+   "correctIndex": 1,
+   "back": "The resultant is the same whichever vector is drawn first",
+   "explanation": "Addition is associative and commutative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property of addition is stated for vectors in Equation 1.5?",
+   "options": [
+    "Commutative: A + B = B + A",
+    "Multiplicative",
+    "Anti-symmetric",
+    "Distributive"
+   ],
+   "correctIndex": 0,
+   "back": "Commutative: A + B = B + A",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which step comes first in the graphical method of adding vectors?",
+   "options": [
+    "Choose a scale and a rule for the drawing",
+    "Measure the angle with a protractor",
+    "Write the answer in words",
+    "Measure the resultant"
+   ],
+   "correctIndex": 0,
+   "back": "Choose a scale and a rule for the drawing",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "After drawing the resultant, how do you find its magnitude graphically?",
+   "options": [
+    "Measure its length and convert with the scale",
+    "Measure its angle only",
+    "Add the lengths of all vectors",
+    "Count the number of arrows"
+   ],
+   "correctIndex": 0,
+   "back": "Measure its length and convert with the scale",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How do you find the direction of the resultant graphically?",
+   "options": [
+    "Measure the angle with a protractor",
+    "Count the arrowheads",
+    "Measure its length with a ruler",
+    "Use the scale"
+   ],
+   "correctIndex": 0,
+   "back": "Measure the angle with a protractor",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When two vectors are in the same direction, the magnitude of the resultant is:",
+   "options": [
+    "The product of the two magnitudes",
+    "The sum of the two magnitudes",
+    "Zero",
+    "The difference of the two magnitudes"
+   ],
+   "correctIndex": 1,
+   "back": "The sum of the two magnitudes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When two vectors are in opposite directions, the magnitude of the resultant is:",
+   "options": [
+    "The square root of the sum of squares",
+    "The sum of the two magnitudes",
+    "Zero always",
+    "The difference of the two magnitudes"
+   ],
+   "correctIndex": 3,
+   "back": "The difference of the two magnitudes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnitudes of 6 units and 3 units, in the same direction, give a resultant of:",
+   "options": [
+    "6.7 units",
+    "18 units",
+    "9 units",
+    "3 units"
+   ],
+   "correctIndex": 2,
+   "back": "9 units",
+   "explanation": "Example 1.1(a).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnitudes of 6 units and 3 units, in opposite directions, give a resultant of:",
+   "options": [
+    "6.7 units",
+    "0 units",
+    "3 units",
+    "9 units"
+   ],
+   "correctIndex": 2,
+   "back": "3 units",
+   "explanation": "Example 1.1(b).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnitudes of 6 units and 3 units, perpendicular to each other, give a resultant of about:",
+   "options": [
+    "3 units",
+    "6.7 units",
+    "9 units",
+    "18 units"
+   ],
+   "correctIndex": 1,
+   "back": "6.7 units",
+   "explanation": "Example 1.1(c): √(6² + 3²) = √45 ≈ 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For two perpendicular vectors A and B, the magnitude of the resultant is:",
+   "options": [
+    "√(A² + B²)",
+    "A × B",
+    "A + B",
+    "(A + B)/2"
+   ],
+   "correctIndex": 0,
+   "back": "√(A² + B²)",
+   "explanation": "Equation 1.8, from the Pythagorean theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For two perpendicular vectors, the direction of the resultant is given by:",
+   "options": [
+    "θ = sin⁻¹(A)",
+    "θ = tan⁻¹(B/A)",
+    "θ = tan(A/B) only",
+    "θ = A × B"
+   ],
+   "correctIndex": 1,
+   "back": "θ = tan⁻¹(B/A)",
+   "explanation": "Equation 1.9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which theorem gives the magnitude of the resultant of two perpendicular vectors?",
+   "options": [
+    "Ohm’s law",
+    "Newton’s second law",
+    "The Pythagorean theorem",
+    "The sine rule"
+   ],
+   "correctIndex": 2,
+   "back": "The Pythagorean theorem",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the tangent used for in Equation 1.9?",
+   "options": [
+    "To find the length of the arrow",
+    "To find the magnitude",
+    "To scale the drawing",
+    "To find the angle of the resultant"
+   ],
+   "correctIndex": 3,
+   "back": "To find the angle of the resultant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 1.4 uses which method to add three vectors?",
+   "options": [
+    "Subtraction",
+    "The triangle method only",
+    "The Pythagorean theorem only",
+    "The polygon method"
+   ],
+   "correctIndex": 3,
+   "back": "The polygon method",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is used to check a graphical result for perpendicular vectors?",
+   "options": [
+    "A thermometer",
+    "A stopwatch",
+    "A balance",
+    "A ruler and a protractor"
+   ],
+   "correctIndex": 3,
+   "back": "A ruler and a protractor",
+   "explanation": "The text suggests comparing the result with a ruler and protractor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two vectors of equal magnitude pointing in opposite directions have a resultant of:",
+   "options": [
+    "Undefined",
+    "The same magnitude",
+    "Zero",
+    "Twice the magnitude"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The triangle law is used to add two vectors.",
+   "back": "True",
+   "explanation": "It is the head-to-tail method for two vectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the polygon method, the resultant points from the tail of the first vector to the head of the last vector.",
+   "back": "True",
+   "explanation": "Section on the polygon method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnitude of the resultant of two perpendicular vectors is A + B.",
+   "back": "False",
+   "explanation": "It is √(A² + B²), not A + B.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of two vectors in the same direction is the difference of their magnitudes.",
+   "back": "False",
+   "explanation": "It is the sum of the magnitudes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The order of vectors in a polygon does not change the resultant.",
+   "back": "True",
+   "explanation": "Addition is associative and commutative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A graphical result should be checked with a ruler and protractor.",
+   "back": "True",
+   "explanation": "The text recommends this check.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The direction of a perpendicular resultant is found using the sine of the angle only.",
+   "back": "False",
+   "explanation": "Equation 1.9 uses the inverse tangent of B/A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The triangle law and the parallelogram method can both find the resultant of two vectors.",
+   "back": "True",
+   "explanation": "The summary notes both methods for two vectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The triangle law is also called the ______ method.",
+   "back": "head-to-tail",
+   "explanation": "The head of one vector joins the tail of the next.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For more than two vectors, the ______ method is used.",
+   "back": "polygon",
+   "explanation": "The vectors are placed head to tail.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The magnitude of the resultant of perpendicular vectors is found with the ______ theorem.",
+   "back": "Pythagorean",
+   "explanation": "Equation 1.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The direction of the resultant of perpendicular vectors is θ = tan⁻¹(______).",
+   "back": "B/A",
+   "explanation": "Equation 1.9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vector addition is ______, so A + B = B + A.",
+   "back": "commutative",
+   "explanation": "Equation 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For vectors in the same direction, the resultant magnitude is the ______ of the magnitudes.",
+   "back": "sum",
+   "explanation": "Example 1.1(a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For vectors in opposite directions, the resultant magnitude is the ______ of the magnitudes.",
+   "back": "difference",
+   "explanation": "Example 1.1(b).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "To find a resultant graphically, measure its length and convert it using the ______.",
+   "back": "scale",
+   "explanation": "Section steps.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the triangle law in one or two sentences.",
+   "back": "Place the head of one vector at the tail of the other; the resultant is the third side, from the tail of the first to the head of the second.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does the polygon method extend the triangle method?",
+   "back": "It places any number of vectors head to tail and draws the resultant from the first tail to the last head.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the resultant of 6 units and 3 units in the same direction.",
+   "back": "9 units, by adding the magnitudes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the magnitude of the resultant of 3 units and 4 units at right angles.",
+   "back": "5 units, since √(3² + 4²) = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the vectors be drawn to a common scale in the graphical method?",
+   "back": "So that the measured length of the resultant can be converted into the true magnitude.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the triangle law of vector addition?",
+   "back": "The head-to-tail method: the resultant is the third side of the triangle, taken in the opposite order.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the polygon method?",
+   "back": "A method for adding more than two vectors by placing them head to tail.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the magnitude of the resultant of perpendicular vectors?",
+   "back": "√(A² + B²), from Equation 1.8.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the direction of the resultant of perpendicular vectors?",
+   "back": "θ = tan⁻¹(B/A), from Equation 1.9.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the resultant of two vectors in opposite directions equal?",
+   "back": "The difference of the magnitudes, pointing in the direction of the larger.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the polygon method, which vector is placed first?",
+   "options": [
+    "Any one of the vectors",
+    "Only the longest vector",
+    "Only the vector along the x-axis",
+    "Only the vector with the largest angle"
+   ],
+   "correctIndex": 0,
+   "back": "Any one of the vectors",
+   "explanation": "The order does not change the resultant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding vectors in a different order gives a different resultant.",
+   "back": "False",
+   "explanation": "The resultant is the same for any order.",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 1.3 showed what a resultant is. This section shows how to find it: first by drawing to scale, then by calculation for the special cases where the vectors are along one line or at right angles. The drawing methods let you check any answer with a ruler and protractor."
+  },
+  {
+   "heading": "The steps of the graphical method",
+   "body": "For any drawing method:\n1. Choose a scale and a rule (triangle, parallelogram or polygon).\n2. Draw each vector to scale, with its direction measured by a protractor.\n3. Draw the resultant according to the rule you chose.\n4. Measure the length of the resultant and use the scale to convert it into the magnitude.\n5. Measure its direction with a protractor, relative to a stated reference line."
+  },
+  {
+   "heading": "Triangle law (head-to-tail method)",
+   "body": "Place the head of vector A at the tail of vector B. The resultant R starts at the tail of A and ends at the head of B (Figure 1.7). The rule is: the resultant is the third side of the triangle, taken in the opposite order to the first two sides.\n\nBecause A and B can be swapped, R = A + B = B + A (Equation 1.3 and Equation 1.5). The triangle law works for any two vectors."
+  },
+  {
+   "heading": "Parallelogram method",
+   "body": "Place the tails of A and B at the same point. Complete the parallelogram using A and B as two adjacent sides. The diagonal from the common tail to the opposite corner is the resultant R. This gives the same answer as the triangle law, and it is a useful way to see that addition is commutative: A and B are symmetric around the diagonal."
+  },
+  {
+   "heading": "Polygon method (more than two vectors)",
+   "body": "For more than two vectors, place each vector head to tail with the previous one. Each vector is moved parallel to itself; only its length and direction matter, not its position. The resultant is drawn from the tail of the first vector to the head of the last vector (Figure 1.10).\n\nFor four vectors A, B, C and D, the resultant is R = D + A + C + B in the order drawn. Because addition is associative and commutative, any order gives the same resultant. Activity 1.4 asks you to apply this to three vectors with stated directions."
+  },
+  {
+   "heading": "Special case 1: same direction",
+   "body": "When two vectors point along the same line in the same direction, the magnitudes add: |R| = A + B. Example 1.1(a): 6 units and 3 units in the same direction give 9 units."
+  },
+  {
+   "heading": "Special case 2: opposite directions",
+   "body": "When two vectors point along one line in opposite directions, the magnitudes subtract, and the resultant points in the direction of the larger vector. Example 1.1(b): 6 units and 3 units in opposite directions give 3 units, in the direction of the 6-unit vector."
+  },
+  {
+   "heading": "Special case 3: perpendicular vectors",
+   "body": "When the vectors are at right angles, they form a right triangle with the resultant as its hypotenuse. The magnitude is found from the Pythagorean theorem:\n\n|R| = √(A² + B²)  (Equation 1.8)\n\nThe direction, measured from the vector A, is given by:\n\nθ = tan⁻¹(B/A)  (Equation 1.9)\n\nExample 1.1(c): 6 units and 3 units at right angles give |R| = √(36 + 9) = √45 ≈ 6.7 units. Note that the answer is less than 9 (the same-direction case) and greater than 3 (the opposite-direction case)."
+  },
+  {
+   "heading": "Checking your answer",
+   "body": "Every calculated result should agree roughly with a drawing. If your calculated resultant is longer than the sum of the magnitudes, or shorter than the difference, you have made an error. The text recommends comparing each calculated result with a ruler-and-protractor drawing."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using θ = tan⁻¹(B/A) for vectors that are not perpendicular. This formula only applies at right angles.\n2. Adding the magnitudes when the vectors point in different directions.\n3. Forgetting that the direction of the resultant must be stated relative to a reference line.\n4. Using a different scale for each vector in a drawing."
+  }
+ ]
+}

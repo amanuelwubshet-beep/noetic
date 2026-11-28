@@ -1,0 +1,535 @@
+{
+ "summary": "Africa’s demographic trends are described by fertility, mortality and life expectancy. Fertility is the occurrence of births. The total fertility rate (TFR) is the average number of children a woman would have over her childbearing years (15–49) at present-day rates. The crude birth rate (CBR) is births per 1,000 people per year; for example, Africa’s CBR was about 33 per 1,000 in mid-2020. Other key indicators include the crude death rate, infant mortality, maternal mortality and life expectancy.",
+ "keyPoints": [
+  "TFR: average children per woman (15–49).",
+  "CBR: births per 1,000 population per year.",
+  "Africa’s CBR ~33 per 1,000 (mid-2020).",
+  "Other measures: death rate, infant and maternal mortality, life expectancy."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Africa’s demographic trends are described by fertility, mortality and life expectancy. Fertility is the occurrence of births. The total fertility rate (TFR) is the average number of children a woman would have over her childbearing years (15–49) at present-day rates. The crude birth rate (CBR) is births per 1,000 people per year; for example, Africa’s CBR was about 33 per 1,000 in mid-2020. Other key indicators include the crude death rate, infant mortality, maternal mortality and life expectancy."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Total fertility rate is the:",
+   "options": [
+    "Average number of children a woman would have",
+    "Number of deaths per year",
+    "Population size",
+    "Age of mothers"
+   ],
+   "correctIndex": 0,
+   "back": "Average number of children a woman would have",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The childbearing years used in TFR are:",
+   "options": [
+    "20 to 65",
+    "0 to 14",
+    "18 to 30",
+    "15 to 49"
+   ],
+   "correctIndex": 3,
+   "back": "15 to 49",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Crude birth rate is measured per:",
+   "options": [
+    "1 person per hour",
+    "10,000 people per day",
+    "100 people per month",
+    "1,000 people per year"
+   ],
+   "correctIndex": 3,
+   "back": "1,000 people per year",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Africa’s crude birth rate in mid-2020 was about:",
+   "options": [
+    "3.3 per 1,000",
+    "330 per 1,000",
+    "33 per 1,000",
+    "0.33 per 1,000"
+   ],
+   "correctIndex": 2,
+   "back": "33 per 1,000",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Fertility is a factor that tends to:",
+   "options": [
+    "Decrease population size",
+    "Increase population size",
+    "Keep it constant always",
+    "Remove people"
+   ],
+   "correctIndex": 1,
+   "back": "Increase population size",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Crude death rate is:",
+   "options": [
+    "Migrants per year",
+    "Deaths per 1,000 people per year",
+    "Years lived",
+    "Births per 1,000"
+   ],
+   "correctIndex": 1,
+   "back": "Deaths per 1,000 people per year",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infant mortality rate refers to deaths of:",
+   "options": [
+    "Teenagers",
+    "Children under one year",
+    "Adults over 65",
+    "Mothers during childbirth only"
+   ],
+   "correctIndex": 1,
+   "back": "Children under one year",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Maternal mortality is:",
+   "options": [
+    "Deaths of infants",
+    "Deaths from accidents only",
+    "Deaths of old men",
+    "Deaths of mothers related to pregnancy or childbirth"
+   ],
+   "correctIndex": 3,
+   "back": "Deaths of mothers related to pregnancy or childbirth",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Life expectancy is:",
+   "options": [
+    "The number of children",
+    "The density",
+    "The growth rate",
+    "The average years a person is expected to live"
+   ],
+   "correctIndex": 3,
+   "back": "The average years a person is expected to live",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Demographers study fertility using:",
+   "options": [
+    "Ocean currents",
+    "Rainfall and soil",
+    "Mountains and rivers",
+    "TFR and CBR"
+   ],
+   "correctIndex": 3,
+   "back": "TFR and CBR",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "High fertility tends to increase population.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "TFR counts children born each year.",
+   "back": "False",
+   "explanation": "It is an average over a woman’s lifetime.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Life expectancy is a demographic measure.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CBR uses deaths, not births.",
+   "back": "False",
+   "explanation": "It uses live births.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "TFR uses childbearing ages ______ to 49.",
+   "back": "15",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "CBR is expressed per ______ population.",
+   "back": "1,000",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define the total fertility rate.",
+   "back": "The average number of children a woman would have over her childbearing years at current age-specific rates.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define the crude birth rate with an example.",
+   "back": "Live births per 1,000 population per year; Africa ~33 per 1,000 in 2020.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is infant mortality important?",
+   "back": "It reflects child health and overall development.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fertility?",
+   "back": "The occurrence of births in a population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a live birth?",
+   "back": "The birth of a baby showing signs of life.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is maternal mortality?",
+   "back": "Deaths of mothers from pregnancy-related causes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does TFR stand for?",
+   "back": "Total Fertility Rate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does CBR stand for?",
+   "back": "Crude Birth Rate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure describes deaths per 1,000?",
+   "options": [
+    "Crude death rate",
+    "Life expectancy",
+    "TFR",
+    "CBR"
+   ],
+   "correctIndex": 0,
+   "back": "Crude death rate",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A high TFR usually means:",
+   "options": [
+    "Fewer children per woman",
+    "More children per woman",
+    "Only men born",
+    "No births"
+   ],
+   "correctIndex": 1,
+   "back": "More children per woman",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Life expectancy usually rises when:",
+   "options": [
+    "Disease spreads",
+    "Health improves",
+    "Food is scarce",
+    "Water is polluted"
+   ],
+   "correctIndex": 1,
+   "back": "Health improves",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a fertility measure?",
+   "options": [
+    "CBR",
+    "Birth count",
+    "TFR",
+    "Life expectancy"
+   ],
+   "correctIndex": 3,
+   "back": "Life expectancy",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "CBR is calculated using:",
+   "options": [
+    "Only farms",
+    "Only deaths",
+    "Only migrants",
+    "Total annual live births and mid-year population"
+   ],
+   "correctIndex": 3,
+   "back": "Total annual live births and mid-year population",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Africa’s fertility is one of the world’s higher regions.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how fertility and mortality together shape population growth.",
+   "back": "High fertility with falling mortality raises natural increase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a mortality measure?",
+   "options": [
+    "TFR",
+    "CBR",
+    "Infant mortality rate",
+    "Mid-year population"
+   ],
+   "correctIndex": 2,
+   "back": "Infant mortality rate",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Demographic trends are:",
+   "options": [
+    "Weather patterns",
+    "Ocean currents",
+    "Soil types",
+    "Patterns of population change"
+   ],
+   "correctIndex": 3,
+   "back": "Patterns of population change",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best defines mid-year population?",
+   "options": [
+    "Population at birth",
+    "Population at the middle of the year",
+    "Population on the first day",
+    "Population at death"
+   ],
+   "correctIndex": 1,
+   "back": "Population at the middle of the year",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crude death rate and infant mortality are both demographic measures.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is life expectancy?",
+   "back": "Average years lived.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "TFR of 5 means:",
+   "options": [
+    "Five births per year",
+    "Five children per woman on average",
+    "Five people per km²",
+    "Five deaths per woman"
+   ],
+   "correctIndex": 1,
+   "back": "Five children per woman on average",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure counts women’s children over a lifetime?",
+   "options": [
+    "TFR",
+    "Infant mortality",
+    "Crude death rate",
+    "CBR"
+   ],
+   "correctIndex": 0,
+   "back": "TFR",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Live births per 1,000 population in a year is:",
+   "options": [
+    "CBR",
+    "TFR",
+    "Life expectancy",
+    "Median age"
+   ],
+   "correctIndex": 0,
+   "back": "CBR",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Maternal deaths relate to:",
+   "options": [
+    "Pregnancy and childbirth",
+    "Industry",
+    "Old age",
+    "Road accidents"
+   ],
+   "correctIndex": 0,
+   "back": "Pregnancy and childbirth",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infant mortality rate refers to:",
+   "options": [
+    "Migrants",
+    "Births per year",
+    "Deaths under age one per 1,000 births",
+    "Deaths over 65"
+   ],
+   "correctIndex": 2,
+   "back": "Deaths under age one per 1,000 births",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor improves life expectancy?",
+   "options": [
+    "Better healthcare",
+    "Lower rainfall",
+    "Smaller cities",
+    "Greater fertility"
+   ],
+   "correctIndex": 0,
+   "back": "Better healthcare",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Life expectancy measures average lifespan.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crude death rate is births per 1,000.",
+   "back": "False",
+   "explanation": "It is deaths per 1,000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infant mortality is about children under one.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The total fertility rate covers women aged 15 to ______.",
+   "back": "49",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Life expectancy is the average number of ______ lived.",
+   "back": "years",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is maternal mortality a development concern?",
+   "back": "It shows poor maternal healthcare and high risk at childbirth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how falling CBR affects population.",
+   "back": "Fewer births slow natural increase and population growth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is natural increase?",
+   "back": "Births minus deaths.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "summary": "Medical physics. Medical physics applies physics to diagnose and treat abnormal tissues. Roentgen discovered X-rays in 1895 and made the first X-ray photograph. Medical imaging includes electromagnetic (X-ray, MRI, thermography), acoustic (ultrasound) and chemical/electrical techniques. MRI uses the magnetic resonance of hydrogen protons (water is abundant in the body); the technique was described by Bloch and Purcell in 1946 and developed with Lauterbur and Mansfield. Conventional X-ray and CT scans differ in how images are built; ultrasound uses sound waves; radiation treats cancer and tumours. MRI resolves soft tissue to about 0.5 mm.",
+ "keyPoints": [
+  "Medical physics applies physics to diagnosis and treatment.",
+  "X-rays were discovered by Roentgen in 1895.",
+  "MRI uses magnetic resonance of hydrogen protons in water.",
+  "Ultrasound uses sound; radiation treats cancer and tumours."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Medical physics. Medical physics applies physics to diagnose and treat abnormal tissues. Roentgen discovered X-rays in 1895 and made the first X-ray photograph. Medical imaging includes electromagnetic (X-ray, MRI, thermography), acoustic (ultrasound) and chemical/electrical techniques. MRI uses the magnetic resonance of hydrogen protons (water is abundant in the body); the technique was described by Bloch and Purcell in 1946 and developed with Lauterbur and Mansfield. Conventional X-ray and CT scans differ in how images are built; ultrasound uses sound waves; radiation treats cancer and tumours. MRI resolves soft tissue to about 0.5 mm."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Medical physics applies:",
+   "options": [
+    "only cooking",
+    "principles of physics to medical diagnosis and treatment",
+    "only fashion",
+    "only chemistry"
+   ],
+   "correctIndex": 1,
+   "back": "principles of physics to medical diagnosis and treatment",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "X-rays were discovered by:",
+   "options": [
+    "Edward Purcell",
+    "Wilhelm Conrad Roentgen",
+    "Paul Lauterbur",
+    "Felix Bloch"
+   ],
+   "correctIndex": 1,
+   "back": "Wilhelm Conrad Roentgen",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Roentgen discovered X-rays in:",
+   "options": [
+    "1946",
+    "1820",
+    "1995 only",
+    "1895"
+   ],
+   "correctIndex": 3,
+   "back": "1895",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first X-ray photograph was made by:",
+   "options": [
+    "a doctor in 1950",
+    "Roentgen himself, of his hand",
+    "a student in Addis Ababa",
+    "an astronomer on a planet"
+   ],
+   "correctIndex": 1,
+   "back": "Roentgen himself, of his hand",
+   "explanation": "Section 1.3, Figure 1.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI stands for:",
+   "options": [
+    "magnetic resonance imaging",
+    "micro radiation interference",
+    "magnetic reaction index",
+    "medical radiation instrument"
+   ],
+   "correctIndex": 0,
+   "back": "magnetic resonance imaging",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI depends on the presence of:",
+   "options": [
+    "free neutrons",
+    "iron atoms only",
+    "free electrons only",
+    "protons in the body (hydrogen nuclei)"
+   ],
+   "correctIndex": 3,
+   "back": "protons in the body (hydrogen nuclei)",
+   "explanation": "Section 1.3, MRI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Protons in MRI behave like:",
+   "options": [
+    "light sources",
+    "sound sources",
+    "heat sources",
+    "small magnets with north and south poles"
+   ],
+   "correctIndex": 3,
+   "back": "small magnets with north and south poles",
+   "explanation": "Section 1.3, MRI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water is important in MRI because it contains:",
+   "options": [
+    "iron atoms only",
+    "carbon atoms only",
+    "hydrogen atoms (protons)",
+    "sodium ions only"
+   ],
+   "correctIndex": 2,
+   "back": "hydrogen atoms (protons)",
+   "explanation": "Section 1.3, MRI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic resonance was first described by:",
+   "options": [
+    "Felix Bloch and Edward Purcell in 1946",
+    "Roentgen in 1895",
+    "Faraday in 1831",
+    "Newton in 1687"
+   ],
+   "correctIndex": 0,
+   "back": "Felix Bloch and Edward Purcell in 1946",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acquiring MR images from the body was described by:",
+   "options": [
+    "Curie and Becquerel",
+    "Paul Lauterbur and Peter Mansfield",
+    "Bloch and Purcell",
+    "Roentgen and Newton"
+   ],
+   "correctIndex": 1,
+   "back": "Paul Lauterbur and Peter Mansfield",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI yields detailed images of:",
+   "options": [
+    "bones only",
+    "soft tissue structures",
+    "rocks",
+    "metal objects"
+   ],
+   "correctIndex": 1,
+   "back": "soft tissue structures",
+   "explanation": "Figure 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The resolution of MRI is about:",
+   "options": [
+    "0.5 m",
+    "5 cm",
+    "0.5 mm",
+    "5 m"
+   ],
+   "correctIndex": 2,
+   "back": "0.5 mm",
+   "explanation": "Figure 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Medical imaging techniques include:",
+   "options": [
+    "only blood tests",
+    "only stethoscopes",
+    "only ECG",
+    "X-ray, MRI, ultrasound and thermography"
+   ],
+   "correctIndex": 3,
+   "back": "X-ray, MRI, ultrasound and thermography",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Among the most prolific imaging techniques are:",
+   "options": [
+    "clocks and mirrors",
+    "MRI, X-ray CT and high-frequency ultrasound",
+    "thermometers and rulers",
+    "sundials and compasses"
+   ],
+   "correctIndex": 1,
+   "back": "MRI, X-ray CT and high-frequency ultrasound",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ultrasound is an example of an:",
+   "options": [
+    "electromagnetic technique only",
+    "acoustic imaging technique",
+    "chemical technique only",
+    "magnetic technique only"
+   ],
+   "correctIndex": 1,
+   "back": "acoustic imaging technique",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI is an example of an:",
+   "options": [
+    "acoustic technique",
+    "thermal technique only",
+    "mechanical technique only",
+    "electromagnetic imaging technique"
+   ],
+   "correctIndex": 3,
+   "back": "electromagnetic imaging technique",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation can be used to treat:",
+   "options": [
+    "cancer and tumours",
+    "broken bones only",
+    "headaches only",
+    "colds only"
+   ],
+   "correctIndex": 0,
+   "back": "cancer and tumours",
+   "explanation": "Section 1.3 learning objective.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The discovery of X-rays opened a path to:",
+   "options": [
+    "fashion design",
+    "agricultural chemistry",
+    "architecture only",
+    "medical physics as an interdisciplinary branch"
+   ],
+   "correctIndex": 3,
+   "back": "medical physics as an interdisciplinary branch",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Medical imaging” is used to:",
+   "options": [
+    "cut hair",
+    "change the body’s colour",
+    "decorate the body",
+    "view the human body for diagnosis, monitoring or treatment"
+   ],
+   "correctIndex": 3,
+   "back": "view the human body for diagnosis, monitoring or treatment",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diagnosis”?",
+   "options": [
+    "cooking food",
+    "building a house",
+    "identifying a disease or condition",
+    "making medicine"
+   ],
+   "correctIndex": 2,
+   "back": "identifying a disease or condition",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tomography”?",
+   "options": [
+    "imaging by sound only",
+    "imaging by taste",
+    "imaging by smell",
+    "imaging by sections or slices"
+   ],
+   "correctIndex": 3,
+   "back": "imaging by sections or slices",
+   "explanation": "Section 1.3 (CT).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “computed tomography (CT)”?",
+   "options": [
+    "X-ray images computed into cross-sectional slices",
+    "sound images",
+    "heat maps only",
+    "magnetic maps"
+   ],
+   "correctIndex": 0,
+   "back": "X-ray images computed into cross-sectional slices",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resonance”?",
+   "options": [
+    "heat with no energy",
+    "absorption or emission of radiation at a specific frequency",
+    "movement with no force",
+    "sound with no pitch"
+   ],
+   "correctIndex": 1,
+   "back": "absorption or emission of radiation at a specific frequency",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thermography”?",
+   "options": [
+    "imaging using infrared heat patterns",
+    "imaging using sound only",
+    "imaging using X-rays only",
+    "imaging using magnets only"
+   ],
+   "correctIndex": 0,
+   "back": "imaging using infrared heat patterns",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ultrasound”?",
+   "options": [
+    "imaging using high-frequency sound waves",
+    "imaging using visible light only",
+    "imaging using X-rays only",
+    "imaging using magnetism only"
+   ],
+   "correctIndex": 0,
+   "back": "imaging using high-frequency sound waves",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “soft tissue”?",
+   "options": [
+    "muscles, organs and fat rather than bone",
+    "bones and teeth",
+    "glass",
+    "metal implants"
+   ],
+   "correctIndex": 0,
+   "back": "muscles, organs and fat rather than bone",
+   "explanation": "Figure 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interdisciplinary branch”?",
+   "options": [
+    "a field using only one discipline",
+    "a field with no tools",
+    "a field with no science",
+    "a field combining several disciplines"
+   ],
+   "correctIndex": 3,
+   "back": "a field combining several disciplines",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “imaging monitoring”?",
+   "options": [
+    "watching a condition over time with images",
+    "random photography",
+    "filming a movie",
+    "drawing a map"
+   ],
+   "correctIndex": 0,
+   "back": "watching a condition over time with images",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “radiation therapy”?",
+   "options": [
+    "treating disease using radiation",
+    "cleaning with water",
+    "cooking with heat",
+    "building with steel"
+   ],
+   "correctIndex": 0,
+   "back": "treating disease using radiation",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Felix Bloch”?",
+   "options": [
+    "a Roman emperor",
+    "a Chinese chef",
+    "an African footballer",
+    "physicist who described nuclear magnetic resonance"
+   ],
+   "correctIndex": 3,
+   "back": "physicist who described nuclear magnetic resonance",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Paul Lauterbur”?",
+   "options": [
+    "a painter",
+    "scientist who developed MR image acquisition",
+    "a medieval scholar",
+    "an astronaut"
+   ],
+   "correctIndex": 1,
+   "back": "scientist who developed MR image acquisition",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Edward Purcell”?",
+   "options": [
+    "a geologist",
+    "a poet",
+    "a sailor",
+    "physicist who co-described magnetic resonance in 1946"
+   ],
+   "correctIndex": 3,
+   "back": "physicist who co-described magnetic resonance in 1946",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Wilhelm Conrad Roentgen”?",
+   "options": [
+    "discoverer of radioactivity",
+    "discoverer of electricity",
+    "discoverer of X-rays",
+    "discoverer of penicillin"
+   ],
+   "correctIndex": 2,
+   "back": "discoverer of X-rays",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogen proton”?",
+   "options": [
+    "an electron",
+    "a neutron",
+    "a hydrogen nucleus with a positive charge",
+    "a neutral hydrogen molecule only"
+   ],
+   "correctIndex": 2,
+   "back": "a hydrogen nucleus with a positive charge",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “net positive charge”?",
+   "options": [
+    "overall negative charge",
+    "overall positive electric charge",
+    "no charge",
+    "overall zero charge"
+   ],
+   "correctIndex": 1,
+   "back": "overall positive electric charge",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Roentgen discovered X-rays in 1895.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "MRI uses the magnetic resonance of protons in the body.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ultrasound uses electromagnetic waves.",
+   "back": "False",
+   "explanation": "It uses high-frequency sound waves (acoustic).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "MRI resolves soft tissue to about 5 m.",
+   "back": "False",
+   "explanation": "The resolution is about 0.5 mm.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "X-rays were discovered by Wilhelm Conrad ______.",
+   "back": "Roentgen",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "MRI was first described in ______.",
+   "back": "1946",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "MRI depends on the presence of ______ in the body.",
+   "back": "protons",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why water is important for MRI imaging.",
+   "back": "Water contains hydrogen protons that behave as small magnets and are used to generate images.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does medical physics do?",
+   "back": "It applies physics principles to diagnose and treat abnormal tissues.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is magnetic resonance?",
+   "back": "absorption or emission of electromagnetic radiation by nuclei in a magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is CT scanning?",
+   "back": "X-ray tomography that builds cross-sectional images.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ultrasound used for?",
+   "back": "producing images of tissues using high-frequency sound.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which imaging method uses high-frequency sound?",
+   "options": [
+    "X-ray radiography",
+    "MRI",
+    "ultrasound",
+    "thermography"
+   ],
+   "correctIndex": 2,
+   "back": "ultrasound",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which imaging method uses X-rays to produce cross-sectional slices?",
+   "options": [
+    "thermography",
+    "MRI only",
+    "X-ray CT scan",
+    "ultrasound"
+   ],
+   "correctIndex": 2,
+   "back": "X-ray CT scan",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation is used for treating:",
+   "options": [
+    "only skin burns",
+    "only fever",
+    "tumours",
+    "only fractures"
+   ],
+   "correctIndex": 2,
+   "back": "tumours",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

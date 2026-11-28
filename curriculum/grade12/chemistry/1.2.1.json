@@ -1,0 +1,647 @@
+{
+ "summary": "Ionisation of water. Water undergoes self-ionisation (autoionisation): H2O + H2O ⇌ H3O+ + OH–. Water is amphiprotic. The ion-product constant Kw = [H3O+][OH–] = 1.0 × 10–14 at 25°C; at body temperature (37°C) Kw = 2.5 × 10–14. In pure water [H3O+] = [OH–] = 1.0 × 10–7 M. A neutral solution has [H3O+] = [OH–], an acidic solution has [H3O+] > [OH–], and a basic solution has [OH–] > [H3O+].",
+ "keyPoints": [
+  "Autoionisation: H2O + H2O ⇌ H3O+ + OH–.",
+  "Kw = [H3O+][OH–] = 1.0 × 10–14 at 25°C.",
+  "In pure water [H3O+] = [OH–] = 1.0 × 10–7 M.",
+  "Acidic: [H3O+] > [OH–]; basic: [OH–] > [H3O+]."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Ionisation of water. Water undergoes self-ionisation (autoionisation): H2O + H2O ⇌ H3O+ + OH–. Water is amphiprotic. The ion-product constant Kw = [H3O+][OH–] = 1.0 × 10–14 at 25°C; at body temperature (37°C) Kw = 2.5 × 10–14. In pure water [H3O+] = [OH–] = 1.0 × 10–7 M. A neutral solution has [H3O+] = [OH–], an acidic solution has [H3O+] > [OH–], and a basic solution has [OH–] > [H3O+]."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The self-ionisation of water produces:",
+   "options": [
+    "H3O+ and OH–",
+    "H+ and O2–",
+    "H2O2 only",
+    "H2 and O2"
+   ],
+   "correctIndex": 0,
+   "back": "H3O+ and OH–",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Water is described as amphiprotic because it:",
+   "options": [
+    "is a strong acid",
+    "can act as either an acid or a base",
+    "is a salt",
+    "is a noble gas"
+   ],
+   "correctIndex": 1,
+   "back": "can act as either an acid or a base",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ion-product constant for water at 25°C is:",
+   "options": [
+    "2.5 × 10–14",
+    "1.0 × 10–1",
+    "1.0 × 10–7",
+    "1.0 × 10–14"
+   ],
+   "correctIndex": 3,
+   "back": "1.0 × 10–14",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At body temperature (37°C), Kw equals:",
+   "options": [
+    "1.0 × 10–14",
+    "1.0 × 10–7",
+    "7.0",
+    "2.5 × 10–14"
+   ],
+   "correctIndex": 3,
+   "back": "2.5 × 10–14",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In pure water at 25°C, [H3O+] equals:",
+   "options": [
+    "1.0 M",
+    "7.0 M",
+    "1.0 × 10–14 M",
+    "1.0 × 10–7 M"
+   ],
+   "correctIndex": 3,
+   "back": "1.0 × 10–7 M",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A neutral solution is one where:",
+   "options": [
+    "[OH–] > [H3O+]",
+    "both are zero",
+    "[H3O+] = [OH–]",
+    "[H3O+] > [OH–]"
+   ],
+   "correctIndex": 2,
+   "back": "[H3O+] = [OH–]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An acidic solution is one where:",
+   "options": [
+    "[H3O+] > [OH–]",
+    "[OH–] > [H3O+]",
+    "no ions are present",
+    "[H3O+] = [OH–]"
+   ],
+   "correctIndex": 0,
+   "back": "[H3O+] > [OH–]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A basic solution is one where:",
+   "options": [
+    "no OH– is present",
+    "[OH–] > [H3O+]",
+    "[H3O+] = [OH–]",
+    "[H3O+] > [OH–]"
+   ],
+   "correctIndex": 1,
+   "back": "[OH–] > [H3O+]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In any aqueous solution at 25°C, the product [H3O+][OH–] always equals:",
+   "options": [
+    "1.0 × 10–7",
+    "0",
+    "1.0 × 10–14",
+    "1.0"
+   ],
+   "correctIndex": 2,
+   "back": "1.0 × 10–14",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Kw varies with:",
+   "options": [
+    "pressure only",
+    "colour only",
+    "temperature",
+    "volume only"
+   ],
+   "correctIndex": 2,
+   "back": "temperature",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The auto-ionisation of water is described by an:",
+   "options": [
+    "rate law only",
+    "boiling point",
+    "equilibrium constant",
+    "molar mass"
+   ],
+   "correctIndex": 2,
+   "back": "equilibrium constant",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pure water is often considered a:",
+   "options": [
+    "acid",
+    "metal",
+    "strong electrolyte",
+    "non-electrolyte (very weak conductor)"
+   ],
+   "correctIndex": 3,
+   "back": "non-electrolyte (very weak conductor)",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is the concentration of H2O treated as constant?",
+   "options": [
+    "because it is very large and barely changes",
+    "because it is zero",
+    "because it is a solid",
+    "because it is a gas"
+   ],
+   "correctIndex": 0,
+   "back": "because it is very large and barely changes",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The equilibrium constant Kc is multiplied by [H2O]2 to give:",
+   "options": [
+    "the ion-product constant Kw",
+    "the pH",
+    "the molar mass",
+    "the rate constant"
+   ],
+   "correctIndex": 0,
+   "back": "the ion-product constant Kw",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If [OH–] = 1.0 × 10–3 M at 25°C, [H3O+] equals:",
+   "options": [
+    "1.0 × 10–14 M",
+    "1.0 × 10–11 M",
+    "1.0 × 10–7 M",
+    "1.0 × 10–3 M"
+   ],
+   "correctIndex": 1,
+   "back": "1.0 × 10–11 M",
+   "explanation": "Section 1.2.1 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If [H3O+] = 1.0 × 10–4 M at 25°C, [OH–] equals:",
+   "options": [
+    "1.0 × 10–7 M",
+    "1.0 × 10–14 M",
+    "1.0 × 10–10 M",
+    "1.0 × 10–4 M"
+   ],
+   "correctIndex": 2,
+   "back": "1.0 × 10–10 M",
+   "explanation": "Section 1.2.1 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding an acid to water makes:",
+   "options": [
+    "the solution neutral",
+    "the product zero",
+    "[OH–] greater than [H3O+]",
+    "[H3O+] greater than [OH–]"
+   ],
+   "correctIndex": 3,
+   "back": "[H3O+] greater than [OH–]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding a base to water makes:",
+   "options": [
+    "the product zero",
+    "[H3O+] greater than [OH–]",
+    "the solution neutral",
+    "[OH–] greater than [H3O+]"
+   ],
+   "correctIndex": 3,
+   "back": "[OH–] greater than [H3O+]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equation Kw = [H3O+][OH–] still holds when acid is added because:",
+   "options": [
+    "it is a constant at fixed temperature",
+    "it depends on volume",
+    "it is always zero",
+    "it changes with acid"
+   ],
+   "correctIndex": 0,
+   "back": "it is a constant at fixed temperature",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with [H3O+] = 1.0 × 10–7 M at 25°C is:",
+   "options": [
+    "basic",
+    "strongly acidic",
+    "neutral",
+    "acidic"
+   ],
+   "correctIndex": 2,
+   "back": "neutral",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Autoionisation is best described as:",
+   "options": [
+    "a reaction of two different elements",
+    "a reaction in which two like molecules produce ions",
+    "a neutralisation",
+    "a combustion reaction"
+   ],
+   "correctIndex": 1,
+   "back": "a reaction in which two like molecules produce ions",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the equation H2O(l) + H2O(l) ⇌ H3O+(aq) + OH–(aq), the reaction is:",
+   "options": [
+    "irreversible",
+    "a precipitation",
+    "a combustion",
+    "reversible"
+   ],
+   "correctIndex": 3,
+   "back": "reversible",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which constant is written as Kw?",
+   "options": [
+    "solubility product",
+    "acid dissociation constant",
+    "rate constant",
+    "ion-product constant for water"
+   ],
+   "correctIndex": 3,
+   "back": "ion-product constant for water",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression Kw = [H3O+][OH–] applies:",
+   "options": [
+    "to solids only",
+    "to molten salts only",
+    "to aqueous solutions",
+    "to gases only"
+   ],
+   "correctIndex": 2,
+   "back": "to aqueous solutions",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is the same for pure water at 25°C?",
+   "options": [
+    "Kw = 1.0",
+    "[OH–] = 0",
+    "pH = 0",
+    "[H3O+] = [OH–]"
+   ],
+   "correctIndex": 3,
+   "back": "[H3O+] = [OH–]",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Electrolyte” means a substance that:",
+   "options": [
+    "is a metal",
+    "is an insulator",
+    "is a gas",
+    "conducts electricity when dissolved"
+   ],
+   "correctIndex": 3,
+   "back": "conducts electricity when dissolved",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Non-electrolyte” means:",
+   "options": [
+    "is an acid",
+    "is a metal",
+    "does not conduct electricity well",
+    "conducts strongly"
+   ],
+   "correctIndex": 2,
+   "back": "does not conduct electricity well",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Self-ionisation” means:",
+   "options": [
+    "ionisation by electrodes",
+    "ionisation of a substance by its own molecules",
+    "ionisation by heat only",
+    "ionisation by light"
+   ],
+   "correctIndex": 1,
+   "back": "ionisation of a substance by its own molecules",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium constant”?",
+   "options": [
+    "the temperature",
+    "the mass of product",
+    "the speed of a reaction",
+    "ratio of product to reactant concentrations at equilibrium"
+   ],
+   "correctIndex": 3,
+   "back": "ratio of product to reactant concentrations at equilibrium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ion-product”?",
+   "options": [
+    "ratio of ion concentrations",
+    "sum of ion concentrations",
+    "product of ion concentrations",
+    "difference of ions"
+   ],
+   "correctIndex": 2,
+   "back": "product of ion concentrations",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molar concentration”?",
+   "options": [
+    "grams per litre",
+    "moles per litre",
+    "moles per gram",
+    "litres per mole"
+   ],
+   "correctIndex": 1,
+   "back": "moles per litre",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydronium”?",
+   "options": [
+    "O2",
+    "OH–",
+    "H3O+",
+    "H2O2"
+   ],
+   "correctIndex": 2,
+   "back": "H3O+",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “amphiprotic”?",
+   "options": [
+    "can donate or accept a proton",
+    "only donates",
+    "neither donates nor accepts",
+    "only accepts"
+   ],
+   "correctIndex": 0,
+   "back": "can donate or accept a proton",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conductivity of pure water”?",
+   "options": [
+    "very small",
+    "infinite",
+    "zero",
+    "very large"
+   ],
+   "correctIndex": 0,
+   "back": "very small",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “body temperature” context?",
+   "options": [
+    "37°C",
+    "0°C",
+    "25°C",
+    "100°C"
+   ],
+   "correctIndex": 0,
+   "back": "37°C",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium nature”?",
+   "options": [
+    "concentrations keep changing",
+    "reaction has stopped",
+    "ions disappear",
+    "concentrations stay constant at equilibrium"
+   ],
+   "correctIndex": 3,
+   "back": "concentrations stay constant at equilibrium",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pH”?",
+   "options": [
+    "a measure of acidity based on [H3O+]",
+    "a measure of colour",
+    "a measure of mass",
+    "a measure of volume"
+   ],
+   "correctIndex": 0,
+   "back": "a measure of acidity based on [H3O+]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “log” in pH?",
+   "options": [
+    "a negative logarithm of concentration",
+    "a square root",
+    "a positive power",
+    "a sum"
+   ],
+   "correctIndex": 0,
+   "back": "a negative logarithm of concentration",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kw is 1.0 × 10–14 at 25°C.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In pure water, [H3O+] is greater than [OH–].",
+   "back": "False",
+   "explanation": "They are equal in pure water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kw changes with temperature.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Autoionisation of water produces H2 and O2.",
+   "back": "False",
+   "explanation": "It produces H3O+ and OH–.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A basic solution has [OH–] greater than [H3O+].",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "At 25°C, the product [H3O+][OH–] equals ______.",
+   "back": "1.0 × 10–14",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "At 37°C, Kw is ______.",
+   "back": "2.5 × 10–14",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the concentration of water is treated as constant in Kc.",
+   "back": "Water is in large excess and its concentration hardly changes, so it is combined into Kw.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the ion-product constant of water?",
+   "back": "Kw = [H3O+][OH–], 1.0 × 10–14 at 25°C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is autoionisation of water?",
+   "back": "the self-ionisation of water molecules into H3O+ and OH–.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If [H3O+] = 1.0 × 10–9 M at 25°C, the solution is:",
+   "options": [
+    "acidic",
+    "strongly acidic",
+    "basic",
+    "neutral"
+   ],
+   "correctIndex": 2,
+   "back": "basic",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If [H3O+] = 1.0 × 10–2 M at 25°C, the solution is:",
+   "options": [
+    "neutral",
+    "salt only",
+    "acidic",
+    "basic"
+   ],
+   "correctIndex": 2,
+   "back": "acidic",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "hard"
+  }
+ ]
+}

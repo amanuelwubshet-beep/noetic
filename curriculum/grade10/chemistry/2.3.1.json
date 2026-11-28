@@ -1,0 +1,572 @@
+{
+ "summary": "A saturated solution contains the maximum solute at a given temperature in contact with undissolved solute. An unsaturated solution can dissolve more. A supersaturated solution holds more than the saturated limit; it is metastable and crystallises when seeded, releasing heat. Experiment 2.2 demonstrates these states with sodium thiosulphate.",
+ "keyPoints": [
+  "Saturated: maximum solute with excess solid.",
+  "Unsaturated: can dissolve more.",
+  "Supersaturated: metastable; seeding causes crystallisation and heat.",
+  "Experiment 2.2: sodium thiosulphate in steps."
+ ],
+ "details": [
+  {
+   "heading": "Definitions",
+   "body": "A saturated solution is at equilibrium, containing the maximum dissolved solute at a given temperature with undissolved solute present. An unsaturated solution has not reached its maximum. A supersaturated solution contains dissolved solute beyond normal saturation, usually after heating and then cooling."
+  },
+  {
+   "heading": "Analogy",
+   "body": "A saturated solution is like feeling full after eating: no more can be taken in under these conditions."
+  },
+  {
+   "heading": "Supersaturation and seeding",
+   "body": "Sodium acetate is very soluble at high temperature. Cooled, the extra solute stays dissolved (metastable). Adding a seed crystal makes the extra solute crystallise rapidly, the solution warms, and it becomes saturated (Figure 2.13). This releases heat, the principle of hand warmers."
+  },
+  {
+   "heading": "Experiment 2.2",
+   "body": "Add about 5 g of Na₂S₂O₃ to 100 mL water with stirring; continue adding to about 70 g. Undissolved solute remains: the solution is saturated. Filter, collect the filtrate, and test the cooled solution with a seed to show supersaturation if prepared."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Confusing saturation with equal concentrations. 2. Forgetting that supersaturation requires careful temperature change. 3. Thinking seed crystals dissolve the extra solute; they cause crystallisation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Solubility of most solid solutes with temperature:",
+   "options": [
+    "Oscillates",
+    "Increases",
+    "Stays the same",
+    "Decreases"
+   ],
+   "correctIndex": 1,
+   "back": "Increases",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "More sugar dissolves in hot tea than in cold because:",
+   "options": [
+    "Sugar is a gas",
+    "Sugar melts",
+    "Tea freezes",
+    "Solubility of most solids increases with temperature"
+   ],
+   "correctIndex": 3,
+   "back": "Solubility of most solids increases with temperature",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of sodium sulphate rises more than tenfold from 0 °C to 32.4 °C, reaching:",
+   "options": [
+    "49.7 g per 100 g water",
+    "10 g per 100 g",
+    "4.97 g per 100 g",
+    "100 g per 100 g"
+   ],
+   "correctIndex": 0,
+   "back": "49.7 g per 100 g water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of NaCl at 25 °C is about:",
+   "options": [
+    "10 g per 100 mL",
+    "100 g per 100 mL",
+    "36 g per 100 mL water",
+    "3.6 g per 100 mL"
+   ],
+   "correctIndex": 2,
+   "back": "36 g per 100 mL water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility of NaCl at 100 °C is about:",
+   "options": [
+    "36 g per 100 mL",
+    "50 g per 100 mL",
+    "39 g per 100 mL water",
+    "10 g per 100 mL"
+   ],
+   "correctIndex": 2,
+   "back": "39 g per 100 mL water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility of a substance depends on:",
+   "options": [
+    "Colour and mass only",
+    "Interparticle forces, temperature and (for gases) pressure",
+    "Electric field only",
+    "Sound only"
+   ],
+   "correctIndex": 1,
+   "back": "Interparticle forces, temperature and (for gases) pressure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure affects solubility mainly for:",
+   "options": [
+    "Solids",
+    "Gases",
+    "Liquids in liquids",
+    "Ionic salts"
+   ],
+   "correctIndex": 1,
+   "back": "Gases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Experiment 2.3 determines the solubility of NaCl by:",
+   "options": [
+    "Measuring pH",
+    "Titration",
+    "Measuring colour",
+    "Evaporating a known volume of saturated solution and weighing the solid"
+   ],
+   "correctIndex": 3,
+   "back": "Evaporating a known volume of saturated solution and weighing the solid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, the 50 mL of saturated solution is assumed to equal:",
+   "options": [
+    "50 mL of solvent",
+    "25 mL",
+    "50 g",
+    "100 mL"
+   ],
+   "correctIndex": 0,
+   "back": "50 mL of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.3, after evaporation the solid is cooled to room temperature before:",
+   "options": [
+    "Filtering",
+    "Adding water",
+    "Weighing",
+    "Heating again"
+   ],
+   "correctIndex": 2,
+   "back": "Weighing",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most solids become more soluble as temperature rises, which means dissolution is usually:",
+   "options": [
+    "Impossible",
+    "Gaseous",
+    "Endothermic",
+    "Exothermic always"
+   ],
+   "correctIndex": 2,
+   "back": "Endothermic",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is the solubility of gases in water generally:",
+   "options": [
+    "Infinite",
+    "Decreases as temperature rises",
+    "Increases with temperature",
+    "Unchanged by temperature"
+   ],
+   "correctIndex": 1,
+   "back": "Decreases as temperature rises",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility graphs show solubility against:",
+   "options": [
+    "Temperature",
+    "Sound",
+    "Mass of container",
+    "Colour"
+   ],
+   "correctIndex": 0,
+   "back": "Temperature",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium sulphate is most soluble at about:",
+   "options": [
+    "100 °C",
+    "32.4 °C in the text",
+    "−10 °C",
+    "0 °C"
+   ],
+   "correctIndex": 1,
+   "back": "32.4 °C in the text",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table salt’s solubility changes:",
+   "options": [
+    "Negatively a lot",
+    "Not at all",
+    "Only a little with temperature",
+    "A lot"
+   ],
+   "correctIndex": 2,
+   "back": "Only a little with temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sugar dissolves more in hot tea than in cold tea.",
+   "back": "True",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solubility of gases increases with temperature.",
+   "back": "False",
+   "explanation": "It usually decreases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pressure strongly affects the solubility of solid salts.",
+   "back": "False",
+   "explanation": "Mainly gases are affected by pressure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "NaCl solubility changes significantly between 25 °C and 100 °C.",
+   "back": "False",
+   "explanation": "It changes only a little (36 to 39 g).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Solubility of most solids ______ with temperature.",
+   "back": "increases",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sodium sulphate reaches 49.7 g per 100 g water at ______ °C.",
+   "back": "32.4",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pressure affects solubility mainly for ______.",
+   "back": "gases",
+   "explanation": "Section 2.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the three factors affecting solubility.",
+   "back": "Interparticle forces, temperature, and pressure (for gases only).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe Experiment 2.3 in steps.",
+   "back": "Add NaCl to water until undissolved salt remains; take 50 mL of saturated supernatant, evaporate to dryness, cool and weigh the salt.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does NaCl solubility change little with temperature compared with Na₂SO₄?",
+   "back": "Because NaCl’s solubility increases only slightly (36 to 39 g), while sodium sulphate’s rises greatly with temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What must be measured to calculate solubility in Experiment 2.3?",
+   "back": "The mass of dissolved salt in a known volume of saturated solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does temperature affect the solubility of gases?",
+   "back": "It usually decreases solubility as temperature increases.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What factors affect solubility?",
+   "back": "Interparticle forces, temperature, and pressure for gases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Does NaCl solubility increase much with temperature?",
+   "back": "No, only a little.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the solubility of NaCl at 25 °C?",
+   "back": "About 36 g per 100 mL.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is solubility of Na₂SO₄ at 32.4 °C?",
+   "back": "49.7 g per 100 g water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which gases respond to pressure?",
+   "back": "All gases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which solute’s solubility changes most with temperature?",
+   "options": [
+    "Sugar",
+    "Gases",
+    "Sodium chloride",
+    "Sodium sulphate"
+   ],
+   "correctIndex": 3,
+   "back": "Sodium sulphate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Experiment 2.3 requires the solution to be saturated.",
+   "back": "True",
+   "explanation": "Section 2.3.2 procedure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does \"supernatant\" mean in Experiment 2.3?",
+   "back": "The clear liquid above undissolved solid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An unsaturated solution has:",
+   "options": [
+    "Maximum solute",
+    "Crystals",
+    "Not yet reached maximum solubility",
+    "Excess solid"
+   ],
+   "correctIndex": 2,
+   "back": "Not yet reached maximum solubility",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding solute to an unsaturated solution:",
+   "options": [
+    "Forms gas",
+    "Melts",
+    "Never dissolves",
+    "Dissolves until saturation is reached"
+   ],
+   "correctIndex": 3,
+   "back": "Dissolves until saturation is reached",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A supersaturated solution is usually prepared by:",
+   "options": [
+    "Filtering",
+    "Dissolving at high temperature and cooling carefully",
+    "Adding a gas",
+    "Freezing rapidly"
+   ],
+   "correctIndex": 1,
+   "back": "Dissolving at high temperature and cooling carefully",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Seeding a supersaturated solution means:",
+   "options": [
+    "Adding a crystal of the solute to start crystallisation",
+    "Adding water",
+    "Filtering",
+    "Heating"
+   ],
+   "correctIndex": 0,
+   "back": "Adding a crystal of the solute to start crystallisation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Crystallisation from supersaturated solution:",
+   "options": [
+    "Creates gas",
+    "Releases heat",
+    "Absorbs heat strongly",
+    "Has no energy change"
+   ],
+   "correctIndex": 1,
+   "back": "Releases heat",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The state of a supersaturated solution is:",
+   "options": [
+    "Fully stable",
+    "Metastable",
+    "Gaseous",
+    "Solid"
+   ],
+   "correctIndex": 1,
+   "back": "Metastable",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hand warmer works because:",
+   "options": [
+    "It cools",
+    "It burns fuel",
+    "It contains a battery",
+    "A supersaturated salt solution crystallises and releases heat"
+   ],
+   "correctIndex": 3,
+   "back": "A supersaturated salt solution crystallises and releases heat",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium acetate is used as an example of:",
+   "options": [
+    "An insoluble salt",
+    "A metal",
+    "A gas solution",
+    "A supersaturated solution"
+   ],
+   "correctIndex": 3,
+   "back": "A supersaturated solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.2, the first step adds about 5 g of Na₂S₂O₃ to 100 mL water. The solution formed is:",
+   "options": [
+    "Saturated",
+    "Unsaturated",
+    "Supersaturated",
+    "Solid"
+   ],
+   "correctIndex": 1,
+   "back": "Unsaturated",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.2, about 70 g of Na₂S₂O₃ added to 100 mL water gives:",
+   "options": [
+    "Undissolved solute, a saturated solution",
+    "A gas",
+    "A clear unsaturated solution",
+    "A metal"
+   ],
+   "correctIndex": 0,
+   "back": "Undissolved solute, a saturated solution",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Filtering a saturated solution gives:",
+   "options": [
+    "An unsaturated filtrate",
+    "A saturated filtrate",
+    "A solid only",
+    "A gas"
+   ],
+   "correctIndex": 1,
+   "back": "A saturated filtrate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A supersaturated solution contains more solute than a saturated one at the same temperature.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unsaturated solutions can still dissolve more solute.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solution that holds extra dissolved solute beyond saturation is ______.",
+   "back": "supersaturated",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is adding solute to a saturated solution not dissolving a sign of saturation?",
+   "back": "Because the solution already holds the maximum dissolved solute at that temperature, with excess solid in contact.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

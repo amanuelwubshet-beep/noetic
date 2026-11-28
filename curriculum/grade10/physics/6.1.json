@@ -1,0 +1,541 @@
+{
+ "summary": "Electromagnetic waves are transverse waves made of oscillating electric and magnetic fields. They need no medium and travel at 3.00 × 10⁸ m/s in vacuum. Most of the radiant energy reaching Earth from the Sun is infrared and visible light (about 92%), with a small amount of ultraviolet that causes sunburn.",
+ "keyPoints": [
+  "EM waves are transverse: E and B fields are perpendicular to each other and to travel.",
+  "No medium is needed.",
+  "Speed in vacuum: 3.00 × 10⁸ m/s.",
+  "Sun: about 92% infrared and visible; a small part ultraviolet."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Light is only one kind of electromagnetic (EM) wave. This section introduces EM waves, shows where the Sun’s energy comes from, and explains why infrared and visible light are the most important parts of that energy for life on Earth."
+  },
+  {
+   "heading": "What an EM wave is",
+   "body": "An EM wave is made of oscillating electric and magnetic fields. A changing electric field produces a changing magnetic field, and a changing magnetic field produces a changing electric field. The two fields regenerate each other and carry energy through space (Figure 6.1).\n\nThe fields in an EM wave are perpendicular to each other and to the direction of travel. This makes EM waves transverse. In contrast, sound waves in air are longitudinal and need a medium."
+  },
+  {
+   "heading": "No medium needed (review question 2)",
+   "body": "Because the fields sustain each other, EM waves travel through empty space. This is why light from the Sun reaches Earth across about 150 million kilometres of vacuum. EM waves can also pass through matter, but they do not require it."
+  },
+  {
+   "heading": "Radiant energy from the Sun",
+   "body": "The Sun emits EM waves, and the energy they carry is called radiant energy. Most of the radiant energy reaching Earth is in the infrared and visible regions: about 92%. Infrared waves make you feel warm in sunlight, and visible light lets you see. A small part is ultraviolet, which causes sunburn with long exposure."
+  },
+  {
+   "heading": "Properties of EM waves (review question 3)",
+   "body": "- They are transverse.\n- They travel at 3.00 × 10⁸ m/s in vacuum (c).\n- They need no medium.\n- They carry energy and momentum.\n- They span a wide range of frequencies and wavelengths, the EM spectrum (Section 6.2)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking EM waves need air or water to travel.\n2. Thinking sound is an EM wave. Sound is mechanical.\n3. Thinking the electric and magnetic fields are parallel to the direction of travel.\n4. Thinking ultraviolet is the main part of sunlight. Infrared and visible carry most of the energy.\n5. Confusing radiant energy with heat energy: radiant energy is carried by waves."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An EM wave is:",
+   "options": [
+    "A wave in a string only",
+    "A wave of mass",
+    "A transverse wave made of vibrating electric and magnetic fields",
+    "A longitudinal sound wave"
+   ],
+   "correctIndex": 2,
+   "back": "A transverse wave made of vibrating electric and magnetic fields",
+   "explanation": "Section 6.1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "EM waves need a medium to travel through:",
+   "options": [
+    "Only through metal",
+    "No, they travel through vacuum",
+    "Yes, always",
+    "Only through water"
+   ],
+   "correctIndex": 1,
+   "back": "No, they travel through vacuum",
+   "explanation": "Review question 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy carried by EM waves from the Sun is called:",
+   "options": [
+    "Nuclear energy",
+    "Chemical energy",
+    "Kinetic energy only",
+    "Radiant energy"
+   ],
+   "correctIndex": 3,
+   "back": "Radiant energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "About what percentage of solar radiant energy reaching Earth is carried by infrared and visible light?",
+   "options": [
+    "About 10%",
+    "About 92%",
+    "About 99.9%",
+    "About 50%"
+   ],
+   "correctIndex": 1,
+   "back": "About 92%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infrared waves from the Sun make you:",
+   "options": [
+    "See colours",
+    "Feel cold",
+    "Become invisible",
+    "Feel warm"
+   ],
+   "correctIndex": 3,
+   "back": "Feel warm",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Visible light waves enable you to:",
+   "options": [
+    "Smell",
+    "Taste",
+    "See",
+    "Hear"
+   ],
+   "correctIndex": 2,
+   "back": "See",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The part of solar radiant energy carried by ultraviolet waves is:",
+   "options": [
+    "A small amount",
+    "Half",
+    "None",
+    "The largest part"
+   ],
+   "correctIndex": 0,
+   "back": "A small amount",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ultraviolet waves can cause:",
+   "options": [
+    "Colour blindness",
+    "Deafness",
+    "Warmth only",
+    "Sunburn after long exposure"
+   ],
+   "correctIndex": 3,
+   "back": "Sunburn after long exposure",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric and magnetic fields in an EM wave are:",
+   "options": [
+    "Stationary",
+    "Parallel to the direction of travel",
+    "Random",
+    "Perpendicular to each other and to the direction of travel"
+   ],
+   "correctIndex": 3,
+   "back": "Perpendicular to each other and to the direction of travel",
+   "explanation": "Transverse wave.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Because EM waves are transverse, their vibrations are:",
+   "options": [
+    "Along the direction of propagation",
+    "Circular only",
+    "Perpendicular to the direction of propagation",
+    "Absent"
+   ],
+   "correctIndex": 2,
+   "back": "Perpendicular to the direction of propagation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is NOT an EM wave?",
+   "options": [
+    "Light",
+    "Radio",
+    "Sound",
+    "X-rays"
+   ],
+   "correctIndex": 2,
+   "back": "Sound",
+   "explanation": "Sound is a mechanical wave.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "EM waves in a vacuum all travel at:",
+   "options": [
+    "1.00 × 10⁵ m/s",
+    "3.00 × 10⁸ m/s",
+    "3.00 × 10⁶ m/s",
+    "340 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "3.00 × 10⁸ m/s",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 6.1 shows:",
+   "options": [
+    "The electric and magnetic fields of an EM wave",
+    "A lens",
+    "A sound wave",
+    "A water wave"
+   ],
+   "correctIndex": 0,
+   "back": "The electric and magnetic fields of an EM wave",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Sun emits EM waves that:",
+   "options": [
+    "Travel through space and reach Earth",
+    "Need a metal medium",
+    "Stay in the Sun",
+    "Only travel in air"
+   ],
+   "correctIndex": 0,
+   "back": "Travel through space and reach Earth",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "EM waves are produced by:",
+   "options": [
+    "Stationary charges only",
+    "Accelerating charges",
+    "Heavy masses only",
+    "Sound sources only"
+   ],
+   "correctIndex": 1,
+   "back": "Accelerating charges",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiant energy from the Sun reaches Earth by:",
+   "options": [
+    "Water currents",
+    "EM waves through space",
+    "Sound through air",
+    "Conduction through a solid"
+   ],
+   "correctIndex": 1,
+   "back": "EM waves through space",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which EM wave type can cause sunburn?",
+   "options": [
+    "Microwave",
+    "Infrared",
+    "Ultraviolet",
+    "Radio"
+   ],
+   "correctIndex": 2,
+   "back": "Ultraviolet",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main EM waves reaching Earth from the Sun are:",
+   "options": [
+    "Only gamma rays",
+    "Only sound",
+    "Infrared and visible light",
+    "Only radio waves"
+   ],
+   "correctIndex": 2,
+   "back": "Infrared and visible light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 3 asks you to describe the properties of EM waves. A correct property is:",
+   "options": [
+    "They need air to travel",
+    "They are transverse and travel at 3 × 10⁸ m/s in vacuum",
+    "They travel slower than sound always",
+    "They are longitudinal"
+   ],
+   "correctIndex": 1,
+   "back": "They are transverse and travel at 3 × 10⁸ m/s in vacuum",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A key difference between sound and EM waves is that EM waves:",
+   "options": [
+    "Travel without a medium",
+    "Are longitudinal",
+    "Cannot be reflected",
+    "Need a medium"
+   ],
+   "correctIndex": 0,
+   "back": "Travel without a medium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "EM waves are transverse waves.",
+   "back": "True",
+   "explanation": "Section 6.1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "EM waves need a medium to travel.",
+   "back": "False",
+   "explanation": "They travel through vacuum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infrared waves make you feel warm.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ultraviolet waves are the main part of solar radiant energy.",
+   "back": "False",
+   "explanation": "Infrared and visible carry about 92%.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Visible light is an EM wave.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric and magnetic fields in an EM wave vibrate in the same direction as travel.",
+   "back": "False",
+   "explanation": "They are perpendicular to it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "EM waves travel at the same speed in vacuum.",
+   "back": "True",
+   "explanation": "c = 3.00 × 10⁸ m/s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sound is an EM wave.",
+   "back": "False",
+   "explanation": "Sound is a mechanical wave.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "EM waves are ______ waves.",
+   "back": "transverse",
+   "explanation": "Section 6.1 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The energy carried by EM waves is called ______ energy.",
+   "back": "radiant",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "About 92% of solar radiant energy is carried by infrared and ______ light.",
+   "back": "visible",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ultraviolet waves cause ______ after long exposure.",
+   "back": "sunburn",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In vacuum, all EM waves travel at about ______ m/s.",
+   "back": "3.00 × 10⁸",
+   "explanation": "Section 6.3 key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "EM waves do not need a ______ to travel.",
+   "back": "medium",
+   "explanation": "Review question 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The electric and magnetic fields in an EM wave are ______ to each other.",
+   "back": "perpendicular",
+   "explanation": "Section 6.1 Figure 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Infrared waves make you feel ______ in sunlight.",
+   "back": "warm",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does an EM wave propagate?",
+   "back": "Changing electric fields produce changing magnetic fields and vice versa; the two fields regenerate each other and the wave moves through space.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Do EM waves need a medium? Explain.",
+   "back": "No, they travel through vacuum, since the oscillating fields do not need matter to propagate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three properties of EM waves.",
+   "back": "Transverse, travel at 3 × 10⁸ m/s in vacuum, do not need a medium, and carry energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What fraction of solar radiant energy reaching Earth is infrared and visible light?",
+   "back": "About 92%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does ultraviolet light cause sunburn?",
+   "back": "It carries energy that damages skin cells when exposure is too long.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an EM wave?",
+   "back": "A transverse wave made of oscillating electric and magnetic fields.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is radiant energy?",
+   "back": "Energy carried by EM waves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Do EM waves need a medium?",
+   "back": "No.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What speed do EM waves have in vacuum?",
+   "back": "3.00 × 10⁸ m/s.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which EM waves make you feel warm?",
+   "back": "Infrared.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the spectrum gives the sensation of warmth from sunlight?",
+   "options": [
+    "Radio",
+    "Ultraviolet",
+    "Infrared",
+    "Gamma"
+   ],
+   "correctIndex": 2,
+   "back": "Infrared",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which EM wave is used for radio broadcasting?",
+   "options": [
+    "Ultraviolet",
+    "Radio waves",
+    "Gamma rays",
+    "X-rays"
+   ],
+   "correctIndex": 1,
+   "back": "Radio waves",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Visible light is a small part of the EM spectrum.",
+   "back": "True",
+   "explanation": "It is a narrow band.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does transverse mean for an EM wave?",
+   "back": "Its fields oscillate perpendicular to its direction of travel.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

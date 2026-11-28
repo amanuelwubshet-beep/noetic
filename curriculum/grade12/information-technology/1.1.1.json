@@ -1,0 +1,577 @@
+{
+ "summary": "Ethical and legal issues in information systems. Ethics concerns what is morally right and wrong; breaking ethical principles can lead to legal consequences. Professions such as medicine, education and government have oversight, but information systems lack standards keeping pace with technology. Main issues: privacy (personal data should be accessed with passwords; unauthorised access is unethical and possibly illegal), digital ownership (the ability to access, use and protect data about oneself or owned things), and security and information gathering. Monitoring employee computer habits must not damage personal privacy.",
+ "keyPoints": [
+  "Ethics: right and wrong decisions; laws enforce some ethics.",
+  "Privacy: personal data and accounts must be protected.",
+  "Digital ownership: control over access, use and protection of data.",
+  "Monitoring must not violate individual privacy."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Ethical and legal issues in information systems. Ethics concerns what is morally right and wrong; breaking ethical principles can lead to legal consequences. Professions such as medicine, education and government have oversight, but information systems lack standards keeping pace with technology. Main issues: privacy (personal data should be accessed with passwords; unauthorised access is unethical and possibly illegal), digital ownership (the ability to access, use and protect data about oneself or owned things), and security and information gathering. Monitoring employee computer habits must not damage personal privacy."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Ethics is concerned with:",
+   "options": [
+    "the colour of screens",
+    "the price of memory",
+    "what is morally good and bad, and right and wrong",
+    "the speed of computers"
+   ],
+   "correctIndex": 2,
+   "back": "what is morally good and bad, and right and wrong",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Breaking ethical principles may result in:",
+   "options": [
+    "free prizes",
+    "better marks",
+    "legal consequences",
+    "automatic promotion"
+   ],
+   "correctIndex": 2,
+   "back": "legal consequences",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which professions have legal and ethical oversight?",
+   "options": [
+    "only musicians",
+    "only farmers",
+    "medical, education, government and business",
+    "only sports people"
+   ],
+   "correctIndex": 2,
+   "back": "medical, education, government and business",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Information systems lack standards that align with:",
+   "options": [
+    "traffic lights",
+    "textbook covers",
+    "ethical concerns in a fast-changing technology environment",
+    "weather patterns"
+   ],
+   "correctIndex": 2,
+   "back": "ethical concerns in a fast-changing technology environment",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main ethical and legal issues named include:",
+   "options": [
+    "only sound and video",
+    "privacy, security, information gathering and digital ownership",
+    "only colours and fonts",
+    "only printing and paper"
+   ],
+   "correctIndex": 1,
+   "back": "privacy, security, information gathering and digital ownership",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Accessing personal email or bank account without permission is:",
+   "options": [
+    "a prize",
+    "always allowed",
+    "a required task",
+    "unethical and may be illegal"
+   ],
+   "correctIndex": 3,
+   "back": "unethical and may be illegal",
+   "explanation": "Section 1.1.1 privacy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 1.1 asks how someone could gain access to an online banking account. The answer that fits the topic is:",
+   "options": [
+    "by planting a tree",
+    "unauthorised access through weak passwords or hacking",
+    "by visiting a museum",
+    "by writing a letter"
+   ],
+   "correctIndex": 1,
+   "back": "unauthorised access through weak passwords or hacking",
+   "explanation": "Brainstorming 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital ownership refers to:",
+   "options": [
+    "owning a farm",
+    "owning paper books",
+    "owning a bicycle",
+    "the ability to access, use and protect data about oneself or owned things"
+   ],
+   "correctIndex": 3,
+   "back": "the ability to access, use and protect data about oneself or owned things",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Information flows more freely because:",
+   "options": [
+    "paper is cheaper",
+    "the expansion of digital mediums",
+    "there are no laws",
+    "there are no computers"
+   ],
+   "correctIndex": 1,
+   "back": "the expansion of digital mediums",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Personal information should be accessed using:",
+   "options": [
+    "shared passwords",
+    "no passwords",
+    "personal passwords",
+    "public notices"
+   ],
+   "correctIndex": 2,
+   "back": "personal passwords",
+   "explanation": "Section 1.1.1 privacy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Checking employees’ computer habits should be done:",
+   "options": [
+    "without damaging individual privacy",
+    "by posting them online",
+    "by ignoring privacy",
+    "by reading all private messages"
+   ],
+   "correctIndex": 0,
+   "back": "without damaging individual privacy",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Privacy has become a prime concern because:",
+   "options": [
+    "people are on holiday",
+    "sunlight is strong",
+    "most people store data across digital systems",
+    "computers are cheap"
+   ],
+   "correctIndex": 2,
+   "back": "most people store data across digital systems",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of personal data stored on a computer?",
+   "options": [
+    "private bank account details",
+    "a road sign",
+    "a shop window",
+    "a public newspaper"
+   ],
+   "correctIndex": 0,
+   "back": "private bank account details",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “privacy”?",
+   "options": [
+    "sharing all data",
+    "open access for all",
+    "right of individuals to control personal information",
+    "public display of information"
+   ],
+   "correctIndex": 2,
+   "back": "right of individuals to control personal information",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “security”?",
+   "options": [
+    "protection of systems and data from threats",
+    "making systems public",
+    "ignoring threats",
+    "deleting all files"
+   ],
+   "correctIndex": 0,
+   "back": "protection of systems and data from threats",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unauthorised source”?",
+   "options": [
+    "a teacher",
+    "the user with rights",
+    "the owner",
+    "person or system without permission"
+   ],
+   "correctIndex": 3,
+   "back": "person or system without permission",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “legal consequences”?",
+   "options": [
+    "penalties enforced by law",
+    "prizes",
+    "holiday trips",
+    "rewards"
+   ],
+   "correctIndex": 0,
+   "back": "penalties enforced by law",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “moral principle”?",
+   "options": [
+    "network cable",
+    "file format",
+    "computer program",
+    "standard of right and wrong behaviour"
+   ],
+   "correctIndex": 3,
+   "back": "standard of right and wrong behaviour",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital world change”?",
+   "options": [
+    "no change at all",
+    "change only in weather",
+    "constant change in technology",
+    "change only in paper"
+   ],
+   "correctIndex": 2,
+   "back": "constant change in technology",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “information gathering concern”?",
+   "options": [
+    "worry about collecting data without consent",
+    "worry about travel",
+    "worry about printing",
+    "worry about cooking"
+   ],
+   "correctIndex": 0,
+   "back": "worry about collecting data without consent",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “employee monitoring”?",
+   "options": [
+    "training staff",
+    "hiring staff",
+    "paying staff",
+    "checking staff computer use"
+   ],
+   "correctIndex": 3,
+   "back": "checking staff computer use",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ethical dilemma”?",
+   "options": [
+    "a simple maths sum",
+    "a physical object",
+    "a choice between right and wrong with no easy answer",
+    "a fixed rule"
+   ],
+   "correctIndex": 2,
+   "back": "a choice between right and wrong with no easy answer",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hacking”?",
+   "options": [
+    "installing software",
+    "unauthorised access to computer systems",
+    "fixing a broken computer",
+    "cleaning a screen"
+   ],
+   "correctIndex": 1,
+   "back": "unauthorised access to computer systems",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “password protection”?",
+   "options": [
+    "removing locks",
+    "writing codes on the wall",
+    "sharing a code publicly",
+    "limiting access with a secret code"
+   ],
+   "correctIndex": 3,
+   "back": "limiting access with a secret code",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “legal oversight”?",
+   "options": [
+    "private hobby",
+    "unpaid work",
+    "official supervision under the law",
+    "no supervision"
+   ],
+   "correctIndex": 2,
+   "back": "official supervision under the law",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethical principles must be respected in information systems.",
+   "back": "True",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital ownership gives control over personal data.",
+   "back": "True",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viewing private information without permission is morally acceptable.",
+   "back": "False",
+   "explanation": "It is morally wrong and unethical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ethics concerns what is morally good and ______.",
+   "back": "bad",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Personal accounts should be accessed with personal ______.",
+   "back": "passwords",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two ethical or legal issues in information systems.",
+   "back": "privacy, security, information gathering, digital ownership (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must employee monitoring respect privacy?",
+   "back": "Because monitoring that damages privacy is unethical and may be illegal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is digital ownership?",
+   "back": "the ability to access, use and protect data about oneself or owned things.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ethics?",
+   "back": "the discipline about what is morally good or bad and right or wrong.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethics is about what is morally right and wrong.",
+   "back": "True",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Information systems have well-established standards for ethics.",
+   "back": "False",
+   "explanation": "They lack standards that keep up with ethics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Breaking ethical rules can lead to legal trouble.",
+   "back": "True",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Personal email is safe from unauthorised access without passwords.",
+   "back": "False",
+   "explanation": "Passwords protect personal accounts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Monitoring employees may be done without considering privacy.",
+   "back": "False",
+   "explanation": "It must not damage individual privacy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Digital ownership is the ability to access, use and ______ data.",
+   "back": "protect",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Medical and education professionals have legal and ethical ______.",
+   "back": "oversight",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is privacy in digital systems?",
+   "back": "protection of personal data from unauthorised access.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is information gathering?",
+   "back": "collecting data, which raises ethical and legal concerns.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of an unauthorised source accessing private information.",
+   "back": "a hacker reading personal email or bank data.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is privacy a prime concern today?",
+   "back": "people store much data on digital systems that can be accessed improperly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Privacy issues mainly relate to:",
+   "options": [
+    "mountain heights",
+    "personal data stored on computer systems",
+    "weather forecasts",
+    "ocean waves"
+   ],
+   "correctIndex": 1,
+   "back": "personal data stored on computer systems",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which professional group is named as having legal and ethical oversight?",
+   "options": [
+    "medical professionals",
+    "painters only",
+    "pilots only",
+    "chefs only"
+   ],
+   "correctIndex": 0,
+   "back": "medical professionals",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What do information systems lack, according to the text?",
+   "options": [
+    "standards that align with ethical concerns",
+    "electricity",
+    "paper",
+    "computers"
+   ],
+   "correctIndex": 0,
+   "back": "standards that align with ethical concerns",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes unethical behaviour?",
+   "options": [
+    "keeping data safe",
+    "backing up files",
+    "asking for consent",
+    "viewing a person’s private data without permission"
+   ],
+   "correctIndex": 3,
+   "back": "viewing a person’s private data without permission",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes legal issues in computing?",
+   "options": [
+    "giving a computer as a gift",
+    "recycling a computer",
+    "selling a computer legally",
+    "unauthorised access to accounts may be prosecuted"
+   ],
+   "correctIndex": 3,
+   "back": "unauthorised access to accounts may be prosecuted",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,661 @@
+{
+ "summary": "Faraday’s law and Lenz’s law. Faraday’s law: the induced emf is proportional to the rate of change of magnetic flux, ε = –ΔΦ/Δt; for a closely wound coil of N turns, ε = –N ΔΦ/Δt. Lenz’s law gives the direction: the induced current opposes the change in flux that produces it (consistent with conservation of energy). An approaching north pole induces a counter-clockwise current relative to the magnet, and an approaching south pole a clockwise one. Example 4.3 treats a square loop whose field falls from 0.10 T to zero in 0.70 s.",
+ "keyPoints": [
+  "Faraday’s law: ε = –N ΔΦ/Δt.",
+  "Lenz’s law: induced current opposes the change in flux.",
+  "The negative sign represents Lenz’s law.",
+  "Induced emf is larger when flux changes faster."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Faraday’s law and Lenz’s law. Faraday’s law: the induced emf is proportional to the rate of change of magnetic flux, ε = –ΔΦ/Δt; for a closely wound coil of N turns, ε = –N ΔΦ/Δt. Lenz’s law gives the direction: the induced current opposes the change in flux that produces it (consistent with conservation of energy). An approaching north pole induces a counter-clockwise current relative to the magnet, and an approaching south pole a clockwise one. Example 4.3 treats a square loop whose field falls from 0.10 T to zero in 0.70 s."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Faraday’s law states that induced emf is proportional to:",
+   "options": [
+    "the temperature",
+    "the rate of change of magnetic flux",
+    "the flux itself",
+    "the mass of the magnet"
+   ],
+   "correctIndex": 1,
+   "back": "the rate of change of magnetic flux",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression for Faraday’s law is:",
+   "options": [
+    "ε = N Φ",
+    "ε = Φ/Δt only",
+    "ε = –N ΔΦ/Δt",
+    "ε = B/A"
+   ],
+   "correctIndex": 2,
+   "back": "ε = –N ΔΦ/Δt",
+   "explanation": "Equation 4.3/4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Faraday’s law, the negative sign is associated with:",
+   "options": [
+    "Newton’s first law",
+    "Ohm’s law",
+    "Lenz’s law",
+    "Coulomb’s law"
+   ],
+   "correctIndex": 2,
+   "back": "Lenz’s law",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lenz’s law states that the induced current:",
+   "options": [
+    "assists the change",
+    "opposes the change that produces it",
+    "is zero always",
+    "has no direction"
+   ],
+   "correctIndex": 1,
+   "back": "opposes the change that produces it",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lenz’s law is consistent with:",
+   "options": [
+    "heat loss only",
+    "no conservation",
+    "conservation of energy",
+    "conservation of charge only"
+   ],
+   "correctIndex": 2,
+   "back": "conservation of energy",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An approaching north pole induces a current that is:",
+   "options": [
+    "random",
+    "zero",
+    "clockwise",
+    "counter-clockwise (as seen from the magnet)"
+   ],
+   "correctIndex": 3,
+   "back": "counter-clockwise (as seen from the magnet)",
+   "explanation": "Figure 4.12.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An approaching south pole induces a current that is:",
+   "options": [
+    "random",
+    "counter-clockwise",
+    "zero",
+    "clockwise (as seen from the magnet)"
+   ],
+   "correctIndex": 3,
+   "back": "clockwise (as seen from the magnet)",
+   "explanation": "Figure 4.12.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Faster change of flux gives:",
+   "options": [
+    "a constant emf",
+    "zero emf",
+    "a smaller induced emf",
+    "a larger induced emf"
+   ],
+   "correctIndex": 3,
+   "back": "a larger induced emf",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For N = 100 turns and ΔΦ/Δt = 0.04 Wb/s, the emf magnitude is:",
+   "options": [
+    "2.5 V",
+    "4 V",
+    "400 V",
+    "0.04 V"
+   ],
+   "correctIndex": 1,
+   "back": "4 V",
+   "explanation": "Activity 4.2 / exercise 4.5 item 5a.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "With coil resistance 0.08 Ω and ε = 4 V, the current is:",
+   "options": [
+    "5 A",
+    "50 A",
+    "0.5 A",
+    "0.32 A"
+   ],
+   "correctIndex": 1,
+   "back": "50 A",
+   "explanation": "Exercise 4.5 item 5b.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induced voltage”?",
+   "options": [
+    "voltage from a battery",
+    "voltage from a fuse",
+    "emf produced by flux change",
+    "voltage from a resistor"
+   ],
+   "correctIndex": 2,
+   "back": "emf produced by flux change",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closely wound coil”?",
+   "options": [
+    "coil with spaced turns",
+    "coil with only one turn",
+    "coil with no turns",
+    "coil with all turns linking the same flux"
+   ],
+   "correctIndex": 3,
+   "back": "coil with all turns linking the same flux",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conservation of energy”?",
+   "options": [
+    "energy cannot be created or destroyed",
+    "energy is always created",
+    "energy depends on colour",
+    "energy is always destroyed"
+   ],
+   "correctIndex": 0,
+   "back": "energy cannot be created or destroyed",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Newton’s third law”?",
+   "options": [
+    "action and reaction are equal and opposite",
+    "energy is conserved",
+    "force is mass times acceleration",
+    "flux is constant"
+   ],
+   "correctIndex": 0,
+   "back": "action and reaction are equal and opposite",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “generator energy conversion”?",
+   "options": [
+    "chemical to nuclear only",
+    "mechanical to electrical energy",
+    "electrical to light only",
+    "heat to sound only"
+   ],
+   "correctIndex": 1,
+   "back": "mechanical to electrical energy",
+   "explanation": "Brainstorming 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “example 4.3 loop”?",
+   "options": [
+    "a loop of 1 m side",
+    "a loop of 1 Ω only",
+    "a square loop of side 10 cm with resistance 0.5 Ω",
+    "a circular coil of 100 turns"
+   ],
+   "correctIndex": 2,
+   "back": "a square loop of side 10 cm with resistance 0.5 Ω",
+   "explanation": "Example 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field decrease in 0.70 s”?",
+   "options": [
+    "from 0.10 T to zero at steady rate",
+    "constant field",
+    "from 0 to 10 T",
+    "from 0.5 T to 1 T"
+   ],
+   "correctIndex": 0,
+   "back": "from 0.10 T to zero at steady rate",
+   "explanation": "Example 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform magnetic field”?",
+   "options": [
+    "the same field strength everywhere in the region",
+    "a field of zero strength",
+    "a field that is only at a point",
+    "a field that varies randomly"
+   ],
+   "correctIndex": 0,
+   "back": "the same field strength everywhere in the region",
+   "explanation": "Example 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induced current direction in a loop”?",
+   "options": [
+    "opposes flux change",
+    "adds to flux change",
+    "independent of flux",
+    "random"
+   ],
+   "correctIndex": 0,
+   "back": "opposes flux change",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rate of change of flux” unit?",
+   "options": [
+    "T",
+    "Wb/s",
+    "A",
+    "Wb"
+   ],
+   "correctIndex": 1,
+   "back": "Wb/s",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emf unit”?",
+   "options": [
+    "weber",
+    "tesla",
+    "ohm",
+    "volt (V)"
+   ],
+   "correctIndex": 3,
+   "back": "volt (V)",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current unit”?",
+   "options": [
+    "volt",
+    "ampere (A)",
+    "tesla",
+    "coulomb"
+   ],
+   "correctIndex": 1,
+   "back": "ampere (A)",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “flux change over time”?",
+   "options": [
+    "the rate of change of flux",
+    "the total flux",
+    "the area of flux",
+    "the mass of flux"
+   ],
+   "correctIndex": 0,
+   "back": "the rate of change of flux",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induced field opposing change”?",
+   "options": [
+    "gravity field",
+    "electric field only",
+    "magnetic field created by induced current",
+    "magnetic field creating flux"
+   ],
+   "correctIndex": 2,
+   "back": "magnetic field created by induced current",
+   "explanation": "Section 4.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Lenz’s direction rule”?",
+   "options": [
+    "determines mass",
+    "determines the magnitude of emf",
+    "determines colour",
+    "determines direction of induced current"
+   ],
+   "correctIndex": 3,
+   "back": "determines direction of induced current",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Faraday’s contribution”?",
+   "options": [
+    "law relating heat to temperature",
+    "law relating mass to energy",
+    "law relating pressure to volume",
+    "law relating induced emf to flux change"
+   ],
+   "correctIndex": 3,
+   "back": "law relating induced emf to flux change",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “N turns”?",
+   "options": [
+    "number of resistors",
+    "number of coil loops",
+    "number of magnets",
+    "number of batteries"
+   ],
+   "correctIndex": 1,
+   "back": "number of coil loops",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “opposing magnetic field”?",
+   "options": [
+    "field disappearing",
+    "induced field opposing original change",
+    "field doubling",
+    "field aiding change"
+   ],
+   "correctIndex": 1,
+   "back": "induced field opposing original change",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric power generation”?",
+   "options": [
+    "producing light from heat",
+    "producing heat from light",
+    "producing electricity from mechanical energy using induction",
+    "producing sound from light"
+   ],
+   "correctIndex": 2,
+   "back": "producing electricity from mechanical energy using induction",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emf induced in a moving loop”?",
+   "options": [
+    "emf from colour",
+    "emf from temperature",
+    "emf from changing flux as loop moves",
+    "emf from mass"
+   ],
+   "correctIndex": 2,
+   "back": "emf from changing flux as loop moves",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decreasing flux”?",
+   "options": [
+    "flux constant",
+    "flux getting smaller with time",
+    "flux getting larger",
+    "flux zero always"
+   ],
+   "correctIndex": 1,
+   "back": "flux getting smaller with time",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “increasing flux”?",
+   "options": [
+    "flux constant",
+    "flux getting larger with time",
+    "flux zero always",
+    "flux getting smaller"
+   ],
+   "correctIndex": 1,
+   "back": "flux getting larger with time",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emf zero”?",
+   "options": [
+    "when flux is large",
+    "when area is large",
+    "when flux is constant",
+    "when flux is changing fast"
+   ],
+   "correctIndex": 2,
+   "back": "when flux is constant",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Example 4.3 emf”?",
+   "options": [
+    "calculated from colour",
+    "calculated from temperature",
+    "calculated from flux change over time",
+    "calculated from mass"
+   ],
+   "correctIndex": 2,
+   "back": "calculated from flux change over time",
+   "explanation": "Example 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Induced emf is proportional to the rate of change of flux.",
+   "back": "True",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lenz’s law says the induced current assists the change.",
+   "back": "False",
+   "explanation": "It opposes the change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The negative sign in ε = –N ΔΦ/Δt represents Lenz’s law.",
+   "back": "True",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Lenz’s law is consistent with conservation of ______.",
+   "back": "energy",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For N turns, the total induced emf is ε = –N ΔΦ/______.",
+   "back": "Δt",
+   "explanation": "Equation 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Lenz’s law?",
+   "back": "the induced current opposes the change in flux that causes it.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Faraday’s law?",
+   "back": "induced emf is proportional to the rate of change of magnetic flux.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use Lenz’s law to explain why a magnet pushed into a coil feels resistance.",
+   "back": "The induced current creates a field opposing the approach, so energy is needed to push the magnet.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A flux change of 0.5 Wb in 0.1 s through one turn gives emf magnitude:",
+   "options": [
+    "50 V",
+    "0.05 V",
+    "5 V",
+    "0.5 V"
+   ],
+   "correctIndex": 2,
+   "back": "5 V",
+   "explanation": "Section 4.5 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A flux change of 0.2 Wb in 0.4 s through 50 turns gives emf magnitude:",
+   "options": [
+    "0.5 V",
+    "25 V",
+    "5 V",
+    "250 V"
+   ],
+   "correctIndex": 1,
+   "back": "25 V",
+   "explanation": "Section 4.5 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the answer above, a coil resistance of 5 Ω gives current:",
+   "options": [
+    "5 A",
+    "25 A",
+    "0.5 A",
+    "125 A"
+   ],
+   "correctIndex": 0,
+   "back": "5 A",
+   "explanation": "Section 4.5 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy-conservation basis of Lenz’s law means:",
+   "options": [
+    "induced effects create energy",
+    "induced effects cannot create energy from nothing",
+    "there is no energy",
+    "induced effects destroy energy only"
+   ],
+   "correctIndex": 1,
+   "back": "induced effects cannot create energy from nothing",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Newton’s third law supports Lenz’s law because:",
+   "options": [
+    "the current is zero",
+    "the induced field opposes the inducing field",
+    "there is no field",
+    "the field reinforces it always"
+   ],
+   "correctIndex": 1,
+   "back": "the induced field opposes the inducing field",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A generator converts:",
+   "options": [
+    "heat to light only",
+    "mechanical energy into electrical energy",
+    "sound to heat only",
+    "electrical energy into mechanical only"
+   ],
+   "correctIndex": 1,
+   "back": "mechanical energy into electrical energy",
+   "explanation": "Brainstorming 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “N-turn coil”?",
+   "options": [
+    "coil with N batteries",
+    "coil with N magnets",
+    "coil with N resistors",
+    "coil with N loops of wire"
+   ],
+   "correctIndex": 3,
+   "back": "coil with N loops of wire",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ΔΦ/Δt” in the formula?",
+   "options": [
+    "coil turns",
+    "rate of change of flux",
+    "flux amount",
+    "coil area"
+   ],
+   "correctIndex": 1,
+   "back": "rate of change of flux",
+   "explanation": "Section 4.5.",
+   "difficulty": "easy"
+  }
+ ]
+}

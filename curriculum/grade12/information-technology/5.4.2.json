@@ -1,0 +1,570 @@
+{
+ "summary": "Basic network troubleshooting steps. The first step is finding the source of the problem. Local networks are controlled by the user and can be fixed locally; outside networks require help from whoever runs them (Activity 5.6). Network troubleshooting is repeatable: it can be broken into clear steps. The first step, identify the problem, includes gathering information with the tools available and, where possible, duplicating the problem on test hardware or software to confirm where it lies. Figure 5.17 shows the basic steps.",
+ "keyPoints": [
+  "Find the source of the problem first.",
+  "Local networks are controlled by you; outside networks need their operator.",
+  "Troubleshooting is a repeatable process.",
+  "First step: identify the problem."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Basic network troubleshooting steps. The first step is finding the source of the problem. Local networks are controlled by the user and can be fixed locally; outside networks require help from whoever runs them (Activity 5.6). Network troubleshooting is repeatable: it can be broken into clear steps. The first step, identify the problem, includes gathering information with the tools available and, where possible, duplicating the problem on test hardware or software to confirm where it lies. Figure 5.17 shows the basic steps."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The first step of solving a network problem is:",
+   "options": [
+    "finding the source of the problem",
+    "turning off the screen",
+    "buying a new router",
+    "changing the wallpaper"
+   ],
+   "correctIndex": 0,
+   "back": "finding the source of the problem",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "You can solve local network problems:",
+   "options": [
+    "by yourself because you control the network",
+    "only by buying hardware",
+    "only by calling strangers",
+    "never"
+   ],
+   "correctIndex": 0,
+   "back": "by yourself because you control the network",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Outside network problems require:",
+   "options": [
+    "ignoring them",
+    "repainting the cable",
+    "no action",
+    "help from whoever runs that network"
+   ],
+   "correctIndex": 3,
+   "back": "help from whoever runs that network",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Network troubleshooting is described as:",
+   "options": [
+    "a repeatable process",
+    "a colour choice",
+    "a one-off event",
+    "random guessing"
+   ],
+   "correctIndex": 0,
+   "back": "a repeatable process",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first troubleshooting step is:",
+   "options": [
+    "restart the router without checking",
+    "sell the computer",
+    "ignore the issue",
+    "identify the problem"
+   ],
+   "correctIndex": 3,
+   "back": "identify the problem",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Identifying the problem includes:",
+   "options": [
+    "deleting the cables",
+    "gathering information about the network state",
+    "painting the case",
+    "hiding the switch"
+   ],
+   "correctIndex": 1,
+   "back": "gathering information about the network state",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Duplicating a problem on test hardware helps:",
+   "options": [
+    "make new problems",
+    "hide the problem",
+    "remove evidence",
+    "confirm where the problem lies"
+   ],
+   "correctIndex": 3,
+   "back": "confirm where the problem lies",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.6 asks:",
+   "options": [
+    "a drawing of a fish",
+    "the meaning of local and outside networks with examples",
+    "a recipe",
+    "a song about networks"
+   ],
+   "correctIndex": 1,
+   "back": "the meaning of local and outside networks with examples",
+   "explanation": "Activity 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.17 shows:",
+   "options": [
+    "a bridge",
+    "a kitchen",
+    "basic network troubleshooting steps",
+    "a farm"
+   ],
+   "correctIndex": 2,
+   "back": "basic network troubleshooting steps",
+   "explanation": "Figure 5.17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A local network is:",
+   "options": [
+    "a satellite network",
+    "a network you cannot reach",
+    "a network you control",
+    "a network owned by someone else"
+   ],
+   "correctIndex": 2,
+   "back": "a network you control",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An outside network is:",
+   "options": [
+    "your own printer",
+    "your own router",
+    "your own cable",
+    "a network beyond your control"
+   ],
+   "correctIndex": 3,
+   "back": "a network beyond your control",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “repeatable process”?",
+   "options": [
+    "steps that change every time",
+    "steps that are secret",
+    "steps no one can follow",
+    "steps that can be followed each time"
+   ],
+   "correctIndex": 3,
+   "back": "steps that can be followed each time",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “problem source”?",
+   "options": [
+    "the part of the network causing the fault",
+    "the screen size",
+    "the printer colour",
+    "the keyboard layout"
+   ],
+   "correctIndex": 0,
+   "back": "the part of the network causing the fault",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “test environment”?",
+   "options": [
+    "a paper chart",
+    "a live server used by users",
+    "a safe setup to try the problem",
+    "a wall"
+   ],
+   "correctIndex": 2,
+   "back": "a safe setup to try the problem",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “information gathering”?",
+   "options": [
+    "hiding facts",
+    "deleting facts",
+    "collecting facts about the network",
+    "printing facts"
+   ],
+   "correctIndex": 2,
+   "back": "collecting facts about the network",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network operator”?",
+   "options": [
+    "a cable colour",
+    "a printer maker",
+    "a font designer",
+    "the person managing a network"
+   ],
+   "correctIndex": 3,
+   "back": "the person managing a network",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "You control your local network.",
+   "back": "True",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Outside networks can be fixed by you alone.",
+   "back": "False",
+   "explanation": "They need help from their operator.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Troubleshooting steps can be followed by anyone.",
+   "back": "True",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The first step is to replace all cables.",
+   "back": "False",
+   "explanation": "The first step is to find the source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Testing the problem on hardware can confirm its location.",
+   "back": "True",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first step of troubleshooting is to ______ the problem.",
+   "back": "identify",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Local networks are controlled by ______.",
+   "back": "you",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Troubleshooting is a ______ process.",
+   "back": "repeatable",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What should you do before changing network settings?",
+   "back": "identify the problem and its source.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Who fixes an outside network problem?",
+   "back": "whoever runs that network.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a local network?",
+   "back": "a network you control.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an outside network?",
+   "back": "a network controlled by someone else.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gathering information uses:",
+   "options": [
+    "a gardening tool",
+    "a paint kit",
+    "a chef’s knife",
+    "network troubleshooting tools available"
+   ],
+   "correctIndex": 3,
+   "back": "network troubleshooting tools available",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Duplicating the problem can be done on:",
+   "options": [
+    "a bicycle",
+    "a kitchen table",
+    "a garden",
+    "test hardware or software"
+   ],
+   "correctIndex": 3,
+   "back": "test hardware or software",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.17 is a:",
+   "options": [
+    "step diagram",
+    "chart of prices",
+    "photo of a city",
+    "map of a country"
+   ],
+   "correctIndex": 0,
+   "back": "step diagram",
+   "explanation": "Figure 5.17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A repeatable process means:",
+   "options": [
+    "steps change every time",
+    "steps are secret",
+    "anyone can follow the steps",
+    "only experts can follow"
+   ],
+   "correctIndex": 2,
+   "back": "anyone can follow the steps",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Outside networks require:",
+   "options": [
+    "your own printer",
+    "your own paint",
+    "your own cable",
+    "the operator’s help"
+   ],
+   "correctIndex": 3,
+   "back": "the operator’s help",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Local network problems can be solved:",
+   "options": [
+    "by yourself",
+    "only by the government",
+    "only by strangers",
+    "never"
+   ],
+   "correctIndex": 0,
+   "back": "by yourself",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “problem identification”?",
+   "options": [
+    "hiding faults",
+    "deleting faults",
+    "finding what is wrong",
+    "creating faults"
+   ],
+   "correctIndex": 2,
+   "back": "finding what is wrong",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “confirm location”?",
+   "options": [
+    "move the fault",
+    "copy the fault",
+    "hide the fault",
+    "verify where the fault is"
+   ],
+   "correctIndex": 3,
+   "back": "verify where the fault is",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “local control”?",
+   "options": [
+    "owning the sky",
+    "owning the part of the network you manage",
+    "owning the weather",
+    "owning the road"
+   ],
+   "correctIndex": 1,
+   "back": "owning the part of the network you manage",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outside network”?",
+   "options": [
+    "your own router",
+    "a network run by others",
+    "your own home",
+    "your own printer"
+   ],
+   "correctIndex": 1,
+   "back": "a network run by others",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “test piece of hardware”?",
+   "options": [
+    "a kitchen tool",
+    "a school bag",
+    "a garden hose",
+    "a spare device to reproduce a fault"
+   ],
+   "correctIndex": 3,
+   "back": "a spare device to reproduce a fault",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “step-by-step approach”?",
+   "options": [
+    "solving in ordered stages",
+    "solving by ignoring",
+    "solving at random",
+    "solving by luck"
+   ],
+   "correctIndex": 0,
+   "back": "solving in ordered stages",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Activity 5.6 asks about local and outside networks.",
+   "back": "True",
+   "explanation": "Activity 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "You should ignore the source of the problem.",
+   "back": "False",
+   "explanation": "Finding the source is the first step.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Duplicating a problem can confirm where it lies.",
+   "back": "True",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Outside networks are controlled by you.",
+   "back": "False",
+   "explanation": "They are controlled by others.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Identify the ______ is the first step.",
+   "back": "problem",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Activity 5.6 asks who manages the ______ network in your area.",
+   "back": "outside",
+   "explanation": "Activity 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a local network.",
+   "back": "your home or classroom network (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is network troubleshooting?",
+   "back": "a repeatable step-by-step process to fix network issues.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “troubleshooting steps”?",
+   "options": [
+    "ordered actions to find and fix a network fault",
+    "unrelated tasks",
+    "painting walls",
+    "random clicks"
+   ],
+   "correctIndex": 0,
+   "back": "ordered actions to find and fix a network fault",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network troubleshooting steps can be broken into clear stages.",
+   "back": "True",
+   "explanation": "Section 5.4.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

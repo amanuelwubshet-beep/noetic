@@ -1,0 +1,549 @@
+{
+ "summary": "Install and uninstall software. Most hands-on activities in this unit use Windows, but steps differ slightly across operating systems and versions. Software enables reading, photo editing, social media, games and streaming, and apps can be installed on smart devices. Software can be uninstalled when no longer required, following correct steps. Installing and uninstalling both affect the speed and efficiency of computing devices, so learners should consider the number and types of installed applications.",
+ "keyPoints": [
+  "Hands-on steps are based on Windows; other OSs differ slightly.",
+  "Software makes many activities possible.",
+  "Installing and uninstalling follow proper steps.",
+  "Installed applications affect device speed."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Install and uninstall software. Most hands-on activities in this unit use Windows, but steps differ slightly across operating systems and versions. Software enables reading, photo editing, social media, games and streaming, and apps can be installed on smart devices. Software can be uninstalled when no longer required, following correct steps. Installing and uninstalling both affect the speed and efficiency of computing devices, so learners should consider the number and types of installed applications."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Most hands-on activities in this unit are based on:",
+   "options": [
+    "iOS only",
+    "Windows operating systems",
+    "Android only",
+    "Linux only"
+   ],
+   "correctIndex": 1,
+   "back": "Windows operating systems",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Steps may differ across:",
+   "options": [
+    "keyboards only",
+    "operating systems and their versions",
+    "monitors only",
+    "mice only"
+   ],
+   "correctIndex": 1,
+   "back": "operating systems and their versions",
+   "explanation": "Section 5.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software allows users to perform activities such as:",
+   "options": [
+    "only typing text",
+    "reading books, photo editing and playing games",
+    "only printing",
+    "only charging batteries"
+   ],
+   "correctIndex": 1,
+   "back": "reading books, photo editing and playing games",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Apps can be installed on:",
+   "options": [
+    "only desktop computers",
+    "only printers",
+    "smart devices such as phones and watches",
+    "only routers"
+   ],
+   "correctIndex": 2,
+   "back": "smart devices such as phones and watches",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software can be uninstalled:",
+   "options": [
+    "when required, following proper steps",
+    "only by deleting the computer",
+    "only by burning the disk",
+    "never"
+   ],
+   "correctIndex": 0,
+   "back": "when required, following proper steps",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The brainstorming question asks whether installed applications affect:",
+   "options": [
+    "speed and efficiency",
+    "the screen colour",
+    "the paper size",
+    "the keyboard layout"
+   ],
+   "correctIndex": 0,
+   "back": "speed and efficiency",
+   "explanation": "Brainstorming 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Users should refer to:",
+   "options": [
+    "a game guide",
+    "a magazine only",
+    "random websites",
+    "the steps and requirements for their OS and software version"
+   ],
+   "correctIndex": 3,
+   "back": "the steps and requirements for their OS and software version",
+   "explanation": "Section 5.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Software is developed constantly by:",
+   "options": [
+    "bakers",
+    "farmers",
+    "miners",
+    "developers"
+   ],
+   "correctIndex": 3,
+   "back": "developers",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “application software”?",
+   "options": [
+    "power supplies",
+    "cables",
+    "hardware parts",
+    "programs for specific user tasks"
+   ],
+   "correctIndex": 3,
+   "back": "programs for specific user tasks",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “operating system”?",
+   "options": [
+    "software managing computer resources",
+    "a printer",
+    "a monitor",
+    "a cable"
+   ],
+   "correctIndex": 0,
+   "back": "software managing computer resources",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “graphical interface”?",
+   "options": [
+    "only audio",
+    "only paper",
+    "visual way to interact with software",
+    "only text commands"
+   ],
+   "correctIndex": 2,
+   "back": "visual way to interact with software",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “user base”?",
+   "options": [
+    "the bottom of a case",
+    "the chair under the desk",
+    "the base of a monitor",
+    "the group of users of a system"
+   ],
+   "correctIndex": 3,
+   "back": "the group of users of a system",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows is the OS used for most hands-on activities in this unit.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software steps are identical in every OS.",
+   "back": "False",
+   "explanation": "They differ slightly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital photo editing is made possible by software.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software cannot be uninstalled.",
+   "back": "False",
+   "explanation": "It can be uninstalled.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Installing apps on phones requires software.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Software is developed by ______.",
+   "back": "developers",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Installed applications may affect the ______ of computing devices.",
+   "back": "speed",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hands-on activities use ______ operating systems mostly.",
+   "back": "Windows",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two activities made possible by software.",
+   "back": "reading books, photo editing, social media, games, streaming (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should users check their OS version before following steps?",
+   "back": "steps and functions may differ between OS and version.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is application software?",
+   "back": "programs designed for specific user tasks.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an operating system?",
+   "back": "software that manages computer hardware and software resources.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software store”?",
+   "options": [
+    "place to grow crops",
+    "place to repair cars",
+    "place to buy or download software",
+    "place to sell food"
+   ],
+   "correctIndex": 2,
+   "back": "place to buy or download software",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “truly wonderful things” done with computers?",
+   "options": [
+    "activities made possible by software",
+    "physical exercises",
+    "hardware repairs only",
+    "cooking classes"
+   ],
+   "correctIndex": 0,
+   "back": "activities made possible by software",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hand-held smart device”?",
+   "options": [
+    "printer tray",
+    "keyboard only",
+    "phone or tablet with apps",
+    "desktop case"
+   ],
+   "correctIndex": 2,
+   "back": "phone or tablet with apps",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “installed application count”?",
+   "options": [
+    "the number of screws",
+    "the number of pages",
+    "the number of keys",
+    "how many programs are on a device"
+   ],
+   "correctIndex": 3,
+   "back": "how many programs are on a device",
+   "explanation": "Brainstorming 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “efficiency of a device”?",
+   "options": [
+    "its weight",
+    "how well it performs its tasks",
+    "its shape",
+    "its colour"
+   ],
+   "correctIndex": 1,
+   "back": "how well it performs its tasks",
+   "explanation": "Brainstorming 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software update”?",
+   "options": [
+    "new hardware part",
+    "new cable",
+    "new version of software",
+    "new paper"
+   ],
+   "correctIndex": 2,
+   "back": "new version of software",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “video streaming”?",
+   "options": [
+    "watching shadows",
+    "watching stars",
+    "watching paper films",
+    "watching video delivered online"
+   ],
+   "correctIndex": 3,
+   "back": "watching video delivered online",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “social media app”?",
+   "options": [
+    "app for printing",
+    "app for cooking",
+    "app for weather",
+    "app for online social interaction"
+   ],
+   "correctIndex": 3,
+   "back": "app for online social interaction",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “photo editing software”?",
+   "options": [
+    "program for cutting wood",
+    "program for cooking food",
+    "program for printing paper",
+    "program for changing digital images"
+   ],
+   "correctIndex": 3,
+   "back": "program for changing digital images",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “game software”?",
+   "options": [
+    "program for accounting",
+    "program for playing games",
+    "program for farming",
+    "program for cleaning"
+   ],
+   "correctIndex": 1,
+   "back": "program for playing games",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reading app”?",
+   "options": [
+    "app for washing",
+    "app for reading e-books",
+    "app for steering cars",
+    "app for heating"
+   ],
+   "correctIndex": 1,
+   "back": "app for reading e-books",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “developer”?",
+   "options": [
+    "person who drives buses",
+    "person who sells food",
+    "person who repairs roads",
+    "person who creates software"
+   ],
+   "correctIndex": 3,
+   "back": "person who creates software",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “software version”?",
+   "options": [
+    "colour of a program",
+    "size of a box",
+    "release number of a program",
+    "weight of a program"
+   ],
+   "correctIndex": 2,
+   "back": "release number of a program",
+   "explanation": "Section 5.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “OS version”?",
+   "options": [
+    "shape of a mouse",
+    "colour of a printer",
+    "release of an operating system",
+    "size of a monitor"
+   ],
+   "correctIndex": 2,
+   "back": "release of an operating system",
+   "explanation": "Section 5.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Installed programs can use disk space.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software is never developed by companies.",
+   "back": "False",
+   "explanation": "Developers and companies create software.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Apps are only available on desktop computers.",
+   "back": "False",
+   "explanation": "They are available on smart devices too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstalling software follows proper steps.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The number of installed apps has no effect on speed.",
+   "back": "False",
+   "explanation": "The brainstorming asks about its effect.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most hands-on work uses Windows.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software can be removed when no longer needed.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Software allows playing computer games.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Software makes activities such as video ______ possible.",
+   "back": "streaming",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Developers constantly create new ______ apps.",
+   "back": "software",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Users should check the ______ of their operating system.",
+   "back": "version",
+   "explanation": "Section 5.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Computers can be used for online ______ media.",
+   "back": "social",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

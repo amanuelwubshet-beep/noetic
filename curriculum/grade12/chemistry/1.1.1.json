@@ -1,0 +1,697 @@
+{
+ "summary": "Arrhenius concept of acids and bases. Svante Arrhenius defined acids as substances that increase the concentration of H+ (H3O+) in aqueous solution, and bases as substances that increase OH– in aqueous solution. A strong acid ionises completely (HClO4, H2SO4, HI, HBr, HCl, HNO3); a strong base ionises completely (NaOH). The principal strong bases are the hydroxides of Group IA and Group IIA elements (except beryllium). The theory is limited because it applies only to aqueous solutions and does not explain bases that have no hydroxide ion.",
+ "keyPoints": [
+  "Arrhenius acid: increases [H3O+] in water.",
+  "Arrhenius base: increases [OH–] in water.",
+  "Strong acids: HClO4, H2SO4, HI, HBr, HCl, HNO3 (complete ionisation).",
+  "Strong bases: Group IA and IIA hydroxides (except Be).",
+  "Limitation: only explains aqueous systems and hydroxide bases."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Arrhenius concept of acids and bases. Svante Arrhenius defined acids as substances that increase the concentration of H+ (H3O+) in aqueous solution, and bases as substances that increase OH– in aqueous solution. A strong acid ionises completely (HClO4, H2SO4, HI, HBr, HCl, HNO3); a strong base ionises completely (NaOH). The principal strong bases are the hydroxides of Group IA and Group IIA elements (except beryllium). The theory is limited because it applies only to aqueous solutions and does not explain bases that have no hydroxide ion."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "According to Arrhenius, an acid is a substance that:",
+   "options": [
+    "increases the concentration of H+ (H3O+) in aqueous solution",
+    "accepts protons only",
+    "increases OH– in aqueous solution",
+    "donates electron pairs"
+   ],
+   "correctIndex": 0,
+   "back": "increases the concentration of H+ (H3O+) in aqueous solution",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "According to Arrhenius, a base is a substance that:",
+   "options": [
+    "increases H3O+ in aqueous solution",
+    "donates H+ only",
+    "increases the concentration of OH– in aqueous solution",
+    "accepts protons only"
+   ],
+   "correctIndex": 2,
+   "back": "increases the concentration of OH– in aqueous solution",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A strong acid is one that:",
+   "options": [
+    "completely ionises in aqueous solution",
+    "partly ionises",
+    "does not ionise",
+    "forms no ions"
+   ],
+   "correctIndex": 0,
+   "back": "completely ionises in aqueous solution",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a strong acid? #1",
+   "options": [
+    "NH3",
+    "CH3COOH",
+    "HCl",
+    "H2CO3"
+   ],
+   "correctIndex": 2,
+   "back": "HCl",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a strong acid? #2",
+   "options": [
+    "HNO3",
+    "CH3COOH",
+    "HF",
+    "H2S"
+   ],
+   "correctIndex": 0,
+   "back": "HNO3",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium hydroxide, NaOH, is an example of:",
+   "options": [
+    "a weak acid",
+    "a neutral oxide",
+    "a strong base",
+    "a salt"
+   ],
+   "correctIndex": 2,
+   "back": "a strong base",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The principal strong bases are the hydroxides of:",
+   "options": [
+    "Group VIIA only",
+    "noble gases only",
+    "transition metals only",
+    "Group IA and Group IIA elements (except Be)"
+   ],
+   "correctIndex": 3,
+   "back": "Group IA and Group IIA elements (except Be)",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Perchloric acid ionises in water to give:",
+   "options": [
+    "OH– and ClO4+",
+    "Cl2 and H2O",
+    "H2 and ClO4",
+    "H3O+ and ClO4–"
+   ],
+   "correctIndex": 3,
+   "back": "H3O+ and ClO4–",
+   "explanation": "Section 1.1.1, example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a limitation of the Arrhenius theory?",
+   "options": [
+    "it applies only to aqueous solutions",
+    "it covers all bases",
+    "it has no acids",
+    "it explains all solvents"
+   ],
+   "correctIndex": 0,
+   "back": "it applies only to aqueous solutions",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which base does NOT fit the Arrhenius definition in the book’s sense?",
+   "options": [
+    "ammonia, which has no OH– in its formula",
+    "Ca(OH)2",
+    "NaOH",
+    "KOH"
+   ],
+   "correctIndex": 0,
+   "back": "ammonia, which has no OH– in its formula",
+   "explanation": "Section 1.1.1, limitation (general knowledge).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a Group IIA hydroxide that is a strong base?",
+   "options": [
+    "Ca(OH)2",
+    "Fe(OH)3",
+    "Be(OH)2",
+    "Al(OH)3"
+   ],
+   "correctIndex": 0,
+   "back": "Ca(OH)2",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Arrhenius acids and bases were defined in terms of:",
+   "options": [
+    "electron pair sharing",
+    "proton transfer only",
+    "electron transfer",
+    "their effect on water"
+   ],
+   "correctIndex": 3,
+   "back": "their effect on water",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first successful concept of acids and bases was framed by:",
+   "options": [
+    "Lewis",
+    "Lowry",
+    "Svante Arrhenius",
+    "Bronsted"
+   ],
+   "correctIndex": 2,
+   "back": "Svante Arrhenius",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species is the hydrated proton in aqueous solution?",
+   "options": [
+    "O2",
+    "OH–",
+    "H2O2",
+    "H3O+"
+   ],
+   "correctIndex": 3,
+   "back": "H3O+",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A strong base in aqueous solution gives:",
+   "options": [
+    "OH– and a cation",
+    "H+ and an anion",
+    "no ions",
+    "H3O+ only"
+   ],
+   "correctIndex": 0,
+   "back": "OH– and a cation",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "HBr dissolved in water is classified as:",
+   "options": [
+    "an Arrhenius base",
+    "an Arrhenius acid",
+    "a salt",
+    "neither"
+   ],
+   "correctIndex": 1,
+   "back": "an Arrhenius acid",
+   "explanation": "Activity 1.1, item a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "NaCl dissolved in water is classified as:",
+   "options": [
+    "an Arrhenius base",
+    "a strong acid",
+    "neither an Arrhenius acid nor base",
+    "an Arrhenius acid"
+   ],
+   "correctIndex": 2,
+   "back": "neither an Arrhenius acid nor base",
+   "explanation": "Activity 1.1, item b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "NaOH in water is classified as:",
+   "options": [
+    "neither",
+    "an Arrhenius acid",
+    "an Arrhenius base",
+    "a salt only"
+   ],
+   "correctIndex": 2,
+   "back": "an Arrhenius base",
+   "explanation": "Activity 1.1, item c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property does an Arrhenius base share with NaOH?",
+   "options": [
+    "it increases H+ in water",
+    "it makes solutions neutral",
+    "it has no effect on water",
+    "it increases OH– in water"
+   ],
+   "correctIndex": 3,
+   "back": "it increases OH– in water",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Aqueous solution” means:",
+   "options": [
+    "a solution in alcohol only",
+    "a solution in water",
+    "a gas mixture",
+    "a solution in oil"
+   ],
+   "correctIndex": 1,
+   "back": "a solution in water",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Complete ionisation means:",
+   "options": [
+    "no molecules dissociate",
+    "all molecules dissociate into ions",
+    "molecules combine",
+    "a few molecules dissociate"
+   ],
+   "correctIndex": 1,
+   "back": "all molecules dissociate into ions",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cation is:",
+   "options": [
+    "an electron",
+    "a negatively charged ion",
+    "a positively charged ion",
+    "a neutral molecule"
+   ],
+   "correctIndex": 2,
+   "back": "a positively charged ion",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An anion is:",
+   "options": [
+    "a positively charged ion",
+    "a neutral atom",
+    "a proton",
+    "a negatively charged ion"
+   ],
+   "correctIndex": 3,
+   "back": "a negatively charged ion",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation shows NaOH dissociating in water?",
+   "options": [
+    "NaOH(s) → Na(s) + OH(g)",
+    "NaOH → Na2O + H2O",
+    "NaOH + H2O → NaOH2",
+    "NaOH(s) → Na+(aq) + OH–(aq)"
+   ],
+   "correctIndex": 3,
+   "back": "NaOH(s) → Na+(aq) + OH–(aq)",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species is an Arrhenius acid?",
+   "options": [
+    "KOH",
+    "NaOH",
+    "Ca(OH)2",
+    "H2SO4"
+   ],
+   "correctIndex": 3,
+   "back": "H2SO4",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species is an Arrhenius base?",
+   "options": [
+    "H2SO4",
+    "KOH",
+    "HNO3",
+    "HCl"
+   ],
+   "correctIndex": 1,
+   "back": "KOH",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why can Arrhenius theory not explain every base?",
+   "options": [
+    "all bases contain OH–",
+    "some bases do not contain OH– in their formula",
+    "bases are always solids",
+    "bases never ionise"
+   ],
+   "correctIndex": 1,
+   "back": "some bases do not contain OH– in their formula",
+   "explanation": "Section 1.1.1, limitation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Arrhenius concept is most useful for:",
+   "options": [
+    "aqueous acid–base chemistry",
+    "gas-phase reactions only",
+    "molten metals only",
+    "solid-state chemistry"
+   ],
+   "correctIndex": 0,
+   "back": "aqueous acid–base chemistry",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The concept of H+ existing freely in water is discussed in:",
+   "options": [
+    "Activity 1.1",
+    "Activity 2.4",
+    "Activity 1.7",
+    "Activity 1.29"
+   ],
+   "correctIndex": 0,
+   "back": "Activity 1.1",
+   "explanation": "Activity 1.1, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Strong” in acid strength refers to:",
+   "options": [
+    "colour",
+    "temperature",
+    "concentration only",
+    "degree of ionisation"
+   ],
+   "correctIndex": 3,
+   "back": "degree of ionisation",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A weak acid differs from a strong acid because:",
+   "options": [
+    "it is a base",
+    "it only partly ionises in water",
+    "it has no H+",
+    "it ionises completely"
+   ],
+   "correctIndex": 1,
+   "back": "it only partly ionises in water",
+   "explanation": "Section 1.1.1 (general contrast).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HCl(aq) is a strong acid, so in water it:",
+   "options": [
+    "forms OH–",
+    "remains as HCl only",
+    "is almost fully converted to H3O+ and Cl–",
+    "is a salt"
+   ],
+   "correctIndex": 2,
+   "back": "is almost fully converted to H3O+ and Cl–",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a principal strong base?",
+   "options": [
+    "Al(OH)3",
+    "Zn(OH)2",
+    "Ba(OH)2",
+    "Cu(OH)2"
+   ],
+   "correctIndex": 2,
+   "back": "Ba(OH)2",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of the following is a strong acid in water?",
+   "options": [
+    "NH4+",
+    "H2SO4",
+    "CH3COOH",
+    "HF"
+   ],
+   "correctIndex": 1,
+   "back": "H2SO4",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor defines an Arrhenius base?",
+   "options": [
+    "H+ production",
+    "electron pair donation",
+    "OH– production in water",
+    "proton acceptance only"
+   ],
+   "correctIndex": 2,
+   "back": "OH– production in water",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Limitations” of a theory means:",
+   "options": [
+    "its history",
+    "cases where it does not work",
+    "its names",
+    "its strengths"
+   ],
+   "correctIndex": 1,
+   "back": "cases where it does not work",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An acid that ionises partially is called:",
+   "options": [
+    "weak",
+    "neutral",
+    "basic",
+    "strong"
+   ],
+   "correctIndex": 0,
+   "back": "weak",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydroxide ion”?",
+   "options": [
+    "H3O+",
+    "H+",
+    "OH–",
+    "O2–"
+   ],
+   "correctIndex": 2,
+   "back": "OH–",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydronium ion”?",
+   "options": [
+    "Na+",
+    "H3O+",
+    "Cl–",
+    "OH–"
+   ],
+   "correctIndex": 1,
+   "back": "H3O+",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “proton” in Arrhenius sense?",
+   "options": [
+    "H+ or H3O+ in water",
+    "a photon",
+    "an electron",
+    "a neutron"
+   ],
+   "correctIndex": 0,
+   "back": "H+ or H3O+ in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Group IA”?",
+   "options": [
+    "transition metals",
+    "alkali metals",
+    "noble gases",
+    "halogens"
+   ],
+   "correctIndex": 1,
+   "back": "alkali metals",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Group IIA”?",
+   "options": [
+    "lanthanides",
+    "halogens",
+    "alkaline earth metals",
+    "noble gases"
+   ],
+   "correctIndex": 2,
+   "back": "alkaline earth metals",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation”?",
+   "options": [
+    "freezing",
+    "condensing",
+    "formation of ions from molecules",
+    "boiling"
+   ],
+   "correctIndex": 2,
+   "back": "formation of ions from molecules",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dissociation”?",
+   "options": [
+    "evaporating",
+    "melting",
+    "splitting of a compound into ions",
+    "combining of elements"
+   ],
+   "correctIndex": 2,
+   "back": "splitting of a compound into ions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acid strength”?",
+   "options": [
+    "its smell",
+    "its density",
+    "how completely an acid ionises",
+    "its colour"
+   ],
+   "correctIndex": 2,
+   "back": "how completely an acid ionises",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “base strength”?",
+   "options": [
+    "its colour",
+    "how completely a base produces OH–",
+    "its weight",
+    "its taste"
+   ],
+   "correctIndex": 1,
+   "back": "how completely a base produces OH–",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chemical equation”?",
+   "options": [
+    "a symbolic representation of a reaction",
+    "a graph",
+    "a table",
+    "a sentence"
+   ],
+   "correctIndex": 0,
+   "back": "a symbolic representation of a reaction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arrhenius theory explains acids only in aqueous solution.",
+   "back": "True",
+   "explanation": "Section 1.1.1 limitation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "HBr is a strong Arrhenius acid.",
+   "back": "True",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The principal strong bases are hydroxides of Group IA and Group ______ elements.",
+   "back": "IIA",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

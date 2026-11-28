@@ -1,0 +1,634 @@
+{
+ "summary": "Functions. A function f is a relation in which no two distinct ordered pairs share the same first element; equivalently, each input has exactly one output. Its domain is the set of allowed inputs, the codomain is the set of possible outputs, and its range is the set of actual outputs. Notation f(x) gives the value at x. Functions can be combined: (f + g)(x) = f(x) + g(x), (f·g)(x) = f(x)·g(x), and (f/g)(x) = f(x)/g(x) with g(x) ≠ 0. A relation is a function if and only if no vertical line meets its graph more than once (vertical line test). Radical expressions require a non-negative radicand; a linear function such as f(x) = 3x + 4 is defined for all real x.",
+ "keyPoints": [
+  "A function assigns exactly one output to each input.",
+  "Domain = allowed inputs; range = actual outputs.",
+  "f(x) denotes the value at x.",
+  "Combine functions with sum, product and quotient.",
+  "Use the vertical line test to recognise functions."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Functions. A function f is a relation in which no two distinct ordered pairs share the same first element; equivalently, each input has exactly one output. Its domain is the set of allowed inputs, the codomain is the set of possible outputs, and its range is the set of actual outputs. Notation f(x) gives the value at x. Functions can be combined: (f + g)(x) = f(x) + g(x), (f·g)(x) = f(x)·g(x), and (f/g)(x) = f(x)/g(x) with g(x) ≠ 0. A relation is a function if and only if no vertical line meets its graph more than once (vertical line test). Radical expressions require a non-negative radicand; a linear function such as f(x) = 3x + 4 is defined for all real x."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A function is a relation in which:",
+   "options": [
+    "no two distinct ordered pairs have the same first element",
+    "all pairs have the same first element",
+    "no two pairs have the same second element",
+    "the domain is empty"
+   ],
+   "correctIndex": 0,
+   "back": "no two distinct ordered pairs have the same first element",
+   "explanation": "Definition 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which set of ordered pairs is a function?",
+   "options": [
+    "{(1, 2), (1, 3)}",
+    "{(2, 5), (2, 6)}",
+    "{(1, 2), (2, 3), (3, 4)}",
+    "{(4, 1), (4, 2)}"
+   ],
+   "correctIndex": 2,
+   "back": "{(1, 2), (2, 3), (3, 4)}",
+   "explanation": "Definition 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which relation is NOT a function?",
+   "options": [
+    "{(2, 3), (5, 3), (5, 8)}",
+    "{(2, 3), (4, 5)}",
+    "{(1, 1), (2, 2)}",
+    "{(3, 6), (7, 6)}"
+   ],
+   "correctIndex": 0,
+   "back": "{(2, 3), (5, 3), (5, 8)}",
+   "explanation": "Example 2 of 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the arrow diagram where 2 and 6 each map to two numbers, the relation is:",
+   "options": [
+    "a function",
+    "a linear function",
+    "not a function",
+    "a constant function"
+   ],
+   "correctIndex": 2,
+   "back": "not a function",
+   "explanation": "Example 4 of 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The set of all allowed inputs of a function is its:",
+   "options": [
+    "domain",
+    "range",
+    "image",
+    "codomain only"
+   ],
+   "correctIndex": 0,
+   "back": "domain",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The set of actual outputs of a function is its:",
+   "options": [
+    "vertex",
+    "inverse",
+    "domain",
+    "range"
+   ],
+   "correctIndex": 3,
+   "back": "range",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of a function is always a subset of its:",
+   "options": [
+    "codomain",
+    "domain",
+    "graph",
+    "vertex"
+   ],
+   "correctIndex": 0,
+   "back": "codomain",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x + 1, the value f(2) is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 1 − 3x, the value f(2) is:",
+   "options": [
+    "−7",
+    "−5",
+    "7",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "−5",
+   "explanation": "Example 2 of 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 1 − 3x, the value f(−1) is:",
+   "options": [
+    "−2",
+    "−4",
+    "4",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "Example 2 of 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x², the value f(3) is:",
+   "options": [
+    "27",
+    "9",
+    "6",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 3x + 4, the domain is:",
+   "options": [
+    "all integers only",
+    "all real numbers",
+    "all positive numbers",
+    "all numbers ≥ 4"
+   ],
+   "correctIndex": 1,
+   "back": "all real numbers",
+   "explanation": "Example 2 of 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = √(x − 2), the domain is:",
+   "options": [
+    "x ≤ 2",
+    "x > 0",
+    "x ≥ 2",
+    "all real numbers"
+   ],
+   "correctIndex": 2,
+   "back": "x ≥ 2",
+   "explanation": "Example 1 of 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = √(x − 2), the range is:",
+   "options": [
+    "all real numbers ≥ 2",
+    "all negative numbers",
+    "all real numbers",
+    "all real numbers ≥ 0"
+   ],
+   "correctIndex": 3,
+   "back": "all real numbers ≥ 0",
+   "explanation": "Example 1 of 1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = 2x + 4 and g(x) = 3x − 1, then (f + g)(x) is:",
+   "options": [
+    "5x + 3",
+    "x + 5",
+    "6x + 3",
+    "5x − 5"
+   ],
+   "correctIndex": 0,
+   "back": "5x + 3",
+   "explanation": "Example 1 of 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = 2x + 4 and g(x) = 3x − 1, then (f + g)(2) is:",
+   "options": [
+    "15",
+    "9",
+    "12",
+    "13"
+   ],
+   "correctIndex": 3,
+   "back": "13",
+   "explanation": "Example 1 of 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x + 1 and g(x) = x − 2, then (f·g)(3) is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The quotient (f/g)(x) requires g(x) to be:",
+   "options": [
+    "positive only",
+    "equal to zero",
+    "not equal to zero",
+    "an integer"
+   ],
+   "correctIndex": 2,
+   "back": "not equal to zero",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x + 1 and g(x) = x − 2, the domain of f/g excludes:",
+   "options": [
+    "x = 0",
+    "x = 1",
+    "x = −1",
+    "x = 2"
+   ],
+   "correctIndex": 3,
+   "back": "x = 2",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical line test checks whether:",
+   "options": [
+    "a graph is a line",
+    "a graph has a vertex",
+    "a graph represents a function",
+    "a graph is symmetric"
+   ],
+   "correctIndex": 2,
+   "back": "a graph represents a function",
+   "explanation": "Note in 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A curve that a vertical line cuts at two points is:",
+   "options": [
+    "a linear function",
+    "a function",
+    "a constant function",
+    "not a function"
+   ],
+   "correctIndex": 3,
+   "back": "not a function",
+   "explanation": "Note in 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The letters most commonly used to name a function are:",
+   "options": [
+    "f, g and h",
+    "a, b and c",
+    "x, y and z",
+    "p, q and r"
+   ],
+   "correctIndex": 0,
+   "back": "f, g and h",
+   "explanation": "Note in 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The notation f(x) is read as:",
+   "options": [
+    "f times x",
+    "x over f",
+    "f plus x",
+    "f of x"
+   ],
+   "correctIndex": 3,
+   "back": "f of x",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A function in which the output is the same for every input is:",
+   "options": [
+    "quadratic",
+    "linear",
+    "constant",
+    "exponential"
+   ],
+   "correctIndex": 2,
+   "back": "constant",
+   "explanation": "Section 1.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = 3x + 4 is a:",
+   "options": [
+    "linear function",
+    "radical function",
+    "constant function",
+    "quadratic function"
+   ],
+   "correctIndex": 0,
+   "back": "linear function",
+   "explanation": "Section 1.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = x² is a:",
+   "options": [
+    "constant function",
+    "quadratic function",
+    "absolute function only",
+    "linear function"
+   ],
+   "correctIndex": 1,
+   "back": "quadratic function",
+   "explanation": "Section 1.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a function of x?",
+   "options": [
+    "y² + x² = 1",
+    "x = y²",
+    "y = 2x + 1",
+    "|y| = x"
+   ],
+   "correctIndex": 2,
+   "back": "y = 2x + 1",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation x = y² is NOT a function of x because:",
+   "options": [
+    "one x gives two y values",
+    "x is negative",
+    "it has no graph",
+    "it is a line"
+   ],
+   "correctIndex": 0,
+   "back": "one x gives two y values",
+   "explanation": "Section 1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2x, the image of 5 is:",
+   "options": [
+    "7",
+    "10",
+    "5",
+    "2.5"
+   ],
+   "correctIndex": 1,
+   "back": "10",
+   "explanation": "Section 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The pre-image of 10 under f(x) = 2x is:",
+   "options": [
+    "20",
+    "10",
+    "8",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of f(x) = 1/(x − 3) excludes:",
+   "options": [
+    "x = 1",
+    "x = 0",
+    "x = 3",
+    "x = −3"
+   ],
+   "correctIndex": 2,
+   "back": "x = 3",
+   "explanation": "Section 1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The quotient (f/g)(x) for f(x) = x and g(x) = x + 1 is:",
+   "options": [
+    "x/(x + 1)",
+    "x + 1",
+    "x²",
+    "1/x"
+   ],
+   "correctIndex": 0,
+   "back": "x/(x + 1)",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(f − g)(x) means:",
+   "options": [
+    "f(x) + g(x)",
+    "g(f(x))",
+    "f(x)·g(x)",
+    "f(x) − g(x)"
+   ],
+   "correctIndex": 3,
+   "back": "f(x) − g(x)",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every function is a relation.",
+   "back": "True",
+   "explanation": "Definition 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The relation {(1, 2), (1, 3)} is a function.",
+   "back": "False",
+   "explanation": "The first element 1 is repeated with different second elements.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For f(x) = 3x + 4, the range is all real numbers.",
+   "back": "True",
+   "explanation": "Example 2 of 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The codomain must equal the range.",
+   "back": "False",
+   "explanation": "The range is contained in the codomain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radicals require the radicand to be non-negative.",
+   "back": "True",
+   "explanation": "Example 1 of 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A relation is a function if no two distinct pairs share the same ______ element.",
+   "back": "first",
+   "explanation": "Definition 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "f(2) for f(x) = x + 1 equals ______.",
+   "back": "3",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The set of allowed inputs is called the ______.",
+   "back": "domain",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the domain of f(x) = √(x − 2).",
+   "back": "x ≥ 2 (the radicand must be non-negative).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate (f + g)(2) for f(x) = 2x + 4 and g(x) = 3x − 1.",
+   "back": "(f + g)(x) = 5x + 3, so (f + g)(2) = 13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a function?",
+   "back": "a relation where each input has exactly one output.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the vertical line test?",
+   "back": "a test that a graph is a function if no vertical line cuts it more than once.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation {(0, 0), (1, 1), (−1, 1)} is a function because:",
+   "options": [
+    "no first element repeats with a different second element",
+    "it has three points",
+    "it is symmetric",
+    "it contains zero"
+   ],
+   "correctIndex": 0,
+   "back": "no first element repeats with a different second element",
+   "explanation": "Definition 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2x² − 1, the value f(−2) is:",
+   "options": [
+    "7",
+    "9",
+    "−9",
+    "−7"
+   ],
+   "correctIndex": 0,
+   "back": "7",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² + 5, the range is:",
+   "options": [
+    "y ≥ 5",
+    "all real y",
+    "y ≤ 5",
+    "y > 0 only"
+   ],
+   "correctIndex": 0,
+   "back": "y ≥ 5",
+   "explanation": "Section 1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = 4 has domain:",
+   "options": [
+    "x ≥ 4",
+    "x = 4 only",
+    "all real numbers",
+    "integers only"
+   ],
+   "correctIndex": 2,
+   "back": "all real numbers",
+   "explanation": "Section 1.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 1/x, the value is undefined at:",
+   "options": [
+    "x = 0",
+    "x = −1",
+    "x = 2",
+    "x = 1"
+   ],
+   "correctIndex": 0,
+   "back": "x = 0",
+   "explanation": "Section 1.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

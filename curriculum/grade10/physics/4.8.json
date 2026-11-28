@@ -1,0 +1,571 @@
+{
+ "summary": "Electric current is the rate of flow of charge, I = ΔQ/Δt, in amperes. Potential difference (voltage) is work per unit charge, V = W/Q, in volts. Ohm’s law states V = IR for a conductor at constant temperature. Resistance of a uniform conductor is R = ρL/A, where ρ is the resistivity of the material.",
+ "keyPoints": [
+  "I = ΔQ/Δt (amperes); conventional current runs + to −.",
+  "V = W/Q (volts); 1 V = 1 J/C.",
+  "Ohm’s law: V = IR.",
+  "R = ρL/A: resistance grows with length and falls with area."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Three quantities underpin every circuit calculation: current, voltage and resistance. This section defines each one, relates them through Ohm’s law, and explains how the resistance of a wire depends on its length, thickness and material."
+  },
+  {
+   "heading": "Electric current",
+   "body": "Current is the rate at which electric charge flows. If a net charge ΔQ crosses a cross-section of a conductor in time Δt, the current is:\n\nI = ΔQ / Δt  (Equation 4.6)\n\nThe SI unit is the ampere (A), named after André-Marie Ampère (1775–1836). One ampere is one coulomb per second: 1 A = 1 C/s. Smaller currents are given in milliamperes, where 1 mA = 10⁻³ A."
+  },
+  {
+   "heading": "Conventional current and electron current",
+   "body": "Before electrons were discovered, electric current was assumed to be a flow of positive charges. This convention is still used: conventional current flows out of the positive terminal of a battery and into the negative terminal. In metals, the charges that actually move are electrons, which flow from the negative terminal to the positive terminal (Figure 4.12).\n\nThe direction chosen does not change the physics of the circuit, as long as it is used consistently. Conventional current is the standard in circuit diagrams."
+  },
+  {
+   "heading": "Voltage (potential difference)",
+   "body": "A battery supplies energy by converting chemical energy into electric potential energy. This gives a potential difference across its terminals even when no current is drawn. When a conductor is connected, the potential difference sets the charges in motion.\n\nThe potential difference between two points is the work done per unit charge to move a charge between them:\n\nV = W / Q\n\nThe SI unit is the volt (V), named after Alessandro Volta (1745–1827). One volt is one joule of work per coulomb of charge: 1 V = 1 J/C. Voltage is measured with a voltmeter.\n\nExercise 4.14 asks why birds can sit on a high-voltage wire without a shock. A single wire has no potential difference along it, so no current passes through a bird resting on it; the current stays in the wire."
+  },
+  {
+   "heading": "Worked example: work done",
+   "body": "A source of V = 12 V moves Q = 2 C of charge. The work done is W = VQ = 12 V × 2 C = 24 J."
+  },
+  {
+   "heading": "Ohm’s law",
+   "body": "Georg Simon Ohm (1787–1854) found experimentally that the current through a conductor is proportional to the voltage across it:\n\nV ∝ I, so V/I = R, or V = IR  (Equation 4.7)\n\nR is the resistance, the constant for a given conductor at a given temperature. Ohm’s law is empirical: it is an observed relation, not a law derived from first principles. It can be read as cause and effect: the voltage causes the current.\n\nResistance is the opposition of a material to the flow of charge. It arises from impurities in the metal and from collisions between electrons and nuclei."
+  },
+  {
+   "heading": "Worked example: bulb current (Example 4.5)",
+   "body": "A bulb with filament resistance R = 1200 Ω is connected to a 220 V source. The current is I = V/R = 220 / 1200 ≈ 0.18 A."
+  },
+  {
+   "heading": "Resistance depends on length, area and material (Equation 4.8)",
+   "body": "For a uniform conductor, resistance is proportional to its length L and inversely proportional to its cross-sectional area A:\n\nR = ρ L / A  (Equation 4.8)\n\nThe constant ρ is the resistivity of the material, with SI unit Ω·m. It is a property of the material. For a wire of diameter d, A = πd²/4, so the resistivity can be found from measured R, L and d: ρ = RA/L. A worked example in the text gives ρ = 1.84 × 10⁻⁶ Ω·m, the resistivity of manganese at 20 °C.\n\nConductivity is the reciprocal of resistivity: high resistivity means low conductivity and vice versa."
+  },
+  {
+   "heading": "Exercises on resistance (4.16 and 4.18)",
+   "body": "Exercise 4.16: if the resistance increases while the voltage is constant, the current falls, since I = V/R.\nExercise 4.18: for the same cross-section, a longer wire has greater resistance. For the same length, a thicker wire (greater A) has less resistance."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Confusing charge with current: current is the rate of flow of charge.\n2. Using the wrong direction for conventional current.\n3. Forgetting that V = IR applies to a conductor at constant temperature.\n4. Using the diameter in R = ρL/A instead of the area.\n5. Confusing resistivity (a property of the material) with resistance (a property of a particular object)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electric current is defined as:",
+   "options": [
+    "The mass per unit length",
+    "The rate at which electric charge flows",
+    "The energy per unit charge",
+    "The force on a charge"
+   ],
+   "correctIndex": 1,
+   "back": "The rate at which electric charge flows",
+   "explanation": "Key concept, section 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 4.6 gives current as:",
+   "options": [
+    "I = Q/V",
+    "I = ΔQ/Δt",
+    "I = Δt/ΔQ",
+    "I = ΔQ·Δt"
+   ],
+   "correctIndex": 1,
+   "back": "I = ΔQ/Δt",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of current is:",
+   "options": [
+    "The ohm",
+    "The coulomb",
+    "The volt",
+    "The ampere (A)"
+   ],
+   "correctIndex": 3,
+   "back": "The ampere (A)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One ampere equals:",
+   "options": [
+    "One joule per second",
+    "One ohm per second",
+    "One coulomb of charge per second",
+    "One volt per second"
+   ],
+   "correctIndex": 2,
+   "back": "One coulomb of charge per second",
+   "explanation": "1 A = 1 C/s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conventional current flows:",
+   "options": [
+    "Nowhere",
+    "In both directions",
+    "From the positive terminal to the negative terminal of the battery",
+    "From negative to positive outside the battery"
+   ],
+   "correctIndex": 2,
+   "back": "From the positive terminal to the negative terminal of the battery",
+   "explanation": "Figure 4.12.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electron current flows:",
+   "options": [
+    "From positive to negative",
+    "From the negative terminal to the positive terminal of the battery",
+    "Only in water",
+    "In a loop of its own"
+   ],
+   "correctIndex": 1,
+   "back": "From the negative terminal to the positive terminal of the battery",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In practice, current in a metal wire is the flow of:",
+   "options": [
+    "Protons",
+    "Photons",
+    "Neutrons",
+    "Electrons"
+   ],
+   "correctIndex": 3,
+   "back": "Electrons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of current does not change the properties of a circuit, as long as:",
+   "options": [
+    "It is reversed each second",
+    "It is never measured",
+    "It is kept consistent",
+    "It is fixed to one wire"
+   ],
+   "correctIndex": 2,
+   "back": "It is kept consistent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Voltage (potential difference) between two points is:",
+   "options": [
+    "Force per unit area",
+    "Work done per unit charge moved between them",
+    "Charge per unit time",
+    "Energy per unit mass"
+   ],
+   "correctIndex": 1,
+   "back": "Work done per unit charge moved between them",
+   "explanation": "V = W/Q.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of voltage is:",
+   "options": [
+    "The ohm",
+    "The coulomb",
+    "The ampere",
+    "The volt (V), equal to 1 J/C"
+   ],
+   "correctIndex": 3,
+   "back": "The volt (V), equal to 1 J/C",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One volt is the potential difference when:",
+   "options": [
+    "1 N moves 1 m",
+    "1 A flows through 1 Ω",
+    "1 J of work moves 1 C of charge",
+    "1 C moves 1 J of work per second"
+   ],
+   "correctIndex": 2,
+   "back": "1 J of work moves 1 C of charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery supplies energy by:",
+   "options": [
+    "Converting chemical energy to electric potential energy",
+    "Heating the wires only",
+    "Creating mass",
+    "Making magnets"
+   ],
+   "correctIndex": 0,
+   "back": "Converting chemical energy to electric potential energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The potential difference of a battery exists:",
+   "options": [
+    "Only in water",
+    "Only when a current flows",
+    "Even when no current is drawn",
+    "Only in sunlight"
+   ],
+   "correctIndex": 2,
+   "back": "Even when no current is drawn",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ohm’s law states that:",
+   "options": [
+    "R = V + I",
+    "V = I/R",
+    "I = VR",
+    "V = IR, with V proportional to I at constant temperature"
+   ],
+   "correctIndex": 3,
+   "back": "V = IR, with V proportional to I at constant temperature",
+   "explanation": "Equation 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistance is defined as:",
+   "options": [
+    "The ratio I/V only",
+    "The sum V + I",
+    "The product VI",
+    "The ratio V/I"
+   ],
+   "correctIndex": 3,
+   "back": "The ratio V/I",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of resistance is:",
+   "options": [
+    "Ampere",
+    "Volt",
+    "Ohm (Ω)",
+    "Watt"
+   ],
+   "correctIndex": 2,
+   "back": "Ohm (Ω)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 4.5, a 220 V source across a 1200 Ω bulb draws a current of about:",
+   "options": [
+    "2.6 × 10⁵ A",
+    "0.18 A",
+    "1.8 A",
+    "5.5 A"
+   ],
+   "correctIndex": 1,
+   "back": "0.18 A",
+   "explanation": "I = V/R = 220/1200 ≈ 0.183 A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A worked example in the text: a 12 V source moves 2 C of charge. The work done is:",
+   "options": [
+    "2 J",
+    "6 J",
+    "24 J",
+    "12 J"
+   ],
+   "correctIndex": 2,
+   "back": "24 J",
+   "explanation": "W = VQ = 12 × 2 = 24 J.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistivity ρ is defined in:",
+   "options": [
+    "R = L/(ρA)",
+    "R = ρ + L/A",
+    "R = ρA/L",
+    "R = ρL/A"
+   ],
+   "correctIndex": 3,
+   "back": "R = ρL/A",
+   "explanation": "Equation 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistance of a wire is proportional to its:",
+   "options": [
+    "Colour",
+    "Thickness",
+    "Length",
+    "Temperature only"
+   ],
+   "correctIndex": 2,
+   "back": "Length",
+   "explanation": "Equation 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of resistivity is:",
+   "options": [
+    "Ω·m²",
+    "V·m",
+    "Ω·m",
+    "Ω/m"
+   ],
+   "correctIndex": 2,
+   "back": "Ω·m",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the worked resistivity example in the text, the result is:",
+   "options": [
+    "9.0 × 10⁻⁶ Ω·m",
+    "1.84 Ω·m",
+    "1.84 × 10⁶ Ω·m",
+    "1.84 × 10⁻⁶ Ω·m (manganese)"
+   ],
+   "correctIndex": 3,
+   "back": "1.84 × 10⁻⁶ Ω·m (manganese)",
+   "explanation": "Text example.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.16: if the resistance increases and the voltage stays constant, the current:",
+   "options": [
+    "Decreases",
+    "Increases",
+    "Stays the same",
+    "Doubles"
+   ],
+   "correctIndex": 0,
+   "back": "Decreases",
+   "explanation": "I = V/R.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ohm’s law can be viewed as a cause-and-effect relation in which:",
+   "options": [
+    "Power is the cause",
+    "Current is the cause",
+    "Resistance is the cause",
+    "Voltage is the cause and current the effect"
+   ],
+   "correctIndex": 3,
+   "back": "Voltage is the cause and current the effect",
+   "explanation": "Section text.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric current is the rate at which charge flows.",
+   "back": "True",
+   "explanation": "Section 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One ampere is one coulomb per second.",
+   "back": "True",
+   "explanation": "Section 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Voltage is measured in amperes.",
+   "back": "False",
+   "explanation": "It is measured in volts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ohm’s law states V = IR.",
+   "back": "True",
+   "explanation": "Equation 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resistance increases with the length of a wire.",
+   "back": "True",
+   "explanation": "Equation 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resistance increases with cross-sectional area.",
+   "back": "False",
+   "explanation": "It decreases with area.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conventional current flows from the negative to the positive terminal outside a battery.",
+   "back": "False",
+   "explanation": "Conventional current flows from positive to negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volt is equal to one joule per coulomb.",
+   "back": "True",
+   "explanation": "Section 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Current is the rate of flow of ______.",
+   "back": "charge",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "One ampere is one ______ per second.",
+   "back": "coulomb",
+   "explanation": "Section 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The potential difference is work done per unit ______.",
+   "back": "charge",
+   "explanation": "Section 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ohm’s law: V = ______.",
+   "back": "IR",
+   "explanation": "Equation 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Resistance is proportional to ______ and inversely proportional to area.",
+   "back": "length",
+   "explanation": "Equation 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The unit of resistivity is ______.",
+   "back": "Ω·m",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Example 4.5: I = V/R = 220/1200 ≈ ______ A.",
+   "back": "0.18",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The conductivity is the ______ of the resistivity.",
+   "back": "reciprocal",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define electric current and give its SI unit.",
+   "back": "Current is the rate of flow of charge, I = ΔQ/Δt, measured in amperes (1 A = 1 C/s).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between conventional current and electron current?",
+   "back": "Conventional current flows from positive to negative; electron current flows from negative to positive. Both describe the same physical situation; the convention is kept consistent.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State Ohm’s law and say what it means.",
+   "back": "V = IR: at constant temperature, the potential difference across a conductor is proportional to the current through it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how a battery drives current round a circuit.",
+   "back": "A battery converts chemical energy into electric potential energy, creating a potential difference that sets charges in motion through the conductor.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does increasing the resistance reduce the current if the voltage stays constant?",
+   "back": "Because I = V/R, so a larger R gives a smaller I.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is current?",
+   "back": "The rate of flow of charge, I = ΔQ/Δt.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a volt?",
+   "back": "1 J/C, the potential difference that does 1 J of work per coulomb.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Ohm’s law?",
+   "back": "V = IR.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is resistivity?",
+   "back": "The resistance per unit length of a material, ρ, measured in Ω·m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Conductivity is the reciprocal of what?",
+   "back": "Resistivity.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

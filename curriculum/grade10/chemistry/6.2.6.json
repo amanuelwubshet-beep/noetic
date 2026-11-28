@@ -1,0 +1,593 @@
+{
+ "summary": "Alkanes have little chemical affinity: they are inert to most acids, bases, oxidising and reducing agents, and are biologically relatively inert. Their important reactions are combustion (CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O, strongly exothermic) and substitution with halogens under light or heat (e.g., CH₄ + Cl₂ → CH₃Cl + HCl).",
+ "keyPoints": [
+  "Alkanes are inert to most reagents.",
+  "Combustion: complete, exothermic, CO₂ + H₂O.",
+  "Halogenation: substitution of H by halogen.",
+  "General combustion formula given."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Why alkanes are chemically unreactive yet useful as fuels."
+  },
+  {
+   "heading": "Low reactivity",
+   "body": "Paraffin means little affinity. Alkanes resist most acids, bases and redox agents."
+  },
+  {
+   "heading": "Combustion",
+   "body": "In an engine or furnace, alkanes burn to CO₂ and water, releasing large heat (methane gives about 890 kJ/mol). Example: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O."
+  },
+  {
+   "heading": "Halogenation",
+   "body": "Under light or heat, halogens replace hydrogen atoms: CH₄ + Cl₂ → CH₃Cl + HCl."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking alkanes react readily with acids. 2. Forgetting to balance O₂ in combustion. 3. Confusing substitution with addition."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Alkanes are called paraffins because they:",
+   "options": [
+    "Are gases only",
+    "Have little affinity for other substances",
+    "Are metals",
+    "Are very reactive"
+   ],
+   "correctIndex": 1,
+   "back": "Have little affinity for other substances",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are inert to most:",
+   "options": [
+    "Oxygen only",
+    "Iron",
+    "Water only",
+    "Acids, bases, oxidising and reducing agents"
+   ],
+   "correctIndex": 3,
+   "back": "Acids, bases, oxidising and reducing agents",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The most important reaction of alkanes is:",
+   "options": [
+    "Polymerisation",
+    "Oxidation to alcohols",
+    "Addition to C=C",
+    "Combustion"
+   ],
+   "correctIndex": 3,
+   "back": "Combustion",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Combustion of an alkane produces:",
+   "options": [
+    "Only H₂",
+    "CO₂ and H₂O with heat",
+    "Only CO",
+    "Metal oxides"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂ and H₂O with heat",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The combustion of methane releases about:",
+   "options": [
+    "890 kJ/mol",
+    "89 kJ/mol",
+    "8900 kJ/mol",
+    "89 J/mol"
+   ],
+   "correctIndex": 0,
+   "back": "890 kJ/mol",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Complete combustion of methane:",
+   "options": [
+    "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "CH₄ + H₂ → C₂H₆",
+    "CH₄ + O₂ → C + H₂O",
+    "CH₄ → C + 2H₂"
+   ],
+   "correctIndex": 0,
+   "back": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Octane combustion balances as:",
+   "options": [
+    "2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O",
+    "C₈H₁₈ + O₂ → C + H₂O",
+    "C₈H₁₈ → CO₂",
+    "2C₈H₁₈ + 13O₂ → 8CO₂ + 10H₂O"
+   ],
+   "correctIndex": 0,
+   "back": "2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Butane combustion balances as:",
+   "options": [
+    "2C₄H₁₀ + 6O₂ → 4CO₂ + 5H₂O",
+    "C₄H₁₀ + O₂ → CO₂",
+    "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O",
+    "C₄H₁₀ + 2O₂ → C₄O₂"
+   ],
+   "correctIndex": 2,
+   "back": "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes react with halogens by:",
+   "options": [
+    "Oxidation of water",
+    "Elimination",
+    "Addition",
+    "Substitution"
+   ],
+   "correctIndex": 3,
+   "back": "Substitution",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane reacts with chlorine in light to give:",
+   "options": [
+    "C₂H₆",
+    "CH₄ and Cl₂ only",
+    "CH₂Cl₂ only",
+    "CH₃Cl and HCl"
+   ],
+   "correctIndex": 3,
+   "back": "CH₃Cl and HCl",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In halogenation, one H atom is replaced by:",
+   "options": [
+    "A halogen atom",
+    "An OH",
+    "A metal",
+    "A double bond"
+   ],
+   "correctIndex": 0,
+   "back": "A halogen atom",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Halogenation of alkanes needs:",
+   "options": [
+    "Darkness",
+    "Light or heat",
+    "Only water",
+    "Acid"
+   ],
+   "correctIndex": 1,
+   "back": "Light or heat",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The most important use of alkane combustion is:",
+   "options": [
+    "Energy production for fuel",
+    "Making glass",
+    "Making salt",
+    "Making alloys"
+   ],
+   "correctIndex": 0,
+   "back": "Energy production for fuel",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Combustion of alkanes is:",
+   "options": [
+    "Neutral",
+    "Exothermic",
+    "Electrical",
+    "Endothermic"
+   ],
+   "correctIndex": 1,
+   "back": "Exothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are biologically:",
+   "options": [
+    "Very reactive in cells",
+    "Toxic metals",
+    "Relatively inert",
+    "Enzymes"
+   ],
+   "correctIndex": 2,
+   "back": "Relatively inert",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes react with oxygen during:",
+   "options": [
+    "Melting",
+    "Combustion",
+    "Filtration",
+    "Freezing"
+   ],
+   "correctIndex": 1,
+   "back": "Combustion",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reaction of alkanes with KMnO₄ (under normal conditions) is:",
+   "options": [
+    "Instant",
+    "Negligible (inert to oxidisers)",
+    "Explosive",
+    "Vigorous"
+   ],
+   "correctIndex": 1,
+   "back": "Negligible (inert to oxidisers)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The general combustion equation for alkanes is:",
+   "options": [
+    "CₙH₂ₙ₊₂ + Cl₂ → CₙH₂ₙ",
+    "CₙH₂ₙ₊₂ → CₙH₂ₙ + H₂",
+    "CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O",
+    "CₙH₂ₙ₊₂ + O₂ → C + H₂O"
+   ],
+   "correctIndex": 2,
+   "back": "CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → nCO₂ + (n+1)H₂O",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Halogenation of alkanes produces:",
+   "options": [
+    "Acids",
+    "Esters",
+    "Haloalkanes",
+    "Alcohols"
+   ],
+   "correctIndex": 2,
+   "back": "Haloalkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Substitution means:",
+   "options": [
+    "One atom or group replaces another",
+    "Heat only",
+    "A bond breaks with no replacement",
+    "Two molecules join"
+   ],
+   "correctIndex": 0,
+   "back": "One atom or group replaces another",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes are reactive with most laboratory acids.",
+   "back": "False",
+   "explanation": "They are inert to acids.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combustion of alkanes releases heat.",
+   "back": "True",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methane combustion produces CO₂ and water.",
+   "back": "True",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Halogenation adds a halogen across a double bond.",
+   "back": "False",
+   "explanation": "It substitutes an H atom.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkanes are also known as ______ because of low affinity.",
+   "back": "paraffins",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The combustion of alkanes is ______ (releases heat).",
+   "back": "exothermic",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the meaning of paraffin.",
+   "back": "From Latin parum affinis, meaning little affinity; alkanes react little with other substances.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the equation for complete combustion of propane.",
+   "back": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What type of reaction does methane undergo with chlorine in light?",
+   "back": "Substitution (halogenation), giving CH₃Cl and HCl.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are alkanes useful as fuels?",
+   "back": "Their combustion releases a large amount of heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the product of combustion of alkanes?",
+   "back": "CO₂ and H₂O.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the energy change in combustion?",
+   "back": "Exothermic.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is halogenation?",
+   "back": "Replacement of H by a halogen.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What reaction type is halogenation of alkanes?",
+   "back": "Substitution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the general combustion product of alkanes?",
+   "back": "CO₂ and water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane burns in the balanced equation 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O?",
+   "options": [
+    "Methane",
+    "Butane",
+    "Ethane",
+    "Propane"
+   ],
+   "correctIndex": 2,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In C₂H₆ combustion, how many moles of O₂ are needed per mole of ethane?",
+   "options": [
+    "3.5",
+    "7",
+    "2",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "3.5",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes readily add water.",
+   "back": "False",
+   "explanation": "They do not add water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the balanced coefficient for CO₂ in methane combustion?",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Propane combustion gives CO₂ and water in the ratio:",
+   "options": [
+    "3 CO₂ : 4 H₂O",
+    "1:1",
+    "2:3",
+    "4:3"
+   ],
+   "correctIndex": 0,
+   "back": "3 CO₂ : 4 H₂O",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Butane combustion needs how many moles of O₂ per mole of butane?",
+   "options": [
+    "2",
+    "8",
+    "6.5",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "6.5",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Pentane combustion produces how many moles of CO₂ per mole of pentane?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane combustion produces how many moles of water per mole of hexane?",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "7",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Halogenation of methane is a:",
+   "options": [
+    "Hydrolysis",
+    "Chain substitution reaction",
+    "Neutralisation",
+    "Addition reaction"
+   ],
+   "correctIndex": 1,
+   "back": "Chain substitution reaction",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Chlorination of methane first gives:",
+   "options": [
+    "Chloromethane (CH₃Cl)",
+    "Carbon tetrachloride",
+    "Ethane",
+    "Dichloromethane"
+   ],
+   "correctIndex": 0,
+   "back": "Chloromethane (CH₃Cl)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are inert to strong bases such as NaOH because:",
+   "options": [
+    "They have no acidic or polar sites",
+    "They contain ions",
+    "They are salts",
+    "They are metals"
+   ],
+   "correctIndex": 0,
+   "back": "They have no acidic or polar sites",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The heat released in combustion is used to:",
+   "options": [
+    "Generate energy for engines and furnaces",
+    "Make soap",
+    "Make alloys",
+    "Make sugar"
+   ],
+   "correctIndex": 0,
+   "back": "Generate energy for engines and furnaces",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes react strongly with oxidising agents at room temperature.",
+   "back": "False",
+   "explanation": "They are largely inert to most oxidising agents.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combustion of alkanes forms CO₂ and water.",
+   "back": "True",
+   "explanation": "Section 6.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the balanced coefficient of H₂O in methane combustion?",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

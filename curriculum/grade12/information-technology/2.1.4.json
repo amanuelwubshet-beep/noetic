@@ -1,0 +1,584 @@
+{
+ "summary": "Challenges of big data: data quality, storage, a shortage of data science experts, validating data and gathering data from various sources. Major challenges: managing growth (data centres and databases store ever more data, making management harder); lack of data professionals (data scientists, analysts and engineers are in demand); securing data (security is often delayed while companies focus on storing and analysing data, and repositories must be protected against intruders); and integrating data from varied sources (social media, company software, log files, financial data, email, reports), where the most relevant data must be chosen to save time and money.",
+ "keyPoints": [
+  "Challenges: quality, storage, skilled experts, validation, integration.",
+  "Managing growth of data sets.",
+  "Shortage of data scientists, analysts and engineers.",
+  "Security and integration of varied data sources."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Challenges of big data: data quality, storage, a shortage of data science experts, validating data and gathering data from various sources. Major challenges: managing growth (data centres and databases store ever more data, making management harder); lack of data professionals (data scientists, analysts and engineers are in demand); securing data (security is often delayed while companies focus on storing and analysing data, and repositories must be protected against intruders); and integrating data from varied sources (social media, company software, log files, financial data, email, reports), where the most relevant data must be chosen to save time and money."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Big data challenges include:",
+   "options": [
+    "paper shortages only",
+    "data quality, storage and validation",
+    "ink shortages only",
+    "chair shortages only"
+   ],
+   "correctIndex": 1,
+   "back": "data quality, storage and validation",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A major challenge is managing big data:",
+   "options": [
+    "weight",
+    "shrinkage",
+    "growth over time",
+    "colour"
+   ],
+   "correctIndex": 2,
+   "back": "growth over time",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Companies demand skilled professionals such as:",
+   "options": [
+    "painters and poets",
+    "data scientists, data analysts and data engineers",
+    "drivers and pilots",
+    "farmers and cooks"
+   ],
+   "correctIndex": 1,
+   "back": "data scientists, data analysts and data engineers",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Security is often delayed because companies:",
+   "options": [
+    "are busy understanding, storing and analysing data",
+    "have no data",
+    "have no computers",
+    "have no staff"
+   ],
+   "correctIndex": 0,
+   "back": "are busy understanding, storing and analysing data",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data repositories must be protected to avoid:",
+   "options": [
+    "intruders",
+    "dust only",
+    "sunlight",
+    "rain"
+   ],
+   "correctIndex": 0,
+   "back": "intruders",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Integrating data from many sources means:",
+   "options": [
+    "ignoring data",
+    "deleting all sources",
+    "choosing the most relevant data to save time and money",
+    "storing everything without choice"
+   ],
+   "correctIndex": 2,
+   "back": "choosing the most relevant data to save time and money",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sources of business data include:",
+   "options": [
+    "wooden tables",
+    "sports trophies",
+    "farm fences",
+    "social media pages, customer log files and financial transactions"
+   ],
+   "correctIndex": 3,
+   "back": "social media pages, customer log files and financial transactions",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Students passionate about data science can:",
+   "options": [
+    "stop studying maths",
+    "plan careers in data science and analytics",
+    "avoid all technology",
+    "leave school"
+   ],
+   "correctIndex": 1,
+   "back": "plan careers in data science and analytics",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Big data challenges will change over time because:",
+   "options": [
+    "technology is fixed",
+    "technologies advance dynamically",
+    "challenges are only paper-based",
+    "challenges never change"
+   ],
+   "correctIndex": 1,
+   "back": "technologies advance dynamically",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data centres and databases used by businesses:",
+   "options": [
+    "never store data",
+    "constantly store more data",
+    "store only deleted data",
+    "only store paper"
+   ],
+   "correctIndex": 1,
+   "back": "constantly store more data",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data validation”?",
+   "options": [
+    "printing data",
+    "hiding data",
+    "checking data is correct and reliable",
+    "deleting data"
+   ],
+   "correctIndex": 2,
+   "back": "checking data is correct and reliable",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data quality”?",
+   "options": [
+    "size of files",
+    "accuracy and reliability of data",
+    "colour of files",
+    "speed of printing"
+   ],
+   "correctIndex": 1,
+   "back": "accuracy and reliability of data",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data storage challenge”?",
+   "options": [
+    "shortage of paper",
+    "difficulty storing very large data sets",
+    "shortage of chairs",
+    "shortage of pencils"
+   ],
+   "correctIndex": 1,
+   "back": "difficulty storing very large data sets",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data scientist”?",
+   "options": [
+    "a farmer",
+    "a cook",
+    "a painter",
+    "a professional who analyses big data"
+   ],
+   "correctIndex": 3,
+   "back": "a professional who analyses big data",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data engineer”?",
+   "options": [
+    "a driver",
+    "a professional who builds data systems",
+    "a shop owner",
+    "a nurse"
+   ],
+   "correctIndex": 1,
+   "back": "a professional who builds data systems",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intruder”?",
+   "options": [
+    "unauthorised person trying to access systems",
+    "administrator",
+    "system owner",
+    "authorised user"
+   ],
+   "correctIndex": 0,
+   "back": "unauthorised person trying to access systems",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “relevance”?",
+   "options": [
+    "data age only",
+    "data size",
+    "data colour",
+    "how closely data matches what is needed"
+   ],
+   "correctIndex": 3,
+   "back": "how closely data matches what is needed",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data source integration”?",
+   "options": [
+    "burning data",
+    "combining data from different sources",
+    "splitting data",
+    "hiding data"
+   ],
+   "correctIndex": 1,
+   "back": "combining data from different sources",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data security”?",
+   "options": [
+    "making data public",
+    "ignoring access rules",
+    "deleting data randomly",
+    "protecting large data sets from harm"
+   ],
+   "correctIndex": 3,
+   "back": "protecting large data sets from harm",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “skill shortage”?",
+   "options": [
+    "lack of people with needed skills",
+    "no computers",
+    "too many people with skills",
+    "no jobs"
+   ],
+   "correctIndex": 0,
+   "back": "lack of people with needed skills",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “growing data sets”?",
+   "options": [
+    "data sets disappearing",
+    "data sets increasing in size over time",
+    "data sets remaining empty",
+    "data sets shrinking"
+   ],
+   "correctIndex": 1,
+   "back": "data sets increasing in size over time",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data management”?",
+   "options": [
+    "building large houses",
+    "organising and controlling large data sets",
+    "cooking large meals",
+    "painting large walls"
+   ],
+   "correctIndex": 1,
+   "back": "organising and controlling large data sets",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data challenges are the same forever.",
+   "back": "False",
+   "explanation": "They change as technology advances.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Companies have enough data scientists for all big data needs.",
+   "back": "False",
+   "explanation": "There is a shortage of skilled experts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Securing big data is one of its major difficulties.",
+   "back": "True",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data from email communications can be part of integrated sources.",
+   "back": "True",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Managing growth of big data is easy.",
+   "back": "False",
+   "explanation": "It becomes more difficult over time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Students can plan data science careers.",
+   "back": "True",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Big data sets grow ______ over time.",
+   "back": "quickly",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Companies often delay ______ while busy with analysis.",
+   "back": "security",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The company must choose the most ______ data.",
+   "back": "relevant",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Data scientists, analysts and ______ are skilled big data professionals.",
+   "back": "engineers",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three challenges of big data.",
+   "back": "growth management, lack of experts, security, integration (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the most relevant data be selected?",
+   "back": "to save organisation time and money.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a data repository?",
+   "back": "a place where data is stored and kept.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is data integration?",
+   "back": "combining data from several sources into one usable view.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Data from many sources must be:",
+   "options": [
+    "integrated and filtered for relevance",
+    "burned",
+    "ignored",
+    "printed in full"
+   ],
+   "correctIndex": 0,
+   "back": "integrated and filtered for relevance",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Securing big data is difficult because:",
+   "options": [
+    "data is never stored",
+    "data is always public",
+    "data is tiny",
+    "data sets are enormous and attractive to intruders"
+   ],
+   "correctIndex": 3,
+   "back": "data sets are enormous and attractive to intruders",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Companies must balance:",
+   "options": [
+    "sports and games",
+    "storage, analysis and security",
+    "music and dance",
+    "cooking and cleaning"
+   ],
+   "correctIndex": 1,
+   "back": "storage, analysis and security",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A data scientist’s job includes:",
+   "options": [
+    "building houses",
+    "cooking meals",
+    "selling cars",
+    "managing and analysing huge data sets"
+   ],
+   "correctIndex": 3,
+   "back": "managing and analysing huge data sets",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which challenge concerns the reliability of collected data?",
+   "options": [
+    "data quality",
+    "colour of data",
+    "speed of printing",
+    "storage size only"
+   ],
+   "correctIndex": 0,
+   "back": "data quality",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which challenge concerns the number of skilled workers?",
+   "options": [
+    "too many professionals",
+    "no companies",
+    "lack of data professionals",
+    "no computers"
+   ],
+   "correctIndex": 2,
+   "back": "lack of data professionals",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which challenge concerns storing more data over time?",
+   "options": [
+    "empty data",
+    "managing big data growth",
+    "missing data",
+    "shrinking data"
+   ],
+   "correctIndex": 1,
+   "back": "managing big data growth",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which challenge concerns protecting data?",
+   "options": [
+    "securing data",
+    "colouring data",
+    "printing data",
+    "ranking data"
+   ],
+   "correctIndex": 0,
+   "back": "securing data",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which challenge concerns different sources?",
+   "options": [
+    "paper sources only",
+    "integrating data from varied sources",
+    "one source only",
+    "no sources"
+   ],
+   "correctIndex": 1,
+   "back": "integrating data from varied sources",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Email communications can be a data source in organisations.",
+   "back": "True",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data growth makes management easier over time.",
+   "back": "False",
+   "explanation": "It makes management more difficult.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data validation checks reliability of data.",
+   "back": "True",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Companies must protect data ______ against intruders.",
+   "back": "repositories",
+   "explanation": "Section 2.1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a data engineer?",
+   "back": "a professional who builds and maintains data systems.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

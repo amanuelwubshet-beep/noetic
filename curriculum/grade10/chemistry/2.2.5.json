@@ -1,0 +1,562 @@
+{
+ "summary": "The rate of dissolution is how fast a solute dissolves in a solvent. It depends mainly on inter-particle forces: when solvent–solute attractions are stronger than solute–solute and solvent–solvent attractions, dissolution is faster (ethanol in water is an example). To a lesser extent it depends on surface area, temperature, pressure for gaseous solutes, and stirring.",
+ "keyPoints": [
+  "Rate of dissolution = speed of dissolving.",
+  "Major factor: inter-particle forces.",
+  "Surface area, temperature, stirring and pressure (gases) affect the rate.",
+  "Stirring replaces saturated solution at the surface."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "How quickly a solute dissolves and why."
+  },
+  {
+   "heading": "Main factor",
+   "body": "Solvent–solute interactions stronger than the solute–solute and solvent–solvent interactions make dissolution faster. Ethanol in water is a good example."
+  },
+  {
+   "heading": "Surface area",
+   "body": "Larger surface area exposes more solute particles to the solvent, so dissolution is faster. Grinding a solid speeds it up."
+  },
+  {
+   "heading": "Stirring and temperature",
+   "body": "Stirring carries fresh solvent to the solid. Higher temperature usually increases the rate for solids."
+  },
+  {
+   "heading": "Pressure",
+   "body": "For gaseous solutes, higher pressure increases the amount dissolved (and the rate of dissolving)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking surface area changes the amount dissolved (it changes the rate). 2. Assuming colour affects dissolution. 3. Forgetting the main factor is inter-particle forces."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Dissolution is:",
+   "options": [
+    "Evaporation of a liquid",
+    "Boiling of a solution",
+    "The process by which a solute dissolves in a solvent to form a solution",
+    "Melting of a solid"
+   ],
+   "correctIndex": 2,
+   "back": "The process by which a solute dissolves in a solvent to form a solution",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate of dissolution is:",
+   "options": [
+    "The colour of solution",
+    "The speed at which a solute dissolves",
+    "The density of solvent",
+    "The mass of solvent"
+   ],
+   "correctIndex": 1,
+   "back": "The speed at which a solute dissolves",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate of dissolution depends largely on:",
+   "options": [
+    "Time of day",
+    "Colour only",
+    "Container shape only",
+    "Inter-particle forces"
+   ],
+   "correctIndex": 3,
+   "back": "Inter-particle forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conditions that affect rate of dissolution to a lesser extent include:",
+   "options": [
+    "Colour and smell",
+    "Surface area and temperature",
+    "Only sound",
+    "Only light"
+   ],
+   "correctIndex": 1,
+   "back": "Surface area and temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dissolution is faster when:",
+   "options": [
+    "Solvent–solvent forces are stronger",
+    "All forces are equal",
+    "Solute–solute forces are stronger",
+    "Solvent–solute interactions are stronger than solute–solute and solvent–solvent interactions"
+   ],
+   "correctIndex": 3,
+   "back": "Solvent–solute interactions are stronger than solute–solute and solvent–solvent interactions",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanol dissolves quickly in water because:",
+   "options": [
+    "Its interactions with water are strong (hydrogen bonding)",
+    "It is a metal",
+    "It is a gas",
+    "It is a salt"
+   ],
+   "correctIndex": 0,
+   "back": "Its interactions with water are strong (hydrogen bonding)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing surface area of a solid solute:",
+   "options": [
+    "Has no effect",
+    "Stops dissolution",
+    "Decreases the rate",
+    "Increases the rate of dissolution"
+   ],
+   "correctIndex": 3,
+   "back": "Increases the rate of dissolution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing surface area increases rate because:",
+   "options": [
+    "Solute melts",
+    "More solute particles contact the solvent",
+    "Solvent gets colder",
+    "Solute gets heavier"
+   ],
+   "correctIndex": 1,
+   "back": "More solute particles contact the solvent",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Stirring or agitation:",
+   "options": [
+    "Has no effect ever",
+    "Stops dissolution",
+    "Increases the rate of dissolution",
+    "Decreases the rate"
+   ],
+   "correctIndex": 2,
+   "back": "Increases the rate of dissolution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature generally:",
+   "options": [
+    "Stops solutions",
+    "Decreases it always",
+    "Increases the rate of dissolution of solids",
+    "Has no effect"
+   ],
+   "correctIndex": 2,
+   "back": "Increases the rate of dissolution of solids",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For gaseous solutes, the rate of dissolution depends on:",
+   "options": [
+    "Shape of crystal",
+    "Pressure",
+    "Stirring only",
+    "Colour"
+   ],
+   "correctIndex": 1,
+   "back": "Pressure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is NOT mentioned as affecting dissolution rate in the text?",
+   "options": [
+    "Colour of the solvent",
+    "Surface area",
+    "Stirring",
+    "Temperature"
+   ],
+   "correctIndex": 0,
+   "back": "Colour of the solvent",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The rate of dissolution is the speed at which a solute dissolves.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stirring can increase the rate of dissolution.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Smaller crystals dissolve more slowly than larger ones.",
+   "back": "False",
+   "explanation": "Smaller pieces have more surface area and dissolve faster.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pressure matters for gaseous solutes.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Increasing ______ area increases the rate of dissolution.",
+   "back": "surface",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stirring increases the rate of ______.",
+   "back": "dissolution",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define rate of dissolution.",
+   "back": "The speed with which a solute dissolves in a solvent to form a solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does stirring speed up dissolution?",
+   "back": "It brings fresh solvent into contact with the solute and removes saturated solution from its surface.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a larger surface area dissolve faster?",
+   "back": "More solute particles are exposed to the solvent at the same time.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the factors that affect rate of dissolution.",
+   "back": "Inter-particle forces (major), surface area, temperature, pressure (for gases), stirring.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is dissolution?",
+   "back": "A solute dissolving in a solvent to form a solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What raises dissolution rate by exposing more solute?",
+   "back": "Increased surface area.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the effect of stirring?",
+   "back": "Faster dissolution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which factor is major?",
+   "back": "Inter-particle forces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rate of dissolution?",
+   "back": "The speed at which a solute dissolves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Powdered sugar dissolves faster than a sugar cube because:",
+   "options": [
+    "It is hotter",
+    "It is heavier",
+    "It is a gas",
+    "It has greater surface area"
+   ],
+   "correctIndex": 3,
+   "back": "It has greater surface area",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hot water dissolves sugar faster than cold water because:",
+   "options": [
+    "It contains salt",
+    "It is denser",
+    "Higher temperature increases the rate",
+    "It is a gas"
+   ],
+   "correctIndex": 2,
+   "back": "Higher temperature increases the rate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these increases the number of solute particles in contact with solvent?",
+   "options": [
+    "Adding more solvent only",
+    "Covering the beaker",
+    "Cooling the solvent",
+    "Grinding the solute"
+   ],
+   "correctIndex": 3,
+   "back": "Grinding the solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cooling a solvent usually speeds dissolution of a solid.",
+   "back": "False",
+   "explanation": "Warmer solvent usually speeds it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why is sugar dissolved faster when powdered?",
+   "back": "Larger surface area.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sugar cube dissolves more slowly than granulated sugar because:",
+   "options": [
+    "It is a gas",
+    "It is hotter",
+    "It has more surface area",
+    "It has less surface area"
+   ],
+   "correctIndex": 3,
+   "back": "It has less surface area",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases the rate of dissolution of a solid solute?",
+   "options": [
+    "Using a cold solvent",
+    "Covering the beaker",
+    "Reducing stirring",
+    "Grinding it into powder"
+   ],
+   "correctIndex": 3,
+   "back": "Grinding it into powder",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor affects how much of a gas dissolves more directly?",
+   "options": [
+    "Container shape",
+    "Stirring only",
+    "Pressure",
+    "Colour"
+   ],
+   "correctIndex": 2,
+   "back": "Pressure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solute–solvent attractions compared with solute–solute attractions:",
+   "options": [
+    "Must be stronger for faster dissolution",
+    "Must be weaker",
+    "Are irrelevant",
+    "Must be zero"
+   ],
+   "correctIndex": 0,
+   "back": "Must be stronger for faster dissolution",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is at the lowest level of importance according to the text?",
+   "options": [
+    "Inter-particle forces (major)",
+    "Stirring (lesser)",
+    "Surface area (lesser)",
+    "Temperature (lesser)"
+   ],
+   "correctIndex": 2,
+   "back": "Surface area (lesser)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Dissolving ethanol in water is fast because:",
+   "options": [
+    "Both are metals",
+    "Water is ionic",
+    "Ethanol is ionic",
+    "Strong ethanol–water attraction"
+   ],
+   "correctIndex": 3,
+   "back": "Strong ethanol–water attraction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solvent surface next to a dissolving crystal becomes saturated, so stirring:",
+   "options": [
+    "Makes gas form",
+    "Cools the solvent",
+    "Makes the crystal heavier",
+    "Carries fresh solvent to the crystal"
+   ],
+   "correctIndex": 3,
+   "back": "Carries fresh solvent to the crystal",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Dissolution is the process in which:",
+   "options": [
+    "A solvent evaporates",
+    "A gas is made",
+    "A solid melts",
+    "A solute disperses in a solvent"
+   ],
+   "correctIndex": 3,
+   "back": "A solute disperses in a solvent",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The term solvent refers to:",
+   "options": [
+    "The dissolving medium (e.g., water)",
+    "A gas only",
+    "A metal",
+    "The dissolved substance"
+   ],
+   "correctIndex": 0,
+   "back": "The dissolving medium (e.g., water)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The term solute refers to:",
+   "options": [
+    "The medium",
+    "The substance that dissolves",
+    "A gas",
+    "A catalyst"
+   ],
+   "correctIndex": 1,
+   "back": "The substance that dissolves",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethanol dissolves rapidly in water.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Increasing temperature usually speeds the dissolution of solids.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surface area has no effect on dissolution rate.",
+   "back": "False",
+   "explanation": "It increases rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas dissolution depends on pressure.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stirring slows down dissolution.",
+   "back": "False",
+   "explanation": "It speeds it up.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solute is dissolved by a ______.",
+   "back": "solvent",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Dissolution is the process of forming a ______.",
+   "back": "solution",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how temperature affects dissolution rate.",
+   "back": "Higher temperature gives particles more energy, so they move faster and dissolve more quickly.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

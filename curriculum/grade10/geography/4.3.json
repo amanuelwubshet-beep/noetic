@@ -1,0 +1,549 @@
+{
+ "summary": "Population structure describes the age and sex composition of Africa’s people. Africa is dominated by young people: its median age was about 19.7 years in mid-2020, compared with 42.5 in Europe. Age structure is grouped into young (0–14), working (15–64) and old (65+) groups, and the age dependency ratio shows how many dependants there are per 100 working-age people (around 85 in Sub-Saharan Africa). A low median age reflects high fertility and fast growth.",
+ "keyPoints": [
+  "Africa has a young population (median age ~19.7).",
+  "Age groups: young 0–14, working 15–64, old 65+.",
+  "Age dependency ratio ~85 in Sub-Saharan Africa.",
+  "Low median age = high fertility and growth."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Population structure describes the age and sex composition of Africa’s people. Africa is dominated by young people: its median age was about 19.7 years in mid-2020, compared with 42.5 in Europe. Age structure is grouped into young (0–14), working (15–64) and old (65+) groups, and the age dependency ratio shows how many dependants there are per 100 working-age people (around 85 in Sub-Saharan Africa). A low median age reflects high fertility and fast growth."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Africa’s population structure is characterised by:",
+   "options": [
+    "Equal age groups",
+    "Dominance of old people",
+    "Dominance of young people",
+    "No children"
+   ],
+   "correctIndex": 2,
+   "back": "Dominance of young people",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Africa’s median age in mid-2020 was about:",
+   "options": [
+    "60 years",
+    "10 years",
+    "42.5 years",
+    "19.7 years"
+   ],
+   "correctIndex": 3,
+   "back": "19.7 years",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Europe’s median age in mid-2020 was about:",
+   "options": [
+    "10 years",
+    "65 years",
+    "42.5 years",
+    "19.7 years"
+   ],
+   "correctIndex": 2,
+   "back": "42.5 years",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A low median age indicates:",
+   "options": [
+    "A young population",
+    "No population",
+    "A stable population",
+    "An old population"
+   ],
+   "correctIndex": 0,
+   "back": "A young population",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Working-age population is usually aged:",
+   "options": [
+    "15 to 64",
+    "0 to 14",
+    "65 and older",
+    "5 to 10"
+   ],
+   "correctIndex": 0,
+   "back": "15 to 64",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Young population is aged:",
+   "options": [
+    "20 to 30",
+    "15 to 64",
+    "0 to 14",
+    "65 and older"
+   ],
+   "correctIndex": 2,
+   "back": "0 to 14",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Old population is aged:",
+   "options": [
+    "65 and older",
+    "15 to 64",
+    "0 to 14",
+    "5 to 9"
+   ],
+   "correctIndex": 0,
+   "back": "65 and older",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The age dependency ratio measures:",
+   "options": [
+    "Dependants (young and old) per working-age people",
+    "Births per year",
+    "Deaths per year",
+    "Migrants per year"
+   ],
+   "correctIndex": 0,
+   "back": "Dependants (young and old) per working-age people",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sub-Saharan Africa’s age dependency ratio is about:",
+   "options": [
+    "35",
+    "85",
+    "10",
+    "200"
+   ],
+   "correctIndex": 1,
+   "back": "85",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which region has the lowest age dependency ratio in Table 4.8?",
+   "options": [
+    "Western Africa",
+    "Northern Africa (about 61)",
+    "Eastern Africa",
+    "Sub-Saharan Africa"
+   ],
+   "correctIndex": 1,
+   "back": "Northern Africa (about 61)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A population pyramid shows:",
+   "options": [
+    "Rainfall only",
+    "Age and sex distribution",
+    "Soil types",
+    "Income only"
+   ],
+   "correctIndex": 1,
+   "back": "Age and sex distribution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sex ratio measures:",
+   "options": [
+    "Women per 100 children",
+    "Births per year",
+    "Men per 100 women (or similar)",
+    "Deaths per 1,000"
+   ],
+   "correctIndex": 2,
+   "back": "Men per 100 women (or similar)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Africa has a very young population.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Europe has a younger population than Africa.",
+   "back": "False",
+   "explanation": "Europe has a higher median age.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "High median age means high population growth.",
+   "back": "False",
+   "explanation": "It means slow growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Age structure is one aspect of population structure.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Africa’s median age in 2020 was ______ years.",
+   "back": "19.7",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The working-age group is ______ to 64.",
+   "back": "15",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a low median age tell us?",
+   "back": "The population is young, with high fertility and growth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the age dependency ratio.",
+   "back": "The number of young and old people per 100 working-age people.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a young population matter for development?",
+   "back": "It needs schools and jobs; its future workforce is large.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is population structure?",
+   "back": "The age and sex composition of a population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the median age?",
+   "back": "The age dividing a population in half.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a population pyramid?",
+   "back": "A bar chart showing age and sex structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the age dependency ratio?",
+   "back": "Dependants per 100 working-age people.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sex structure?",
+   "back": "The male and female composition.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a dependent group?",
+   "options": [
+    "Children under 15",
+    "Workers aged 40",
+    "Adults aged 30",
+    "Farmers aged 50"
+   ],
+   "correctIndex": 0,
+   "back": "Children under 15",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "High youth share implies:",
+   "options": [
+    "Shrinking workforce",
+    "No need for schools",
+    "Declining population",
+    "Future growth potential"
+   ],
+   "correctIndex": 3,
+   "back": "Future growth potential",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor raises median age?",
+   "options": [
+    "Rising child mortality",
+    "Rising births",
+    "Falling fertility",
+    "Mass migration of children"
+   ],
+   "correctIndex": 2,
+   "back": "Falling fertility",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a population structure measure?",
+   "options": [
+    "Altitude",
+    "Sex ratio",
+    "Doubling time",
+    "Rainfall"
+   ],
+   "correctIndex": 1,
+   "back": "Sex ratio",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Population pyramids can show age groups.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which group is most numerous in Africa?",
+   "options": [
+    "Elderly (65+)",
+    "Working adults only",
+    "No group",
+    "Young people (0–14)"
+   ],
+   "correctIndex": 3,
+   "back": "Young people (0–14)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe Africa’s age structure in words.",
+   "back": "Dominated by young people, with a small share of elderly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Old-age share in Sub-Saharan Africa is about:",
+   "options": [
+    "75%",
+    "30%",
+    "3%",
+    "50%"
+   ],
+   "correctIndex": 2,
+   "back": "3%",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does young population mean?",
+   "back": "Mostly children and youth.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which age group is largest in Sub-Saharan Africa?",
+   "options": [
+    "Young (0–14), about 43%",
+    "Dependants only",
+    "Working age (15–64), about 54%",
+    "Old (65+), about 3%"
+   ],
+   "correctIndex": 2,
+   "back": "Working age (15–64), about 54%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor raises median age over time?",
+   "options": [
+    "Falling birth rate",
+    "Rising child share",
+    "High fertility",
+    "Rising birth rate"
+   ],
+   "correctIndex": 0,
+   "back": "Falling birth rate",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which group is smallest in Sub-Saharan Africa?",
+   "options": [
+    "Working (15–64)",
+    "Young (0–14)",
+    "Old (65+)",
+    "Children under five"
+   ],
+   "correctIndex": 2,
+   "back": "Old (65+)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which region has the highest working-age share in Table 4.8?",
+   "options": [
+    "Northern Africa (62%)",
+    "Sub-Saharan Africa",
+    "Western Africa",
+    "Eastern Africa"
+   ],
+   "correctIndex": 0,
+   "back": "Northern Africa (62%)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Working age share in Sub-Saharan Africa is about:",
+   "options": [
+    "54%",
+    "85%",
+    "20%",
+    "3%"
+   ],
+   "correctIndex": 0,
+   "back": "54%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The dependency ratio includes:",
+   "options": [
+    "Young and old dependants",
+    "Migrants only",
+    "Men only",
+    "Workers only"
+   ],
+   "correctIndex": 0,
+   "back": "Young and old dependants",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A low dependency ratio means:",
+   "options": [
+    "Fewer dependants per worker",
+    "No workers",
+    "No children",
+    "More dependants"
+   ],
+   "correctIndex": 0,
+   "back": "Fewer dependants per worker",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A population pyramid with a wide base shows:",
+   "options": [
+    "Many young people",
+    "No births",
+    "Many old people",
+    "No deaths"
+   ],
+   "correctIndex": 0,
+   "back": "Many young people",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Youthful populations have high growth potential.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Europe’s median age is lower than Africa’s.",
+   "back": "False",
+   "explanation": "It is higher.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sex ratio compares males and females.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Africa’s median age is about ______ years.",
+   "back": "19.7",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The population pyramid shows age and ______ structure.",
+   "back": "sex",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a young population need schools and jobs?",
+   "back": "Large youth cohorts require education and employment.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the old-age share in Sub-Saharan Africa.",
+   "back": "Only about 3% are aged 65 or older.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "summary": "The oxidation number (state) is the number of electrons an atom appears to have gained or lost in a compound. Eight rules assign them: free elements are zero; monatomic ions equal their charge; oxygen is usually −2; hydrogen is usually +1; neutral compounds sum to zero; polyatomic ions sum to their charge; group IA and IIA have +1 and +2; and the more electronegative element is negative.",
+ "keyPoints": [
+  "Free element = 0; monatomic ion = its charge.",
+  "O = −2 usually (−1 peroxide, +2 in OF₂); H = +1 (−1 in metal hydrides).",
+  "Neutral compound sums to 0; polyatomic ion sums to its charge.",
+  "More electronegative element = negative."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Oxidation number lets you track electron transfer in any formula. This section gives the rules and applies them to compounds and ions."
+  },
+  {
+   "heading": "Rule 1: free elements",
+   "body": "An uncombined element has oxidation number zero, whether it is an atom (Be, Cu), a diatomic molecule (Br₂, O₂), or a larger molecule like S₈ or P₄."
+  },
+  {
+   "heading": "Rule 2: monatomic ions",
+   "body": "The oxidation number of a single-atom ion equals its charge: Na⁺ is +1, Mg²⁺ is +2, S²⁻ is −2."
+  },
+  {
+   "heading": "Rule 3: oxygen",
+   "body": "Oxygen is usually −2. Exceptions: in peroxides (such as Na₂O₂) it is −1; in superoxides (such as KO₂) it is −1/2; in OF₂ it is +2."
+  },
+  {
+   "heading": "Rule 4: hydrogen",
+   "body": "Hydrogen is usually +1 in its compounds, but in metal hydrides (NaH, CaH₂, AlH₃) it is −1."
+  },
+  {
+   "heading": "Rule 5: neutral compounds",
+   "body": "The oxidation numbers of all atoms in a neutral compound add to zero. In H₂SO₄: (+1 × 2) + S + (−2 × 4) = 0 gives S = +6 (Example 1.9)."
+  },
+  {
+   "heading": "Rule 6: polyatomic ions",
+   "body": "The oxidation numbers in an ion add to the ion’s charge. In SO₄²⁻: S + 4(−2) = −2 gives S = +6 (Example 1.10)."
+  },
+  {
+   "heading": "Rule 7: groups IA and IIA",
+   "body": "Group IA elements are +1 and group IIA are +2 in all their compounds."
+  },
+  {
+   "heading": "Rule 8: electronegativity",
+   "body": "In a compound, the more electronegative element is given a negative number and the less electronegative a positive one."
+  },
+  {
+   "heading": "Worked examples (Example 1.11)",
+   "body": "HNO₃: H = +1, O = −2, so N = +5. Cr₂O₇²⁻: 2Cr + 7(−2) = −2 gives Cr = +6. MnO₄⁻: Mn + 4(−2) = −1 gives Mn = +7. Ca(H₂PO₄)₂: each P = +5."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting that oxygen is −1 in peroxides. 2. Writing the wrong sign for a polyatomic ion total. 3. Assigning hydrogen −1 in a non-metal hydride like H₂O. 4. Forgetting that uncombined elements are zero. 5. Forgetting the number of atoms of each element in the formula when multiplying."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The oxidation number of an uncombined element is:",
+   "options": [
+    "−1",
+    "The atomic number",
+    "+1",
+    "Zero"
+   ],
+   "correctIndex": 3,
+   "back": "Zero",
+   "explanation": "Rule 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of a monatomic ion equals:",
+   "options": [
+    "Its number of neutrons",
+    "Its charge",
+    "Its mass",
+    "Zero always"
+   ],
+   "correctIndex": 1,
+   "back": "Its charge",
+   "explanation": "Rule 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Na⁺, the oxidation number of sodium is:",
+   "options": [
+    "0",
+    "−1",
+    "+2",
+    "+1"
+   ],
+   "correctIndex": 3,
+   "back": "+1",
+   "explanation": "Example 1.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg²⁺, the oxidation number of magnesium is:",
+   "options": [
+    "+2",
+    "+1",
+    "0",
+    "−2"
+   ],
+   "correctIndex": 0,
+   "back": "+2",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In S²⁻, the oxidation number of sulphur is:",
+   "options": [
+    "−1",
+    "−2",
+    "0",
+    "+2"
+   ],
+   "correctIndex": 1,
+   "back": "−2",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxygen usually has an oxidation number of:",
+   "options": [
+    "−1",
+    "0",
+    "−2 in compounds",
+    "+2"
+   ],
+   "correctIndex": 2,
+   "back": "−2 in compounds",
+   "explanation": "Rule 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In peroxides such as Na₂O₂, oxygen has an oxidation number of:",
+   "options": [
+    "−1",
+    "−2",
+    "+1",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−1",
+   "explanation": "Rule 3 exception A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In oxygen difluoride (OF₂), oxygen has an oxidation number of:",
+   "options": [
+    "−2",
+    "+2",
+    "0",
+    "−1"
+   ],
+   "correctIndex": 1,
+   "back": "+2",
+   "explanation": "Rule 3 exception C.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogen in most compounds has an oxidation number of:",
+   "options": [
+    "−1",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "correctIndex": 3,
+   "back": "+1",
+   "explanation": "Rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogen in metal hydrides such as NaH has an oxidation number of:",
+   "options": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "correctIndex": 2,
+   "back": "−1",
+   "explanation": "Rule 4 exception.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of oxidation numbers in a neutral compound is:",
+   "options": [
+    "The charge of the compound",
+    "−1",
+    "Zero",
+    "+1"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "Rule 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In H₂SO₄, the oxidation number of sulphur is:",
+   "options": [
+    "+6",
+    "+4",
+    "−2",
+    "+2"
+   ],
+   "correctIndex": 0,
+   "back": "+6",
+   "explanation": "Example 1.9: (+2) + S + (−8) = 0, so S = +6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of oxidation numbers in a polyatomic ion equals:",
+   "options": [
+    "The mass",
+    "The charge on the ion",
+    "Zero always",
+    "The number of atoms"
+   ],
+   "correctIndex": 1,
+   "back": "The charge on the ion",
+   "explanation": "Rule 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the sulphate ion SO₄²⁻, the oxidation number of sulphur is:",
+   "options": [
+    "−6",
+    "+2",
+    "+4",
+    "+6"
+   ],
+   "correctIndex": 3,
+   "back": "+6",
+   "explanation": "Example 1.10: S + 4(−2) = −2, so S = +6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Group IA elements have an oxidation state of:",
+   "options": [
+    "+2",
+    "0",
+    "+1 in their compounds",
+    "−1"
+   ],
+   "correctIndex": 2,
+   "back": "+1 in their compounds",
+   "explanation": "Rule 7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Group IIA elements have an oxidation state of:",
+   "options": [
+    "−2",
+    "+2 in their compounds",
+    "+1",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "+2 in their compounds",
+   "explanation": "Rule 7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The more electronegative element in a compound is given:",
+   "options": [
+    "A negative oxidation number",
+    "No number",
+    "Zero",
+    "A positive oxidation number"
+   ],
+   "correctIndex": 0,
+   "back": "A negative oxidation number",
+   "explanation": "Rule 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The less electronegative element in a compound is given:",
+   "options": [
+    "Zero",
+    "A negative oxidation number",
+    "A positive oxidation number",
+    "A charge"
+   ],
+   "correctIndex": 2,
+   "back": "A positive oxidation number",
+   "explanation": "Rule 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In HNO₃, the oxidation number of nitrogen is:",
+   "options": [
+    "+5",
+    "−3",
+    "+1",
+    "+3"
+   ],
+   "correctIndex": 0,
+   "back": "+5",
+   "explanation": "H = +1, O₃ = −6, so N = +5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cr₂O₇²⁻, the oxidation number of chromium is:",
+   "options": [
+    "+6",
+    "+7",
+    "+2",
+    "+3"
+   ],
+   "correctIndex": 0,
+   "back": "+6",
+   "explanation": "2Cr + 7(−2) = −2, so Cr = +6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In MnO₄⁻, the oxidation number of manganese is:",
+   "options": [
+    "+7",
+    "+6",
+    "+4",
+    "+5"
+   ],
+   "correctIndex": 0,
+   "back": "+7",
+   "explanation": "Mn + 4(−2) = −1, so Mn = +7.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ca(H₂PO₄)₂, the oxidation number of phosphorus is:",
+   "options": [
+    "−3",
+    "+1",
+    "+3",
+    "+5"
+   ],
+   "correctIndex": 3,
+   "back": "+5",
+   "explanation": "Ca = +2, H = +1, O = −2; each P = +5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Br₂, the oxidation number of bromine is:",
+   "options": [
+    "0",
+    "−1",
+    "+1",
+    "+2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Uncombined element.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In O₂, the oxidation number of oxygen is:",
+   "options": [
+    "+2",
+    "−1",
+    "−2",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In P₄, the oxidation number of phosphorus is:",
+   "options": [
+    "0",
+    "+5",
+    "−3",
+    "+3"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In S₈, the oxidation number of sulphur is:",
+   "options": [
+    "−2",
+    "+6",
+    "+8",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which oxidation number is correct for chlorine in NaCl?",
+   "options": [
+    "0",
+    "−1",
+    "+1",
+    "+7"
+   ],
+   "correctIndex": 1,
+   "back": "−1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation number may be a fraction.",
+   "back": "True",
+   "explanation": "Section 1.4.1 text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The oxidation number of an element in a free state is zero.",
+   "back": "True",
+   "explanation": "Rule 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxygen is always −2.",
+   "back": "False",
+   "explanation": "It is −1 in peroxides and +2 in OF₂.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrogen is +1 in most compounds.",
+   "back": "True",
+   "explanation": "Rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The oxidation numbers in a neutral compound add to zero.",
+   "back": "True",
+   "explanation": "Rule 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In SO₄²⁻, the sum of oxidation numbers equals −2.",
+   "back": "True",
+   "explanation": "Rule 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Group IA elements are +2.",
+   "back": "False",
+   "explanation": "They are +1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The more electronegative element is given a positive oxidation number.",
+   "back": "False",
+   "explanation": "It is given a negative one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The oxidation number of a monatomic ion equals its ______.",
+   "back": "charge",
+   "explanation": "Rule 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In peroxides, oxygen has an oxidation number of ______.",
+   "back": "−1",
+   "explanation": "Rule 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In metal hydrides, hydrogen has an oxidation number of ______.",
+   "back": "−1",
+   "explanation": "Rule 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The oxidation numbers in a neutral compound sum to ______.",
+   "back": "zero",
+   "explanation": "Rule 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In H₂SO₄, sulphur has an oxidation number of ______.",
+   "back": "+6",
+   "explanation": "Example 1.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In MnO₄⁻, manganese has an oxidation number of ______.",
+   "back": "+7",
+   "explanation": "Example 1.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State rule 3 for oxygen and its exceptions.",
+   "back": "Oxygen is −2 in compounds, except −1 in peroxides, −1/2 in superoxides and +2 in OF₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the oxidation number of nitrogen in HNO₃?",
+   "back": "+5: H is +1 and each O is −2 (3 × −2 = −6), so N + 1 − 6 = 0 gives N = +5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are group IA and IIA elements given fixed oxidation states?",
+   "back": "Because they lose their valence electrons to form +1 and +2 ions in all their compounds.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the oxidation number of S in SO₄²⁻.",
+   "back": "+6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What do uncombined elements have as oxidation number?",
+   "back": "Zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is oxidation number?",
+   "back": "The number of electrons an atom appears to have gained or lost in a compound.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the oxidation number of O in H₂O₂?",
+   "back": "−1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the oxidation number of H in NaH?",
+   "back": "−1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the sum of oxidation numbers in a neutral compound?",
+   "back": "Zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

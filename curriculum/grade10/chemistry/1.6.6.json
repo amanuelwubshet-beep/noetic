@@ -1,0 +1,565 @@
+{
+ "summary": "Theoretical yield is the amount of product calculated from the limiting reactant if the reaction goes to completion. Actual yield is measured in the lab and is usually smaller, because of side reactions, incomplete reactions and losses. Percentage yield = actual ÷ theoretical × 100. Example 1.34: CaCO₃ gives 13.9 g CaO in theory, 13.1 g in practice, a yield of 94.2%.",
+ "keyPoints": [
+  "Theoretical yield: calculated from the limiting reactant.",
+  "Actual yield: measured.",
+  "Percentage yield = actual/theoretical × 100.",
+  "Yields below 100% are normal."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Chemistry always involves losses. This section separates the calculated product from the measured product, and gives a measure of how efficient a reaction is."
+  },
+  {
+   "heading": "Definitions",
+   "body": "The theoretical yield is the calculated amount of product that would form if the reaction were complete. The actual yield is the measured amount obtained. Percentage yield is the ratio of actual to theoretical yield multiplied by 100."
+  },
+  {
+   "heading": "Why yields fall short",
+   "body": "Side reactions produce unwanted products; some reactions are incomplete; products are lost when transferred or filtered. Activity 1.9 compares this with making Shiro powder from chickpeas, where some material is always lost."
+  },
+  {
+   "heading": "Example 1.34",
+   "body": "CaCO₃ → CaO + CO₂. From 24.8 g CaCO₃ (100 g/mol) the theoretical CaO is 24.8 × 56/100 = 13.9 g. With 13.1 g actual CaO, the percentage yield is 13.1/13.9 × 100 = 94.2%."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using actual yield in the denominator. 2. Forgetting to calculate the theoretical yield from the limiting reactant. 3. Thinking yield over 100% is good; it signals a measurement or purity error."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The theoretical yield is:",
+   "options": [
+    "The average of two measurements",
+    "The measured amount",
+    "The mass of reactant",
+    "The calculated amount of product if the reaction completes"
+   ],
+   "correctIndex": 3,
+   "back": "The calculated amount of product if the reaction completes",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The actual yield is:",
+   "options": [
+    "The sum of reactant masses",
+    "The measured amount of product obtained",
+    "The mass of solvent",
+    "The calculated amount"
+   ],
+   "correctIndex": 1,
+   "back": "The measured amount of product obtained",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage yield is:",
+   "options": [
+    "(Actual yield ÷ theoretical yield) × 100",
+    "(Theoretical ÷ actual) × 100",
+    "Actual − theoretical",
+    "Actual × theoretical"
+   ],
+   "correctIndex": 0,
+   "back": "(Actual yield ÷ theoretical yield) × 100",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Actual yield is usually:",
+   "options": [
+    "Zero",
+    "More than the theoretical yield",
+    "Always equal",
+    "Less than the theoretical yield"
+   ],
+   "correctIndex": 3,
+   "back": "Less than the theoretical yield",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reasons why yields are less than 100%:",
+   "options": [
+    "Excess heat only",
+    "Too much stirring only",
+    "Side reactions, incomplete reactions and losses in collection",
+    "The solvent"
+   ],
+   "correctIndex": 2,
+   "back": "Side reactions, incomplete reactions and losses in collection",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.34, the theoretical yield of CaO from 24.8 g CaCO₃ is:",
+   "options": [
+    "13.9 g",
+    "56 g",
+    "24.8 g",
+    "13.1 g"
+   ],
+   "correctIndex": 0,
+   "back": "13.9 g",
+   "explanation": "24.8 × 56/100 = 13.9 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.34, the percentage yield with 13.1 g actual is:",
+   "options": [
+    "105.7%",
+    "100%",
+    "52.8%",
+    "94.2%"
+   ],
+   "correctIndex": 3,
+   "back": "94.2%",
+   "explanation": "13.1/13.9 × 100 = 94.2%.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of CaO used in Example 1.34 is:",
+   "options": [
+    "56 g/mol",
+    "100 g/mol",
+    "44 g/mol",
+    "40 g/mol"
+   ],
+   "correctIndex": 0,
+   "back": "56 g/mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The percentage yield can never exceed:",
+   "options": [
+    "200%",
+    "50%",
+    "1000%",
+    "100%"
+   ],
+   "correctIndex": 3,
+   "back": "100%",
+   "explanation": "Normally, actual cannot exceed theoretical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor reduces the actual yield?",
+   "options": [
+    "Product lost during filtration",
+    "A balanced equation",
+    "Correct stoichiometry",
+    "A complete reaction"
+   ],
+   "correctIndex": 0,
+   "back": "Product lost during filtration",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ideal reaction, the percentage yield is:",
+   "options": [
+    "100%",
+    "200%",
+    "50%",
+    "0%"
+   ],
+   "correctIndex": 0,
+   "back": "100%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To calculate theoretical yield, you use:",
+   "options": [
+    "The density",
+    "Mass-mass or mole ratio from the balanced equation",
+    "The colour",
+    "The temperature"
+   ],
+   "correctIndex": 1,
+   "back": "Mass-mass or mole ratio from the balanced equation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Theoretical yield is calculated from:",
+   "options": [
+    "The solvent",
+    "The limiting reactant",
+    "The excess reactant",
+    "The product actual mass"
+   ],
+   "correctIndex": 1,
+   "back": "The limiting reactant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If 21.6 g Al gives 20.8 g Al₂O₃ (theoretical 40.8 g), the percentage yield is about:",
+   "options": [
+    "51%",
+    "80%",
+    "40%",
+    "100%"
+   ],
+   "correctIndex": 0,
+   "back": "51%",
+   "explanation": "Theoretical Al₂O₃ from 21.6 g Al: 21.6 × 102/54 = 40.8 g; 20.8/40.8 ×100 ≈ 51%.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage yield of a product 80 g actual and 100 g theoretical is:",
+   "options": [
+    "125%",
+    "80%",
+    "20%",
+    "100%"
+   ],
+   "correctIndex": 1,
+   "back": "80%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A percentage yield of 125% suggests:",
+   "options": [
+    "A perfect reaction",
+    "No change",
+    "An error in measurement or impurities",
+    "Excess reactant only"
+   ],
+   "correctIndex": 2,
+   "back": "An error in measurement or impurities",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The actual yield is determined by:",
+   "options": [
+    "Calculation",
+    "The equation only",
+    "The density",
+    "Experiment (measurement)"
+   ],
+   "correctIndex": 3,
+   "back": "Experiment (measurement)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The theoretical yield is determined by:",
+   "options": [
+    "The colour",
+    "Guessing",
+    "Experiment",
+    "Calculation from the balanced equation"
+   ],
+   "correctIndex": 3,
+   "back": "Calculation from the balanced equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Actual yield is always equal to theoretical yield.",
+   "back": "False",
+   "explanation": "Usually less, due to losses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percentage yield = actual / theoretical × 100.",
+   "back": "True",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Side reactions reduce the actual yield.",
+   "back": "True",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 1.34, the percentage yield is 94.2%.",
+   "back": "True",
+   "explanation": "Worked example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Theoretical yield is the ______ amount of product if the reaction completes.",
+   "back": "calculated",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Actual yield is the ______ amount obtained.",
+   "back": "measured",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 1.34, the theoretical yield of CaO is ______ g.",
+   "back": "13.9",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Percentage yield = (actual ÷ theoretical) × ______.",
+   "back": "100",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define theoretical, actual and percentage yield.",
+   "back": "Theoretical yield is calculated; actual yield is measured; percentage yield is actual over theoretical times 100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is actual yield usually less than theoretical?",
+   "back": "Because of side reactions, incomplete reactions and product loss during collection.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the percentage yield if theoretical is 13.9 g and actual is 13.1 g.",
+   "back": "94.2%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to calculate theoretical yield from a mass-mass problem.",
+   "back": "Use the balanced equation and mole ratio to convert the given mass of limiting reactant to the mass of product.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a percentage yield of 100% mean?",
+   "back": "The actual product equals the calculated amount; the reaction is complete with no loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is theoretical yield?",
+   "back": "The calculated maximum product.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is actual yield?",
+   "back": "The product measured.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is percentage yield?",
+   "back": "Actual ÷ theoretical × 100.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why is actual yield less?",
+   "back": "Losses and side reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Can percentage yield exceed 100%?",
+   "back": "Not normally.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Theoretical yield of 2 mol of H₂O (18 g/mol) is:",
+   "options": [
+    "72 g",
+    "18 g",
+    "9 g",
+    "36 g"
+   ],
+   "correctIndex": 3,
+   "back": "36 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the theoretical yield is 36 g and 18 g is actually obtained, the percentage yield is:",
+   "options": [
+    "18%",
+    "50%",
+    "100%",
+    "200%"
+   ],
+   "correctIndex": 1,
+   "back": "50%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the theoretical yield is 60 g and the percentage yield is 75%, the actual yield is:",
+   "options": [
+    "60 g",
+    "15 g",
+    "45 g",
+    "80 g"
+   ],
+   "correctIndex": 2,
+   "back": "45 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the actual yield is 40 g and the percentage yield is 80%, the theoretical yield is:",
+   "options": [
+    "50 g",
+    "32 g",
+    "80 g",
+    "40 g"
+   ],
+   "correctIndex": 0,
+   "back": "50 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage yield has units of:",
+   "options": [
+    "mol",
+    "None (it is a percentage)",
+    "g",
+    "L"
+   ],
+   "correctIndex": 1,
+   "back": "None (it is a percentage)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A yield of 0% means no product was formed.",
+   "back": "True",
+   "explanation": "Zero actual yield.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding excess reactant raises the theoretical yield above the limiting reactant limit.",
+   "back": "False",
+   "explanation": "Theoretical yield depends on the limiting reactant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the actual yield if the theoretical yield is 25 g and the percentage yield is 80%.",
+   "back": "20 g (80% of 25 g).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 75% of 60 g?",
+   "back": "45 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage yield for 36 g actual and 40 g theoretical is:",
+   "options": [
+    "90%",
+    "36%",
+    "40%",
+    "110%"
+   ],
+   "correctIndex": 0,
+   "back": "90%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage yield for 9 g actual and 12 g theoretical is:",
+   "options": [
+    "133%",
+    "75%",
+    "9%",
+    "12%"
+   ],
+   "correctIndex": 1,
+   "back": "75%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The theoretical yield is calculated with stoichiometry.",
+   "back": "True",
+   "explanation": "Section 1.6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 36/40 × 100?",
+   "back": "90%.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A reaction gives 9 g actual of product from 10 g theoretical. The yield is:",
+   "options": [
+    "10%",
+    "9%",
+    "90%",
+    "110%"
+   ],
+   "correctIndex": 2,
+   "back": "90%",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

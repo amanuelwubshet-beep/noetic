@@ -1,0 +1,647 @@
+{
+ "summary": "Semiconductors. Conductors (metals) have free electrons; insulators (plastic, wood, glass, rubber) have tightly bound electrons; semiconductors lie between them. Semiconductors include silicon and germanium (elements) and gallium arsenide and cadmium selenide (compounds). Pure semiconductors act as insulators at absolute zero and conduct better at higher temperature, when electrons break covalent bonds and move freely. Doping adds small amounts of impurities, greatly changing conductivity. In silicon each atom forms four covalent bonds (eight shared electrons); a missing electron is a hole. Intrinsic semiconductors are pure; extrinsic (doped) semiconductors are N-type or P-type.",
+ "keyPoints": [
+  "Conductors: free electrons; insulators: bound electrons.",
+  "Semiconductors: silicon, germanium, GaAs, CdSe.",
+  "Doping changes conductivity greatly.",
+  "Silicon: four covalent bonds per atom; a hole is a missing electron."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Semiconductors. Conductors (metals) have free electrons; insulators (plastic, wood, glass, rubber) have tightly bound electrons; semiconductors lie between them. Semiconductors include silicon and germanium (elements) and gallium arsenide and cadmium selenide (compounds). Pure semiconductors act as insulators at absolute zero and conduct better at higher temperature, when electrons break covalent bonds and move freely. Doping adds small amounts of impurities, greatly changing conductivity. In silicon each atom forms four covalent bonds (eight shared electrons); a missing electron is a hole. Intrinsic semiconductors are pure; extrinsic (doped) semiconductors are N-type or P-type."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Metals are good conductors because they have:",
+   "options": [
+    "tightly bound electrons only",
+    "only protons",
+    "free electrons",
+    "no electrons"
+   ],
+   "correctIndex": 2,
+   "back": "free electrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Insulators such as plastic, wood, glass and rubber:",
+   "options": [
+    "have many free electrons",
+    "conduct well",
+    "are magnetic",
+    "have no free electrons"
+   ],
+   "correctIndex": 3,
+   "back": "have no free electrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Semiconductors have conductivity:",
+   "options": [
+    "lower than insulators",
+    "equal to metals",
+    "higher than metals",
+    "between conductors and insulators"
+   ],
+   "correctIndex": 3,
+   "back": "between conductors and insulators",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Silicon and germanium are examples of:",
+   "options": [
+    "gases",
+    "elemental semiconductors",
+    "metallic conductors",
+    "superconductors"
+   ],
+   "correctIndex": 1,
+   "back": "elemental semiconductors",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gallium arsenide and cadmium selenide are:",
+   "options": [
+    "elements",
+    "noble gases",
+    "compound semiconductors",
+    "insulators"
+   ],
+   "correctIndex": 2,
+   "back": "compound semiconductors",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At absolute zero, semiconductors behave as:",
+   "options": [
+    "insulators",
+    "superconductors",
+    "conductors",
+    "magnets"
+   ],
+   "correctIndex": 0,
+   "back": "insulators",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At higher temperatures, semiconductors conduct because:",
+   "options": [
+    "atoms melt",
+    "protons move",
+    "magnets form",
+    "electrons break from covalent bonds and move freely"
+   ],
+   "correctIndex": 3,
+   "back": "electrons break from covalent bonds and move freely",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doping means:",
+   "options": [
+    "adding small amounts of impurities to a pure semiconductor",
+    "removing all impurities",
+    "freezing a liquid",
+    "heating a metal"
+   ],
+   "correctIndex": 0,
+   "back": "adding small amounts of impurities to a pure semiconductor",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Doping causes:",
+   "options": [
+    "loss of atoms",
+    "loss of charge",
+    "large changes in conductivity",
+    "no change in conductivity"
+   ],
+   "correctIndex": 2,
+   "back": "large changes in conductivity",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In silicon, each atom forms:",
+   "options": [
+    "four covalent bonds with neighbouring atoms",
+    "two covalent bonds",
+    "no bonds",
+    "six covalent bonds"
+   ],
+   "correctIndex": 0,
+   "back": "four covalent bonds with neighbouring atoms",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A covalent bond consists of:",
+   "options": [
+    "two atoms sharing a pair of electrons",
+    "electrons transferred completely",
+    "protons shared",
+    "neutrons shared"
+   ],
+   "correctIndex": 0,
+   "back": "two atoms sharing a pair of electrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A hole in a semiconductor is:",
+   "options": [
+    "an empty atom",
+    "the absence of an electron in a covalent bond",
+    "an extra neutron",
+    "an extra proton"
+   ],
+   "correctIndex": 1,
+   "back": "the absence of an electron in a covalent bond",
+   "explanation": "Section 5.1 (hole).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An atom is electrically neutral because:",
+   "options": [
+    "it has no charge at all",
+    "its neutrons equal protons",
+    "its number of electrons equals its number of protons",
+    "it has no nucleus"
+   ],
+   "correctIndex": 2,
+   "back": "its number of electrons equals its number of protons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Each silicon atom is surrounded by:",
+   "options": [
+    "twelve neutrons",
+    "four protons",
+    "two electrons",
+    "eight electrons in the lattice (shared in bonds)"
+   ],
+   "correctIndex": 3,
+   "back": "eight electrons in the lattice (shared in bonds)",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Plastic, wood and rubber are used to cover current-carrying wires because they are:",
+   "options": [
+    "magnets",
+    "radioactive",
+    "good insulators",
+    "good conductors"
+   ],
+   "correctIndex": 2,
+   "back": "good insulators",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conductor”?",
+   "options": [
+    "material generating heat only",
+    "material glowing only",
+    "material blocking electricity",
+    "material allowing electricity to flow"
+   ],
+   "correctIndex": 3,
+   "back": "material allowing electricity to flow",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “insulator”?",
+   "options": [
+    "material that blocks electric flow",
+    "material that is liquid",
+    "material with free electrons",
+    "material that is magnetic"
+   ],
+   "correctIndex": 0,
+   "back": "material that blocks electric flow",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “semiconductor”?",
+   "options": [
+    "material that is always a perfect conductor",
+    "material with no electrons",
+    "material only used as fuel",
+    "material with intermediate conductivity that changes with temperature and doping"
+   ],
+   "correctIndex": 3,
+   "back": "material with intermediate conductivity that changes with temperature and doping",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lattice structure”?",
+   "options": [
+    "random arrangement of atoms",
+    "liquid phase",
+    "gas phase",
+    "regular periodic arrangement of atoms"
+   ],
+   "correctIndex": 3,
+   "back": "regular periodic arrangement of atoms",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outermost shell electrons”?",
+   "options": [
+    "neutrons",
+    "nuclear protons",
+    "core electrons",
+    "valence electrons in covalent bonds"
+   ],
+   "correctIndex": 3,
+   "back": "valence electrons in covalent bonds",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intrinsic semiconductor”?",
+   "options": [
+    "insulator",
+    "metal",
+    "heavily doped semiconductor",
+    "pure semiconductor with no doping"
+   ],
+   "correctIndex": 3,
+   "back": "pure semiconductor with no doping",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “extrinsic semiconductor”?",
+   "options": [
+    "doped semiconductor",
+    "metal",
+    "insulator",
+    "pure semiconductor"
+   ],
+   "correctIndex": 0,
+   "back": "doped semiconductor",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “free electron”?",
+   "options": [
+    "electron able to move through the material",
+    "neutron",
+    "electron tightly bound to atom",
+    "proton"
+   ],
+   "correctIndex": 0,
+   "back": "electron able to move through the material",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nucleus”?",
+   "options": [
+    "a liquid",
+    "outer electron cloud only",
+    "central core of protons and neutrons",
+    "a gas"
+   ],
+   "correctIndex": 2,
+   "back": "central core of protons and neutrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrical conduction in semiconductors”?",
+   "options": [
+    "movement of electrons and holes",
+    "movement of magnets",
+    "movement of heat only",
+    "movement of neutrons only"
+   ],
+   "correctIndex": 0,
+   "back": "movement of electrons and holes",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temperature effect on semiconductors”?",
+   "options": [
+    "conductivity increases with temperature",
+    "conductivity decreases with temperature",
+    "no effect",
+    "conductivity becomes infinite at 0 K"
+   ],
+   "correctIndex": 0,
+   "back": "conductivity increases with temperature",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silicon’s use”?",
+   "options": [
+    "basis of glass",
+    "basis of most electronic chips",
+    "basis of paint",
+    "basis of fuel"
+   ],
+   "correctIndex": 1,
+   "back": "basis of most electronic chips",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Brainstorming 5.2”?",
+   "options": [
+    "question about cooking",
+    "question about conductors, insulators and semiconductors",
+    "question about tides",
+    "question about magnets only"
+   ],
+   "correctIndex": 1,
+   "back": "question about conductors, insulators and semiconductors",
+   "explanation": "Brainstorming 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gallium arsenide”?",
+   "options": [
+    "a compound semiconductor used in electronics",
+    "a metal oxide",
+    "a gas",
+    "a plastic"
+   ],
+   "correctIndex": 0,
+   "back": "a compound semiconductor used in electronics",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cadmium selenide”?",
+   "options": [
+    "a compound semiconductor",
+    "an element insulator",
+    "a magnet",
+    "a noble gas"
+   ],
+   "correctIndex": 0,
+   "back": "a compound semiconductor",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metal conductivity”?",
+   "options": [
+    "low because of free electrons",
+    "high because of free electrons",
+    "zero",
+    "high because of protons"
+   ],
+   "correctIndex": 1,
+   "back": "high because of free electrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “covalent sharing”?",
+   "options": [
+    "electrons always lost",
+    "electrons always gained",
+    "electrons never shared",
+    "each shared pair counted for two atoms"
+   ],
+   "correctIndex": 3,
+   "back": "each shared pair counted for two atoms",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bound electron”?",
+   "options": [
+    "free electron",
+    "proton",
+    "electron held in a covalent bond or atom",
+    "neutron"
+   ],
+   "correctIndex": 2,
+   "back": "electron held in a covalent bond or atom",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrons break away”?",
+   "options": [
+    "electrons vanish",
+    "electrons gain energy and leave bonds",
+    "electrons become protons",
+    "electrons lose energy and stop"
+   ],
+   "correctIndex": 1,
+   "back": "electrons gain energy and leave bonds",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pure element semiconductor”?",
+   "options": [
+    "a liquid metal",
+    "a compound of three elements",
+    "a mixture of gases",
+    "a single type of atom forming the semiconductor"
+   ],
+   "correctIndex": 3,
+   "back": "a single type of atom forming the semiconductor",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conduction at high temperature”?",
+   "options": [
+    "no energy",
+    "magnetic energy only",
+    "less energy frees electrons",
+    "more thermal energy frees electrons"
+   ],
+   "correctIndex": 3,
+   "back": "more thermal energy frees electrons",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Silicon is a semiconductor.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doping reduces conductivity greatly.",
+   "back": "False",
+   "explanation": "It changes conductivity greatly, usually increasing it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals have fewer free electrons than insulators.",
+   "back": "False",
+   "explanation": "Metals have many free electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Semiconductors conduct at absolute zero.",
+   "back": "False",
+   "explanation": "They act as insulators at absolute zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A semiconductor atom forms ______ covalent bonds with its neighbours.",
+   "back": "four",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Doping adds small amounts of ______ to a pure semiconductor.",
+   "back": "impurities",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is doping?",
+   "back": "adding small amounts of impurities to a pure semiconductor.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hole in a semiconductor?",
+   "back": "the absence of an electron in a covalent bond.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do semiconductors conduct better when hot?",
+   "back": "Thermal energy frees electrons from covalent bonds so they can move.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two elemental and two compound semiconductors.",
+   "back": "Si and Ge (elements); GaAs and CdSe (compounds).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is a common semiconductor?",
+   "options": [
+    "copper",
+    "aluminium",
+    "iron",
+    "silicon"
+   ],
+   "correctIndex": 3,
+   "back": "silicon",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is a common semiconductor after silicon?",
+   "options": [
+    "sodium",
+    "germanium",
+    "carbon only",
+    "gold"
+   ],
+   "correctIndex": 1,
+   "back": "germanium",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of protons and electrons in an atom are:",
+   "options": [
+    "equal",
+    "different",
+    "zero",
+    "infinite"
+   ],
+   "correctIndex": 0,
+   "back": "equal",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electrons in the outermost shell form:",
+   "options": [
+    "magnets",
+    "protons",
+    "covalent bonds",
+    "neutrons"
+   ],
+   "correctIndex": 2,
+   "back": "covalent bonds",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

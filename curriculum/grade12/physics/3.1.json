@@ -1,0 +1,675 @@
+{
+ "summary": "Fluid statics. Solids keep their shape and volume and resist compression (atoms fixed near equilibrium). Liquids keep volume but take the container’s shape; molecules slide past each other. Gases fill their container and are easily compressed because molecules are far apart. Pressure P = F/A (N/m2 = Pa). Density ρ = m/V; relative density (specific gravity) = ρ/ρwater. Absolute pressure = gauge pressure + atmospheric pressure. Pressure units can be converted (1 atm = 101,325 Pa = 760 mmHg).",
+ "keyPoints": [
+  "Solids resist compression; liquids are almost incompressible; gases are easily compressed.",
+  "P = F/A; SI unit Pa (N/m2).",
+  "Density ρ = m/V; relative density = ρ/ρwater.",
+  "Absolute = gauge + atmospheric pressure."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Fluid statics. Solids keep their shape and volume and resist compression (atoms fixed near equilibrium). Liquids keep volume but take the container’s shape; molecules slide past each other. Gases fill their container and are easily compressed because molecules are far apart. Pressure P = F/A (N/m2 = Pa). Density ρ = m/V; relative density (specific gravity) = ρ/ρwater. Absolute pressure = gauge pressure + atmospheric pressure. Pressure units can be converted (1 atm = 101,325 Pa = 760 mmHg)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Gases are easy to compress because their molecules are:",
+   "options": [
+    "packed tightly",
+    "far apart with weak forces",
+    "fixed in place",
+    "bonded together"
+   ],
+   "correctIndex": 1,
+   "back": "far apart with weak forces",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solids resist compression because their atoms are:",
+   "options": [
+    "free to move",
+    "moving at light speed",
+    "relatively fixed distance apart",
+    "absent"
+   ],
+   "correctIndex": 2,
+   "back": "relatively fixed distance apart",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A liquid takes the shape of its container because:",
+   "options": [
+    "it has no mass",
+    "it is a gas",
+    "its atoms are fixed",
+    "its molecules can slide over one another"
+   ],
+   "correctIndex": 3,
+   "back": "its molecules can slide over one another",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas expands until it:",
+   "options": [
+    "fills the entire available space",
+    "freezes",
+    "stays in one corner",
+    "condenses"
+   ],
+   "correctIndex": 0,
+   "back": "fills the entire available space",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure is defined as:",
+   "options": [
+    "force per unit area, P = F/A",
+    "energy per time",
+    "mass per volume",
+    "force times area"
+   ],
+   "correctIndex": 0,
+   "back": "force per unit area, P = F/A",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of pressure is:",
+   "options": [
+    "watt",
+    "newton",
+    "joule",
+    "pascal (Pa), N/m2"
+   ],
+   "correctIndex": 3,
+   "back": "pascal (Pa), N/m2",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "1 atmosphere equals:",
+   "options": [
+    "101,325 Pa",
+    "1,000 Pa",
+    "1 Pa",
+    "10 Pa"
+   ],
+   "correctIndex": 0,
+   "back": "101,325 Pa",
+   "explanation": "Section 3.1 (unit conversion).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Density is defined as:",
+   "options": [
+    "mass times volume",
+    "force per area",
+    "volume per unit mass",
+    "mass per unit volume, ρ = m/V"
+   ],
+   "correctIndex": 3,
+   "back": "mass per unit volume, ρ = m/V",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Relative density (specific gravity) is:",
+   "options": [
+    "density of substance ÷ density of water",
+    "pressure ÷ density",
+    "density of water ÷ density of substance",
+    "mass ÷ volume of substance only"
+   ],
+   "correctIndex": 0,
+   "back": "density of substance ÷ density of water",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Absolute pressure equals:",
+   "options": [
+    "gauge pressure minus atmospheric pressure",
+    "atmospheric pressure only",
+    "gauge pressure plus atmospheric pressure",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "gauge pressure plus atmospheric pressure",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gauge pressure is measured relative to:",
+   "options": [
+    "vacuum",
+    "atmospheric pressure",
+    "absolute zero",
+    "zero mass"
+   ],
+   "correctIndex": 1,
+   "back": "atmospheric pressure",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solid has:",
+   "options": [
+    "no shape",
+    "zero density",
+    "definite shape and definite volume",
+    "no volume"
+   ],
+   "correctIndex": 2,
+   "back": "definite shape and definite volume",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Liquids are almost:",
+   "options": [
+    "incompressible",
+    "gases",
+    "very compressible",
+    "plasma"
+   ],
+   "correctIndex": 0,
+   "back": "incompressible",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a liquid, molecules are held together by:",
+   "options": [
+    "gravity only",
+    "magnetic force",
+    "nuclear force",
+    "mutual attraction"
+   ],
+   "correctIndex": 3,
+   "back": "mutual attraction",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of water is about:",
+   "options": [
+    "1 kg/m3",
+    "100 kg/m3",
+    "1000 kg/m3",
+    "10,000 kg/m3"
+   ],
+   "correctIndex": 2,
+   "back": "1000 kg/m3",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance with relative density 2 has density:",
+   "options": [
+    "2 kg/m3",
+    "2000 kg/m3 (if water is 1000 kg/m3)",
+    "500 kg/m3",
+    "0.5 kg/m3"
+   ],
+   "correctIndex": 1,
+   "back": "2000 kg/m3 (if water is 1000 kg/m3)",
+   "explanation": "Section 3.1 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A force of 100 N acts on an area of 0.5 m2. The pressure is:",
+   "options": [
+    "200 Pa",
+    "50 Pa",
+    "0.005 Pa",
+    "5000 Pa"
+   ],
+   "correctIndex": 0,
+   "back": "200 Pa",
+   "explanation": "Section 3.1 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the area is halved for the same force, pressure:",
+   "options": [
+    "halves",
+    "becomes zero",
+    "doubles",
+    "stays same"
+   ],
+   "correctIndex": 2,
+   "back": "doubles",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solids, liquids and gases differ mainly in:",
+   "options": [
+    "their taste",
+    "the spacing and freedom of their particles",
+    "their colour",
+    "their smell"
+   ],
+   "correctIndex": 1,
+   "back": "the spacing and freedom of their particles",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gas atoms collide with one another and with walls, which is why gases:",
+   "options": [
+    "have zero pressure",
+    "exert pressure",
+    "cannot flow",
+    "are solid"
+   ],
+   "correctIndex": 1,
+   "back": "exert pressure",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Liquids do not spring back after deformation because their atoms:",
+   "options": [
+    "are fixed",
+    "have no motion",
+    "are free to slide and change neighbours",
+    "are bonded rigidly"
+   ],
+   "correctIndex": 2,
+   "back": "are free to slide and change neighbours",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.1 compares compressibility of:",
+   "options": [
+    "metals and wood",
+    "gases and liquids using syringes",
+    "coal and ice",
+    "paper and glass"
+   ],
+   "correctIndex": 1,
+   "back": "gases and liquids using syringes",
+   "explanation": "Activity 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compressibility”?",
+   "options": [
+    "ability to change colour",
+    "ability to conduct",
+    "ability to reduce volume under pressure",
+    "ability to increase volume"
+   ],
+   "correctIndex": 2,
+   "back": "ability to reduce volume under pressure",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fluid”?",
+   "options": [
+    "a vacuum",
+    "a substance that flows (liquid or gas)",
+    "a magnet",
+    "a rigid solid"
+   ],
+   "correctIndex": 1,
+   "back": "a substance that flows (liquid or gas)",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pascal”?",
+   "options": [
+    "kg·m/s",
+    "N/m2",
+    "J/s",
+    "N·m"
+   ],
+   "correctIndex": 1,
+   "back": "N/m2",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atmospheric pressure”?",
+   "options": [
+    "pressure of the air around the Earth",
+    "pressure in a dam",
+    "pressure in a tyre",
+    "pressure inside a balloon"
+   ],
+   "correctIndex": 0,
+   "back": "pressure of the air around the Earth",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vacuum”?",
+   "options": [
+    "a full container",
+    "space with no matter",
+    "a solid",
+    "a liquid"
+   ],
+   "correctIndex": 1,
+   "back": "space with no matter",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “specific gravity”?",
+   "options": [
+    "relative density",
+    "specific heat",
+    "gravitational acceleration",
+    "specific volume"
+   ],
+   "correctIndex": 0,
+   "back": "relative density",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molecular spacing in gases”?",
+   "options": [
+    "equal to molecular size",
+    "large compared with molecular size",
+    "zero",
+    "smaller than molecular size"
+   ],
+   "correctIndex": 1,
+   "back": "large compared with molecular size",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molecular spacing in solids”?",
+   "options": [
+    "gaseous",
+    "very far apart",
+    "random",
+    "close, held near fixed positions"
+   ],
+   "correctIndex": 3,
+   "back": "close, held near fixed positions",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure conversion”?",
+   "options": [
+    "changing time units",
+    "changing mass units",
+    "changing units of pressure",
+    "changing energy units"
+   ],
+   "correctIndex": 2,
+   "back": "changing units of pressure",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mmHg”?",
+   "options": [
+    "a time unit",
+    "a mass unit",
+    "a volume unit",
+    "millimetres of mercury, a pressure unit"
+   ],
+   "correctIndex": 3,
+   "back": "millimetres of mercury, a pressure unit",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “barometer” reading?",
+   "options": [
+    "temperature only",
+    "atmospheric pressure",
+    "density of water only",
+    "speed only"
+   ],
+   "correctIndex": 1,
+   "back": "atmospheric pressure",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isolated container”?",
+   "options": [
+    "leaky tank",
+    "open pot",
+    "container that does not exchange matter",
+    "porous wall"
+   ],
+   "correctIndex": 2,
+   "back": "container that does not exchange matter",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solid expansion”?",
+   "options": [
+    "no change",
+    "decrease in mass",
+    "increase in mass",
+    "increase in size with heat"
+   ],
+   "correctIndex": 3,
+   "back": "increase in size with heat",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “liquid flow”?",
+   "options": [
+    "molecules sliding past each other",
+    "molecules locked in place",
+    "molecules absent",
+    "molecules frozen"
+   ],
+   "correctIndex": 0,
+   "back": "molecules sliding past each other",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gas compression”?",
+   "options": [
+    "reducing gas volume by applying pressure",
+    "freezing gas",
+    "dissolving gas",
+    "increasing gas volume"
+   ],
+   "correctIndex": 0,
+   "back": "reducing gas volume by applying pressure",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solid stress resistance”?",
+   "options": [
+    "ability to evaporate",
+    "ability to resist deformation",
+    "ability to dissolve",
+    "ability to flow"
+   ],
+   "correctIndex": 1,
+   "back": "ability to resist deformation",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interparticle forces in gases”?",
+   "options": [
+    "very strong always",
+    "magnetic only",
+    "absent always",
+    "very weak except during collisions"
+   ],
+   "correctIndex": 3,
+   "back": "very weak except during collisions",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interparticle forces in liquids”?",
+   "options": [
+    "absent",
+    "stronger than solids",
+    "equal to gases",
+    "weaker than solids but stronger than gases"
+   ],
+   "correctIndex": 3,
+   "back": "weaker than solids but stronger than gases",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “density of gases”?",
+   "options": [
+    "higher than solids",
+    "much lower than liquids and solids",
+    "equal to water",
+    "infinite"
+   ],
+   "correctIndex": 1,
+   "back": "much lower than liquids and solids",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solids maintain their shape”?",
+   "options": [
+    "solids flow",
+    "solids have fixed shape",
+    "solids have no shape",
+    "solids expand infinitely"
+   ],
+   "correctIndex": 1,
+   "back": "solids have fixed shape",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “PhET simulation”?",
+   "options": [
+    "a textbook chapter",
+    "a chemical titration",
+    "a physical experiment",
+    "an interactive online simulation for states of matter"
+   ],
+   "correctIndex": 3,
+   "back": "an interactive online simulation for states of matter",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gases are easy to compress because their molecules are far apart.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Liquids keep the shape of their container.",
+   "back": "False",
+   "explanation": "Liquids take the container shape but keep their volume.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pressure is force divided by ______.",
+   "back": "area",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 1 atm to kPa.",
+   "back": "1 atm = 101,325 Pa = 101.3 kPa.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is relative density?",
+   "back": "the ratio of a substance density to the density of water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is gauge pressure?",
+   "back": "pressure measured relative to atmospheric pressure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pressure of 2 atm equals about:",
+   "options": [
+    "20.265 kPa",
+    "2 kPa",
+    "202.65 kPa",
+    "2026.5 kPa"
+   ],
+   "correctIndex": 2,
+   "back": "202.65 kPa",
+   "explanation": "Section 3.1 (calculation).",
+   "difficulty": "medium"
+  }
+ ]
+}

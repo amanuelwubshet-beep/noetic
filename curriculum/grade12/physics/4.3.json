@@ -1,0 +1,668 @@
+{
+ "summary": "Current and magnetism. Whenever a current flows through a conductor a magnetic field is produced (basis of the electromagnet). A compass near a current-carrying wire points along the field lines; the field stops when the current is off. Ampère’s law: the magnetic field from a current is proportional to the current, with the permeability of free space μ0 as constant. For a long straight wire, B = μ0 I / (2π r), with μ0 = 4π × 10–7 T·m/A. The SI unit of B is the tesla (T); 1 T = 10^4 gauss (G). The field forms circular loops around the wire; the field falls with distance and rises with current. Example: I = 2 A at r = 0.02 m gives B = 2 × 10–5 T.",
+ "keyPoints": [
+  "Current produces a magnetic field.",
+  "B = μ0 I / (2π r) for a long straight wire.",
+  "μ0 = 4π × 10–7 T·m/A.",
+  "1 T = 10^4 G."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Current and magnetism. Whenever a current flows through a conductor a magnetic field is produced (basis of the electromagnet). A compass near a current-carrying wire points along the field lines; the field stops when the current is off. Ampère’s law: the magnetic field from a current is proportional to the current, with the permeability of free space μ0 as constant. For a long straight wire, B = μ0 I / (2π r), with μ0 = 4π × 10–7 T·m/A. The SI unit of B is the tesla (T); 1 T = 10^4 gauss (G). The field forms circular loops around the wire; the field falls with distance and rises with current. Example: I = 2 A at r = 0.02 m gives B = 2 × 10–5 T."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A current in a conductor produces:",
+   "options": [
+    "a magnetic field around it",
+    "sound only",
+    "heat only",
+    "an electric field only"
+   ],
+   "correctIndex": 0,
+   "back": "a magnetic field around it",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The basis of an electromagnet is:",
+   "options": [
+    "the magnetic field produced by a current",
+    "gravity",
+    "permanent magnetisation",
+    "radioactivity"
+   ],
+   "correctIndex": 0,
+   "back": "the magnetic field produced by a current",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When the current is switched off, the magnetic field:",
+   "options": [
+    "doubles",
+    "moves",
+    "disappears",
+    "stays forever"
+   ],
+   "correctIndex": 2,
+   "back": "disappears",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field around a long straight current-carrying wire forms:",
+   "options": [
+    "a spiral only",
+    "circular loops around the wire",
+    "straight lines along the wire only",
+    "no pattern"
+   ],
+   "correctIndex": 1,
+   "back": "circular loops around the wire",
+   "explanation": "Section 4.3, Figure 4.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a long straight wire, the magnetic field at distance r is:",
+   "options": [
+    "B = μ0 I r / 2π",
+    "B = 2π r / (μ0 I)",
+    "B = μ0 / (I r)",
+    "B = μ0 I / (2π r)"
+   ],
+   "correctIndex": 3,
+   "back": "B = μ0 I / (2π r)",
+   "explanation": "Equation 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The permeability of free space μ0 equals:",
+   "options": [
+    "4π × 10^7 T·m/A",
+    "4π × 10–7 T·m/A",
+    "2π × 10–3 T·m/A",
+    "1 T·m/A"
+   ],
+   "correctIndex": 1,
+   "back": "4π × 10–7 T·m/A",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of magnetic field is the:",
+   "options": [
+    "weber only",
+    "tesla (T)",
+    "henry only",
+    "gauss only"
+   ],
+   "correctIndex": 1,
+   "back": "tesla (T)",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "1 tesla equals:",
+   "options": [
+    "10 gauss",
+    "10^4 gauss",
+    "1 gauss",
+    "10^–4 gauss"
+   ],
+   "correctIndex": 1,
+   "back": "10^4 gauss",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "As the current increases, the magnetic field around a wire:",
+   "options": [
+    "increases proportionally",
+    "stays the same",
+    "decreases",
+    "becomes zero"
+   ],
+   "correctIndex": 0,
+   "back": "increases proportionally",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "As distance from a wire increases, the magnetic field:",
+   "options": [
+    "becomes infinite",
+    "stays the same",
+    "decreases",
+    "increases"
+   ],
+   "correctIndex": 2,
+   "back": "decreases",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ampère’s law states the field is proportional to:",
+   "options": [
+    "the resistance only",
+    "the current, with μ0 as the constant",
+    "the voltage only",
+    "the mass only"
+   ],
+   "correctIndex": 1,
+   "back": "the current, with μ0 as the constant",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass near a current-carrying wire:",
+   "options": [
+    "points at random",
+    "points along the wire always",
+    "points along the magnetic field lines",
+    "points at the current source only"
+   ],
+   "correctIndex": 2,
+   "back": "points along the magnetic field lines",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Calculate B at r = 0.02 m for I = 2 A (μ0 = 4π × 10–7):",
+   "options": [
+    "2 × 10–5 T",
+    "2 × 10–7 T",
+    "1 × 10–5 T",
+    "4 × 10–5 T"
+   ],
+   "correctIndex": 0,
+   "back": "2 × 10–5 T",
+   "explanation": "Section 4.3 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "At r = 0.1 m for I = 5 A, B is:",
+   "options": [
+    "2 × 10–6 T",
+    "1 × 10–3 T",
+    "5 × 10–5 T",
+    "1 × 10–5 T"
+   ],
+   "correctIndex": 3,
+   "back": "1 × 10–5 T",
+   "explanation": "Section 4.3 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the current while keeping r constant:",
+   "options": [
+    "doubles B",
+    "quadruples B",
+    "keeps B the same",
+    "halves B"
+   ],
+   "correctIndex": 0,
+   "back": "doubles B",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the distance while keeping I constant:",
+   "options": [
+    "doubles B",
+    "keeps B the same",
+    "halves B",
+    "quadruples B"
+   ],
+   "correctIndex": 2,
+   "back": "halves B",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field of a straight wire is:",
+   "options": [
+    "a mass",
+    "a vector with magnitude and direction",
+    "a scalar only",
+    "a colour"
+   ],
+   "correctIndex": 1,
+   "back": "a vector with magnitude and direction",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The other common unit of magnetic field is:",
+   "options": [
+    "volt (V)",
+    "gauss (G)",
+    "henry (H)",
+    "ohm (Ω)"
+   ],
+   "correctIndex": 1,
+   "back": "gauss (G)",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field pattern of a wire in Figure 4.8 is:",
+   "options": [
+    "linear",
+    "parabolic",
+    "random",
+    "circular"
+   ],
+   "correctIndex": 3,
+   "back": "circular",
+   "explanation": "Figure 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electricity and magnetism are connected because:",
+   "options": [
+    "magnets consume electricity",
+    "moving charges produce magnetic fields",
+    "they are unrelated",
+    "magnets produce electric charges only"
+   ],
+   "correctIndex": 1,
+   "back": "moving charges produce magnetic fields",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Ampère’s law”?",
+   "options": [
+    "relation between mass and weight",
+    "relation between sound and pitch",
+    "relation between heat and temperature",
+    "relation between current and magnetic field around it"
+   ],
+   "correctIndex": 3,
+   "back": "relation between current and magnetic field around it",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “permeability of free space”?",
+   "options": [
+    "constant for mass",
+    "constant linking magnetic field to current",
+    "constant for pressure",
+    "constant for gravity"
+   ],
+   "correctIndex": 1,
+   "back": "constant linking magnetic field to current",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current-carrying conductor”?",
+   "options": [
+    "a wire through which charge flows",
+    "a vacuum",
+    "a gas",
+    "an insulator"
+   ],
+   "correctIndex": 0,
+   "back": "a wire through which charge flows",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “battery in a current loop”?",
+   "options": [
+    "iron core",
+    "source of electromotive force",
+    "permanent magnet",
+    "magnetic material"
+   ],
+   "correctIndex": 1,
+   "back": "source of electromotive force",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “right-hand rule”?",
+   "options": [
+    "rule giving colour",
+    "rule giving mass",
+    "rule giving direction of magnetic field around a current",
+    "rule giving time"
+   ],
+   "correctIndex": 2,
+   "back": "rule giving direction of magnetic field around a current",
+   "explanation": "Section 4.3 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gauss”?",
+   "options": [
+    "CGS unit of magnetic field",
+    "SI unit of charge",
+    "SI unit of mass",
+    "unit of temperature"
+   ],
+   "correctIndex": 0,
+   "back": "CGS unit of magnetic field",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “B field strength near wire”?",
+   "options": [
+    "independent of distance",
+    "infinite",
+    "decreases with distance",
+    "increases with distance"
+   ],
+   "correctIndex": 2,
+   "back": "decreases with distance",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solenoid”?",
+   "options": [
+    "a wooden rod",
+    "a glass tube",
+    "coil of wire producing a magnetic field inside",
+    "a flat plate"
+   ],
+   "correctIndex": 2,
+   "back": "coil of wire producing a magnetic field inside",
+   "explanation": "Section 4.3 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current direction reversal”?",
+   "options": [
+    "reverses magnetic field direction",
+    "doubles field",
+    "changes field magnitude only",
+    "removes field"
+   ],
+   "correctIndex": 0,
+   "back": "reverses magnetic field direction",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field of a long straight wire”?",
+   "options": [
+    "B proportional to I and inversely proportional to r",
+    "B proportional to r",
+    "B independent of I",
+    "B proportional to r2"
+   ],
+   "correctIndex": 0,
+   "back": "B proportional to I and inversely proportional to r",
+   "explanation": "Equation 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compass deflection”?",
+   "options": [
+    "evidence of heat",
+    "evidence of mass",
+    "evidence of magnetic field from current",
+    "evidence of sound"
+   ],
+   "correctIndex": 2,
+   "back": "evidence of magnetic field from current",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnet on/off”?",
+   "options": [
+    "magnetism from gravity",
+    "magnetism controlled by current",
+    "magnetism fixed forever",
+    "magnetism from heat"
+   ],
+   "correctIndex": 1,
+   "back": "magnetism controlled by current",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “SI unit”?",
+   "options": [
+    "unit of smell",
+    "old imperial unit",
+    "International System unit",
+    "unit of colour"
+   ],
+   "correctIndex": 2,
+   "back": "International System unit",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metre”?",
+   "options": [
+    "unit of time",
+    "unit of field",
+    "unit of length",
+    "unit of mass"
+   ],
+   "correctIndex": 2,
+   "back": "unit of length",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ampere”?",
+   "options": [
+    "unit of current",
+    "unit of pressure",
+    "unit of field",
+    "unit of charge"
+   ],
+   "correctIndex": 0,
+   "back": "unit of current",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wire distance r”?",
+   "options": [
+    "mass of wire",
+    "perpendicular distance from wire",
+    "length of wire",
+    "colour of wire"
+   ],
+   "correctIndex": 1,
+   "back": "perpendicular distance from wire",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current through wire”?",
+   "options": [
+    "colour of wire",
+    "rate of charge flow",
+    "weight of wire",
+    "volume of wire"
+   ],
+   "correctIndex": 1,
+   "back": "rate of charge flow",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “circular field pattern”?",
+   "options": [
+    "random dots",
+    "concentric circles around wire",
+    "spirals",
+    "straight lines"
+   ],
+   "correctIndex": 1,
+   "back": "concentric circles around wire",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic effect of current”?",
+   "options": [
+    "Oersted’s discovery (current deflects compass)",
+    "sound deflecting compass",
+    "light deflecting compass",
+    "gravity deflecting compass"
+   ],
+   "correctIndex": 0,
+   "back": "Oersted’s discovery (current deflects compass)",
+   "explanation": "Section 4.3 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic field from DC”?",
+   "options": [
+    "changing field only",
+    "steady magnetic field from steady current",
+    "random field",
+    "zero field"
+   ],
+   "correctIndex": 1,
+   "back": "steady magnetic field from steady current",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wire loop”?",
+   "options": [
+    "open path",
+    "vacuum",
+    "gas",
+    "closed path for current"
+   ],
+   "correctIndex": 3,
+   "back": "closed path for current",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A current-carrying wire produces a magnetic field.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic field of a wire increases with distance.",
+   "back": "False",
+   "explanation": "It decreases with distance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "1 tesla equals 10,000 gauss.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a long straight wire, B = μ0 I / (2π ______).",
+   "back": "r",
+   "explanation": "Equation 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of magnetic field is the ______.",
+   "back": "tesla",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Ampère’s law in brief?",
+   "back": "the magnetic field from a current is proportional to the current.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A wire carries 10 A. Find B at r = 0.05 m (μ0 = 4π × 10–7).",
+   "back": "B = μ0 I /(2π r) = 4π×10–7×10 /(2π×0.05) = 4×10–5 T.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using B = μ0 I/(2πr) with I = 10 A and r = 0.05 m, B equals:",
+   "options": [
+    "4 × 10–7 T",
+    "2 × 10–5 T",
+    "4 × 10–5 T",
+    "8 × 10–5 T"
+   ],
+   "correctIndex": 2,
+   "back": "4 × 10–5 T",
+   "explanation": "Section 4.3 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass deflects near a current-carrying wire because:",
+   "options": [
+    "the wire is insulated",
+    "the wire is heavy",
+    "the wire produces a magnetic field",
+    "the wire is hot"
+   ],
+   "correctIndex": 2,
+   "back": "the wire produces a magnetic field",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

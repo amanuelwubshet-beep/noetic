@@ -1,0 +1,593 @@
+{
+ "summary": "Electrochemistry is the field that interconverts electrical and chemical energy. Batteries convert chemical energy into electricity; electrolysis uses electricity to drive chemical change. Electricity is like water flowing through a pipe, and substances must have mobile charged particles to conduct.",
+ "keyPoints": [
+  "Electrochemistry: electrical ↔ chemical.",
+  "Batteries: chemical → electrical.",
+  "Electrolysis: electrical → chemical.",
+  "Conduction needs mobile charges."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The practical side of electrochemistry: batteries, electrolysis and the analogy of electricity as flowing water."
+  },
+  {
+   "heading": "Electricity analogy",
+   "body": "Electric current is like water flow through a pipe: charges move through a conductor when pushed by a source."
+  },
+  {
+   "heading": "Batteries",
+   "body": "Hand and car batteries convert chemical energy into electrical energy through redox reactions."
+  },
+  {
+   "heading": "Electrolysis",
+   "body": "Electrical energy drives a chemical change, such as splitting water or molten salts."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Confusing batteries with generators (batteries are chemical). 2. Thinking electrolysis produces electricity. 3. Forgetting that charge must be mobile."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electricity flowing through a wire is analogous to:",
+   "options": [
+    "Sound waves",
+    "Light beaming",
+    "Heat moving",
+    "Water flowing through a pipe"
+   ],
+   "correctIndex": 3,
+   "back": "Water flowing through a pipe",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery stores:",
+   "options": [
+    "Electrical energy only",
+    "Sound only",
+    "Heat only",
+    "Chemical energy that it converts to electrical energy"
+   ],
+   "correctIndex": 3,
+   "back": "Chemical energy that it converts to electrical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy change in a battery during discharge is:",
+   "options": [
+    "Chemical energy to electrical energy",
+    "Light to sound",
+    "Heat to light",
+    "Electrical to chemical"
+   ],
+   "correctIndex": 0,
+   "back": "Chemical energy to electrical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Devices that generate electrical energy include:",
+   "options": [
+    "Batteries and generators",
+    "Insulators",
+    "Resistors only",
+    "Bulbs only"
+   ],
+   "correctIndex": 0,
+   "back": "Batteries and generators",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Uses of electrical energy include:",
+   "options": [
+    "Only printing",
+    "Lighting, heating and running machines",
+    "Only drinking water",
+    "Only cooking food"
+   ],
+   "correctIndex": 1,
+   "back": "Lighting, heating and running machines",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrochemical cells generate electricity from:",
+   "options": [
+    "Melting only",
+    "Filtration",
+    "Redox reactions",
+    "Condensation"
+   ],
+   "correctIndex": 2,
+   "back": "Redox reactions",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis requires:",
+   "options": [
+    "No current",
+    "A natural current only",
+    "An external electrical supply",
+    "A magnet"
+   ],
+   "correctIndex": 2,
+   "back": "An external electrical supply",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a car battery, the energy change is:",
+   "options": [
+    "Chemical to electrical",
+    "Heat to light",
+    "Electrical to chemical only",
+    "Light to sound"
+   ],
+   "correctIndex": 0,
+   "back": "Chemical to electrical",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Batteries convert chemical energy to electrical energy.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolysis converts electrical energy to chemical energy.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hand and car batteries convert ______ energy to electricity.",
+   "back": "chemical",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a battery an example of electrochemistry?",
+   "back": "Because a chemical reaction inside it generates an electric current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two uses of electrical energy.",
+   "back": "Lighting and running machines (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a battery provide?",
+   "back": "Electrical energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does electrolysis need?",
+   "back": "An electrical supply.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the analogy used for electricity?",
+   "options": [
+    "Air in a room",
+    "Light in a tube",
+    "Gas flow in a balloon",
+    "Water flow in a pipe"
+   ],
+   "correctIndex": 3,
+   "back": "Water flow in a pipe",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process generates electricity from chemical reactions?",
+   "options": [
+    "A galvanic (voltaic) cell",
+    "Electrolysis",
+    "Distillation",
+    "Filtration"
+   ],
+   "correctIndex": 0,
+   "back": "A galvanic (voltaic) cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals can conduct electricity and heat.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do metals conduct?",
+   "back": "Electricity and heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrochemistry links:",
+   "options": [
+    "Electrical and chemical energy",
+    "Light and gravity",
+    "Mass and volume",
+    "Heat and sound"
+   ],
+   "correctIndex": 0,
+   "back": "Electrical and chemical energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field studying electricity-driven chemical change is:",
+   "options": [
+    "Electrochemistry",
+    "Organic chemistry",
+    "Biochemistry",
+    "Nuclear chemistry"
+   ],
+   "correctIndex": 0,
+   "back": "Electrochemistry",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery is a:",
+   "options": [
+    "Source of electrical energy from chemical reactions",
+    "Magnet",
+    "Insulator",
+    "Source of heat only"
+   ],
+   "correctIndex": 0,
+   "back": "Source of electrical energy from chemical reactions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dry cell converts:",
+   "options": [
+    "Sound into heat",
+    "Heat into light",
+    "Electrical into chemical",
+    "Chemical energy into electrical energy"
+   ],
+   "correctIndex": 3,
+   "back": "Chemical energy into electrical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rechargeable battery during charging converts:",
+   "options": [
+    "Heat into light",
+    "Chemical into electrical",
+    "Light into sound",
+    "Electrical energy into chemical energy"
+   ],
+   "correctIndex": 3,
+   "back": "Electrical energy into chemical energy",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery during use converts:",
+   "options": [
+    "Chemical energy into electrical energy",
+    "Sound into light",
+    "Electrical into chemical",
+    "Light into electricity only"
+   ],
+   "correctIndex": 0,
+   "back": "Chemical energy into electrical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrolytic cell uses:",
+   "options": [
+    "Electrical energy to drive a non-spontaneous reaction",
+    "No energy",
+    "Light only",
+    "Chemical energy to produce electricity"
+   ],
+   "correctIndex": 0,
+   "back": "Electrical energy to drive a non-spontaneous reaction",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A galvanic (voltaic) cell produces:",
+   "options": [
+    "Electricity from a spontaneous redox reaction",
+    "Heat only",
+    "Nothing",
+    "Light only"
+   ],
+   "correctIndex": 0,
+   "back": "Electricity from a spontaneous redox reaction",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electricity in a home comes from:",
+   "options": [
+    "Insulators",
+    "Magnets only",
+    "Generators that convert mechanical energy to electricity",
+    "Batteries only"
+   ],
+   "correctIndex": 2,
+   "back": "Generators that convert mechanical energy to electricity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis of water produces:",
+   "options": [
+    "Carbon dioxide and water",
+    "Hydrogen and oxygen",
+    "Sodium and chlorine",
+    "Only nitrogen"
+   ],
+   "correctIndex": 1,
+   "back": "Hydrogen and oxygen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis of molten NaCl produces:",
+   "options": [
+    "Sodium and chlorine gas",
+    "Carbon",
+    "Hydrogen and oxygen",
+    "Water"
+   ],
+   "correctIndex": 0,
+   "back": "Sodium and chlorine gas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy in electrolysis comes from:",
+   "options": [
+    "The chemical itself",
+    "Nuclear decay",
+    "An external source of electricity",
+    "The surroundings only"
+   ],
+   "correctIndex": 2,
+   "back": "An external source of electricity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Galvanic cells have:",
+   "options": [
+    "A vacuum",
+    "No electrodes",
+    "Only one electrode",
+    "Two electrodes in electrolyte"
+   ],
+   "correctIndex": 3,
+   "back": "Two electrodes in electrolyte",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrodes are:",
+   "options": [
+    "Insulators",
+    "Gases",
+    "Acids",
+    "Conductors through which current enters or leaves a cell"
+   ],
+   "correctIndex": 3,
+   "back": "Conductors through which current enters or leaves a cell",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolyte is:",
+   "options": [
+    "A metal",
+    "A gas",
+    "A substance (liquid or solution) that conducts through ions",
+    "A vacuum"
+   ],
+   "correctIndex": 2,
+   "back": "A substance (liquid or solution) that conducts through ions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The anode in electrolysis is where:",
+   "options": [
+    "No reaction",
+    "Reduction occurs",
+    "Oxidation occurs",
+    "Gas is formed only"
+   ],
+   "correctIndex": 2,
+   "back": "Oxidation occurs",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The cathode in electrolysis is where:",
+   "options": [
+    "Water is formed",
+    "Reduction occurs",
+    "No reaction",
+    "Oxidation occurs"
+   ],
+   "correctIndex": 1,
+   "back": "Reduction occurs",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Uses of electrochemistry include:",
+   "options": [
+    "Batteries, electroplating and metal extraction",
+    "Only painting walls",
+    "Only cooking",
+    "Only printing"
+   ],
+   "correctIndex": 0,
+   "back": "Batteries, electroplating and metal extraction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electroplating deposits:",
+   "options": [
+    "Gas onto metal",
+    "Water onto glass",
+    "A metal layer onto an object using electrolysis",
+    "Salt onto wood"
+   ],
+   "correctIndex": 2,
+   "back": "A metal layer onto an object using electrolysis",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lightning batteries and the analogy show that:",
+   "options": [
+    "Batteries are insulators",
+    "Batteries make heat only",
+    "Electricity cannot be stored",
+    "Chemical energy stored can be converted to electricity"
+   ],
+   "correctIndex": 3,
+   "back": "Chemical energy stored can be converted to electricity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolysis requires an electrical supply.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Galvanic cells produce electricity.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A battery stores electrical energy as electricity.",
+   "back": "False",
+   "explanation": "It stores chemical energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electroplating uses electrolysis.",
+   "back": "True",
+   "explanation": "Electrochemical process.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation occurs at the anode in electrolysis.",
+   "back": "True",
+   "explanation": "Section 4.2.1 extension.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reduction occurs at the cathode in electrolysis.",
+   "back": "True",
+   "explanation": "Standard electrochemistry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrolysis converts ______ energy into chemical energy.",
+   "back": "electrical",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A galvanic cell converts chemical energy into ______ energy.",
+   "back": "electrical",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In electrolysis of water, the gases produced are hydrogen and ______.",
+   "back": "oxygen",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrodes that receive electrons are ______.",
+   "back": "cathodes",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an electrolyte?",
+   "back": "A substance that conducts electricity through movement of ions.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,661 @@
+{
+ "summary": "Magnets and magnetic fields. A magnet creates a magnetic field, the region where magnetic force acts. Every magnet has a north and a south pole; like poles repel and unlike poles attract. Magnetic poles always occur in pairs: cutting a magnet always gives pieces with both poles. Permanent magnets keep their magnetism; electromagnets (a coil around an iron core) are magnetic only while current flows. The Earth behaves like a giant bar magnet, with its magnetic north near the geographic south; a compass aligns with the field. Magnetic fields come from moving charges (currents) and magnetic materials; electric fields surround charges.",
+ "keyPoints": [
+  "Like poles repel; unlike poles attract.",
+  "Magnetic poles always come in pairs (no isolated poles).",
+  "Permanent magnets vs electromagnets (current on, magnetism on).",
+  "Earth is a giant magnet; a compass aligns with the field."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Magnets and magnetic fields. A magnet creates a magnetic field, the region where magnetic force acts. Every magnet has a north and a south pole; like poles repel and unlike poles attract. Magnetic poles always occur in pairs: cutting a magnet always gives pieces with both poles. Permanent magnets keep their magnetism; electromagnets (a coil around an iron core) are magnetic only while current flows. The Earth behaves like a giant bar magnet, with its magnetic north near the geographic south; a compass aligns with the field. Magnetic fields come from moving charges (currents) and magnetic materials; electric fields surround charges."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Like magnetic poles:",
+   "options": [
+    "fuse together",
+    "repel each other",
+    "have no force",
+    "attract each other"
+   ],
+   "correctIndex": 1,
+   "back": "repel each other",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unlike magnetic poles (N and S):",
+   "options": [
+    "repel each other",
+    "have no force",
+    "attract each other",
+    "cancel completely"
+   ],
+   "correctIndex": 2,
+   "back": "attract each other",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnetic field is:",
+   "options": [
+    "a gravitational field",
+    "the region around a magnet or moving charge where magnetic force acts",
+    "a heat flow",
+    "a sound wave"
+   ],
+   "correctIndex": 1,
+   "back": "the region around a magnet or moving charge where magnetic force acts",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When a bar magnet is cut in half:",
+   "options": [
+    "one piece has only N and the other only S",
+    "the pieces become electric charges",
+    "each piece has both a north and a south pole",
+    "both pieces lose magnetism"
+   ],
+   "correctIndex": 2,
+   "back": "each piece has both a north and a south pole",
+   "explanation": "Section 4.1 and brainstorming 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unlike electric charges, magnetic poles:",
+   "options": [
+    "can be isolated easily",
+    "cannot be isolated",
+    "are always positive",
+    "repel regardless"
+   ],
+   "correctIndex": 1,
+   "back": "cannot be isolated",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A permanent magnet:",
+   "options": [
+    "needs a battery always",
+    "has no poles",
+    "keeps its magnetism for a long time once magnetised",
+    "loses magnetism when current stops"
+   ],
+   "correctIndex": 2,
+   "back": "keeps its magnetism for a long time once magnetised",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electromagnet generates a magnetic field only when:",
+   "options": [
+    "an electric current flows through its coil",
+    "it is cut",
+    "it is dropped",
+    "it is cold"
+   ],
+   "correctIndex": 0,
+   "back": "an electric current flows through its coil",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The iron core in an electromagnet:",
+   "options": [
+    "makes the coil electric",
+    "removes the current",
+    "increases the strength of the magnetic field",
+    "reduces the magnetic field"
+   ],
+   "correctIndex": 2,
+   "back": "increases the strength of the magnetic field",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field behaves like:",
+   "options": [
+    "a heat source",
+    "a giant bar magnet inside the Earth",
+    "a lens",
+    "a battery"
+   ],
+   "correctIndex": 1,
+   "back": "a giant bar magnet inside the Earth",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic north pole of Earth corresponds to:",
+   "options": [
+    "the geographic North Pole",
+    "the equator",
+    "the Atlantic Ocean",
+    "the geographic South Pole"
+   ],
+   "correctIndex": 3,
+   "back": "the geographic South Pole",
+   "explanation": "Section 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass needle aligns with:",
+   "options": [
+    "the north–south direction of Earth’s magnetic field",
+    "the vertical direction",
+    "random directions",
+    "the east–west direction"
+   ],
+   "correctIndex": 0,
+   "back": "the north–south direction of Earth’s magnetic field",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic fields are produced by:",
+   "options": [
+    "moving electric charges (currents) and magnetic materials",
+    "gravity",
+    "stationary neutrons only",
+    "sound waves"
+   ],
+   "correctIndex": 0,
+   "back": "moving electric charges (currents) and magnetic materials",
+   "explanation": "Section 4.1 and 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Materials strongly attracted to magnets include:",
+   "options": [
+    "wood and glass",
+    "plastic only",
+    "iron, nickel and cobalt",
+    "copper and gold"
+   ],
+   "correctIndex": 2,
+   "back": "iron, nickel and cobalt",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic pole that exerts the strongest force is called:",
+   "options": [
+    "the neutral point",
+    "the core",
+    "the null zone",
+    "the magnetic pole"
+   ],
+   "correctIndex": 3,
+   "back": "the magnetic pole",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnet generates:",
+   "options": [
+    "a magnetic field around it",
+    "a gravitational pull only",
+    "an electric charge",
+    "a sound"
+   ],
+   "correctIndex": 0,
+   "back": "a magnetic field around it",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electromagnets are made of:",
+   "options": [
+    "a solid block of glass",
+    "a plastic sheet",
+    "wire wound into a coil",
+    "a paper roll"
+   ],
+   "correctIndex": 2,
+   "back": "wire wound into a coil",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When the current in an electromagnet is switched off:",
+   "options": [
+    "it explodes",
+    "it becomes gold",
+    "it loses its magnetism",
+    "it becomes permanent"
+   ],
+   "correctIndex": 2,
+   "back": "it loses its magnetism",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a magnetic field, a compass needle points:",
+   "options": [
+    "randomly",
+    "along the field lines",
+    "away from the field",
+    "perpendicular to the field"
+   ],
+   "correctIndex": 1,
+   "back": "along the field lines",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “north pole”?",
+   "options": [
+    "a neutral point",
+    "the south pole",
+    "a charge",
+    "the pole that points toward Earth’s geographic north in a free magnet"
+   ],
+   "correctIndex": 3,
+   "back": "the pole that points toward Earth’s geographic north in a free magnet",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “south pole”?",
+   "options": [
+    "a charge",
+    "the pole attracted to Earth’s geographic north",
+    "a neutral point",
+    "the north pole"
+   ],
+   "correctIndex": 1,
+   "back": "the pole attracted to Earth’s geographic north",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic property”?",
+   "options": [
+    "ability to attract iron and similar materials",
+    "ability to float",
+    "ability to conduct heat",
+    "ability to glow"
+   ],
+   "correctIndex": 0,
+   "back": "ability to attract iron and similar materials",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “permanent magnet”?",
+   "options": [
+    "a coil with current",
+    "magnetised material keeping its magnetism",
+    "a battery",
+    "a resistor"
+   ],
+   "correctIndex": 1,
+   "back": "magnetised material keeping its magnetism",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric field”?",
+   "options": [
+    "region around electric charge where forces act",
+    "region around a magnet only",
+    "region around a heat source",
+    "region around a sound source"
+   ],
+   "correctIndex": 0,
+   "back": "region around electric charge where forces act",
+   "explanation": "Section 4.1 comparison.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic charge”?",
+   "options": [
+    "a neutron",
+    "a photon",
+    "a normal electric charge",
+    "a monopole (does not exist as isolated pole)"
+   ],
+   "correctIndex": 3,
+   "back": "a monopole (does not exist as isolated pole)",
+   "explanation": "Section 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic field strength”?",
+   "options": [
+    "described by colour",
+    "described by temperature",
+    "described by mass",
+    "described by density of field lines"
+   ],
+   "correctIndex": 3,
+   "back": "described by density of field lines",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Earth’s magnetic field origin”?",
+   "options": [
+    "the Moon",
+    "the oceans only",
+    "movements in the molten core",
+    "the atmosphere only"
+   ],
+   "correctIndex": 2,
+   "back": "movements in the molten core",
+   "explanation": "Section 4.1 (general knowledge).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “iron filings pattern”?",
+   "options": [
+    "shows heat flow",
+    "shows sound waves",
+    "shows electric charges",
+    "shows field lines around a magnet"
+   ],
+   "correctIndex": 3,
+   "back": "shows field lines around a magnet",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dipole”?",
+   "options": [
+    "a single pole",
+    "a neutral object",
+    "a charge pair",
+    "a pair of opposite poles"
+   ],
+   "correctIndex": 3,
+   "back": "a pair of opposite poles",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic material”?",
+   "options": [
+    "insulating plastic",
+    "material that is attracted to magnets",
+    "material that repels all magnets",
+    "air"
+   ],
+   "correctIndex": 1,
+   "back": "material that is attracted to magnets",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “a magnet on a fridge”?",
+   "options": [
+    "heater coil",
+    "electromagnet in a lamp",
+    "battery holder",
+    "permanent magnet holding a note"
+   ],
+   "correctIndex": 3,
+   "back": "permanent magnet holding a note",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “core material”?",
+   "options": [
+    "bulb glass",
+    "outer plastic cover",
+    "wire insulation",
+    "material inside a coil that boosts field"
+   ],
+   "correctIndex": 3,
+   "back": "material inside a coil that boosts field",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “permanent magnetisation”?",
+   "options": [
+    "magnetism lost instantly",
+    "magnetism never present",
+    "magnetism only in gases",
+    "retained magnetism after the source is removed"
+   ],
+   "correctIndex": 3,
+   "back": "retained magnetism after the source is removed",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic interaction”?",
+   "options": [
+    "gravity between planets",
+    "force between poles or magnets",
+    "force between neutrons only",
+    "force between electrons only"
+   ],
+   "correctIndex": 1,
+   "back": "force between poles or magnets",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic attraction of iron”?",
+   "options": [
+    "iron repels a magnet",
+    "iron is radioactive",
+    "iron is neutral",
+    "iron is attracted to a magnet"
+   ],
+   "correctIndex": 3,
+   "back": "iron is attracted to a magnet",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compass alignment”?",
+   "options": [
+    "needle spins randomly",
+    "needle is blocked",
+    "needle points upward",
+    "needle lines up with field direction"
+   ],
+   "correctIndex": 3,
+   "back": "needle lines up with field direction",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “geomagnetism”?",
+   "options": [
+    "gravitational field",
+    "sound of the wind",
+    "Earth’s magnetic field",
+    "electric field of clouds"
+   ],
+   "correctIndex": 2,
+   "back": "Earth’s magnetic field",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnet strength control”?",
+   "options": [
+    "by changing colour",
+    "by changing current or number of turns",
+    "by changing the room",
+    "by changing mass only"
+   ],
+   "correctIndex": 1,
+   "back": "by changing current or number of turns",
+   "explanation": "Section 4.1 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pole pair”?",
+   "options": [
+    "one pole only",
+    "two south poles",
+    "north and south together",
+    "two north poles"
+   ],
+   "correctIndex": 2,
+   "back": "north and south together",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic domain”?",
+   "options": [
+    "region of sound",
+    "region of electric charge",
+    "region of aligned magnetic moments",
+    "region of heat"
+   ],
+   "correctIndex": 2,
+   "back": "region of aligned magnetic moments",
+   "explanation": "Section 4.1 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic dipole moment”?",
+   "options": [
+    "a mass",
+    "a temperature",
+    "vector measure of magnet strength and orientation",
+    "a speed"
+   ],
+   "correctIndex": 2,
+   "back": "vector measure of magnet strength and orientation",
+   "explanation": "Section 4.1 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnet cut in two”?",
+   "options": [
+    "two single poles",
+    "two smaller magnets each with two poles",
+    "no magnet",
+    "two neutral pieces"
+   ],
+   "correctIndex": 1,
+   "back": "two smaller magnets each with two poles",
+   "explanation": "Brainstorming 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bar magnet”?",
+   "options": [
+    "a battery",
+    "a rod-shaped permanent magnet",
+    "a wire",
+    "a coil"
+   ],
+   "correctIndex": 1,
+   "back": "a rod-shaped permanent magnet",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic poles always occur in pairs.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electromagnet keeps its magnetism when the current is off.",
+   "back": "False",
+   "explanation": "It loses magnetism when the current stops.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Like poles attract each other.",
+   "back": "False",
+   "explanation": "Like poles repel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic poles always occur in ______.",
+   "back": "pairs",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Earth’s magnetic field behaves like a giant bar ______.",
+   "back": "magnet",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why can magnetic poles not be isolated like electric charges?",
+   "back": "Every magnet has both poles; cutting it always gives pieces with north and south poles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a permanent magnet?",
+   "back": "a material whose magnetic field comes from its internal structure and remains for a long time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electromagnet?",
+   "back": "a coil of wire with current that produces a magnetic field and loses it when current stops.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

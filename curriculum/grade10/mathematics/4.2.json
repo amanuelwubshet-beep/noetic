@@ -1,0 +1,627 @@
+{
+ "summary": "Sine, cosine and tangent. For an acute angle α in a right triangle: sin α = opposite/hypotenuse, cos α = adjacent/hypotenuse, tan α = opposite/adjacent. In standard position with point P(x, y) at distance r = √(x² + y²) from the origin: sin θ = y/r, cos θ = x/r, tan θ = y/x. Example: a point (5, 12) gives r = 13. Special angles: sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3; sin 45° = cos 45° = √2/2, tan 45° = 1; sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3. Reciprocals: csc = 1/sin, sec = 1/cos, cot = 1/tan.",
+ "keyPoints": [
+  "sin = opp/hyp, cos = adj/hyp, tan = opp/adj.",
+  "In standard position: sin θ = y/r, cos θ = x/r, tan θ = y/x.",
+  "r = √(x² + y²).",
+  "Special angle values: 30°, 45°, 60°.",
+  "Reciprocals: csc, sec, cot."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Sine, cosine and tangent. For an acute angle α in a right triangle: sin α = opposite/hypotenuse, cos α = adjacent/hypotenuse, tan α = opposite/adjacent. In standard position with point P(x, y) at distance r = √(x² + y²) from the origin: sin θ = y/r, cos θ = x/r, tan θ = y/x. Example: a point (5, 12) gives r = 13. Special angles: sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3; sin 45° = cos 45° = √2/2, tan 45° = 1; sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3. Reciprocals: csc = 1/sin, sec = 1/cos, cot = 1/tan."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In a right triangle, sin α equals:",
+   "options": [
+    "opposite/adjacent",
+    "hypotenuse/opposite",
+    "opposite/hypotenuse",
+    "adjacent/hypotenuse"
+   ],
+   "correctIndex": 2,
+   "back": "opposite/hypotenuse",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a right triangle, cos α equals:",
+   "options": [
+    "opposite/hypotenuse",
+    "adjacent/hypotenuse",
+    "opposite/adjacent",
+    "adjacent/opposite"
+   ],
+   "correctIndex": 1,
+   "back": "adjacent/hypotenuse",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a right triangle, tan α equals:",
+   "options": [
+    "opposite/hypotenuse",
+    "opposite/adjacent",
+    "adjacent/hypotenuse",
+    "hypotenuse/adjacent"
+   ],
+   "correctIndex": 1,
+   "back": "opposite/adjacent",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A point (5, 12) in standard position is at distance r from the origin where r equals:",
+   "options": [
+    "7",
+    "12",
+    "13",
+    "17"
+   ],
+   "correctIndex": 2,
+   "back": "13",
+   "explanation": "Example 1 of 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(5, 12), sin θ equals:",
+   "options": [
+    "5/12",
+    "12/5",
+    "5/13",
+    "12/13"
+   ],
+   "correctIndex": 3,
+   "back": "12/13",
+   "explanation": "Example 1 of 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(5, 12), cos θ equals:",
+   "options": [
+    "5/13",
+    "12/13",
+    "5/12",
+    "12/5"
+   ],
+   "correctIndex": 0,
+   "back": "5/13",
+   "explanation": "Example 1 of 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(5, 12), tan θ equals:",
+   "options": [
+    "5/12",
+    "5/13",
+    "13/5",
+    "12/5"
+   ],
+   "correctIndex": 3,
+   "back": "12/5",
+   "explanation": "Example 1 of 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 30° equals:",
+   "options": [
+    "√2/2",
+    "1/2",
+    "√3/2",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "1/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos 30° equals:",
+   "options": [
+    "1",
+    "√3/2",
+    "1/2",
+    "√2/2"
+   ],
+   "correctIndex": 1,
+   "back": "√3/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan 30° equals:",
+   "options": [
+    "1/2",
+    "1",
+    "1/√3",
+    "√3"
+   ],
+   "correctIndex": 2,
+   "back": "1/√3",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 45° equals:",
+   "options": [
+    "√2/2",
+    "√3/2",
+    "1/2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "√2/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos 45° equals:",
+   "options": [
+    "√3/2",
+    "0",
+    "√2/2",
+    "1/2"
+   ],
+   "correctIndex": 2,
+   "back": "√2/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan 45° equals:",
+   "options": [
+    "√3",
+    "0",
+    "1",
+    "1/√3"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 60° equals:",
+   "options": [
+    "√3/2",
+    "√2/2",
+    "1",
+    "1/2"
+   ],
+   "correctIndex": 0,
+   "back": "√3/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos 60° equals:",
+   "options": [
+    "√3/2",
+    "√2/2",
+    "1/2",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "1/2",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan 60° equals:",
+   "options": [
+    "√3",
+    "1",
+    "√2",
+    "1/√3"
+   ],
+   "correctIndex": 0,
+   "back": "√3",
+   "explanation": "Special angles in 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 0° equals:",
+   "options": [
+    "1/2",
+    "undefined",
+    "1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos 0° equals:",
+   "options": [
+    "0",
+    "undefined",
+    "1/2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 90° equals:",
+   "options": [
+    "0",
+    "√3/2",
+    "1/2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos 90° equals:",
+   "options": [
+    "1",
+    "√3/2",
+    "1/2",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan 90° is:",
+   "options": [
+    "0",
+    "√3",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "undefined",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "csc 30° equals:",
+   "options": [
+    "√3",
+    "2",
+    "2/√3",
+    "1/2"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sec 60° equals:",
+   "options": [
+    "1/√3",
+    "2",
+    "√3",
+    "1/2"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "cot 45° equals:",
+   "options": [
+    "0",
+    "√3",
+    "√2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a right triangle with hypotenuse 5 and angle 30°, the side opposite 30° equals:",
+   "options": [
+    "5/2 √2",
+    "5√3/2",
+    "4",
+    "2.5"
+   ],
+   "correctIndex": 3,
+   "back": "2.5",
+   "explanation": "Example 2 of 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a right triangle with hypotenuse 5 and angle 30°, the adjacent side equals:",
+   "options": [
+    "5/√3 squared",
+    "5√3/2",
+    "2.5",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "5√3/2",
+   "explanation": "Example 2 of 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a point P(−5, 12), r equals:",
+   "options": [
+    "12",
+    "17",
+    "13",
+    "7"
+   ],
+   "correctIndex": 2,
+   "back": "13",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(−5, 12), sin θ equals:",
+   "options": [
+    "5/13",
+    "12/13",
+    "−12/13",
+    "−5/13"
+   ],
+   "correctIndex": 1,
+   "back": "12/13",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(−5, 12), cos θ equals:",
+   "options": [
+    "5/13",
+    "12/5",
+    "−5/13",
+    "−12/13"
+   ],
+   "correctIndex": 2,
+   "back": "−5/13",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For P(−5, 12), tan θ equals:",
+   "options": [
+    "−5/12",
+    "−12/5",
+    "12/5",
+    "5/12"
+   ],
+   "correctIndex": 1,
+   "back": "−12/5",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the hypotenuse?",
+   "options": [
+    "the longest side opposite the right angle",
+    "the shortest side",
+    "the height",
+    "the side next to the angle"
+   ],
+   "correctIndex": 0,
+   "back": "the longest side opposite the right angle",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the Pythagoras theorem?",
+   "options": [
+    "a² + b² = c² for a right triangle",
+    "a² = b²",
+    "a = bc",
+    "a + b = c"
+   ],
+   "correctIndex": 0,
+   "back": "a² + b² = c² for a right triangle",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "csc θ is the reciprocal of:",
+   "options": [
+    "cot θ",
+    "cos θ",
+    "sin θ",
+    "tan θ"
+   ],
+   "correctIndex": 2,
+   "back": "sin θ",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "sec θ is the reciprocal of:",
+   "options": [
+    "tan θ",
+    "cos θ",
+    "sin θ",
+    "cot θ"
+   ],
+   "correctIndex": 1,
+   "back": "cos θ",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cot θ is the reciprocal of:",
+   "options": [
+    "tan θ",
+    "sin θ",
+    "sec θ",
+    "cos θ"
+   ],
+   "correctIndex": 0,
+   "back": "tan θ",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan θ can be written as:",
+   "options": [
+    "sin θ / cos θ",
+    "1/sin θ",
+    "cos θ / sin θ",
+    "sin θ · cos θ"
+   ],
+   "correctIndex": 0,
+   "back": "sin θ / cos θ",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sin 30° · 5 gives the side opposite 30° in a hypotenuse-5 triangle:",
+   "options": [
+    "3.5",
+    "1",
+    "5",
+    "2.5"
+   ],
+   "correctIndex": 3,
+   "back": "2.5",
+   "explanation": "Example 2 of 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "sin θ = y/r for a point (x, y) in standard position.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "tan 45° = √2.",
+   "back": "False",
+   "explanation": "tan 45° = 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "sin 30° = √3/2.",
+   "back": "False",
+   "explanation": "sin 30° = 1/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "cos 0° = 1.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "tan 90° is defined.",
+   "back": "False",
+   "explanation": "It is undefined.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "sin θ = opposite / ______.",
+   "back": "hypotenuse",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "tan 60° = ______.",
+   "back": "√3",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "cos 45° = √2 / ______.",
+   "back": "2",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find sin θ and cos θ for P(3, 4).",
+   "back": "r = 5; sin θ = 4/5, cos θ = 3/5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find tan 30° and tan 60°.",
+   "back": "tan 30° = 1/√3; tan 60° = √3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "In a right triangle with hypotenuse 10 and angle 60°, find the adjacent side.",
+   "back": "10 cos 60° = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sin θ for a point (x, y)?",
+   "back": "y/r.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is r in standard position?",
+   "back": "√(x² + y²).",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

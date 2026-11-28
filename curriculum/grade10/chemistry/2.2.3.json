@@ -1,0 +1,583 @@
+{
+ "summary": "Solubility is the maximum amount of solute that dissolves in a given volume of solvent at a given temperature. Qualitative rules predict the solubility of common ionic compounds: Group 1A salts, ammonium, nitrates, acetates and most chlorides, bromides, iodides, sulphates and fluorides are usually soluble, with listed exceptions; most carbonates, sulphides, oxides, phosphates and transition-metal and Al³⁺ hydroxides are insoluble. Lime removes excess fluoride by precipitation.",
+ "keyPoints": [
+  "Group 1A, ammonium, nitrate, acetate: soluble.",
+  "Halides soluble except Ag, Pb, Cu, Hg (Cl, Br, I) and Pb, Group 2A (F).",
+  "Carbonates, sulphides, oxides, phosphates: insoluble (rule vi).",
+  "Sulphates soluble except Ba, Sr, Pb, Ca, Ag, Hg."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Being able to predict whether a compound dissolves, without measuring it. The solubility rules give a quick way."
+  },
+  {
+   "heading": "Solubility defined",
+   "body": "The maximum amount of a substance that dissolves in a given volume, usually 100 mL, of solvent at a given temperature."
+  },
+  {
+   "heading": "The rules",
+   "body": "i. Group 1A salts and ammonium salts are soluble. ii. Acetates, nitrates and most perchlorates are soluble. iii. Chlorides, bromides and iodides are soluble except those of Ag⁺, Pb²⁺, Cu²⁺ and Hg₂²⁺; fluorides are soluble except those of Pb²⁺ and Group 2A. iv. Most hydroxides are slightly soluble; Group 1A hydroxides are soluble; Ca, Sr and Ba hydroxides are slightly soluble; transition metal and Al³⁺ hydroxides are insoluble. v. Sulphates are soluble except Ba, Sr, Pb, Ca, Ag and Hg. vi. Carbonates, sulphides, oxides and phosphates are insoluble unless they follow rule i."
+  },
+  {
+   "heading": "Activity 2.3: fluoride",
+   "body": "Fluoride at about 1 mg/L helps prevent dental caries, but above about 1.5 mg/L it causes dental and skeletal fluorosis. Removing excess fluoride: add lime (CaO or Ca(OH)₂), which precipitates fluoride as an insoluble solid, then settle or filter it out."
+  },
+  {
+   "heading": "Molecular solids",
+   "body": "Dissolution of molecular solids follows the same like-dissolves-like principle, since their particles are held by London, dipole-dipole or hydrogen-bond forces."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting that silver, lead and some other ions are exceptions. 2. Assuming all carbonates are soluble. 3. Treating the rules as exact measurements."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Solubility is the maximum amount of a substance that dissolves in a given volume (usually 100 mL) of solvent at:",
+   "options": [
+    "Zero Kelvin",
+    "Only room temperature",
+    "A given temperature",
+    "Any pressure only"
+   ],
+   "correctIndex": 2,
+   "back": "A given temperature",
+   "explanation": "Section 2.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "All common salts of Group 1A elements (Na⁺, K⁺, Li⁺) and NH₄⁺ are:",
+   "options": [
+    "Soluble",
+    "Gases",
+    "Insoluble",
+    "Slightly soluble"
+   ],
+   "correctIndex": 0,
+   "back": "Soluble",
+   "explanation": "Rule i.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Common salts containing acetate, nitrate or most perchlorates are:",
+   "options": [
+    "Unstable",
+    "Insoluble",
+    "Only slightly soluble",
+    "Soluble"
+   ],
+   "correctIndex": 3,
+   "back": "Soluble",
+   "explanation": "Rule ii.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Common chlorides, bromides and iodides are soluble except those of:",
+   "options": [
+    "Ca²⁺ and Sr²⁺",
+    "Li⁺ and NH₄⁺",
+    "Na⁺ and K⁺",
+    "Ag⁺, Pb²⁺, Cu²⁺ and Hg₂²⁺"
+   ],
+   "correctIndex": 3,
+   "back": "Ag⁺, Pb²⁺, Cu²⁺ and Hg₂²⁺",
+   "explanation": "Rule iii.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Common fluorides are soluble except those of:",
+   "options": [
+    "Na⁺ and K⁺",
+    "Pb²⁺ and Group 2A elements",
+    "Ag⁺ and Cu²⁺",
+    "Cl⁻ and Br⁻"
+   ],
+   "correctIndex": 1,
+   "back": "Pb²⁺ and Group 2A elements",
+   "explanation": "Rule iii.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most hydroxide salts are:",
+   "options": [
+    "Highly soluble",
+    "Gases",
+    "Metals",
+    "Only slightly soluble"
+   ],
+   "correctIndex": 3,
+   "back": "Only slightly soluble",
+   "explanation": "Rule iv.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydroxides of Group 1A elements are:",
+   "options": [
+    "Gases",
+    "Insoluble",
+    "Soluble",
+    "Slightly soluble"
+   ],
+   "correctIndex": 2,
+   "back": "Soluble",
+   "explanation": "Rule iv.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydroxides of Ca, Sr and Ba (Group 2A) are:",
+   "options": [
+    "Insoluble",
+    "Gases",
+    "Slightly soluble",
+    "Highly soluble"
+   ],
+   "correctIndex": 2,
+   "back": "Slightly soluble",
+   "explanation": "Rule iv.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydroxides of transition metals and Al³⁺ are:",
+   "options": [
+    "Soluble",
+    "Gases",
+    "Insoluble",
+    "Slightly soluble only"
+   ],
+   "correctIndex": 2,
+   "back": "Insoluble",
+   "explanation": "Rule iv.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sulphate salts are soluble except those of:",
+   "options": [
+    "Li and NH₄",
+    "Ba, Sr, Pb, Ca, Ag and Hg",
+    "Al and Fe",
+    "Na and K"
+   ],
+   "correctIndex": 1,
+   "back": "Ba, Sr, Pb, Ca, Ag and Hg",
+   "explanation": "Rule v.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbonates, sulphides, oxides and phosphates are generally:",
+   "options": [
+    "Gases",
+    "Insoluble (unless they follow rule i)",
+    "Soluble",
+    "Liquids"
+   ],
+   "correctIndex": 1,
+   "back": "Insoluble (unless they follow rule i)",
+   "explanation": "Rule vi.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is soluble: BaCO₃, AlCl₃, MgO, Al(OH)₃?",
+   "options": [
+    "MgO",
+    "AlCl₃",
+    "BaCO₃",
+    "Al(OH)₃"
+   ],
+   "correctIndex": 1,
+   "back": "AlCl₃",
+   "explanation": "Section 2.2.4 question 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is soluble: KI, Ca₃(PO₄)₂, PbCl₂ or BaSO₄?",
+   "options": [
+    "Ca₃(PO₄)₂",
+    "BaSO₄",
+    "PbCl₂",
+    "KI"
+   ],
+   "correctIndex": 3,
+   "back": "KI",
+   "explanation": "KI is an iodide (soluble, rule iii); the others are insoluble.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is insoluble: PbCl₂?",
+   "options": [
+    "KCl",
+    "AlCl₃",
+    "NaCl",
+    "PbCl₂ (the lead exception)"
+   ],
+   "correctIndex": 3,
+   "back": "PbCl₂ (the lead exception)",
+   "explanation": "Pb²⁺ is an exception to chloride solubility.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is soluble: Al₂(SO₄)₃?",
+   "options": [
+    "Slightly soluble",
+    "Gas",
+    "Yes, soluble (sulphate rule)",
+    "No, insoluble"
+   ],
+   "correctIndex": 2,
+   "back": "Yes, soluble (sulphate rule)",
+   "explanation": "Not in the exception list.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is insoluble: Ca₃(PO₄)₂?",
+   "options": [
+    "Yes (phosphates are insoluble)",
+    "Gas",
+    "Soluble",
+    "No"
+   ],
+   "correctIndex": 0,
+   "back": "Yes (phosphates are insoluble)",
+   "explanation": "Rule vi.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is soluble: NH₄Cl?",
+   "options": [
+    "Yes (ammonium salts)",
+    "Insoluble",
+    "No",
+    "Gas"
+   ],
+   "correctIndex": 0,
+   "back": "Yes (ammonium salts)",
+   "explanation": "Rule i.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is soluble: (NH₄)NO₃?",
+   "options": [
+    "Yes",
+    "Slightly soluble",
+    "Insoluble",
+    "No"
+   ],
+   "correctIndex": 0,
+   "back": "Yes",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is insoluble: MgO?",
+   "options": [
+    "Yes (oxides)",
+    "No",
+    "Gas",
+    "Soluble"
+   ],
+   "correctIndex": 0,
+   "back": "Yes (oxides)",
+   "explanation": "Rule vi.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is insoluble: BaCO₃?",
+   "options": [
+    "Soluble",
+    "Gas",
+    "Yes (carbonates, not Group 1A)",
+    "No"
+   ],
+   "correctIndex": 2,
+   "back": "Yes (carbonates, not Group 1A)",
+   "explanation": "Rule vi.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lime (CaO or Ca(OH)₂) removes fluoride from water by:",
+   "options": [
+    "Precipitation of insoluble calcium fluoride, then sedimentation or filtration",
+    "Electrolysis",
+    "Dissolving fluoride",
+    "Heating fluoride"
+   ],
+   "correctIndex": 0,
+   "back": "Precipitation of insoluble calcium fluoride, then sedimentation or filtration",
+   "explanation": "Activity 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Fluoride at about 1 mg/L:",
+   "options": [
+    "Causes skeletal fluorosis",
+    "Helps reduce dental caries",
+    "Is a gas",
+    "Is always harmful"
+   ],
+   "correctIndex": 1,
+   "back": "Helps reduce dental caries",
+   "explanation": "Activity 2.3 text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fluoride above about 1.5 mg/L can cause:",
+   "options": [
+    "Dental caries only",
+    "Dental and skeletal fluorosis",
+    "Improved solubility",
+    "Nothing"
+   ],
+   "correctIndex": 1,
+   "back": "Dental and skeletal fluorosis",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molecular solids are held together by:",
+   "options": [
+    "Metallic bonds",
+    "Covalent network bonds only",
+    "Ionic bonds",
+    "London, dipole-dipole or hydrogen-bond forces"
+   ],
+   "correctIndex": 3,
+   "back": "London, dipole-dipole or hydrogen-bond forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solubility rules are:",
+   "options": [
+    "Qualitative guides to predict solubility",
+    "Only for gases",
+    "Exact quantitative laws",
+    "Only for metals"
+   ],
+   "correctIndex": 0,
+   "back": "Qualitative guides to predict solubility",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility rules apply to common compounds at:",
+   "options": [
+    "Only in vacuum",
+    "Extremely high pressure",
+    "Absolute zero",
+    "Typical room conditions"
+   ],
+   "correctIndex": 3,
+   "back": "Typical room conditions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "All common Group 1A salts are soluble.",
+   "back": "True",
+   "explanation": "Rule i.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "AgCl is soluble.",
+   "back": "False",
+   "explanation": "Silver is an exception: AgCl is insoluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Al(OH)₃ is soluble.",
+   "back": "False",
+   "explanation": "Al³⁺ hydroxides are insoluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most sulphates are soluble.",
+   "back": "True",
+   "explanation": "Rule v.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most carbonates are insoluble.",
+   "back": "True",
+   "explanation": "Rule vi.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CaSO₄ is soluble.",
+   "back": "False",
+   "explanation": "Calcium sulphate is an exception.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fluoride is generally soluble except with Pb²⁺ and Group 2A.",
+   "back": "True",
+   "explanation": "Rule iii.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Common salts of Group 1A and ______ are soluble.",
+   "back": "ammonium",
+   "explanation": "Rule i.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Most sulphates are soluble except those of Ba, Sr, Pb, Ca, Ag and ______.",
+   "back": "Hg",
+   "explanation": "Rule v.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hydroxides of Group 2A (Ca, Sr, Ba) are ______ soluble.",
+   "back": "slightly",
+   "explanation": "Rule iv.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State solubility rule i and give an example.",
+   "back": "All common salts of Group 1A and ammonium are soluble, e.g., NaCl or NH₄NO₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict whether MgO is soluble in water and justify.",
+   "back": "No; oxides are insoluble by rule vi.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict whether Ca₃(PO₄)₂ is soluble.",
+   "back": "No; phosphates are insoluble by rule vi.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does lime remove excess fluoride from water?",
+   "back": "It precipitates the fluoride as an insoluble solid, which settles or is filtered out.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is AgNO₃ soluble but AgCl insoluble?",
+   "back": "Nitrates are soluble by rule ii, while chlorides of silver are an exception in rule iii.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Are nitrates generally soluble?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Are carbonates generally soluble?",
+   "back": "No, insoluble.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is calcium sulphate soluble?",
+   "back": "No, a listed exception.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the usual volume for solubility?",
+   "back": "100 mL.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which group forms slightly soluble hydroxides?",
+   "back": "Group 2A (Ca, Sr, Ba).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is soluble: K₂CO₃?",
+   "options": [
+    "Insoluble",
+    "Gas",
+    "No",
+    "Yes (Group 1A salt)"
+   ],
+   "correctIndex": 3,
+   "back": "Yes (Group 1A salt)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is insoluble: BaSO₄?",
+   "options": [
+    "Yes (barium sulphate exception)",
+    "Slightly soluble only",
+    "No",
+    "Soluble"
+   ],
+   "correctIndex": 0,
+   "back": "Yes (barium sulphate exception)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "ZnCO₃ is insoluble.",
+   "back": "True",
+   "explanation": "Carbonate rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is solubility?",
+   "back": "Maximum amount dissolved in a given solvent volume.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

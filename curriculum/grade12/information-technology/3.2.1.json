@@ -1,0 +1,591 @@
+{
+ "summary": "Using SQL in Microsoft Access. Microsoft Access is the default relational database program in the Microsoft Office package and provides database functions and programming capabilities. To check whether Access is installed, look in the Microsoft Office list of apps. To create a database, launch Access and choose a template or a blank database. Tables can be created in three ways: Design View, Datasheet View, or with SQL. SQL commands in Access can implement and manipulate tables and records.",
+ "keyPoints": [
+  "Access is the default database program in Microsoft Office.",
+  "Create database: template or blank.",
+  "Tables: Design View, Datasheet View or SQL.",
+  "SQL commands implement and manipulate tables."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Using SQL in Microsoft Access. Microsoft Access is the default relational database program in the Microsoft Office package and provides database functions and programming capabilities. To check whether Access is installed, look in the Microsoft Office list of apps. To create a database, launch Access and choose a template or a blank database. Tables can be created in three ways: Design View, Datasheet View, or with SQL. SQL commands in Access can implement and manipulate tables and records."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Microsoft Access is:",
+   "options": [
+    "the default relational database program in Microsoft Office",
+    "a spreadsheet only",
+    "a word processor",
+    "a presentation tool only"
+   ],
+   "correctIndex": 0,
+   "back": "the default relational database program in Microsoft Office",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Access offers:",
+   "options": [
+    "only drawing",
+    "only games",
+    "database functionality and programming capabilities",
+    "only music"
+   ],
+   "correctIndex": 2,
+   "back": "database functionality and programming capabilities",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To check Access is installed, you look in:",
+   "options": [
+    "a school bag",
+    "a kitchen drawer",
+    "a garden",
+    "the Microsoft Office apps list from the Start menu"
+   ],
+   "correctIndex": 3,
+   "back": "the Microsoft Office apps list from the Start menu",
+   "explanation": "Section 3.2.1 note.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When creating a database in Access, you can use:",
+   "options": [
+    "only a game",
+    "only a photo",
+    "a template or a blank database",
+    "only a paper template"
+   ],
+   "correctIndex": 2,
+   "back": "a template or a blank database",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A blank database is used to create:",
+   "options": [
+    "a copy of an old file",
+    "a video",
+    "a picture",
+    "a database from scratch"
+   ],
+   "correctIndex": 3,
+   "back": "a database from scratch",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Tables in Access can be created from:",
+   "options": [
+    "paper only",
+    "radio only",
+    "Design View, Datasheet View or SQL",
+    "a microwave"
+   ],
+   "correctIndex": 2,
+   "back": "Design View, Datasheet View or SQL",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step after creating a database is:",
+   "options": [
+    "closing Access",
+    "creating a table for the data",
+    "printing the database",
+    "deleting the database"
+   ],
+   "correctIndex": 1,
+   "back": "creating a table for the data",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SQL commands in Access can be used to:",
+   "options": [
+    "draw pictures",
+    "browse websites only",
+    "implement and manipulate database objects and records",
+    "play music"
+   ],
+   "correctIndex": 2,
+   "back": "implement and manipulate database objects and records",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 3.3 asks which applications are in Microsoft Office. An example is:",
+   "options": [
+    "Microsoft Access",
+    "a kitchen oven",
+    "a bicycle",
+    "a farm tractor"
+   ],
+   "correctIndex": 0,
+   "back": "Microsoft Access",
+   "explanation": "Brainstorming 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 3.4 shows:",
+   "options": [
+    "how to repair a car",
+    "how to bake bread",
+    "how to plant trees",
+    "how to launch Access from the Start menu"
+   ],
+   "correctIndex": 3,
+   "back": "how to launch Access from the Start menu",
+   "explanation": "Figure 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 3.5 shows:",
+   "options": [
+    "a photo album",
+    "how to start a query in MS Access",
+    "a river",
+    "a weather map"
+   ],
+   "correctIndex": 1,
+   "back": "how to start a query in MS Access",
+   "explanation": "Figure 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Access is launched by:",
+   "options": [
+    "drawing its icon",
+    "writing a letter",
+    "singing its name",
+    "typing access in the Search box"
+   ],
+   "correctIndex": 3,
+   "back": "typing access in the Search box",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Creating a table from Design View lets you:",
+   "options": [
+    "paint walls",
+    "sing",
+    "cook food",
+    "define fields and data types"
+   ],
+   "correctIndex": 3,
+   "back": "define fields and data types",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Creating a table from Datasheet View is similar to:",
+   "options": [
+    "building a house",
+    "drawing a map",
+    "typing values into a grid",
+    "sewing cloth"
+   ],
+   "correctIndex": 2,
+   "back": "typing values into a grid",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Creating a table with SQL uses:",
+   "options": [
+    "a ruler",
+    "SQL statements",
+    "a camera",
+    "a drawing pen"
+   ],
+   "correctIndex": 1,
+   "back": "SQL statements",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “template” in Access?",
+   "options": [
+    "a ready-made database design",
+    "a car part",
+    "a paper box",
+    "a blank sheet"
+   ],
+   "correctIndex": 0,
+   "back": "a ready-made database design",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Datasheet View”?",
+   "options": [
+    "camera view",
+    "map view",
+    "grid view for entering table data",
+    "music view"
+   ],
+   "correctIndex": 2,
+   "back": "grid view for entering table data",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Design View”?",
+   "options": [
+    "a map view",
+    "view for defining table structure",
+    "a painting view",
+    "a song view"
+   ],
+   "correctIndex": 1,
+   "back": "view for defining table structure",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Start menu”?",
+   "options": [
+    "a restaurant menu",
+    "a bus route",
+    "Windows menu for launching apps",
+    "a farm plan"
+   ],
+   "correctIndex": 2,
+   "back": "Windows menu for launching apps",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “database name”?",
+   "options": [
+    "a colour",
+    "name given when creating a database",
+    "a sound",
+    "a size"
+   ],
+   "correctIndex": 1,
+   "back": "name given when creating a database",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “query”?",
+   "options": [
+    "a picture",
+    "a sound",
+    "a request to retrieve or change data",
+    "a physical object"
+   ],
+   "correctIndex": 2,
+   "back": "a request to retrieve or change data",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Microsoft Office package”?",
+   "options": [
+    "a farm tool",
+    "a cooking pan",
+    "suite of office applications",
+    "a bicycle set"
+   ],
+   "correctIndex": 2,
+   "back": "suite of office applications",
+   "explanation": "Brainstorming 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microsoft Access is the default relational database program in Office.",
+   "back": "True",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "You must create a table before creating a database.",
+   "back": "False",
+   "explanation": "Create the database first, then tables.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SQL can be used to create tables in Access.",
+   "back": "True",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Access can only create blank databases.",
+   "back": "False",
+   "explanation": "Templates are also available.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Datasheet View is used to enter table data.",
+   "back": "True",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Access cannot run SQL commands.",
+   "back": "False",
+   "explanation": "SQL commands can be used in Access.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Access can be launched by typing access in the ______ box.",
+   "back": "Search",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Tables can be created in Design View, Datasheet View or with ______.",
+   "back": "SQL",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A new database can be created from a ______ or as a blank database.",
+   "back": "template",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to create a blank database in Access.",
+   "back": "launch Access, choose blank database, enter a name.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three ways to create tables in Access.",
+   "back": "Design View, Datasheet View, SQL.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Microsoft Access?",
+   "back": "the default relational database program in Microsoft Office.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Design View?",
+   "back": "the table view for defining fields and data types.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Access can help to navigate records because it offers:",
+   "options": [
+    "only sound tools",
+    "only drawing tools",
+    "navigation and database features",
+    "only video tools"
+   ],
+   "correctIndex": 2,
+   "back": "navigation and database features",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Search box is used to:",
+   "options": [
+    "record video",
+    "find and launch Access from the Start menu",
+    "print pages",
+    "send email"
+   ],
+   "correctIndex": 1,
+   "back": "find and launch Access from the Start menu",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A database created from a template uses:",
+   "options": [
+    "a photo",
+    "a ready layout",
+    "a drawing",
+    "a blank paper"
+   ],
+   "correctIndex": 1,
+   "back": "a ready layout",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After starting Access, you are asked to:",
+   "options": [
+    "give a name for your database",
+    "draw a picture",
+    "choose a font",
+    "write an essay"
+   ],
+   "correctIndex": 0,
+   "back": "give a name for your database",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Creating a table from SQL uses:",
+   "options": [
+    "music tools",
+    "SQL statements to define the table",
+    "drawing tools",
+    "paint tools"
+   ],
+   "correctIndex": 1,
+   "back": "SQL statements to define the table",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Access allows you to create a database from scratch.",
+   "back": "True",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Access requires a paper template only.",
+   "back": "False",
+   "explanation": "Templates or blank databases are used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To check Access, look for the Access icon in the ______ list.",
+   "back": "Office",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a blank database?",
+   "back": "a database created from scratch.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the steps to launch Access from the Start menu.",
+   "back": "type access in the Search box, then open Access.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “SQL”?",
+   "options": [
+    "a farming tool",
+    "a language for managing databases",
+    "a camera model",
+    "a drawing style"
+   ],
+   "correctIndex": 1,
+   "back": "a language for managing databases",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Access version”?",
+   "options": [
+    "weight of the software",
+    "colour of the program",
+    "year or edition of the program",
+    "size of the screen"
+   ],
+   "correctIndex": 2,
+   "back": "year or edition of the program",
+   "explanation": "Section 3.2.1 note.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “database object”?",
+   "options": [
+    "a table, query or form in a database",
+    "a car",
+    "a shop",
+    "a tree"
+   ],
+   "correctIndex": 0,
+   "back": "a table, query or form in a database",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “table creation”?",
+   "options": [
+    "cooking a table",
+    "painting a wall",
+    "building furniture",
+    "making a structure for storing records"
+   ],
+   "correctIndex": 3,
+   "back": "making a structure for storing records",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Windows Start button”?",
+   "options": [
+    "closes the screen",
+    "opens the menu of apps",
+    "prints pages",
+    "opens a window only"
+   ],
+   "correctIndex": 1,
+   "back": "opens the menu of apps",
+   "explanation": "Section 3.2.1 note.",
+   "difficulty": "easy"
+  }
+ ]
+}

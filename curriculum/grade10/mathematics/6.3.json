@@ -1,0 +1,591 @@
+{
+ "summary": "Frustum of pyramids and cones. A frustum of a pyramid is the part between the base and a cross-section parallel to the base (formed when a pyramid is cut by a plane parallel to its base). The altitude is the perpendicular distance between the two bases. Lateral faces of a frustum are trapeziums; for a regular pyramid they are congruent isosceles trapeziums, and the slant height is the altitude of a lateral face. A frustum of a cone is the part between the base and a parallel cross-section. Volume of a frustum: V = (h/3)(A + A′ + √(AA′)), where A and A′ are the base areas and h the altitude. Frustum of a cone with radii R and r: V = (πh/3)(R² + Rr + r²).",
+ "keyPoints": [
+  "A frustum is the part of a pyramid or cone between the base and a parallel section.",
+  "Lateral faces of a frustum of a regular pyramid are isosceles trapeziums.",
+  "Frustum volume: (h/3)(A + A′ + √(AA′)).",
+  "Frustum of a cone: V = (πh/3)(R² + Rr + r²)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Frustum of pyramids and cones. A frustum of a pyramid is the part between the base and a cross-section parallel to the base (formed when a pyramid is cut by a plane parallel to its base). The altitude is the perpendicular distance between the two bases. Lateral faces of a frustum are trapeziums; for a regular pyramid they are congruent isosceles trapeziums, and the slant height is the altitude of a lateral face. A frustum of a cone is the part between the base and a parallel cross-section. Volume of a frustum: V = (h/3)(A + A′ + √(AA′)), where A and A′ are the base areas and h the altitude. Frustum of a cone with radii R and r: V = (πh/3)(R² + Rr + r²)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A frustum of a pyramid is the part:",
+   "options": [
+    "above the cross-section only",
+    "outside the pyramid",
+    "through the apex",
+    "between the base and a parallel cross-section"
+   ],
+   "correctIndex": 3,
+   "back": "between the base and a parallel cross-section",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The bases of a frustum are:",
+   "options": [
+    "the altitude and slant height",
+    "the apex and the base",
+    "the original base and the cross-section",
+    "the two lateral faces"
+   ],
+   "correctIndex": 2,
+   "back": "the original base and the cross-section",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The lateral faces of a frustum of a pyramid are:",
+   "options": [
+    "triangles",
+    "circles",
+    "rectangles only",
+    "trapeziums"
+   ],
+   "correctIndex": 3,
+   "back": "trapeziums",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The altitude of a frustum is:",
+   "options": [
+    "the slant height",
+    "the apex height",
+    "the perpendicular distance between the bases",
+    "the side length"
+   ],
+   "correctIndex": 2,
+   "back": "the perpendicular distance between the bases",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a frustum with base areas A and A′ and altitude h is:",
+   "options": [
+    "h(A + A′)",
+    "(h/2)(A + A′)",
+    "(h/3)(A + A′ + √(AA′))",
+    "h√(AA′)"
+   ],
+   "correctIndex": 2,
+   "back": "(h/3)(A + A′ + √(AA′))",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum has base areas 81 and 49 and height 2. Its volume is:",
+   "options": [
+    "130",
+    "386/3",
+    "128",
+    "193"
+   ],
+   "correctIndex": 1,
+   "back": "386/3",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum of a cone has radii R and r and height h. Its volume is:",
+   "options": [
+    "πh(R + r)",
+    "(πh/3)(R² + Rr + r²)",
+    "πh(R² + r²)",
+    "(πh/3)(R + r)"
+   ],
+   "correctIndex": 1,
+   "back": "(πh/3)(R² + Rr + r²)",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a frustum of a regular pyramid, the lateral faces are:",
+   "options": [
+    "rectangles",
+    "congruent isosceles trapeziums",
+    "scalene triangles",
+    "circles"
+   ],
+   "correctIndex": 1,
+   "back": "congruent isosceles trapeziums",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The slant height of a frustum of a regular pyramid is:",
+   "options": [
+    "the base side",
+    "the diagonal",
+    "the height of the apex",
+    "the altitude of one lateral face"
+   ],
+   "correctIndex": 3,
+   "back": "the altitude of one lateral face",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The lateral surface of a frustum is:",
+   "options": [
+    "the altitude",
+    "the sum of the lateral faces",
+    "the apex area",
+    "the sum of the bases"
+   ],
+   "correctIndex": 1,
+   "back": "the sum of the lateral faces",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The total surface of a frustum is:",
+   "options": [
+    "the lateral surface only",
+    "the base only",
+    "the altitude plus base",
+    "the lateral surface plus the two bases"
+   ],
+   "correctIndex": 3,
+   "back": "the lateral surface plus the two bases",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum with base areas 81 and 49: √(81 × 49) equals:",
+   "options": [
+    "40",
+    "49",
+    "63",
+    "130"
+   ],
+   "correctIndex": 2,
+   "back": "63",
+   "explanation": "Example in 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A trapezium with parallel sides 10 and 14 and height 5 has area:",
+   "options": [
+    "60",
+    "50",
+    "12",
+    "120"
+   ],
+   "correctIndex": 0,
+   "back": "60",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A trapezium with parallel sides 10 and 14 and height 6 has area:",
+   "options": [
+    "144",
+    "60",
+    "24",
+    "72"
+   ],
+   "correctIndex": 3,
+   "back": "72",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A trapezium with area 150 and height 10 has sum of parallel sides:",
+   "options": [
+    "15",
+    "30",
+    "150",
+    "300"
+   ],
+   "correctIndex": 1,
+   "back": "30",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum of a cone is formed by cutting a cone with a plane:",
+   "options": [
+    "through the centre only",
+    "perpendicular to the base only",
+    "parallel to the base",
+    "through the apex"
+   ],
+   "correctIndex": 2,
+   "back": "parallel to the base",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum is the part of the cone:",
+   "options": [
+    "above the cut",
+    "between the base and the cut",
+    "beyond the apex",
+    "below the base"
+   ],
+   "correctIndex": 1,
+   "back": "between the base and the cut",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a cross-section?",
+   "options": [
+    "the apex",
+    "the outer surface",
+    "a section cut through a solid by a plane",
+    "the altitude"
+   ],
+   "correctIndex": 2,
+   "back": "a section cut through a solid by a plane",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the apex in a frustum?",
+   "options": [
+    "the removed top point",
+    "the altitude",
+    "the centre of the base",
+    "a lateral face"
+   ],
+   "correctIndex": 0,
+   "back": "the removed top point",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a frustum of a cone with R = 4, r = 2, h = 3, the volume is:",
+   "options": [
+    "(3π/3)(16 + 8 + 4) = 28π",
+    "12π",
+    "28π",
+    "84π"
+   ],
+   "correctIndex": 0,
+   "back": "(3π/3)(16 + 8 + 4) = 28π",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a frustum of a cone with R = 3, r = 1, h = 6, the volume is:",
+   "options": [
+    "52π",
+    "13π",
+    "9π",
+    "(6π/3)(9 + 3 + 1) = 26π"
+   ],
+   "correctIndex": 3,
+   "back": "(6π/3)(9 + 3 + 1) = 26π",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum with equal base radii (R = r) is:",
+   "options": [
+    "a pyramid",
+    "a cylinder",
+    "a sphere",
+    "a cone"
+   ],
+   "correctIndex": 1,
+   "back": "a cylinder",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum with top radius zero is:",
+   "options": [
+    "a sphere",
+    "a cone",
+    "a cylinder",
+    "a prism"
+   ],
+   "correctIndex": 1,
+   "back": "a cone",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frustum is formed by a plane parallel to the base.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The lateral faces of a frustum of a regular pyramid are rectangles.",
+   "back": "False",
+   "explanation": "They are isosceles trapeziums.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The altitude of a frustum is measured along a slanted face.",
+   "back": "False",
+   "explanation": "It is the perpendicular distance between the bases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frustum of a cone with equal radii is a cylinder.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The frustum volume uses the square root of the product of base areas.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The volume of a frustum uses the term √(A × ______).",
+   "back": "A′",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A frustum of a cone with R = r is a ______.",
+   "back": "cylinder",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The lateral faces of a frustum of a regular pyramid are isosceles ______.",
+   "back": "trapeziums",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the volume formula for a frustum of a pyramid.",
+   "back": "V = (h/3)(A + A′ + √(AA′)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the volume formula for a frustum of a cone.",
+   "back": "V = (πh/3)(R² + Rr + r²).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a frustum with base areas 81 and 49 and height 2.",
+   "back": "V = (2/3)(81 + 49 + 63) = 386/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a frustum?",
+   "back": "the part of a pyramid or cone between the base and a parallel cross-section.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the altitude of a frustum?",
+   "back": "the perpendicular distance between its two bases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum of a pyramid with base areas 16 and 4 and height 3 has volume:",
+   "options": [
+    "4",
+    "28",
+    "12",
+    "36"
+   ],
+   "correctIndex": 1,
+   "back": "28",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum with base areas 25 and 9 and height 6 has volume:",
+   "options": [
+    "84",
+    "49",
+    "98",
+    "123"
+   ],
+   "correctIndex": 2,
+   "back": "98",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum of a cone with R = 5, r = 3 and h = 3 has volume:",
+   "options": [
+    "49π/3",
+    "49π",
+    "98π",
+    "25π"
+   ],
+   "correctIndex": 1,
+   "back": "49π",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum of a cone with R = 2, r = 1 and h = 3 has volume:",
+   "options": [
+    "21π",
+    "7π/3",
+    "7π",
+    "14π"
+   ],
+   "correctIndex": 2,
+   "back": "7π",
+   "explanation": "Section 6.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a trapezium is:",
+   "options": [
+    "(1/2)(sum of parallel sides) × height",
+    "(1/2)(base × height)",
+    "(sum of sides) × height",
+    "base × height"
+   ],
+   "correctIndex": 0,
+   "back": "(1/2)(sum of parallel sides) × height",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frustum has how many bases?",
+   "options": [
+    "three",
+    "zero",
+    "one",
+    "two"
+   ],
+   "correctIndex": 3,
+   "back": "two",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cross-section of a pyramid parallel to its base is:",
+   "options": [
+    "larger than the base",
+    "similar to the base",
+    "perpendicular to the base",
+    "always a triangle"
+   ],
+   "correctIndex": 1,
+   "back": "similar to the base",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The frustum volume is smaller than the whole cone volume.",
+   "back": "True",
+   "explanation": "The removed top cone is part of the whole.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frustum of a cone with R = r has volume πR²h.",
+   "back": "True",
+   "explanation": "(πh/3)(3R²) = πR²h.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A frustum of a cone has ______ circular bases.",
+   "back": "two",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the trapezium area with parallel sides 10 and 14 and height 5.",
+   "back": "(10 + 14)/2 × 5 = 60.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cross-section?",
+   "back": "the shape obtained by cutting a solid with a plane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The frustum of a pyramid is the solid between the base and:",
+   "options": [
+    "a perpendicular cut through the apex",
+    "a parallel cross-section",
+    "the apex",
+    "the altitude"
+   ],
+   "correctIndex": 1,
+   "back": "a parallel cross-section",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The trapezium has area 60 with parallel sides 10 and 14. Its height is:",
+   "options": [
+    "60",
+    "5",
+    "10",
+    "6"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "summary": "Africa’s population grew very slowly until the early 1950s, taking over 700 years to nearly double between 1000 and 1700 AD. Since the 1950s growth has accelerated, and the population has doubled in about 25 years on average. Doubling time can be estimated with the Rule of 70: doubling time ≈ 70 ÷ growth rate (%).",
+ "keyPoints": [
+  "Slow growth until the 1950s.",
+  "Doubling took ~700+ years (1000–1700 AD).",
+  "Since the 1950s doubling takes ~25 years.",
+  "Rule of 70: doubling time = 70 ÷ growth rate."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Africa’s population grew very slowly until the early 1950s, taking over 700 years to nearly double between 1000 and 1700 AD. Since the 1950s growth has accelerated, and the population has doubled in about 25 years on average. Doubling time can be estimated with the Rule of 70: doubling time ≈ 70 ÷ growth rate (%)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Africa’s population grew very slowly until about:",
+   "options": [
+    "The early 1950s",
+    "1800",
+    "1900 only",
+    "1990"
+   ],
+   "correctIndex": 0,
+   "back": "The early 1950s",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Between 1000 and 1700 AD, Africa’s population took more than:",
+   "options": [
+    "1 year to double",
+    "50 years to double",
+    "10 years to double",
+    "700 years to nearly double"
+   ],
+   "correctIndex": 3,
+   "back": "700 years to nearly double",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Since the 1950s, the population has doubled on average in about:",
+   "options": [
+    "25 years",
+    "700 years",
+    "100 years",
+    "5 years"
+   ],
+   "correctIndex": 0,
+   "back": "25 years",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling time is:",
+   "options": [
+    "The total age of people",
+    "The number of births in a year",
+    "The time for a population to double in size",
+    "The time to halve"
+   ],
+   "correctIndex": 2,
+   "back": "The time for a population to double in size",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Rule of 70 says doubling time equals:",
+   "options": [
+    "70 divided by the growth rate",
+    "70 minus the growth rate",
+    "70 times the growth rate",
+    "The growth rate plus 70"
+   ],
+   "correctIndex": 0,
+   "back": "70 divided by the growth rate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If growth rate is 2%, doubling time is about:",
+   "options": [
+    "7 years",
+    "35 years",
+    "70 years",
+    "140 years"
+   ],
+   "correctIndex": 1,
+   "back": "35 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If growth rate is 3.5%, doubling time is about:",
+   "options": [
+    "70 years",
+    "20 years",
+    "2 years",
+    "35 years"
+   ],
+   "correctIndex": 1,
+   "back": "20 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The trend figures in this section run from:",
+   "options": [
+    "1000 AD to 2100 AD",
+    "2000 to 2010",
+    "1800 to 1900",
+    "1950 to 2000"
+   ],
+   "correctIndex": 0,
+   "back": "1000 AD to 2100 AD",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A faster doubling time means:",
+   "options": [
+    "Faster population growth",
+    "Declining population",
+    "Slower growth",
+    "No growth"
+   ],
+   "correctIndex": 0,
+   "back": "Faster population growth",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Population growth after the 1950s is described as:",
+   "options": [
+    "Stopped",
+    "Reversed",
+    "Slower",
+    "Faster"
+   ],
+   "correctIndex": 3,
+   "back": "Faster",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Africa’s population grew fast before the 1950s.",
+   "back": "False",
+   "explanation": "It grew very slowly until the early 1950s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Rule of 70 uses the growth rate in the formula.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling time after the 1950s is about 25 years.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling time gets longer as growth gets faster.",
+   "back": "False",
+   "explanation": "Faster growth shortens doubling time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Doubling time = 70 divided by the ______ rate.",
+   "back": "growth",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Africa’s population took more than ______ years to nearly double between 1000 and 1700 AD.",
+   "back": "700",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the doubling time for a 2.8% growth rate.",
+   "back": "70 ÷ 2.8 = 25 years.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why doubling time shortened after the 1950s.",
+   "back": "Growth rates rose sharply, so the population doubled faster.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the population trend chart cover?",
+   "back": "Trends from 1000 AD to 2100 AD.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a growth rate?",
+   "back": "Percentage change in population per year.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is doubling time?",
+   "back": "Time taken to double population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Rule of 70?",
+   "back": "Doubling time ≈ 70 ÷ growth rate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When did growth accelerate?",
+   "back": "The 1950s.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How long did 1000–1700 AD doubling take?",
+   "back": "Over 700 years.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor drove faster growth after the 1950s?",
+   "options": [
+    "Falling death rates and high births",
+    "Only drought",
+    "Only war",
+    "Only migration"
+   ],
+   "correctIndex": 0,
+   "back": "Falling death rates and high births",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which period had the slowest doubling?",
+   "options": [
+    "In the 2000s",
+    "After 1950",
+    "Before 1700",
+    "Around 2020"
+   ],
+   "correctIndex": 2,
+   "back": "Before 1700",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a population measure?",
+   "options": [
+    "Latitude",
+    "Doubling time",
+    "Rainfall",
+    "Altitude"
+   ],
+   "correctIndex": 1,
+   "back": "Doubling time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A growth rate of 1% doubles population in about:",
+   "options": [
+    "7 years",
+    "100 years",
+    "14 years",
+    "70 years"
+   ],
+   "correctIndex": 3,
+   "back": "70 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Rule of 70 is an approximation.",
+   "back": "True",
+   "explanation": "It gives an estimate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Population doubling time is the same in all periods.",
+   "back": "False",
+   "explanation": "It changed over time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why was growth slow before the 1950s?",
+   "back": "High death rates and limited healthcare kept population growth low.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the Rule of 70 useful?",
+   "back": "It gives a quick estimate of doubling time from a growth rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does r represent in the rule?",
+   "back": "Growth rate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A population growing 0.7% per year doubles in about:",
+   "options": [
+    "25 years",
+    "10 years",
+    "7 years",
+    "100 years"
+   ],
+   "correctIndex": 3,
+   "back": "100 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best description of 1000–2100 trends?",
+   "options": [
+    "Slow, then rapid growth",
+    "Constant",
+    "Random",
+    "Declining"
+   ],
+   "correctIndex": 0,
+   "back": "Slow, then rapid growth",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is a driver of population growth?",
+   "options": [
+    "Deaths exceeding births",
+    "Births exceeding deaths",
+    "Desert expansion",
+    "Emigration only"
+   ],
+   "correctIndex": 1,
+   "back": "Births exceeding deaths",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Population growth can be measured per year.",
+   "back": "True",
+   "explanation": "Growth rate is per year.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The population’s trend chart spans to the year ______.",
+   "back": "2100",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which growth rate gives the shortest doubling time?",
+   "options": [
+    "7%",
+    "0.5%",
+    "1%",
+    "2%"
+   ],
+   "correctIndex": 0,
+   "back": "7%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Growth rate 1.4% gives doubling time about:",
+   "options": [
+    "5 years",
+    "20 years",
+    "50 years",
+    "140 years"
+   ],
+   "correctIndex": 2,
+   "back": "50 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Growth rate 7% gives doubling time about:",
+   "options": [
+    "10 years",
+    "70 years",
+    "7 years",
+    "100 years"
+   ],
+   "correctIndex": 0,
+   "back": "10 years",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A growth rate of 2.8% gives doubling time about:",
+   "options": [
+    "7 years",
+    "70 years",
+    "2.8 years",
+    "25 years"
+   ],
+   "correctIndex": 3,
+   "back": "25 years",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Population can double faster when growth rate rises.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rule of 70 works only for human populations.",
+   "back": "False",
+   "explanation": "It applies to any growing quantity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Doubling time is inversely related to growth ______.",
+   "back": "rate",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the meaning of a 2% growth rate.",
+   "back": "The population increases by 2% each year.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an annual growth rate?",
+   "back": "Percentage increase per year.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes population growth before 1950?",
+   "options": [
+    "Slow",
+    "Unchanged",
+    "Negative",
+    "Very rapid"
+   ],
+   "correctIndex": 0,
+   "back": "Slow",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which period is the projection end of the chart?",
+   "options": [
+    "1800",
+    "1950",
+    "2020 only",
+    "2100"
+   ],
+   "correctIndex": 3,
+   "back": "2100",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Growth was faster in the 1700s than in the 1000s.",
+   "back": "False",
+   "explanation": "It was slow until the 1950s.",
+   "difficulty": "easy"
+  }
+ ]
+}

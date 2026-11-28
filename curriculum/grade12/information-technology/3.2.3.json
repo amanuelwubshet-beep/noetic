@@ -1,0 +1,577 @@
+{
+ "summary": "Data Manipulation Language (DML). DML commands manage data by inserting, updating, deleting and navigating records; the main commands are INSERT, UPDATE and DELETE. INSERT INTO adds new records: Option 1 supplies values for all fields (INSERT INTO table_name VALUES (…)); Option 2 names the columns (INSERT INTO table_name (column1, column2…) VALUES (…)). Values must match column data types; text values are quoted with single or double quotes, while numeric values such as 20 need no quotes. Example: INSERT INTO COURSE VALUES (3, ‘Chemistry’, ‘Organic chemistry’, ‘105’, ‘NS1421’); the COURSE table has credit hours, course name, course description, department and course code.",
+ "keyPoints": [
+  "DML: insert, update, delete and navigate data.",
+  "INSERT Option 1: all fields; Option 2: selected fields.",
+  "Text values are quoted; numbers are not.",
+  "Values must match column data types."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Data Manipulation Language (DML). DML commands manage data by inserting, updating, deleting and navigating records; the main commands are INSERT, UPDATE and DELETE. INSERT INTO adds new records: Option 1 supplies values for all fields (INSERT INTO table_name VALUES (…)); Option 2 names the columns (INSERT INTO table_name (column1, column2…) VALUES (…)). Values must match column data types; text values are quoted with single or double quotes, while numeric values such as 20 need no quotes. Example: INSERT INTO COURSE VALUES (3, ‘Chemistry’, ‘Organic chemistry’, ‘105’, ‘NS1421’); the COURSE table has credit hours, course name, course description, department and course code."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "DML consists of commands for:",
+   "options": [
+    "printing reports only",
+    "designing forms only",
+    "creating databases only",
+    "inserting, updating, deleting and navigating data"
+   ],
+   "correctIndex": 3,
+   "back": "inserting, updating, deleting and navigating data",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main DML commands are:",
+   "options": [
+    "SELECT and PRINT",
+    "INSERT, UPDATE and DELETE",
+    "OPEN and CLOSE",
+    "CREATE, ALTER and DROP"
+   ],
+   "correctIndex": 1,
+   "back": "INSERT, UPDATE and DELETE",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "INSERT adds:",
+   "options": [
+    "new pictures only",
+    "new databases only",
+    "new records to a table",
+    "new columns only"
+   ],
+   "correctIndex": 2,
+   "back": "new records to a table",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "INSERT Option 1 is used when:",
+   "options": [
+    "no value is supplied",
+    "the table is deleted",
+    "only one field is changed",
+    "values of all fields are supplied"
+   ],
+   "correctIndex": 3,
+   "back": "values of all fields are supplied",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "INSERT Option 2 is used when:",
+   "options": [
+    "no field is given values",
+    "only selected fields are given values",
+    "the table is deleted",
+    "all fields are given values"
+   ],
+   "correctIndex": 1,
+   "back": "only selected fields are given values",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A text value in an INSERT statement should be:",
+   "options": [
+    "written in capitals only",
+    "quoted with single or double quotation marks",
+    "written as a number",
+    "left unquoted"
+   ],
+   "correctIndex": 1,
+   "back": "quoted with single or double quotation marks",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A numeric value such as 20 for an INT field:",
+   "options": [
+    "needs single quotes",
+    "needs no quotation marks",
+    "needs double quotes",
+    "needs brackets"
+   ],
+   "correctIndex": 1,
+   "back": "needs no quotation marks",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The COURSE table in the example has how many attributes?",
+   "options": [
+    "six",
+    "three",
+    "five",
+    "four"
+   ],
+   "correctIndex": 2,
+   "back": "five",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which attribute in COURSE is an INT?",
+   "options": [
+    "course description",
+    "course name",
+    "course code",
+    "credit hours"
+   ],
+   "correctIndex": 3,
+   "back": "credit hours",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the example, the value ‘105’ is treated as:",
+   "options": [
+    "a boolean",
+    "a string (text) rather than a number",
+    "a date",
+    "an integer"
+   ],
+   "correctIndex": 1,
+   "back": "a string (text) rather than a number",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The example INSERT adds a course in:",
+   "options": [
+    "biology",
+    "the Chemistry course name and Organic chemistry description",
+    "history",
+    "physics"
+   ],
+   "correctIndex": 1,
+   "back": "the Chemistry course name and Organic chemistry description",
+   "explanation": "Section 3.2.3 example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Inserting a text value into a numeric field:",
+   "options": [
+    "is a DDL command",
+    "is automatic",
+    "is always correct",
+    "violates the data type rule"
+   ],
+   "correctIndex": 3,
+   "back": "violates the data type rule",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "UPDATE changes:",
+   "options": [
+    "column types only",
+    "database names only",
+    "existing records",
+    "table names only"
+   ],
+   "correctIndex": 2,
+   "back": "existing records",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DELETE removes:",
+   "options": [
+    "columns always",
+    "records",
+    "user accounts",
+    "entire databases always"
+   ],
+   "correctIndex": 1,
+   "back": "records",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 3.4 asks what data manipulation is. It means:",
+   "options": [
+    "drawing graphs",
+    "changing or handling stored data",
+    "printing pictures",
+    "designing paper forms"
+   ],
+   "correctIndex": 1,
+   "back": "changing or handling stored data",
+   "explanation": "Brainstorming 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Option 2” syntax?",
+   "options": [
+    "DELETE table values",
+    "INSERT table VALUES all",
+    "CREATE table columns",
+    "INSERT INTO table (columns) VALUES (values)"
+   ],
+   "correctIndex": 3,
+   "back": "INSERT INTO table (columns) VALUES (values)",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data manipulation”?",
+   "options": [
+    "layout of paper",
+    "design of tables",
+    "operations that change or manage data",
+    "colour of screens"
+   ],
+   "correctIndex": 2,
+   "back": "operations that change or manage data",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “navigating data”?",
+   "options": [
+    "moving through records",
+    "moving furniture",
+    "moving files on paper",
+    "moving a monitor"
+   ],
+   "correctIndex": 0,
+   "back": "moving through records",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “string value”?",
+   "options": [
+    "binary value",
+    "number value",
+    "text value",
+    "date value"
+   ],
+   "correctIndex": 2,
+   "back": "text value",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “numeric value”?",
+   "options": [
+    "sound value",
+    "text value",
+    "image value",
+    "number value"
+   ],
+   "correctIndex": 3,
+   "back": "number value",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “column value” matching?",
+   "options": [
+    "value has no type",
+    "value fits the column’s data type",
+    "value ignores data type",
+    "value is random"
+   ],
+   "correctIndex": 1,
+   "back": "value fits the column’s data type",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “record insertion”?",
+   "options": [
+    "adding a new row to a table",
+    "renaming a table",
+    "deleting a column",
+    "printing a report"
+   ],
+   "correctIndex": 0,
+   "back": "adding a new row to a table",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “record deletion”?",
+   "options": [
+    "removing a row from a table",
+    "adding a row",
+    "creating a table",
+    "renaming a table"
+   ],
+   "correctIndex": 0,
+   "back": "removing a row from a table",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "UPDATE changes existing records.",
+   "back": "True",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DELETE creates new tables.",
+   "back": "False",
+   "explanation": "DELETE removes records.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "INSERT can add records with all field values.",
+   "back": "True",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Text values in INSERT do not need quotes.",
+   "back": "False",
+   "explanation": "They need single or double quotes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Numeric values such as 20 need quotes.",
+   "back": "False",
+   "explanation": "Numeric values need no quotes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DML is the same as DDL.",
+   "back": "False",
+   "explanation": "DML manipulates data; DDL defines structure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The INSERT INTO command adds new ______ to a table.",
+   "back": "records",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Text values are placed in ______ marks.",
+   "back": "quotation",
+   "explanation": "Section 3.2.3 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "DML commands include INSERT, UPDATE and ______.",
+   "back": "DELETE",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write an INSERT statement for a DEPARTMENT table with one row (any suitable values).",
+   "back": "INSERT INTO DEPARTMENT VALUES (1, ‘Chemistry’);",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must values match column data types?",
+   "back": "so the database stores valid values and avoids errors.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is INSERT?",
+   "back": "a DML command that adds new records to a table.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is DELETE in SQL?",
+   "back": "a DML command that removes records from a table.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "INSERT INTO with values for every field follows:",
+   "options": [
+    "a DDL statement",
+    "a query only",
+    "Option 1",
+    "Option 2"
+   ],
+   "correctIndex": 2,
+   "back": "Option 1",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "INSERT INTO with selected columns follows:",
+   "options": [
+    "Option 2",
+    "Option 1",
+    "DROP TABLE",
+    "ALTER TABLE"
+   ],
+   "correctIndex": 0,
+   "back": "Option 2",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The COURSE example stores the department as:",
+   "options": [
+    "a number without quotes",
+    "a binary value",
+    "an image",
+    "a text value (quoted)"
+   ],
+   "correctIndex": 3,
+   "back": "a text value (quoted)",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A course code such as NS1421 is:",
+   "options": [
+    "an integer",
+    "text",
+    "a date",
+    "a boolean"
+   ],
+   "correctIndex": 1,
+   "back": "text",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field in COURSE is a string type?",
+   "options": [
+    "credit hours only",
+    "no field",
+    "course name",
+    "only the primary key"
+   ],
+   "correctIndex": 2,
+   "back": "course name",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Credit hours in COURSE is an INT field.",
+   "back": "True",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "UPDATE is a DDL command.",
+   "back": "False",
+   "explanation": "UPDATE is a DML command.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DELETE removes records from a table.",
+   "back": "True",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the INSERT example, the department value is quoted as a ______.",
+   "back": "string",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a string value?",
+   "back": "a text value that is quoted in SQL.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the value ‘105’ quoted in the COURSE example?",
+   "back": "because the department field stores text, so it is a string.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write an INSERT statement with only two chosen columns.",
+   "back": "INSERT INTO COURSE (course_name, credit_hours) VALUES (‘Biology’, 4);",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “update statement”?",
+   "options": [
+    "deletes databases",
+    "creates tables",
+    "changes existing record values",
+    "prints reports"
+   ],
+   "correctIndex": 2,
+   "back": "changes existing record values",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “delete statement”?",
+   "options": [
+    "prints pages",
+    "removes selected records",
+    "renames columns",
+    "adds tables"
+   ],
+   "correctIndex": 1,
+   "back": "removes selected records",
+   "explanation": "Section 3.2.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

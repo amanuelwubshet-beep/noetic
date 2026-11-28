@@ -1,0 +1,559 @@
+{
+ "summary": "Two parallel wires carrying currents exert forces on each other because each wire lies in the magnetic field of the other. Currents in the same direction attract and currents in opposite directions repel. The force per unit length is F/L = μ₀I₁I₂/(2πd), which increases with the currents and falls with the separation.",
+ "keyPoints": [
+  "Same direction: attraction. Opposite directions: repulsion.",
+  "F/L = μ₀I₁I₂/(2πd).",
+  "Right-hand rule gives the direction.",
+  "Phase and neutral power-line wires repel."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "A current produces a magnetic field, and a magnetic field exerts a force on a current. Put two current-carrying wires side by side and each one feels the field of the other. This section works out which way the wires push or pull, and how strongly."
+  },
+  {
+   "heading": "Attraction and repulsion",
+   "body": "Consider two parallel wires separated by distance d, carrying currents I₁ and I₂.\n\n- If both currents flow in the same direction (Figure 5.11a), each wire lies in the field of the other. Applying the right-hand rule and the force rule F = ILB sin θ shows that each wire is pulled towards the other. The wires attract.\n- If the currents flow in opposite directions (Figure 5.11b), the forces on the wires point away from each other. The wires repel.\n\nKey concept: currents in the same direction attract; currents in opposite directions repel."
+  },
+  {
+   "heading": "Why the wires attract (review question 1)",
+   "body": "Each wire creates a circular field around itself. Between the two wires, the fields from the two currents point in the same sense on one side, and cancel or add on the other. The net effect is that the wires are pulled together. Using the right-hand rule on each wire and applying the force rule gives the direction of the force on each one."
+  },
+  {
+   "heading": "Power lines (review question 2)",
+   "body": "A phase line and a neutral line on a power pole carry currents in opposite directions. They therefore repel each other. This is why the lines are kept apart on the pole and why a fault that brings them together can cause a strong force and a short circuit."
+  },
+  {
+   "heading": "The size of the force",
+   "body": "The field of a long straight wire at distance d is B = μ₀I/(2πd), where μ₀ = 4π × 10⁻⁷ T·m/A. The second wire, carrying I₂ and placed in that field, feels a force F = I₂LB. Combining these gives the force per unit length:\n\nF/L = μ₀ I₁ I₂ / (2π d)\n\nSo the force grows with each current and falls as the separation increases. Doubling both currents quadruples the force per unit length; doubling the separation halves it."
+  },
+  {
+   "heading": "Activity 5.3",
+   "body": "Practise the right-hand rule on Figure 5.11. For each wire in turn, use the thumb along its current and the fingers curl in the direction of its field. Then use the force rule to find the direction of the force on the other wire. Check that your answers match the rule: same direction attracts, opposite direction repels."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking that two wires always attract. Opposite currents repel.\n2. Forgetting that the force on each wire is equal and opposite (Newton’s third law).\n3. Using d for the length of the wire instead of the separation.\n4. Forgetting the factor 2π in the force formula.\n5. Confusing the field of one wire with the force on the other."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Two parallel wires carrying currents in the same direction:",
+   "options": [
+    "Have no force",
+    "Attract each other",
+    "Rotate",
+    "Repel each other"
+   ],
+   "correctIndex": 1,
+   "back": "Attract each other",
+   "explanation": "Key concept, section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel wires carrying currents in opposite directions:",
+   "options": [
+    "Repel each other",
+    "Have no force",
+    "Fuse",
+    "Attract each other"
+   ],
+   "correctIndex": 0,
+   "back": "Repel each other",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between two parallel wires is found using:",
+   "options": [
+    "The ammeter",
+    "The thermometer",
+    "The voltmeter",
+    "The right-hand rule"
+   ],
+   "correctIndex": 3,
+   "back": "The right-hand rule",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: why do wires with currents in the same direction attract?",
+   "options": [
+    "Each wire’s field pulls the other wire towards it",
+    "Their currents repel",
+    "They are heavy",
+    "Their resistances add"
+   ],
+   "correctIndex": 0,
+   "back": "Each wire’s field pulls the other wire towards it",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The power line phase and neutral wires carry currents:",
+   "options": [
+    "In no direction",
+    "In alternating ways that cancel",
+    "In opposite directions, so they repel",
+    "In the same direction, so they attract"
+   ],
+   "correctIndex": 2,
+   "back": "In opposite directions, so they repel",
+   "explanation": "Review question 2 in the text (phase and neutral lines).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between two parallel conductors depends on:",
+   "options": [
+    "The length of the room",
+    "The currents and the distance between them",
+    "The colour of the wires",
+    "The temperature only"
+   ],
+   "correctIndex": 1,
+   "back": "The currents and the distance between them",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The force per unit length between two long parallel wires is proportional to:",
+   "options": [
+    "I₁I₂ and inversely proportional to the separation d",
+    "I₁ − I₂ only",
+    "Only d",
+    "I₁ + I₂ and d²"
+   ],
+   "correctIndex": 0,
+   "back": "I₁I₂ and inversely proportional to the separation d",
+   "explanation": "F/L = μ₀I₁I₂/(2πd).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.3 asks you to:",
+   "options": [
+    "Draw a map of stars",
+    "Practise the right-hand rule and find the force direction in Figure 5.11",
+    "Build a battery",
+    "Measure mass"
+   ],
+   "correctIndex": 1,
+   "back": "Practise the right-hand rule and find the force direction in Figure 5.11",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between parallel conductors is:",
+   "options": [
+    "Repulsive for the same direction",
+    "Always zero",
+    "Attractive for the same direction and repulsive for opposite directions",
+    "Always attractive"
+   ],
+   "correctIndex": 2,
+   "back": "Attractive for the same direction and repulsive for opposite directions",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.11(b) shows conductors with currents in:",
+   "options": [
+    "No current",
+    "Perpendicular directions",
+    "Opposite directions, which repel",
+    "The same direction, which attract"
+   ],
+   "correctIndex": 2,
+   "back": "Opposite directions, which repel",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the diagram of two parallel wires, the distance d is:",
+   "options": [
+    "The length of the wire",
+    "The separation between the two wires",
+    "The height above the ground",
+    "The current"
+   ],
+   "correctIndex": 1,
+   "back": "The separation between the two wires",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field of one wire at the position of the other is found using:",
+   "options": [
+    "B = I/d",
+    "B = d/I",
+    "B = μ₀Id",
+    "B = μ₀I/(2πd)"
+   ],
+   "correctIndex": 3,
+   "back": "B = μ₀I/(2πd)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the separation between two parallel currents:",
+   "options": [
+    "Doubles it",
+    "Halves the force per unit length",
+    "Leaves it unchanged",
+    "Quadruples it"
+   ],
+   "correctIndex": 1,
+   "back": "Halves the force per unit length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling both currents:",
+   "options": [
+    "Halves it",
+    "Quadruples the force per unit length",
+    "Doubles it",
+    "Leaves it unchanged"
+   ],
+   "correctIndex": 1,
+   "back": "Quadruples the force per unit length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel wires in the same direction are used to:",
+   "options": [
+    "Make sound",
+    "Illustrate attraction between currents",
+    "Generate light",
+    "Heat water"
+   ],
+   "correctIndex": 1,
+   "back": "Illustrate attraction between currents",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between two wires is an example of:",
+   "options": [
+    "Gravity",
+    "Electrostatic repulsion only",
+    "Heat transfer",
+    "The magnetic interaction between two currents"
+   ],
+   "correctIndex": 3,
+   "back": "The magnetic interaction between two currents",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two currents in the same direction produce fields that:",
+   "options": [
+    "Push them apart",
+    "Cancel between the wires",
+    "Reinforce between the wires and pull them together",
+    "Have no effect"
+   ],
+   "correctIndex": 2,
+   "back": "Reinforce between the wires and pull them together",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two currents in opposite directions produce fields that:",
+   "options": [
+    "Reinforce each other",
+    "Oppose between the wires and push them apart",
+    "Vanish",
+    "Pull the wires together"
+   ],
+   "correctIndex": 1,
+   "back": "Oppose between the wires and push them apart",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The force of attraction or repulsion between wires is:",
+   "options": [
+    "A gravitational force",
+    "A nuclear force",
+    "A magnetic force",
+    "An electric force only"
+   ],
+   "correctIndex": 2,
+   "back": "A magnetic force",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a household supply, the phase and neutral wires:",
+   "options": [
+    "Carry the same current and attract strongly",
+    "Are the same wire",
+    "Carry opposite currents and so repel slightly",
+    "Carry no current"
+   ],
+   "correctIndex": 2,
+   "back": "Carry opposite currents and so repel slightly",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parallel wires with currents in the same direction attract.",
+   "back": "True",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parallel wires with currents in opposite directions attract.",
+   "back": "False",
+   "explanation": "They repel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force between parallel wires depends on the distance between them.",
+   "back": "True",
+   "explanation": "Force per unit length is inversely proportional to d.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The right-hand rule can find the direction of the force between wires.",
+   "back": "True",
+   "explanation": "Activity 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the separation doubles the force per unit length.",
+   "back": "False",
+   "explanation": "It halves it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A pair of wires carrying equal currents in the same direction is the basis of a magnetic attraction.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two wires with currents in the same direction ______ each other.",
+   "back": "attract",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two wires with currents in opposite directions ______ each other.",
+   "back": "repel",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force per unit length is proportional to the product of the ______.",
+   "back": "currents",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force per unit length is inversely proportional to the ______ between the wires.",
+   "back": "separation",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two wires in the same direction are used to show the ______ between currents.",
+   "back": "attraction",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Activity 5.3 uses the ______ rule to find the directions.",
+   "back": "right-hand",
+   "explanation": "Activity 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why two wires with currents in the same direction attract.",
+   "back": "Each wire lies in the magnetic field of the other, and the force on each current is directed towards the other wire.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the phase and neutral lines on power poles repel.",
+   "back": "They carry currents in opposite directions, so they repel each other.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What determines the size of the force between two parallel wires?",
+   "back": "The two currents, the distance between them and the length of wire.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the force if the wires are moved further apart?",
+   "back": "It decreases, since force per unit length falls as 1/d.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the rule for parallel currents in a sentence.",
+   "back": "Parallel currents in the same direction attract; in opposite directions they repel.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "When do two parallel currents attract?",
+   "back": "When the currents are in the same direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When do two parallel currents repel?",
+   "back": "When the currents are in opposite directions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula for force per unit length?",
+   "back": "F/L = μ₀I₁I₂/(2πd).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is μ₀?",
+   "back": "The permeability of free space, 4π × 10⁻⁷ T·m/A.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which rule gives the direction of the force between wires?",
+   "back": "The right-hand rule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel wires each carry 10 A in the same direction. The force between them is:",
+   "options": [
+    "Twisting",
+    "Repulsive",
+    "Attractive",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "Attractive",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the separation of two parallel currents is halved, the force per unit length:",
+   "options": [
+    "Quadruples",
+    "Is unchanged",
+    "Doubles",
+    "Halves"
+   ],
+   "correctIndex": 2,
+   "back": "Doubles",
+   "explanation": "F/L ∝ 1/d.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force between parallel currents depends on the square of the separation.",
+   "back": "False",
+   "explanation": "It is inversely proportional to the separation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Currents in the same direction produce a repulsive force.",
+   "back": "False",
+   "explanation": "They attract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Doubling one current doubles the force per unit length; doubling both currents multiplies it by ______.",
+   "back": "4",
+   "explanation": "F/L ∝ I₁I₂.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the force per unit length fall as the wires move apart?",
+   "back": "Because the field of one wire at the other falls off as 1/d.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the value of μ₀ used in the force formula?",
+   "options": [
+    "6.67 × 10⁻¹¹ N·m²/kg²",
+    "9 × 10⁹ N·m²/C²",
+    "1.6 × 10⁻¹⁹ C",
+    "4π × 10⁻⁷ T·m/A"
+   ],
+   "correctIndex": 3,
+   "back": "4π × 10⁻⁷ T·m/A",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the formula F/L = μ₀I₁I₂/(2πd), which quantity is the separation?",
+   "options": [
+    "μ₀",
+    "d",
+    "L",
+    "I₁"
+   ],
+   "correctIndex": 1,
+   "back": "d",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

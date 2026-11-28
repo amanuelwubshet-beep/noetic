@@ -1,0 +1,584 @@
+{
+ "summary": "Database manipulation using SQL. SQL (Structured Query Language) is a standard, special-purpose language for accessing and manipulating relational databases such as Microsoft Access. It has three command categories: Data Definition Language (DDL: create, modify tables and set relationships), Data Manipulation Language (DML: insert, update, delete and navigate data) and Data Query Language (DQL: select all or subsets of data). Understanding SQL helps write better queries and fix queries returning unwanted results. The three categories are common to all DBMSs; DBMSs may add extra commands.",
+ "keyPoints": [
+  "SQL: standard language for accessing and manipulating relational databases.",
+  "DDL, DML and DQL are the three categories.",
+  "DQL retrieves data with SELECT.",
+  "Understanding SQL helps fix unwanted query results."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Database manipulation using SQL. SQL (Structured Query Language) is a standard, special-purpose language for accessing and manipulating relational databases such as Microsoft Access. It has three command categories: Data Definition Language (DDL: create, modify tables and set relationships), Data Manipulation Language (DML: insert, update, delete and navigate data) and Data Query Language (DQL: select all or subsets of data). Understanding SQL helps write better queries and fix queries returning unwanted results. The three categories are common to all DBMSs; DBMSs may add extra commands."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "SQL stands for:",
+   "options": [
+    "Simple Query Logic",
+    "System Quality Language",
+    "Structured Query Language",
+    "Standard Question List"
+   ],
+   "correctIndex": 2,
+   "back": "Structured Query Language",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SQL is a special-purpose language meant for:",
+   "options": [
+    "interacting with relational databases",
+    "editing videos",
+    "drawing pictures",
+    "playing games"
+   ],
+   "correctIndex": 0,
+   "back": "interacting with relational databases",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The three categories of SQL commands are:",
+   "options": [
+    "FTP, HTTP and SMTP",
+    "CPU, RAM and ROM",
+    "DDL, DML and DQL",
+    "HTML, XML and CSS"
+   ],
+   "correctIndex": 2,
+   "back": "DDL, DML and DQL",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DDL contains commands that:",
+   "options": [
+    "select records only",
+    "print reports only",
+    "send emails only",
+    "create or modify tables and relationships"
+   ],
+   "correctIndex": 3,
+   "back": "create or modify tables and relationships",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DML contains commands that:",
+   "options": [
+    "draw charts only",
+    "design forms only",
+    "create databases only",
+    "insert, update, delete and navigate data"
+   ],
+   "correctIndex": 3,
+   "back": "insert, update, delete and navigate data",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DQL is used for:",
+   "options": [
+    "formatting pages only",
+    "creating users only",
+    "querying or selecting data from a database",
+    "deleting tables only"
+   ],
+   "correctIndex": 2,
+   "back": "querying or selecting data from a database",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does SELECT belong to?",
+   "options": [
+    "HTML",
+    "DML only",
+    "DDL",
+    "DQL"
+   ],
+   "correctIndex": 3,
+   "back": "DQL",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does CREATE TABLE belong to?",
+   "options": [
+    "DDL",
+    "DQL",
+    "XML",
+    "DML"
+   ],
+   "correctIndex": 0,
+   "back": "DDL",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does UPDATE belong to?",
+   "options": [
+    "DDL",
+    "DML",
+    "XML",
+    "DQL"
+   ],
+   "correctIndex": 1,
+   "back": "DML",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does DROP TABLE belong to?",
+   "options": [
+    "HTML",
+    "DML",
+    "DDL",
+    "DQL"
+   ],
+   "correctIndex": 2,
+   "back": "DDL",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does INSERT belong to?",
+   "options": [
+    "DQL",
+    "CSS",
+    "DDL",
+    "DML"
+   ],
+   "correctIndex": 3,
+   "back": "DML",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which category does DELETE belong to?",
+   "options": [
+    "DQL only",
+    "DML",
+    "HTML",
+    "DDL only"
+   ],
+   "correctIndex": 1,
+   "back": "DML",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DBMSs may provide:",
+   "options": [
+    "extra commands beyond the three categories",
+    "only DQL",
+    "only DDL",
+    "no extra commands"
+   ],
+   "correctIndex": 0,
+   "back": "extra commands beyond the three categories",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Understanding SQL helps:",
+   "options": [
+    "avoid databases",
+    "avoid records",
+    "avoid tables",
+    "create better queries and fix unwanted results"
+   ],
+   "correctIndex": 3,
+   "back": "create better queries and fix unwanted results",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 3.2 asks how SQL compares with other languages. A similarity is:",
+   "options": [
+    "both are languages with commands and syntax",
+    "SQL is a sound",
+    "SQL is a picture",
+    "SQL has no commands"
+   ],
+   "correctIndex": 0,
+   "back": "both are languages with commands and syntax",
+   "explanation": "Brainstorming 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.3 asks learners to categorise commands as:",
+   "options": [
+    "hardware parts",
+    "HTML, CSS or JavaScript",
+    "DDL, DML or DQL",
+    "network cables"
+   ],
+   "correctIndex": 2,
+   "back": "DDL, DML or DQL",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “query”?",
+   "options": [
+    "a computer part",
+    "a printed page",
+    "a request for data from a database",
+    "a physical object"
+   ],
+   "correctIndex": 2,
+   "back": "a request for data from a database",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “relational database”?",
+   "options": [
+    "data stored in related tables",
+    "data stored in images",
+    "data stored on paper",
+    "data stored in one list"
+   ],
+   "correctIndex": 0,
+   "back": "data stored in related tables",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “standard language”?",
+   "options": [
+    "a common language used across systems",
+    "a secret language",
+    "a picture language",
+    "a private code"
+   ],
+   "correctIndex": 0,
+   "back": "a common language used across systems",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “manipulation”?",
+   "options": [
+    "ignoring data",
+    "hiding data",
+    "copying paper",
+    "changing or managing data"
+   ],
+   "correctIndex": 3,
+   "back": "changing or managing data",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “command option”?",
+   "options": [
+    "a screen size",
+    "a printer",
+    "extra setting modifying a command",
+    "a menu colour"
+   ],
+   "correctIndex": 2,
+   "back": "extra setting modifying a command",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DBMS”?",
+   "options": [
+    "a farm machine",
+    "a car engine",
+    "software managing databases",
+    "a camera"
+   ],
+   "correctIndex": 2,
+   "back": "software managing databases",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SQL is a standard language for relational databases.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DQL is used for inserting records.",
+   "back": "False",
+   "explanation": "DQL is for querying data; INSERT is DML.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DDL is used to create tables.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The three SQL categories are not common to all DBMSs.",
+   "back": "False",
+   "explanation": "They are common and applicable in all DBMSs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SQL can fix queries that return unwanted results when understood.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DML includes SELECT.",
+   "back": "False",
+   "explanation": "SELECT is DQL.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "DML includes INSERT, UPDATE and ______.",
+   "back": "DELETE",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "DQL uses the ______ command to select data.",
+   "back": "SELECT",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "DDL creates or modifies ______.",
+   "back": "tables",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify CREATE, UPDATE and SELECT into SQL categories.",
+   "back": "CREATE (DDL), UPDATE (DML), SELECT (DQL).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is SQL described as special-purpose?",
+   "back": "it is designed specifically for querying and managing relational databases.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is DDL?",
+   "back": "Data Definition Language for creating and modifying table structures.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is DQL?",
+   "back": "Data Query Language used to select data with SELECT.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DDL commands can establish relationships between:",
+   "options": [
+    "monitors",
+    "tables",
+    "printers",
+    "keyboards"
+   ],
+   "correctIndex": 1,
+   "back": "tables",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DML commands are used to manage the database by performing:",
+   "options": [
+    "inserting, updating, deleting and navigating",
+    "painting",
+    "drawing",
+    "printing"
+   ],
+   "correctIndex": 0,
+   "back": "inserting, updating, deleting and navigating",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DQL commands are used for:",
+   "options": [
+    "deleting users",
+    "querying or selecting all or subsets of data",
+    "formatting disks",
+    "installing printers"
+   ],
+   "correctIndex": 1,
+   "back": "querying or selecting all or subsets of data",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to add a record?",
+   "options": [
+    "none",
+    "DML",
+    "DQL only",
+    "DDL"
+   ],
+   "correctIndex": 1,
+   "back": "DML",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to remove a table?",
+   "options": [
+    "none",
+    "DQL",
+    "DML",
+    "DDL"
+   ],
+   "correctIndex": 3,
+   "back": "DDL",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to read records?",
+   "options": [
+    "none",
+    "DDL",
+    "DQL",
+    "DML only"
+   ],
+   "correctIndex": 2,
+   "back": "DQL",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to modify a table structure?",
+   "options": [
+    "DML",
+    "none",
+    "DQL",
+    "DDL"
+   ],
+   "correctIndex": 3,
+   "back": "DDL",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to modify a record?",
+   "options": [
+    "DML",
+    "none",
+    "DDL",
+    "DQL"
+   ],
+   "correctIndex": 0,
+   "back": "DML",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SQL category would you use to remove a record?",
+   "options": [
+    "DML",
+    "DDL",
+    "DQL",
+    "none"
+   ],
+   "correctIndex": 0,
+   "back": "DML",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SQL is used for relational databases such as Microsoft Access.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A DDL command can add records to a table.",
+   "back": "False",
+   "explanation": "That is DML.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DQL is used for selecting data.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "DDL creates tables and sets ______ between tables.",
+   "back": "relationships",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one SQL command from each category.",
+   "back": "CREATE TABLE (DDL), INSERT (DML), SELECT (DQL).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is SQL?",
+   "back": "a standard query language for relational databases.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

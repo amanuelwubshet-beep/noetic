@@ -1,0 +1,561 @@
+{
+ "summary": "A body is elastic if it returns to its original shape and size when the deforming force is removed, and it is plastic if the change is permanent. Each body has an elastic limit: the maximum force it can take and still recover. Beyond the elastic limit, deformation becomes permanent. Elastic limit describes the body; elasticity describes the material.",
+ "keyPoints": [
+  "Elasticity: the body returns to its original shape when the force is removed.",
+  "Plasticity: the deformation is permanent.",
+  "The elastic limit is the maximum force for elastic recovery.",
+  "Beyond the elastic limit, deformation is plastic."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Forces can change the shape and size of objects. Some objects spring back, others do not. This section defines the two behaviours, elasticity and plasticity, and introduces the elastic limit that separates them. Sections 3.3 and 3.4 build on these ideas with stress, strain and Young’s modulus."
+  },
+  {
+   "heading": "Deformation",
+   "body": "A deformation is any change in the shape or size of an object caused by forces. Stretching a rubber band, bending a metal rod, squashing a sponge and twisting a towel are all deformations. Even a very small force causes some deformation, although it may be too small to see."
+  },
+  {
+   "heading": "Elasticity",
+   "body": "An elastic body changes shape when a force is applied, and returns to its original shape and size when the force is removed. A stretched rubber band (Figure 3.4) almost returns to its original length. A spring compressed by your hand springs back. This ability is called elasticity.\n\nElasticity depends on the microscopic structure of the material. The atoms or molecules are held together by forces; when a force displaces them slightly, the forces pull them back when the load is removed."
+  },
+  {
+   "heading": "Plasticity",
+   "body": "Plastic deformation is a persistent change in shape or size, caused by a sustained force, that remains after the force is removed. It is permanent and irreversible. Plasticity is the ability of a solid to be permanently formed or moulded. A bent paperclip, a dented car panel, and clay shaped by hand are plastic deformations.\n\nPlastic deformation happens when a great deal of stress is applied to a material: the atoms slip into new positions and do not return."
+  },
+  {
+   "heading": "The elastic limit",
+   "body": "Activity 3.1 asks whether a rubber band always returns to its shape. The answer is no. An elastic body shows elasticity only up to a certain deforming force. If the force is increased past this value, the body will not return to its original state when the force is removed.\n\nThe maximum deforming force up to which a body retains its elasticity is its elastic limit. Beyond the elastic limit, the solid does not regain its original shape and size."
+  },
+  {
+   "heading": "Key concept: body versus material",
+   "body": "The text gives a precise distinction. Elastic limit is a property of the body (a particular object with its own geometry and history). Elasticity is a property of the material from which the body is made. So rubber as a material is elastic, while a particular rubber band has its own elastic limit. All materials are elastic up to some deformation, and then become plastic."
+  },
+  {
+   "heading": "Ductile materials",
+   "body": "A ductile material can be drawn into wire. For such materials, the elastic limit marks the beginning of plastic deformation: once the stress exceeds it, the material starts to flow permanently. Copper and gold are common examples of ductile metals."
+  },
+  {
+   "heading": "Springs",
+   "body": "A spring is designed to work within its elastic limit. If it is subjected to a large external force, it loses its springiness and tends to become plastic. A car spring that has been overloaded may stay bent, which is why springs have a rated maximum load."
+  },
+  {
+   "heading": "Everyday examples",
+   "body": "Elastic: a rubber band that springs back, a trampoline bed, a diving board that returns to level, the spring in a pen.\n\nPlastic: a bent paperclip that stays bent, a dented can, bread dough that is shaped, a crumpled tin.\n\nMany real objects show both behaviours: a steel rod is elastic for small loads and plastic for large ones."
+  },
+  {
+   "heading": "Why engineers care",
+   "body": "A bridge, building or machine must stay below the elastic limit of its materials under normal loads. Otherwise, its shape changes permanently and it may fail. The question at the start of Unit 3, about the elastic and plastic properties of bridges and ladders, is answered by this: they are designed to stay elastic under everyday loads."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking that elasticity means \"stretchy\". A material can be very stiff and still elastic.\n2. Thinking that plastic deformation can be undone by removing the force. It cannot.\n3. Confusing the elastic limit (a value of force or stress) with the breaking point. A body can be stretched beyond its elastic limit without breaking.\n4. Saying the elastic limit is a property of the material only. In the text it is the body’s property."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "What is elasticity?",
+   "options": [
+    "The ability of a body to return to its original shape and size after the deforming force is removed",
+    "The mass of a body",
+    "The speed of a body",
+    "The ability to be permanently moulded"
+   ],
+   "correctIndex": 0,
+   "back": "The ability of a body to return to its original shape and size after the deforming force is removed",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is plasticity?",
+   "options": [
+    "The ability to spring back fully",
+    "The ability to be permanently formed or moulded",
+    "The stiffness of a spring",
+    "The density of a solid"
+   ],
+   "correctIndex": 1,
+   "back": "The ability to be permanently formed or moulded",
+   "explanation": "Plastic deformation is permanent and irreversible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the elastic limit of a material?",
+   "options": [
+    "The force that breaks the body",
+    "The mass of the body",
+    "The temperature at which it melts",
+    "The maximum deforming force up to which the body keeps its elasticity"
+   ],
+   "correctIndex": 3,
+   "back": "The maximum deforming force up to which the body keeps its elasticity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Beyond the elastic limit, a solid:",
+   "options": [
+    "Becomes more elastic",
+    "Returns to its original shape",
+    "Loses all mass",
+    "Does not regain its original shape and size"
+   ],
+   "correctIndex": 3,
+   "back": "Does not regain its original shape and size",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Plastic deformation is:",
+   "options": [
+    "Caused only by heating",
+    "Temporary",
+    "Permanent and irreversible",
+    "Zero for all solids"
+   ],
+   "correctIndex": 2,
+   "back": "Permanent and irreversible",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property belongs to the body rather than the material?",
+   "options": [
+    "Elasticity",
+    "Elastic limit",
+    "Plasticity",
+    "Density"
+   ],
+   "correctIndex": 1,
+   "back": "Elastic limit",
+   "explanation": "Key concept: elastic limit is a property of the body; elasticity is a property of the material.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property belongs to the material?",
+   "options": [
+    "Length of a specific wire",
+    "Elasticity",
+    "Elastic limit of a particular body",
+    "Mass of a specific spring"
+   ],
+   "correctIndex": 1,
+   "back": "Elasticity",
+   "explanation": "Key concept in section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rubber band returns almost to its shape after stretching. This shows:",
+   "options": [
+    "Elasticity within the elastic limit",
+    "Permanent deformation",
+    "Zero elasticity",
+    "Plasticity"
+   ],
+   "correctIndex": 0,
+   "back": "Elasticity within the elastic limit",
+   "explanation": "Activity 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What happens when a spring is subjected to a large external force?",
+   "options": [
+    "It loses its springiness and tends to become plastic",
+    "It stops deforming",
+    "It becomes denser",
+    "It gets stronger"
+   ],
+   "correctIndex": 0,
+   "back": "It loses its springiness and tends to become plastic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The elastic limit of a ductile material marks:",
+   "options": [
+    "The beginning of plastic deformation",
+    "The melting point",
+    "The density at rest",
+    "The end of all deformation"
+   ],
+   "correctIndex": 0,
+   "back": "The beginning of plastic deformation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "All materials are:",
+   "options": [
+    "Plastic from the start",
+    "Neither elastic nor plastic",
+    "Elastic at all deformations",
+    "Elastic up to a certain deformation, then they become plastic"
+   ],
+   "correctIndex": 3,
+   "back": "Elastic up to a certain deformation, then they become plastic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The elastic limit is the utmost amount a solid may be stretched:",
+   "options": [
+    "Until its mass changes",
+    "Without permanently changing its size or form",
+    "Until it melts",
+    "Until it breaks"
+   ],
+   "correctIndex": 1,
+   "back": "Without permanently changing its size or form",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a body is stretched beyond its elastic limit and released, it:",
+   "options": [
+    "Returns fully to original size",
+    "Gets heavier",
+    "Becomes a liquid",
+    "Stays permanently changed"
+   ],
+   "correctIndex": 3,
+   "back": "Stays permanently changed",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.1 asks whether a rubber band always returns to its shape. The answer is:",
+   "options": [
+    "No, it never returns",
+    "Yes, always",
+    "No, only up to a certain force",
+    "Only if heated"
+   ],
+   "correctIndex": 2,
+   "back": "No, only up to a certain force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a plastic deformation?",
+   "options": [
+    "A compressed spring that springs back",
+    "A stretched rubber band that returns",
+    "A bent paperclip that stays bent",
+    "A glass ball that bounces"
+   ],
+   "correctIndex": 2,
+   "back": "A bent paperclip that stays bent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an elastic deformation?",
+   "options": [
+    "A bent metal sheet that stays bent",
+    "A stretched spring that returns to its length",
+    "A moulded clay pot",
+    "A crushed can"
+   ],
+   "correctIndex": 1,
+   "back": "A stretched spring that returns to its length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The phrase \"elastic limit\" means:",
+   "options": [
+    "The mass limit",
+    "The minimum force needed to move it",
+    "The temperature limit",
+    "The maximum force a body can take and still return to its shape"
+   ],
+   "correctIndex": 3,
+   "back": "The maximum force a body can take and still return to its shape",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Plasticity is useful in:",
+   "options": [
+    "Making springs",
+    "Measuring elastic limit only",
+    "Rubber bands that must return",
+    "Shaping metals by moulding them permanently"
+   ],
+   "correctIndex": 3,
+   "back": "Shaping metals by moulding them permanently",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement is correct?",
+   "options": [
+    "Elasticity is a property of a body only",
+    "Elastic limit is a property of a body, and elasticity is a property of its material",
+    "Both are properties of a gas",
+    "Elastic limit is a property of a material only"
+   ],
+   "correctIndex": 1,
+   "back": "Elastic limit is a property of a body, and elasticity is a property of its material",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do springs lose springiness?",
+   "options": [
+    "They are too light",
+    "They are too cold",
+    "They are coated",
+    "They are subjected to forces larger than their elastic limit"
+   ],
+   "correctIndex": 3,
+   "back": "They are subjected to forces larger than their elastic limit",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Elasticity means returning to the original shape after the force is removed.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plastic deformation can be undone by removing the force.",
+   "back": "False",
+   "explanation": "It is permanent and irreversible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Elastic limit is a property of the material only.",
+   "back": "False",
+   "explanation": "It is a property of the body.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Elasticity is a property of the material.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rubber band always returns to its original length regardless of the force.",
+   "back": "False",
+   "explanation": "Only up to a certain force.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The elastic limit is the beginning of plastic deformation for ductile materials.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Springs can lose their springiness under large forces.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Beyond the elastic limit, a solid regains its original shape when the force is removed.",
+   "back": "False",
+   "explanation": "It does not.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ability of a body to regain its shape after deformation is called ______.",
+   "back": "elasticity",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ability to be permanently formed or moulded is called ______.",
+   "back": "plasticity",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum force up to which a body retains elasticity is its elastic ______.",
+   "back": "limit",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Plastic deformation is ______ and irreversible.",
+   "back": "permanent",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Elastic limit is a property of the ______.",
+   "back": "body",
+   "explanation": "Key concept.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "Elasticity is a property of the ______.",
+   "back": "material",
+   "explanation": "Key concept.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "When a spring is subjected to large force, it tends to become ______.",
+   "back": "plastic",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The elastic limit of a ductile material is where ______ deformation begins.",
+   "back": "plastic",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain elasticity in your own words.",
+   "back": "Elasticity is the tendency of a body to return to its original shape and size once the deforming force is removed, provided the force is within the elastic limit.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is plastic deformation?",
+   "back": "A permanent change in shape or size of a solid caused by a sustained force, which does not disappear when the force is removed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the elastic limit important for engineers?",
+   "back": "Because a structure must stay below the elastic limit of its materials to avoid permanent damage.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of elastic behaviour and one of plastic behaviour from everyday life.",
+   "back": "Elastic: a rubber band that returns after being stretched. Plastic: a bent paperclip that stays bent.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a spring lose its springiness after a large force?",
+   "back": "The force exceeds its elastic limit, so the spring deforms permanently.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define elasticity in one line.",
+   "back": "The property of a material to return to its original shape after the deforming force is removed.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the elastic limit?",
+   "back": "The maximum deforming force within which a body remains elastic.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define plasticity in one line.",
+   "back": "The ability to be permanently formed or moulded.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is plastic deformation reversible?",
+   "back": "No, it is permanent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where does plastic deformation begin in a ductile material?",
+   "back": "At the elastic limit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A metal wire is bent past its elastic limit and then released. The wire:",
+   "options": [
+    "Stays slightly bent (plastic deformation)",
+    "Returns exactly to its original shape",
+    "Breaks in half",
+    "Becomes a liquid"
+   ],
+   "correctIndex": 0,
+   "back": "Stays slightly bent (plastic deformation)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plastic deformation happens when a great amount of tension is applied to a material.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material is typically plastic under moulding?",
+   "options": [
+    "Rubber under light stretch",
+    "Clay",
+    "A glass bead when heated slightly",
+    "A steel spring at low load"
+   ],
+   "correctIndex": 1,
+   "back": "Clay",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name the permanent kind of change in shape from a sustained force.",
+   "back": "Plastic deformation.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

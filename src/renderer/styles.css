@@ -1,0 +1,250 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ring: 143 114 244;
+
+    /* Liquid glass: translucent layers with a bright rim on top and a soft, wide shadow. */
+    --clay-card:
+      inset 0 1px 0 rgb(255 255 255 / 0.85),
+      inset 0 -1px 0 rgb(255 255 255 / 0.25),
+      0 10px 40px -10px rgb(76 29 149 / 0.22),
+      0 2px 8px rgb(15 23 42 / 0.05);
+    --clay-lift:
+      inset 0 1px 0 rgb(255 255 255 / 0.9),
+      inset 0 -1px 0 rgb(255 255 255 / 0.3),
+      0 24px 60px -18px rgb(76 29 149 / 0.32),
+      0 4px 14px rgb(15 23 42 / 0.07);
+    --clay-glow:
+      inset 0 1px 0 rgb(255 255 255 / 0.6),
+      0 22px 50px -12px rgb(143 114 244 / 0.55);
+    --clay-sm:
+      inset 0 1px 0 rgb(255 255 255 / 0.8),
+      0 6px 18px -8px rgb(76 29 149 / 0.25);
+    --clay-press:
+      inset 0 2px 6px rgb(76 29 149 / 0.18),
+      inset 0 -1px 0 rgb(255 255 255 / 0.4);
+  }
+
+  .dark {
+    --clay-card:
+      inset 0 1px 0 rgb(255 255 255 / 0.12),
+      inset 0 -1px 0 rgb(255 255 255 / 0.03),
+      0 12px 40px -12px rgb(0 0 0 / 0.55);
+    --clay-lift:
+      inset 0 1px 0 rgb(255 255 255 / 0.16),
+      0 26px 60px -18px rgb(0 0 0 / 0.7);
+    --clay-glow:
+      inset 0 1px 0 rgb(255 255 255 / 0.12),
+      0 22px 50px -12px rgb(143 114 244 / 0.5);
+    --clay-sm:
+      inset 0 1px 0 rgb(255 255 255 / 0.1),
+      0 6px 18px -8px rgb(0 0 0 / 0.55);
+    --clay-press:
+      inset 0 2px 6px rgb(0 0 0 / 0.35),
+      inset 0 -1px 0 rgb(255 255 255 / 0.04);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-surface text-ink antialiased;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+    overflow: hidden;
+    /* Soft color behind the glass panels, so the frosted blur has something to show. */
+    background-image:
+      radial-gradient(900px 620px at 4% -10%, rgb(160 190 170 / 0.35), transparent 60%),
+      radial-gradient(800px 600px at 104% 6%, rgb(244 114 182 / 0.35), transparent 58%),
+      radial-gradient(900px 620px at 56% 112%, rgb(45 212 191 / 0.30), transparent 58%);
+  }
+
+  .dark body {
+    @apply bg-surface-dark text-ink-dark;
+    background-image:
+      radial-gradient(900px 620px at 4% -10%, rgb(70 100 85 / 0.4), transparent 60%),
+      radial-gradient(800px 600px at 104% 6%, rgb(190 24 93 / 0.32), transparent 58%),
+      radial-gradient(900px 620px at 56% 112%, rgb(13 148 136 / 0.28), transparent 58%);
+  }
+
+  /* Keyboard users get a visible ring; mouse users don't. */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 ring-offset-surface;
+  }
+  .dark :focus-visible {
+    @apply ring-offset-surface-dark;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full border-[3px] border-solid border-transparent bg-clip-content;
+    background-color: theme('colors.ink.muted');
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: theme('colors.ink.faint');
+  }
+}
+
+@layer components {
+  /* Glass panel: frosted, translucent, blurred over whatever sits behind it. */
+  .card-surface {
+    @apply rounded-2xl border-[1.5px] border-border bg-white/60 backdrop-blur-2xl backdrop-saturate-150;
+  }
+
+  .dark .card-surface {
+    @apply border-[1.5px] border-border-dark bg-white/[0.07] backdrop-blur-2xl backdrop-saturate-150;
+  }
+
+  /* Gradient text for headings. */
+  .text-gradient {
+    @apply text-brand-600 dark:text-brand-300;
+  }
+
+  .mesh {
+    background-image:
+      radial-gradient(40rem 24rem at 12% 18%, rgb(99 102 241 / 0.30), transparent 62%),
+      radial-gradient(34rem 22rem at 82% 12%, rgb(168 85 247 / 0.26), transparent 60%),
+      radial-gradient(30rem 20rem at 52% 88%, rgb(236 72 153 / 0.18), transparent 58%);
+  }
+  .dark .mesh {
+    background-image:
+      radial-gradient(40rem 24rem at 12% 18%, rgb(99 102 241 / 0.42), transparent 62%),
+      radial-gradient(34rem 22rem at 82% 12%, rgb(168 85 247 / 0.36), transparent 60%),
+      radial-gradient(30rem 20rem at 52% 88%, rgb(236 72 153 / 0.24), transparent 58%);
+  }
+}
+
+@layer utilities {
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+}
+
+/* Respect users who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ---------- Desktop: pure black with lime, like the phone ---------- */
+.dark body {
+  background-image: none;
+  background-color: #000000;
+}
+.dark .card-surface {
+  background: #0d0d0d;
+  border: 1px solid #1f1f1f;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.dark .shadow-clay,
+.dark .shadow-clay-press,
+.dark .shadow-clay-lift {
+  box-shadow: none;
+}
+/* Lime buttons need dark text to stay readable. */
+.dark .bg-brand-500 {
+  color: #0a0a0a;
+}
+
+/* ---------- Light mode (switches the dark colours to light) ---------- */
+html.light {
+  color-scheme: light;
+}
+html.light body,
+html.light .phone-shell,
+html.light .bg-\[\#000000\],
+html.light .bg-\[\#101014\] {
+  background-color: #f4f4f7;
+}
+html.light .bg-\[\#1c1c22\],
+html.light .bg-\[\#1b1b21\],
+html.light .bg-\[\#0d0d0d\],
+html.light .bg-\[\#15171d\] {
+  background-color: #ffffff;
+}
+html.light .bg-\[\#2a2840\] {
+  background-color: #e9e7f7;
+}
+html.light .bg-\[\#26262e\],
+html.light .active\:bg-\[\#26262e\]:active {
+  background-color: #e8e8ee;
+}
+html.light .bg-white\/10,
+html.light .bg-white\/5 {
+  background-color: rgba(20, 20, 26, 0.06);
+}
+html.light .border-white\/15,
+html.light .border-white\/10 {
+  border-color: rgba(20, 20, 26, 0.12);
+}
+html.light .text-white,
+html.light .text-white\/90,
+html.light .text-white\/80,
+html.light .text-white\/70,
+html.light .text-white\/60,
+html.light .text-white\/55,
+html.light .text-white\/50,
+html.light .text-white\/45,
+html.light .text-white\/40,
+html.light .text-white\/35 {
+  color: #14141a;
+}
+html.light .text-white\/90,
+html.light .text-white\/80 {
+  color: rgba(20, 20, 26, 0.9);
+}
+html.light .text-white\/70,
+html.light .text-white\/60,
+html.light .text-white\/55 {
+  color: rgba(20, 20, 26, 0.65);
+}
+html.light .text-white\/50,
+html.light .text-white\/45,
+html.light .text-white\/40,
+html.light .text-white\/35 {
+  color: rgba(20, 20, 26, 0.45);
+}
+html.light .placeholder\:text-white\/35::placeholder {
+  color: rgba(20, 20, 26, 0.4);
+}
+html.light .bg-\[\#9d8bf5\] {
+  color: #ffffff;
+}
+html.light .card-surface {
+  background: #ffffff;
+  border: 1px solid #e4e4ea;
+  box-shadow: 0 6px 20px -12px rgba(20, 20, 26, 0.18);
+}
+html.light body {
+  color: #14141a;
+}
+
+@keyframes splashIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}

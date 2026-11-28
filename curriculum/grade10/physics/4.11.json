@@ -1,0 +1,567 @@
+{
+ "summary": "Electric shock harms the body by the current that passes through it; the damage depends on the size of the current, the time it flows and the path it takes. Fuses, grounding wires and ground-fault interrupters protect against excessive current and leakage. Simple habits such as keeping water away from appliances and never using damaged cords prevent most accidents.",
+ "keyPoints": [
+  "Shock damage depends on current, time and path.",
+  "Around 10 mA can stop a person letting go; about 100 mA can be fatal.",
+  "Fuses melt to break the circuit; grounding wires and GFIs give leaking current a safe path.",
+  "Safety habits: avoid frayed cords, water and power lines."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Electricity is safe when used with care, and dangerous when it reaches the body unexpectedly. This section explains how an electric shock harms the body, the protective devices that limit the damage (fuses, grounding, GFIs), and the everyday habits that prevent accidents. It also gives the local colour conventions for household wiring in Ethiopia."
+  },
+  {
+   "heading": "How electric shock happens",
+   "body": "A shock happens when current passes through the body, usually because the person touches a live conductor and a path to ground, such as a water pipe or the ground itself. A hazard often starts with frayed insulation that exposes the conducting wire. Standing on wet ground, or touching a water pipe (normally at ground potential), completes the path. Impure water is a good conductor, so wet feet increase the danger."
+  },
+  {
+   "heading": "What the current does to the body (Exercise 4.26)",
+   "body": "The damage depends on three things: the magnitude of the current, how long it acts, and the path it takes through the body. The text gives these approximate effects:\n- Up to about 5 mA: a sensation of shock, usually with little or no damage.\n- Above about 10 mA: the hand muscles contract, and a person may be unable to let go of the live wire.\n- About 100 mA for a few seconds: can be fatal, because it paralyses the breathing muscles and can disturb the heart.\n- About 1 A through the body: can cause serious and sometimes fatal burns.\n\nFor comparison, the current in the wires of a 60 W light bulb is about 0.5 A, which would be deadly if it passed through the body."
+  },
+  {
+   "heading": "Fuses",
+   "body": "A fuse is the cheapest protection in a circuit against short circuits and overloads. It is a metal wire or thin strip with a low melting point, inserted into the circuit. Under normal conditions the current is within safe limits. If a fault occurs, such as a short circuit, or a load larger than the circuit can carry is connected, the current rises above the limit. The fuse wire heats, melts and breaks the circuit, which protects the equipment and the wiring. An automatic voltage stabiliser for the home uses a fuse for the same reason (Figure 4.27)."
+  },
+  {
+   "heading": "Grounding (earthing)",
+   "body": "Modern appliances use cords with a third wire, the grounding wire. A three-prong (grounding) plug connects the metal case of the appliance to ground. If a high-voltage wire touches the case, the current flows through the case and back to ground through the third wire. This resulting high current blows the fuse or trips the breaker before the user is injured. A polarised plug also identifies the ground side of the line."
+  },
+  {
+   "heading": "Ground-fault interrupters (GFIs and RCDs)",
+   "body": "GFIs, also called residual current devices (RCDs), are special outlets in kitchens, bathrooms, basements and other hazardous places. They sense small currents leaking to ground (about 5 mA and above) and cut the current in less than a millisecond, before a shock can do serious harm."
+  },
+  {
+   "heading": "Wire colours in Ethiopia",
+   "body": "The text notes that the phase wire is red, yellow or blue; the ground wire is greenish-yellow; and the neutral wire is black. Knowing these colours helps you wire or check a socket safely. Always confirm with a qualified electrician before working on live wiring."
+  },
+  {
+   "heading": "Everyday safety tips",
+   "body": "The section lists these tips:\n- Never use appliances with frayed or damaged cords.\n- Unplug appliances before working on them, for example when freeing toast from a jammed toaster.\n- Avoid all water when using plugged-in appliances.\n- Never touch power lines with anything, including kite string and ladders.\n- Always respect warning signs and labels."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking a small current is always harmless. Even 10 mA can stop you letting go.\n2. Thinking wet hands or wet feet are safe. Water increases the danger.\n3. Thinking a fuse protects you. It protects the wiring and equipment, not the person.\n4. Forgetting that the damage depends on the path through the body, not just the current.\n5. Assuming a grounding plug is decorative. It protects against faults."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "What is the main hazard of electric shock?",
+   "options": [
+    "Losing colour",
+    "A current through the body that damages muscles and organs",
+    "Hearing loss only",
+    "Gaining weight"
+   ],
+   "correctIndex": 1,
+   "back": "A current through the body that damages muscles and organs",
+   "explanation": "Section 4.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of damage from an electric shock depends on:",
+   "options": [
+    "Only the weather",
+    "The current, the time it acts, and the part of the body it passes through",
+    "Only the colour of the skin",
+    "Only the voltage"
+   ],
+   "correctIndex": 1,
+   "back": "The current, the time it acts, and the part of the body it passes through",
+   "explanation": "Exercise 4.26.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A current of 5 mA or less typically causes:",
+   "options": [
+    "A sensation of shock, but little or no damage",
+    "Death",
+    "Severe burns",
+    "Paralysis"
+   ],
+   "correctIndex": 0,
+   "back": "A sensation of shock, but little or no damage",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A current above about 10 mA can cause:",
+   "options": [
+    "Blue skin only",
+    "Nothing",
+    "Increased height",
+    "Hand muscles to contract so the person cannot let go"
+   ],
+   "correctIndex": 3,
+   "back": "Hand muscles to contract so the person cannot let go",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A current of about 100 mA through the body for a few seconds can be:",
+   "options": [
+    "Fatal",
+    "Only a tickle",
+    "Harmless",
+    "Only a warning"
+   ],
+   "correctIndex": 0,
+   "back": "Fatal",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The current through the wires of a 60 W bulb is about:",
+   "options": [
+    "5 A only",
+    "50 μA",
+    "0.5 mA",
+    "0.5 A, which could be deadly if it passed through the body"
+   ],
+   "correctIndex": 3,
+   "back": "0.5 A, which could be deadly if it passed through the body",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A fuse protects against:",
+   "options": [
+    "Cold",
+    "Low voltage",
+    "Excessive currents from short circuits or overloads",
+    "Static charge only"
+   ],
+   "correctIndex": 2,
+   "back": "Excessive currents from short circuits or overloads",
+   "explanation": "Section 4.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fuse is made of:",
+   "options": [
+    "A metal wire or strip with a low melting point",
+    "Glass only",
+    "Plastic only",
+    "Rubber"
+   ],
+   "correctIndex": 0,
+   "back": "A metal wire or strip with a low melting point",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When a fuse operates, it:",
+   "options": [
+    "Stores the current",
+    "Glows and continues",
+    "Converts current to heat in the room",
+    "Melts and breaks the circuit"
+   ],
+   "correctIndex": 3,
+   "back": "Melts and breaks the circuit",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A three-prong (grounding) plug uses a dedicated wire to:",
+   "options": [
+    "Measure current",
+    "Ground objects that may become conductors and dangerous",
+    "Increase voltage",
+    "Store charge"
+   ],
+   "correctIndex": 1,
+   "back": "Ground objects that may become conductors and dangerous",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ethiopia, the phase wire is usually:",
+   "options": [
+    "Black",
+    "Greenish-yellow",
+    "Red, yellow or blue",
+    "White"
+   ],
+   "correctIndex": 2,
+   "back": "Red, yellow or blue",
+   "explanation": "Note in the text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ethiopia, the ground wire is:",
+   "options": [
+    "Red",
+    "Blue",
+    "White",
+    "Greenish-yellow"
+   ],
+   "correctIndex": 3,
+   "back": "Greenish-yellow",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ethiopia, the neutral wire is:",
+   "options": [
+    "Red",
+    "Black",
+    "Green",
+    "Yellow"
+   ],
+   "correctIndex": 1,
+   "back": "Black",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ground-fault interrupter (GFI or RCD) senses leakage current of about:",
+   "options": [
+    "1 A and shuts off after an hour",
+    "50 A only",
+    "5 mA and greater, and shuts off within a millisecond",
+    "0.5 mA and never shuts off"
+   ],
+   "correctIndex": 2,
+   "back": "5 mA and greater, and shuts off within a millisecond",
+   "explanation": "Section text.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "GFIs or RCDs are used in:",
+   "options": [
+    "Kitchens, bathrooms and other hazardous areas",
+    "Only schools",
+    "Only factories",
+    "Only trains"
+   ],
+   "correctIndex": 0,
+   "back": "Kitchens, bathrooms and other hazardous areas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A high-voltage wire touching the case of an appliance with a grounding wire:",
+   "options": [
+    "Stores the charge",
+    "Sends a large current to ground that blows the fuse before the user is hurt",
+    "Makes the appliance safer by heating it",
+    "Has no effect"
+   ],
+   "correctIndex": 1,
+   "back": "Sends a large current to ground that blows the fuse before the user is hurt",
+   "explanation": "Third wire explanation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a safety tip from the section?",
+   "options": [
+    "Ignore warning signs",
+    "Never use appliances with frayed or damaged cords",
+    "Use appliances with wet hands",
+    "Touch power lines with kite string"
+   ],
+   "correctIndex": 1,
+   "back": "Never use appliances with frayed or damaged cords",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why avoid water near plugged-in appliances?",
+   "options": [
+    "Water changes the voltage",
+    "Water makes the plug heavy",
+    "Water cools the appliance",
+    "Water conducts electricity and increases shock risk"
+   ],
+   "correctIndex": 3,
+   "back": "Water conducts electricity and increases shock risk",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why avoid standing on the ground with wet feet while touching a live wire?",
+   "options": [
+    "It attracts lightning",
+    "Impure water conducts current, giving a path through the body",
+    "It keeps you cool",
+    "Wet feet insulate"
+   ],
+   "correctIndex": 1,
+   "back": "Impure water conducts current, giving a path through the body",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why should a damaged insulation wire be avoided?",
+   "options": [
+    "It can expose the conductor and create a shock hazard",
+    "It is too hot to touch",
+    "It glows",
+    "It is too light"
+   ],
+   "correctIndex": 0,
+   "back": "It can expose the conductor and create a shock hazard",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must you never touch power lines with a ladder or kite string?",
+   "options": [
+    "They are too heavy",
+    "They are too light",
+    "They may conduct current from the line to you",
+    "They are too thin"
+   ],
+   "correctIndex": 2,
+   "back": "They may conduct current from the line to you",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must warning signs and labels be respected?",
+   "options": [
+    "They give safety information about hazards",
+    "They change the voltage",
+    "They are decoration",
+    "They show the time"
+   ],
+   "correctIndex": 0,
+   "back": "They give safety information about hazards",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is the most dangerous level of current through the body?",
+   "options": [
+    "50 μA",
+    "About 1 A, which can cause serious and fatal burns",
+    "0.5 mA",
+    "5 mA"
+   ],
+   "correctIndex": 1,
+   "back": "About 1 A, which can cause serious and fatal burns",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.26 asks what determines the damage from a shock. The main factors are:",
+   "options": [
+    "Current magnitude, time of flow, and path through the body",
+    "Colour of the wire",
+    "Brand of the appliance",
+    "Length of the cable"
+   ],
+   "correctIndex": 0,
+   "back": "Current magnitude, time of flow, and path through the body",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A current of 5 mA usually causes little or no damage.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A current of about 100 mA through the body for a few seconds can be fatal.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A fuse works by melting and breaking the circuit.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wet feet make it safer to touch live wires.",
+   "back": "False",
+   "explanation": "Wet feet make the path through the body more conductive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Frayed cords should be replaced or avoided.",
+   "back": "True",
+   "explanation": "Section tip.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A GFI shuts off the current in about a millisecond.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water is a poor conductor of electricity.",
+   "back": "False",
+   "explanation": "Impure water is a good conductor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The ground wire in Ethiopia is greenish-yellow.",
+   "back": "True",
+   "explanation": "Section note.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A fuse is a metal wire with a low ______ point.",
+   "back": "melting",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A current above about 10 mA can make a person unable to ______ go of a live wire.",
+   "back": "let",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Ethiopia the neutral wire is ______.",
+   "back": "black",
+   "explanation": "Section note.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ interrupter senses small leakage currents to ground.",
+   "back": "ground-fault",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A three-prong plug uses a dedicated ______ wire.",
+   "back": "grounding",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The damage of a shock depends on current, time and the ______ through the body.",
+   "back": "path",
+   "explanation": "Exercise 4.26.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "About 0.5 A through the body could be ______.",
+   "back": "deadly",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Never use appliances with frayed or ______ cords.",
+   "back": "damaged",
+   "explanation": "Section tip.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What three factors determine how much a shock harms the body?",
+   "back": "The magnitude of the current, the length of time it acts, and the part of the body through which it passes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a fuse do and how does it work?",
+   "back": "It protects a circuit against excessive currents: the metal wire has a low melting point, heats up when the current is too large, melts and breaks the circuit.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the purpose of the third wire in a grounded plug?",
+   "back": "It gives leaking current a low-resistance path to ground, so a fault blows the fuse rather than injuring the user.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What do GFIs do?",
+   "back": "They sense small leakage currents to ground (about 5 mA or more) and shut off the current in less than a millisecond.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List three electrical safety tips from the section.",
+   "back": "Never use appliances with frayed cords; unplug before repair; avoid water near plugged-in appliances; never touch power lines; respect warning signs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fuse?",
+   "back": "A metal wire with a low melting point that breaks the circuit when the current is too large.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a GFI?",
+   "back": "A device that detects small leakage currents to ground and cuts the power.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a grounding wire do?",
+   "back": "Gives leaking current a safe path to earth.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why avoid water near appliances?",
+   "back": "Water can make a shock path through the body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Ethiopian colour of the neutral wire?",
+   "back": "Black.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "summary": "Internet of Things (IoT). IoT is a network of physical objects or people (things) equipped with software, electronics, networks and sensors to collect and exchange data, defined by the Oxford dictionary as the interconnection via the Internet of computing devices embedded in everyday objects. It extends internet connectivity beyond computers and smartphones to devices at home or work, allowing remote control without human involvement. With data collection, AI algorithms and networks, IoT makes everyday objects smart, from simple devices like toasters to wearables and even people with diabetes monitors or tagged animals. The Internet itself has been over 30 years old and used by over 2 billion people.",
+ "keyPoints": [
+  "IoT: physical things with sensors and networks exchanging data.",
+  "IoT extends connectivity to home and business devices.",
+  "Remote control reduces human effort.",
+  "AI and data collection make objects smart."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Internet of Things (IoT). IoT is a network of physical objects or people (things) equipped with software, electronics, networks and sensors to collect and exchange data, defined by the Oxford dictionary as the interconnection via the Internet of computing devices embedded in everyday objects. It extends internet connectivity beyond computers and smartphones to devices at home or work, allowing remote control without human involvement. With data collection, AI algorithms and networks, IoT makes everyday objects smart, from simple devices like toasters to wearables and even people with diabetes monitors or tagged animals. The Internet itself has been over 30 years old and used by over 2 billion people."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "IoT is a network of:",
+   "options": [
+    "only cookbooks",
+    "only printers",
+    "physical objects or people equipped with sensors and software",
+    "only paper documents"
+   ],
+   "correctIndex": 2,
+   "back": "physical objects or people equipped with sensors and software",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Oxford dictionary defines IoT as:",
+   "options": [
+    "a kind of food",
+    "a type of paint",
+    "a farm practice",
+    "the interconnection via the Internet of computing devices embedded in everyday objects"
+   ],
+   "correctIndex": 3,
+   "back": "the interconnection via the Internet of computing devices embedded in everyday objects",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT aims to extend internet connectivity beyond:",
+   "options": [
+    "roads",
+    "computers and smartphones",
+    "electricity",
+    "rivers"
+   ],
+   "correctIndex": 1,
+   "back": "computers and smartphones",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT allows devices to be controlled:",
+   "options": [
+    "only by hand in person",
+    "remotely across a network",
+    "only by post",
+    "only by radio"
+   ],
+   "correctIndex": 1,
+   "back": "remotely across a network",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Remote control cuts down:",
+   "options": [
+    "electric use",
+    "human effort",
+    "device use",
+    "internet use"
+   ],
+   "correctIndex": 1,
+   "back": "human effort",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT makes things smart through:",
+   "options": [
+    "sand and water",
+    "wood and nails",
+    "paint and glue",
+    "AI algorithms, data collection and networks"
+   ],
+   "correctIndex": 3,
+   "back": "AI algorithms, data collection and networks",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Simple equipment like a toaster can be connected to the internet through:",
+   "options": [
+    "drums",
+    "IoT",
+    "smoke signals",
+    "paper post"
+   ],
+   "correctIndex": 1,
+   "back": "IoT",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A person with a diabetes monitor implant can be part of:",
+   "options": [
+    "a farm tour",
+    "a cooking class",
+    "a fishing trip",
+    "IoT"
+   ],
+   "correctIndex": 3,
+   "back": "IoT",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An animal with a tracking device can be part of:",
+   "options": [
+    "a shop",
+    "a library",
+    "a bakery",
+    "IoT"
+   ],
+   "correctIndex": 3,
+   "back": "IoT",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Internet was created in:",
+   "options": [
+    "the 1800s",
+    "the late 1990s (as stated in the text)",
+    "the 1600s",
+    "the Stone Age"
+   ],
+   "correctIndex": 1,
+   "back": "the late 1990s (as stated in the text)",
+   "explanation": "Section 2.4 (brainstorming context).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Over how many people use the Internet, per the text?",
+   "options": [
+    "about 2 thousand",
+    "about 200",
+    "about 2 hundred",
+    "over 2 billion"
+   ],
+   "correctIndex": 3,
+   "back": "over 2 billion",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.28 illustrates:",
+   "options": [
+    "a farm",
+    "a forest",
+    "the Internet of Things",
+    "a bridge"
+   ],
+   "correctIndex": 2,
+   "back": "the Internet of Things",
+   "explanation": "Figure 2.28.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.29 shows:",
+   "options": [
+    "cooking pans",
+    "engines",
+    "bricks",
+    "IoT smart wearable and devices"
+   ],
+   "correctIndex": 3,
+   "back": "IoT smart wearable and devices",
+   "explanation": "Figure 2.29.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 2.4 asks whether the Internet is used for purposes other than:",
+   "options": [
+    "farming only",
+    "cooking only",
+    "sports only",
+    "social media and information retrieval"
+   ],
+   "correctIndex": 3,
+   "back": "social media and information retrieval",
+   "explanation": "Brainstorming 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Things” in IoT can be:",
+   "options": [
+    "only colours",
+    "only numbers",
+    "only words",
+    "physical objects or people"
+   ],
+   "correctIndex": 3,
+   "back": "physical objects or people",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensor”?",
+   "options": [
+    "a battery only",
+    "a speaker only",
+    "device that detects and measures physical conditions",
+    "a paper cup"
+   ],
+   "correctIndex": 2,
+   "back": "device that detects and measures physical conditions",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smart device”?",
+   "options": [
+    "device connected and able to act on data",
+    "a plain stone",
+    "a dead battery",
+    "a paper sheet"
+   ],
+   "correctIndex": 0,
+   "back": "device connected and able to act on data",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wearable”?",
+   "options": [
+    "device worn on the body",
+    "device placed on a shelf",
+    "device stored in a drawer",
+    "device in a warehouse"
+   ],
+   "correctIndex": 0,
+   "back": "device worn on the body",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “embedded computing”?",
+   "options": [
+    "computers in books",
+    "computers outside objects",
+    "computers built into everyday objects",
+    "computers on paper"
+   ],
+   "correctIndex": 2,
+   "back": "computers built into everyday objects",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote monitoring”?",
+   "options": [
+    "hiding devices",
+    "ignoring devices",
+    "standing beside devices",
+    "watching devices or people from afar"
+   ],
+   "correctIndex": 3,
+   "back": "watching devices or people from afar",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interconnection”?",
+   "options": [
+    "linking devices to share data",
+    "burying devices",
+    "separating devices",
+    "breaking devices"
+   ],
+   "correctIndex": 0,
+   "back": "linking devices to share data",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data exchange”?",
+   "options": [
+    "printing data",
+    "hiding data",
+    "losing data",
+    "sending and receiving data between devices"
+   ],
+   "correctIndex": 3,
+   "back": "sending and receiving data between devices",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “connected devices”?",
+   "options": [
+    "devices linked to a network",
+    "broken devices",
+    "isolated devices",
+    "paper devices"
+   ],
+   "correctIndex": 0,
+   "back": "devices linked to a network",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “AI algorithms in IoT”?",
+   "options": [
+    "rules that let devices learn or decide",
+    "recipes for food",
+    "music notes",
+    "rules for sports"
+   ],
+   "correctIndex": 0,
+   "back": "rules that let devices learn or decide",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT devices can send and receive data.",
+   "back": "True",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT is limited to computers only.",
+   "back": "False",
+   "explanation": "It extends to everyday objects.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT can make a toaster connected to the internet.",
+   "back": "True",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Remote control in IoT requires constant human effort.",
+   "back": "False",
+   "explanation": "It reduces human effort.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Internet is more than 30 years old.",
+   "back": "True",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A person with a diabetes monitor can be part of IoT.",
+   "back": "True",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT is a network of physical ______ equipped with sensors.",
+   "back": "things",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT extends internet connectivity to devices used at ______ or for business.",
+   "back": "home",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT makes things smart using AI, data collection and ______.",
+   "back": "networks",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an everyday object that can be part of IoT.",
+   "back": "a toaster, wearable, appliance or vehicle (any valid example).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What makes IoT devices able to act without human interaction?",
+   "back": "remote control and built-in sensors and algorithms that let devices act automatically.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Internet of Things?",
+   "back": "a network of physical things with sensors, software and networks exchanging data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a wearable device?",
+   "back": "a device worn on the body that collects or sends data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT devices are equipped with:",
+   "options": [
+    "only ropes",
+    "only wooden parts",
+    "only paper",
+    "software, electronics, networks and sensors"
+   ],
+   "correctIndex": 3,
+   "back": "software, electronics, networks and sensors",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT enables devices to:",
+   "options": [
+    "exchange data",
+    "hide their data",
+    "stop communicating",
+    "print their data"
+   ],
+   "correctIndex": 0,
+   "back": "exchange data",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT provides internet access to:",
+   "options": [
+    "only supercomputers",
+    "only space ships",
+    "only satellites",
+    "relatively simple equipment"
+   ],
+   "correctIndex": 3,
+   "back": "relatively simple equipment",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which devices from common life are connected through IoT?",
+   "options": [
+    "PCs, mobile phones and tablets",
+    "sand and rocks",
+    "paper and glue",
+    "bricks and mortar"
+   ],
+   "correctIndex": 0,
+   "back": "PCs, mobile phones and tablets",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT transforms almost everything into a:",
+   "options": [
+    "stone system",
+    "smart system",
+    "wooden system",
+    "paper system"
+   ],
+   "correctIndex": 1,
+   "back": "smart system",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote network control”?",
+   "options": [
+    "controlling devices via a network from afar",
+    "controlling a device by touch only",
+    "controlling a device by voice only",
+    "no control"
+   ],
+   "correctIndex": 0,
+   "back": "controlling devices via a network from afar",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT can make everyday objects smart.",
+   "back": "True",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT is limited to toasters.",
+   "back": "False",
+   "explanation": "It covers many devices and people.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT allows devices to be controlled across a network ______.",
+   "back": "infrastructure",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a smart system?",
+   "back": "a system that collects data and acts intelligently.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does AI help in IoT?",
+   "back": "it analyses collected data and helps devices act intelligently.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one everyday IoT device from the text.",
+   "back": "a toaster, home appliance, vehicle or wearable (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “AI-powered device”?",
+   "options": [
+    "device using artificial intelligence to decide",
+    "device with no logic",
+    "device with paper logic",
+    "device with only lights"
+   ],
+   "correctIndex": 0,
+   "back": "device using artificial intelligence to decide",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

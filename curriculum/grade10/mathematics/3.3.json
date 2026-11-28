@@ -1,0 +1,599 @@
+{
+ "summary": "The logarithmic function and its graph. Every exponential function f(x) = aˣ (a > 0, a ≠ 1) is one-to-one, so it has an inverse, the logarithm g(x) = log_a x. Definition: y = log_a x if and only if x = aʸ. Evaluations: log₂ 4 = 2 (since 2² = 4); log₄ 1 = 0 (since 4⁰ = 1); log₃ 27 = 3 (since 3³ = 27); log₁₀ 10 = 1. Domain of log_a x is x > 0; range is all real numbers. The graph of y = log_a x is the reflection of y = aˣ in the line y = x. Logs are written as k·log_b x using base changes such as log_a(aᵏ) = k.",
+ "keyPoints": [
+  "y = log_a x ⇔ x = aʸ.",
+  "Logarithm is an exponent.",
+  "Domain of log_a x is x > 0.",
+  "The graph of log_a x reflects aˣ in y = x.",
+  "log_a 1 = 0 and log_a a = 1."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The logarithmic function and its graph. Every exponential function f(x) = aˣ (a > 0, a ≠ 1) is one-to-one, so it has an inverse, the logarithm g(x) = log_a x. Definition: y = log_a x if and only if x = aʸ. Evaluations: log₂ 4 = 2 (since 2² = 4); log₄ 1 = 0 (since 4⁰ = 1); log₃ 27 = 3 (since 3³ = 27); log₁₀ 10 = 1. Domain of log_a x is x > 0; range is all real numbers. The graph of y = log_a x is the reflection of y = aˣ in the line y = x. Logs are written as k·log_b x using base changes such as log_a(aᵏ) = k."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The inverse of the exponential function aˣ is:",
+   "options": [
+    "a/x",
+    "x^a",
+    "log_a x",
+    "ln x only"
+   ],
+   "correctIndex": 2,
+   "back": "log_a x",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "y = log_a x if and only if:",
+   "options": [
+    "y = xᵃ",
+    "a = x^y",
+    "x = y·a",
+    "x = aʸ"
+   ],
+   "correctIndex": 3,
+   "back": "x = aʸ",
+   "explanation": "Definition in 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ 4 equals:",
+   "options": [
+    "1",
+    "0",
+    "4",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₄ 1 equals:",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₃ 27 equals:",
+   "options": [
+    "3",
+    "9",
+    "27",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₁₀ 10 equals:",
+   "options": [
+    "−1",
+    "0",
+    "10",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = log_a x is:",
+   "options": [
+    "x ≠ 0",
+    "x ≥ 0",
+    "all real numbers",
+    "x > 0"
+   ],
+   "correctIndex": 3,
+   "back": "x > 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = log_a x is:",
+   "options": [
+    "all real numbers",
+    "x > 0",
+    "y ≥ 0",
+    "all positive numbers"
+   ],
+   "correctIndex": 0,
+   "back": "all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = log_a x is the reflection of y = aˣ in:",
+   "options": [
+    "the x-axis",
+    "the line y = x",
+    "the y-axis",
+    "the origin"
+   ],
+   "correctIndex": 1,
+   "back": "the line y = x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of log₂ 1 is:",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "undefined"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of log_a a is:",
+   "options": [
+    "a",
+    "1",
+    "a²",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ (1/4) equals:",
+   "options": [
+    "−2",
+    "2",
+    "1/2",
+    "−4"
+   ],
+   "correctIndex": 0,
+   "back": "−2",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "log₁₀ 0.1 equals:",
+   "options": [
+    "0",
+    "−1",
+    "1",
+    "−10"
+   ],
+   "correctIndex": 1,
+   "back": "−1",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "log₅ 125 equals:",
+   "options": [
+    "5",
+    "2",
+    "25",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₆ 36 equals:",
+   "options": [
+    "18",
+    "3",
+    "2",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ 0 is:",
+   "options": [
+    "0",
+    "−∞ only",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "undefined",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "log of a negative number in base 2 is:",
+   "options": [
+    "1",
+    "zero",
+    "undefined for real numbers",
+    "a negative real number"
+   ],
+   "correctIndex": 2,
+   "back": "undefined for real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The logarithm is an exponent, so log_a x answers the question:",
+   "options": [
+    "a raised to what power gives x?",
+    "what is x raised to a?",
+    "what is a times x?",
+    "what is a plus x?"
+   ],
+   "correctIndex": 0,
+   "back": "a raised to what power gives x?",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a logarithmic function?",
+   "options": [
+    "a quadratic function",
+    "a constant function",
+    "the inverse of an exponential function",
+    "the inverse of a linear function"
+   ],
+   "correctIndex": 2,
+   "back": "the inverse of an exponential function",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which exponential–logarithm pair is correct?",
+   "options": [
+    "2³ = 6 and log₂ 6 = 3",
+    "2³ = 8 and log₃ 8 = 2",
+    "2³ = 8 and log₂ 8 = 8",
+    "2³ = 8 and log₂ 8 = 3"
+   ],
+   "correctIndex": 3,
+   "back": "2³ = 8 and log₂ 8 = 3",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If log₃ x = 2, then x equals:",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "9"
+   ],
+   "correctIndex": 3,
+   "back": "9",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If log₂ x = 5, then x equals:",
+   "options": [
+    "7",
+    "25",
+    "10",
+    "32"
+   ],
+   "correctIndex": 3,
+   "back": "32",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If log₁₀ x = −2, then x equals:",
+   "options": [
+    "−100",
+    "100",
+    "0.2",
+    "0.01"
+   ],
+   "correctIndex": 3,
+   "back": "0.01",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (8, 3) lies on y = log₂ x because:",
+   "options": [
+    "2³ = 8",
+    "8² = 3",
+    "log 8 = 3 in base 10 only",
+    "3² = 8"
+   ],
+   "correctIndex": 0,
+   "back": "2³ = 8",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (1, 0) lies on every y = log_a x because:",
+   "options": [
+    "a¹ = 1",
+    "a⁰ = 1",
+    "log 0 = 1",
+    "0 = a"
+   ],
+   "correctIndex": 1,
+   "back": "a⁰ = 1",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct domain for log₂(x − 3)?",
+   "options": [
+    "all real numbers",
+    "x ≥ 3",
+    "x > 3",
+    "x > 0"
+   ],
+   "correctIndex": 2,
+   "back": "x > 3",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the vertical asymptote of y = log_a x?",
+   "options": [
+    "x = 1",
+    "y = 1",
+    "the x-axis (y = 0)",
+    "the y-axis (x = 0)"
+   ],
+   "correctIndex": 3,
+   "back": "the y-axis (x = 0)",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "log_a x increases for:",
+   "options": [
+    "a < 0",
+    "a = 1 only",
+    "a > 1",
+    "0 < a < 1 only"
+   ],
+   "correctIndex": 2,
+   "back": "a > 1",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "log₂ 4 = 2.",
+   "back": "True",
+   "explanation": "Because 2² = 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The domain of log_a x is all real numbers.",
+   "back": "False",
+   "explanation": "The domain is x > 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = log_a x is the reflection of y = aˣ in y = x.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "log_a 1 = 1.",
+   "back": "False",
+   "explanation": "log_a 1 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "log₂ 8 = 3.",
+   "back": "True",
+   "explanation": "Because 2³ = 8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "log₃ 27 = ______.",
+   "back": "3",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "log₁₀ 0.1 = ______.",
+   "back": "−1",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "If log₂ x = 5 then x = ______.",
+   "back": "32",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate log₄ 1 and explain.",
+   "back": "0, because 4⁰ = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find x if log₃ x = 2.",
+   "back": "x = 9, because 3² = 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does log_a x mean?",
+   "back": "the exponent to which a must be raised to give x.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the domain of log_a x?",
+   "back": "x > 0.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ 32 =",
+   "options": [
+    "16",
+    "5",
+    "2",
+    "6"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₁₀ 10000 =",
+   "options": [
+    "1000",
+    "10",
+    "4",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₇ 49 =",
+   "options": [
+    "7",
+    "49",
+    "3",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₉ 3 =",
+   "options": [
+    "1/2",
+    "9",
+    "2",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "1/2",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ (1/16) =",
+   "options": [
+    "16",
+    "−16",
+    "4",
+    "−4"
+   ],
+   "correctIndex": 3,
+   "back": "−4",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "log₅ 25 = 2.",
+   "back": "True",
+   "explanation": "5² = 25.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "log₁₀ 1000 = 100.",
+   "back": "False",
+   "explanation": "It equals 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "log₆ 36 = ______.",
+   "back": "2",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "If log₃ x = 4 then x = ______.",
+   "back": "81",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find log₄ 64.",
+   "back": "3, because 4³ = 64.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

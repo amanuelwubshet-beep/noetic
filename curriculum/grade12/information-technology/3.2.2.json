@@ -1,0 +1,584 @@
+{
+ "summary": "Data Definition Language (DDL). DDL is the part of SQL used to create and restructure a database; key commands are CREATE TABLE, ALTER TABLE and DROP TABLE. CREATE TABLE table_name (Column1 datatype [Primary Key], Column2 datatype [REFERENCES table_name2(Column1)], …) creates a table; a Primary Key gives a unique identifier. Each column needs a name and a data type (CHAR, INT and so on); data type names and sizes can vary between DBMSs. In MS Access, CHAR stores up to 255 characters and can be limited (e.g. CHAR(20)). TEXT is for longer text.",
+ "keyPoints": [
+  "DDL: create and restructure databases.",
+  "CREATE TABLE, ALTER TABLE, DROP TABLE.",
+  "Primary Key: unique identifier for a row.",
+  "Data types: CHAR (up to 255 in Access), INT, TEXT."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Data Definition Language (DDL). DDL is the part of SQL used to create and restructure a database; key commands are CREATE TABLE, ALTER TABLE and DROP TABLE. CREATE TABLE table_name (Column1 datatype [Primary Key], Column2 datatype [REFERENCES table_name2(Column1)], …) creates a table; a Primary Key gives a unique identifier. Each column needs a name and a data type (CHAR, INT and so on); data type names and sizes can vary between DBMSs. In MS Access, CHAR stores up to 255 characters and can be limited (e.g. CHAR(20)). TEXT is for longer text."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "DDL is used to:",
+   "options": [
+    "create and restructure a database",
+    "print reports only",
+    "query records only",
+    "insert records only"
+   ],
+   "correctIndex": 0,
+   "back": "create and restructure a database",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fundamental DDL commands include:",
+   "options": [
+    "CREATE TABLE, ALTER TABLE and DROP TABLE",
+    "INSERT, UPDATE and DELETE",
+    "SELECT and FROM",
+    "PRINT and SAVE"
+   ],
+   "correctIndex": 0,
+   "back": "CREATE TABLE, ALTER TABLE and DROP TABLE",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "CREATE TABLE is used to:",
+   "options": [
+    "print the database",
+    "sort records",
+    "delete all records",
+    "create a new table in a database"
+   ],
+   "correctIndex": 3,
+   "back": "create a new table in a database",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A PRIMARY KEY is used to:",
+   "options": [
+    "hide data",
+    "print data",
+    "delete tables",
+    "set a unique identifier for records"
+   ],
+   "correctIndex": 3,
+   "back": "set a unique identifier for records",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Each column in a table must have:",
+   "options": [
+    "a picture",
+    "a colour",
+    "a name and a data type",
+    "a password only"
+   ],
+   "correctIndex": 2,
+   "back": "a name and a data type",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "CHAR is used in Access for:",
+   "options": [
+    "text or text and numbers that do not need calculation",
+    "sounds only",
+    "maths calculations only",
+    "images only"
+   ],
+   "correctIndex": 0,
+   "back": "text or text and numbers that do not need calculation",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In MS Access, a CHAR field without a size stores up to:",
+   "options": [
+    "255 characters",
+    "20 characters",
+    "1000 characters",
+    "10 characters"
+   ],
+   "correctIndex": 0,
+   "back": "255 characters",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CHAR(20) limits the field to:",
+   "options": [
+    "20 bytes always",
+    "20 digits only",
+    "a maximum of 20 characters",
+    "20 pages"
+   ],
+   "correctIndex": 2,
+   "back": "a maximum of 20 characters",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "TEXT in Access is used for:",
+   "options": [
+    "single digits only",
+    "sounds only",
+    "lengthy text",
+    "images only"
+   ],
+   "correctIndex": 2,
+   "back": "lengthy text",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ALTER TABLE is used to:",
+   "options": [
+    "delete all data",
+    "create a new database",
+    "print a table",
+    "change the structure of an existing table"
+   ],
+   "correctIndex": 3,
+   "back": "change the structure of an existing table",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DROP TABLE is used to:",
+   "options": [
+    "delete a table",
+    "sort a table",
+    "print a record",
+    "add a record"
+   ],
+   "correctIndex": 0,
+   "back": "delete a table",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In CREATE TABLE syntax, the optional [Primary Key] sets:",
+   "options": [
+    "a unique identifier",
+    "a size",
+    "a font",
+    "a colour"
+   ],
+   "correctIndex": 0,
+   "back": "a unique identifier",
+   "explanation": "Table 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "REFERENCES in CREATE TABLE links a column to:",
+   "options": [
+    "a printer",
+    "a picture",
+    "a column in another table",
+    "a paper"
+   ],
+   "correctIndex": 2,
+   "back": "a column in another table",
+   "explanation": "Table 3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The data type INT stores:",
+   "options": [
+    "sounds only",
+    "whole numbers",
+    "text only",
+    "images only"
+   ],
+   "correctIndex": 1,
+   "back": "whole numbers",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Different DBMS may:",
+   "options": [
+    "not have data types",
+    "use different data type names and sizes",
+    "use identical names always",
+    "not allow tables"
+   ],
+   "correctIndex": 1,
+   "back": "use different data type names and sizes",
+   "explanation": "Section 3.2.2 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "You should check each DBMS’s:",
+   "options": [
+    "documentation for data types",
+    "colour settings",
+    "keyboard layout",
+    "screen size"
+   ],
+   "correctIndex": 0,
+   "back": "documentation for data types",
+   "explanation": "Section 3.2.2 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A table name such as Farmer is an example of:",
+   "options": [
+    "a data type",
+    "a primary key",
+    "table_name in CREATE TABLE",
+    "a column name"
+   ],
+   "correctIndex": 2,
+   "back": "table_name in CREATE TABLE",
+   "explanation": "Table 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Column names such as name, age and subject are:",
+   "options": [
+    "queries",
+    "fields of the table",
+    "databases",
+    "tables"
+   ],
+   "correctIndex": 1,
+   "back": "fields of the table",
+   "explanation": "Table 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DDL”?",
+   "options": [
+    "data delete language only",
+    "data design language only",
+    "data display language",
+    "data definition language"
+   ],
+   "correctIndex": 3,
+   "back": "data definition language",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “schema”?",
+   "options": [
+    "the printed copy",
+    "the user list",
+    "the password",
+    "the structure of a database"
+   ],
+   "correctIndex": 3,
+   "back": "the structure of a database",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unique identifier”?",
+   "options": [
+    "value repeated for all",
+    "value that is hidden",
+    "value that identifies one record",
+    "value that is blank"
+   ],
+   "correctIndex": 2,
+   "back": "value that identifies one record",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “restructure”?",
+   "options": [
+    "print the table",
+    "hide the data",
+    "change the shape of a table or database",
+    "delete the computer"
+   ],
+   "correctIndex": 2,
+   "back": "change the shape of a table or database",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DBMS”?",
+   "options": [
+    "digital book media system",
+    "data backup mode",
+    "database management system",
+    "display board map system"
+   ],
+   "correctIndex": 2,
+   "back": "database management system",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “size of a data type”?",
+   "options": [
+    "maximum number of characters or digits",
+    "font of the field",
+    "speed of the field",
+    "colour of the field"
+   ],
+   "correctIndex": 0,
+   "back": "maximum number of characters or digits",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "DDL commands change the structure of a database.",
+   "back": "True",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CREATE TABLE inserts records into a table.",
+   "back": "False",
+   "explanation": "It creates a table; INSERT adds records.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DROP TABLE deletes a table.",
+   "back": "True",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A primary key identifies rows uniquely.",
+   "back": "True",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each DBMS uses identical data type sizes.",
+   "back": "False",
+   "explanation": "Sizes may differ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "TEXT is used for lengthy text in Access.",
+   "back": "True",
+   "explanation": "Table 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "DDL is part of ______.",
+   "back": "SQL",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ALTER TABLE changes the ______ of a table.",
+   "back": "structure",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "CHAR stores text up to ______ characters in Access.",
+   "back": "255",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the syntax for creating a table with two columns.",
+   "back": "CREATE TABLE table_name (Column1 datatype, Column2 datatype);",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a primary key do?",
+   "back": "it uniquely identifies each record in the table.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does DDL stand for?",
+   "back": "Data Definition Language.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does DROP TABLE do?",
+   "back": "deletes an existing table from the database.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "CREATE TABLE syntax places column names inside:",
+   "options": [
+    "quotation marks",
+    "parentheses",
+    "curly braces only",
+    "square brackets only"
+   ],
+   "correctIndex": 1,
+   "back": "parentheses",
+   "explanation": "Table 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A DDL command that adds a column to an existing table is:",
+   "options": [
+    "DELETE",
+    "INSERT INTO",
+    "SELECT",
+    "ALTER TABLE"
+   ],
+   "correctIndex": 3,
+   "back": "ALTER TABLE",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A DDL command that removes a table entirely is:",
+   "options": [
+    "DELETE",
+    "DROP TABLE",
+    "SELECT",
+    "UPDATE"
+   ],
+   "correctIndex": 1,
+   "back": "DROP TABLE",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data types describe:",
+   "options": [
+    "the colour of a field",
+    "the name of a database",
+    "the type of data a field can store",
+    "the position of a field"
+   ],
+   "correctIndex": 2,
+   "back": "the type of data a field can store",
+   "explanation": "Table 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Column2 in a table may reference:",
+   "options": [
+    "a column in another table",
+    "a picture",
+    "a paper form",
+    "a printer"
+   ],
+   "correctIndex": 0,
+   "back": "a column in another table",
+   "explanation": "Table 3.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A primary key can be optional in CREATE TABLE.",
+   "back": "True",
+   "explanation": "It is shown in square brackets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A table must have a data type for each column.",
+   "back": "True",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Access, CHAR(20) can store a maximum of ______ characters.",
+   "back": "20",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The CREATE ______ command creates a new table.",
+   "back": "TABLE",
+   "explanation": "Table 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a table name and two column names for a farmer table.",
+   "back": "Farmer; name, age.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a data type?",
+   "back": "the kind of value a field stores such as CHAR or INT.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DBMS documentation”?",
+   "options": [
+    "a map",
+    "guide for the data types of a system",
+    "a menu",
+    "a novel"
+   ],
+   "correctIndex": 1,
+   "back": "guide for the data types of a system",
+   "explanation": "Section 3.2.2 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “size limit”?",
+   "options": [
+    "maximum data length a field can hold",
+    "minimum colour",
+    "price of data",
+    "speed of data"
+   ],
+   "correctIndex": 0,
+   "back": "maximum data length a field can hold",
+   "explanation": "Table 3.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

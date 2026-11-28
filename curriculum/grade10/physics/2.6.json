@@ -1,0 +1,581 @@
+{
+ "summary": "Velocity is always measured relative to a reference frame. The relative velocity of object A with respect to B is v_AB = v_A − v_B, where v_A and v_B are measured from the ground. In one dimension, relative velocities subtract for objects moving in the same direction and add for objects moving in opposite directions.",
+ "keyPoints": [
+  "Velocity must always be stated with respect to a reference frame.",
+  "v_AB = v_A − v_B, and v_BA = −v_AB.",
+  "Same direction: subtract the velocities. Opposite directions: add them.",
+  "Closing speed for a chase: difference of the two speeds when moving in the same direction."
+ ],
+ "details": [
+  {
+   "heading": "Why velocity depends on the frame",
+   "body": "Velocity is a rate of change of position, and position is defined relative to a reference point. The same motion can therefore have different velocities when described from different frames. A passenger sitting still on a train at 100 km/h has zero velocity relative to the train, but 100 km/h relative to the ground. The ground is the usual reference frame in everyday life, which is why velocities are normally quoted relative to it."
+  },
+  {
+   "heading": "The relative velocity formula",
+   "body": "Let v_A and v_B be the velocities of objects A and B relative to the ground. Then:\n\nv_AB = v_A − v_B: the velocity of A relative to B.\nv_BA = v_B − v_A: the velocity of B relative to A.\n\nThe two are equal in size and opposite in sign: v_BA = −v_AB. This is what you expect: if A moves east of B at 5 m/s, B moves west of A at 5 m/s."
+  },
+  {
+   "heading": "Same direction: subtract",
+   "body": "When both objects move in the same direction, take that direction as positive. Then the relative velocity is the difference of their magnitudes.\n\nExample from the text: a motorcycle at 120 km/h passes a car at 90 km/h. The motorcycle’s velocity relative to the car is 120 − 90 = 30 km/h forward. From the car, the motorcycle appears to drift ahead slowly at 30 km/h.\n\nThis is also how a chase works. A police motorcycle at 10 m/s chasing a jeep at 9 m/s closes the gap at 10 − 9 = 1 m/s. To close a 100 m gap takes 100 ÷ 1 = 100 s (review question 3)."
+  },
+  {
+   "heading": "Opposite directions: add",
+   "body": "When the objects move in opposite directions, choose one direction as positive and the other as negative. Then v_A − v_B = v_A − (−v_B) = v_A + v_B. The relative speed is the sum of the two speeds.\n\nExample from review question 2: an automobile at 80 km/h approaches a truck at 60 km/h. The automobile’s velocity relative to the truck is 80 + 60 = 140 km/h. This is why an oncoming car seems to rush past so quickly (Exercise 2.21)."
+  },
+  {
+   "heading": "The jet and the hot air",
+   "body": "End-of-unit question 12: a jet cruises at 1000 km/h and ejects hot air backward at 800 km/h relative to the jet. Take forward as positive. The jet’s velocity is +1000 km/h, and the air’s velocity relative to the jet is −800 km/h. Then the air’s velocity relative to the ground is v_air = v_jet + v_air,jet = +1000 − 800 = +200 km/h, which is still forward but much slower than the jet."
+  },
+  {
+   "heading": "Signs in one dimension",
+   "body": "Using signs consistently is the most important skill. Decide on the positive direction first, and give every velocity a sign. Then use v_AB = v_A − v_B with the signs included. This removes the need to think separately about \"same\" or \"opposite\" direction: the sign does the work, and the answer’s sign tells you the direction of the relative motion."
+  },
+  {
+   "heading": "Problems involving relative motion in the end-of-unit questions",
+   "body": "Question 4: a student cycles for 15 min at an average velocity of 12.5 km/h South. Her displacement is 12.5 × 0.25 = 3.125 km South. If she rode in a straight line, her distance is also 3.125 km. Question 5: a race car slows from 44 m/s to 22 m/s over 11 s; its displacement is (44 + 22)/2 × 11 = 363 m.\n\nQuestion 1: a runner goes twice around a 50 m by 20 m rectangle. The perimeter is 2 × (50 + 20) = 140 m, so the distance for two laps is 280 m, but her displacement is zero because she returns to the start."
+  },
+  {
+   "heading": "A two-stage truck problem",
+   "body": "End-of-unit question 3: a truck starts from rest, accelerating at 2 m/s² until 20 m/s (10 s, 100 m); it cruises at 20 m/s for 20 s (400 m); then brakes uniformly and stops in 5 s (deceleration 4 m/s², distance 50 m). Total time 35 s, total distance 550 m, average speed 550/35 ≈ 15.7 m/s. Note that the average speed is not the simple average of 0 and 20 m/s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Subtracting velocities of objects moving in opposite directions. Use the signs: opposite directions give a sum.\n2. Forgetting the reference frame when quoting a velocity.\n3. Saying a passenger has zero velocity without stating the frame (zero relative to the train, not to the ground).\n4. Giving a negative distance. Distance is always positive; only displacement and velocity can be negative.\n5. Assuming the relative speed of two objects moving in the same direction is their sum."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Relative velocity of A with respect to B, where v_A and v_B are velocities relative to the ground, is:",
+   "options": [
+    "v_AB = v_A + v_B always",
+    "v_AB = v_A × v_B",
+    "v_AB = v_B − v_A only",
+    "v_AB = v_A − v_B"
+   ],
+   "correctIndex": 3,
+   "back": "v_AB = v_A − v_B",
+   "explanation": "Section 2.6 definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two objects move in the same direction. The magnitude of their relative velocity is:",
+   "options": [
+    "The difference of their velocities",
+    "The sum of their velocities",
+    "Zero always",
+    "The product of their velocities"
+   ],
+   "correctIndex": 0,
+   "back": "The difference of their velocities",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two objects move in opposite directions. The magnitude of their relative velocity is:",
+   "options": [
+    "The difference of their velocities",
+    "Zero",
+    "The sum of their velocities",
+    "Twice the difference"
+   ],
+   "correctIndex": 2,
+   "back": "The sum of their velocities",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A statement of velocity is incomplete unless it states:",
+   "options": [
+    "The mass of the object",
+    "The colour of the object",
+    "The time of day",
+    "The reference frame"
+   ],
+   "correctIndex": 3,
+   "back": "The reference frame",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A passenger on a train moving at 100 km/h sees another passenger sitting still. The second passenger’s velocity relative to the train is:",
+   "options": [
+    "200 km/h",
+    "50 km/h",
+    "0",
+    "100 km/h"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "The text: the other passenger is at rest relative to the train.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A person on the ground sees a passenger moving at 100 km/h on a train going at 100 km/h. The passenger’s velocity relative to the ground is:",
+   "options": [
+    "0",
+    "200 km/h",
+    "100 km/h",
+    "50 km/h"
+   ],
+   "correctIndex": 2,
+   "back": "100 km/h",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: a motorcycle at 120 km/h passes a car at 90 km/h. Its velocity relative to the car is:",
+   "options": [
+    "90 km/h",
+    "210 km/h",
+    "120 km/h",
+    "30 km/h in the forward direction"
+   ],
+   "correctIndex": 3,
+   "back": "30 km/h in the forward direction",
+   "explanation": "120 − 90 = 30 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: an automobile at 80 km/h and a truck at 60 km/h approach each other. The automobile’s relative velocity with respect to the truck is:",
+   "options": [
+    "60 km/h",
+    "80 km/h",
+    "20 km/h",
+    "140 km/h"
+   ],
+   "correctIndex": 3,
+   "back": "140 km/h",
+   "explanation": "Opposite directions: 80 + 60 = 140 km/h.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 2.21 explains why an oncoming car seems very fast because:",
+   "options": [
+    "The observer is moving backwards",
+    "Their velocities add when they move in opposite directions",
+    "The car is actually faster",
+    "Velocities always subtract"
+   ],
+   "correctIndex": 1,
+   "back": "Their velocities add when they move in opposite directions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A thief on a jeep at 9 m/s is chased by a police motorcycle at 10 m/s, with a separation of 100 m. The closing speed is:",
+   "options": [
+    "1 m/s",
+    "9 m/s",
+    "10 m/s",
+    "19 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "1 m/s",
+   "explanation": "10 − 9 = 1 m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In review question 3, the time for the police to catch the thief is:",
+   "options": [
+    "100 s",
+    "10 s",
+    "19 s",
+    "1 s"
+   ],
+   "correctIndex": 0,
+   "back": "100 s",
+   "explanation": "100 m ÷ 1 m/s = 100 s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A runner goes twice around a 50 m by 20 m rectangular track and returns to the start. Her displacement is:",
+   "options": [
+    "100 m",
+    "280 m",
+    "140 m",
+    "Zero"
+   ],
+   "correctIndex": 3,
+   "back": "Zero",
+   "explanation": "Starts and ends at the same point.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The distance run in that case (two laps) is:",
+   "options": [
+    "280 m",
+    "0 m",
+    "100 m",
+    "140 m"
+   ],
+   "correctIndex": 0,
+   "back": "280 m",
+   "explanation": "Perimeter = 2(50 + 20) = 140 m; two laps = 280 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A student rides 15 minutes at an average velocity of 12.5 km/h South. The distance she rides, if straight, is:",
+   "options": [
+    "0.2 km",
+    "3.125 km",
+    "187.5 km",
+    "12.5 km"
+   ],
+   "correctIndex": 1,
+   "back": "3.125 km",
+   "explanation": "12.5 km/h × 0.25 h = 3.125 km.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A race car slows at a constant rate from 44 m/s to 22 m/s over 11 s. The distance covered is:",
+   "options": [
+    "242 m",
+    "121 m",
+    "363 m",
+    "484 m"
+   ],
+   "correctIndex": 2,
+   "back": "363 m",
+   "explanation": "s = (44 + 22)/2 × 11 = 363 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A truck at 22 m/s slows to 14 m/s over 125 m. Its acceleration is about:",
+   "options": [
+    "−2 m/s²",
+    "−8 m/s²",
+    "−1.15 m/s²",
+    "+1.15 m/s²"
+   ],
+   "correctIndex": 2,
+   "back": "−1.15 m/s²",
+   "explanation": "a = (14² − 22²)/(2 × 125) = −288/250 ≈ −1.15 m/s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The time for the truck in the previous question to slow from 22 m/s to 14 m/s is about:",
+   "options": [
+    "3.4 s",
+    "1.2 s",
+    "12.5 s",
+    "6.9 s"
+   ],
+   "correctIndex": 3,
+   "back": "6.9 s",
+   "explanation": "t = 2s/(v₀+v) = 250/36 ≈ 6.9 s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A truck starts from rest with a = 2 m/s² until it reaches 20 m/s. The time for this is:",
+   "options": [
+    "20 s",
+    "40 s",
+    "10 s",
+    "2 s"
+   ],
+   "correctIndex": 2,
+   "back": "10 s",
+   "explanation": "t = (20 − 0)/2 = 10 s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the truck in review problem 3, the distance covered while accelerating from rest to 20 m/s at 2 m/s² is:",
+   "options": [
+    "20 m",
+    "400 m",
+    "200 m",
+    "100 m"
+   ],
+   "correctIndex": 3,
+   "back": "100 m",
+   "explanation": "s = v²/(2a) = 400/4 = 100 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The truck then moves at 20 m/s for 20 s. The distance covered in that time is:",
+   "options": [
+    "200 m",
+    "400 m",
+    "40 m",
+    "20 m"
+   ],
+   "correctIndex": 1,
+   "back": "400 m",
+   "explanation": "20 m/s × 20 s = 400 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The brakes stop the truck from 20 m/s in 5 s. The deceleration is:",
+   "options": [
+    "5 m/s²",
+    "4 m/s²",
+    "20 m/s²",
+    "2 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "4 m/s²",
+   "explanation": "20 ÷ 5 = 4 m/s².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The total distance for the truck in review problem 3 is:",
+   "options": [
+    "500 m",
+    "550 m",
+    "520 m",
+    "600 m"
+   ],
+   "correctIndex": 1,
+   "back": "550 m",
+   "explanation": "100 + 400 + 50 = 550 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The average speed for the truck in review problem 3 (550 m in 35 s) is about:",
+   "options": [
+    "11 m/s",
+    "15.7 m/s",
+    "17.5 m/s",
+    "20 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "15.7 m/s",
+   "explanation": "550 ÷ 35 ≈ 15.7 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A jet at 1000 km/h ejects hot air backward at 800 km/h relative to the jet. The air’s speed relative to the ground is:",
+   "options": [
+    "1800 km/h backward",
+    "800 km/h backward",
+    "200 km/h forward",
+    "1000 km/h forward"
+   ],
+   "correctIndex": 2,
+   "back": "200 km/h forward",
+   "explanation": "The jet moves forward at 1000 km/h; the air is 800 km/h backward, so 1000 − 800 = 200 km/h forward.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the relative velocity equation v_AB = v_A − v_B, if B is at rest relative to the ground, then:",
+   "options": [
+    "v_AB = v_B",
+    "v_AB = v_A",
+    "v_AB = −v_A",
+    "v_AB = 0"
+   ],
+   "correctIndex": 1,
+   "back": "v_AB = v_A",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two cars move in the same direction at 60 km/h and 80 km/h. The relative velocity of the faster car with respect to the slower is:",
+   "options": [
+    "80 km/h",
+    "140 km/h",
+    "60 km/h",
+    "20 km/h"
+   ],
+   "correctIndex": 3,
+   "back": "20 km/h",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity must always be stated with respect to a reference frame.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The relative velocity of objects moving in the same direction is the sum of their velocities.",
+   "back": "False",
+   "explanation": "It is the difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The relative velocity of objects moving in opposite directions is the sum of their magnitudes.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The velocity of a train passenger relative to the train is zero if he sits still.",
+   "back": "True",
+   "explanation": "Relative to the train he is at rest.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The relative velocity of A with respect to B is the negative of the relative velocity of B with respect to A.",
+   "back": "True",
+   "explanation": "v_AB = v_A − v_B and v_BA = v_B − v_A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A runner returning to the start has a non-zero displacement.",
+   "back": "False",
+   "explanation": "Displacement is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The average velocity of a closed path is zero.",
+   "back": "True",
+   "explanation": "Displacement is zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The relative velocity of A with respect to B is written v_AB = v_A − ______.",
+   "back": "v_B",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When two objects move in the same direction, the relative velocity is the ______ of their velocities.",
+   "back": "difference",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When two objects move in opposite directions, the relative velocity is the ______ of their velocities.",
+   "back": "sum",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Velocity must be stated with respect to a given ______.",
+   "back": "reference frame",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In review question 2, the relative velocity is ______ km/h.",
+   "back": "140",
+   "explanation": "80 + 60.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The truck in review problem 3 takes ______ s in total.",
+   "back": "35",
+   "explanation": "10 + 20 + 5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The thief and police relative speed in review question 3 is ______ m/s.",
+   "back": "1",
+   "explanation": "10 − 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance travelled by a car at 12.5 km/h in 15 min is ______ km.",
+   "back": "3.125",
+   "explanation": "Review.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the velocity of a passenger relative to a second passenger sitting beside her on the same train?",
+   "back": "Zero, because they are both at rest relative to the train.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why an oncoming car seems to come at very high speed.",
+   "back": "Because the two velocities add: the closing speed relative to the observer is the sum of the two speeds.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How long does the policeman take to catch the thief in review question 3?",
+   "back": "100 s, from 100 m ÷ (10 − 9) m/s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the displacement of the runner in end-of-unit question 1 zero?",
+   "back": "Because she returns to her starting point.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the average speed of the truck in review problem 3?",
+   "back": "About 15.7 m/s, from total distance 550 m and total time 35 s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is relative velocity?",
+   "back": "The velocity of an object with respect to another object or observer.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is v_AB?",
+   "back": "The relative velocity of A with respect to B: v_A − v_B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When do relative velocities add?",
+   "back": "When the objects move in opposite directions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why must a velocity have a reference frame?",
+   "back": "Because the same object can have different velocities in different frames.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

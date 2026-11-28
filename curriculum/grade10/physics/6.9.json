@@ -1,0 +1,567 @@
+{
+ "summary": "Colour subtraction happens when filters or pigments absorb some colours of light. Yellow, magenta and cyan are the subtractive primaries: yellow absorbs blue, magenta absorbs green and cyan absorbs red. A black object absorbs all light and a white object reflects it all.",
+ "keyPoints": [
+  "Subtraction: filters and pigments absorb colours.",
+  "Yellow filter absorbs blue; magenta absorbs green; cyan absorbs red.",
+  "Subtractive primaries: yellow, magenta, cyan.",
+  "Black absorbs all; white reflects all."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 6.7 showed that adding red, green and blue light makes other colours. This section shows the opposite: when filters or pigments remove some colours, the light that reaches the eye has the other colours. This is colour subtraction, and it explains why paints, inks and coloured glass look the way they do."
+  },
+  {
+   "heading": "Definition",
+   "body": "In colour subtraction, the colours that are absorbed are \"subtracted\" from the light that is seen. The eye sees only the colours that are not absorbed (Exercise 6.34). Black objects absorb all colours; white objects reflect all colours."
+  },
+  {
+   "heading": "Yellow filter",
+   "body": "A yellow filter (or pigment) absorbs blue light and transmits red and green. Red and green light together are seen as yellow (Figure 6.38)."
+  },
+  {
+   "heading": "Magenta filter",
+   "body": "A magenta filter (or pigment) absorbs green light and transmits red and blue. Red and blue light together are seen as magenta (Figure 6.39)."
+  },
+  {
+   "heading": "Cyan filter",
+   "body": "A cyan filter (or pigment) absorbs red light and transmits blue and green. Blue and green light together are seen as cyan (Figure 6.40)."
+  },
+  {
+   "heading": "Subtractive primaries",
+   "body": "Yellow, magenta and cyan are the subtractive primary colours. Each one removes one primary of light: yellow removes blue, magenta removes green and cyan removes red. Combined in a filter, all three absorb all the light, so the result is black. This is why mixing paints and inks gives darker colours, the opposite of mixing lights."
+  },
+  {
+   "heading": "How a coloured object looks",
+   "body": "An object looks a colour because it reflects that colour and absorbs the rest. A green pigment absorbs red and blue and reflects green (review question 1). A red object reflects red and absorbs green and blue.\n\nWhen coloured light falls on a coloured object, only the part of the light that the pigment does not absorb can be reflected:\n- Yellow light (red + green) on a green pigment: the pigment reflects green, so the object looks green.\n- Yellow light on a pigment that absorbs green (review question 4): only red is reflected, so the object looks red.\n- Yellow light on a blue pigment (review question 5): the pigment reflects only blue, and yellow light contains no blue, so the object looks black."
+  },
+  {
+   "heading": "Additive versus subtractive",
+   "body": "Additive mixing adds light: red + green + blue gives white. Subtractive mixing removes light: yellow + magenta + cyan gives black. Printing and paints use subtractive mixing; screens and stage lights use additive mixing."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Mixing additive and subtractive primaries.\n2. Thinking that yellow light on a blue object reflects blue. The yellow light has no blue to reflect.\n3. Thinking that a yellow filter absorbs yellow. It absorbs blue.\n4. Thinking that a black object emits light. It absorbs.\n5. Forgetting that mixing pigments makes darker colours, not lighter ones."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Colour subtraction is the process of:",
+   "options": [
+    "Heating a colour",
+    "Changing wavelength",
+    "Adding light sources",
+    "Absorbing some colours by filters or pigments so the others are seen"
+   ],
+   "correctIndex": 3,
+   "back": "Absorbing some colours by filters or pigments so the others are seen",
+   "explanation": "Section 6.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A black object:",
+   "options": [
+    "Has no pigment",
+    "Emits white light",
+    "Absorbs all colours",
+    "Reflects all colours"
+   ],
+   "correctIndex": 2,
+   "back": "Absorbs all colours",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A white object:",
+   "options": [
+    "Emits blue only",
+    "Is transparent",
+    "Reflects all colours",
+    "Absorbs all colours"
+   ],
+   "correctIndex": 2,
+   "back": "Reflects all colours",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A yellow filter absorbs:",
+   "options": [
+    "All light",
+    "Green light only",
+    "Red light only",
+    "Blue light and transmits red and green"
+   ],
+   "correctIndex": 3,
+   "back": "Blue light and transmits red and green",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A magenta filter absorbs:",
+   "options": [
+    "Blue light",
+    "Red light",
+    "All light",
+    "Green light, transmitting red and blue"
+   ],
+   "correctIndex": 3,
+   "back": "Green light, transmitting red and blue",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cyan filter absorbs:",
+   "options": [
+    "Green light",
+    "Blue light",
+    "Red light, transmitting blue and green",
+    "All light"
+   ],
+   "correctIndex": 2,
+   "back": "Red light, transmitting blue and green",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blue and red light together are seen as:",
+   "options": [
+    "Magenta",
+    "Cyan",
+    "Yellow",
+    "Green"
+   ],
+   "correctIndex": 0,
+   "back": "Magenta",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blue and green light together are seen as:",
+   "options": [
+    "Yellow",
+    "Magenta",
+    "Red",
+    "Cyan"
+   ],
+   "correctIndex": 3,
+   "back": "Cyan",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A green pigment absorbs:",
+   "options": [
+    "Red light only",
+    "Red and blue light and reflects green",
+    "Green light only",
+    "Blue light only"
+   ],
+   "correctIndex": 1,
+   "back": "Red and blue light and reflects green",
+   "explanation": "Review question 1 answer: green pigment absorbs red and blue.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If yellow light falls on an object whose pigment absorbs green light, the object appears:",
+   "options": [
+    "Blue",
+    "Black",
+    "Green",
+    "Red"
+   ],
+   "correctIndex": 3,
+   "back": "Red",
+   "explanation": "Yellow light has red and green; the pigment absorbs green, so red is reflected.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If yellow light falls on a blue pigment, the object appears:",
+   "options": [
+    "Black, because the blue pigment absorbs red and green",
+    "Yellow",
+    "Blue",
+    "White"
+   ],
+   "correctIndex": 0,
+   "back": "Black, because the blue pigment absorbs red and green",
+   "explanation": "Blue pigment reflects only blue; yellow light has no blue.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The subtractive primary colours are:",
+   "options": [
+    "White, black and grey",
+    "Red, yellow and blue",
+    "Yellow, magenta and cyan",
+    "Red, green and blue"
+   ],
+   "correctIndex": 2,
+   "back": "Yellow, magenta and cyan",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Subtractive primaries filter out all light when:",
+   "options": [
+    "Split apart",
+    "Combined",
+    "Added together",
+    "Heated"
+   ],
+   "correctIndex": 1,
+   "back": "Combined",
+   "explanation": "Section 6.9 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A coloured filter works by:",
+   "options": [
+    "Bending light only",
+    "Absorbing some wavelengths and transmitting others",
+    "Reflecting all light",
+    "Emitting light"
+   ],
+   "correctIndex": 1,
+   "back": "Absorbing some wavelengths and transmitting others",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pigment appears a colour because it:",
+   "options": [
+    "Stops all light",
+    "Transmits all colours",
+    "Reflects that colour and absorbs the rest",
+    "Emits that colour"
+   ],
+   "correctIndex": 2,
+   "back": "Reflects that colour and absorbs the rest",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Red and green pigments mixed together produce:",
+   "options": [
+    "Magenta",
+    "Cyan",
+    "A colour close to black or brown, since they absorb most light",
+    "White"
+   ],
+   "correctIndex": 2,
+   "back": "A colour close to black or brown, since they absorb most light",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Additive colours differ from subtractive colours because:",
+   "options": [
+    "Subtractive mixing adds light",
+    "Additive mixing adds light; subtractive mixing removes light",
+    "They are the same",
+    "Additive mixing removes light"
+   ],
+   "correctIndex": 1,
+   "back": "Additive mixing adds light; subtractive mixing removes light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 6.34 asks the definition of colour subtraction. The best answer is:",
+   "options": [
+    "Heating light",
+    "Adding colours of light",
+    "Mixing sound",
+    "Removing colours from the reflected light by absorption"
+   ],
+   "correctIndex": 3,
+   "back": "Removing colours from the reflected light by absorption",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A transparent yellow film placed over a white paper looks:",
+   "options": [
+    "Blue",
+    "Yellow, since it transmits red and green",
+    "Black",
+    "Magenta"
+   ],
+   "correctIndex": 1,
+   "back": "Yellow, since it transmits red and green",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A magenta film over a cyan film transmits:",
+   "options": [
+    "Red light only",
+    "All light",
+    "Green light only",
+    "Blue light only"
+   ],
+   "correctIndex": 3,
+   "back": "Blue light only",
+   "explanation": "Magenta transmits red and blue; cyan transmits blue and green; the common colour is blue.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: which combination gives magenta?",
+   "options": [
+    "Green and blue light",
+    "Blue and yellow light",
+    "Red and blue light",
+    "Red and green light"
+   ],
+   "correctIndex": 2,
+   "back": "Red and blue light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 4: if yellow light falls on a green-absorbing pigment, the colour seen is:",
+   "options": [
+    "Green",
+    "Blue",
+    "Red",
+    "Yellow"
+   ],
+   "correctIndex": 2,
+   "back": "Red",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 5: yellow light falls on a blue pigment; the colour seen is:",
+   "options": [
+    "Black",
+    "White",
+    "Yellow",
+    "Blue"
+   ],
+   "correctIndex": 0,
+   "back": "Black",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A black object absorbs all colours.",
+   "back": "True",
+   "explanation": "Section 6.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A white object reflects all colours.",
+   "back": "True",
+   "explanation": "Section 6.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A yellow filter absorbs blue light.",
+   "back": "True",
+   "explanation": "Section 6.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A cyan filter absorbs red light.",
+   "back": "True",
+   "explanation": "Section 6.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Subtractive primaries are red, green and blue.",
+   "back": "False",
+   "explanation": "They are yellow, magenta and cyan.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Green pigment absorbs red and blue light.",
+   "back": "True",
+   "explanation": "Review question 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Colour printing uses subtractive colour mixing.",
+   "back": "True",
+   "explanation": "Common knowledge consistent with section.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A yellow filter absorbs ______ light.",
+   "back": "blue",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A magenta filter absorbs ______ light.",
+   "back": "green",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cyan filter absorbs ______ light.",
+   "back": "red",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Blue and red light together are seen as ______.",
+   "back": "magenta",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Blue and green light together are seen as ______.",
+   "back": "cyan",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A green pigment absorbs red and ______ light.",
+   "back": "blue",
+   "explanation": "Review question 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A black object ______ all colours.",
+   "back": "absorbs",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A white object ______ all colours.",
+   "back": "reflects",
+   "explanation": "Section 6.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What colours of light are absorbed by a green pigment?",
+   "back": "Red and blue; it reflects green.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is colour subtraction?",
+   "back": "Removing colours from the reflected or transmitted light by absorption with filters or pigments.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If yellow light falls on a green-absorbing pigment, what colour appears?",
+   "back": "Red, because yellow light contains red and green, and the green is absorbed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If yellow light falls on a blue pigment, what colour appears?",
+   "back": "Black, since the blue pigment absorbs the red and green and reflects no blue.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the subtractive primary colours?",
+   "back": "Yellow, magenta and cyan.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define colour subtraction in one line.",
+   "back": "Absorbing some colours so that only the others reach the eye.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What colour does a black object do?",
+   "back": "It absorbs all colours.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What colour does a yellow filter absorb?",
+   "back": "Blue.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the subtractive primaries?",
+   "back": "Yellow, magenta and cyan.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which colour does a green pigment reflect?",
+   "back": "Green.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which colour is absorbed by a cyan filter?",
+   "options": [
+    "Green",
+    "Yellow",
+    "Red",
+    "Blue"
+   ],
+   "correctIndex": 2,
+   "back": "Red",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Yellow light is made of red and green light.",
+   "back": "True",
+   "explanation": "Additive primaries combine to yellow.",
+   "difficulty": "easy"
+  }
+ ]
+}

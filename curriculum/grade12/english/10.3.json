@@ -1,0 +1,564 @@
+{
+ "summary": "Reading skills: robotic manipulation. Before reading, learners discuss films about humans and robots and what message they send. The passage “Robotic Manipulation” quotes Matt Mason: “manipulation refers to an agent’s control of its environment through selective contact.” Robots must manipulate objects by picking up, modifying or affecting them. The functional end of a robot arm (a hand or tool) is called an end-effector; the arm is called a manipulator. Most robot arms have replaceable end-effectors; some have a fixed manipulator; a few have one general-purpose manipulator, such as a humanoid hand. A classic application is pick and place: moving an object from one bin into another, which robots have done for decades in factories with carefully curated parts. A new generation of pick-and-place systems uses deep learning for perception and can handle more varied objects, using conventional hands or suction end-effectors. Learners answer six questions and judge seven True/False statements, and match a vocabulary table (for example, prehension = grasping, suction = suck, humanoid = mechanical man, perception = perceptual experience).",
+ "keyPoints": [
+  "Robotic manipulation is an agent’s control of its environment through selective contact.",
+  "End-effectors are the functional ends of a robot arm.",
+  "Pick and place is a classic application.",
+  "Deep learning helps robots perceive more varied objects."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 10C.1 is a reading lesson on robotic manipulation. Learners discuss films about robots, read a passage on end-effectors, manipulators and pick-and-place systems, judge True/False statements, and match technical words to synonyms."
+  },
+  {
+   "heading": "Key definitions",
+   "body": "Manipulation: an agent’s control of its environment through selective contact. End-effector: the hand or tool at the end of a robot arm. Manipulator: the arm."
+  },
+  {
+   "heading": "Synonym table",
+   "body": "functional/operational; prehension = grasping; suction = suck; humanoid = robot-like or mechanical man; perception = perceptual experience; conventional = established; selective = exclusive; replaceable = exchangeable."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Matt Mason defines manipulation as an agent’s control of its environment through:",
+   "options": [
+    "heat",
+    "selective contact",
+    "random motion",
+    "silence"
+   ],
+   "correctIndex": 1,
+   "back": "selective contact",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The functional end of a robot arm is called the:",
+   "options": [
+    "battery",
+    "wheel",
+    "end effector",
+    "screen"
+   ],
+   "correctIndex": 2,
+   "back": "end effector",
+   "explanation": "Section 10C.1 item II.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The “arm” of a robot is referred to as the:",
+   "options": [
+    "operator",
+    "manipulator",
+    "engine",
+    "sensor"
+   ],
+   "correctIndex": 1,
+   "back": "manipulator",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most robot arms have ______ end-effectors.",
+   "options": [
+    "fixed",
+    "replaceable",
+    "broken",
+    "invisible"
+   ],
+   "correctIndex": 1,
+   "back": "replaceable",
+   "explanation": "Section 10C.1 item III.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Some robots have a fixed manipulator that:",
+   "options": [
+    "cannot be replaced",
+    "can be replaced",
+    "is made of air",
+    "is invisible"
+   ],
+   "correctIndex": 0,
+   "back": "cannot be replaced",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A humanoid hand is an example of:",
+   "options": [
+    "a sensor",
+    "a bin of parts",
+    "a fixed bin",
+    "one very general-purpose manipulator"
+   ],
+   "correctIndex": 3,
+   "back": "one very general-purpose manipulator",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The famous “pick and place” problem involves:",
+   "options": [
+    "painting a wall",
+    "picking an object from one bin and placing it in another",
+    "cooking food",
+    "writing a poem"
+   ],
+   "correctIndex": 1,
+   "back": "picking an object from one bin and placing it in another",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Robots have done pick and place in factories for:",
+   "options": [
+    "a day",
+    "a week",
+    "decades",
+    "minutes"
+   ],
+   "correctIndex": 2,
+   "back": "decades",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The new generation of pick-and-place systems uses ______ for perception.",
+   "options": [
+    "paper",
+    "magic",
+    "deep learning",
+    "sunlight"
+   ],
+   "correctIndex": 2,
+   "back": "deep learning",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Suction end-effectors are one example of:",
+   "options": [
+    "special-purpose end-effectors",
+    "factories only",
+    "bins",
+    "human bodies"
+   ],
+   "correctIndex": 0,
+   "back": "special-purpose end-effectors",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Learners discuss films about human–robot relationships before:",
+   "options": [
+    "singing",
+    "reading",
+    "writing a report",
+    "an exam"
+   ],
+   "correctIndex": 1,
+   "back": "reading",
+   "explanation": "Section 10C.1 item I.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Replaceable” means:",
+   "options": [
+    "broken",
+    "permanent",
+    "able to be exchanged",
+    "unchangeable"
+   ],
+   "correctIndex": 2,
+   "back": "able to be exchanged",
+   "explanation": "Section 10C.1 item IV.6 (match f).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Perception” in the text means:",
+   "options": [
+    "a holiday",
+    "a bin",
+    "a bill",
+    "a robot’s perceptual experience"
+   ],
+   "correctIndex": 3,
+   "back": "a robot’s perceptual experience",
+   "explanation": "Section 10C.1 item IV.7 (match g).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Selective” in the matching table means:",
+   "options": [
+    "generous",
+    "loud",
+    "exclusive",
+    "random"
+   ],
+   "correctIndex": 2,
+   "back": "exclusive",
+   "explanation": "Section 10C.1 item IV.9 (match j).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Conventional” means:",
+   "options": [
+    "established",
+    "illegal",
+    "secret",
+    "new and strange"
+   ],
+   "correctIndex": 0,
+   "back": "established",
+   "explanation": "Section 10C.1 item IV.8 (match k).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Operational” is matched in the table with:",
+   "options": [
+    "sleeping",
+    "functional",
+    "flying",
+    "shouting"
+   ],
+   "correctIndex": 1,
+   "back": "functional",
+   "explanation": "Section 10C.1 item IV.5 (match a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most robot arms have replaceable end-effectors.",
+   "back": "True",
+   "explanation": "Section 10C.1 item III.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All robot arms have replaceable end-effectors.",
+   "back": "False",
+   "explanation": "Some have a fixed manipulator.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Picking up an object from one bin and placing it in another is a form of manipulation.",
+   "back": "True",
+   "explanation": "Section 10C.1 item III.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "New pick-and-place systems do not use deep learning.",
+   "back": "False",
+   "explanation": "They use deep learning for perception.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fixed manipulators can be replaced.",
+   "back": "False",
+   "explanation": "Fixed manipulators cannot be replaced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The functional end of a robot arm is an ______.",
+   "back": "end-effector",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ______ is the arm of a robot.",
+   "back": "manipulator",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is robotic manipulation?",
+   "back": "an agent’s control of its environment through selective contact.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are suction end-effectors?",
+   "back": "end-effectors that use suction to hold objects (from the passage).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a manipulator?",
+   "back": "the arm of a robot.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an end-effector?",
+   "back": "the hand or tool at the end of a robot arm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pick and place”?",
+   "options": [
+    "painting objects",
+    "moving objects from one place to another",
+    "throwing away objects",
+    "folding objects"
+   ],
+   "correctIndex": 1,
+   "back": "moving objects from one place to another",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “deep learning”?",
+   "options": [
+    "a type of food",
+    "a school subject",
+    "a machine learning method using many layers",
+    "a diving sport"
+   ],
+   "correctIndex": 2,
+   "back": "a machine learning method using many layers",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “curated parts”?",
+   "options": [
+    "carefully chosen parts",
+    "broken parts",
+    "random parts",
+    "hidden parts"
+   ],
+   "correctIndex": 0,
+   "back": "carefully chosen parts",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learners answer reading questions after reading the passage.",
+   "back": "True",
+   "explanation": "Section 10C.1 item II.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one application of robotic manipulation.",
+   "back": "pick and place in factories (from the passage).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “general-purpose”?",
+   "options": [
+    "broken",
+    "not useful",
+    "useful for one task only",
+    "useful for many tasks"
+   ],
+   "correctIndex": 3,
+   "back": "useful for many tasks",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does “application” mean here?",
+   "back": "a use of a technology.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “humanoid”?",
+   "options": [
+    "resembling a human",
+    "resembling a car",
+    "resembling a tree",
+    "resembling a fish"
+   ],
+   "correctIndex": 0,
+   "back": "resembling a human",
+   "explanation": "Section 10C.1 item IV.3 (match c).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Mechanical man” is matched with “humanoid”.",
+   "back": "True",
+   "explanation": "Section 10C.1 item IV.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “grasping”?",
+   "options": [
+    "drawing",
+    "releasing",
+    "holding firmly",
+    "moving quickly"
+   ],
+   "correctIndex": 2,
+   "back": "holding firmly",
+   "explanation": "Section 10C.1 item IV.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between an end-effector and a manipulator?",
+   "back": "the manipulator is the arm; the end-effector is the hand or tool at its end.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a passage?",
+   "back": "a short piece of text.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “skim for main idea”?",
+   "options": [
+    "count words",
+    "read every word slowly",
+    "read quickly for the central point",
+    "memorise names"
+   ],
+   "correctIndex": 2,
+   "back": "read quickly for the central point",
+   "explanation": "Unit 10 objectives.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The passage explains what a robot manipulator is.",
+   "back": "True",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “selective contact”?",
+   "options": [
+    "touching everything randomly",
+    "touching in the dark",
+    "never touching",
+    "touching objects in a chosen way"
+   ],
+   "correctIndex": 3,
+   "back": "touching objects in a chosen way",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "End-effectors are described in the passage as the:",
+   "options": [
+    "battery",
+    "functional end of a robot arm",
+    "wheel",
+    "screen"
+   ],
+   "correctIndex": 1,
+   "back": "functional end of a robot arm",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Robots have done pick and place for decades in factories.",
+   "back": "True",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Learners discuss expectations about human-robot relationships before:",
+   "options": [
+    "paying bills",
+    "travelling",
+    "reading",
+    "cooking"
+   ],
+   "correctIndex": 2,
+   "back": "reading",
+   "explanation": "Section 10C.1 item I.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a manipulator? (2)",
+   "back": "the arm of a robot (from the passage).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the table, “suck” is matched with “suction”.",
+   "back": "True",
+   "explanation": "Section 10C.1 item IV.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Humanoid” is matched in the table with:",
+   "options": [
+    "perception",
+    "operator",
+    "suction",
+    "mechanical man"
+   ],
+   "correctIndex": 3,
+   "back": "mechanical man",
+   "explanation": "Section 10C.1 item IV.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The table matches words with their ______.",
+   "back": "synonyms",
+   "explanation": "Section 10C.1 item IV.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The passage calls pick and place a great application for robotic manipulation.",
+   "back": "True",
+   "explanation": "Section 10C.1 passage.",
+   "difficulty": "easy"
+  }
+ ]
+}

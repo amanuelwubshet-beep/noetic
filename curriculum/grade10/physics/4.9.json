@@ -1,0 +1,555 @@
+{
+ "summary": "In a series circuit the resistors form one path, so the current is the same through each and the voltages add: V = V₁ + V₂ + ..., with R_eq = R₁ + R₂ + .... In a parallel circuit each branch has the full battery voltage, the branch currents add (I = I₁ + I₂ + ...), and 1/R_eq = 1/R₁ + 1/R₂ + ....",
+ "keyPoints": [
+  "Series: same current, voltages add, resistances add.",
+  "Parallel: same voltage, currents add, 1/R_eq = Σ1/R.",
+  "Parallel equivalent resistance is smaller than the smallest branch.",
+  "Household wiring uses parallel circuits."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Real circuits have more than one resistor. Their combination determines the total resistance and how the current and voltage are shared. This section gives the two basic arrangements, series and parallel, and the rules that describe each. Every circuit problem uses them."
+  },
+  {
+   "heading": "Why series circuits are not used at home",
+   "body": "The text opens with an example: if every appliance in a house were on one series circuit, you would have to switch everything on just to watch television, and a single broken device would stop all the others. A series circuit has only one path for current, so any break stops the whole circuit. This is why old-fashioned string lights stopped together when one bulb burned out."
+  },
+  {
+   "heading": "Resistors in series",
+   "body": "In a series circuit (Figure 4.16) the current has only one path. Charge is conserved, so charge cannot build up or disappear at any point. The amount of charge entering a resistor must leave it in the same time, which means the current is the same through every resistor in series.\n\nThe battery voltage is shared among the resistors. The potential difference across the battery equals the sum of the potential differences across each resistor:\n\nV = V₁ + V₂ + V₃  (Equation 4.9)\n\nBy Ohm’s law applied to each resistor, V₁ = IR₁, and so on. Substituting gives:\n\nR_eq = R₁ + R₂ + R₃\n\nThe total resistance is the sum, so adding resistors in series always increases the resistance and reduces the current for a given voltage (Exercise 4.21)."
+  },
+  {
+   "heading": "Resistors in parallel",
+   "body": "In a parallel circuit (Figure 4.17), each resistor is connected across the same two junctions, giving separate conducting paths. Adding or removing a device in one branch does not break the others, so buildings are wired in parallel.\n\nThe potential difference across each branch equals the battery voltage: V = V₁ = V₂ = V₃. Charge is conserved at the junctions, so the total current is the sum of the branch currents:\n\nI = I₁ + I₂ + I₃  (Equation 4.11)\n\nApplying Ohm’s law to the whole combination (I = V/R_eq) and to each branch (I_n = V/R_n), and dividing by V, gives:\n\n1/R_eq = 1/R₁ + 1/R₂ + 1/R₃\n\nThe equivalent resistance of parallel resistors is always smaller than the smallest individual resistance, because the current has more than one route to take (Exercise 4.23 asks how parallel connection affects the current)."
+  },
+  {
+   "heading": "Worked example: parallel resistors",
+   "body": "Three resistors, 12 Ω, 12 Ω and 6.0 Ω, are connected in parallel to a 12 V battery.\n\na) 1/R_eq = 1/12 + 1/12 + 1/6 = 1/3, so R_eq = 3.0 Ω. This is less than the smallest resistance, 6.0 Ω, as expected.\nb) Total current: I = V/R_eq = 12/3.0 = 4.0 A.\nBranch currents: I₁ = 12/12 = 1.0 A, I₂ = 12/12 = 1.0 A, I₃ = 12/6.0 = 2.0 A.\n\nCheck: 1.0 + 1.0 + 2.0 = 4.0 A, which equals the total current, as Equation 4.11 requires. The larger branch current goes through the smaller resistance."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Adding parallel resistances directly. Add the reciprocals, then invert.\n2. Thinking the current is the same in parallel branches. It divides, with more current going through the smaller resistance.\n3. Forgetting that series voltages add but parallel branch voltages are equal to the battery voltage.\n4. Thinking the equivalent resistance of parallel resistors is larger than the largest resistor.\n5. Using the wrong number of decimal places when inverting: 1/R_eq = 1/3 gives R_eq = 3.0 Ω."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A series circuit has:",
+   "options": [
+    "Only one path for current",
+    "No path",
+    "Several paths",
+    "Two batteries always"
+   ],
+   "correctIndex": 0,
+   "back": "Only one path for current",
+   "explanation": "Section 4.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If one bulb in a series string burns out, the others:",
+   "options": [
+    "Turn blue",
+    "Get brighter",
+    "Keep working",
+    "Go out, because the path is broken"
+   ],
+   "correctIndex": 3,
+   "back": "Go out, because the path is broken",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a series circuit, the current through each resistor is:",
+   "options": [
+    "Different for each resistor",
+    "Proportional to resistance",
+    "The same",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "The same",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a series circuit, the potential difference across the battery equals:",
+   "options": [
+    "The difference of the potential differences",
+    "The largest potential difference only",
+    "Zero",
+    "The sum of the potential differences across each resistor"
+   ],
+   "correctIndex": 3,
+   "back": "The sum of the potential differences across each resistor",
+   "explanation": "Equation 4.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equivalent resistance of resistors in series is:",
+   "options": [
+    "The smallest resistance",
+    "The reciprocal of the sum",
+    "The product of the resistances",
+    "The sum of the resistances"
+   ],
+   "correctIndex": 3,
+   "back": "The sum of the resistances",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more resistors in series makes the total resistance:",
+   "options": [
+    "The same",
+    "Zero",
+    "Larger",
+    "Smaller"
+   ],
+   "correctIndex": 2,
+   "back": "Larger",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more resistors in series makes the current:",
+   "options": [
+    "The same",
+    "Smaller, for the same voltage",
+    "Infinite",
+    "Larger"
+   ],
+   "correctIndex": 1,
+   "back": "Smaller, for the same voltage",
+   "explanation": "I = V/R_total.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why does the current stay the same in a series circuit?",
+   "options": [
+    "Charge is conserved and there is only one path",
+    "Resistors are magnetic",
+    "Batteries supply more current",
+    "Current is unaffected by resistance"
+   ],
+   "correctIndex": 0,
+   "back": "Charge is conserved and there is only one path",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A parallel circuit has:",
+   "options": [
+    "No battery",
+    "No path",
+    "Only one path",
+    "More than one path for current"
+   ],
+   "correctIndex": 3,
+   "back": "More than one path for current",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Houses and schools are wired using:",
+   "options": [
+    "Parallel circuits",
+    "Series circuits only",
+    "No circuits",
+    "Single bulbs only"
+   ],
+   "correctIndex": 0,
+   "back": "Parallel circuits",
+   "explanation": "Section 4.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a parallel circuit, the potential difference across each branch is:",
+   "options": [
+    "The same as the battery voltage",
+    "Different for each branch",
+    "Zero",
+    "Half the battery voltage"
+   ],
+   "correctIndex": 0,
+   "back": "The same as the battery voltage",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a parallel circuit, the total current equals:",
+   "options": [
+    "The current in the largest branch only",
+    "The sum of the branch currents",
+    "The product of the branch currents",
+    "Zero"
+   ],
+   "correctIndex": 1,
+   "back": "The sum of the branch currents",
+   "explanation": "Equation 4.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The equivalent resistance of parallel resistors satisfies:",
+   "options": [
+    "1/R_eq = 1/R₁ + 1/R₂ + ...",
+    "R_eq = R₁R₂",
+    "R_eq = R₁ + R₂ + ...",
+    "R_eq = 1/R₁ + 1/R₂"
+   ],
+   "correctIndex": 0,
+   "back": "1/R_eq = 1/R₁ + 1/R₂ + ...",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equivalent resistance of a parallel combination is:",
+   "options": [
+    "Equal to the sum",
+    "Less than the smallest individual resistance",
+    "Always infinite",
+    "Greater than the largest resistance"
+   ],
+   "correctIndex": 1,
+   "back": "Less than the smallest individual resistance",
+   "explanation": "Section 4.9 worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the parallel example, resistors 12 Ω, 12 Ω and 6.0 Ω are connected to 12 V. The equivalent resistance is:",
+   "options": [
+    "3.0 Ω",
+    "6.0 Ω",
+    "30 Ω",
+    "0.33 Ω"
+   ],
+   "correctIndex": 0,
+   "back": "3.0 Ω",
+   "explanation": "1/R = 1/12 + 1/12 + 1/6 = 1/3, so R = 3.0 Ω.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same example, the total current from the 12 V battery is:",
+   "options": [
+    "1.0 A",
+    "0.25 A",
+    "2.0 A",
+    "4.0 A"
+   ],
+   "correctIndex": 3,
+   "back": "4.0 A",
+   "explanation": "I = V/R_eq = 12/3.0 = 4.0 A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same example, the current through the 6.0 Ω resistor is:",
+   "options": [
+    "4.0 A",
+    "2.0 A",
+    "1.0 A",
+    "0.5 A"
+   ],
+   "correctIndex": 1,
+   "back": "2.0 A",
+   "explanation": "I = 12/6.0 = 2.0 A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same example, the currents through the two 12 Ω resistors are:",
+   "options": [
+    "0.5 A each",
+    "4.0 A each",
+    "1.0 A each",
+    "2.0 A each"
+   ],
+   "correctIndex": 2,
+   "back": "1.0 A each",
+   "explanation": "I = 12/12 = 1.0 A each.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Check: the branch currents 1.0 + 1.0 + 2.0 A add to:",
+   "options": [
+    "6.0 A",
+    "3.0 A",
+    "4.0 A, the total current",
+    "2.0 A"
+   ],
+   "correctIndex": 2,
+   "back": "4.0 A, the total current",
+   "explanation": "Equation 4.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistors 4 Ω and 6 Ω in series give a total resistance of:",
+   "options": [
+    "24 Ω",
+    "10 Ω",
+    "2.4 Ω",
+    "1.5 Ω"
+   ],
+   "correctIndex": 1,
+   "back": "10 Ω",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 6 Ω resistors in parallel give:",
+   "options": [
+    "1.5 Ω",
+    "3 Ω",
+    "6 Ω",
+    "12 Ω"
+   ],
+   "correctIndex": 1,
+   "back": "3 Ω",
+   "explanation": "1/R = 1/6 + 1/6 = 1/3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 12 V battery across 10 Ω in series with 2 Ω has current:",
+   "options": [
+    "6.0 A",
+    "0.2 A",
+    "1.0 A",
+    "12 A"
+   ],
+   "correctIndex": 2,
+   "back": "1.0 A",
+   "explanation": "R = 12 Ω; I = 12/12 = 1.0 A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.21: connecting a number of resistors in series makes the current:",
+   "options": [
+    "The same through each, and the total resistance is their sum",
+    "Equal to resistance",
+    "Larger in each",
+    "Zero"
+   ],
+   "correctIndex": 0,
+   "back": "The same through each, and the total resistance is their sum",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.23: connecting devices in parallel:",
+   "options": [
+    "Splits the voltage equally",
+    "Stops the current",
+    "Makes all currents equal",
+    "Gives each device the full battery voltage, with the total current shared among the branches"
+   ],
+   "correctIndex": 3,
+   "back": "Gives each device the full battery voltage, with the total current shared among the branches",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a series circuit, the current is the same everywhere.",
+   "back": "True",
+   "explanation": "Section 4.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a parallel circuit, the current is the same everywhere.",
+   "back": "False",
+   "explanation": "The current divides among branches.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equivalent resistance of series resistors is the sum of their resistances.",
+   "back": "True",
+   "explanation": "Standard result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equivalent resistance of parallel resistors is greater than the largest resistor.",
+   "back": "False",
+   "explanation": "It is smaller than the smallest.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parallel circuits let other devices work when one branch is broken.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Series circuits are used in household wiring.",
+   "back": "False",
+   "explanation": "Parallel circuits are used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The battery voltage appears across each branch of a parallel circuit.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The total current in a parallel circuit is the sum of the branch currents.",
+   "back": "True",
+   "explanation": "Equation 4.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a series circuit, the total potential difference is the ______ of the voltages across each resistor.",
+   "back": "sum",
+   "explanation": "Equation 4.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a parallel circuit, the total current is the ______ of the branch currents.",
+   "back": "sum",
+   "explanation": "Equation 4.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The parallel equivalent resistance satisfies 1/R_eq = 1/R₁ + 1/R₂ + ______.",
+   "back": "1/R₃",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the parallel example, the equivalent resistance is ______ Ω.",
+   "back": "3.0",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The total current in that example is ______ A.",
+   "back": "4.0",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Houses are wired using ______ circuits.",
+   "back": "parallel",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A series circuit has only ______ path for current.",
+   "back": "one",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a series connection, the current in each resistor is the ______.",
+   "back": "same",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the current the same through each resistor in a series circuit?",
+   "back": "Charge is conserved and there is only one path, so the charge entering each resistor must leave it in the same time.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a parallel branch not stop the other branches when it is removed?",
+   "back": "Each branch is a separate path across the same voltage, so breaking one does not break the others.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the parallel equivalent resistance less than the smallest individual resistance?",
+   "back": "Adding parallel paths gives more routes for current, so the overall resistance falls.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Derive the parallel rule from Ohm’s law.",
+   "back": "The total current is I = V/R_eq, and I = I₁ + I₂ + ... = V/R₁ + V/R₂ + ..., so 1/R_eq = 1/R₁ + 1/R₂ + ....",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the current in a series circuit when another resistor is added at the same voltage?",
+   "back": "It decreases, because the total resistance increases and I = V/R.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a series circuit?",
+   "back": "A circuit with only one path for current.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rule for series resistors?",
+   "back": "R_eq = R₁ + R₂ + R₃.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rule for parallel resistors?",
+   "back": "1/R_eq = 1/R₁ + 1/R₂ + 1/R₃.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the current rule for parallel branches?",
+   "back": "I = I₁ + I₂ + I₃.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Describe a parallel circuit in one line.",
+   "back": "A circuit with more than one path for current, connected across common points.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

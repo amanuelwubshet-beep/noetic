@@ -1,0 +1,619 @@
+{
+ "summary": "Graphs of polynomial functions. Degree-one functions give straight lines with an x-intercept where the line meets the x-axis and a y-intercept at (0, b). For f(x) = 2x + 3, the x-intercept is −3/2 and the y-intercept is 3; g(x) = −2x + 3 has y-intercept 3 and slope −2. For a quadratic f(x) = x² + 2x − 3 = (x + 3)(x − 1): x-intercepts −3 and 1, y-intercept −3, and completing the square gives f(x) = (x + 1)² − 4, so the turning point is (−1, −4). The leading coefficient and degree determine end behaviour: for odd degree the ends go in opposite directions; for even degree they go the same way. A negative leading coefficient makes a quadratic open downward.",
+ "keyPoints": [
+  "Linear: straight line; degree 1 (odd).",
+  "Quadratic: parabola with vertex from completing the square.",
+  "Intercepts: set y = 0 for x-intercepts; x = 0 for the y-intercept.",
+  "Leading coefficient sign controls the end behaviour."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Graphs of polynomial functions. Degree-one functions give straight lines with an x-intercept where the line meets the x-axis and a y-intercept at (0, b). For f(x) = 2x + 3, the x-intercept is −3/2 and the y-intercept is 3; g(x) = −2x + 3 has y-intercept 3 and slope −2. For a quadratic f(x) = x² + 2x − 3 = (x + 3)(x − 1): x-intercepts −3 and 1, y-intercept −3, and completing the square gives f(x) = (x + 1)² − 4, so the turning point is (−1, −4). The leading coefficient and degree determine end behaviour: for odd degree the ends go in opposite directions; for even degree they go the same way. A negative leading coefficient makes a quadratic open downward."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The graph of a linear function is:",
+   "options": [
+    "a hyperbola",
+    "a parabola",
+    "a straight line",
+    "a circle"
+   ],
+   "correctIndex": 2,
+   "back": "a straight line",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of a linear function f(x) = ax + b (a ≠ 0) is:",
+   "options": [
+    "a",
+    "2",
+    "0",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Exercise 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A linear function has degree that is:",
+   "options": [
+    "zero",
+    "undefined",
+    "odd",
+    "even"
+   ],
+   "correctIndex": 2,
+   "back": "odd",
+   "explanation": "Exercise 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The x-intercept of f(x) = 2x + 3 is:",
+   "options": [
+    "3/2",
+    "3",
+    "−3",
+    "−3/2"
+   ],
+   "correctIndex": 3,
+   "back": "−3/2",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-intercept of f(x) = 2x + 3 is:",
+   "options": [
+    "3",
+    "2",
+    "0",
+    "−3/2"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-intercept of g(x) = −2x + 3 is:",
+   "options": [
+    "2",
+    "−2",
+    "3",
+    "−3"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The slope of g(x) = −2x + 3 is:",
+   "options": [
+    "2",
+    "−3",
+    "3",
+    "−2"
+   ],
+   "correctIndex": 3,
+   "back": "−2",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The x-intercepts of f(x) = x² + 2x − 3 are:",
+   "options": [
+    "1 and 2",
+    "−3 and 1",
+    "3 and −1",
+    "−3 and −1"
+   ],
+   "correctIndex": 1,
+   "back": "−3 and 1",
+   "explanation": "Example of 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-intercept of f(x) = x² + 2x − 3 is:",
+   "options": [
+    "0",
+    "−3",
+    "−1",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "−3",
+   "explanation": "Example of 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Completing the square gives x² + 2x − 3 =",
+   "options": [
+    "(x + 1)² − 4",
+    "(x − 1)² − 4",
+    "(x + 1)² + 4",
+    "(x + 2)² − 7"
+   ],
+   "correctIndex": 0,
+   "back": "(x + 1)² − 4",
+   "explanation": "Example of 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The turning point of f(x) = x² + 2x − 3 is:",
+   "options": [
+    "(−1, 4)",
+    "(−2, −3)",
+    "(−1, −4)",
+    "(1, −4)"
+   ],
+   "correctIndex": 2,
+   "back": "(−1, −4)",
+   "explanation": "Example of 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The x-intercepts of f(x) = x² + 4x + 3 are:",
+   "options": [
+    "3 and 1",
+    "−3 and −1",
+    "−1 and 4",
+    "−3 and 1"
+   ],
+   "correctIndex": 1,
+   "back": "−3 and −1",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The turning point of f(x) = x² + 4x + 3 is:",
+   "options": [
+    "(−2, 1)",
+    "(−2, −1)",
+    "(2, 1)",
+    "(−1, −2)"
+   ],
+   "correctIndex": 1,
+   "back": "(−2, −1)",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = −x² − 6x − 8, the turning point is:",
+   "options": [
+    "(−3, −1)",
+    "(3, 1)",
+    "(3, −1)",
+    "(−3, 1)"
+   ],
+   "correctIndex": 3,
+   "back": "(−3, 1)",
+   "explanation": "Section 2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = −x² − 6x − 8, the x-intercepts are:",
+   "options": [
+    "2 and 4",
+    "−2 and −4",
+    "−8 and 1",
+    "−2 and 4"
+   ],
+   "correctIndex": 1,
+   "back": "−2 and −4",
+   "explanation": "Section 2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = −x² − 6x − 8, the y-intercept is:",
+   "options": [
+    "−2",
+    "8",
+    "−6",
+    "−8"
+   ],
+   "correctIndex": 3,
+   "back": "−8",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = −x² − 6x − 8 opens:",
+   "options": [
+    "right",
+    "upward",
+    "left",
+    "downward"
+   ],
+   "correctIndex": 3,
+   "back": "downward",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For an odd-degree polynomial, the two ends of the graph go:",
+   "options": [
+    "horizontally",
+    "in opposite directions",
+    "the same direction",
+    "to the origin"
+   ],
+   "correctIndex": 1,
+   "back": "in opposite directions",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For an even-degree polynomial, the two ends of the graph go:",
+   "options": [
+    "in opposite directions",
+    "towards zero",
+    "in the same direction",
+    "to infinity only"
+   ],
+   "correctIndex": 2,
+   "back": "in the same direction",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the leading coefficient of an even-degree polynomial is positive, both ends go:",
+   "options": [
+    "up",
+    "to the origin",
+    "left",
+    "down"
+   ],
+   "correctIndex": 0,
+   "back": "up",
+   "explanation": "Section 2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic with a positive leading coefficient has a:",
+   "options": [
+    "minimum turning point",
+    "no turning point",
+    "maximum turning point",
+    "vertical axis of x"
+   ],
+   "correctIndex": 0,
+   "back": "minimum turning point",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic with a negative leading coefficient has a:",
+   "options": [
+    "horizontal axis",
+    "minimum turning point",
+    "no turning point",
+    "maximum turning point"
+   ],
+   "correctIndex": 3,
+   "back": "maximum turning point",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The axis of symmetry of f(x) = (x + 1)² − 4 is:",
+   "options": [
+    "y = −1",
+    "x = 4",
+    "x = −1",
+    "x = 1"
+   ],
+   "correctIndex": 2,
+   "back": "x = −1",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The turning point (vertex) of a parabola is:",
+   "options": [
+    "the y-intercept",
+    "the x-intercept",
+    "the point where the graph changes direction",
+    "the leading term"
+   ],
+   "correctIndex": 2,
+   "back": "the point where the graph changes direction",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = 2x + 3 crosses the y-axis at:",
+   "options": [
+    "(−3/2, 0)",
+    "(3, 0)",
+    "(0, 3)",
+    "(0, −3)"
+   ],
+   "correctIndex": 2,
+   "back": "(0, 3)",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = 2x + 3 crosses the x-axis at:",
+   "options": [
+    "(0, 3)",
+    "(−3/2, 0)",
+    "(−3, 0)",
+    "(3/2, 0)"
+   ],
+   "correctIndex": 1,
+   "back": "(−3/2, 0)",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A table of values for f(x) = 2x + 3 at x = 0, 1, 2 gives y values:",
+   "options": [
+    "3, 5, 7",
+    "2, 3, 4",
+    "3, 4, 5",
+    "0, 2, 4"
+   ],
+   "correctIndex": 0,
+   "back": "3, 5, 7",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² + 2x − 3, the value f(0) equals:",
+   "options": [
+    "−3",
+    "−1",
+    "3",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−3",
+   "explanation": "Example of 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² + 2x − 3, the value f(−1) equals:",
+   "options": [
+    "−2",
+    "4",
+    "2",
+    "−4"
+   ],
+   "correctIndex": 3,
+   "back": "−4",
+   "explanation": "Example of 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an intercept?",
+   "options": [
+    "the point where the graph crosses an axis",
+    "the degree of the graph",
+    "the axis of symmetry",
+    "the highest point"
+   ],
+   "correctIndex": 0,
+   "back": "the point where the graph crosses an axis",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the vertex of a parabola?",
+   "options": [
+    "its highest or lowest point",
+    "its degree",
+    "its y-intercept only",
+    "its x-intercept only"
+   ],
+   "correctIndex": 0,
+   "back": "its highest or lowest point",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of a linear function is a straight line.",
+   "back": "True",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The turning point of f(x) = x² + 2x − 3 is (1, −4).",
+   "back": "False",
+   "explanation": "It is (−1, −4).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A quadratic function has degree 2.",
+   "back": "True",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of f(x) = −x² − 6x − 8 opens upward.",
+   "back": "False",
+   "explanation": "It opens downward since the leading coefficient is negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The y-intercept of a function is f(0).",
+   "back": "True",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The turning point of f(x) = (x + 1)² − 4 is (−1, ______).",
+   "back": "−4",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The x-intercepts of x² + 4x + 3 are −3 and ______.",
+   "back": "−1",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The graph of a degree 3 polynomial has ends going in ______ directions.",
+   "back": "opposite",
+   "explanation": "Section 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the x- and y-intercepts of f(x) = x² + 2x − 3.",
+   "back": "x-intercepts −3 and 1; y-intercept −3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the turning point of f(x) = x² + 2x − 3 by completing the square.",
+   "back": "f(x) = (x + 1)² − 4; turning point (−1, −4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a turning point?",
+   "back": "the vertex where a parabola changes direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the y-intercept?",
+   "back": "the value f(0), where the graph crosses the y-axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = 3x − 6 crosses the x-axis at:",
+   "options": [
+    "(−2, 0)",
+    "(0, −6)",
+    "(2, 0)",
+    "(0, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(2, 0)",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = 3x − 6 crosses the y-axis at:",
+   "options": [
+    "(0, −6)",
+    "(−6, 0)",
+    "(3, 0)",
+    "(0, 2)"
+   ],
+   "correctIndex": 0,
+   "back": "(0, −6)",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The turning point of f(x) = (x − 2)² + 3 is:",
+   "options": [
+    "(3, 2)",
+    "(2, −3)",
+    "(−2, 3)",
+    "(2, 3)"
+   ],
+   "correctIndex": 3,
+   "back": "(2, 3)",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = (x − 2)² + 3 opens:",
+   "options": [
+    "right",
+    "left",
+    "downward",
+    "upward"
+   ],
+   "correctIndex": 3,
+   "back": "upward",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² − 4, the x-intercepts are:",
+   "options": [
+    "0 and 4",
+    "−2 and 2",
+    "−4 and 4",
+    "2 only"
+   ],
+   "correctIndex": 1,
+   "back": "−2 and 2",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A quadratic with positive leading coefficient has a minimum.",
+   "back": "True",
+   "explanation": "Section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the turning point of f(x) = x² − 6x + 5 by completing the square.",
+   "back": "f(x) = (x − 3)² − 4; turning point (3, −4).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

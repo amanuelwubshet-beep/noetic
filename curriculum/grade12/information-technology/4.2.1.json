@@ -1,0 +1,584 @@
+{
+ "summary": "Advantages and disadvantages of XML. Advantages: XML makes documents transportable across systems and applications, allows quick data exchange between platforms, separates data from HTML, and simplifies platform exchange. Disadvantages: XML requires a processing application; its syntax is similar to other text-based data formats and can be confusing; it has no intrinsic data type support; the syntax is redundant; and users cannot create their own tags in the strict sense the text describes. Activity 4.8 asks learners to discuss the advantages and disadvantages with a partner.",
+ "keyPoints": [
+  "Advantages: portability, data exchange, separation from HTML.",
+  "Disadvantages: needs processing application; no intrinsic data types.",
+  "Syntax can be redundant and confusing.",
+  "Activity 4.8: discuss with a partner."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Advantages and disadvantages of XML. Advantages: XML makes documents transportable across systems and applications, allows quick data exchange between platforms, separates data from HTML, and simplifies platform exchange. Disadvantages: XML requires a processing application; its syntax is similar to other text-based data formats and can be confusing; it has no intrinsic data type support; the syntax is redundant; and users cannot create their own tags in the strict sense the text describes. Activity 4.8 asks learners to discuss the advantages and disadvantages with a partner."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An advantage of XML is that it makes documents:",
+   "options": [
+    "impossible to share",
+    "transportable across systems and applications",
+    "locked to one system",
+    "printed only"
+   ],
+   "correctIndex": 1,
+   "back": "transportable across systems and applications",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML allows data to be exchanged:",
+   "options": [
+    "only by drum",
+    "never",
+    "quickly between platforms",
+    "only by post"
+   ],
+   "correctIndex": 2,
+   "back": "quickly between platforms",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XML separates data from:",
+   "options": [
+    "the printer",
+    "the user",
+    "HTML",
+    "the internet"
+   ],
+   "correctIndex": 2,
+   "back": "HTML",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML simplifies:",
+   "options": [
+    "the colour choice",
+    "the power supply",
+    "the platform exchange process",
+    "the paper size"
+   ],
+   "correctIndex": 2,
+   "back": "the platform exchange process",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A disadvantage of XML is that it requires:",
+   "options": [
+    "only paper",
+    "a processing application",
+    "only a camera",
+    "no software at all"
+   ],
+   "correctIndex": 1,
+   "back": "a processing application",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML has no intrinsic:",
+   "options": [
+    "document support",
+    "exchange support",
+    "transport support",
+    "data type support"
+   ],
+   "correctIndex": 3,
+   "back": "data type support",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML syntax is:",
+   "options": [
+    "very different from all formats",
+    "not text based",
+    "very similar to other text-based data formats and can be confusing",
+    "a picture format"
+   ],
+   "correctIndex": 2,
+   "back": "very similar to other text-based data formats and can be confusing",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XML syntax is also described as:",
+   "options": [
+    "random",
+    "colourful",
+    "redundant",
+    "very short"
+   ],
+   "correctIndex": 2,
+   "back": "redundant",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The text states that users cannot:",
+   "options": [
+    "exchange data",
+    "save files",
+    "create their tags",
+    "read text"
+   ],
+   "correctIndex": 2,
+   "back": "create their tags",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.8 asks learners to:",
+   "options": [
+    "cook a meal",
+    "draw a map",
+    "discuss advantages and disadvantages with a partner",
+    "sing a song"
+   ],
+   "correctIndex": 2,
+   "back": "discuss advantages and disadvantages with a partner",
+   "explanation": "Activity 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A disadvantage is related to:",
+   "options": [
+    "processing requirements",
+    "the colour of the screen",
+    "the price of paper",
+    "the size of the mouse"
+   ],
+   "correctIndex": 0,
+   "back": "processing requirements",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “portability”?",
+   "options": [
+    "ability to move across systems",
+    "inability to move",
+    "fixed to one paper",
+    "fixed to one device"
+   ],
+   "correctIndex": 0,
+   "back": "ability to move across systems",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “redundancy”?",
+   "options": [
+    "efficiency",
+    "compression",
+    "clarity",
+    "unnecessary repetition"
+   ],
+   "correctIndex": 3,
+   "back": "unnecessary repetition",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intrinsic”?",
+   "options": [
+    "built-in or inherent",
+    "removed",
+    "added later",
+    "external only"
+   ],
+   "correctIndex": 0,
+   "back": "built-in or inherent",
+   "explanation": "Table 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “processing application”?",
+   "options": [
+    "a paper form",
+    "software that reads and handles XML",
+    "a music CD",
+    "a printed book"
+   ],
+   "correctIndex": 1,
+   "back": "software that reads and handles XML",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML makes documents transportable across systems.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML has intrinsic data type support.",
+   "back": "False",
+   "explanation": "It has no intrinsic data type support.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML separates data from HTML.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML requires a processing application.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML syntax is never redundant.",
+   "back": "False",
+   "explanation": "It is described as redundant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML allows quick data exchange.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML makes documents ______ across systems.",
+   "back": "transportable",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML has no intrinsic ______ type support.",
+   "back": "data",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML requires a ______ application.",
+   "back": "processing",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one advantage and one disadvantage of XML.",
+   "back": "advantage: transportable across systems; disadvantage: requires a processing application.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why might XML syntax be confusing?",
+   "back": "it is similar to other text-based formats.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an advantage of XML?",
+   "back": "makes data exchangeable across platforms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a disadvantage of XML?",
+   "back": "needs a processing application and has no intrinsic data types.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Advantage: XML can be exchanged between different platforms:",
+   "options": [
+    "only slowly",
+    "quickly",
+    "never",
+    "only by post"
+   ],
+   "correctIndex": 1,
+   "back": "quickly",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Advantage: XML separates data from:",
+   "options": [
+    "the internet",
+    "HTML presentation",
+    "users",
+    "networks"
+   ],
+   "correctIndex": 1,
+   "back": "HTML presentation",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disadvantage: XML syntax may be confusing because:",
+   "options": [
+    "it has no tags",
+    "it is too colourful",
+    "it is similar to other text-based formats",
+    "it is a picture"
+   ],
+   "correctIndex": 2,
+   "back": "it is similar to other text-based formats",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disadvantage: XML needs:",
+   "options": [
+    "no application",
+    "only a printer",
+    "a processing application",
+    "only a camera"
+   ],
+   "correctIndex": 2,
+   "back": "a processing application",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disadvantage: XML has redundant syntax, meaning:",
+   "options": [
+    "coloured parts",
+    "missing parts",
+    "repeated and unnecessary parts",
+    "compact parts"
+   ],
+   "correctIndex": 2,
+   "back": "repeated and unnecessary parts",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disadvantage: users cannot create their tags, as stated in the table:",
+   "options": [
+    "per the text",
+    "false in practice",
+    "true in all cases",
+    "never discussed"
+   ],
+   "correctIndex": 0,
+   "back": "per the text",
+   "explanation": "Table 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transportable”?",
+   "options": [
+    "cannot be moved",
+    "printed",
+    "stuck to one system",
+    "can be moved between systems"
+   ],
+   "correctIndex": 3,
+   "back": "can be moved between systems",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data exchange”?",
+   "options": [
+    "printing data",
+    "deleting data",
+    "hiding data",
+    "sharing data between parties"
+   ],
+   "correctIndex": 3,
+   "back": "sharing data between parties",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “platform”?",
+   "options": [
+    "a colour",
+    "a system or environment",
+    "a paper form",
+    "a font"
+   ],
+   "correctIndex": 1,
+   "back": "a system or environment",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML makes documents easier to exchange.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML has no disadvantages.",
+   "back": "False",
+   "explanation": "It has listed disadvantages.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML syntax is redundant.",
+   "back": "True",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "XML requires a ______ application to be used.",
+   "back": "processing",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is redundant syntax?",
+   "back": "unnecessary repetition in code.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is XML described as simplifying exchange?",
+   "back": "it allows data to move across platforms in a standard way.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “text-based data format”?",
+   "options": [
+    "sound format",
+    "binary image format",
+    "video format",
+    "format stored as readable text"
+   ],
+   "correctIndex": 3,
+   "back": "format stored as readable text",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intrinsic data type”?",
+   "options": [
+    "user-created type",
+    "paper type",
+    "built-in data type support",
+    "external support only"
+   ],
+   "correctIndex": 2,
+   "back": "built-in data type support",
+   "explanation": "Table 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “advantage”?",
+   "options": [
+    "a cost",
+    "a loss",
+    "a fault",
+    "a benefit"
+   ],
+   "correctIndex": 3,
+   "back": "a benefit",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disadvantage”?",
+   "options": [
+    "a drawback",
+    "a reward",
+    "a prize",
+    "a benefit"
+   ],
+   "correctIndex": 0,
+   "back": "a drawback",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Activity 4.8”?",
+   "options": [
+    "a partner discussion task",
+    "a singing task",
+    "a drawing task",
+    "a cooking task"
+   ],
+   "correctIndex": 0,
+   "back": "a partner discussion task",
+   "explanation": "Activity 4.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exchange process”?",
+   "options": [
+    "steps for sharing data",
+    "steps for printing",
+    "steps for painting",
+    "steps for cooking"
+   ],
+   "correctIndex": 0,
+   "back": "steps for sharing data",
+   "explanation": "Table 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data separation”?",
+   "options": [
+    "mixing data and style",
+    "hiding data",
+    "splitting data from presentation",
+    "deleting data"
+   ],
+   "correctIndex": 2,
+   "back": "splitting data from presentation",
+   "explanation": "Table 4.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

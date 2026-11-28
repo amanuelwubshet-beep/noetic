@@ -1,0 +1,590 @@
+{
+ "summary": "Density is the mass of a substance per unit volume, ρ = m/V, with SI unit kg/m³ (1 kg/m³ = 10⁻³ g/cm³). It depends on temperature, pressure, and the arrangement of atoms, but not on the size of a pure sample. Specific gravity is the density of a substance divided by the density of water, so it is a ratio with no units.",
+ "keyPoints": [
+  "ρ = m/V (Equation 3.1).",
+  "SI unit kg/m³; 1 kg/m³ = 10⁻³ g/cm³.",
+  "Specific gravity = density ÷ density of water (1 g/cm³ at 4 °C).",
+  "Density of a pure substance does not depend on size.",
+  "Objects less dense than water float; denser ones sink."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Why does oil float on water while an iron needle sinks, and why do giant iron ships float? The answer is density. This section defines density, gives the units, shows how to measure it, introduces specific gravity, and uses Table 3.1 to compare materials. Activities 3.3 and 3.4 let you test the ideas with real blocks."
+  },
+  {
+   "heading": "Definition of density",
+   "body": "Density is the mass of an object per unit of its volume. It measures how much mass is packed into each unit of volume, so it describes how compact a substance is. A lead ball and a foam ball of the same size have very different masses because their densities differ.\n\nDensity is written with the Greek letter rho, ρ, and is calculated from:\n\nρ = m / V  (Equation 3.1)\n\nwhere m is the mass and V the volume of the substance."
+  },
+  {
+   "heading": "Units",
+   "body": "The SI unit of density is kilogram per cubic metre, kg/m³. Densities are also often quoted in grams per cubic centimetre, g/cm³. The conversion is:\n\n1 kg/m³ = 10⁻³ g/cm³\n\nTo see this: 1 kg = 1000 g and 1 m³ = 10⁶ cm³, so 1 kg/m³ = 1000 g / 10⁶ cm³ = 10⁻³ g/cm³. Water has density 1 g/cm³ = 1000 kg/m³."
+  },
+  {
+   "heading": "What affects density",
+   "body": "The text lists temperature and pressure as the two common factors that change density. Heating most substances makes them expand, so the same mass occupies a larger volume and the density falls. Pressure has the opposite effect on gases and a much smaller effect on solids and liquids.\n\nOther factors also matter: the size of the sample does not change density for a pure substance, but the arrangement of atoms in the material does. Two different forms of carbon, such as graphite and diamond, have different densities for this reason."
+  },
+  {
+   "heading": "Measuring density: Activity 3.3",
+   "body": "Given an iron block and a copper block:\n1. Measure each block’s mass on a balance (in grams or kilograms).\n2. Measure its volume. For a regular block, use length × width × height. For an irregular object, use water displacement.\n3. Compute ρ = m/V for each block.\n4. Compare with standards: iron 7.86 g/cm³, copper 8.92 g/cm³.\n\nSmall differences from the standard usually come from measurement error or from the block not being pure."
+  },
+  {
+   "heading": "Table 3.1: densities of common substances",
+   "body": "At 0 °C and 1 atm:\n- Gases: helium 0.179 kg/m³, air 1.29 kg/m³, carbon dioxide 1.98 kg/m³.\n- Liquids: alcohol 0.79 × 10³ kg/m³, gasoline 0.86 × 10³ kg/m³, water (4 °C) 1.00 × 10³ kg/m³, mercury 13.6 × 10³ kg/m³.\n- Solids: common glass 2.4–2.8 × 10³ kg/m³, aluminium 2.7 × 10³, iron 7.86 × 10³, copper 8.92 × 10³, silver 10.5 × 10³, uranium 19.07 × 10³, gold 19.3 × 10³ kg/m³.\n\nThe gas densities are about a thousand times smaller than the solid densities. That is why air is so easy to push through and why a gas tank is much larger than a metal part of the same mass."
+  },
+  {
+   "heading": "Specific gravity",
+   "body": "Specific gravity (also called relative density) is the density of a substance divided by the density of water:\n\nspecific gravity = ρ_substance / ρ_water\n\nWater at 4 °C has density 1000 kg/m³ = 1 g/cm³, so the specific gravity equals the density in g/cm³. It has no units because it is a ratio. A substance with specific gravity greater than 1 sinks in water; one with less than 1 floats.\n\nReview question 2: granite has density 2.8 g/cm³, so its specific gravity is 2.8 / 1.0 = 2.8."
+  },
+  {
+   "heading": "Worked Example 3.1",
+   "body": "A mining worker finds a mineral of volume 20 cm³ and mass 54 g.\n\nDensity: ρ = 54 g / 20 cm³ = 2.7 g/cm³. In SI units: 54 × 10⁻³ kg / 20 × 10⁻⁶ m³ = 2.7 × 10³ kg/m³.\nSpecific gravity: 2.7 / 1.0 = 2.7.\n\nNote: the text’s solution writes m = 60 g in one line but the problem says 54 g, and it prints the final density as 2.9 × 10³ kg/m³. The correct value for 54 g is 2.7 × 10³ kg/m³. Always recheck the arithmetic of worked examples."
+  },
+  {
+   "heading": "Floating and sinking",
+   "body": "Activity 3.4: a brass block and a wood block have the same mass. In water, the wood floats and the brass sinks. Equal masses with different densities means different volumes: wood has the larger volume because its density is lower. An object floats if its average density is less than the density of the liquid.\n\nExercise 3.1 asks why oil floats on water (oil is less dense) and why giant iron ships float. A ship is mostly hollow: its average density, including the air inside, is less than the density of water, even though iron itself is much denser."
+  },
+  {
+   "heading": "Review questions worked",
+   "body": "Review question 1: the air in a room 5.6 m × 3.6 m × 2.4 m has volume 5.6 × 3.6 × 2.4 ≈ 48.4 m³. Using air density 1.29 kg/m³, the mass is about 62 kg.\n\nReview question 3: the Earth has mass 5.98 × 10²⁴ kg and radius 6.37 × 10⁶ m. Its volume is (4/3)π R³ ≈ 1.08 × 10²¹ m³, so its average density is ρ ≈ 5.5 × 10³ kg/m³, and its specific gravity is about 5.5."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Writing density as V/m. It is mass divided by volume.\n2. Forgetting the unit conversion: 54 g and 20 cm³ give 2.7 g/cm³, but in SI you must use kg and m³.\n3. Thinking that a heavier object always has a higher density. A large, light object (like a ship) can be less dense than water.\n4. Thinking that the density of a pure substance depends on the sample size.\n5. Quoting specific gravity with units. It is a ratio."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Density is defined as:",
+   "options": [
+    "Weight per unit area",
+    "Force per unit area",
+    "Volume per unit mass",
+    "Mass per unit volume"
+   ],
+   "correctIndex": 3,
+   "back": "Mass per unit volume",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The symbol for density is:",
+   "options": [
+    "σ",
+    "μ",
+    "ρ",
+    "ε"
+   ],
+   "correctIndex": 2,
+   "back": "ρ",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 3.1 gives density as:",
+   "options": [
+    "ρ = mV",
+    "ρ = m/V",
+    "ρ = V/m",
+    "ρ = m + V"
+   ],
+   "correctIndex": 1,
+   "back": "ρ = m/V",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of density is:",
+   "options": [
+    "kg/m²",
+    "kg/m",
+    "kg/m³",
+    "g/cm³ only"
+   ],
+   "correctIndex": 2,
+   "back": "kg/m³",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation between kg/m³ and g/cm³ is:",
+   "options": [
+    "1 kg/m³ = 10⁻⁶ g/cm³",
+    "1 kg/m³ = 1 g/cm³",
+    "1 kg/m³ = 10⁻³ g/cm³",
+    "1 kg/m³ = 10³ g/cm³"
+   ],
+   "correctIndex": 2,
+   "back": "1 kg/m³ = 10⁻³ g/cm³",
+   "explanation": "1 kg = 1000 g and 1 m³ = 10⁶ cm³, so 1 kg/m³ = 10⁻³ g/cm³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which two factors commonly affect the density of a substance?",
+   "options": [
+    "Sound and light",
+    "Colour and shape only",
+    "Time and speed",
+    "Temperature and pressure"
+   ],
+   "correctIndex": 3,
+   "back": "Temperature and pressure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a standard density used in Activity 3.3 for iron?",
+   "options": [
+    "2.7 g/cm³",
+    "7.86 g/cm³",
+    "13.6 g/cm³",
+    "1.0 g/cm³"
+   ],
+   "correctIndex": 1,
+   "back": "7.86 g/cm³",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of copper given in Activity 3.3 is:",
+   "options": [
+    "8.92 g/cm³",
+    "10.5 g/cm³",
+    "7.86 g/cm³",
+    "19.3 g/cm³"
+   ],
+   "correctIndex": 0,
+   "back": "8.92 g/cm³",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Water at 4 °C has a density of about:",
+   "options": [
+    "1 × 10³ kg/m³",
+    "1 × 10² kg/m³",
+    "13.6 × 10³ kg/m³",
+    "0.79 × 10³ kg/m³"
+   ],
+   "correctIndex": 0,
+   "back": "1 × 10³ kg/m³",
+   "explanation": "Table 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mercury has a density of about:",
+   "options": [
+    "1 × 10³ kg/m³",
+    "7.86 × 10³ kg/m³",
+    "13.6 × 10³ kg/m³",
+    "2.7 × 10³ kg/m³"
+   ],
+   "correctIndex": 2,
+   "back": "13.6 × 10³ kg/m³",
+   "explanation": "Table 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gold has a density of about:",
+   "options": [
+    "7.86 × 10³ kg/m³",
+    "19.3 × 10³ kg/m³",
+    "10.5 × 10³ kg/m³",
+    "19.07 × 10³ kg/m³"
+   ],
+   "correctIndex": 1,
+   "back": "19.3 × 10³ kg/m³",
+   "explanation": "Table 3.1 lists uranium 19.07 and gold 19.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A block of wood and a block of brass have the same mass. Which is larger?",
+   "options": [
+    "They have equal volume",
+    "The wood block (lower density means larger volume)",
+    "It depends on the water",
+    "The brass block"
+   ],
+   "correctIndex": 1,
+   "back": "The wood block (lower density means larger volume)",
+   "explanation": "Density = m/V, so same m with lower ρ means larger V.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object made of pure gold has a density that:",
+   "options": [
+    "Is the same no matter what its size or mass",
+    "Depends on its mass",
+    "Depends on its size",
+    "Changes with its shape"
+   ],
+   "correctIndex": 0,
+   "back": "Is the same no matter what its size or mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Specific gravity of a substance is:",
+   "options": [
+    "Its density times the density of water",
+    "Its mass divided by its volume",
+    "Its weight divided by its mass",
+    "Its density divided by the density of water"
+   ],
+   "correctIndex": 3,
+   "back": "Its density divided by the density of water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The specific gravity of granite (density 2.8 g/cm³) is:",
+   "options": [
+    "1.0",
+    "0.36",
+    "2.8",
+    "28"
+   ],
+   "correctIndex": 2,
+   "back": "2.8",
+   "explanation": "Review question 2: 2.8 g/cm³ ÷ 1.0 g/cm³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is specific gravity a number without units?",
+   "options": [
+    "Density is unitless",
+    "It is always equal to 1",
+    "Water has no unit",
+    "It is a ratio of two densities with the same units"
+   ],
+   "correctIndex": 3,
+   "back": "It is a ratio of two densities with the same units",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 3.1: a mineral with volume 20 cm³ and mass 54 g has density:",
+   "options": [
+    "3.0 g/cm³",
+    "2.9 g/cm³",
+    "1.08 g/cm³",
+    "2.7 g/cm³"
+   ],
+   "correctIndex": 3,
+   "back": "2.7 g/cm³",
+   "explanation": "54 g ÷ 20 cm³ = 2.7 g/cm³. The text prints 2.9 × 10³ kg/m³; this is a typing error, because 54 × 10⁻³ kg ÷ 20 × 10⁻⁶ m³ = 2.7 × 10³ kg/m³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mineral in Example 3.1 has specific gravity:",
+   "options": [
+    "0.27",
+    "2.7",
+    "27",
+    "2.9"
+   ],
+   "correctIndex": 1,
+   "back": "2.7",
+   "explanation": "2.7 g/cm³ ÷ 1.0 g/cm³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor does NOT appear in the list of factors affecting density?",
+   "options": [
+    "Temperature",
+    "Colour",
+    "Arrangement of atoms",
+    "Pressure"
+   ],
+   "correctIndex": 1,
+   "back": "Colour",
+   "explanation": "The text lists temperature, pressure, size, mass and arrangement of atoms.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Density of air at 0 °C and 1 atm is about:",
+   "options": [
+    "1000 kg/m³",
+    "1.29 g/cm³",
+    "0.179 kg/m³",
+    "1.29 kg/m³"
+   ],
+   "correctIndex": 3,
+   "back": "1.29 kg/m³",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the most dense of the liquids in Table 3.1?",
+   "options": [
+    "Gasoline",
+    "Water",
+    "Mercury",
+    "Alcohol"
+   ],
+   "correctIndex": 2,
+   "back": "Mercury",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: the mass of air in a 5.6 m × 3.6 m × 2.4 m room is about:",
+   "options": [
+    "62 kg",
+    "620 kg",
+    "6.2 kg",
+    "1.29 kg"
+   ],
+   "correctIndex": 0,
+   "back": "62 kg",
+   "explanation": "V = 5.6 × 3.6 × 2.4 ≈ 48.4 m³; m = ρV = 1.29 × 48.4 ≈ 62 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of the Earth (review question 3) is about:",
+   "options": [
+    "2.7 × 10³ kg/m³",
+    "1 × 10³ kg/m³",
+    "19.3 × 10³ kg/m³",
+    "5.5 × 10³ kg/m³"
+   ],
+   "correctIndex": 3,
+   "back": "5.5 × 10³ kg/m³",
+   "explanation": "V = 4/3 π R³ ≈ 1.08 × 10²¹ m³; ρ = 5.98 × 10²⁴ / 1.08 × 10²¹ ≈ 5.5 × 10³ kg/m³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.4 asks what happens to equal-mass brass and wood blocks in water. Which floats?",
+   "options": [
+    "Both sink equally",
+    "Wood, because it is less dense than water",
+    "Neither floats",
+    "Brass, because it is heavier"
+   ],
+   "correctIndex": 1,
+   "back": "Wood, because it is less dense than water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why does oil float on water?",
+   "options": [
+    "Oil has no mass",
+    "Oil is less dense than water",
+    "Oil is heavier than water",
+    "Water has no density"
+   ],
+   "correctIndex": 1,
+   "back": "Oil is less dense than water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do giant iron ships float (Exercise 3.1)?",
+   "options": [
+    "Ships are not affected by water",
+    "They are made of wood",
+    "Their average density, including air inside, is less than water",
+    "Iron is lighter than water"
+   ],
+   "correctIndex": 2,
+   "back": "Their average density, including air inside, is less than water",
+   "explanation": "Average density of the whole ship including its hollow interior is below water’s density.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Density is mass divided by volume.",
+   "back": "True",
+   "explanation": "Equation 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The density of an object depends on its size.",
+   "back": "False",
+   "explanation": "Density of a pure substance does not depend on size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A pure gold object has the same density regardless of its mass.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "1 kg/m³ equals 1 g/cm³.",
+   "back": "False",
+   "explanation": "It equals 10⁻³ g/cm³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specific gravity has units of g/cm³.",
+   "back": "False",
+   "explanation": "It is a ratio, so it has no units.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water at 4 °C has density 1 × 10³ kg/m³.",
+   "back": "True",
+   "explanation": "Table 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature and pressure can change the density of a substance.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mercury is less dense than water.",
+   "back": "False",
+   "explanation": "It is about 13.6 times denser.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Density is the mass per unit ______.",
+   "back": "volume",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of density is ______.",
+   "back": "kg/m³",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Specific gravity is the ratio of the density of a substance to the density of ______.",
+   "back": "water",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The density of iron is ______ g/cm³.",
+   "back": "7.86",
+   "explanation": "Activity 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The density of water at 4 °C is ______ × 10³ kg/m³.",
+   "back": "1",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mercury has specific gravity ______.",
+   "back": "13.6",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 3.1, the density of the mineral is 2.7 ______.",
+   "back": "g/cm³",
+   "explanation": "54 g ÷ 20 cm³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The density of the air in Table 3.1 is ______ kg/m³.",
+   "back": "1.29",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define density and give its symbol and SI unit.",
+   "back": "Density is mass per unit volume; the symbol is ρ and the SI unit is kg/m³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How would you check whether an unknown block is pure iron?",
+   "back": "Measure its mass and volume, compute ρ = m/V, and compare with 7.86 g/cm³ (7.86 × 10³ kg/m³).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a wooden block float on water?",
+   "back": "Wood is less dense than water, so the water can support it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the specific gravity of a substance whose density is 0.79 g/cm³?",
+   "back": "0.79, since specific gravity is density relative to water (1 g/cm³).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What did you learn about the relation between kg/m³ and g/cm³?",
+   "back": "1 kg/m³ = 10⁻³ g/cm³, so g/cm³ values are multiplied by 1000 to convert to kg/m³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is density?",
+   "back": "Mass per unit volume, ρ = m/V.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is specific gravity?",
+   "back": "The ratio of a substance’s density to the density of water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What two factors commonly affect density?",
+   "back": "Temperature and pressure.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

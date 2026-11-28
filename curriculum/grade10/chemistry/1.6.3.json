@@ -1,0 +1,593 @@
+{
+ "summary": "At STP one mole of any gas occupies 22.4 L (molar volume). Avogadro’s law says equal volumes of gases contain equal numbers of molecules at the same conditions, so gas volumes follow the coefficient ratio of a balanced equation. Volume-volume problems use litres of gas as amounts.",
+ "keyPoints": [
+  "Molar volume at STP: 22.4 L per mole.",
+  "Avogadro’s law: V ∝ n for gases.",
+  "Volume-volume problems: coefficient ratio applied to litres.",
+  "Convert litres ÷ 22.4 to moles."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Gases are measured by volume, not mass. This section introduces the molar volume at STP and shows how to use it in calculations."
+  },
+  {
+   "heading": "Molar volume and Avogadro’s law",
+   "body": "One mole of any gas occupies 22.4 L at STP (0 °C, 1 atm). Avogadro’s law: equal volumes of different gases at the same conditions contain the same number of molecules, so V ∝ n."
+  },
+  {
+   "heading": "Example 1.30",
+   "body": "CH₄ + 2O₂ → 2H₂O + CO₂. For 44.8 L of CO₂ (2 mol), O₂ needed is 4 mol = 89.6 L. Method: write the volumes above the formulas, multiply 22.4 L by coefficients below, and set the ratio."
+  },
+  {
+   "heading": "Exercise 1.10 style problems",
+   "body": "The text asks volume problems such as 4NH₃ + 5O₂ → 4NO + 6H₂O with 145 L of O₂ (needs 116 L NH₃), and decomposition of 5 mol KClO₃ (gives 168 L O₂ at STP)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using 22.4 L for solids or liquids. 2. Forgetting the coefficient in the molar volume. 3. Mixing up volumes in cm³ and litres (1 L = 1000 cm³). 4. Assuming gas volumes are conserved without the ratio."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "At STP, one mole of any gas occupies:",
+   "options": [
+    "100 L",
+    "22.4 L",
+    "1 L",
+    "22.4 mL"
+   ],
+   "correctIndex": 1,
+   "back": "22.4 L",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "STP stands for:",
+   "options": [
+    "Standard test procedure",
+    "Standard titration pressure",
+    "Solid, thin, plastic",
+    "Standard temperature (0 °C) and pressure (1 atm)"
+   ],
+   "correctIndex": 3,
+   "back": "Standard temperature (0 °C) and pressure (1 atm)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Avogadro’s law says that equal volumes of gases at the same T and P contain:",
+   "options": [
+    "Equal colours",
+    "Equal numbers of molecules",
+    "Equal masses",
+    "Equal densities"
+   ],
+   "correctIndex": 1,
+   "back": "Equal numbers of molecules",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a gas is proportional to:",
+   "options": [
+    "The number of moles",
+    "Its density",
+    "Its mass only",
+    "Its colour"
+   ],
+   "correctIndex": 0,
+   "back": "The number of moles",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.30, CH₄ + 2O₂ → 2H₂O + CO₂. For 44.8 L CO₂ the volume of O₂ needed is:",
+   "options": [
+    "134.4 L",
+    "44.8 L",
+    "22.4 L",
+    "89.6 L"
+   ],
+   "correctIndex": 3,
+   "back": "89.6 L",
+   "explanation": "2 mol O₂ per mol CO₂; 44.8 L = 2 mol, so 4 mol O₂ = 89.6 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.30, the molar volume used for CO₂ is:",
+   "options": [
+    "44.8 L per mole",
+    "1 L per mole",
+    "22.4 L per mole",
+    "11.2 L per mole"
+   ],
+   "correctIndex": 2,
+   "back": "22.4 L per mole",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume-volume problems apply to:",
+   "options": [
+    "Solids only",
+    "Gases under the same conditions",
+    "Solutions only",
+    "Liquids only"
+   ],
+   "correctIndex": 1,
+   "back": "Gases under the same conditions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of O₂ (in litres) at STP from 5 mol of O₂ is:",
+   "options": [
+    "224 L",
+    "22.4 L",
+    "112 L",
+    "5 L"
+   ],
+   "correctIndex": 2,
+   "back": "112 L",
+   "explanation": "5 × 22.4 = 112 L.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 0.5 mol of H₂ at STP is:",
+   "options": [
+    "11.2 L",
+    "44.8 L",
+    "5.6 L",
+    "22.4 L"
+   ],
+   "correctIndex": 0,
+   "back": "11.2 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of moles in 44.8 L of gas at STP is:",
+   "options": [
+    "22.4 mol",
+    "44.8 mol",
+    "2 mol",
+    "1 mol"
+   ],
+   "correctIndex": 2,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, 3 L of H₂ at STP react with how many litres of N₂?",
+   "options": [
+    "3 L",
+    "2 L",
+    "6 L",
+    "1 L"
+   ],
+   "correctIndex": 3,
+   "back": "1 L",
+   "explanation": "Same ratio as moles: 1 : 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, 3 L of H₂ produce how many litres of NH₃?",
+   "options": [
+    "1 L",
+    "6 L",
+    "3 L",
+    "2 L"
+   ],
+   "correctIndex": 3,
+   "back": "2 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, 20 L of H₂ require how many litres of O₂?",
+   "options": [
+    "40 L",
+    "20 L",
+    "10 L",
+    "5 L"
+   ],
+   "correctIndex": 2,
+   "back": "10 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, 20 L of H₂ produce how many litres of H₂O vapour?",
+   "options": [
+    "10 L",
+    "5 L",
+    "40 L",
+    "20 L"
+   ],
+   "correctIndex": 3,
+   "back": "20 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 4NH₃ + 5O₂ → 4NO + 6H₂O, 145 L of O₂ react with how many litres of NH₃?",
+   "options": [
+    "145 L",
+    "29 L",
+    "116 L",
+    "72.5 L"
+   ],
+   "correctIndex": 2,
+   "back": "116 L",
+   "explanation": "145 × 4/5 = 116 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 4NH₃ + 5O₂ → 4NO + 6H₂O, the volume of NO formed from 145 L of O₂ is:",
+   "options": [
+    "29 L",
+    "116 L",
+    "145 L",
+    "174 L"
+   ],
+   "correctIndex": 1,
+   "back": "116 L",
+   "explanation": "145 × 4/5 = 116 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Decomposing 5 mol of KClO₃ (2KClO₃ → 2KCl + 3O₂) at STP gives how many litres of O₂?",
+   "options": [
+    "112 L",
+    "168 L",
+    "224 L",
+    "5 L"
+   ],
+   "correctIndex": 1,
+   "back": "168 L",
+   "explanation": "5 mol KClO₃ gives 7.5 mol O₂ × 22.4 = 168 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Butane C₄H₁₀ burns: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O. For 10 L butane at STP the water formed is about:",
+   "options": [
+    "0.45 mol",
+    "10 mol",
+    "5 mol",
+    "2.2 mol"
+   ],
+   "correctIndex": 3,
+   "back": "2.2 mol",
+   "explanation": "10 L = 0.446 mol; 5 × 0.446 ≈ 2.23 mol H₂O.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sulphur dioxide and oxygen combine: 2SO₂ + O₂ → 2SO₃. If 4800 cm³ SO₂ is used, the SO₃ formed is:",
+   "options": [
+    "9.6 L",
+    "2.4 L",
+    "4.8 L",
+    "1.2 L"
+   ],
+   "correctIndex": 2,
+   "back": "4.8 L",
+   "explanation": "4800 cm³ = 4.8 L; SO₃ = SO₂ in volume ratio 2:2 = 4.8 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A volume of 1 L of gas at STP contains about how many moles?",
+   "options": [
+    "22.4 mol",
+    "1 mol",
+    "0.0446 mol",
+    "0.446 mol"
+   ],
+   "correctIndex": 2,
+   "back": "0.0446 mol",
+   "explanation": "1/22.4 = 0.0446 mol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "At STP, one mole of any gas occupies 22.4 litres.",
+   "back": "True",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Avogadro’s law states that equal volumes of different gases at the same T and P contain equal numbers of molecules.",
+   "back": "True",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume is proportional to the number of moles of gas.",
+   "back": "True",
+   "explanation": "V ∝ n.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas volume-volume problems use the mole ratio from coefficients.",
+   "back": "True",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "At STP, one mole of a gas occupies ______ L.",
+   "back": "22.4",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Equal volumes of gases at the same T and P contain equal numbers of ______.",
+   "back": "molecules",
+   "explanation": "Avogadro.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 1.30, the volume of O₂ required is ______ L.",
+   "back": "89.6",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "5 mol of O₂ at STP occupies ______ L.",
+   "back": "112",
+   "explanation": "5 × 22.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is molar volume?",
+   "back": "The volume occupied by one mole of gas at STP, 22.4 L.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain Avogadro’s law in one sentence.",
+   "back": "Equal volumes of gases under the same conditions contain equal numbers of molecules.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve the volume problem for CH₄ + 2O₂ → CO₂ + 2H₂O with 44.8 L CO₂.",
+   "back": "89.6 L O₂, since 44.8 L CO₂ = 2 mol needing 4 mol O₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many moles of gas are in 11.2 L at STP?",
+   "back": "0.5 mol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the volume of NO from 145 L of O₂ in 4NH₃ + 5O₂ → 4NO + 6H₂O?",
+   "back": "116 L of NO (4/5 of 145).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does STP mean?",
+   "back": "0 °C and 1 atm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the volume of one mole of gas at STP?",
+   "back": "22.4 L.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Avogadro’s law?",
+   "back": "Equal volumes, equal numbers of molecules at the same conditions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is V ∝ n?",
+   "back": "Volume is proportional to moles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you convert litres to moles at STP?",
+   "back": "Divide by 22.4.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 0.25 mol of gas at STP is:",
+   "options": [
+    "5.6 L",
+    "89.6 L",
+    "22.4 L",
+    "2.5 L"
+   ],
+   "correctIndex": 0,
+   "back": "5.6 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 4 g of H₂ (2 g/mol) at STP is:",
+   "options": [
+    "11.2 L",
+    "2 L",
+    "22.4 L",
+    "44.8 L"
+   ],
+   "correctIndex": 3,
+   "back": "44.8 L",
+   "explanation": "4 g = 2 mol × 22.4 L.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 8 g of O₂ (32 g/mol) at STP is:",
+   "options": [
+    "5.6 L",
+    "2.8 L",
+    "11.2 L",
+    "22.4 L"
+   ],
+   "correctIndex": 0,
+   "back": "5.6 L",
+   "explanation": "8 g = 0.25 mol × 22.4 L.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 17 g of NH₃ (17 g/mol) at STP is:",
+   "options": [
+    "22.4 L",
+    "17 L",
+    "11.2 L",
+    "44.8 L"
+   ],
+   "correctIndex": 0,
+   "back": "22.4 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 1 mol of CO₂ at 0 °C and 1 atm is:",
+   "options": [
+    "0.0446 L",
+    "44 L",
+    "1 L",
+    "22.4 L"
+   ],
+   "correctIndex": 3,
+   "back": "22.4 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of molecules in 22.4 L of gas at STP is:",
+   "options": [
+    "6.02 × 10²⁶",
+    "6.02 × 10²³",
+    "3.01 × 10²³",
+    "1.2 × 10²⁴"
+   ],
+   "correctIndex": 1,
+   "back": "6.02 × 10²³",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole ratio of N₂ to H₂ in N₂ + 3H₂ is 1 : 3, so for 9 L of H₂ the N₂ needed is:",
+   "options": [
+    "9 L",
+    "3 L",
+    "1 L",
+    "27 L"
+   ],
+   "correctIndex": 1,
+   "back": "3 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For 2 L of SO₂ in 2SO₂ + O₂ → 2SO₃, the volume of O₂ needed is:",
+   "options": [
+    "2 L",
+    "4 L",
+    "0.5 L",
+    "1 L"
+   ],
+   "correctIndex": 3,
+   "back": "1 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 2 mol of CO₂ at STP is:",
+   "options": [
+    "11.2 L",
+    "89.6 L",
+    "44.8 L",
+    "22.4 L"
+   ],
+   "correctIndex": 2,
+   "back": "44.8 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 1.5 mol of N₂ at STP is:",
+   "options": [
+    "33.6 L",
+    "11.2 L",
+    "44.8 L",
+    "22.4 L"
+   ],
+   "correctIndex": 0,
+   "back": "33.6 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas volume-volume problems do not need a balanced equation.",
+   "back": "False",
+   "explanation": "They need the coefficient ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the volume of 3 mol of H₂ at STP?",
+   "back": "67.2 L.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "summary": "Applications of IoT. IoT plays a vital role in healthcare, economy, marketing, finance and banking, and government, using automation, connectivity and customisation. Smart home: smoke detectors, light bulbs, appliances, door and window locks, pet monitoring cameras and smart thermostats. Smart city: traffic management, waste management and water distribution. Supply chain: real-time goods tracking and inventory information. Connected health: patient care, calorie expenditure, heart rate, temperature and activity levels. Connected cars: automatic billing, insurance and parking. Smart outlets: turning devices on or off remotely and tracking energy use. An optional case study asks learners to design an IoT system for a community challenge.",
+ "keyPoints": [
+  "Sectors: healthcare, economy, marketing, finance, government.",
+  "Smart home: thermostats, locks, cameras.",
+  "Smart city: traffic, waste and water.",
+  "Connected health and connected cars."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of IoT. IoT plays a vital role in healthcare, economy, marketing, finance and banking, and government, using automation, connectivity and customisation. Smart home: smoke detectors, light bulbs, appliances, door and window locks, pet monitoring cameras and smart thermostats. Smart city: traffic management, waste management and water distribution. Supply chain: real-time goods tracking and inventory information. Connected health: patient care, calorie expenditure, heart rate, temperature and activity levels. Connected cars: automatic billing, insurance and parking. Smart outlets: turning devices on or off remotely and tracking energy use. An optional case study asks learners to design an IoT system for a community challenge."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "IoT is expected to play a vital role in:",
+   "options": [
+    "only mining",
+    "healthcare, economy, marketing, finance and government",
+    "only farming",
+    "only sports"
+   ],
+   "correctIndex": 1,
+   "back": "healthcare, economy, marketing, finance and government",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT uses advanced levels of:",
+   "options": [
+    "manual labour only",
+    "cooking only",
+    "paper only",
+    "automation, connectivity and customisation"
+   ],
+   "correctIndex": 3,
+   "back": "automation, connectivity and customisation",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A smart thermostat belongs to which application area?",
+   "options": [
+    "smart home",
+    "supply chain",
+    "smart city only",
+    "connected cars"
+   ],
+   "correctIndex": 0,
+   "back": "smart home",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pet monitoring camera belongs to:",
+   "options": [
+    "smart home",
+    "smart city",
+    "supply chain",
+    "connected health"
+   ],
+   "correctIndex": 0,
+   "back": "smart home",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Traffic management, waste management and water distribution belong to:",
+   "options": [
+    "connected cars",
+    "smart city",
+    "smart home",
+    "smart outlets"
+   ],
+   "correctIndex": 1,
+   "back": "smart city",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Real-time goods tracking belongs to:",
+   "options": [
+    "smart outlets",
+    "connected health",
+    "supply chain",
+    "smart home"
+   ],
+   "correctIndex": 2,
+   "back": "supply chain",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heart rate and calorie expenditure monitoring belong to:",
+   "options": [
+    "smart city",
+    "smart home",
+    "supply chain",
+    "connected health"
+   ],
+   "correctIndex": 3,
+   "back": "connected health",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Connected cars can perform:",
+   "options": [
+    "only mining",
+    "only farming",
+    "only paper printing",
+    "automatic billing, insurance and parking"
+   ],
+   "correctIndex": 3,
+   "back": "automatic billing, insurance and parking",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Smart outlets allow:",
+   "options": [
+    "turning a device on or off remotely",
+    "printing documents",
+    "cutting wood",
+    "baking bread"
+   ],
+   "correctIndex": 0,
+   "back": "turning a device on or off remotely",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Smart outlets can track:",
+   "options": [
+    "the weather",
+    "the price of food",
+    "the colour of walls",
+    "energy levels of a device"
+   ],
+   "correctIndex": 3,
+   "back": "energy levels of a device",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Smoke detectors belong to:",
+   "options": [
+    "smart city",
+    "smart home",
+    "connected cars",
+    "supply chain"
+   ],
+   "correctIndex": 1,
+   "back": "smart home",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Door and window locks are examples of:",
+   "options": [
+    "smart home devices",
+    "cooking tools",
+    "farm tools",
+    "paper tools"
+   ],
+   "correctIndex": 0,
+   "back": "smart home devices",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.31 shows:",
+   "options": [
+    "supply chain",
+    "connected health",
+    "smart city traffic",
+    "smart home"
+   ],
+   "correctIndex": 3,
+   "back": "smart home",
+   "explanation": "Figure 2.31.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.32 shows:",
+   "options": [
+    "smart city IoT traffic management",
+    "smart home lamp",
+    "farm field",
+    "cooking stove"
+   ],
+   "correctIndex": 0,
+   "back": "smart city IoT traffic management",
+   "explanation": "Figure 2.32.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The optional case study asks learners to:",
+   "options": [
+    "sing a song",
+    "design an IoT system to solve a community challenge",
+    "draw a map",
+    "copy a textbook"
+   ],
+   "correctIndex": 1,
+   "back": "design an IoT system to solve a community challenge",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smart city”?",
+   "options": [
+    "city without people",
+    "city without roads",
+    "city of paper",
+    "city using connected technology for services"
+   ],
+   "correctIndex": 3,
+   "back": "city using connected technology for services",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “supply chain”?",
+   "options": [
+    "network from supplier to customer",
+    "network of rivers",
+    "network of mountains",
+    "network of trees"
+   ],
+   "correctIndex": 0,
+   "back": "network from supplier to customer",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “connected health”?",
+   "options": [
+    "health care by drum",
+    "health care without devices",
+    "health care using connected devices",
+    "health care by post"
+   ],
+   "correctIndex": 2,
+   "back": "health care using connected devices",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inventory information”?",
+   "options": [
+    "data about sports",
+    "data about weather",
+    "data about music",
+    "data about stock levels"
+   ],
+   "correctIndex": 3,
+   "back": "data about stock levels",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “waste management” in smart cities?",
+   "options": [
+    "burning all waste",
+    "ignoring waste",
+    "monitoring and handling city waste",
+    "selling waste as food"
+   ],
+   "correctIndex": 2,
+   "back": "monitoring and handling city waste",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “water distribution”?",
+   "options": [
+    "stopping water",
+    "delivery of water to users",
+    "selling paper",
+    "removing water from users"
+   ],
+   "correctIndex": 1,
+   "back": "delivery of water to users",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “parking automation”?",
+   "options": [
+    "manual farming",
+    "automatic parking payment or management",
+    "manual mining",
+    "manual cooking"
+   ],
+   "correctIndex": 1,
+   "back": "automatic parking payment or management",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “customisation”?",
+   "options": [
+    "random",
+    "same for all",
+    "tailoring to individual needs",
+    "unchanging"
+   ],
+   "correctIndex": 2,
+   "back": "tailoring to individual needs",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT is used in smart homes for thermostats.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Smart city traffic management is an IoT application.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Connected health tracks heart rate.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Smart outlets cannot be controlled remotely.",
+   "back": "False",
+   "explanation": "They can be turned on or off remotely.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT has no role in government.",
+   "back": "False",
+   "explanation": "It has a role in government sectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Supply chain IoT tracks goods in real time.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Connected cars can perform automatic ______.",
+   "back": "billing",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Smart city applications include traffic, waste and water ______.",
+   "back": "distribution",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Smart homes include smoke detectors and light ______.",
+   "back": "bulbs",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one IoT application in healthcare.",
+   "back": "connected health monitoring heart rate and activity (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one IoT application in a smart home.",
+   "back": "smart thermostat, door locks or smoke detector (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a smart home?",
+   "back": "a home using IoT devices for control and monitoring.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a connected car?",
+   "back": "a car using connectivity for services such as parking and insurance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Automation in IoT means:",
+   "options": [
+    "tasks done automatically by devices",
+    "tasks done only by hand",
+    "tasks done on paper",
+    "tasks never done"
+   ],
+   "correctIndex": 0,
+   "back": "tasks done automatically by devices",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Customisation in IoT means:",
+   "options": [
+    "the same service for all",
+    "no services",
+    "services adapted to users",
+    "services on paper"
+   ],
+   "correctIndex": 2,
+   "back": "services adapted to users",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT in finance and banking may support:",
+   "options": [
+    "cash-only banking",
+    "automated services and monitoring",
+    "no banking",
+    "paper banking only"
+   ],
+   "correctIndex": 1,
+   "back": "automated services and monitoring",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT in marketing may support:",
+   "options": [
+    "no adverts",
+    "silent adverts",
+    "customised advertising",
+    "random leaflets"
+   ],
+   "correctIndex": 2,
+   "back": "customised advertising",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Smart city waste management aims to:",
+   "options": [
+    "monitor and manage waste efficiently",
+    "burn all waste",
+    "ignore waste",
+    "bury all waste"
+   ],
+   "correctIndex": 0,
+   "back": "monitor and manage waste efficiently",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A smart lock can be controlled:",
+   "options": [
+    "only by drum",
+    "remotely through a network",
+    "only by post",
+    "only by key in hand"
+   ],
+   "correctIndex": 1,
+   "back": "remotely through a network",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Smart outlets track energy levels of devices.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT in supply chains tracks inventory information.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pet monitoring cameras are a smart home device.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Connected cars cannot perform billing.",
+   "back": "False",
+   "explanation": "They can perform automatic billing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Connected health monitors calorie ______.",
+   "back": "expenditure",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Smart city traffic ______ is an IoT application.",
+   "back": "management",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one IoT application in a supply chain.",
+   "back": "real-time goods tracking.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which IoT application helps a patient at home?",
+   "back": "connected health, such as heart rate monitoring.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

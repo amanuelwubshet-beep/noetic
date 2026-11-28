@@ -1,0 +1,577 @@
+{
+ "summary": "Theorems on angles and arcs determined by lines intersecting inside, on and outside a circle. Theorem 5.10: if two chords intersect inside a circle, the angle between them is half the sum of the intercepted arcs: angle = ½[arc PQ + arc RS]. Example: arcs 68° and 128° give angle 98°. Theorem on intersecting chords: the products of the segments of the two chords are equal: PA·PB = PC·PD. Tangent–secant theorem: from an external point P, the tangent length squared equals PA·PB, the product of the secant’s whole length and its external part. A tangent and a chord meeting on the circle form an angle equal to half the intercepted arc. Two secants from an external point: the angle is half the difference of the far and near arcs.",
+ "keyPoints": [
+  "Chords intersecting inside: angle = ½(sum of intercepted arcs).",
+  "Intersecting chords: product of segments equal.",
+  "Tangent²= external part × whole secant.",
+  "Angle between two secants outside = ½(far arc − near arc)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Theorems on angles and arcs determined by lines intersecting inside, on and outside a circle. Theorem 5.10: if two chords intersect inside a circle, the angle between them is half the sum of the intercepted arcs: angle = ½[arc PQ + arc RS]. Example: arcs 68° and 128° give angle 98°. Theorem on intersecting chords: the products of the segments of the two chords are equal: PA·PB = PC·PD. Tangent–secant theorem: from an external point P, the tangent length squared equals PA·PB, the product of the secant’s whole length and its external part. A tangent and a chord meeting on the circle form an angle equal to half the intercepted arc. Two secants from an external point: the angle is half the difference of the far and near arcs."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "If two chords intersect inside a circle, the angle between them is:",
+   "options": [
+    "twice the sum of the arcs",
+    "the difference of the arcs",
+    "equal to one arc",
+    "half the sum of the intercepted arcs"
+   ],
+   "correctIndex": 3,
+   "back": "half the sum of the intercepted arcs",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Arcs of 68° and 128° intercept an angle inside the circle equal to:",
+   "options": [
+    "60°",
+    "98°",
+    "68°",
+    "196°"
+   ],
+   "correctIndex": 1,
+   "back": "98°",
+   "explanation": "Example in 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle formed by two chords intersecting inside a circle, with arcs 40° and 80°, equals:",
+   "options": [
+    "20°",
+    "120°",
+    "60°",
+    "40°"
+   ],
+   "correctIndex": 2,
+   "back": "60°",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If two chords AB and CD intersect at P inside a circle, then:",
+   "options": [
+    "PA/PB = PC/PD",
+    "PA + PB = PC + PD",
+    "PA·PC = PB·PD",
+    "PA·PB = PC·PD"
+   ],
+   "correctIndex": 3,
+   "back": "PA·PB = PC·PD",
+   "explanation": "Exercise in 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If PA = 4, PB = 9 and PC = 6, then PD equals:",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Exercise in 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "From an external point P, a tangent PT and secant PAB satisfy:",
+   "options": [
+    "PT² = PA·PB",
+    "PT² = PA + PB",
+    "PT = PA + PB",
+    "PT = PA·PB"
+   ],
+   "correctIndex": 0,
+   "back": "PT² = PA·PB",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If PT = 6 and PA = 4 (external part of the secant), then PB equals:",
+   "options": [
+    "6",
+    "10",
+    "9",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "9",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A tangent and a chord meeting at the point of contact form an angle equal to:",
+   "options": [
+    "twice the arc",
+    "half the intercepted arc",
+    "the full arc",
+    "the central angle"
+   ],
+   "correctIndex": 1,
+   "back": "half the intercepted arc",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle formed by two secants outside a circle equals:",
+   "options": [
+    "half the sum of the arcs",
+    "the far arc",
+    "half the difference of the far and near arcs",
+    "the near arc"
+   ],
+   "correctIndex": 2,
+   "back": "half the difference of the far and near arcs",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure is used for an angle formed by chords intersecting inside the circle?",
+   "options": [
+    "the arc difference",
+    "half the sum of intercepted arcs",
+    "the central angle",
+    "the sum of the arcs"
+   ],
+   "correctIndex": 1,
+   "back": "half the sum of intercepted arcs",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For arcs of 100° and 60° intercepting an angle inside, the angle is:",
+   "options": [
+    "160°",
+    "80°",
+    "50°",
+    "40°"
+   ],
+   "correctIndex": 1,
+   "back": "80°",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For arcs of 90° and 70° intercepting an angle inside, the angle is:",
+   "options": [
+    "80°",
+    "90°",
+    "20°",
+    "160°"
+   ],
+   "correctIndex": 0,
+   "back": "80°",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two secants PAB and PCD from external point P with far arc 100° and near arc 40° give an angle of:",
+   "options": [
+    "60°",
+    "30°",
+    "70°",
+    "140°"
+   ],
+   "correctIndex": 1,
+   "back": "30°",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two secants from external point P with far arc 120° and near arc 60° give an angle of:",
+   "options": [
+    "30°",
+    "180°",
+    "90°",
+    "60°"
+   ],
+   "correctIndex": 0,
+   "back": "30°",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The intersecting chords theorem says the segments of one chord multiply to:",
+   "options": [
+    "the sum of the other chord",
+    "the radius squared",
+    "the same product as the other chord",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "the same product as the other chord",
+   "explanation": "Exercise in 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tangent squared from an external point equals:",
+   "options": [
+    "the radius squared",
+    "the product of the whole secant and its external part",
+    "twice the secant",
+    "the sum of the secant parts"
+   ],
+   "correctIndex": 1,
+   "back": "the product of the whole secant and its external part",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the chord segments are 3 and 8 for one chord and x and 6 for another, then x equals:",
+   "options": [
+    "4",
+    "6",
+    "3",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Exercise in 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the chord segments are 2 and 12 and the other chord has one segment 4, the other segment is:",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "Exercise in 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an external point of a circle?",
+   "options": [
+    "a point inside",
+    "the centre",
+    "a point on the circle",
+    "a point outside the circle"
+   ],
+   "correctIndex": 3,
+   "back": "a point outside the circle",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a secant?",
+   "options": [
+    "a chord of length 0",
+    "a line touching once",
+    "a line through the centre only",
+    "a line cutting the circle at two points"
+   ],
+   "correctIndex": 3,
+   "back": "a line cutting the circle at two points",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a tangent–secant theorem?",
+   "options": [
+    "relation between tangent length and secant parts",
+    "sum of radii",
+    "arc length formula",
+    "area of a sector"
+   ],
+   "correctIndex": 0,
+   "back": "relation between tangent length and secant parts",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a point inside a circle where chords cross?",
+   "options": [
+    "an endpoint",
+    "the centre always",
+    "the external point",
+    "the intersection point of the chords"
+   ],
+   "correctIndex": 3,
+   "back": "the intersection point of the chords",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If chords intersect inside a circle, the angle is half the sum of the arcs.",
+   "back": "True",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "PA·PB = PC·PD for intersecting chords.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For a tangent from an external point, PT = PA·PB.",
+   "back": "False",
+   "explanation": "It is PT² = PA·PB.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The angle formed by secants outside equals half the sum of the arcs.",
+   "back": "False",
+   "explanation": "It is half the difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tangent and chord at contact form an angle equal to half the intercepted arc.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An angle inside formed by chords with arcs 68° and 128° is ______°.",
+   "back": "98",
+   "explanation": "Example in 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For intersecting chords, PA·PB = PC·______.",
+   "back": "PD",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The tangent-squared theorem: PT² = PA·______.",
+   "back": "PB",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two chords cross inside a circle with arcs 40° and 80°. Find the angle.",
+   "back": "½(40 + 80) = 60°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two chords meet at P with PA = 4, PB = 9, PC = 6. Find PD.",
+   "back": "PD = (4 × 9)/6 = 6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "From external P, tangent PT = 6 and external secant part PA = 4. Find PB.",
+   "back": "PB = 36/4 = 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the measure of an angle formed by intersecting chords inside a circle?",
+   "back": "half the sum of the intercepted arcs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the intersecting chords theorem?",
+   "back": "the products of the two segments of each chord are equal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Chords intersect inside a circle; arcs 30° and 50° intercept the angle. The angle is:",
+   "options": [
+    "40°",
+    "20°",
+    "60°",
+    "80°"
+   ],
+   "correctIndex": 0,
+   "back": "40°",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chords intersect inside a circle; arcs 110° and 70° intercept the angle. The angle is:",
+   "options": [
+    "110°",
+    "40°",
+    "90°",
+    "180°"
+   ],
+   "correctIndex": 2,
+   "back": "90°",
+   "explanation": "Theorem 5.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Intersecting chords with PA = 2, PB = 8 and PC = 4: PD equals:",
+   "options": [
+    "2",
+    "16",
+    "8",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Intersecting chords with PA = 5, PB = 5 and PC = 10: PD equals:",
+   "options": [
+    "2.5",
+    "5",
+    "25",
+    "10"
+   ],
+   "correctIndex": 0,
+   "back": "2.5",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Tangent PT = 10 and external secant part PA = 5: PB equals:",
+   "options": [
+    "10",
+    "15",
+    "5",
+    "20"
+   ],
+   "correctIndex": 3,
+   "back": "20",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Tangent PT = 12 and PB = 16: external part PA equals:",
+   "options": [
+    "9",
+    "16",
+    "12",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "9",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "External point with far arc 150° and near arc 50° forms an angle of:",
+   "options": [
+    "50°",
+    "75°",
+    "100°",
+    "200°"
+   ],
+   "correctIndex": 0,
+   "back": "50°",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "External point with far arc 90° and near arc 30° forms an angle of:",
+   "options": [
+    "120°",
+    "45°",
+    "30°",
+    "60°"
+   ],
+   "correctIndex": 2,
+   "back": "30°",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two chords meeting inside at a right angle have arcs summing to 180°.",
+   "back": "True",
+   "explanation": "Angle = ½ sum of arcs = 90°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The angle formed by two outside secants is larger than either intercepted arc.",
+   "back": "False",
+   "explanation": "It is half the difference, so smaller.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "If PA = 2 and PB = 8, then PA·PB = ______.",
+   "back": "16",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find PB if PT = 12 and PA = 9.",
+   "back": "PB = 144/9 = 16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the angle inside two chords with arcs 110° and 70°.",
+   "back": "½(110 + 70) = 90°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the product rule for intersecting chords?",
+   "back": "the products of the two segments of each chord are equal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the tangent–secant theorem?",
+   "back": "PT² = PA·PB.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "summary": "Rectification. A P–N diode conducts in forward bias and blocks in reverse bias, so it converts AC into unidirectional (DC) voltage; the circuit doing this is a rectifier. A half-wave rectifier (one diode with a load resistor) passes only one half-cycle, giving a pulsating DC output. A full-wave bridge rectifier uses four diodes (D1–D4) so that two diodes conduct in each half cycle, passing both half-cycles in the same direction; a capacitor across the load smooths the pulsating output. The disadvantage of half-wave rectification is that current flows only during half of each cycle.",
+ "keyPoints": [
+  "Rectification: AC to unidirectional DC.",
+  "Half-wave: one diode, one half-cycle passed.",
+  "Full-wave bridge: four diodes, both half-cycles used.",
+  "A capacitor smooths the full-wave output."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Rectification. A P–N diode conducts in forward bias and blocks in reverse bias, so it converts AC into unidirectional (DC) voltage; the circuit doing this is a rectifier. A half-wave rectifier (one diode with a load resistor) passes only one half-cycle, giving a pulsating DC output. A full-wave bridge rectifier uses four diodes (D1–D4) so that two diodes conduct in each half cycle, passing both half-cycles in the same direction; a capacitor across the load smooths the pulsating output. The disadvantage of half-wave rectification is that current flows only during half of each cycle."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Rectification is the process of:",
+   "options": [
+    "converting DC into AC",
+    "converting AC voltage into unidirectional (DC) voltage",
+    "amplifying a signal",
+    "storing energy in a battery"
+   ],
+   "correctIndex": 1,
+   "back": "converting AC voltage into unidirectional (DC) voltage",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectifier circuit is used to:",
+   "options": [
+    "change DC to AC",
+    "change AC to DC",
+    "increase frequency",
+    "store charge"
+   ],
+   "correctIndex": 1,
+   "back": "change AC to DC",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A diode is forward biased during:",
+   "options": [
+    "the positive half-cycle of an AC input",
+    "neither",
+    "the negative half-cycle",
+    "both half cycles"
+   ],
+   "correctIndex": 0,
+   "back": "the positive half-cycle of an AC input",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A diode is reverse biased during:",
+   "options": [
+    "both half cycles",
+    "neither",
+    "the negative half-cycle of an AC input",
+    "the positive half-cycle"
+   ],
+   "correctIndex": 2,
+   "back": "the negative half-cycle of an AC input",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A half-wave rectifier passes:",
+   "options": [
+    "no half-cycle",
+    "the full wave",
+    "both half-cycles",
+    "one half-cycle of the AC waveform"
+   ],
+   "correctIndex": 3,
+   "back": "one half-cycle of the AC waveform",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A half-wave rectifier consists of:",
+   "options": [
+    "a transistor only",
+    "a capacitor only",
+    "four diodes in a bridge",
+    "a diode and a load resistor in series"
+   ],
+   "correctIndex": 3,
+   "back": "a diode and a load resistor in series",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The output of a half-wave rectifier is:",
+   "options": [
+    "zero",
+    "a pulsating DC signal",
+    "a constant AC signal",
+    "a pure sine wave"
+   ],
+   "correctIndex": 1,
+   "back": "a pulsating DC signal",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A disadvantage of half-wave rectification is:",
+   "options": [
+    "current flows during only half of each cycle",
+    "it needs a transistor",
+    "it has four diodes",
+    "it produces no output"
+   ],
+   "correctIndex": 0,
+   "back": "current flows during only half of each cycle",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A full-wave bridge rectifier uses:",
+   "options": [
+    "a transistor",
+    "one diode",
+    "two diodes only",
+    "four diodes labelled D1 to D4"
+   ],
+   "correctIndex": 3,
+   "back": "four diodes labelled D1 to D4",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a full-wave bridge, during each half-cycle:",
+   "options": [
+    "only two diodes conduct",
+    "one diode conducts",
+    "none conduct",
+    "all four conduct"
+   ],
+   "correctIndex": 0,
+   "back": "only two diodes conduct",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A full-wave rectifier produces output in:",
+   "options": [
+    "both half-cycles in the same direction",
+    "alternating directions",
+    "no direction",
+    "opposite directions only"
+   ],
+   "correctIndex": 0,
+   "back": "both half-cycles in the same direction",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A capacitor in a full-wave rectifier:",
+   "options": [
+    "stops the current",
+    "removes all voltage",
+    "smooths the pulsating DC output",
+    "makes the output AC"
+   ],
+   "correctIndex": 2,
+   "back": "smooths the pulsating DC output",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Full-wave rectification compared with half-wave gives:",
+   "options": [
+    "a smoother and more efficient DC output",
+    "zero output",
+    "less output",
+    "higher frequency"
+   ],
+   "correctIndex": 0,
+   "back": "a smoother and more efficient DC output",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Power supplies commonly use:",
+   "options": [
+    "only magnets",
+    "half-wave or full-wave rectifier circuits",
+    "only transistors",
+    "only fuses"
+   ],
+   "correctIndex": 1,
+   "back": "half-wave or full-wave rectifier circuits",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Practical uses of diodes include:",
+   "options": [
+    "cooking food",
+    "painting",
+    "rectification in power supplies",
+    "building roads"
+   ],
+   "correctIndex": 2,
+   "back": "rectification in power supplies",
+   "explanation": "Section 5.3 learning objectives.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pulsating DC”?",
+   "options": [
+    "DC that varies in magnitude but keeps one direction",
+    "AC with changing direction",
+    "zero voltage",
+    "constant DC"
+   ],
+   "correctIndex": 0,
+   "back": "DC that varies in magnitude but keeps one direction",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unidirectional current”?",
+   "options": [
+    "zero current",
+    "current flowing in one direction only",
+    "current flowing both ways",
+    "alternating current"
+   ],
+   "correctIndex": 1,
+   "back": "current flowing in one direction only",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “load resistor”?",
+   "options": [
+    "resistor in the input only",
+    "battery",
+    "fuse",
+    "resistor across which output is taken"
+   ],
+   "correctIndex": 3,
+   "back": "resistor across which output is taken",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bridge rectifier”?",
+   "options": [
+    "capacitor bank",
+    "transistor amplifier",
+    "single-diode circuit",
+    "four-diode arrangement for full-wave output"
+   ],
+   "correctIndex": 3,
+   "back": "four-diode arrangement for full-wave output",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “positive half-cycle”?",
+   "options": [
+    "a constant part",
+    "the part where input is zero",
+    "the part of AC where the input is positive",
+    "the part where input is negative"
+   ],
+   "correctIndex": 2,
+   "back": "the part of AC where the input is positive",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “negative half-cycle”?",
+   "options": [
+    "the part where input is positive",
+    "a constant part",
+    "the part of AC where the input is negative",
+    "the part where input is zero"
+   ],
+   "correctIndex": 2,
+   "back": "the part of AC where the input is negative",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sinusoidal output”?",
+   "options": [
+    "a wave shaped like a sine curve",
+    "a random wave",
+    "a flat line",
+    "a square wave"
+   ],
+   "correctIndex": 0,
+   "back": "a wave shaped like a sine curve",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smoothing”?",
+   "options": [
+    "converting DC to AC",
+    "removing DC",
+    "increasing ripple",
+    "reducing ripple in DC output"
+   ],
+   "correctIndex": 3,
+   "back": "reducing ripple in DC output",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “AC input”?",
+   "options": [
+    "steady DC supply",
+    "magnet supply",
+    "alternating voltage supply",
+    "battery supply"
+   ],
+   "correctIndex": 2,
+   "back": "alternating voltage supply",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DC output”?",
+   "options": [
+    "zero voltage",
+    "alternating voltage",
+    "steady or pulsating one-direction voltage",
+    "radio waves"
+   ],
+   "correctIndex": 2,
+   "back": "steady or pulsating one-direction voltage",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rectifier circuit”?",
+   "options": [
+    "circuit converting AC to DC",
+    "circuit converting DC to AC only",
+    "circuit amplifying signals",
+    "circuit storing energy"
+   ],
+   "correctIndex": 0,
+   "back": "circuit converting AC to DC",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “D1 to D4”?",
+   "options": [
+    "four capacitors",
+    "four resistors",
+    "four diodes in the bridge",
+    "four transistors"
+   ],
+   "correctIndex": 2,
+   "back": "four diodes in the bridge",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current during negative half in half-wave”?",
+   "options": [
+    "maximum",
+    "doubled",
+    "zero",
+    "equal to positive half"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current during negative half in full-wave”?",
+   "options": [
+    "doubled",
+    "zero",
+    "reversed in load",
+    "still flows in same direction through load"
+   ],
+   "correctIndex": 3,
+   "back": "still flows in same direction through load",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A half-wave rectifier passes both half-cycles.",
+   "back": "False",
+   "explanation": "It passes only one half-cycle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A full-wave bridge rectifier uses four diodes.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A capacitor in a rectifier smooths the output.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The output of a half-wave rectifier is zero during the negative half-cycle.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A full-wave bridge produces output in alternating directions.",
+   "back": "False",
+   "explanation": "Output is unidirectional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A full-wave bridge rectifier uses ______ diodes.",
+   "back": "four",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A half-wave rectifier is made of one diode and a ______ resistor.",
+   "back": "load",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is rectification?",
+   "back": "converting AC into unidirectional DC.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bridge rectifier?",
+   "back": "a four-diode circuit giving full-wave output.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is full-wave rectification better than half-wave?",
+   "back": "It uses both half-cycles, giving a smoother and more efficient DC output.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the function of the capacitor in full-wave rectification.",
+   "back": "It smooths the pulsating DC output.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a half-wave rectifier with peak voltage Vm, the average output is approximately:",
+   "options": [
+    "Vm/π",
+    "Vm/2",
+    "Vm",
+    "2Vm/π"
+   ],
+   "correctIndex": 0,
+   "back": "Vm/π",
+   "explanation": "Section 5.3 (general rectifier result).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a full-wave rectifier with peak voltage Vm, the average output is approximately:",
+   "options": [
+    "Vm",
+    "Vm/π",
+    "Vm/2",
+    "2Vm/π"
+   ],
+   "correctIndex": 3,
+   "back": "2Vm/π",
+   "explanation": "Section 5.3 (general rectifier result).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A half-wave rectifier with peak 10 V has average output about:",
+   "options": [
+    "3.2 V",
+    "10 V",
+    "5 V",
+    "6.4 V"
+   ],
+   "correctIndex": 0,
+   "back": "3.2 V",
+   "explanation": "Section 5.3 (general calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A full-wave rectifier with peak 10 V has average output about:",
+   "options": [
+    "10 V",
+    "5 V",
+    "6.4 V",
+    "3.2 V"
+   ],
+   "correctIndex": 2,
+   "back": "6.4 V",
+   "explanation": "Section 5.3 (general calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A diode used in a rectifier must be:",
+   "options": [
+    "short-circuited",
+    "reverse biased always",
+    "open-circuited",
+    "forward biased in its conduction half-cycle"
+   ],
+   "correctIndex": 3,
+   "back": "forward biased in its conduction half-cycle",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which device is used to convert AC to DC?",
+   "options": [
+    "oscillator",
+    "rectifier",
+    "amplifier",
+    "modulator"
+   ],
+   "correctIndex": 1,
+   "back": "rectifier",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectifier circuit output is typically used to power:",
+   "options": [
+    "electronic devices needing DC",
+    "transformers only",
+    "AC motors only",
+    "radios in AC mode only"
+   ],
+   "correctIndex": 0,
+   "back": "electronic devices needing DC",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main function of diodes in power supplies is:",
+   "options": [
+    "amplification",
+    "oscillation",
+    "modulation",
+    "rectification"
+   ],
+   "correctIndex": 3,
+   "back": "rectification",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pure AC input signal is converted into:",
+   "options": [
+    "zero",
+    "a pure AC output",
+    "a pulsating DC output (half-wave)",
+    "random noise"
+   ],
+   "correctIndex": 2,
+   "back": "a pulsating DC output (half-wave)",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ripple”?",
+   "options": [
+    "zero output",
+    "steady DC",
+    "small variation remaining in DC output",
+    "AC input"
+   ],
+   "correctIndex": 2,
+   "back": "small variation remaining in DC output",
+   "explanation": "Section 5.3 (general).",
+   "difficulty": "medium"
+  }
+ ]
+}

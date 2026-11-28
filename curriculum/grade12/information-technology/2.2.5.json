@@ -1,0 +1,577 @@
+{
+ "summary": "Cloud computing services: SaaS, PaaS and IaaS. Software as a Service (SaaS) provides hosted applications over the network, subscribed monthly or yearly and accessible on any internet-enabled device (examples: Google Workspace, Dropbox, Microsoft Office 365, Slack, Cisco WebEx). Platform as a Service (PaaS) provides an environment for developers to build and run applications, likened to a painting kit supplied by a teacher. Infrastructure as a Service (IaaS) provides basic computing infrastructure such as servers, storage and networking on demand. Businesses use some or all of these components according to their needs.",
+ "keyPoints": [
+  "SaaS: hosted applications on subscription.",
+  "PaaS: platform for developers to build applications.",
+  "IaaS: basic infrastructure such as servers and storage.",
+  "Businesses use some or all services."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Cloud computing services: SaaS, PaaS and IaaS. Software as a Service (SaaS) provides hosted applications over the network, subscribed monthly or yearly and accessible on any internet-enabled device (examples: Google Workspace, Dropbox, Microsoft Office 365, Slack, Cisco WebEx). Platform as a Service (PaaS) provides an environment for developers to build and run applications, likened to a painting kit supplied by a teacher. Infrastructure as a Service (IaaS) provides basic computing infrastructure such as servers, storage and networking on demand. Businesses use some or all of these components according to their needs."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The three major cloud computing services are:",
+   "options": [
+    "SaaS, PaaS and IaaS",
+    "RAM, ROM and CPU",
+    "LAN, WAN and MAN",
+    "AAA, BBB and CCC"
+   ],
+   "correctIndex": 0,
+   "back": "SaaS, PaaS and IaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS stands for:",
+   "options": [
+    "Storage as a Server",
+    "System as a Session",
+    "Security as a Service",
+    "Software as a Service"
+   ],
+   "correctIndex": 3,
+   "back": "Software as a Service",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PaaS stands for:",
+   "options": [
+    "Printer as a Service",
+    "Program as a System",
+    "Protocol as a Service",
+    "Platform as a Service"
+   ],
+   "correctIndex": 3,
+   "back": "Platform as a Service",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IaaS stands for:",
+   "options": [
+    "Internet as a Store",
+    "Input as a Stream",
+    "Interface as a Source",
+    "Infrastructure as a Service"
+   ],
+   "correctIndex": 3,
+   "back": "Infrastructure as a Service",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS applications are hosted by:",
+   "options": [
+    "a vendor or service provider",
+    "the user’s kitchen",
+    "a paper factory",
+    "a farmer"
+   ],
+   "correctIndex": 0,
+   "back": "a vendor or service provider",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS users usually:",
+   "options": [
+    "subscribe on a monthly or yearly basis",
+    "buy once and install",
+    "pay nothing ever",
+    "build the software"
+   ],
+   "correctIndex": 0,
+   "back": "subscribe on a monthly or yearly basis",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS is compatible with:",
+   "options": [
+    "only old computers",
+    "all internet-enabled devices",
+    "only phones from one brand",
+    "only televisions"
+   ],
+   "correctIndex": 1,
+   "back": "all internet-enabled devices",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Accounting, sales, invoicing and planning can be done using:",
+   "options": [
+    "SaaS",
+    "bricks only",
+    "paper only",
+    "fire only"
+   ],
+   "correctIndex": 0,
+   "back": "SaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Examples of SaaS include:",
+   "options": [
+    "Google Workspace, Dropbox and Microsoft Office 365",
+    "mining tools",
+    "sewing machines",
+    "farm tools"
+   ],
+   "correctIndex": 0,
+   "back": "Google Workspace, Dropbox and Microsoft Office 365",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PaaS provides:",
+   "options": [
+    "only hardware",
+    "a platform and environment for developers to build applications",
+    "only cables",
+    "only paper"
+   ],
+   "correctIndex": 1,
+   "back": "a platform and environment for developers to build applications",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The painting analogy for PaaS compares it to:",
+   "options": [
+    "bicycle wheels",
+    "car engines",
+    "cooking pans",
+    "paint colours and brushes provided by a teacher"
+   ],
+   "correctIndex": 3,
+   "back": "paint colours and brushes provided by a teacher",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IaaS provides:",
+   "options": [
+    "only printed manuals",
+    "basic computing infrastructure like servers and storage on demand",
+    "only games",
+    "only music"
+   ],
+   "correctIndex": 1,
+   "back": "basic computing infrastructure like servers and storage on demand",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Businesses use cloud components:",
+   "options": [
+    "none at all",
+    "some or all according to their requirements",
+    "only one service always",
+    "only paper"
+   ],
+   "correctIndex": 1,
+   "back": "some or all according to their requirements",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS is becoming more prevalent because of:",
+   "options": [
+    "lack of software",
+    "underlying technologies supporting web services",
+    "shortage of internet",
+    "lack of users"
+   ],
+   "correctIndex": 1,
+   "back": "underlying technologies supporting web services",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Traditionally, software was:",
+   "options": [
+    "purchased upfront and installed on the computer",
+    "hosted by the user",
+    "free always",
+    "subscribed monthly"
+   ],
+   "correctIndex": 0,
+   "back": "purchased upfront and installed on the computer",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vendor”?",
+   "options": [
+    "a patient",
+    "a student",
+    "a company providing products or services",
+    "a buyer only"
+   ],
+   "correctIndex": 2,
+   "back": "a company providing products or services",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “subscription”?",
+   "options": [
+    "one-off gift",
+    "free trial forever",
+    "loan without interest",
+    "agreement to pay regularly for a service"
+   ],
+   "correctIndex": 3,
+   "back": "agreement to pay regularly for a service",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “development platform”?",
+   "options": [
+    "a farm field",
+    "tools and environment to build software",
+    "a dance floor",
+    "a shop counter"
+   ],
+   "correctIndex": 1,
+   "back": "tools and environment to build software",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “server”?",
+   "options": [
+    "computer providing services over a network",
+    "a cooking pot",
+    "a paper box",
+    "a painting"
+   ],
+   "correctIndex": 0,
+   "back": "computer providing services over a network",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “application hosting”?",
+   "options": [
+    "burning software",
+    "printing software",
+    "running software on remote servers",
+    "selling software on paper"
+   ],
+   "correctIndex": 2,
+   "back": "running software on remote servers",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “web services”?",
+   "options": [
+    "services delivered by drum",
+    "services delivered by post",
+    "services delivered over web protocols",
+    "services delivered by smoke"
+   ],
+   "correctIndex": 2,
+   "back": "services delivered over web protocols",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Figure 2.23”?",
+   "options": [
+    "chart of crops",
+    "map of Ethiopia",
+    "illustration of the cloud computing services",
+    "diagram of animals"
+   ],
+   "correctIndex": 2,
+   "back": "illustration of the cloud computing services",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SaaS users usually install software on their own computers.",
+   "back": "False",
+   "explanation": "They use hosted software via the internet.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "PaaS helps developers build applications.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IaaS provides infrastructure such as servers.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All three services must always be used together.",
+   "back": "False",
+   "explanation": "Businesses use some or all.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dropbox is an example of SaaS in the text.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SaaS is available only in one country.",
+   "back": "False",
+   "explanation": "It is available to users anywhere.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In ______, applications are hosted by a vendor.",
+   "back": "SaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "PaaS provides a platform to build ______.",
+   "back": "applications",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "IaaS provides basic computing ______.",
+   "back": "infrastructure",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example each of SaaS and PaaS services or tools.",
+   "back": "Google Workspace (SaaS); a development platform for building apps (PaaS).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which service would a company use to build its own app?",
+   "back": "PaaS, because it provides an environment for developers.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is SaaS?",
+   "back": "a software distribution model where applications are hosted and used via the internet.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is IaaS?",
+   "back": "basic computing infrastructure such as servers and storage available on demand.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SaaS is delivered over:",
+   "options": [
+    "postal mail",
+    "radio static",
+    "drums",
+    "a network or the Internet"
+   ],
+   "correctIndex": 3,
+   "back": "a network or the Internet",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PaaS is hosted in the cloud and accessed:",
+   "options": [
+    "only offline",
+    "via the Internet",
+    "only by post",
+    "only on paper"
+   ],
+   "correctIndex": 1,
+   "back": "via the Internet",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IaaS users typically manage:",
+   "options": [
+    "their own applications on rented infrastructure",
+    "only radio",
+    "only paper",
+    "only cookbooks"
+   ],
+   "correctIndex": 0,
+   "back": "their own applications on rented infrastructure",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which service gives developers paint, brushes and paper in the analogy?",
+   "options": [
+    "PaaS",
+    "FaaS",
+    "SaaS",
+    "IaaS"
+   ],
+   "correctIndex": 0,
+   "back": "PaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Google Workspace is an example of:",
+   "options": [
+    "hardware",
+    "SaaS",
+    "PaaS only",
+    "IaaS"
+   ],
+   "correctIndex": 1,
+   "back": "SaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Microsoft Office 365 is an example of:",
+   "options": [
+    "SaaS",
+    "PaaS only",
+    "paper",
+    "IaaS only"
+   ],
+   "correctIndex": 0,
+   "back": "SaaS",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cisco WebEx and GoToMeeting are examples of:",
+   "options": [
+    "cooking tools",
+    "farm tools",
+    "paper tools",
+    "SaaS meeting tools"
+   ],
+   "correctIndex": 3,
+   "back": "SaaS meeting tools",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "SaaS users subscribe monthly or yearly.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "PaaS is a platform for building apps.",
+   "back": "True",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "IaaS provides servers, storage and ______ on demand.",
+   "back": "networking",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a subscription model?",
+   "back": "paying regularly for access to a service.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which cloud service would a small company use to avoid buying software?",
+   "back": "SaaS, because it provides hosted software on subscription.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does PaaS give to developers?",
+   "back": "a platform and environment to build and deploy applications.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hosted application”?",
+   "options": [
+    "software run on a provider’s servers",
+    "software installed on paper",
+    "software on a sheet",
+    "software on a CD only"
+   ],
+   "correctIndex": 0,
+   "back": "software run on a provider’s servers",
+   "explanation": "Section 2.2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IaaS gives developers a platform to build software.",
+   "back": "False",
+   "explanation": "That is PaaS; IaaS gives infrastructure.",
+   "difficulty": "easy"
+  }
+ ]
+}

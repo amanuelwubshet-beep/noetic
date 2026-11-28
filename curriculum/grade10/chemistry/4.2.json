@@ -1,0 +1,572 @@
+{
+ "summary": "Energy changes in electrochemistry involve the interconversion of electrical and chemical energy. Electrical conductivity is the ability of a substance to transmit electricity through moving charged particles. Metals conduct through electrons, electrolytes conduct through ions, and most nonmetals are insulators (graphite is an exception).",
+ "keyPoints": [
+  "Electrochemistry: electrical ↔ chemical energy.",
+  "Conductivity: charged particles move.",
+  "Metallic conduction: electrons.",
+  "Electrolytic conduction: ions."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Electricity and chemical reactions are linked. This section introduces electrochemistry and the ways substances conduct electricity."
+  },
+  {
+   "heading": "Electrochemistry",
+   "body": "Electrochemistry studies the interconversion of electrical energy and chemical energy. Electricity can drive chemical reactions (electrolysis), and chemical reactions can generate electricity (batteries)."
+  },
+  {
+   "heading": "Conductivity",
+   "body": "The ability to transmit electricity, which requires mobile charged particles."
+  },
+  {
+   "heading": "Metallic and electrolytic",
+   "body": "Metallic: electrons move through the metal lattice. Electrolytic: ions move in a liquid or solution (section 4.2.2)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking metals conduct by moving atoms. 2. Assuming all nonmetals are conductors. 3. Confusing electrons with protons as charge carriers."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electrochemistry deals with:",
+   "options": [
+    "Interconversion of electrical and chemical energy",
+    "Gravity",
+    "Heat and light only",
+    "Sound waves"
+   ],
+   "correctIndex": 0,
+   "back": "Interconversion of electrical and chemical energy",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrochemistry can cause:",
+   "options": [
+    "Only gravity",
+    "Only light",
+    "Only heat",
+    "Chemical reactions using electricity, or electricity from reactions"
+   ],
+   "correctIndex": 3,
+   "back": "Chemical reactions using electricity, or electricity from reactions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrical conductivity is:",
+   "options": [
+    "Its temperature",
+    "Its mass",
+    "Its colour",
+    "The ability of a substance to transmit electricity"
+   ],
+   "correctIndex": 3,
+   "back": "The ability of a substance to transmit electricity",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Materials allowing electricity to pass are called:",
+   "options": [
+    "Electrical conductors",
+    "Insulators",
+    "Acids",
+    "Bases"
+   ],
+   "correctIndex": 0,
+   "back": "Electrical conductors",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electricity is the movement of:",
+   "options": [
+    "Charged particles (charge carriers)",
+    "Neutral atoms",
+    "Only heat",
+    "Only light"
+   ],
+   "correctIndex": 0,
+   "back": "Charged particles (charge carriers)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two kinds of conductivity are:",
+   "options": [
+    "Solid and liquid",
+    "Acid and base",
+    "Ionic and covalent only",
+    "Metallic and electrolytic"
+   ],
+   "correctIndex": 3,
+   "back": "Metallic and electrolytic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Charge carriers in metals are:",
+   "options": [
+    "Electrons",
+    "Neutrons",
+    "Ions only",
+    "Protons"
+   ],
+   "correctIndex": 0,
+   "back": "Electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Charge carriers in electrolytes are:",
+   "options": [
+    "Electrons only",
+    "Neutrons",
+    "Ions (cations and anions)",
+    "Photons"
+   ],
+   "correctIndex": 2,
+   "back": "Ions (cations and anions)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Silver is:",
+   "options": [
+    "A gas",
+    "The best electrical conductor among metals",
+    "An insulator",
+    "A base"
+   ],
+   "correctIndex": 1,
+   "back": "The best electrical conductor among metals",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Non-metals are generally:",
+   "options": [
+    "Good conductors",
+    "Superconductors",
+    "Non-conductors (insulators)",
+    "Magnets"
+   ],
+   "correctIndex": 2,
+   "back": "Non-conductors (insulators)",
+   "explanation": "Graphite is an exception.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which nonmetal conducts electricity?",
+   "options": [
+    "Phosphorus",
+    "Graphite (carbon)",
+    "Sulphur",
+    "Oxygen"
+   ],
+   "correctIndex": 1,
+   "back": "Graphite (carbon)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Batteries convert:",
+   "options": [
+    "Chemical energy into electrical energy",
+    "Electrical into heat only",
+    "Light into sound",
+    "Sound into chemical"
+   ],
+   "correctIndex": 0,
+   "back": "Chemical energy into electrical energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis converts:",
+   "options": [
+    "Electrical energy into chemical change",
+    "Chemical energy into heat only",
+    "Heat into mass",
+    "Sound into light"
+   ],
+   "correctIndex": 0,
+   "back": "Electrical energy into chemical change",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electric cell (battery) is an example of:",
+   "options": [
+    "Distillation",
+    "Electrolysis",
+    "Combustion",
+    "Electrochemistry producing electricity"
+   ],
+   "correctIndex": 3,
+   "back": "Electrochemistry producing electricity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrochemistry relates electrical and chemical energy.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals conduct electricity because of free electrons.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nonmetals are good conductors in general.",
+   "back": "False",
+   "explanation": "They are generally non-conductors, with graphite an exception.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolytic conduction involves moving ions.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrochemistry concerns the interconversion of electrical and ______ energy.",
+   "back": "chemical",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Metals conduct electricity by the movement of ______.",
+   "back": "electrons",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrolytic conduction is carried by ______.",
+   "back": "ions",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define electrochemistry.",
+   "back": "The field of chemistry concerned with converting electrical energy into chemical energy and back.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define electrical conductivity.",
+   "back": "The ability of a substance to transmit electricity, through the movement of charged particles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is silver an excellent electrical conductor?",
+   "back": "It has free valence electrons that move easily through its metallic lattice.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of electrochemistry producing electricity.",
+   "back": "A battery: chemical reactions generate an electric current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of electricity causing a chemical reaction.",
+   "back": "Electrolysis of molten salt or water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are charge carriers in a metal?",
+   "back": "Electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are charge carriers in an electrolyte?",
+   "back": "Ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electrical conductor?",
+   "back": "A material that allows electricity to pass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electrochemistry?",
+   "back": "Interconversion of electrical and chemical energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which nonmetal conducts?",
+   "back": "Graphite.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is an electrical insulator?",
+   "options": [
+    "Copper",
+    "Silver",
+    "Graphite",
+    "Rubber"
+   ],
+   "correctIndex": 3,
+   "back": "Rubber",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a good conductor?",
+   "options": [
+    "Copper",
+    "Sulphur",
+    "Plastic",
+    "Wood"
+   ],
+   "correctIndex": 0,
+   "back": "Copper",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Current in a wire is carried by:",
+   "options": [
+    "Protons moving",
+    "Heat moving",
+    "Electrons moving through the metal",
+    "Neutral atoms moving"
+   ],
+   "correctIndex": 2,
+   "back": "Electrons moving through the metal",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electricity can be generated from chemical reactions.",
+   "back": "True",
+   "explanation": "Batteries do this.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolysis uses electrical energy to drive a reaction.",
+   "back": "True",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name an electrical conductor.",
+   "back": "Copper or silver.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a good electrical conductor?",
+   "options": [
+    "Aluminium",
+    "Sulphur",
+    "Rubber",
+    "Glass"
+   ],
+   "correctIndex": 0,
+   "back": "Aluminium",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a poor conductor?",
+   "options": [
+    "Aluminium",
+    "Copper",
+    "Glass",
+    "Silver"
+   ],
+   "correctIndex": 2,
+   "back": "Glass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material is used for electrical wires?",
+   "options": [
+    "Plastic",
+    "Wood",
+    "Copper",
+    "Rubber"
+   ],
+   "correctIndex": 2,
+   "back": "Copper",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an ionic conductor when molten?",
+   "options": [
+    "Paraffin",
+    "Sugar",
+    "Oil",
+    "NaCl"
+   ],
+   "correctIndex": 3,
+   "back": "NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Current in a solution is carried by:",
+   "options": [
+    "Ions",
+    "Neutral molecules",
+    "Free electrons",
+    "Photons"
+   ],
+   "correctIndex": 0,
+   "back": "Ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conduction in a copper wire is:",
+   "options": [
+    "Ionic",
+    "Covalent",
+    "Electrolytic",
+    "Metallic"
+   ],
+   "correctIndex": 3,
+   "back": "Metallic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conduction in aqueous HCl is:",
+   "options": [
+    "Electronic in the metal sense",
+    "Electrolytic",
+    "Metallic",
+    "Nuclear"
+   ],
+   "correctIndex": 1,
+   "back": "Electrolytic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In metal conduction, charge carriers move:",
+   "options": [
+    "Through the vacuum",
+    "Through the metal lattice",
+    "Through the air",
+    "Through the glass"
+   ],
+   "correctIndex": 1,
+   "back": "Through the metal lattice",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sea of electrons in a metal is:",
+   "options": [
+    "Absent",
+    "Fixed to each atom",
+    "Made of protons",
+    "Mobile"
+   ],
+   "correctIndex": 3,
+   "back": "Mobile",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Valence electrons free to move are in:",
+   "options": [
+    "The inner shell only",
+    "The outer shell",
+    "The neutrons",
+    "The nucleus"
+   ],
+   "correctIndex": 1,
+   "back": "The outer shell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Copper conducts electricity.",
+   "back": "True",
+   "explanation": "Metal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic solutions conduct electricity.",
+   "back": "True",
+   "explanation": "Via ions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rubber is a conductor.",
+   "back": "False",
+   "explanation": "It is an insulator.",
+   "difficulty": "easy"
+  }
+ ]
+}

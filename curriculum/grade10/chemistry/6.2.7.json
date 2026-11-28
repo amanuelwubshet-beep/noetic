@@ -1,0 +1,593 @@
+{
+ "summary": "Cycloalkanes are alkanes whose carbons form a ring. A single ring has the general formula CₙH₂ₙ (n ≥ 3), two fewer hydrogens than an open alkane. They are called alicyclic (ring-shaped aliphatic) hydrocarbons and share the chemistry of alkanes. The simplest is cyclopropane; examples include cyclobutane, cyclopentane and cyclohexane.",
+ "keyPoints": [
+  "Cycloalkane: carbon ring.",
+  "General formula CₙH₂ₙ, n ≥ 3.",
+  "Alicyclic = ring aliphatic.",
+  "Simplest: cyclopropane."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Ring-shaped alkanes."
+  },
+  {
+   "heading": "Structure and formula",
+   "body": "Closing the chain into a ring removes two hydrogens relative to the alkane, so the formula is CₙH₂ₙ for a single ring."
+  },
+  {
+   "heading": "Properties",
+   "body": "They have the same properties as alkanes (saturated, relatively unreactive)."
+  },
+  {
+   "heading": "Examples",
+   "body": "Cyclopropane (C₃H₆), cyclobutane (C₄H₈), cyclopentane (C₅H₁₀), cyclohexane (C₆H₁₂)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the alkane formula for rings. 2. Calling cycloalkanes aromatic. 3. Forgetting that n must be at least 3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes are alkanes in which carbons:",
+   "options": [
+    "Are metals",
+    "Form a ring",
+    "Form a chain only",
+    "Are ionic"
+   ],
+   "correctIndex": 1,
+   "back": "Form a ring",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The general formula for a monocyclic cycloalkane is:",
+   "options": [
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₃ₙ"
+   ],
+   "correctIndex": 2,
+   "back": "CₙH₂ₙ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes have how many fewer hydrogens than alkanes?",
+   "options": [
+    "One",
+    "Two",
+    "Six",
+    "Four"
+   ],
+   "correctIndex": 1,
+   "back": "Two",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The smallest cycloalkane with a ring is:",
+   "options": [
+    "Methane",
+    "Cyclopropane",
+    "Cyclobutane",
+    "Cyclohexane"
+   ],
+   "correctIndex": 1,
+   "back": "Cyclopropane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes are also called:",
+   "options": [
+    "Paraffins only",
+    "Alicyclic hydrocarbons",
+    "Olefins",
+    "Aromatic hydrocarbons"
+   ],
+   "correctIndex": 1,
+   "back": "Alicyclic hydrocarbons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Ali” in alicyclic stands for:",
+   "options": [
+    "Aluminium",
+    "Alcohol",
+    "Alkyne",
+    "Aliphatic"
+   ],
+   "correctIndex": 3,
+   "back": "Aliphatic",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclopropane has how many carbon atoms?",
+   "options": [
+    "Three",
+    "Two",
+    "Six",
+    "Four"
+   ],
+   "correctIndex": 0,
+   "back": "Three",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclohexane has how many carbon atoms?",
+   "options": [
+    "Five",
+    "Six",
+    "Eight",
+    "Seven"
+   ],
+   "correctIndex": 1,
+   "back": "Six",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclopentane has how many carbon atoms?",
+   "options": [
+    "Four",
+    "Six",
+    "Three",
+    "Five"
+   ],
+   "correctIndex": 3,
+   "back": "Five",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes have the same properties as:",
+   "options": [
+    "Alkynes",
+    "Alkenes",
+    "Alkanes",
+    "Aromatics"
+   ],
+   "correctIndex": 2,
+   "back": "Alkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a ring to exist, n must be:",
+   "options": [
+    "1",
+    "2",
+    "At least 3",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "At least 3",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclobutane has which general formula?",
+   "options": [
+    "C₄H₁₀",
+    "C₄H₁₂",
+    "C₄H₆",
+    "C₄H₈"
+   ],
+   "correctIndex": 3,
+   "back": "C₄H₈",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclohexane has which molecular formula?",
+   "options": [
+    "C₆H₆",
+    "C₆H₁₄",
+    "C₆H₁₀",
+    "C₆H₁₂"
+   ],
+   "correctIndex": 3,
+   "back": "C₆H₁₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a cycloalkane?",
+   "options": [
+    "Pentene",
+    "Cyclopentene",
+    "Cyclopentane",
+    "Benzene"
+   ],
+   "correctIndex": 2,
+   "back": "Cyclopentane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes are formed from:",
+   "options": [
+    "Gases only",
+    "Carbons arranged in a ring",
+    "Ionic salts",
+    "Metals"
+   ],
+   "correctIndex": 1,
+   "back": "Carbons arranged in a ring",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cyclopropane is the simplest alicyclic compound.",
+   "back": "True",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cycloalkanes have the formula CₙH₂ₙ₊₂.",
+   "back": "False",
+   "explanation": "That is for acyclic alkanes; rings have CₙH₂ₙ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cycloalkanes are aromatic.",
+   "back": "False",
+   "explanation": "They are alicyclic (aliphatic).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cyclic alkanes have the general formula ______.",
+   "back": "CₙH₂ₙ",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The simplest cycloalkane is ______.",
+   "back": "cyclopropane",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a cycloalkane has two fewer hydrogens than an alkane.",
+   "back": "Forming a ring uses one bond between two carbons, removing two hydrogens relative to the open chain.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name four cycloalkanes.",
+   "back": "Cyclopropane, cyclobutane, cyclopentane, cyclohexane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does alicyclic mean?",
+   "back": "Alicyclic = ring-shaped aliphatic hydrocarbon.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is alicyclic?",
+   "back": "A ring-shaped aliphatic hydrocarbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula of cyclohexane?",
+   "back": "C₆H₁₂.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a cycloalkane?",
+   "options": [
+    "Cyclohexane",
+    "Cyclopropane",
+    "Cyclobutane",
+    "Hexane"
+   ],
+   "correctIndex": 3,
+   "back": "Hexane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes with n=3 are:",
+   "options": [
+    "Cyclohexane",
+    "Cyclopentane",
+    "Cyclobutane",
+    "Cyclopropane"
+   ],
+   "correctIndex": 3,
+   "back": "Cyclopropane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cycloalkanes contain a ring of carbons.",
+   "back": "True",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the general formula for cyclic alkanes with a single ring?",
+   "back": "CₙH₂ₙ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclopropane’s formula is:",
+   "options": [
+    "C₃H₄",
+    "C₃H₁₀",
+    "C₃H₆",
+    "C₃H₈"
+   ],
+   "correctIndex": 2,
+   "back": "C₃H₆",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclopentane’s formula is:",
+   "options": [
+    "C₅H₈",
+    "C₅H₁₀",
+    "C₅H₁₄",
+    "C₅H₁₂"
+   ],
+   "correctIndex": 1,
+   "back": "C₅H₁₀",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclobutane has how many carbon atoms in its ring?",
+   "options": [
+    "Five",
+    "Three",
+    "Six",
+    "Four"
+   ],
+   "correctIndex": 3,
+   "back": "Four",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclohexane’s ring contains how many carbons?",
+   "options": [
+    "Six",
+    "Five",
+    "Eight",
+    "Four"
+   ],
+   "correctIndex": 0,
+   "back": "Six",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cycloalkane with n = 5 is:",
+   "options": [
+    "Cyclobutane",
+    "Cyclopropane",
+    "Cyclopentane",
+    "Cyclohexane"
+   ],
+   "correctIndex": 2,
+   "back": "Cyclopentane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cycloalkanes are considered:",
+   "options": [
+    "Salts",
+    "Saturated hydrocarbons",
+    "Aromatic hydrocarbons",
+    "Unsaturated hydrocarbons"
+   ],
+   "correctIndex": 1,
+   "back": "Saturated hydrocarbons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound has the general formula CₙH₂ₙ and is saturated?",
+   "options": [
+    "Alkene",
+    "Alkyne",
+    "Alkane",
+    "Cycloalkane"
+   ],
+   "correctIndex": 3,
+   "back": "Cycloalkane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ring formation in a hydrocarbon removes:",
+   "options": [
+    "Two hydrogens compared with the open chain",
+    "One nitrogen",
+    "Two carbons",
+    "One oxygen"
+   ],
+   "correctIndex": 0,
+   "back": "Two hydrogens compared with the open chain",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Cyclopropane is a:",
+   "options": [
+    "Three-membered ring",
+    "Five-membered ring",
+    "Benzene ring",
+    "Four-membered ring"
+   ],
+   "correctIndex": 0,
+   "back": "Three-membered ring",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alicyclic compounds are:",
+   "options": [
+    "Chains only",
+    "Non-aromatic ring compounds",
+    "Aromatic rings only",
+    "Metals"
+   ],
+   "correctIndex": 1,
+   "back": "Non-aromatic ring compounds",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix cyclo- indicates:",
+   "options": [
+    "A triple bond",
+    "An ion",
+    "A ring structure",
+    "A double bond"
+   ],
+   "correctIndex": 2,
+   "back": "A ring structure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula C₆H₁₂ is consistent with:",
+   "options": [
+    "Hexane",
+    "Benzene",
+    "Cyclohexane",
+    "Hexyne"
+   ],
+   "correctIndex": 2,
+   "back": "Cyclohexane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula C₄H₈ is consistent with:",
+   "options": [
+    "Butyne",
+    "Cyclobutane",
+    "Butane",
+    "Isobutane"
+   ],
+   "correctIndex": 1,
+   "back": "Cyclobutane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cyclopentane is a five-membered ring.",
+   "back": "True",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cycloalkanes have a double bond.",
+   "back": "False",
+   "explanation": "They are saturated.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cyclohexane is a cycloalkane.",
+   "back": "True",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The formula of cyclopropane is C₃H₈.",
+   "back": "False",
+   "explanation": "It is C₃H₆.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cycloalkanes can burn to give CO₂ and water.",
+   "back": "True",
+   "explanation": "Like alkanes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The prefix ______ means a ring structure.",
+   "back": "cyclo",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cyclopentane has ______ carbon atoms in its ring.",
+   "back": "five",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The formula of cyclohexane is C₆H______.",
+   "back": "12",
+   "explanation": "Section 6.2.7.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,675 @@
+{
+ "summary": "Archimedes’ principle. The buoyant force is the upward force a fluid exerts on an immersed object because pressure increases with depth. Archimedes’ principle: the buoyant force equals the weight of fluid displaced, FB = Wfluid = ρfluid V g. An object floats when its density is less than the fluid’s and sinks when greater. Worked example (Exercise 3.8): a crown weighs 25.0 N in air and 22.6 N in water, so FB = 2.4 N and its density = (25.0/2.4) × 1000 ≈ 10,400 kg/m3, which is less than gold (19,300 kg/m3), so it is not pure gold. Exercise 3.9: a block floating with 75% submerged has density 0.75 × 1000 = 750 kg/m3.",
+ "keyPoints": [
+  "Buoyant force = weight of fluid displaced: FB = ρ V g.",
+  "Floating: object density < fluid density.",
+  "Crown example: FB = 2.4 N; density ≈ 10,400 kg/m3, not gold.",
+  "Floating block with 75% submerged: density 750 kg/m3."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Archimedes’ principle. The buoyant force is the upward force a fluid exerts on an immersed object because pressure increases with depth. Archimedes’ principle: the buoyant force equals the weight of fluid displaced, FB = Wfluid = ρfluid V g. An object floats when its density is less than the fluid’s and sinks when greater. Worked example (Exercise 3.8): a crown weighs 25.0 N in air and 22.6 N in water, so FB = 2.4 N and its density = (25.0/2.4) × 1000 ≈ 10,400 kg/m3, which is less than gold (19,300 kg/m3), so it is not pure gold. Exercise 3.9: a block floating with 75% submerged has density 0.75 × 1000 = 750 kg/m3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The upward force exerted by a fluid on an immersed object is called:",
+   "options": [
+    "buoyant force",
+    "friction",
+    "tension",
+    "normal force"
+   ],
+   "correctIndex": 0,
+   "back": "buoyant force",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Buoyant force arises because:",
+   "options": [
+    "the fluid is cold",
+    "pressure increases with depth in a fluid",
+    "the object is heavy",
+    "the object is white"
+   ],
+   "correctIndex": 1,
+   "back": "pressure increases with depth in a fluid",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Archimedes’ principle states that the buoyant force equals:",
+   "options": [
+    "the volume of the object",
+    "the density of the fluid",
+    "the weight of the object",
+    "the weight of the fluid displaced"
+   ],
+   "correctIndex": 3,
+   "back": "the weight of the fluid displaced",
+   "explanation": "Section 3.3, equation 3.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Buoyant force is also called:",
+   "options": [
+    "up-thrust",
+    "down-thrust",
+    "weight",
+    "drag"
+   ],
+   "correctIndex": 0,
+   "back": "up-thrust",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Archimedes lived approximately:",
+   "options": [
+    "1653–1700",
+    "1800–1900",
+    "287–212 BC",
+    "1000–1100"
+   ],
+   "correctIndex": 2,
+   "back": "287–212 BC",
+   "explanation": "Section 3.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object floats in a fluid when:",
+   "options": [
+    "its density is less than the fluid density",
+    "its density is greater than the fluid density",
+    "it has no weight",
+    "it has no volume"
+   ],
+   "correctIndex": 0,
+   "back": "its density is less than the fluid density",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object sinks in a fluid when:",
+   "options": [
+    "its density is less than the fluid density",
+    "the fluid is air only",
+    "its mass is zero",
+    "its density is greater than the fluid density"
+   ],
+   "correctIndex": 3,
+   "back": "its density is greater than the fluid density",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "FB for an object of volume V fully submerged in fluid of density ρ is:",
+   "options": [
+    "ρ/V g",
+    "ρ g/V",
+    "ρ V g",
+    "V/ρg"
+   ],
+   "correctIndex": 2,
+   "back": "ρ V g",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Eggs in salt water float more readily because salt:",
+   "options": [
+    "removes gravity",
+    "decreases the density of the water",
+    "changes the mass of the egg",
+    "increases the density of the water"
+   ],
+   "correctIndex": 3,
+   "back": "increases the density of the water",
+   "explanation": "Activity 3.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A crown weighs 25.0 N in air and 22.6 N in water. The buoyant force is:",
+   "options": [
+    "2.4 N",
+    "47.6 N",
+    "25.0 N",
+    "22.6 N"
+   ],
+   "correctIndex": 0,
+   "back": "2.4 N",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of the crown, from the weights in Exercise 3.8, is about:",
+   "options": [
+    "19,300 kg/m3",
+    "10,400 kg/m3",
+    "2.5 kg/m3",
+    "1000 kg/m3"
+   ],
+   "correctIndex": 1,
+   "back": "10,400 kg/m3",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Based on Exercise 3.8, the crown is:",
+   "options": [
+    "made of wood",
+    "pure silver",
+    "not pure gold",
+    "pure gold"
+   ],
+   "correctIndex": 2,
+   "back": "not pure gold",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wooden block floats with 75% of its volume submerged. Its density is:",
+   "options": [
+    "750 kg/m3",
+    "1333 kg/m3",
+    "250 kg/m3",
+    "1000 kg/m3"
+   ],
+   "correctIndex": 0,
+   "back": "750 kg/m3",
+   "explanation": "Exercise 3.9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An empty plastic bottle is hard to submerge because:",
+   "options": [
+    "buoyant force is large compared with its weight",
+    "it is black",
+    "it is hot",
+    "it is heavy"
+   ],
+   "correctIndex": 0,
+   "back": "buoyant force is large compared with its weight",
+   "explanation": "Brainstorming 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pressure on the bottom of a submerged cylinder is greater than the top by:",
+   "options": [
+    "g/ρ h",
+    "ρ g h",
+    "ρ h/g",
+    "ρ g h2"
+   ],
+   "correctIndex": 1,
+   "back": "ρ g h",
+   "explanation": "Section 3.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A fully submerged object of volume 0.002 m3 in water (ρ = 1000 kg/m3, g = 10) has FB =",
+   "options": [
+    "2 N",
+    "20 N",
+    "0.2 N",
+    "200 N"
+   ],
+   "correctIndex": 1,
+   "back": "20 N",
+   "explanation": "Section 3.3 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a body in a fluid, the net force is the difference between:",
+   "options": [
+    "mass and density",
+    "weight and buoyant force",
+    "force and time",
+    "pressure and volume"
+   ],
+   "correctIndex": 1,
+   "back": "weight and buoyant force",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body floats at the surface when:",
+   "options": [
+    "the body has no weight",
+    "the buoyant force is double its weight",
+    "the buoyant force equals its weight",
+    "the buoyant force is zero"
+   ],
+   "correctIndex": 2,
+   "back": "the buoyant force equals its weight",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Balloons and buoyancy can be explored in simulation to show:",
+   "options": [
+    "buoyant forces from gas particles",
+    "nuclear decays only",
+    "magnetic fields only",
+    "chemical reactions only"
+   ],
+   "correctIndex": 0,
+   "back": "buoyant forces from gas particles",
+   "explanation": "Section 3.3 link.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “displaced volume”?",
+   "options": [
+    "volume of container",
+    "volume of fluid pushed aside by an object",
+    "volume of salt",
+    "volume of air above"
+   ],
+   "correctIndex": 1,
+   "back": "volume of fluid pushed aside by an object",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “apparent weight in water”?",
+   "options": [
+    "weight plus buoyant force",
+    "mass",
+    "buoyant force alone",
+    "weight minus buoyant force"
+   ],
+   "correctIndex": 3,
+   "back": "weight minus buoyant force",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “relative density from weights”?",
+   "options": [
+    "air weight plus water weight",
+    "water weight only",
+    "sum of weights",
+    "ratio of air weight to loss of weight in water"
+   ],
+   "correctIndex": 3,
+   "back": "ratio of air weight to loss of weight in water",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Archimedes’ principle law”?",
+   "options": [
+    "buoyancy equal to displaced fluid weight",
+    "buoyancy equal to object weight always",
+    "buoyancy zero",
+    "buoyancy infinite"
+   ],
+   "correctIndex": 0,
+   "back": "buoyancy equal to displaced fluid weight",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “floating object”?",
+   "options": [
+    "object with lower density than the fluid",
+    "object with no weight",
+    "object with no volume",
+    "object with higher density"
+   ],
+   "correctIndex": 0,
+   "back": "object with lower density than the fluid",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “submerging object”?",
+   "options": [
+    "object in air",
+    "object above the fluid",
+    "object on the sand",
+    "object completely under the fluid surface"
+   ],
+   "correctIndex": 3,
+   "back": "object completely under the fluid surface",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gold density”?",
+   "options": [
+    "8900 kg/m3",
+    "2700 kg/m3",
+    "1000 kg/m3",
+    "19,300 kg/m3"
+   ],
+   "correctIndex": 3,
+   "back": "19,300 kg/m3",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “density of water”?",
+   "options": [
+    "100 kg/m3",
+    "19,300 kg/m3",
+    "2700 kg/m3",
+    "1000 kg/m3"
+   ],
+   "correctIndex": 3,
+   "back": "1000 kg/m3",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “salt solution density”?",
+   "options": [
+    "zero",
+    "higher than fresh water",
+    "lower than fresh water",
+    "equal to air"
+   ],
+   "correctIndex": 1,
+   "back": "higher than fresh water",
+   "explanation": "Activity 3.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “buoyancy in gases”?",
+   "options": [
+    "downward force only",
+    "magnetic force",
+    "no force in air",
+    "upward force from air on objects"
+   ],
+   "correctIndex": 3,
+   "back": "upward force from air on objects",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hot air balloon rising”?",
+   "options": [
+    "nuclear force",
+    "buoyancy from less dense hot air",
+    "gravity acting upward",
+    "magnetic repulsion"
+   ],
+   "correctIndex": 1,
+   "back": "buoyancy from less dense hot air",
+   "explanation": "Section 3.3 link.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ship floating”?",
+   "options": [
+    "ship density is zero",
+    "ship is made of gas only",
+    "displaced water weight equals ship weight",
+    "ship has no buoyancy"
+   ],
+   "correctIndex": 2,
+   "back": "displaced water weight equals ship weight",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Greek mathematician”?",
+   "options": [
+    "Pascal",
+    "Bernoulli",
+    "Archimedes",
+    "Newton"
+   ],
+   "correctIndex": 2,
+   "back": "Archimedes",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure difference with depth”?",
+   "options": [
+    "ρ/gΔh",
+    "ρ g Δh",
+    "g/ρΔh",
+    "ρ Δh/g"
+   ],
+   "correctIndex": 1,
+   "back": "ρ g Δh",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “net upward force”?",
+   "options": [
+    "buoyant force minus weight",
+    "sum of weight and buoyancy",
+    "zero",
+    "weight minus buoyant force only"
+   ],
+   "correctIndex": 0,
+   "back": "buoyant force minus weight",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “immersed object”?",
+   "options": [
+    "object in vacuum",
+    "object on the ground",
+    "object placed inside a fluid",
+    "object in space"
+   ],
+   "correctIndex": 2,
+   "back": "object placed inside a fluid",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “displacement of water”?",
+   "options": [
+    "evaporating water",
+    "freezing water",
+    "adding water",
+    "pushing water aside as object enters"
+   ],
+   "correctIndex": 3,
+   "back": "pushing water aside as object enters",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metallic object sinking”?",
+   "options": [
+    "metal less dense than water",
+    "metal in air",
+    "metal at zero density",
+    "metal denser than water"
+   ],
+   "correctIndex": 3,
+   "back": "metal denser than water",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wooden object floating”?",
+   "options": [
+    "wood in vacuum",
+    "wood less dense than water",
+    "wood with zero volume",
+    "wood denser than water"
+   ],
+   "correctIndex": 1,
+   "back": "wood less dense than water",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “density comparison”?",
+   "options": [
+    "compares masses only",
+    "compares temperatures",
+    "compares colours",
+    "compares object and fluid densities"
+   ],
+   "correctIndex": 3,
+   "back": "compares object and fluid densities",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrometer”?",
+   "options": [
+    "a thermometer",
+    "a ruler",
+    "a clock",
+    "device measuring fluid density by floating"
+   ],
+   "correctIndex": 3,
+   "back": "device measuring fluid density by floating",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “weight of displaced fluid”?",
+   "options": [
+    "m × g only",
+    "ρ_fluid × V_displaced × g",
+    "V × g only",
+    "ρ_object × V × g"
+   ],
+   "correctIndex": 1,
+   "back": "ρ_fluid × V_displaced × g",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure at top of submerged body”?",
+   "options": [
+    "larger than at bottom",
+    "equal to bottom",
+    "zero",
+    "smaller than at bottom"
+   ],
+   "correctIndex": 3,
+   "back": "smaller than at bottom",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Buoyant force acts downward on submerged objects.",
+   "back": "False",
+   "explanation": "It acts upward.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Archimedes’ principle depends on the weight of the displaced fluid.",
+   "back": "True",
+   "explanation": "Equation 3.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The buoyant force equals the weight of the ______ displaced.",
+   "back": "fluid",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is it hard to push a ball under water?",
+   "back": "Water exerts a large upward buoyant force on the ball.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the buoyant force?",
+   "back": "the upward force exerted by a fluid on an immersed object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Archimedes’ principle?",
+   "back": "the buoyant force equals the weight of the fluid displaced.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A block of volume 0.001 m3 is fully submerged in water (g = 10). Its buoyant force is:",
+   "options": [
+    "10 N",
+    "0.1 N",
+    "1 N",
+    "100 N"
+   ],
+   "correctIndex": 0,
+   "back": "10 N",
+   "explanation": "Section 3.3 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object of density 800 kg/m3 placed in water (1000 kg/m3) will:",
+   "options": [
+    "sink",
+    "float",
+    "become weightless",
+    "explode"
+   ],
+   "correctIndex": 1,
+   "back": "float",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "summary": "Loops in Python. A loop repeats a statement or block either a fixed number of times or until a condition is satisfied. Real-world example: a program that determines a student’s mark status repeated once per student in a class of 50. Brainstorming 6.3 asks how to represent 1 to 10 by repeating a pattern (a loop). Python provides for loops (often with range) and while loops; a loop controls a block that is executed iteratively. Automating repetitive tasks is a key reason programs use loops.",
+ "keyPoints": [
+  "Loops repeat a block a fixed number of times or until a condition is met.",
+  "Example: repeat a status check for each of 50 students.",
+  "Brainstorming 6.3 asks how to represent 1 to 10 by repetition.",
+  "for and while are the loop forms in Python."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Loops in Python. A loop repeats a statement or block either a fixed number of times or until a condition is satisfied. Real-world example: a program that determines a student’s mark status repeated once per student in a class of 50. Brainstorming 6.3 asks how to represent 1 to 10 by repeating a pattern (a loop). Python provides for loops (often with range) and while loops; a loop controls a block that is executed iteratively. Automating repetitive tasks is a key reason programs use loops."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A loop is:",
+   "options": [
+    "a colour choice",
+    "a single print",
+    "a comment",
+    "a portion of code that repeats a statement or group of statements"
+   ],
+   "correctIndex": 3,
+   "back": "a portion of code that repeats a statement or group of statements",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A loop can repeat:",
+   "options": [
+    "a fixed number of times or until a condition is satisfied",
+    "never",
+    "only with pictures",
+    "only once"
+   ],
+   "correctIndex": 0,
+   "back": "a fixed number of times or until a condition is satisfied",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The student mark example repeats the status check:",
+   "options": [
+    "only once for the class",
+    "never",
+    "only for the teacher",
+    "once for each student"
+   ],
+   "correctIndex": 3,
+   "back": "once for each student",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.3 asks how to represent:",
+   "options": [
+    "1 to 10 by repeating a pattern",
+    "a list of fonts",
+    "a colour wheel",
+    "a map of a city"
+   ],
+   "correctIndex": 0,
+   "back": "1 to 10 by repeating a pattern",
+   "explanation": "Brainstorming 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A program is often used to:",
+   "options": [
+    "paint walls",
+    "cook meals",
+    "type paper",
+    "automate repetitive tasks"
+   ],
+   "correctIndex": 3,
+   "back": "automate repetitive tasks",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A loop controls a block of code that is executed:",
+   "options": [
+    "never",
+    "randomly",
+    "iteratively",
+    "only once"
+   ],
+   "correctIndex": 2,
+   "back": "iteratively",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A for loop in Python is often used with:",
+   "options": [
+    "input() only",
+    "comment",
+    "print() only",
+    "range()"
+   ],
+   "correctIndex": 3,
+   "back": "range()",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A while loop continues:",
+   "options": [
+    "while a condition is true",
+    "only when false",
+    "for ever with no test",
+    "only once"
+   ],
+   "correctIndex": 0,
+   "back": "while a condition is true",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The statements inside a loop are:",
+   "options": [
+    "placed at random",
+    "indented under the loop line",
+    "never written",
+    "placed in a comment"
+   ],
+   "correctIndex": 1,
+   "back": "indented under the loop line",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An infinite loop is one that:",
+   "options": [
+    "never starts",
+    "never stops because the condition never becomes false",
+    "prints one line",
+    "stops after one run"
+   ],
+   "correctIndex": 1,
+   "back": "never stops because the condition never becomes false",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “iteration”?",
+   "options": [
+    "printing a picture",
+    "deleting code",
+    "choosing a colour",
+    "repeating code"
+   ],
+   "correctIndex": 3,
+   "back": "repeating code",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “repetition”?",
+   "options": [
+    "doing an action several times",
+    "doing one action only",
+    "removing actions",
+    "doing nothing"
+   ],
+   "correctIndex": 0,
+   "back": "doing an action several times",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “loop body”?",
+   "options": [
+    "the statements that repeat",
+    "a comment",
+    "a file name",
+    "the loop title only"
+   ],
+   "correctIndex": 0,
+   "back": "the statements that repeat",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fixed count loop”?",
+   "options": [
+    "a loop that runs a set number of times",
+    "a loop that never ends",
+    "a loop that stops when it breaks",
+    "a loop that runs on command"
+   ],
+   "correctIndex": 0,
+   "back": "a loop that runs a set number of times",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “condition-controlled loop”?",
+   "options": [
+    "a loop that repeats until a test changes",
+    "a loop with no body",
+    "a loop for pictures",
+    "a loop that prints one line"
+   ],
+   "correctIndex": 0,
+   "back": "a loop that repeats until a test changes",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “counter”?",
+   "options": [
+    "a printer part",
+    "a font name",
+    "variable that counts repetitions",
+    "a screen size"
+   ],
+   "correctIndex": 2,
+   "back": "variable that counts repetitions",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “automation”?",
+   "options": [
+    "deleting work",
+    "doing work by hand",
+    "letting the computer do repeated work",
+    "hiding work"
+   ],
+   "correctIndex": 2,
+   "back": "letting the computer do repeated work",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range from 1 to 10 has how many numbers?",
+   "options": [
+    "1",
+    "10",
+    "9",
+    "11"
+   ],
+   "correctIndex": 1,
+   "back": "10",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loops repeat code.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A loop can run a fixed number of times.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A loop must run forever.",
+   "back": "False",
+   "explanation": "It can stop when a condition is met.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The student status example repeats 50 times for 50 students.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loops are the same as comments.",
+   "back": "False",
+   "explanation": "Comments are ignored; loops execute.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Automating repetitive tasks is a reason to use loops.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A portion of code that repeats is called a ______.",
+   "back": "loop",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Loops repeat a block a fixed number of times or until a ______ is satisfied.",
+   "back": "condition",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Repetition of tasks is automated by ______.",
+   "back": "programs",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Brainstorming 6.3 asks how to represent 1 to ______ by repetition.",
+   "back": "10",
+   "explanation": "Brainstorming 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a real-world example of a loop.",
+   "back": "checking the status of each student in a class (any valid example).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What causes an infinite loop?",
+   "back": "a condition that never becomes false.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why would a program use a loop rather than repeating code by hand?",
+   "back": "to avoid repetition and automate the work.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a loop?",
+   "back": "code that repeats a block of statements.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an iteration?",
+   "back": "one pass through the loop body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a while loop?",
+   "back": "a loop that repeats while a condition is true.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “loop termination”?",
+   "options": [
+    "the point at which a loop stops",
+    "the loop title",
+    "the loop start",
+    "the loop comment"
+   ],
+   "correctIndex": 0,
+   "back": "the point at which a loop stops",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “for each student”?",
+   "options": [
+    "doing nothing",
+    "deleting the list",
+    "repeating a task for every item",
+    "doing one task once"
+   ],
+   "correctIndex": 2,
+   "back": "repeating a task for every item",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bulk processing”?",
+   "options": [
+    "handling items one by one manually only",
+    "deleting items",
+    "handling many items with repetition",
+    "ignoring items"
+   ],
+   "correctIndex": 2,
+   "back": "handling many items with repetition",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “repeat count”?",
+   "options": [
+    "size of a file",
+    "number of screens",
+    "colour of a line",
+    "how many times a loop runs"
+   ],
+   "correctIndex": 3,
+   "back": "how many times a loop runs",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pattern repetition”?",
+   "options": [
+    "a random sequence",
+    "a repeated sequence of values",
+    "a single value",
+    "a hidden value"
+   ],
+   "correctIndex": 1,
+   "back": "a repeated sequence of values",
+   "explanation": "Brainstorming 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “loop variable”?",
+   "options": [
+    "variable that never changes",
+    "variable that changes each iteration",
+    "comment text",
+    "printer name"
+   ],
+   "correctIndex": 1,
+   "back": "variable that changes each iteration",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nested loop”?",
+   "options": [
+    "a loop inside another loop",
+    "a print statement",
+    "a loop with no body",
+    "a comment inside a loop"
+   ],
+   "correctIndex": 0,
+   "back": "a loop inside another loop",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “loop structure”?",
+   "options": [
+    "the screen colour",
+    "the layout of a loop statement and body",
+    "the paint design",
+    "the keyboard layout"
+   ],
+   "correctIndex": 1,
+   "back": "the layout of a loop statement and body",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “repetitive task”?",
+   "options": [
+    "a task performed once",
+    "a task performed many times",
+    "a task never performed",
+    "a task performed by a printer"
+   ],
+   "correctIndex": 1,
+   "back": "a task performed many times",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “iterative process”?",
+   "options": [
+    "a process that never repeats",
+    "a process that repeats steps",
+    "a process that prints a picture",
+    "a process that deletes itself"
+   ],
+   "correctIndex": 1,
+   "back": "a process that repeats steps",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "range(1, 11) produces numbers:",
+   "options": [
+    "2 to 11",
+    "1 to 10",
+    "0 to 10",
+    "1 to 11"
+   ],
+   "correctIndex": 1,
+   "back": "1 to 10",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A loop that runs while a condition holds is:",
+   "options": [
+    "a while loop",
+    "a comment",
+    "a print",
+    "a for loop only"
+   ],
+   "correctIndex": 0,
+   "back": "a while loop",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A class of 50 students repeats a status check:",
+   "options": [
+    "50 times",
+    "5 times",
+    "1 time",
+    "0 times"
+   ],
+   "correctIndex": 0,
+   "back": "50 times",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Repetition is best used for:",
+   "options": [
+    "decoration",
+    "comments",
+    "repeated tasks",
+    "one-off tasks only"
+   ],
+   "correctIndex": 2,
+   "back": "repeated tasks",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A loop body must be indented.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A loop repeats code until a ______ is met.",
+   "back": "condition",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

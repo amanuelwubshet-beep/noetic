@@ -1,0 +1,597 @@
+{
+ "summary": "The three classes of mixtures are suspensions (solid particles dispersed in a liquid, not dissolved, settling on standing), solutions (homogeneous solute-solvent mixtures with particles at atomic, molecular or ionic size that do not settle or filter), and colloids (in between). Solute is the minor component and solvent the major, and the solvent is usually a liquid but can be a gas or a solid.",
+ "keyPoints": [
+  "Suspension: heterogeneous, settles, filters.",
+  "Solution: homogeneous, does not settle or filter, solute ⊂ solvent.",
+  "Colloid: intermediate particle size.",
+  "Solute = minor component; solvent = major component."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Mixtures are further grouped by particle size and stability. This section defines suspensions, solutions and colloids and gives examples from daily life."
+  },
+  {
+   "heading": "Suspensions",
+   "body": "Solid particles spread through a liquid without dissolving: chalk and water, sand and water, slaked lime in water, muddy water. They are heterogeneous and separate on standing or by filtration."
+  },
+  {
+   "heading": "Solutions",
+   "body": "A homogeneous mixture of solute in solvent. Particles are atoms, molecules or ions. They are stable: components do not settle, and fine filter paper does not separate them. Soda, coffee, tea, air and the body’s fluids are solutions. The solute can be recovered by evaporating the solvent."
+  },
+  {
+   "heading": "Solute and solvent",
+   "body": "The solvent is the major component and the solute the minor one. A gas or solid dissolved in a liquid is the solute. For two liquids, the major one is the solvent. If the components are 50:50, either may be called the solute."
+  },
+  {
+   "heading": "Colloids",
+   "body": "Particles larger than in solutions but too small to settle quickly. Milk is an example. Colloids are stable and can scatter light."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Calling every homogeneous mixture a solution. 2. Thinking a solution can be filtered. 3. Confusing suspensions with solutions because both look like liquids. 4. Assuming the solvent must be water."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A suspension is:",
+   "options": [
+    "A gas mixture",
+    "A homogeneous solution",
+    "A pure substance",
+    "A heterogeneous mixture where solid particles are spread in a liquid without dissolving"
+   ],
+   "correctIndex": 3,
+   "back": "A heterogeneous mixture where solid particles are spread in a liquid without dissolving",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Examples of suspensions include:",
+   "options": [
+    "Salt and water",
+    "Air",
+    "Brass",
+    "Chalk and water, sand and water, muddy water"
+   ],
+   "correctIndex": 3,
+   "back": "Chalk and water, sand and water, muddy water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution is:",
+   "options": [
+    "A suspension",
+    "A compound",
+    "A homogeneous mixture of a solute dissolved in a solvent",
+    "A heterogeneous mixture"
+   ],
+   "correctIndex": 2,
+   "back": "A homogeneous mixture of a solute dissolved in a solvent",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The solvent in a solution is:",
+   "options": [
+    "The major component",
+    "Always a solid",
+    "Always a gas",
+    "The minor component"
+   ],
+   "correctIndex": 0,
+   "back": "The major component",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The solute in a solution is:",
+   "options": [
+    "The solvent",
+    "The minor component (the substance dissolved)",
+    "The major component",
+    "Always water"
+   ],
+   "correctIndex": 1,
+   "back": "The minor component (the substance dissolved)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When a gas dissolves in a liquid, the gas is the:",
+   "options": [
+    "Solute",
+    "Catalyst",
+    "Solvent",
+    "Product"
+   ],
+   "correctIndex": 0,
+   "back": "Solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When two liquids dissolve in each other, the solvent is:",
+   "options": [
+    "Neither",
+    "The major component",
+    "The minor component",
+    "Always water"
+   ],
+   "correctIndex": 1,
+   "back": "The major component",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "All solutions are:",
+   "options": [
+    "Suspensions",
+    "Heterogeneous",
+    "Homogeneous mixtures",
+    "Compounds"
+   ],
+   "correctIndex": 2,
+   "back": "Homogeneous mixtures",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Not all homogeneous mixtures are solutions because:",
+   "options": [
+    "Solutions contain solids only",
+    "Solutions are heterogeneous",
+    "Solutions are compounds",
+    "Some homogeneous mixtures are not solute-solvent dissolutions"
+   ],
+   "correctIndex": 3,
+   "back": "Some homogeneous mixtures are not solute-solvent dissolutions",
+   "explanation": "Section 2.1.1 says all solutions are homogeneous, but not all homogeneous mixtures are solutions.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a solution, the particles are about the size of:",
+   "options": [
+    "Grains of sand",
+    "Individual atoms, molecules or ions",
+    "Visible crystals",
+    "Suspended droplets"
+   ],
+   "correctIndex": 1,
+   "back": "Individual atoms, molecules or ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution has:",
+   "options": [
+    "A single uniform phase",
+    "Two visible phases",
+    "Visible boundaries",
+    "Settling particles"
+   ],
+   "correctIndex": 0,
+   "back": "A single uniform phase",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solutions can be separated by filtration because:",
+   "options": [
+    "Particles are visible",
+    "They do not, the particles are too small for filter paper",
+    "Particles settle",
+    "Particles are large"
+   ],
+   "correctIndex": 1,
+   "back": "They do not, the particles are too small for filter paper",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Solutions do not settle upon standing because:",
+   "options": [
+    "Particles are visible",
+    "Particles are heavy",
+    "Particles are chemically bonded to solvent",
+    "The particles are individual atoms, ions or molecules and stay dispersed"
+   ],
+   "correctIndex": 3,
+   "back": "The particles are individual atoms, ions or molecules and stay dispersed",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solute can be separated from a solvent by:",
+   "options": [
+    "Settling only",
+    "Physical processes such as evaporation",
+    "Stirring only",
+    "Filtration only"
+   ],
+   "correctIndex": 1,
+   "back": "Physical processes such as evaporation",
+   "explanation": "Note in section 2.1.1 (salt solution evaporated).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Air is a solution in which:",
+   "options": [
+    "A liquid dissolved in a solid",
+    "Nothing dissolved",
+    "Gases are dissolved in nitrogen or in each other",
+    "A solid dissolved in a liquid"
+   ],
+   "correctIndex": 2,
+   "back": "Gases are dissolved in nitrogen or in each other",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Soda, coffee and tea are examples of:",
+   "options": [
+    "Elements",
+    "Suspensions",
+    "Solutions",
+    "Compounds"
+   ],
+   "correctIndex": 2,
+   "back": "Solutions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fluids in the body are:",
+   "options": [
+    "Suspensions only",
+    "Solutions",
+    "Compounds only",
+    "Elements"
+   ],
+   "correctIndex": 1,
+   "back": "Solutions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Jewellery gold is often made by:",
+   "options": [
+    "Alloying gold with other metals, a solid solution",
+    "Filtering gold from seawater",
+    "Electrolysis of water",
+    "Burning gold"
+   ],
+   "correctIndex": 0,
+   "back": "Alloying gold with other metals, a solid solution",
+   "explanation": "Section 2.1.1 mentions a goldsmith report.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A suspension separates on standing because:",
+   "options": [
+    "It is a solution",
+    "Heavy solid particles settle out",
+    "It is an element",
+    "It is a compound"
+   ],
+   "correctIndex": 1,
+   "back": "Heavy solid particles settle out",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A suspension can be separated by:",
+   "options": [
+    "Filtration (the solid particles are large)",
+    "Evaporation only",
+    "Chromatography only",
+    "Distillation only"
+   ],
+   "correctIndex": 0,
+   "back": "Filtration (the solid particles are large)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A colloid is:",
+   "options": [
+    "A solution with atoms only",
+    "A dispersion with particles in between solution and suspension sizes",
+    "A compound",
+    "A pure substance"
+   ],
+   "correctIndex": 1,
+   "back": "A dispersion with particles in between solution and suspension sizes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A colloid particles usually:",
+   "options": [
+    "Dissolve completely",
+    "Settle rapidly",
+    "Do not settle quickly and scatter light (Tyndall effect)",
+    "Are single atoms"
+   ],
+   "correctIndex": 2,
+   "back": "Do not settle quickly and scatter light (Tyndall effect)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Milk is an example of:",
+   "options": [
+    "A true solution",
+    "A pure element",
+    "A colloid",
+    "A compound"
+   ],
+   "correctIndex": 2,
+   "back": "A colloid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chalk in water is an example of:",
+   "options": [
+    "A solution",
+    "A compound",
+    "A suspension",
+    "A colloid only"
+   ],
+   "correctIndex": 2,
+   "back": "A suspension",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sand in water is an example of:",
+   "options": [
+    "A solution",
+    "A compound",
+    "A colloid",
+    "A suspension"
+   ],
+   "correctIndex": 3,
+   "back": "A suspension",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Slaked lime in water is an example of:",
+   "options": [
+    "A compound",
+    "A solution",
+    "A suspension",
+    "Air"
+   ],
+   "correctIndex": 2,
+   "back": "A suspension",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a solution, the solute:",
+   "options": [
+    "Is dispersed as individual particles",
+    "Is a gas bubble",
+    "Settles at the bottom",
+    "Forms visible crystals"
+   ],
+   "correctIndex": 0,
+   "back": "Is dispersed as individual particles",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solvent dissolves a solute to form a:",
+   "options": [
+    "Element",
+    "Compound",
+    "Solution",
+    "Suspension"
+   ],
+   "correctIndex": 2,
+   "back": "Solution",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A suspension is a homogeneous mixture.",
+   "back": "False",
+   "explanation": "It is heterogeneous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a solution, the solute is the minor component.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solutions can pass through fine filter paper.",
+   "back": "True",
+   "explanation": "The particles are small.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All solutions are homogeneous mixtures.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Colloids settle quickly.",
+   "back": "False",
+   "explanation": "Colloids are stable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Muddy water is a suspension.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is a heterogeneous mixture in which solid particles are spread in a liquid.",
+   "back": "suspension",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a solution, the major component is called the ______.",
+   "back": "solvent",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The minor component of a solution is the ______.",
+   "back": "solute",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "All solutions are ______ mixtures.",
+   "back": "homogeneous",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define suspension and give two examples.",
+   "back": "A heterogeneous mixture of solid particles dispersed in a liquid without dissolving. Examples: chalk and water, sand and water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define solute and solvent.",
+   "back": "Solute is the substance dissolved (minor component); solvent is the dissolving medium (major component).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a salt solution not separate by filtration?",
+   "back": "Because the dissolved salt particles are individual ions and molecules too small to be trapped by filter paper.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can a solute be separated from a solution?",
+   "back": "By physical processes such as evaporation of the solvent.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why an oil-water mixture is not a solution.",
+   "back": "Oil and water form separate phases; they do not dissolve to a single uniform phase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a suspension?",
+   "back": "A heterogeneous mixture where solid particles are spread in a liquid without dissolving.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a solute?",
+   "back": "The substance dissolved in a solvent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a solvent?",
+   "back": "The major component in which the solute dissolves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a colloid?",
+   "back": "A dispersion with particles between solution and suspension sizes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Are all solutions homogeneous?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a solution?",
+   "options": [
+    "Air",
+    "Sand in water",
+    "Muddy water",
+    "Chalk in water"
+   ],
+   "correctIndex": 0,
+   "back": "Air",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a suspension?",
+   "options": [
+    "Brass",
+    "Sugar water",
+    "Muddy water",
+    "Air"
+   ],
+   "correctIndex": 2,
+   "back": "Muddy water",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

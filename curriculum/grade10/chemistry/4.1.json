@@ -1,0 +1,579 @@
+{
+ "summary": "Chemical reactions almost always involve energy changes. Scientists divide the universe into the system (the part being studied) and the surroundings (everything else). Energy changes in reactions are measured as ΔE of the system; combustion of fuels such as coke or natural gas converts chemical energy into heat and light.",
+ "keyPoints": [
+  "Universe = system + surroundings.",
+  "Reactions involve energy change ΔE.",
+  "Combustion converts chemical energy into heat and light.",
+  "Energy is converted, not created."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Reactions do not just change substances; they exchange energy. This unit studies the energy side."
+  },
+  {
+   "heading": "Energy in reactions",
+   "body": "Coke (carbon) burns releasing heat and light. Natural gas (CH₄) burns to CO₂ and water with heat and light. The chemical energy in fuels is converted into heat and light."
+  },
+  {
+   "heading": "System and surroundings",
+   "body": "System: the part of the universe under study (the reaction mixture). Surroundings: everything else. Universe = system + surroundings."
+  },
+  {
+   "heading": "ΔE",
+   "body": "The change in energy of the system during a reaction. Its sign tells whether energy is released or absorbed (section 4.1.1)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking energy is created in reactions. 2. Confusing the system with the surroundings. 3. Forgetting that some reactions absorb energy."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Chemical reactions almost always involve:",
+   "options": [
+    "Only light",
+    "Only sound",
+    "No energy change",
+    "An energy change"
+   ],
+   "correctIndex": 3,
+   "back": "An energy change",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In thermochemistry, the universe is divided into:",
+   "options": [
+    "System and surroundings",
+    "Element and compound",
+    "Solid and liquid",
+    "Acid and base"
+   ],
+   "correctIndex": 0,
+   "back": "System and surroundings",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The system is:",
+   "options": [
+    "The container only",
+    "The part of the universe being studied",
+    "The air only",
+    "Everything else"
+   ],
+   "correctIndex": 1,
+   "back": "The part of the universe being studied",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The surroundings are:",
+   "options": [
+    "The reactants only",
+    "The reaction only",
+    "The products only",
+    "Everything other than the system"
+   ],
+   "correctIndex": 3,
+   "back": "Everything other than the system",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Combustion of coke, C(s) + O₂(g) → CO₂(g), releases energy as:",
+   "options": [
+    "Only sound",
+    "Nothing",
+    "Only electricity",
+    "Heat and light"
+   ],
+   "correctIndex": 3,
+   "back": "Heat and light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Natural gas, CH₄, burns releasing:",
+   "options": [
+    "Only salt",
+    "Only nitrogen",
+    "CO₂, water vapour, heat and light",
+    "Only hydrogen"
+   ],
+   "correctIndex": 2,
+   "back": "CO₂, water vapour, heat and light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "We feel warm in sunlight because:",
+   "options": [
+    "Radiant energy from the Sun is absorbed and converted to heat",
+    "The air is cold",
+    "Our bodies make energy",
+    "It is night"
+   ],
+   "correctIndex": 0,
+   "back": "Radiant energy from the Sun is absorbed and converted to heat",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Burning wood or charcoal converts:",
+   "options": [
+    "Chemical energy into heat and light",
+    "Mass into light",
+    "Light into chemical energy",
+    "Heat into sound"
+   ],
+   "correctIndex": 0,
+   "back": "Chemical energy into heat and light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy in dynamite explosions is:",
+   "options": [
+    "Stored permanently",
+    "Absorbed",
+    "Released as heat, gas and sound (exothermic)",
+    "Only electrical"
+   ],
+   "correctIndex": 2,
+   "back": "Released as heat, gas and sound (exothermic)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy of the reaction mixture before and after a reaction:",
+   "options": [
+    "Is always higher after",
+    "Is always zero",
+    "Is always equal",
+    "Is different"
+   ],
+   "correctIndex": 3,
+   "back": "Is different",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ΔE in chemical reactions is the:",
+   "options": [
+    "Change in energy of the system",
+    "Volume change",
+    "Temperature alone",
+    "Mass of the reactants"
+   ],
+   "correctIndex": 0,
+   "back": "Change in energy of the system",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Units of energy used in chemistry include:",
+   "options": [
+    "Joule and kilojoule",
+    "Mole",
+    "Kelvin",
+    "Litre"
+   ],
+   "correctIndex": 0,
+   "back": "Joule and kilojoule",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy stored in fossil fuels is:",
+   "options": [
+    "Nuclear energy only",
+    "Kinetic energy only",
+    "Chemical energy",
+    "Electrical only"
+   ],
+   "correctIndex": 2,
+   "back": "Chemical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which energy form is released by combustion of methane?",
+   "options": [
+    "No energy",
+    "Only magnetism",
+    "Only sound",
+    "Heat and light"
+   ],
+   "correctIndex": 3,
+   "back": "Heat and light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chemical reactions always involve energy change.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The system and surroundings together make the universe.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combustion of carbon releases energy.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Natural gas burns to form only water.",
+   "back": "False",
+   "explanation": "It forms CO₂ and water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The part of the universe being studied is the ______.",
+   "back": "system",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Everything other than the system is the ______.",
+   "back": "surroundings",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ΔE stands for the change in ______ of the system.",
+   "back": "energy",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Divide the universe into its two parts for a chemical reaction.",
+   "back": "System (the part studied) and surroundings (everything else).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the combustion of methane and say what energy is released.",
+   "back": "CH₄ + 2O₂ → CO₂ + 2H₂O; heat and light are released.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we feel warm in sunlight?",
+   "back": "Sunlight is radiant energy that our skin absorbs and converts to heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What energy change occurs when dynamite explodes?",
+   "back": "A chemical energy change releasing heat and gas (exothermic).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a system?",
+   "back": "The part of the universe being studied.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the surroundings?",
+   "back": "Everything other than the system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does ΔE measure?",
+   "back": "Change in energy of the system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is coke mainly?",
+   "back": "Carbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does combustion release?",
+   "back": "Energy as heat and light.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy from fossil fuels is converted into:",
+   "options": [
+    "Gravity",
+    "Only nuclear energy",
+    "Heat and light",
+    "Mass"
+   ],
+   "correctIndex": 2,
+   "back": "Heat and light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an energy product of burning natural gas?",
+   "options": [
+    "Heat",
+    "Chlorine",
+    "Ammonia only",
+    "Nitrogen"
+   ],
+   "correctIndex": 0,
+   "back": "Heat",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Energy is created in a chemical reaction.",
+   "back": "False",
+   "explanation": "It is converted, not created.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the energy form of sunlight?",
+   "back": "Radiant energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the system in a bomb-calorimetry-type study?",
+   "options": [
+    "The reaction mixture being studied",
+    "The clock",
+    "The observer",
+    "The room"
+   ],
+   "correctIndex": 0,
+   "back": "The reaction mixture being studied",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is part of the surroundings for a reaction in a test tube?",
+   "options": [
+    "The reactants",
+    "The catalyst",
+    "The products",
+    "The air and glass around the tube"
+   ],
+   "correctIndex": 3,
+   "back": "The air and glass around the tube",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A combustion reaction of methane has products:",
+   "options": [
+    "H₂ and N₂",
+    "CO₂ and H₂O",
+    "CaO",
+    "NaCl"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂ and H₂O",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the combustion equation, the coefficient of O₂ for CH₄ is:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy is measured in:",
+   "options": [
+    "Moles",
+    "Litres",
+    "Joules",
+    "Kelvin"
+   ],
+   "correctIndex": 2,
+   "back": "Joules",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "1 kJ equals:",
+   "options": [
+    "1000 J",
+    "100 J",
+    "10 J",
+    "0.1 J"
+   ],
+   "correctIndex": 0,
+   "back": "1000 J",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sunlight energy reaching Earth is mostly:",
+   "options": [
+    "Only gamma rays",
+    "Infrared and visible light",
+    "Only X-rays",
+    "Only sound"
+   ],
+   "correctIndex": 1,
+   "back": "Infrared and visible light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Coke is mainly:",
+   "options": [
+    "Sugar",
+    "Carbon",
+    "Water",
+    "Salt"
+   ],
+   "correctIndex": 1,
+   "back": "Carbon",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dynamite’s main ingredient is:",
+   "options": [
+    "Table salt",
+    "Nitroglycerin",
+    "Sugar",
+    "Water"
+   ],
+   "correctIndex": 1,
+   "back": "Nitroglycerin",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fossil fuels store:",
+   "options": [
+    "Only electrical energy",
+    "Chemical energy",
+    "Only nuclear energy",
+    "Only kinetic energy"
+   ],
+   "correctIndex": 1,
+   "back": "Chemical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Burning fuel is a source of:",
+   "options": [
+    "Only mass",
+    "Only colour",
+    "Heat and light energy",
+    "Only sound"
+   ],
+   "correctIndex": 2,
+   "back": "Heat and light energy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy of the universe is:",
+   "options": [
+    "Conserved overall",
+    "Created in reactions",
+    "Only in the system",
+    "Destroyed in reactions"
+   ],
+   "correctIndex": 0,
+   "back": "Conserved overall",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The system is the part of the universe under study.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surroundings include everything except the system.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dynamite explosion releases energy.",
+   "back": "True",
+   "explanation": "Section 4.1 question 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Nitroglycerin is the major component of ______.",
+   "back": "dynamite",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

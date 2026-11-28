@@ -1,0 +1,563 @@
+{
+ "summary": "Major advantages of IoT. Efficiency: IoT gives trustworthy, secure real-time data that becomes useful information, reducing resource use; voice assistants (Siri, Alexa, Google Home, Cortana) answer questions without browsing. Technical optimisation: one device such as a smartphone can control TVs, thermostats and lights. Convenience and improved customer experience: quick solutions and targeted services. Conservation: monitoring traffic, water, electricity and air quality for smart cities. Personalisation: devices learn preferences and trigger personalised services. The text also notes limitations, including security and privacy concerns.",
+ "keyPoints": [
+  "Efficiency and real-time useful data.",
+  "Technical optimisation via one control device.",
+  "Convenience and improved customer experience.",
+  "Conservation and personalisation; limitations include security."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Major advantages of IoT. Efficiency: IoT gives trustworthy, secure real-time data that becomes useful information, reducing resource use; voice assistants (Siri, Alexa, Google Home, Cortana) answer questions without browsing. Technical optimisation: one device such as a smartphone can control TVs, thermostats and lights. Convenience and improved customer experience: quick solutions and targeted services. Conservation: monitoring traffic, water, electricity and air quality for smart cities. Personalisation: devices learn preferences and trigger personalised services. The text also notes limitations, including security and privacy concerns."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "IoT provides data that is:",
+   "options": [
+    "hidden",
+    "trustworthy, secure and real-time",
+    "printed only",
+    "old and unreliable"
+   ],
+   "correctIndex": 1,
+   "back": "trustworthy, secure and real-time",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Voice assistants such as Siri and Alexa are examples of:",
+   "options": [
+    "IoT efficiency in answering questions",
+    "paper encyclopedias",
+    "traditional phone books",
+    "stone tablets"
+   ],
+   "correctIndex": 0,
+   "back": "IoT efficiency in answering questions",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Technical optimisation means:",
+   "options": [
+    "losing control",
+    "using no devices",
+    "controlling multiple devices from one device such as a smartphone",
+    "operating devices by hand separately"
+   ],
+   "correctIndex": 2,
+   "back": "controlling multiple devices from one device such as a smartphone",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "With IoT one can control TV volume, thermostats and lights:",
+   "options": [
+    "only by drum",
+    "from a single device",
+    "only in person",
+    "only by post"
+   ],
+   "correctIndex": 1,
+   "back": "from a single device",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Improved customer experience comes from:",
+   "options": [
+    "raising prices",
+    "ignoring customers",
+    "removing services",
+    "understanding customers’ pain points and providing solutions"
+   ],
+   "correctIndex": 3,
+   "back": "understanding customers’ pain points and providing solutions",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT helps conservation by monitoring:",
+   "options": [
+    "the price of gold",
+    "the number of paper sheets",
+    "the colour of paint",
+    "traffic, water and electricity usage and air quality"
+   ],
+   "correctIndex": 3,
+   "back": "traffic, water and electricity usage and air quality",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Smart cities help:",
+   "options": [
+    "stop water supply",
+    "ban all devices",
+    "close all roads",
+    "city planners and residents find solutions"
+   ],
+   "correctIndex": 3,
+   "back": "city planners and residents find solutions",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Personalisation in IoT arises because devices:",
+   "options": [
+    "learn preferences, likes and dislikes",
+    "forget everything",
+    "use paper",
+    "cannot collect data"
+   ],
+   "correctIndex": 0,
+   "back": "learn preferences, likes and dislikes",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A limitation of IoT named in the text includes:",
+   "options": [
+    "too much sunlight",
+    "too many colours",
+    "security and privacy concerns",
+    "too little paper"
+   ],
+   "correctIndex": 2,
+   "back": "security and privacy concerns",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Convenience in IoT means:",
+   "options": [
+    "no service",
+    "poor service",
+    "slow service",
+    "quick and quality solutions"
+   ],
+   "correctIndex": 3,
+   "back": "quick and quality solutions",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “efficiency”?",
+   "options": [
+    "doing nothing",
+    "slowing work",
+    "achieving more with fewer resources",
+    "wasting resources"
+   ],
+   "correctIndex": 2,
+   "back": "achieving more with fewer resources",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “technical optimisation”?",
+   "options": [
+    "making systems manual",
+    "removing systems",
+    "making systems work better with fewer manual steps",
+    "making systems slower"
+   ],
+   "correctIndex": 2,
+   "back": "making systems work better with fewer manual steps",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smart thermostat”?",
+   "options": [
+    "device that prints paper",
+    "device that only shows time",
+    "device that stores water",
+    "device adjusting heating or cooling automatically"
+   ],
+   "correctIndex": 3,
+   "back": "device adjusting heating or cooling automatically",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pain point”?",
+   "options": [
+    "a problem customers face",
+    "a sale",
+    "a discount",
+    "a happy moment"
+   ],
+   "correctIndex": 0,
+   "back": "a problem customers face",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “personalised service”?",
+   "options": [
+    "service tailored to a user",
+    "same service to everyone",
+    "random service",
+    "no service"
+   ],
+   "correctIndex": 0,
+   "back": "service tailored to a user",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “air quality monitoring”?",
+   "options": [
+    "measuring pollution in air",
+    "measuring rainfall",
+    "measuring wind speed only",
+    "measuring sunlight only"
+   ],
+   "correctIndex": 0,
+   "back": "measuring pollution in air",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “voice assistant”?",
+   "options": [
+    "paper note",
+    "software that answers spoken requests",
+    "printed manual",
+    "stone tablet"
+   ],
+   "correctIndex": 1,
+   "back": "software that answers spoken requests",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote control of devices”?",
+   "options": [
+    "operating on paper",
+    "operating devices from a distance",
+    "operating by hand only",
+    "not operating at all"
+   ],
+   "correctIndex": 1,
+   "back": "operating devices from a distance",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resource consumption”?",
+   "options": [
+    "use of materials and energy",
+    "hiding materials",
+    "giving away materials",
+    "storing materials"
+   ],
+   "correctIndex": 0,
+   "back": "use of materials and energy",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resource reduction”?",
+   "options": [
+    "higher use",
+    "lower use of energy and materials",
+    "no change",
+    "waste"
+   ],
+   "correctIndex": 1,
+   "back": "lower use of energy and materials",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT makes it harder to control devices.",
+   "back": "False",
+   "explanation": "It makes control easier.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A voice assistant can answer questions without browsing.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT helps monitor water usage.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT can reduce the need to operate many devices separately.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Personalisation requires devices to forget user preferences.",
+   "back": "False",
+   "explanation": "Devices learn preferences.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT has no limitations.",
+   "back": "False",
+   "explanation": "Security and privacy are limitations.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT helps conserve the ______ through monitoring.",
+   "back": "environment",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A single smartphone can control many IoT ______.",
+   "back": "devices",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Smart cities use IoT to assist city ______.",
+   "back": "planners",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of IoT for efficiency.",
+   "back": "reduces resource consumption and gives real-time useful information.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one limitation of IoT from the text.",
+   "back": "security and privacy concerns.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is personalisation in IoT?",
+   "back": "services tailored to a user based on learned preferences.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is conservation in IoT?",
+   "back": "monitoring resource use to protect the environment.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Real-time data from IoT is valuable because it:",
+   "options": [
+    "turns into useful information for enterprises",
+    "is printed",
+    "is destroyed",
+    "stays unused"
+   ],
+   "correctIndex": 0,
+   "back": "turns into useful information for enterprises",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ask a voice assistant instead of:",
+   "options": [
+    "asking a friend",
+    "browsing on a phone or turning a computer on",
+    "reading a book",
+    "writing a letter"
+   ],
+   "correctIndex": 1,
+   "back": "browsing on a phone or turning a computer on",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One device can control TV volume and thermostats because IoT offers:",
+   "options": [
+    "technical optimisation",
+    "manual switches only",
+    "random switching",
+    "paper control"
+   ],
+   "correctIndex": 0,
+   "back": "technical optimisation",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Targeted customers receive:",
+   "options": [
+    "random products",
+    "no products",
+    "what they need through IoT understanding",
+    "old products"
+   ],
+   "correctIndex": 2,
+   "back": "what they need through IoT understanding",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT conserves the environment by:",
+   "options": [
+    "monitoring traffic, water, electricity and air quality",
+    "cutting trees",
+    "burning rubbish",
+    "polluting rivers"
+   ],
+   "correctIndex": 0,
+   "back": "monitoring traffic, water, electricity and air quality",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Personalised services result from:",
+   "options": [
+    "devices ignoring users",
+    "users never choosing",
+    "random preferences",
+    "devices learning likes and dislikes"
+   ],
+   "correctIndex": 3,
+   "back": "devices learning likes and dislikes",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Quick and quality solutions improve:",
+   "options": [
+    "customer experience",
+    "paper shortages",
+    "water shortages",
+    "traffic jams"
+   ],
+   "correctIndex": 0,
+   "back": "customer experience",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT helps city planners by:",
+   "options": [
+    "banning cars",
+    "assisting in finding solutions to city problems",
+    "removing roads",
+    "closing schools"
+   ],
+   "correctIndex": 1,
+   "back": "assisting in finding solutions to city problems",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT can reduce resource consumption.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Voice assistants are part of IoT efficiency.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IoT cannot monitor electricity usage.",
+   "back": "False",
+   "explanation": "It can monitor electricity usage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Convenience in IoT means slow service.",
+   "back": "False",
+   "explanation": "It means quick and quality solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT provides trustworthy and ______ real-time data.",
+   "back": "secure",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Voice assistants include Siri, Alexa and Google ______.",
+   "back": "Home",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "IoT devices learn and trigger more ______ services.",
+   "back": "personalised",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does IoT make life more convenient?",
+   "back": "one device can control many devices and voice assistants answer quickly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way IoT helps the environment.",
+   "back": "monitoring water, electricity or air quality (any valid answer).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "summary": "Exponents and logarithms. In aⁿ, a is the base and n the exponent (power). Special names: a² is \"a squared\" and a³ is \"a cubed\". Care with brackets: (−a)ⁿ has base −a, but −aⁿ has base a, so (−3)² = 9 while −3² = −9; (3a)³ = 27a³ while 3a³ is 3 times a³. A logarithm is an exponent: log_a x is the power to which a must be raised to give x. Laws of exponents: aᵐ·aⁿ = aᵐ⁺ⁿ, aᵐ/aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1, a⁻ⁿ = 1/aⁿ. Common logarithm: log₁₀. Natural logarithm: ln = log_e.",
+ "keyPoints": [
+  "aⁿ: base a, exponent n.",
+  "Brackets matter: (−a)ⁿ ≠ −aⁿ for even n.",
+  "log_a x is the exponent that gives x.",
+  "Exponent laws: multiply by adding exponents, divide by subtracting, power of a power multiplies.",
+  "a⁰ = 1 and a⁻ⁿ = 1/aⁿ."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Exponents and logarithms. In aⁿ, a is the base and n the exponent (power). Special names: a² is \"a squared\" and a³ is \"a cubed\". Care with brackets: (−a)ⁿ has base −a, but −aⁿ has base a, so (−3)² = 9 while −3² = −9; (3a)³ = 27a³ while 3a³ is 3 times a³. A logarithm is an exponent: log_a x is the power to which a must be raised to give x. Laws of exponents: aᵐ·aⁿ = aᵐ⁺ⁿ, aᵐ/aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ, a⁰ = 1, a⁻ⁿ = 1/aⁿ. Common logarithm: log₁₀. Natural logarithm: ln = log_e."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In 2⁵, the base is:",
+   "options": [
+    "5",
+    "32",
+    "2",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2⁵, the exponent is:",
+   "options": [
+    "2",
+    "5",
+    "32",
+    "10"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of 2³ is:",
+   "options": [
+    "5",
+    "9",
+    "8",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "Example in 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of (−2)³ is:",
+   "options": [
+    "8",
+    "6",
+    "−8",
+    "−6"
+   ],
+   "correctIndex": 2,
+   "back": "−8",
+   "explanation": "Example in 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of −2³ is:",
+   "options": [
+    "8",
+    "−8",
+    "−1",
+    "−6"
+   ],
+   "correctIndex": 1,
+   "back": "−8",
+   "explanation": "Example in 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of −(−2)³ is:",
+   "options": [
+    "−6",
+    "6",
+    "−8",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "Example in 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of (−3)² is:",
+   "options": [
+    "−9",
+    "9",
+    "−6",
+    "6"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "Note in 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of −3² is:",
+   "options": [
+    "−9",
+    "9",
+    "6",
+    "−6"
+   ],
+   "correctIndex": 0,
+   "back": "−9",
+   "explanation": "Note in 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of (3a)³ is:",
+   "options": [
+    "9a³",
+    "27a",
+    "27a³",
+    "3a³"
+   ],
+   "correctIndex": 2,
+   "back": "27a³",
+   "explanation": "Note in 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of (−4t)³ is:",
+   "options": [
+    "−12t³",
+    "−64t³",
+    "64t³",
+    "−4t³"
+   ],
+   "correctIndex": 1,
+   "back": "−64t³",
+   "explanation": "Example in 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of 5⁰ is:",
+   "options": [
+    "0",
+    "1",
+    "undefined",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of 2⁻³ is:",
+   "options": [
+    "−6",
+    "1/8",
+    "−8",
+    "8"
+   ],
+   "correctIndex": 1,
+   "back": "1/8",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The product 2⁴ · 2³ equals:",
+   "options": [
+    "2¹²",
+    "4⁷",
+    "2¹",
+    "2⁷"
+   ],
+   "correctIndex": 3,
+   "back": "2⁷",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The quotient 3⁵ ÷ 3² equals:",
+   "options": [
+    "3¹⁰",
+    "1",
+    "3³",
+    "3⁷"
+   ],
+   "correctIndex": 2,
+   "back": "3³",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression (2³)² equals:",
+   "options": [
+    "2⁶",
+    "2⁹",
+    "2⁵",
+    "4³"
+   ],
+   "correctIndex": 0,
+   "back": "2⁶",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of 10² is:",
+   "options": [
+    "10",
+    "1000",
+    "20",
+    "100"
+   ],
+   "correctIndex": 3,
+   "back": "100",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of 4^(1/2) is:",
+   "options": [
+    "8",
+    "4",
+    "1/2",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ 8 equals:",
+   "options": [
+    "8",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₁₀ 100 equals:",
+   "options": [
+    "100",
+    "2",
+    "10",
+    "20"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₁₀ 1000 equals:",
+   "options": [
+    "2",
+    "3",
+    "10",
+    "1000"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₅ 1 equals:",
+   "options": [
+    "−1",
+    "1",
+    "0",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "log₃ 27 equals:",
+   "options": [
+    "3",
+    "9",
+    "27",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ 4 equals:",
+   "options": [
+    "1",
+    "0",
+    "4",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Example in 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log₂ (1/8) equals:",
+   "options": [
+    "−3",
+    "−8",
+    "3",
+    "1/8"
+   ],
+   "correctIndex": 0,
+   "back": "−3",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "ln e equals:",
+   "options": [
+    "2.718",
+    "0",
+    "1",
+    "e"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The natural logarithm ln is the logarithm with base:",
+   "options": [
+    "e",
+    "10",
+    "e²",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "e",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The common logarithm is the logarithm with base:",
+   "options": [
+    "2",
+    "100",
+    "10",
+    "e"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "log_a x is defined as the exponent to which a must be raised to obtain:",
+   "options": [
+    "a",
+    "a + x",
+    "x",
+    "x²"
+   ],
+   "correctIndex": 2,
+   "back": "x",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "y = log_a x if and only if:",
+   "options": [
+    "y = aₓ",
+    "a = xʸ",
+    "x = y/a",
+    "x = aʸ"
+   ],
+   "correctIndex": 3,
+   "back": "x = aʸ",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The base of an exponential function must satisfy:",
+   "options": [
+    "a = 0",
+    "a > 0 and a ≠ 1",
+    "a = 1 only",
+    "a < 0"
+   ],
+   "correctIndex": 1,
+   "back": "a > 0 and a ≠ 1",
+   "explanation": "Definition 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a power of 2?",
+   "options": [
+    "18",
+    "16",
+    "15",
+    "20"
+   ],
+   "correctIndex": 1,
+   "back": "16",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about exponents is correct?",
+   "options": [
+    "a⁰ = a",
+    "a⁰ is undefined always",
+    "a⁰ = 1 for a ≠ 0",
+    "a⁰ = 0"
+   ],
+   "correctIndex": 2,
+   "back": "a⁰ = 1 for a ≠ 0",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The name for the exponent 2 is:",
+   "options": [
+    "cubed",
+    "squared",
+    "halved",
+    "doubled"
+   ],
+   "correctIndex": 1,
+   "back": "squared",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The name for the exponent 3 is:",
+   "options": [
+    "tripled",
+    "halved",
+    "squared",
+    "cubed"
+   ],
+   "correctIndex": 3,
+   "back": "cubed",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(a^m)^n equals:",
+   "options": [
+    "a^(m+n)",
+    "a^(mn)",
+    "a^(m−n)",
+    "aᵐ + aⁿ"
+   ],
+   "correctIndex": 1,
+   "back": "a^(mn)",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression 2³ · 3³ equals:",
+   "options": [
+    "36",
+    "5⁶",
+    "6³",
+    "6⁶"
+   ],
+   "correctIndex": 2,
+   "back": "6³",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a logarithm?",
+   "options": [
+    "a base",
+    "a root only",
+    "a coefficient",
+    "an exponent"
+   ],
+   "correctIndex": 3,
+   "back": "an exponent",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the base of 3⁴?",
+   "options": [
+    "4",
+    "12",
+    "3",
+    "81"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the exponent in a^n?",
+   "options": [
+    "n",
+    "a",
+    "a^n",
+    "the base"
+   ],
+   "correctIndex": 0,
+   "back": "n",
+   "explanation": "Definition 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In −3², the base is 3.",
+   "back": "True",
+   "explanation": "The minus sign applies after squaring.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(−3)² equals −9.",
+   "back": "False",
+   "explanation": "(−3)² = 9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "log₁₀ 10 = 1.",
+   "back": "True",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "2⁻² = 1/4.",
+   "back": "True",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "log_a 1 = 0 for any valid base a.",
+   "back": "True",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In 5³ the exponent is ______.",
+   "back": "3",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "log₂ 16 = ______.",
+   "back": "4",
+   "explanation": "Section 3.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "a⁰ equals ______ for a ≠ 0.",
+   "back": "1",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate −(−2)³.",
+   "back": "8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Simplify 2⁴ · 2³.",
+   "back": "2⁷ = 128.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate log₃ 27.",
+   "back": "3, because 3³ = 27.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "summary": "Sentence types by structure: a simple sentence has one independent clause; a compound sentence has two or more independent clauses joined by a coordinating conjunction (and, but, or, so) or a semicolon; a complex sentence has one independent and at least one dependent clause; a compound-complex sentence has two or more independent clauses and at least one dependent clause.",
+ "keyPoints": [
+  "Simple: one independent clause.",
+  "Compound: two independent clauses joined by and/but/or/so.",
+  "Complex: independent + dependent (because, when, although).",
+  "Compound-complex: two independent + dependent."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Sentence types by structure: a simple sentence has one independent clause; a compound sentence has two or more independent clauses joined by a coordinating conjunction (and, but, or, so) or a semicolon; a complex sentence has one independent and at least one dependent clause; a compound-complex sentence has two or more independent clauses and at least one dependent clause."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A simple sentence has:",
+   "options": [
+    "A dependent clause only",
+    "Two independent clauses",
+    "No clause",
+    "One independent clause"
+   ],
+   "correctIndex": 3,
+   "back": "One independent clause",
+   "explanation": "Unit 2.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound sentence joins clauses with:",
+   "options": [
+    "never",
+    "who, which only",
+    "because, when only",
+    "and, but, or, so"
+   ],
+   "correctIndex": 3,
+   "back": "and, but, or, so",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A complex sentence contains:",
+   "options": [
+    "Only two independent clauses",
+    "No verbs",
+    "An independent and a dependent clause",
+    "Only nouns"
+   ],
+   "correctIndex": 2,
+   "back": "An independent and a dependent clause",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound-complex sentence has:",
+   "options": [
+    "One independent clause",
+    "No dependent clause",
+    "Two independent clauses and a dependent clause",
+    "Only dependent clauses"
+   ],
+   "correctIndex": 2,
+   "back": "Two independent clauses and a dependent clause",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“I like tea, but she likes coffee.” is:",
+   "options": [
+    "Compound-complex",
+    "Complex",
+    "Compound",
+    "Simple"
+   ],
+   "correctIndex": 2,
+   "back": "Compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Although it rained, we went out.” is:",
+   "options": [
+    "Compound",
+    "Simple",
+    "Compound-complex",
+    "Complex"
+   ],
+   "correctIndex": 3,
+   "back": "Complex",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“The dog barked.” is:",
+   "options": [
+    "Complex",
+    "Compound",
+    "Simple",
+    "Compound-complex"
+   ],
+   "correctIndex": 2,
+   "back": "Simple",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dependent clause:",
+   "options": [
+    "Is always a full sentence",
+    "Is a question",
+    "Has no subject",
+    "Cannot stand alone as a sentence"
+   ],
+   "correctIndex": 3,
+   "back": "Cannot stand alone as a sentence",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction is a coordinating one?",
+   "options": [
+    "because",
+    "when",
+    "and",
+    "although"
+   ],
+   "correctIndex": 2,
+   "back": "and",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction introduces a dependent clause?",
+   "options": [
+    "and",
+    "but",
+    "or",
+    "because"
+   ],
+   "correctIndex": 3,
+   "back": "because",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A compound sentence has two independent clauses.",
+   "back": "True",
+   "explanation": "Unit 2.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A simple sentence can have two verbs.",
+   "back": "True",
+   "explanation": "Simple sentences can have compound predicates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A complex sentence always has two subjects.",
+   "back": "False",
+   "explanation": "It has one independent and one dependent clause.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "“She smiled ______ she was happy.” (because) is a ______ sentence.",
+   "back": "because",
+   "explanation": "Unit 2.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify the type: “I stayed home because it rained.”",
+   "back": "Complex.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify the type: “Ali sings and Abebe dances.”",
+   "back": "Compound.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an independent clause?",
+   "back": "A clause that can stand alone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dependent clause?",
+   "back": "A clause that cannot stand alone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a subordinating conjunction?",
+   "options": [
+    "Ends a sentence",
+    "Joins two equal clauses",
+    "Introduces a dependent clause",
+    "Is a noun"
+   ],
+   "correctIndex": 2,
+   "back": "Introduces a dependent clause",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a coordinating conjunction?",
+   "options": [
+    "Names a thing",
+    "Joins equal parts",
+    "Shows a question",
+    "Introduces a dependent clause"
+   ],
+   "correctIndex": 1,
+   "back": "Joins equal parts",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a complex sentence?",
+   "options": [
+    "I stay indoors.",
+    "Rain, sun, and wind.",
+    "It rains and I stay.",
+    "When it rains, I stay indoors."
+   ],
+   "correctIndex": 3,
+   "back": "When it rains, I stay indoors.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a compound sentence?",
+   "options": [
+    "We stayed home when it rained.",
+    "We stayed home.",
+    "It rained, so we stayed home.",
+    "Because it rained, we stayed home."
+   ],
+   "correctIndex": 2,
+   "back": "It rained, so we stayed home.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a simple sentence?",
+   "options": [
+    "We played, and they watched.",
+    "We played football.",
+    "When we played, they cheered.",
+    "Although we played, we lost."
+   ],
+   "correctIndex": 1,
+   "back": "We played football.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a compound-complex sentence?",
+   "options": [
+    "She sang and he played.",
+    "She sang.",
+    "She sang because he played.",
+    "She sang, and he played while they watched."
+   ],
+   "correctIndex": 3,
+   "back": "She sang, and he played while they watched.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction shows contrast in a compound sentence?",
+   "options": [
+    "or",
+    "so",
+    "and",
+    "but"
+   ],
+   "correctIndex": 3,
+   "back": "but",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction shows result?",
+   "options": [
+    "although",
+    "because",
+    "but",
+    "so"
+   ],
+   "correctIndex": 3,
+   "back": "so",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction shows a choice?",
+   "options": [
+    "so",
+    "but",
+    "or",
+    "and"
+   ],
+   "correctIndex": 2,
+   "back": "or",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction shows time?",
+   "options": [
+    "but",
+    "when",
+    "and",
+    "or"
+   ],
+   "correctIndex": 1,
+   "back": "when",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction shows concession?",
+   "options": [
+    "or",
+    "although",
+    "and",
+    "so"
+   ],
+   "correctIndex": 1,
+   "back": "although",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an independent clause?",
+   "options": [
+    "Cannot stand alone",
+    "Is a phrase",
+    "Has subject and verb and makes sense alone",
+    "Has no verb"
+   ],
+   "correctIndex": 2,
+   "back": "Has subject and verb and makes sense alone",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a dependent clause?",
+   "options": [
+    "Is a command",
+    "Is a question",
+    "Needs another clause to complete meaning",
+    "Stands alone"
+   ],
+   "correctIndex": 2,
+   "back": "Needs another clause to complete meaning",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sentence structure”?",
+   "options": [
+    "Pronunciation",
+    "Vocabulary",
+    "Spelling",
+    "Arrangement of clauses"
+   ],
+   "correctIndex": 3,
+   "back": "Arrangement of clauses",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “simple” sentence?",
+   "options": [
+    "Three thoughts",
+    "No thought",
+    "One complete thought",
+    "Two thoughts"
+   ],
+   "correctIndex": 2,
+   "back": "One complete thought",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compound” sentence?",
+   "options": [
+    "One thought",
+    "Two complete thoughts joined",
+    "Only phrases",
+    "No thought"
+   ],
+   "correctIndex": 1,
+   "back": "Two complete thoughts joined",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “complex” sentence?",
+   "options": [
+    "One main idea with a supporting idea",
+    "No idea",
+    "Two equal ideas",
+    "Only a list"
+   ],
+   "correctIndex": 0,
+   "back": "One main idea with a supporting idea",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“I wanted to go, but it rained.” is:",
+   "options": [
+    "Compound",
+    "Simple",
+    "Complex",
+    "Compound-complex"
+   ],
+   "correctIndex": 0,
+   "back": "Compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Because she studied, she passed.” is:",
+   "options": [
+    "Complex",
+    "Simple",
+    "Compound-complex",
+    "Compound"
+   ],
+   "correctIndex": 0,
+   "back": "Complex",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“We ate, and they drank.” is:",
+   "options": [
+    "Complex",
+    "Compound-complex",
+    "Compound",
+    "Simple"
+   ],
+   "correctIndex": 2,
+   "back": "Compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“He runs every morning.” is:",
+   "options": [
+    "Complex",
+    "Simple",
+    "Compound",
+    "Compound-complex"
+   ],
+   "correctIndex": 1,
+   "back": "Simple",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Ali cooks and Hanna cleans, while the children play.” is:",
+   "options": [
+    "Complex",
+    "Simple",
+    "Compound",
+    "Compound-complex"
+   ],
+   "correctIndex": 3,
+   "back": "Compound-complex",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“When I arrived, the bus had left.” is:",
+   "options": [
+    "Complex",
+    "Compound",
+    "Compound-complex",
+    "Simple"
+   ],
+   "correctIndex": 0,
+   "back": "Complex",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction joins two equal clauses?",
+   "options": [
+    "since",
+    "although",
+    "or",
+    "because"
+   ],
+   "correctIndex": 2,
+   "back": "or",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction introduces a dependent clause of time?",
+   "options": [
+    "after",
+    "or",
+    "but",
+    "and"
+   ],
+   "correctIndex": 0,
+   "back": "after",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conjunction introduces a dependent clause of reason?",
+   "options": [
+    "or",
+    "and",
+    "but",
+    "since"
+   ],
+   "correctIndex": 3,
+   "back": "since",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence is complex?",
+   "options": [
+    "You study and pass.",
+    "You study; you pass.",
+    "You study.",
+    "If you study, you will pass."
+   ],
+   "correctIndex": 3,
+   "back": "If you study, you will pass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A complex sentence has one main clause.",
+   "back": "True",
+   "explanation": "Unit 2.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A simple sentence has a dependent clause.",
+   "back": "False",
+   "explanation": "It has only one independent clause.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "“I will call you ______ I arrive.” (when) is a complex sentence.",
+   "back": "when",
+   "explanation": "Unit 2.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify: “Although it was late, we continued.”",
+   "back": "Complex.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify: “She sings, and he plays guitar.”",
+   "back": "Compound.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

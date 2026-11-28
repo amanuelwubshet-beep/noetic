@@ -1,0 +1,584 @@
+{
+ "summary": "Overview of relational database management systems (RDBMS). An RDBMS creates, maintains and controls access to relational databases. Data is stored in two-dimensional tables: columns (fields/attributes) and rows (records/tuples). For example, a student entity has attributes such as student id, name, age, grade level and sex. Each field needs a name and data type (e.g. a four-digit residence id, text names). A record (row) holds a single value in each column; a database contains one or more tables.",
+ "keyPoints": [
+  "RDBMS: software to create, maintain and control access to databases.",
+  "Data stored in two-dimensional tables.",
+  "Columns are attributes/fields; rows are records/tuples.",
+  "Each field has a name and data type."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Overview of relational database management systems (RDBMS). An RDBMS creates, maintains and controls access to relational databases. Data is stored in two-dimensional tables: columns (fields/attributes) and rows (records/tuples). For example, a student entity has attributes such as student id, name, age, grade level and sex. Each field needs a name and data type (e.g. a four-digit residence id, text names). A record (row) holds a single value in each column; a database contains one or more tables."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "RDBMS stands for:",
+   "options": [
+    "Random Data Buffer Manager System",
+    "Rapid Digital Backup Management Service",
+    "Remote Database Monitoring System",
+    "Relational Database Management System"
+   ],
+   "correctIndex": 3,
+   "back": "Relational Database Management System",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An RDBMS is used to:",
+   "options": [
+    "record weather only",
+    "design farms",
+    "create, maintain and control access to relational databases",
+    "print documents"
+   ],
+   "correctIndex": 2,
+   "back": "create, maintain and control access to relational databases",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A relational database is based on:",
+   "options": [
+    "a wooden model",
+    "a paper model",
+    "a relational data model",
+    "a sound model"
+   ],
+   "correctIndex": 2,
+   "back": "a relational data model",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Data in a relational database is stored in:",
+   "options": [
+    "two-dimensional tables",
+    "one long line",
+    "a circle",
+    "a spiral"
+   ],
+   "correctIndex": 0,
+   "back": "two-dimensional tables",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Columns in a table represent:",
+   "options": [
+    "records",
+    "attributes or data values (fields)",
+    "pages",
+    "colours"
+   ],
+   "correctIndex": 1,
+   "back": "attributes or data values (fields)",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rows in a table represent:",
+   "options": [
+    "tuples or records",
+    "attributes",
+    "fields only",
+    "data types"
+   ],
+   "correctIndex": 0,
+   "back": "tuples or records",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A student entity’s attributes may include:",
+   "options": [
+    "leaf, root, stem, flower",
+    "wheel, engine, door, seat",
+    "student id, name, age, grade level and sex",
+    "ore, metal, rock, sand"
+   ],
+   "correctIndex": 2,
+   "back": "student id, name, age, grade level and sex",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A database contains:",
+   "options": [
+    "only paper",
+    "only one record",
+    "no tables",
+    "one or more tables"
+   ],
+   "correctIndex": 3,
+   "back": "one or more tables",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Each field in a table must be given:",
+   "options": [
+    "a number only",
+    "a picture only",
+    "a name and a data type",
+    "a colour only"
+   ],
+   "correctIndex": 2,
+   "back": "a name and a data type",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A residence id is described as:",
+   "options": [
+    "a four-digit number",
+    "a text paragraph",
+    "a picture",
+    "a colour"
+   ],
+   "correctIndex": 0,
+   "back": "a four-digit number",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A first name field is used for:",
+   "options": [
+    "images only",
+    "text values",
+    "numerical values only",
+    "sounds only"
+   ],
+   "correctIndex": 1,
+   "back": "text values",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A record contains:",
+   "options": [
+    "multiple tables",
+    "a single data value in each column",
+    "only colours",
+    "no values"
+   ],
+   "correctIndex": 1,
+   "back": "a single data value in each column",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 3.1 illustrates:",
+   "options": [
+    "a map",
+    "example table with fields and records",
+    "a chart of rainfall",
+    "a photograph"
+   ],
+   "correctIndex": 1,
+   "back": "example table with fields and records",
+   "explanation": "Figure 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An entity in a database is:",
+   "options": [
+    "a river",
+    "a cloud",
+    "a shoe",
+    "an object such as a student described by attributes"
+   ],
+   "correctIndex": 3,
+   "back": "an object such as a student described by attributes",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 3.1 asks what RDBMS is. The best answer is:",
+   "options": [
+    "software for managing relational databases",
+    "a recipe",
+    "a sports game",
+    "a farm tool"
+   ],
+   "correctIndex": 0,
+   "back": "software for managing relational databases",
+   "explanation": "Brainstorming 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “attribute”?",
+   "options": [
+    "a table",
+    "a database name",
+    "a row",
+    "a property describing an entity"
+   ],
+   "correctIndex": 3,
+   "back": "a property describing an entity",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tuple”?",
+   "options": [
+    "a row in a table",
+    "a data type",
+    "a column",
+    "a table name"
+   ],
+   "correctIndex": 0,
+   "back": "a row in a table",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data type”?",
+   "options": [
+    "the colour of a field",
+    "the size of a table",
+    "the name of a database",
+    "the kind of value a field stores"
+   ],
+   "correctIndex": 3,
+   "back": "the kind of value a field stores",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field”?",
+   "options": [
+    "a column in a table",
+    "a query",
+    "a database",
+    "a row"
+   ],
+   "correctIndex": 0,
+   "back": "a column in a table",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “record”?",
+   "options": [
+    "a table name",
+    "a row containing one value per column",
+    "a column",
+    "a data type"
+   ],
+   "correctIndex": 1,
+   "back": "a row containing one value per column",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “relational model”?",
+   "options": [
+    "data as images",
+    "data as sound",
+    "data as paper",
+    "data organised in related tables"
+   ],
+   "correctIndex": 3,
+   "back": "data organised in related tables",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “access control” in RDBMS?",
+   "options": [
+    "rules on who can use data",
+    "unlimited access",
+    "no rules",
+    "paper access"
+   ],
+   "correctIndex": 0,
+   "back": "rules on who can use data",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An RDBMS only prints data.",
+   "back": "False",
+   "explanation": "It manages relational databases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each column of a table represents an attribute.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each row of a table represents a record.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each field needs a data type.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A database must contain at least 100 tables.",
+   "back": "False",
+   "explanation": "It contains one or more tables.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A residence id is stored as a text paragraph.",
+   "back": "False",
+   "explanation": "It is a four-digit number.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Data in a relational database is stored in two-dimensional ______.",
+   "back": "tables",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Each column of a table represents an ______ or data value.",
+   "back": "attribute",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A row in a table is also called a ______.",
+   "back": "record",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between a column and a row.",
+   "back": "a column is an attribute or field; a row is a record holding one value per column.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give three attributes of a student entity.",
+   "back": "student id, name, age, grade level, sex (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an RDBMS?",
+   "back": "software for creating, maintaining and controlling access to relational databases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tuple?",
+   "back": "a row or record in a relational table.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a table, a column is also called a:",
+   "options": [
+    "record",
+    "field",
+    "database",
+    "query"
+   ],
+   "correctIndex": 1,
+   "back": "field",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a table, a row is also called a:",
+   "options": [
+    "record",
+    "field",
+    "index",
+    "data type"
+   ],
+   "correctIndex": 0,
+   "back": "record",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A two-dimensional table has:",
+   "options": [
+    "only rows",
+    "only paper",
+    "only columns",
+    "rows and columns"
+   ],
+   "correctIndex": 3,
+   "back": "rows and columns",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Each attribute of an entity has:",
+   "options": [
+    "no value",
+    "a colour",
+    "a value for each record",
+    "a sound"
+   ],
+   "correctIndex": 2,
+   "back": "a value for each record",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data type examples include:",
+   "options": [
+    "smell and taste",
+    "colour and sound",
+    "number and text",
+    "size and weight"
+   ],
+   "correctIndex": 2,
+   "back": "number and text",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A database that keeps records in tables is:",
+   "options": [
+    "oral",
+    "paper-based",
+    "visual only",
+    "relational"
+   ],
+   "correctIndex": 3,
+   "back": "relational",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Controlled access to a database means:",
+   "options": [
+    "only permitted users can use it",
+    "everyone can change everything",
+    "the database is printed",
+    "no one can use it"
+   ],
+   "correctIndex": 0,
+   "back": "only permitted users can use it",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A table can have many rows.",
+   "back": "True",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An attribute is a row in a table.",
+   "back": "False",
+   "explanation": "It is a column.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Each field has a name and a ______ type.",
+   "back": "data",
+   "explanation": "Section 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a field?",
+   "back": "a column in a table representing an attribute.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must each field have a data type?",
+   "back": "so the database knows what kind of value to store and check.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a relational data model?",
+   "back": "a model storing data in related two-dimensional tables.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “entity”?",
+   "options": [
+    "an object with attributes",
+    "a query",
+    "a menu",
+    "a column"
+   ],
+   "correctIndex": 0,
+   "back": "an object with attributes",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “four-digit number” as a data type?",
+   "options": [
+    "image data",
+    "text data",
+    "numeric data",
+    "audio data"
+   ],
+   "correctIndex": 2,
+   "back": "numeric data",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

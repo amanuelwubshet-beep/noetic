@@ -1,0 +1,521 @@
+{
+ "summary": "The photosynthetic apparatus. The mesophyll layer of the leaf contains the most chloroplasts and is best placed to trap solar energy. The chloroplast, the photosynthetic apparatus, has two distinct parts. It has an outer membrane and an inner membrane enclosing a fluid called the stroma. Within the stroma are thylakoids, flattened membrane sacs with an inner lumen, stacked into structures called grana (sing. granum); the stacks are connected by lamellae. The thylakoid membranes hold the light-absorbing pigments and the light-dependent reactions, while the stroma supports the later steps of food synthesis.",
+ "keyPoints": [
+  "Chloroplast has an outer and inner membrane.",
+  "Stroma is the fluid inside.",
+  "Thylakoids are stacked into grana.",
+  "Lamellae connect grana."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The photosynthetic apparatus. The mesophyll layer of the leaf contains the most chloroplasts and is best placed to trap solar energy. The chloroplast, the photosynthetic apparatus, has two distinct parts. It has an outer membrane and an inner membrane enclosing a fluid called the stroma. Within the stroma are thylakoids, flattened membrane sacs with an inner lumen, stacked into structures called grana (sing. granum); the stacks are connected by lamellae. The thylakoid membranes hold the light-absorbing pigments and the light-dependent reactions, while the stroma supports the later steps of food synthesis."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The chloroplast is described as the:",
+   "options": [
+    "nervous apparatus",
+    "photosynthetic apparatus",
+    "respiratory apparatus",
+    "digestive apparatus"
+   ],
+   "correctIndex": 1,
+   "back": "photosynthetic apparatus",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mesophyll contains the:",
+   "options": [
+    "only root chloroplasts",
+    "no chloroplasts",
+    "fewest chloroplasts",
+    "largest number of chloroplasts"
+   ],
+   "correctIndex": 3,
+   "back": "largest number of chloroplasts",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chloroplast has how many membranes?",
+   "options": [
+    "one",
+    "three",
+    "two (outer and inner)",
+    "four"
+   ],
+   "correctIndex": 2,
+   "back": "two (outer and inner)",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The fluid inside the inner membrane is the:",
+   "options": [
+    "lumen only",
+    "stroma",
+    "cytoplasm of the root",
+    "vacuole"
+   ],
+   "correctIndex": 1,
+   "back": "stroma",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stacks of thylakoids are called:",
+   "options": [
+    "grana",
+    "stomata",
+    "cristae",
+    "lamellae"
+   ],
+   "correctIndex": 0,
+   "back": "grana",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Flattened membrane sacs in the chloroplast are the:",
+   "options": [
+    "stomata",
+    "root hairs",
+    "ovules",
+    "thylakoids"
+   ],
+   "correctIndex": 3,
+   "back": "thylakoids",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inside of a thylakoid is called the:",
+   "options": [
+    "granum",
+    "lumen",
+    "stroma",
+    "lamella"
+   ],
+   "correctIndex": 1,
+   "back": "lumen",
+   "explanation": "Figure 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Lamellae are:",
+   "options": [
+    "petals",
+    "membranes connecting grana",
+    "stomata",
+    "roots"
+   ],
+   "correctIndex": 1,
+   "back": "membranes connecting grana",
+   "explanation": "Figure 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The chloroplast is located in:",
+   "options": [
+    "the petals",
+    "the mesophyll cells of the leaf",
+    "the root cap",
+    "the seed coat"
+   ],
+   "correctIndex": 1,
+   "back": "the mesophyll cells of the leaf",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stroma”?",
+   "options": [
+    "the fluid inside the chloroplast",
+    "a root hair",
+    "a flower petal",
+    "a stack of thylakoids"
+   ],
+   "correctIndex": 0,
+   "back": "the fluid inside the chloroplast",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “granum”?",
+   "options": [
+    "the cell wall",
+    "a stack of thylakoids",
+    "the outer membrane",
+    "a single thylakoid"
+   ],
+   "correctIndex": 1,
+   "back": "a stack of thylakoids",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thylakoid lumen”?",
+   "options": [
+    "the cell wall",
+    "the outside of the chloroplast",
+    "the inside space of a thylakoid",
+    "the stroma"
+   ],
+   "correctIndex": 2,
+   "back": "the inside space of a thylakoid",
+   "explanation": "Figure 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The chloroplast has an outer membrane.",
+   "back": "True",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Grana are stacks of thylakoids.",
+   "back": "True",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The stroma is outside the chloroplast.",
+   "back": "False",
+   "explanation": "It is the fluid inside the inner membrane.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mesophyll cells contain the most chloroplasts.",
+   "back": "True",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thylakoids are sacs of the cell wall.",
+   "back": "False",
+   "explanation": "They are membrane sacs in the chloroplast.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stacks of thylakoids are called ______.",
+   "back": "grana",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The fluid inside the chloroplast is the ______.",
+   "back": "stroma",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mesophyll has the largest number of ______.",
+   "back": "chloroplasts",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the structure of a chloroplast.",
+   "back": "outer and inner membranes; stroma; thylakoids stacked into grana connected by lamellae.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the mesophyll well suited for photosynthesis?",
+   "back": "it contains the most chloroplasts and is best placed to trap sunlight.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Where are the thylakoids located?",
+   "back": "in the chloroplast, stacked into grana.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a chloroplast?",
+   "back": "the organelle where photosynthesis takes place.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a granum?",
+   "back": "a stack of thylakoids in the chloroplast.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The chloroplast is the organelle that:",
+   "options": [
+    "carries out photosynthesis",
+    "carries out respiration",
+    "stores water",
+    "makes proteins"
+   ],
+   "correctIndex": 0,
+   "back": "carries out photosynthesis",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Light-absorbing pigments are located in:",
+   "options": [
+    "the vacuole",
+    "the root hairs",
+    "the cell wall",
+    "the thylakoid membranes"
+   ],
+   "correctIndex": 3,
+   "back": "the thylakoid membranes",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The outer membrane of a chloroplast is:",
+   "options": [
+    "inside a thylakoid",
+    "the outer boundary",
+    "the cell wall",
+    "inside the stroma"
+   ],
+   "correctIndex": 1,
+   "back": "the outer boundary",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inner membrane encloses the:",
+   "options": [
+    "nucleus",
+    "stroma",
+    "cell wall",
+    "vacuole"
+   ],
+   "correctIndex": 1,
+   "back": "stroma",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The lamella connects:",
+   "options": [
+    "grana",
+    "petals",
+    "stomata",
+    "roots"
+   ],
+   "correctIndex": 0,
+   "back": "grana",
+   "explanation": "Figure 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the chloroplast is the site of light capture?",
+   "options": [
+    "cell wall",
+    "thylakoid",
+    "nucleus",
+    "outer membrane"
+   ],
+   "correctIndex": 1,
+   "back": "thylakoid",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The stroma contains:",
+   "options": [
+    "only starch",
+    "the aqueous fluid of the chloroplast",
+    "only DNA",
+    "only pigments"
+   ],
+   "correctIndex": 1,
+   "back": "the aqueous fluid of the chloroplast",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mesophyll is best placed to:",
+   "options": [
+    "make flowers",
+    "store seeds",
+    "absorb water",
+    "trap solar energy"
+   ],
+   "correctIndex": 3,
+   "back": "trap solar energy",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thylakoids are inside the chloroplast.",
+   "back": "True",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The outer membrane encloses the stroma.",
+   "back": "False",
+   "explanation": "The inner membrane encloses the stroma.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lamellae connect grana.",
+   "back": "True",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The chloroplast is absent in mesophyll cells.",
+   "back": "False",
+   "explanation": "The mesophyll has the most chloroplasts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The lumen is inside the thylakoid.",
+   "back": "True",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inner fluid of the chloroplast is the ______.",
+   "back": "stroma",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Thylakoids stacked together form a ______.",
+   "back": "granum",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The lumen is inside the ______.",
+   "back": "thylakoid",
+   "explanation": "Figure 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the parts of a chloroplast.",
+   "back": "outer membrane, inner membrane, stroma, thylakoids, grana, lamellae, lumen.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which part of the chloroplast captures light?",
+   "back": "thylakoid membranes (with chlorophyll).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the inside of a thylakoid called?",
+   "back": "the lumen.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the chloroplast called the photosynthetic apparatus?",
+   "back": "it contains the structures that carry out photosynthesis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are lamellae?",
+   "back": "membranes that connect grana.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the lumen?",
+   "back": "the inner space of a thylakoid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the chloroplast?",
+   "back": "the organelle where photosynthesis occurs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “membrane sac”?",
+   "options": [
+    "a flower petal",
+    "a flattened closed membrane structure",
+    "a root hair",
+    "a leaf vein"
+   ],
+   "correctIndex": 1,
+   "back": "a flattened closed membrane structure",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “photosynthetic apparatus”?",
+   "options": [
+    "the reproductive system",
+    "the chloroplast structures used in photosynthesis",
+    "the digestive system",
+    "the root system"
+   ],
+   "correctIndex": 1,
+   "back": "the chloroplast structures used in photosynthesis",
+   "explanation": "Section 2.7.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

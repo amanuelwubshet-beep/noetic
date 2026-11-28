@@ -1,0 +1,549 @@
+{
+ "summary": "The cell cycle. The cell cycle is the series of events in which a parent cell grows, copies its DNA and divides to form daughter cells. It has two main divisions: interphase, the preparation stage where the cell grows and synthesises DNA, and cell division, which is nuclear division (mitosis or meiosis) followed by cytokinesis. Cell cycle control normally keeps division regulated. Cancer begins when the controls over cell division and growth fail, so cells divide continuously and at high density, may not communicate with healthy cells, may not anchor securely and can spread to other parts of the body. Activity 4.1 is a modelling activity in which learners build an animal or plant cell model from card, beads and seeds.",
+ "keyPoints": [
+  "Cell cycle: interphase then cell division.",
+  "Interphase: growth and DNA synthesis.",
+  "Cell division: nuclear division then cytokinesis.",
+  "Cancer: loss of control over division."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The cell cycle. The cell cycle is the series of events in which a parent cell grows, copies its DNA and divides to form daughter cells. It has two main divisions: interphase, the preparation stage where the cell grows and synthesises DNA, and cell division, which is nuclear division (mitosis or meiosis) followed by cytokinesis. Cell cycle control normally keeps division regulated. Cancer begins when the controls over cell division and growth fail, so cells divide continuously and at high density, may not communicate with healthy cells, may not anchor securely and can spread to other parts of the body. Activity 4.1 is a modelling activity in which learners build an animal or plant cell model from card, beads and seeds."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The cell cycle is the series of events in which a cell:",
+   "options": [
+    "dies immediately",
+    "stops growing",
+    "stays unchanged",
+    "grows, copies its DNA and divides"
+   ],
+   "correctIndex": 3,
+   "back": "grows, copies its DNA and divides",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The two main divisions of the cell cycle are:",
+   "options": [
+    "mitosis and meiosis only",
+    "prophase and telophase",
+    "cytokinesis and fertilisation",
+    "interphase and cell division"
+   ],
+   "correctIndex": 3,
+   "back": "interphase and cell division",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Interphase is the stage of:",
+   "options": [
+    "fertilisation",
+    "cell death",
+    "preparation, growth and DNA synthesis",
+    "pollination"
+   ],
+   "correctIndex": 2,
+   "back": "preparation, growth and DNA synthesis",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cell division includes nuclear division followed by:",
+   "options": [
+    "fertilisation",
+    "pollination",
+    "dispersal",
+    "cytokinesis"
+   ],
+   "correctIndex": 3,
+   "back": "cytokinesis",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer begins when:",
+   "options": [
+    "controls over cell division and growth fail",
+    "cells stop dividing completely",
+    "cells have no DNA",
+    "cells become gametes"
+   ],
+   "correctIndex": 0,
+   "back": "controls over cell division and growth fail",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer cells:",
+   "options": [
+    "become gametes",
+    "stop dividing",
+    "divide in an unregulated manner",
+    "divide only once"
+   ],
+   "correctIndex": 2,
+   "back": "divide in an unregulated manner",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer cells may spread because they:",
+   "options": [
+    "are dead",
+    "may not anchor securely and can travel",
+    "produce no cells",
+    "are always immobile"
+   ],
+   "correctIndex": 1,
+   "back": "may not anchor securely and can travel",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer cells may fail to:",
+   "options": [
+    "grow",
+    "communicate with healthy cells",
+    "divide at all",
+    "have DNA"
+   ],
+   "correctIndex": 1,
+   "back": "communicate with healthy cells",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer can invade:",
+   "options": [
+    "only the nails",
+    "only the hair",
+    "other tissues of the body",
+    "only the bones"
+   ],
+   "correctIndex": 2,
+   "back": "other tissues of the body",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cell cycle”?",
+   "options": [
+    "the sequence of events from one division to the next",
+    "a cell structure",
+    "a type of tissue",
+    "a single division only"
+   ],
+   "correctIndex": 0,
+   "back": "the sequence of events from one division to the next",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interphase”?",
+   "options": [
+    "the stage of cell death",
+    "the period of growth and DNA copying before division",
+    "the stage of fertilisation",
+    "the stage of seed dispersal"
+   ],
+   "correctIndex": 1,
+   "back": "the period of growth and DNA copying before division",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cytokinesis”?",
+   "options": [
+    "division of the cytoplasm into two cells",
+    "formation of gametes only",
+    "copying of DNA",
+    "division of the nucleus only"
+   ],
+   "correctIndex": 0,
+   "back": "division of the cytoplasm into two cells",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “daughter cells”?",
+   "options": [
+    "cells that cannot divide",
+    "the parent nucleus",
+    "a tissue type",
+    "cells formed when a parent cell divides"
+   ],
+   "correctIndex": 3,
+   "back": "cells formed when a parent cell divides",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “parent cell”?",
+   "options": [
+    "a dead cell",
+    "the cell that results from division",
+    "the dividing cell that gives rise to daughter cells",
+    "an empty cell"
+   ],
+   "correctIndex": 2,
+   "back": "the dividing cell that gives rise to daughter cells",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cell model” in Activity 4.1?",
+   "options": [
+    "a chemical",
+    "a microscope",
+    "a real living cell",
+    "a model of a cell made of card and beads"
+   ],
+   "correctIndex": 3,
+   "back": "a model of a cell made of card and beads",
+   "explanation": "Activity 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A plant cell model differs from an animal model because it includes:",
+   "options": [
+    "chloroplasts and a cell wall",
+    "only cytoplasm",
+    "no organelles",
+    "only a nucleus"
+   ],
+   "correctIndex": 0,
+   "back": "chloroplasts and a cell wall",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Interphase is part of the cell cycle.",
+   "back": "True",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cancer happens when cell division is well controlled.",
+   "back": "False",
+   "explanation": "Cancer happens when control fails.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cancer cells always stop dividing.",
+   "back": "False",
+   "explanation": "They divide in an unregulated manner.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cell division includes cytokinesis.",
+   "back": "True",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cell cycle includes DNA synthesis in interphase.",
+   "back": "True",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The cell cycle includes interphase and cell ______.",
+   "back": "division",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cancer cells divide in an ______ manner.",
+   "back": "unregulated",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cytokinesis divides the ______.",
+   "back": "cytoplasm",
+   "explanation": "Section 4.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the two main divisions of the cell cycle.",
+   "back": "interphase and cell division.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is cancer dangerous?",
+   "back": "cells divide without control, may invade tissues and spread.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens in interphase?",
+   "back": "the cell grows and synthesises DNA.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the cell cycle?",
+   "back": "the sequence of events from one cell division to the next.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cancer?",
+   "back": "uncontrolled division of cells due to failure of cell cycle control.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cytokinesis?",
+   "back": "the division of the cytoplasm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the cell cycle, the growth phase before division is:",
+   "options": [
+    "telophase",
+    "anaphase",
+    "interphase",
+    "cytokinesis"
+   ],
+   "correctIndex": 2,
+   "back": "interphase",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA synthesis occurs during:",
+   "options": [
+    "dispersal",
+    "interphase",
+    "fertilisation",
+    "cytokinesis"
+   ],
+   "correctIndex": 1,
+   "back": "interphase",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cell division is a means of:",
+   "options": [
+    "storing water",
+    "growth and replacing damaged or dead cells in multicellular organisms",
+    "burning fuel",
+    "making soil"
+   ],
+   "correctIndex": 1,
+   "back": "growth and replacing damaged or dead cells in multicellular organisms",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cell cycle control normally keeps division:",
+   "options": [
+    "random",
+    "absent",
+    "unlimited",
+    "regulated"
+   ],
+   "correctIndex": 3,
+   "back": "regulated",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Learners build a cell model in Activity 4.1 using:",
+   "options": [
+    "glass tubes only",
+    "card, beads and seeds",
+    "wood planks only",
+    "metal sheets only"
+   ],
+   "correctIndex": 1,
+   "back": "card, beads and seeds",
+   "explanation": "Activity 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 4.1, the nucleus is represented by:",
+   "options": [
+    "a leaf",
+    "a root",
+    "a seed coat",
+    "a piece of rolled wool or cotton with a bead"
+   ],
+   "correctIndex": 3,
+   "back": "a piece of rolled wool or cotton with a bead",
+   "explanation": "Activity 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The cell membrane in the model is represented by:",
+   "options": [
+    "a metal wall",
+    "a round boundary of coloured thread",
+    "a glass window",
+    "a paper roof"
+   ],
+   "correctIndex": 1,
+   "back": "a round boundary of coloured thread",
+   "explanation": "Activity 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer spreads when cells:",
+   "options": [
+    "can travel to other parts of the body",
+    "become dead",
+    "stop moving",
+    "are fixed in place"
+   ],
+   "correctIndex": 0,
+   "back": "can travel to other parts of the body",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cancer cells may fail to carry out:",
+   "options": [
+    "pollination",
+    "photosynthesis only",
+    "normal cell functions",
+    "respiration only"
+   ],
+   "correctIndex": 2,
+   "back": "normal cell functions",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cell divides at high density in cancer because:",
+   "options": [
+    "it is stimulated by sunlight",
+    "it is in a seed",
+    "growth factors are absent and control fails",
+    "it is dormant"
+   ],
+   "correctIndex": 2,
+   "back": "growth factors are absent and control fails",
+   "explanation": "Section 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cell division is regulated in healthy cells.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cancer cells can invade other tissues.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Interphase includes growth.",
+   "back": "True",
+   "explanation": "Unit Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The model in Activity 4.1 uses a card base.",
+   "back": "True",
+   "explanation": "Activity 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A plant model needs a cell wall and chloroplasts.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cell that divides without control is a ______ cell.",
+   "back": "cancer",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first part of the cell cycle is ______.",
+   "back": "interphase",
+   "explanation": "Unit Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Activity 4.1, pea and lentil seeds represent ______.",
+   "back": "organelles",
+   "explanation": "Activity 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the purpose of the modelling activity?",
+   "back": "to show the organelles and their arrangement in a cell.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do cancer cells need to be controlled?",
+   "back": "they divide uncontrollably and can invade and spread.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

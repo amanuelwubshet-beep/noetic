@@ -1,0 +1,632 @@
+{
+ "summary": "Practising pronouncing vowels and diphthongs. Learners identify which word contains a given sound: [i] in meat (vs height), [ə] in about (vs salary), [æ] in lactose (vs father), [ɔɪ] in destroy and oil, and [ʌ] in cover (vs cotton).",
+ "keyPoints": [
+  "[i] as in meat; [ə] the schwa in about; [æ] as in lactose; [ɔɪ] as in oil; [ʌ] as in cover.",
+  "Compare each word with its alternative.",
+  "Say the sound aloud and check the vowel."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Practising pronouncing vowels and diphthongs. Learners identify which word contains a given sound: [i] in meat (vs height), [ə] in about (vs salary), [æ] in lactose (vs father), [ɔɪ] in destroy and oil, and [ʌ] in cover (vs cotton)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which word has the [i] sound?",
+   "options": [
+    "father",
+    "meat",
+    "about",
+    "height"
+   ],
+   "correctIndex": 1,
+   "back": "meat",
+   "explanation": "Activity 5.4, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the [ə] sound?",
+   "options": [
+    "about",
+    "lactose",
+    "oil",
+    "salary"
+   ],
+   "correctIndex": 0,
+   "back": "about",
+   "explanation": "Activity 5.4, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the [æ] sound?",
+   "options": [
+    "lactose",
+    "cover",
+    "father",
+    "destroy"
+   ],
+   "correctIndex": 0,
+   "back": "lactose",
+   "explanation": "Activity 5.4, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the [ɔɪ] sound (both destroy and oil have it)?",
+   "options": [
+    "cotton",
+    "father",
+    "cover",
+    "oil"
+   ],
+   "correctIndex": 3,
+   "back": "oil",
+   "explanation": "Activity 5.4, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the [ʌ] sound?",
+   "options": [
+    "cotton",
+    "cover",
+    "salary",
+    "father"
+   ],
+   "correctIndex": 1,
+   "back": "cover",
+   "explanation": "Activity 5.4, item 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vowel sound is the schwa?",
+   "options": [
+    "[æ]",
+    "[ə]",
+    "[i]",
+    "[ʌ]"
+   ],
+   "correctIndex": 1,
+   "back": "[ə]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word “height” has which vowel sound?",
+   "options": [
+    "[ə]",
+    "[æ]",
+    "[i]",
+    "[aɪ]"
+   ],
+   "correctIndex": 3,
+   "back": "[aɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word “father” has which vowel sound?",
+   "options": [
+    "[ə]",
+    "[æ]",
+    "[i]",
+    "[ɑː]"
+   ],
+   "correctIndex": 3,
+   "back": "[ɑː]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word “cotton” has which vowel sound?",
+   "options": [
+    "[ɒ]",
+    "[æ]",
+    "[ʌ]",
+    "[ə]"
+   ],
+   "correctIndex": 0,
+   "back": "[ɒ]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The word “salary” has which vowel sound in its second syllable?",
+   "options": [
+    "[æ]",
+    "[ə]",
+    "[i]",
+    "[ʌ]"
+   ],
+   "correctIndex": 1,
+   "back": "[ə]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Meat” has the [i] sound in the book exercise.",
+   "back": "True",
+   "explanation": "Activity 5.4, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Cover” has the [ʌ] sound.",
+   "back": "True",
+   "explanation": "Activity 5.4, item 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Father” has the [æ] sound.",
+   "back": "False",
+   "explanation": "It has [ɑː].",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Oil” has the [ɔɪ] diphthong.",
+   "back": "True",
+   "explanation": "Activity 5.4, item 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“About” starts with the [ə] schwa.",
+   "back": "True",
+   "explanation": "Activity 5.4, item 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The word “cover” contains the sound ______.",
+   "back": "[ʌ]",
+   "explanation": "Activity 5.4, item 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The word “oil” contains the diphthong ______.",
+   "back": "[ɔɪ]",
+   "explanation": "Activity 5.4, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The word “lactose” contains the vowel ______.",
+   "back": "[æ]",
+   "explanation": "Activity 5.4, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which word in “height/meat” has the [i] sound and why?",
+   "back": "meat, because it has the long vowel [iː] sound.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a word with the [ə] sound.",
+   "back": "about, sofa, teacher (any one).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a diphthong?",
+   "back": "A vowel sound made by gliding from one vowel to another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a schwa?",
+   "back": "The unstressed vowel sound [ə] as in about.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “short vowel”?",
+   "options": [
+    "a diphthong",
+    "a silent letter",
+    "a brief vowel sound such as [æ] in cat",
+    "a long sound such as [iː]"
+   ],
+   "correctIndex": 2,
+   "back": "a brief vowel sound such as [æ] in cat",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “long vowel”?",
+   "options": [
+    "a held vowel sound such as [iː] in see",
+    "a silent letter",
+    "a short sound",
+    "a consonant"
+   ],
+   "correctIndex": 0,
+   "back": "a held vowel sound such as [iː] in see",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “minimal pair”?",
+   "options": [
+    "two words with no vowels",
+    "two sentences",
+    "two words that differ by one sound",
+    "two identical words"
+   ],
+   "correctIndex": 2,
+   "back": "two words that differ by one sound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vowel contrast”?",
+   "options": [
+    "loud noise",
+    "silence",
+    "difference between two vowel sounds",
+    "same sound repeated"
+   ],
+   "correctIndex": 2,
+   "back": "difference between two vowel sounds",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pronunciation practice”?",
+   "options": [
+    "reading novels",
+    "writing essays",
+    "drawing",
+    "repeated practice of sounds"
+   ],
+   "correctIndex": 3,
+   "back": "repeated practice of sounds",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “bee”?",
+   "options": [
+    "[ə]",
+    "[ʌ]",
+    "[ɔɪ]",
+    "[iː]"
+   ],
+   "correctIndex": 3,
+   "back": "[iː]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “flower”?",
+   "options": [
+    "[ɔɪ]",
+    "[iː]",
+    "[ʌ]",
+    "[aʊ]"
+   ],
+   "correctIndex": 3,
+   "back": "[aʊ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “pour”?",
+   "options": [
+    "[ə]",
+    "[æ]",
+    "[ʌ]",
+    "[ɔː]"
+   ],
+   "correctIndex": 3,
+   "back": "[ɔː]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “hive”?",
+   "options": [
+    "[aʊ]",
+    "[ə]",
+    "[ɔɪ]",
+    "[aɪ]"
+   ],
+   "correctIndex": 3,
+   "back": "[aɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “sweet”?",
+   "options": [
+    "[æ]",
+    "[iː]",
+    "[ɔɪ]",
+    "[ə]"
+   ],
+   "correctIndex": 1,
+   "back": "[iː]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “honey”?",
+   "options": [
+    "[ɔɪ]",
+    "[aʊ]",
+    "[ʌ]",
+    "[iː]"
+   ],
+   "correctIndex": 2,
+   "back": "[ʌ]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “bit”?",
+   "options": [
+    "[ɪ]",
+    "[æ]",
+    "[aɪ]",
+    "[iː]"
+   ],
+   "correctIndex": 0,
+   "back": "[ɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “bat”?",
+   "options": [
+    "[ə]",
+    "[ɔɪ]",
+    "[æ]",
+    "[ɑː]"
+   ],
+   "correctIndex": 2,
+   "back": "[æ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “cat”?",
+   "options": [
+    "[ʌ]",
+    "[ɒ]",
+    "[iː]",
+    "[æ]"
+   ],
+   "correctIndex": 3,
+   "back": "[æ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “hot”?",
+   "options": [
+    "[ɒ]",
+    "[ə]",
+    "[ɔː]",
+    "[ʌ]"
+   ],
+   "correctIndex": 0,
+   "back": "[ɒ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “sun”?",
+   "options": [
+    "[ʌ]",
+    "[æ]",
+    "[iː]",
+    "[ɒ]"
+   ],
+   "correctIndex": 0,
+   "back": "[ʌ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “moon”?",
+   "options": [
+    "[ɔː]",
+    "[ʊ]",
+    "[ə]",
+    "[uː]"
+   ],
+   "correctIndex": 3,
+   "back": "[uː]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “book”?",
+   "options": [
+    "[ʌ]",
+    "[ɒ]",
+    "[ʊ]",
+    "[uː]"
+   ],
+   "correctIndex": 2,
+   "back": "[ʊ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “boy”?",
+   "options": [
+    "[aɪ]",
+    "[ɔɪ]",
+    "[ɔː]",
+    "[aʊ]"
+   ],
+   "correctIndex": 1,
+   "back": "[ɔɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “cow”?",
+   "options": [
+    "[aʊ]",
+    "[ʌ]",
+    "[aɪ]",
+    "[ɔɪ]"
+   ],
+   "correctIndex": 0,
+   "back": "[aʊ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “my”?",
+   "options": [
+    "[aʊ]",
+    "[ɔɪ]",
+    "[aɪ]",
+    "[i]"
+   ],
+   "correctIndex": 2,
+   "back": "[aɪ]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “she”?",
+   "options": [
+    "[s]",
+    "[ʃ]",
+    "[ʒ]",
+    "[tʃ]"
+   ],
+   "correctIndex": 1,
+   "back": "[ʃ]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “thin”?",
+   "options": [
+    "[t]",
+    "[ð]",
+    "[s]",
+    "[θ]"
+   ],
+   "correctIndex": 3,
+   "back": "[θ]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “this”?",
+   "options": [
+    "[z]",
+    "[d]",
+    "[ð]",
+    "[θ]"
+   ],
+   "correctIndex": 2,
+   "back": "[ð]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sound is in “measure”?",
+   "options": [
+    "[ʒ]",
+    "[ʃ]",
+    "[dʒ]",
+    "[z]"
+   ],
+   "correctIndex": 0,
+   "back": "[ʒ]",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stress” in a word?",
+   "options": [
+    "emphasis on one syllable",
+    "length of the paragraph",
+    "silence",
+    "colour"
+   ],
+   "correctIndex": 0,
+   "back": "emphasis on one syllable",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “intonation”?",
+   "options": [
+    "the rise and fall of the voice",
+    "spelling",
+    "grammar",
+    "punctuation"
+   ],
+   "correctIndex": 0,
+   "back": "the rise and fall of the voice",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vowel” sound?",
+   "options": [
+    "open sound made with the mouth",
+    "click",
+    "hiss",
+    "sound made with lips closed"
+   ],
+   "correctIndex": 0,
+   "back": "open sound made with the mouth",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

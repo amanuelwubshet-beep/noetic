@@ -1,0 +1,598 @@
+{
+ "summary": "System Restore. System Restore creates restore points or restores the system to a previous point. It saves a secure copy of system settings when the system works normally, useful if it malfunctions; it is advisable to save settings before installing new software. Make a restore point via Start > Programs > Accessories > System Tools > System Restore, and restore by choosing to restore a previous point. Table 5.1 lists common problems and solutions: slow computer (Disk Cleanup, Disk Defragmentation, close programs), possible virus (run antivirus), frozen screen (close programs, System Restore, restart, Check Disk).",
+ "keyPoints": [
+  "System Restore creates or restores restore points.",
+  "Saves system settings when working normally.",
+  "Create restore points before installing new software.",
+  "Table 5.1 maps problems to solutions."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "System Restore. System Restore creates restore points or restores the system to a previous point. It saves a secure copy of system settings when the system works normally, useful if it malfunctions; it is advisable to save settings before installing new software. Make a restore point via Start > Programs > Accessories > System Tools > System Restore, and restore by choosing to restore a previous point. Table 5.1 lists common problems and solutions: slow computer (Disk Cleanup, Disk Defragmentation, close programs), possible virus (run antivirus), frozen screen (close programs, System Restore, restart, Check Disk)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "System Restore is used to:",
+   "options": [
+    "create a restore point or restore a previous point",
+    "delete all files",
+    "print documents",
+    "change wallpaper"
+   ],
+   "correctIndex": 0,
+   "back": "create a restore point or restore a previous point",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A restore point is:",
+   "options": [
+    "a photo",
+    "a secure copy of system settings when working normally",
+    "a printed page",
+    "a music file"
+   ],
+   "correctIndex": 1,
+   "back": "a secure copy of system settings when working normally",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "It is advisable to create a restore point:",
+   "options": [
+    "before installing new software",
+    "never",
+    "only on holidays",
+    "after a crash only"
+   ],
+   "correctIndex": 0,
+   "back": "before installing new software",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To make a restore point, use:",
+   "options": [
+    "Start > Games > Music",
+    "Start > Programs > Accessories > System Tools > System Restore",
+    "Start > Photos > Albums",
+    "Start > Printers > Fonts"
+   ],
+   "correctIndex": 1,
+   "back": "Start > Programs > Accessories > System Tools > System Restore",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 suggests for a slow computer:",
+   "options": [
+    "Disk Cleanup and Disk Defragmentation",
+    "ignoring it",
+    "buying a new monitor",
+    "cutting the cable"
+   ],
+   "correctIndex": 0,
+   "back": "Disk Cleanup and Disk Defragmentation",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 suggests for a possible virus risk:",
+   "options": [
+    "remove the mouse",
+    "print the file",
+    "turn off the screen",
+    "run an antivirus program"
+   ],
+   "correctIndex": 3,
+   "back": "run an antivirus program",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 suggests for a frozen screen:",
+   "options": [
+    "paint the screen",
+    "sell the computer",
+    "close programs or restart the computer",
+    "cover the monitor"
+   ],
+   "correctIndex": 2,
+   "back": "close programs or restart the computer",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.5 asks learners to:",
+   "options": [
+    "design a logo",
+    "draw an animal",
+    "mention major system tools for speed and explain their benefits",
+    "write a poem"
+   ],
+   "correctIndex": 2,
+   "back": "mention major system tools for speed and explain their benefits",
+   "explanation": "Activity 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "System Restore helps when:",
+   "options": [
+    "the system is turned off",
+    "the system has no software",
+    "the system works well",
+    "the system malfunctions"
+   ],
+   "correctIndex": 3,
+   "back": "the system malfunctions",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Restoring a previous restore point means:",
+   "options": [
+    "ignoring the point",
+    "choosing to restore instead of make a new point",
+    "deleting the point",
+    "printing the point"
+   ],
+   "correctIndex": 1,
+   "back": "choosing to restore instead of make a new point",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "System Restore saves copies of system settings.",
+   "back": "True",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "System Restore prints documents.",
+   "back": "False",
+   "explanation": "It restores system settings.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Table 5.1 lists common computer problems and solutions.",
+   "back": "True",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "System Restore uses restore ______.",
+   "back": "points",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a restore point?",
+   "back": "a saved copy of system settings to return to later.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one common computer problem and its solution from Table 5.1.",
+   "back": "frozen screen: close programs or restart the computer (or system restore).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “malfunction”?",
+   "options": [
+    "an update",
+    "failure to work properly",
+    "perfect operation",
+    "a new feature"
+   ],
+   "correctIndex": 1,
+   "back": "failure to work properly",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “system settings”?",
+   "options": [
+    "configuration of the computer",
+    "prices of food",
+    "photos of nature",
+    "names of friends"
+   ],
+   "correctIndex": 0,
+   "back": "configuration of the computer",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “System Tools folder”?",
+   "options": [
+    "Windows folder holding tools like System Restore",
+    "folder of fonts",
+    "folder of games",
+    "folder of music"
+   ],
+   "correctIndex": 0,
+   "back": "Windows folder holding tools like System Restore",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antivirus program”?",
+   "options": [
+    "a printing tool",
+    "a photo tool",
+    "a music tool",
+    "software that detects and removes malware"
+   ],
+   "correctIndex": 3,
+   "back": "software that detects and removes malware",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “restart”?",
+   "options": [
+    "sell the computer",
+    "print everything",
+    "turn off then on again",
+    "delete everything"
+   ],
+   "correctIndex": 2,
+   "back": "turn off then on again",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Check disk” in Table 5.1?",
+   "options": [
+    "paint the disk",
+    "add colours",
+    "fix disk errors",
+    "hide files"
+   ],
+   "correctIndex": 2,
+   "back": "fix disk errors",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “close programs”?",
+   "options": [
+    "delete programs",
+    "copy programs",
+    "end programs that are not needed",
+    "open many programs"
+   ],
+   "correctIndex": 2,
+   "back": "end programs that are not needed",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “restore point creation”?",
+   "options": [
+    "printing the system",
+    "saving a state of the system",
+    "hiding the system",
+    "deleting the system"
+   ],
+   "correctIndex": 1,
+   "back": "saving a state of the system",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Programs menu”?",
+   "options": [
+    "list of colours",
+    "list of recipes",
+    "list of installed applications in Start",
+    "list of songs"
+   ],
+   "correctIndex": 2,
+   "back": "list of installed applications in Start",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “accessories”?",
+   "options": [
+    "sports tools",
+    "kitchen tools",
+    "basic built-in Windows tools",
+    "farm tools"
+   ],
+   "correctIndex": 2,
+   "back": "basic built-in Windows tools",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "System Restore saves system settings:",
+   "options": [
+    "only on holidays",
+    "only after a crash",
+    "when the system works normally",
+    "never"
+   ],
+   "correctIndex": 2,
+   "back": "when the system works normally",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A restore point is useful when:",
+   "options": [
+    "the system works perfectly",
+    "the printer is empty",
+    "the screen is clean",
+    "the system malfunctions"
+   ],
+   "correctIndex": 3,
+   "back": "the system malfunctions",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Restore points should be saved:",
+   "options": [
+    "never",
+    "only at night",
+    "after the computer is destroyed",
+    "before installing new software"
+   ],
+   "correctIndex": 3,
+   "back": "before installing new software",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "System Restore path: Start > Programs > Accessories > System Tools > System Restore. Which item comes after Accessories?",
+   "options": [
+    "Games",
+    "Printers",
+    "Photos",
+    "System Tools"
+   ],
+   "correctIndex": 3,
+   "back": "System Tools",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 lists for a possible virus risk:",
+   "options": [
+    "an antivirus program",
+    "a camera",
+    "a paint program",
+    "a calculator"
+   ],
+   "correctIndex": 0,
+   "back": "an antivirus program",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 lists for a slow computer:",
+   "options": [
+    "Disk Cleanup and Disk Defragmentation",
+    "changing wallpaper",
+    "closing the door",
+    "buying new paper"
+   ],
+   "correctIndex": 0,
+   "back": "Disk Cleanup and Disk Defragmentation",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table 5.1 lists for a frozen screen:",
+   "options": [
+    "closing programs or restarting",
+    "ignoring it",
+    "painting the screen",
+    "unplugging the keyboard"
+   ],
+   "correctIndex": 0,
+   "back": "closing programs or restarting",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.5 asks learners to explain:",
+   "options": [
+    "the size of the paper",
+    "the colours of the case",
+    "the weight of the monitor",
+    "the benefits of major system tools"
+   ],
+   "correctIndex": 3,
+   "back": "the benefits of major system tools",
+   "explanation": "Activity 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "System Restore can restore a system to a previous point.",
+   "back": "True",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Restore points are printed documents.",
+   "back": "False",
+   "explanation": "They are saved copies of system settings.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Table 5.1 includes a solution for a frozen screen.",
+   "back": "True",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "System Restore is run from the Start menu.",
+   "back": "True",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To restore a system, choose Restore instead of making a new ______ point.",
+   "back": "restore",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Table 5.1 suggests ______ an antivirus program for a virus risk.",
+   "back": "running",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a frozen screen, Table 5.1 suggests ______ programs.",
+   "back": "closing",
+   "explanation": "Table 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two solutions for a slow computer from Table 5.1.",
+   "back": "Disk Cleanup and Disk Defragmentation (or close programs).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is it advisable to save settings before installing software?",
+   "back": "so the system can be restored if it malfunctions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a restore point? (2)",
+   "back": "a saved copy of system settings.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is System Tools?",
+   "back": "a Windows folder containing tools such as System Restore.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “save a restore point”?",
+   "options": [
+    "print the settings",
+    "hide the settings",
+    "delete the settings",
+    "create a copy of the working settings"
+   ],
+   "correctIndex": 3,
+   "back": "create a copy of the working settings",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “restore a system”?",
+   "options": [
+    "delete the system",
+    "sell the system",
+    "return the system to an earlier state",
+    "paint the system"
+   ],
+   "correctIndex": 2,
+   "back": "return the system to an earlier state",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “malfunction”? (2)",
+   "options": [
+    "the system being new",
+    "the system not working correctly",
+    "the system being painted",
+    "the system working perfectly"
+   ],
+   "correctIndex": 1,
+   "back": "the system not working correctly",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “common problem”?",
+   "options": [
+    "a new cable",
+    "a new font",
+    "frequent issue with a solution",
+    "a new feature"
+   ],
+   "correctIndex": 2,
+   "back": "frequent issue with a solution",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “restart”? (2)",
+   "options": [
+    "deleting files",
+    "hiding files",
+    "turning a computer off and on again",
+    "printing files"
+   ],
+   "correctIndex": 2,
+   "back": "turning a computer off and on again",
+   "explanation": "Table 5.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

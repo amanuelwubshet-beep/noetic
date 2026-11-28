@@ -1,0 +1,513 @@
+{
+ "summary": "Stoichiometry studies the quantitative relationships in reactions: the amounts (moles, mass, or volume of gases) of reactants and products. It rests on the law of definite composition and the law of conservation of mass, and it is always applied to balanced equations. The section reviews Grade 9 laws with examples: carbon oxides, water’s 1:8 mass ratio and calcium carbonate decomposition.",
+ "keyPoints": [
+  "Stoichiometry: quantitative relationships in reactions.",
+  "Calculations use balanced equations.",
+  "Two principles: definite formulas and conservation of mass.",
+  "Types: mole, mass, and volume (gases) problems."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Chemistry becomes a quantitative science when you can predict how much product forms from a given amount of reactant. Stoichiometry provides that link through balanced equations."
+  },
+  {
+   "heading": "Grade 9 laws revised",
+   "body": "The law of multiple proportions: carbon forms CO and CO₂ with oxygen masses in a simple ratio. The law of definite proportions: water always has a hydrogen to oxygen mass ratio of 1 : 8. The law of conservation of mass: in decomposition of calcium carbonate the total mass is unchanged."
+  },
+  {
+   "heading": "The two principles",
+   "body": "A. The composition of each substance in an equation is a definite formula. B. The law of conservation of mass is obeyed, so the mass of reactants equals the mass of products."
+  },
+  {
+   "heading": "What the lost mass means",
+   "body": "When wood burns, most of its mass leaves as gases such as carbon dioxide and water vapour. The ash is only the non-volatile residue. Conservation holds when all products are included."
+  },
+  {
+   "heading": "Quantities involved",
+   "body": "Stoichiometry can use moles, mass, or volumes of gases. Calculations always start from a balanced equation, because the coefficients give the mole ratio."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using an unbalanced equation. 2. Assuming mass is lost in the reaction, forgetting the gases. 3. Mixing up mole ratios with mass ratios. 4. Thinking stoichiometry applies only to solids."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Stoichiometry is the study of:",
+   "options": [
+    "Quantitative relationships between reactants and products",
+    "Colours of solutions",
+    "The speed of reactions",
+    "Electron configurations"
+   ],
+   "correctIndex": 0,
+   "back": "Quantitative relationships between reactants and products",
+   "explanation": "Section 1.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The law of definite proportions is illustrated by:",
+   "options": [
+    "Heating sugar to caramel",
+    "Carbon forming two oxides",
+    "Water always having hydrogen to oxygen mass ratio 1:8",
+    "Mixing sand and iron"
+   ],
+   "correctIndex": 2,
+   "back": "Water always having hydrogen to oxygen mass ratio 1:8",
+   "explanation": "Activity 1.6 b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The law of multiple proportions is illustrated by:",
+   "options": [
+    "Sodium chloride formation",
+    "Carbon forming CO and CO₂ with oxygen masses in a simple ratio",
+    "Water always 1:8",
+    "Calcium carbonate decomposition"
+   ],
+   "correctIndex": 1,
+   "back": "Carbon forming CO and CO₂ with oxygen masses in a simple ratio",
+   "explanation": "Activity 1.6 a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The law of conservation of mass is illustrated by:",
+   "options": [
+    "Calcium carbonate decomposition with equal total mass before and after",
+    "Carbon monoxide formation",
+    "Hydrogen ratio in water",
+    "Oxygen ratio in CO₂"
+   ],
+   "correctIndex": 0,
+   "back": "Calcium carbonate decomposition with equal total mass before and after",
+   "explanation": "Activity 1.6 c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stoichiometric calculations must be based on:",
+   "options": [
+    "An unbalanced word equation",
+    "A graph",
+    "A balanced chemical equation",
+    "A guessed formula"
+   ],
+   "correctIndex": 2,
+   "back": "A balanced chemical equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Stoichiometry relies on the principle that:",
+   "options": [
+    "Volume is always conserved",
+    "Mass changes in reactions",
+    "Formulas can vary",
+    "Formulas are definite and mass is conserved"
+   ],
+   "correctIndex": 3,
+   "back": "Formulas are definite and mass is conserved",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When wood burns and the ash weighs less, the lost mass:",
+   "options": [
+    "Vanished completely",
+    "Went into gases such as CO₂ and water vapour",
+    "Was never there",
+    "Turned into heat only"
+   ],
+   "correctIndex": 1,
+   "back": "Went into gases such as CO₂ and water vapour",
+   "explanation": "Discussion question in 1.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stoichiometric problems can involve moles, mass or ______ for gases.",
+   "options": [
+    "Colour",
+    "Pressure only",
+    "Volume",
+    "Density only"
+   ],
+   "correctIndex": 2,
+   "back": "Volume",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stoichiometry measures the ratio of reactants and products in:",
+   "options": [
+    "Only pH",
+    "Only temperature",
+    "Only colour",
+    "Moles, mass or volumes of gases"
+   ],
+   "correctIndex": 3,
+   "back": "Moles, mass or volumes of gases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which two principles underlie stoichiometric calculations?",
+   "options": [
+    "Definite formulas and conservation of mass",
+    "Charles law and Boyle law",
+    "Ohm’s law and Newton’s law",
+    "Hess’s law only"
+   ],
+   "correctIndex": 0,
+   "back": "Definite formulas and conservation of mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stoichiometric calculations are done on balanced equations.",
+   "back": "True",
+   "explanation": "Section 1.6 note.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mass is not conserved in chemical reactions.",
+   "back": "False",
+   "explanation": "Mass is conserved; the reactant and product masses match.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molar volume and Avogadro’s principle are part of the stoichiometry section.",
+   "back": "True",
+   "explanation": "Section 1.6 objectives.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Limiting and excess reactants are part of stoichiometry.",
+   "back": "True",
+   "explanation": "Section 1.6 objectives.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The study of the quantitative composition of reactions is called ______.",
+   "back": "stoichiometry",
+   "explanation": "Section 1.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The water mass ratio of hydrogen to oxygen is ______.",
+   "back": "1:8",
+   "explanation": "Activity 1.6 b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stoichiometry is based on definite formulas and conservation of ______.",
+   "back": "mass",
+   "explanation": "Section 1.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the law of conservation of mass using the calcium carbonate decomposition example.",
+   "back": "The total mass of calcium carbonate equals the total mass of the products (calcium oxide and carbon dioxide).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the lost mass when wood burns?",
+   "back": "Gases such as carbon dioxide and water vapour leave the system.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the two major principles of stoichiometry?",
+   "back": "Formulas are definite; conservation of mass applies.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What types of quantities can stoichiometry relate?",
+   "back": "Moles, mass and volumes of gases.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is stoichiometry?",
+   "back": "The study of quantitative relationships in reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the law of conservation of mass?",
+   "back": "Mass of reactants equals mass of products.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a balanced equation give?",
+   "back": "Mole ratios.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which quantity can be measured for gases?",
+   "back": "Volume.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a stoichiometric calculation based on?",
+   "back": "A balanced equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 1.6, carbon forms two oxides. Carbon monoxide has one oxygen per carbon. Carbon dioxide has:",
+   "options": [
+    "One",
+    "Three",
+    "Two oxygen per carbon",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "Two oxygen per carbon",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In water, the mass of oxygen per gram of hydrogen is:",
+   "options": [
+    "2 g",
+    "1 g",
+    "8 g",
+    "16 g"
+   ],
+   "correctIndex": 2,
+   "back": "8 g",
+   "explanation": "Mass ratio 1:8 means oxygen is 8 times hydrogen by mass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Calcium carbonate decomposes to calcium oxide and carbon dioxide. The masses of products add to:",
+   "options": [
+    "The mass of calcium carbonate used",
+    "Less than the reactant",
+    "Zero",
+    "More than the reactant"
+   ],
+   "correctIndex": 0,
+   "back": "The mass of calcium carbonate used",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A reaction that gives less mass in the product than the reactant mass must have:",
+   "options": [
+    "Formed more atoms",
+    "Lost mass to gases or other phases not weighed",
+    "Changed the mass of atoms",
+    "Violated conservation"
+   ],
+   "correctIndex": 1,
+   "back": "Lost mass to gases or other phases not weighed",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A balanced equation for stoichiometry must have:",
+   "options": [
+    "Only products",
+    "No coefficients",
+    "Different atoms on each side",
+    "Equal atoms of each element on each side"
+   ],
+   "correctIndex": 3,
+   "back": "Equal atoms of each element on each side",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume ratio of gases in a reaction is related to:",
+   "options": [
+    "Densities only",
+    "Coefficients (for gases at the same conditions)",
+    "Melting points",
+    "Colours"
+   ],
+   "correctIndex": 1,
+   "back": "Coefficients (for gases at the same conditions)",
+   "explanation": "Avogadro’s principle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The ratio of masses in water is always 1:8 for hydrogen to oxygen.",
+   "back": "True",
+   "explanation": "Activity 1.6 b.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbon monoxide and carbon dioxide illustrate the law of multiple proportions.",
+   "back": "True",
+   "explanation": "Activity 1.6 a.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal masses of reactants and products are required for conservation of mass.",
+   "back": "True",
+   "explanation": "Conservation of total mass.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stoichiometry can only work with masses.",
+   "back": "False",
+   "explanation": "It can use moles, masses or gas volumes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Calcium carbonate decomposition demonstrates that total ______ is conserved.",
+   "back": "mass",
+   "explanation": "Activity 1.6 c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In CO₂, the number of oxygen atoms per carbon is ______.",
+   "back": "2",
+   "explanation": "Activity 1.6 a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does stoichiometry use balanced equations?",
+   "back": "Because only a balanced equation gives the correct mole ratios between reactants and products.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a student’s lost mass in burning wood not a violation of conservation?",
+   "back": "Because the mass has gone into gases that escape and were not collected.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example from the section that shows a fixed composition.",
+   "back": "Water always has hydrogen to oxygen mass ratio 1 : 8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the three laws mentioned for review?",
+   "back": "Definite proportions, multiple proportions and conservation of mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does stoichiometry combine?",
+   "back": "Chemical formulas and balanced equations to calculate amounts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fixed mass ratio of water?",
+   "back": "Hydrogen to oxygen 1 : 8.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which law concerns carbon oxides?",
+   "back": "The law of multiple proportions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which law concerns calcium carbonate?",
+   "back": "Conservation of mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first requirement of stoichiometric calculations?",
+   "back": "Balanced equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the second requirement?",
+   "back": "Definite formulas and conservation of mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the decomposition of calcium carbonate, the reactant is:",
+   "options": [
+    "CaCO₃",
+    "Ca",
+    "CO₂",
+    "CaO"
+   ],
+   "correctIndex": 0,
+   "back": "CaCO₃",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the decomposition of calcium carbonate, the products are:",
+   "options": [
+    "Ca and O₂",
+    "CO and O₂",
+    "CaCO₃ and H₂O",
+    "CaO and CO₂"
+   ],
+   "correctIndex": 3,
+   "back": "CaO and CO₂",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

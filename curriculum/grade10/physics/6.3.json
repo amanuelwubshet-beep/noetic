@@ -1,0 +1,560 @@
+{
+ "summary": "Light is an EM wave. It travels at c = 3.00 × 10⁸ m/s in vacuum and more slowly in matter. For all EM waves in vacuum, c = λf, so frequency and wavelength are inversely related. Light rays are lines showing the path of light, and we see an object when light from it enters the eye.",
+ "keyPoints": [
+  "c = λf, with c = 3.00 × 10⁸ m/s in vacuum.",
+  "Light is slower in matter, slowest in solids.",
+  "Light rays are a model, not real objects.",
+  "We see an object only when light from it enters our eyes."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Light is an EM wave, so everything about waves applies: a speed, a wavelength and a frequency linked by a simple equation. This section gives the speed of light in vacuum and in matter, the equation c = λf, the idea of light rays, and why we see objects."
+  },
+  {
+   "heading": "Speed of light",
+   "body": "EM waves, and light in particular, travel at 3.00 × 10⁸ m/s in vacuum. Light travels fastest in empty space and slower in matter; in glass it travels at about 197,000 km/s, and it is slowest in solids."
+  },
+  {
+   "heading": "The wave equation c = λf",
+   "body": "All EM waves in vacuum have the same speed c. Therefore:\n\nc = λ f  (Equation 6.1)\n\nwhere λ is the wavelength and f the frequency. Since c is constant, the greater the frequency, the smaller the wavelength."
+  },
+  {
+   "heading": "Worked example 6.1: frequency of red light",
+   "body": "Red light with wavelength 700 nm: f = c/λ = (3 × 10⁸ m/s)/(700 × 10⁻⁹ m) = 4.29 × 10¹⁴ Hz. The wavelength must be in metres: 700 nm = 700 × 10⁻⁹ m."
+  },
+  {
+   "heading": "Worked example 6.2: FM radio",
+   "body": "An FM station broadcasting at 103.4 MHz: λ = c/f = (3 × 10⁸)/(103.4 × 10⁶) ≈ 2.9 m. The frequency must be in hertz: 103.4 MHz = 103.4 × 10⁶ Hz."
+  },
+  {
+   "heading": "Light rays",
+   "body": "Light travels in straight lines from its source, and a light ray is a line with an arrow showing the path. Rays are not real: they are a model used to show how light travels and how it reflects and refracts. Light itself is a wave that spreads out in all directions."
+  },
+  {
+   "heading": "Why we see objects",
+   "body": "We see an object only when light from it enters our eyes. An object can be a source of light (a bulb, the Sun) or can reflect light from a source (the Moon, a book). Figure 6.5 shows light rays from an object to the eyes."
+  },
+  {
+   "heading": "Review question 2: evidence for straight-line travel",
+   "body": "Sharp-edged shadows, pinhole images and the way a beam shows up in dust all support the idea that light travels in straight lines."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using wavelengths in nanometres without converting to metres.\n2. Using MHz without converting to Hz.\n3. Thinking light rays are real beams.\n4. Thinking the Moon produces its own light.\n5. Forgetting that c = λf applies in vacuum with a constant speed; in matter the speed changes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Light travels fastest in:",
+   "options": [
+    "Air at sea level",
+    "Glass",
+    "Water",
+    "Empty space"
+   ],
+   "correctIndex": 3,
+   "back": "Empty space",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Light travels slowest in:",
+   "options": [
+    "Vacuum only",
+    "Empty space",
+    "Solids",
+    "Gases only"
+   ],
+   "correctIndex": 2,
+   "back": "Solids",
+   "explanation": "Section 6.3 text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In glass, light travels at about:",
+   "options": [
+    "197,000 km/s",
+    "340 m/s",
+    "1,000 km/s",
+    "300,000 km/s"
+   ],
+   "correctIndex": 0,
+   "back": "197,000 km/s",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In vacuum, light travels at:",
+   "options": [
+    "3.00 × 10¹⁰ m/s",
+    "340 m/s",
+    "3.00 × 10⁸ m/s",
+    "3.00 × 10⁶ m/s"
+   ],
+   "correctIndex": 2,
+   "back": "3.00 × 10⁸ m/s",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation c = λf links:",
+   "options": [
+    "Pressure, volume and temperature",
+    "Force, mass and time",
+    "Mass, charge and energy",
+    "Speed, wavelength and frequency"
+   ],
+   "correctIndex": 3,
+   "back": "Speed, wavelength and frequency",
+   "explanation": "Equation 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In c = λ × f, the symbol λ stands for:",
+   "options": [
+    "Speed",
+    "Frequency",
+    "Energy",
+    "Wavelength"
+   ],
+   "correctIndex": 3,
+   "back": "Wavelength",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In c = λ × f, the symbol f stands for:",
+   "options": [
+    "Frequency",
+    "Force",
+    "Wavelength",
+    "Speed"
+   ],
+   "correctIndex": 0,
+   "back": "Frequency",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For EM waves in vacuum, if frequency increases, wavelength:",
+   "options": [
+    "Doubles",
+    "Decreases",
+    "Stays the same",
+    "Increases"
+   ],
+   "correctIndex": 1,
+   "back": "Decreases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 6.1: the frequency of 700 nm red light is:",
+   "options": [
+    "4.29 × 10⁸ Hz",
+    "4.29 × 10⁵ Hz",
+    "7.00 × 10⁻⁷ Hz",
+    "4.29 × 10¹⁴ Hz"
+   ],
+   "correctIndex": 3,
+   "back": "4.29 × 10¹⁴ Hz",
+   "explanation": "f = c/λ = 3 × 10⁸ / 700 × 10⁻⁹ = 4.29 × 10¹⁴ Hz.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 6.2: an FM station at 103.4 MHz has a wavelength of about:",
+   "options": [
+    "2.9 mm",
+    "29 m",
+    "0.29 m",
+    "2.9 m"
+   ],
+   "correctIndex": 3,
+   "back": "2.9 m",
+   "explanation": "λ = c/f = 3 × 10⁸ / 103.4 × 10⁶ ≈ 2.9 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the frequency of an EM wave in vacuum:",
+   "options": [
+    "Leaves wavelength unchanged",
+    "Halves its wavelength",
+    "Doubles its wavelength",
+    "Doubles its speed"
+   ],
+   "correctIndex": 1,
+   "back": "Halves its wavelength",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An EM wave with wavelength 3 m in vacuum has frequency:",
+   "options": [
+    "1 × 10⁶ Hz",
+    "9 × 10⁸ Hz",
+    "1 × 10⁸ Hz",
+    "3 × 10⁸ Hz"
+   ],
+   "correctIndex": 2,
+   "back": "1 × 10⁸ Hz",
+   "explanation": "f = 3 × 10⁸ / 3 = 1 × 10⁸ Hz.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The speed of light is the same for all EM waves in:",
+   "options": [
+    "Water",
+    "Vacuum",
+    "Air only",
+    "Glass"
+   ],
+   "correctIndex": 1,
+   "back": "Vacuum",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Light rays are:",
+   "options": [
+    "Sound waves",
+    "Solid rods of light",
+    "Not real: they show the path of light",
+    "Real beams of matter"
+   ],
+   "correctIndex": 2,
+   "back": "Not real: they show the path of light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Light travels in:",
+   "options": [
+    "Straight lines from its source",
+    "Random directions only",
+    "Curves only",
+    "Circles only"
+   ],
+   "correctIndex": 0,
+   "back": "Straight lines from its source",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object can be seen only when:",
+   "options": [
+    "It makes sound",
+    "It is large",
+    "It is hot",
+    "Light from it enters the eye"
+   ],
+   "correctIndex": 3,
+   "back": "Light from it enters the eye",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Moon is seen because:",
+   "options": [
+    "It produces its own light",
+    "It is hot",
+    "It is magnetic",
+    "It reflects light from the Sun"
+   ],
+   "correctIndex": 3,
+   "back": "It reflects light from the Sun",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A light bulb is seen because:",
+   "options": [
+    "It reflects light only",
+    "It absorbs light",
+    "It is cold",
+    "It is a source of light"
+   ],
+   "correctIndex": 3,
+   "back": "It is a source of light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Light can travel through:",
+   "options": [
+    "Empty space and matter",
+    "Only empty space",
+    "Only matter",
+    "Only metal"
+   ],
+   "correctIndex": 0,
+   "back": "Empty space and matter",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Light is an EM wave with a speed in vacuum of:",
+   "options": [
+    "1.00 m/s",
+    "3.00 × 10⁸ m/s",
+    "3.00 × 10⁴ m/s",
+    "340 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "3.00 × 10⁸ m/s",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The frequency of red light is about:",
+   "options": [
+    "10⁴ Hz",
+    "10⁸ Hz",
+    "10¹⁰ Hz",
+    "4.29 × 10¹⁴ Hz (for 700 nm)"
+   ],
+   "correctIndex": 3,
+   "back": "4.29 × 10¹⁴ Hz (for 700 nm)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2 asks for evidence that light travels in straight lines. Which is evidence?",
+   "options": [
+    "Shadows have sharp edges",
+    "Sound echoes",
+    "Ice floats",
+    "Rainbows form after rain"
+   ],
+   "correctIndex": 0,
+   "back": "Shadows have sharp edges",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Light speed slows down in:",
+   "options": [
+    "Vacuum only",
+    "Matter",
+    "Nothing",
+    "Empty space"
+   ],
+   "correctIndex": 1,
+   "back": "Matter",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light travels fastest in empty space.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light rays are real physical objects.",
+   "back": "False",
+   "explanation": "They are a convenient model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All EM waves travel at 3.00 × 10⁸ m/s in vacuum.",
+   "back": "True",
+   "explanation": "Section 6.3 key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If frequency increases, wavelength decreases in vacuum.",
+   "back": "True",
+   "explanation": "c = λf.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "You see an object only if light from it enters your eyes.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Moon produces its own light.",
+   "back": "False",
+   "explanation": "It reflects light from the Sun.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light travels slower in glass than in vacuum.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light can travel through empty space.",
+   "back": "True",
+   "explanation": "Section 6.3 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In vacuum, light travels at ______ m/s.",
+   "back": "3.00 × 10⁸",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The relation c = λ × ______ links speed, wavelength and frequency.",
+   "back": "f",
+   "explanation": "Equation 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The frequency of 700 nm light is about ______ × 10¹⁴ Hz.",
+   "back": "4.29",
+   "explanation": "Example 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An FM station at 103.4 MHz has a wavelength of about ______ m.",
+   "back": "2.9",
+   "explanation": "Example 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Light rays are used to show the ______ light takes.",
+   "back": "path",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An object is seen when light from it enters the ______.",
+   "back": "eye",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Light travels slowest in ______.",
+   "back": "solids",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Moon is visible because it ______ light from the Sun.",
+   "back": "reflects",
+   "explanation": "Section 6.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use c = λf to explain why higher frequency waves have shorter wavelengths.",
+   "back": "Because c is constant in vacuum, λ = c/f: as f increases, λ must decrease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the wavelength of an FM signal at 103.4 MHz.",
+   "back": "About 2.9 m, from λ = c/f = 3 × 10⁸ / 1.034 × 10⁸.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why can we see the Moon?",
+   "back": "Because it reflects light from the Sun into our eyes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are light rays described as not real?",
+   "back": "They are lines drawn to show the path light takes; light itself is a wave that spreads.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "In which medium does light travel slowest and why?",
+   "back": "In solids, because light interacts with the atoms, slowing it down.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is c in vacuum?",
+   "back": "3.00 × 10⁸ m/s.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is λf equal to?",
+   "back": "c, the speed of the wave.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are light rays?",
+   "back": "Lines that show the path of light; not real.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When can you see an object?",
+   "back": "When light from it enters your eyes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "In what medium does light travel fastest?",
+   "back": "Empty space.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light rays are a model used to show the path of light.",
+   "back": "True",
+   "explanation": "Section 6.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "summary": "Arc lengths, perimeters and areas of segments and sectors. Arc length: for radius r and central angle θ (degrees), s = (θ/360°) × 2πr. Example: θ = 150°, r = 6 cm gives s = 5π cm. Chord length: l = 2r sin(θ/2). Example: r = 8 cm, θ = 120° gives l = 16 sin 60° = 8√3 cm. Sector: a region bounded by two radii and an arc; area = (θ/360°) × πr², perimeter = s + 2r. Segment: region bounded by a chord and an arc; its area = sector area − triangle area = (θ/360°)πr² − ½r² sin θ. Minor and major segments lie on either side of a chord.",
+ "keyPoints": [
+  "Arc length s = (θ/360) × 2πr.",
+  "Chord length l = 2r sin(θ/2).",
+  "Sector area = (θ/360) × πr².",
+  "Segment area = sector − triangle.",
+  "Sector perimeter = arc + 2r."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Arc lengths, perimeters and areas of segments and sectors. Arc length: for radius r and central angle θ (degrees), s = (θ/360°) × 2πr. Example: θ = 150°, r = 6 cm gives s = 5π cm. Chord length: l = 2r sin(θ/2). Example: r = 8 cm, θ = 120° gives l = 16 sin 60° = 8√3 cm. Sector: a region bounded by two radii and an arc; area = (θ/360°) × πr², perimeter = s + 2r. Segment: region bounded by a chord and an arc; its area = sector area − triangle area = (θ/360°)πr² − ½r² sin θ. Minor and major segments lie on either side of a chord."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The arc length for central angle θ and radius r is:",
+   "options": [
+    "θ × r",
+    "(θ/360) × 2πr",
+    "πr²",
+    "2πr"
+   ],
+   "correctIndex": 1,
+   "back": "(θ/360) × 2πr",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The arc length for θ = 150° and r = 6 cm is:",
+   "options": [
+    "150π cm",
+    "10π cm",
+    "5π cm",
+    "6π cm"
+   ],
+   "correctIndex": 2,
+   "back": "5π cm",
+   "explanation": "Example in 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord length for θ = 120° and r = 8 cm is:",
+   "options": [
+    "16√3 cm",
+    "8 cm",
+    "8√3 cm",
+    "16 cm"
+   ],
+   "correctIndex": 2,
+   "back": "8√3 cm",
+   "explanation": "Example in 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord length formula is:",
+   "options": [
+    "l = 2r sin(θ/2)",
+    "l = 2r cos(θ/2)",
+    "l = r²",
+    "l = r sin θ"
+   ],
+   "correctIndex": 0,
+   "back": "l = 2r sin(θ/2)",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a sector with angle θ (degrees) and radius r is:",
+   "options": [
+    "(θ/180)·r",
+    "(θ/360)πr²",
+    "πr²θ",
+    "θ πr"
+   ],
+   "correctIndex": 1,
+   "back": "(θ/360)πr²",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sector of a circle of radius 6 cm and angle 90° has area:",
+   "options": [
+    "3π cm²",
+    "18π cm²",
+    "9π cm²",
+    "36π cm²"
+   ],
+   "correctIndex": 2,
+   "back": "9π cm²",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sector of radius 10 cm and angle 60° has area:",
+   "options": [
+    "10π cm²",
+    "100π cm²",
+    "60π cm²",
+    "(50/3)π cm²"
+   ],
+   "correctIndex": 3,
+   "back": "(50/3)π cm²",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The perimeter of a sector is:",
+   "options": [
+    "2πr",
+    "arc length + 2r",
+    "πr² + 2r",
+    "arc length only"
+   ],
+   "correctIndex": 1,
+   "back": "arc length + 2r",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A segment is the region between:",
+   "options": [
+    "two chords",
+    "a tangent and a radius",
+    "two radii and an arc",
+    "a chord and an arc"
+   ],
+   "correctIndex": 3,
+   "back": "a chord and an arc",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sector is the region between:",
+   "options": [
+    "a chord and a radius",
+    "two tangents",
+    "two radii and an arc",
+    "a chord and an arc"
+   ],
+   "correctIndex": 2,
+   "back": "two radii and an arc",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a segment equals:",
+   "options": [
+    "sector area − triangle area",
+    "sector area + triangle area",
+    "circle area",
+    "triangle area only"
+   ],
+   "correctIndex": 0,
+   "back": "sector area − triangle area",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A semicircle has arc length equal to:",
+   "options": [
+    "πr²",
+    "πr",
+    "2πr",
+    "r"
+   ],
+   "correctIndex": 1,
+   "back": "πr",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadrant (90°) has arc length equal to:",
+   "options": [
+    "2πr",
+    "πr/2",
+    "πr²",
+    "πr"
+   ],
+   "correctIndex": 1,
+   "back": "πr/2",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The arc length for θ = 60° and r = 3 cm is:",
+   "options": [
+    "π cm",
+    "3π cm",
+    "2π cm",
+    "π/3 cm"
+   ],
+   "correctIndex": 0,
+   "back": "π cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The arc length for θ = 90° and r = 4 cm is:",
+   "options": [
+    "4π cm",
+    "π cm",
+    "2π cm",
+    "8π cm"
+   ],
+   "correctIndex": 2,
+   "back": "2π cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord subtending 60° in a circle of radius 10 cm is:",
+   "options": [
+    "10√3 cm",
+    "10 cm",
+    "20 cm",
+    "5 cm"
+   ],
+   "correctIndex": 1,
+   "back": "10 cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord subtending 180° in a circle of radius 5 cm is:",
+   "options": [
+    "10 cm",
+    "5√2 cm",
+    "5 cm",
+    "0 cm"
+   ],
+   "correctIndex": 0,
+   "back": "10 cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a full circle as a sector with θ = 360° is:",
+   "options": [
+    "0",
+    "πr²",
+    "πr",
+    "2πr²"
+   ],
+   "correctIndex": 1,
+   "back": "πr²",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a semicircle of radius r is:",
+   "options": [
+    "πr",
+    "2πr²",
+    "πr²",
+    "πr²/2"
+   ],
+   "correctIndex": 3,
+   "back": "πr²/2",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A minor arc is subtended by an angle that is:",
+   "options": [
+    "less than 180°",
+    "exactly 360°",
+    "greater than 180°",
+    "exactly 90° only"
+   ],
+   "correctIndex": 0,
+   "back": "less than 180°",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A major segment lies on the side of the chord containing:",
+   "options": [
+    "the tangent",
+    "the centre",
+    "the minor arc only",
+    "no centre"
+   ],
+   "correctIndex": 1,
+   "back": "the centre",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sector area for θ = 90° and r = 2 cm is:",
+   "options": [
+    "2π cm²",
+    "π/2 cm²",
+    "π cm²",
+    "4π cm²"
+   ],
+   "correctIndex": 2,
+   "back": "π cm²",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sector area for θ = 45° and r = 4 cm is:",
+   "options": [
+    "8π cm²",
+    "π cm²",
+    "4π cm²",
+    "2π cm²"
+   ],
+   "correctIndex": 3,
+   "back": "2π cm²",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes arc length?",
+   "options": [
+    "the length of a portion of the circumference",
+    "the area of a sector",
+    "the radius",
+    "a chord length"
+   ],
+   "correctIndex": 0,
+   "back": "the length of a portion of the circumference",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a sector?",
+   "options": [
+    "the circle centre",
+    "a pie-shaped region of a circle",
+    "a line touching once",
+    "a band between two chords"
+   ],
+   "correctIndex": 1,
+   "back": "a pie-shaped region of a circle",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a segment?",
+   "options": [
+    "a region outside the circle",
+    "a region between two radii",
+    "a region cut off by a chord",
+    "a tangent line"
+   ],
+   "correctIndex": 2,
+   "back": "a region cut off by a chord",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arc length is proportional to the central angle.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The chord length for θ = 120° is 8√3 cm for r = 8 cm.",
+   "back": "True",
+   "explanation": "Example in 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area of a segment is the sector area plus the triangle area.",
+   "back": "False",
+   "explanation": "It is the sector minus the triangle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sector of 90° is a quarter of the circle.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The perimeter of a sector includes two radii.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The arc length for θ = 150° and r = 6 cm is ______π cm.",
+   "back": "5",
+   "explanation": "Example in 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The chord length of θ = 120° and r = 8 cm is ______√3 cm.",
+   "back": "8",
+   "explanation": "Example in 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sector area formula is (θ/360) × ______.",
+   "back": "πr²",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the arc length of a 150° arc in a circle of radius 6 cm.",
+   "back": "s = (150/360) × 12π = 5π cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the chord length for θ = 120° in a circle of radius 8 cm.",
+   "back": "2 × 8 × sin 60° = 8√3 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the area of a 90° sector of radius 6 cm.",
+   "back": "(90/360) × π × 36 = 9π cm².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is arc length?",
+   "back": "s = (θ/360) × 2πr.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a segment?",
+   "back": "the region between a chord and an arc.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The arc length for θ = 60° and r = 9 cm is:",
+   "options": [
+    "6π cm",
+    "9π cm",
+    "π cm",
+    "3π cm"
+   ],
+   "correctIndex": 3,
+   "back": "3π cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The arc length for θ = 270° and r = 2 cm is:",
+   "options": [
+    "π cm",
+    "6π cm",
+    "2π cm",
+    "3π cm"
+   ],
+   "correctIndex": 3,
+   "back": "3π cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sector area for θ = 120° and r = 3 cm is:",
+   "options": [
+    "9π cm²",
+    "π cm²",
+    "3π cm²",
+    "6π cm²"
+   ],
+   "correctIndex": 2,
+   "back": "3π cm²",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord length for θ = 60° and r = 6 cm is:",
+   "options": [
+    "12 cm",
+    "6 cm",
+    "6√3 cm",
+    "3 cm"
+   ],
+   "correctIndex": 1,
+   "back": "6 cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The chord length for θ = 90° and r = 5 cm is:",
+   "options": [
+    "5 cm",
+    "10 cm",
+    "5√2 cm",
+    "5√3 cm"
+   ],
+   "correctIndex": 2,
+   "back": "5√2 cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The perimeter of a 90° sector of radius 4 cm is:",
+   "options": [
+    "2π + 8 cm",
+    "8π cm",
+    "2π cm",
+    "4π + 8 cm"
+   ],
+   "correctIndex": 0,
+   "back": "2π + 8 cm",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "For the same angle, a larger radius gives a longer arc.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A segment area is always larger than its sector area.",
+   "back": "False",
+   "explanation": "Segment = sector minus triangle, so it is smaller.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Segment area = sector area minus ______ area.",
+   "back": "triangle",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the segment area formula.",
+   "back": "(θ/360)πr² − ½r² sin θ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the perimeter of a sector?",
+   "back": "arc length plus two radii.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

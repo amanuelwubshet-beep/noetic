@@ -1,0 +1,654 @@
+{
+ "summary": "Physics in communication. Communication transfers information from one point to another through a medium. Wired systems use wires and optical fibres; wireless systems use radio waves, microwaves and infrared, as in satellite and ground-wave communication. All communication technologies require physics: electromagnetic theory (radio, microwaves, infrared and visible light), electricity and magnetism, circuits, electronics, and wave phenomena such as reflection, diffraction, refraction, interference and wave propagation. Physics underlies telephones, mobile phones and computers.",
+ "keyPoints": [
+  "Communication = transfer of information through a medium.",
+  "Wired: wires and optical fibres; wireless: radio, microwave, infrared.",
+  "Electromagnetic theory explains radio, microwaves and optical fibre communication.",
+  "Wave phenomena (reflection, refraction, diffraction, interference) are central."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Physics in communication. Communication transfers information from one point to another through a medium. Wired systems use wires and optical fibres; wireless systems use radio waves, microwaves and infrared, as in satellite and ground-wave communication. All communication technologies require physics: electromagnetic theory (radio, microwaves, infrared and visible light), electricity and magnetism, circuits, electronics, and wave phenomena such as reflection, diffraction, refraction, interference and wave propagation. Physics underlies telephones, mobile phones and computers."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Communication is defined as:",
+   "options": [
+    "measuring temperature",
+    "transferring information from one point to another",
+    "creating art",
+    "storing food"
+   ],
+   "correctIndex": 1,
+   "back": "transferring information from one point to another",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A medium of transmission is:",
+   "options": [
+    "a food",
+    "a book",
+    "the path through which information travels",
+    "a type of rock"
+   ],
+   "correctIndex": 2,
+   "back": "the path through which information travels",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A wired communication system uses:",
+   "options": [
+    "satellites only",
+    "wires and optical fibres",
+    "radio waves only",
+    "microwaves only"
+   ],
+   "correctIndex": 1,
+   "back": "wires and optical fibres",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Wireless communication uses:",
+   "options": [
+    "paper only",
+    "glass rods only",
+    "radio waves, microwaves and infrared waves",
+    "copper wires only"
+   ],
+   "correctIndex": 2,
+   "back": "radio waves, microwaves and infrared waves",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Satellite communication is an example of:",
+   "options": [
+    "no communication",
+    "wired communication",
+    "wireless communication",
+    "manual communication"
+   ],
+   "correctIndex": 2,
+   "back": "wireless communication",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Optical fibre communication uses:",
+   "options": [
+    "light signals in glass fibres",
+    "sound through metal",
+    "heat through copper",
+    "current through water"
+   ],
+   "correctIndex": 0,
+   "back": "light signals in glass fibres",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electromagnetic theory is crucial to understanding:",
+   "options": [
+    "radio waves, microwaves, infrared and visible light",
+    "only nuclear decay",
+    "only sound",
+    "only gravity"
+   ],
+   "correctIndex": 0,
+   "back": "radio waves, microwaves, infrared and visible light",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Wave phenomena important for communication include:",
+   "options": [
+    "only freezing",
+    "only melting",
+    "reflection, refraction, diffraction and interference",
+    "only colour changes"
+   ],
+   "correctIndex": 2,
+   "back": "reflection, refraction, diffraction and interference",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "All forms of communication technology demand:",
+   "options": [
+    "knowledge of cooking only",
+    "knowledge of poetry only",
+    "knowledge of physics",
+    "knowledge of sports only"
+   ],
+   "correctIndex": 2,
+   "back": "knowledge of physics",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The physics needed depends on:",
+   "options": [
+    "the owner’s name",
+    "the price of the device",
+    "the type of message and the medium of transmission",
+    "the colour of the device"
+   ],
+   "correctIndex": 2,
+   "back": "the type of message and the medium of transmission",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Telephones, cell-phones, mobiles and computers are examples of:",
+   "options": [
+    "building materials",
+    "food processors",
+    "communication technologies",
+    "clothing"
+   ],
+   "correctIndex": 2,
+   "back": "communication technologies",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radio waves belong to the:",
+   "options": [
+    "heat spectrum only",
+    "electromagnetic spectrum",
+    "pressure spectrum only",
+    "sound spectrum only"
+   ],
+   "correctIndex": 1,
+   "back": "electromagnetic spectrum",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infrared waves are used in:",
+   "options": [
+    "weaving cloth only",
+    "polishing metal only",
+    "wireless communication and remote controls",
+    "cooking grain only"
+   ],
+   "correctIndex": 2,
+   "back": "wireless communication and remote controls",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Visible light is used in:",
+   "options": [
+    "magnetic levitation",
+    "fibre optic communication",
+    "sound amplification",
+    "heat engines"
+   ],
+   "correctIndex": 1,
+   "back": "fibre optic communication",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electricity and magnetism are important because they:",
+   "options": [
+    "cause rain",
+    "change colour only",
+    "cause sleep",
+    "explain how signals are generated and carried"
+   ],
+   "correctIndex": 3,
+   "back": "explain how signals are generated and carried",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Diffraction” is the:",
+   "options": [
+    "reflection of waves",
+    "bending of waves around obstacles or openings",
+    "freezing of waves",
+    "absorption of waves"
+   ],
+   "correctIndex": 1,
+   "back": "bending of waves around obstacles or openings",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Refraction” is the:",
+   "options": [
+    "absorption by a black body",
+    "reflection from a mirror",
+    "diffusion in a gas",
+    "bending of waves when they change medium"
+   ],
+   "correctIndex": 3,
+   "back": "bending of waves when they change medium",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Interference” is the:",
+   "options": [
+    "freezing of liquid",
+    "absorption of light by air",
+    "superposition of two or more waves",
+    "emission of heat"
+   ],
+   "correctIndex": 2,
+   "back": "superposition of two or more waves",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Reflection” is the:",
+   "options": [
+    "bouncing back of a wave from a surface",
+    "freezing of a wave",
+    "mixing of waves",
+    "bending of a wave"
+   ],
+   "correctIndex": 0,
+   "back": "bouncing back of a wave from a surface",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Propagation” of a wave means:",
+   "options": [
+    "its storage",
+    "its destruction",
+    "its travel through a medium",
+    "its colour change"
+   ],
+   "correctIndex": 2,
+   "back": "its travel through a medium",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Microwaves are part of:",
+   "options": [
+    "the electromagnetic spectrum",
+    "the mechanical waves group only",
+    "the sound spectrum",
+    "the seismic waves group"
+   ],
+   "correctIndex": 0,
+   "back": "the electromagnetic spectrum",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wireless communication”?",
+   "options": [
+    "transfer with wires only",
+    "handwriting only",
+    "transfer of information without wires",
+    "face to face speech only"
+   ],
+   "correctIndex": 2,
+   "back": "transfer of information without wires",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ground wave communication”?",
+   "options": [
+    "wireless communication along the ground surface",
+    "wired communication",
+    "sky communication only",
+    "hand signals"
+   ],
+   "correctIndex": 0,
+   "back": "wireless communication along the ground surface",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “receiver”?",
+   "options": [
+    "the device that gets the message",
+    "the battery",
+    "the medium",
+    "the device sending the message"
+   ],
+   "correctIndex": 0,
+   "back": "the device that gets the message",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transmitter”?",
+   "options": [
+    "the screen only",
+    "the device that sends the message",
+    "the device that gets the message",
+    "the cable only"
+   ],
+   "correctIndex": 1,
+   "back": "the device that sends the message",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bandwidth”?",
+   "options": [
+    "range of frequencies a channel carries",
+    "weight of a cable",
+    "size of a phone",
+    "colour of a signal"
+   ],
+   "correctIndex": 0,
+   "back": "range of frequencies a channel carries",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “modulation”?",
+   "options": [
+    "stopping a wave",
+    "varying a carrier wave to carry information",
+    "burning a wave",
+    "freezing a wave"
+   ],
+   "correctIndex": 1,
+   "back": "varying a carrier wave to carry information",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnetic spectrum”?",
+   "options": [
+    "range of all electromagnetic waves",
+    "range of heat only",
+    "range of water depth",
+    "range of sound only"
+   ],
+   "correctIndex": 0,
+   "back": "range of all electromagnetic waves",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “communication system classification”?",
+   "options": [
+    "wired or wireless based on medium",
+    "colour or size",
+    "taste or smell",
+    "price or weight"
+   ],
+   "correctIndex": 0,
+   "back": "wired or wireless based on medium",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “physics in communication”?",
+   "options": [
+    "application of physics to cooking",
+    "application of physics to transmit information",
+    "application of physics to sport",
+    "application of physics to poetry"
+   ],
+   "correctIndex": 1,
+   "back": "application of physics to transmit information",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unit summary: physics influences modern sciences”?",
+   "options": [
+    "physics arose from cooking",
+    "physics arose from art",
+    "many modern sciences arose from physics",
+    "physics arose from sport"
+   ],
+   "correctIndex": 2,
+   "back": "many modern sciences arose from physics",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “astronomers’ tools”?",
+   "options": [
+    "cooking methods",
+    "sports rules",
+    "farming tools",
+    "physics of light, atomic physics and Newtonian mechanics"
+   ],
+   "correctIndex": 3,
+   "back": "physics of light, atomic physics and Newtonian mechanics",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “geologists’ physics”?",
+   "options": [
+    "sports and music",
+    "cooking, painting and singing",
+    "force, optics, heat flow, electricity and fluid flow",
+    "gardening"
+   ],
+   "correctIndex": 2,
+   "back": "force, optics, heat flow, electricity and fluid flow",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “role of physicists”?",
+   "options": [
+    "cook food",
+    "sell goods",
+    "discover laws and develop measurement methods",
+    "drive buses"
+   ],
+   "correctIndex": 2,
+   "back": "discover laws and develop measurement methods",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “role of engineers”?",
+   "options": [
+    "write novels",
+    "teach singing",
+    "paint pictures",
+    "apply physics to design and build devices"
+   ],
+   "correctIndex": 3,
+   "back": "apply physics to design and build devices",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “civil engineering physics”?",
+   "options": [
+    "colour and taste",
+    "forces, tension, elasticity and vibration",
+    "flavour, smell and texture",
+    "melody and rhythm"
+   ],
+   "correctIndex": 1,
+   "back": "forces, tension, elasticity and vibration",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current technology without physics”?",
+   "options": [
+    "would be faster",
+    "would be coloured",
+    "would be cheaper",
+    "would not exist"
+   ],
+   "correctIndex": 3,
+   "back": "would not exist",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “medical physics”?",
+   "options": [
+    "application of physics to music",
+    "application of physics to medicine",
+    "application of physics to sport",
+    "application of physics to fashion"
+   ],
+   "correctIndex": 1,
+   "back": "application of physics to medicine",
+   "explanation": "Unit 1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wireless communication uses optical fibres.",
+   "back": "False",
+   "explanation": "Optical fibres are wired.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Satellite communication is wireless.",
+   "back": "True",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Interference is the superposition of waves.",
+   "back": "True",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Refraction is the bending of waves when they change ______.",
+   "back": "medium",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Microwaves belong to the ______ spectrum.",
+   "back": "electromagnetic",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a medium of transmission?",
+   "back": "the path through which information is sent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is diffraction?",
+   "back": "the bending of waves around obstacles or openings.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a wired and one of a wireless communication system.",
+   "back": "wired: optical fibre cable; wireless: satellite (any valid pair).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is electromagnetic theory central to optical fibre and wireless communication?",
+   "back": "It explains the radio, microwave, infrared and visible light used to carry information.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which wave is used in wireless communication and is part of the EM spectrum?",
+   "options": [
+    "sound waves",
+    "water waves",
+    "radio waves",
+    "seismic waves"
+   ],
+   "correctIndex": 2,
+   "back": "radio waves",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which phenomenon is bending of waves when entering a new medium?",
+   "options": [
+    "diffraction only",
+    "reflection",
+    "absorption",
+    "refraction"
+   ],
+   "correctIndex": 3,
+   "back": "refraction",
+   "explanation": "Section 1.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which phenomenon is the bouncing back of waves from a surface?",
+   "options": [
+    "refraction",
+    "diffraction",
+    "interference",
+    "reflection"
+   ],
+   "correctIndex": 3,
+   "back": "reflection",
+   "explanation": "Section 1.5.",
+   "difficulty": "easy"
+  }
+ ]
+}

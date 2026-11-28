@@ -1,0 +1,654 @@
+{
+ "summary": "Magnetic field lines. Field lines are imaginary lines representing magnetic fields; line density indicates field strength; the direction at a point is tangent to the line and a small compass follows it. Field lines never cross, emerge from the north pole and enter the south pole, and form closed loops (no beginning or end, unlike electric field lines). Iron filings align along field lines around a bar magnet, between opposite poles (N–S) and between like poles (N–N). Exercise 4.2 asks learners to define field lines and state their properties; the statement that lines are denser where the field is stronger is true.",
+ "keyPoints": [
+  "Field line density indicates field strength.",
+  "Field lines never cross.",
+  "Field lines form closed loops; they emerge from N and enter S.",
+  "Direction of field = tangent to field line."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Magnetic field lines. Field lines are imaginary lines representing magnetic fields; line density indicates field strength; the direction at a point is tangent to the line and a small compass follows it. Field lines never cross, emerge from the north pole and enter the south pole, and form closed loops (no beginning or end, unlike electric field lines). Iron filings align along field lines around a bar magnet, between opposite poles (N–S) and between like poles (N–N). Exercise 4.2 asks learners to define field lines and state their properties; the statement that lines are denser where the field is stronger is true."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines are: #1",
+   "options": [
+    "lines of heat",
+    "real physical wires",
+    "imaginary lines used to represent magnetic fields",
+    "lines of mass"
+   ],
+   "correctIndex": 2,
+   "back": "imaginary lines used to represent magnetic fields",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of field lines indicates:",
+   "options": [
+    "the strength of the magnetic field",
+    "the colour of the field",
+    "the temperature",
+    "the mass of the magnet"
+   ],
+   "correctIndex": 0,
+   "back": "the strength of the magnetic field",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines can never:",
+   "options": [
+    "point in a direction",
+    "be drawn",
+    "be closed loops",
+    "cross each other"
+   ],
+   "correctIndex": 3,
+   "back": "cross each other",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines emerge from the:",
+   "options": [
+    "north pole and enter the south pole outside the magnet",
+    "south pole only",
+    "middle only",
+    "edges only"
+   ],
+   "correctIndex": 0,
+   "back": "north pole and enter the south pole outside the magnet",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inside a magnet, field lines travel:",
+   "options": [
+    "from north to south",
+    "nowhere",
+    "from the south pole to the north pole",
+    "in circles outside"
+   ],
+   "correctIndex": 2,
+   "back": "from the south pole to the north pole",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines are: #2",
+   "options": [
+    "lines with a fixed start only",
+    "continuous closed loops with no beginning or end",
+    "random lines",
+    "open lines starting at N and ending at S"
+   ],
+   "correctIndex": 1,
+   "back": "continuous closed loops with no beginning or end",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unlike electric field lines, magnetic field lines:",
+   "options": [
+    "never exist",
+    "are always straight",
+    "form closed loops",
+    "start at positive charges and end at negative charges"
+   ],
+   "correctIndex": 2,
+   "back": "form closed loops",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the magnetic field at a point is:",
+   "options": [
+    "away from the magnet",
+    "tangent to the field line at that point",
+    "perpendicular to the field line",
+    "random"
+   ],
+   "correctIndex": 1,
+   "back": "tangent to the field line at that point",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Iron filings sprinkled around a bar magnet:",
+   "options": [
+    "align along the field lines",
+    "fall to the ground",
+    "melt",
+    "repel each other"
+   ],
+   "correctIndex": 0,
+   "back": "align along the field lines",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines between two like poles (N–N):",
+   "options": [
+    "repel and bend away from the gap",
+    "are absent",
+    "attract into a straight line",
+    "form closed loops only"
+   ],
+   "correctIndex": 0,
+   "back": "repel and bend away from the gap",
+   "explanation": "Figure 4.4c.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines between opposite poles (N–S):",
+   "options": [
+    "connect the poles in a looping pattern",
+    "repel",
+    "are parallel always",
+    "never connect"
+   ],
+   "correctIndex": 0,
+   "back": "connect the poles in a looping pattern",
+   "explanation": "Figure 4.4b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.2 item 2: magnetic field lines are denser where the field is stronger. This is:",
+   "options": [
+    "undefined",
+    "True",
+    "partly true",
+    "False"
+   ],
+   "correctIndex": 1,
+   "back": "True",
+   "explanation": "Exercise 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.2 item 4: which is true of magnetic field lines?",
+   "options": [
+    "none",
+    "all of the above (closed loops, never intersect, crowded near poles)",
+    "only closed loops",
+    "only never intersect"
+   ],
+   "correctIndex": 1,
+   "back": "all of the above (closed loops, never intersect, crowded near poles)",
+   "explanation": "Exercise 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines show both:",
+   "options": [
+    "only magnitude",
+    "neither",
+    "only direction",
+    "direction and magnitude at any point"
+   ],
+   "correctIndex": 3,
+   "back": "direction and magnitude at any point",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass placed in a magnetic field points:",
+   "options": [
+    "opposite to the field line",
+    "in the direction of the field line",
+    "randomly",
+    "perpendicular to the field"
+   ],
+   "correctIndex": 1,
+   "back": "in the direction of the field line",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Closer field lines indicate:",
+   "options": [
+    "a weaker field",
+    "a constant field",
+    "a stronger field",
+    "no field"
+   ],
+   "correctIndex": 2,
+   "back": "a stronger field",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 4.6 compares magnetic and electric field lines. The key difference is:",
+   "options": [
+    "magnetic lines form closed loops; electric lines start and end on charges",
+    "there is no difference",
+    "electric lines form loops",
+    "magnetic lines start on charges"
+   ],
+   "correctIndex": 0,
+   "back": "magnetic lines form closed loops; electric lines start and end on charges",
+   "explanation": "Figure 4.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field pattern”?",
+   "options": [
+    "arrangement of cells",
+    "arrangement of atoms",
+    "arrangement of field lines",
+    "arrangement of electrons"
+   ],
+   "correctIndex": 2,
+   "back": "arrangement of field lines",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tangent”?",
+   "options": [
+    "a line parallel to the axis",
+    "a line crossing a curve twice",
+    "a line touching a curve at one point",
+    "a line through the origin"
+   ],
+   "correctIndex": 2,
+   "back": "a line touching a curve at one point",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closed curve”?",
+   "options": [
+    "a curve with two ends",
+    "a straight line",
+    "a spiral with no end",
+    "a curve with no ends"
+   ],
+   "correctIndex": 3,
+   "back": "a curve with no ends",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “imaginary lines”?",
+   "options": [
+    "real metal bars",
+    "lines used for visualisation",
+    "real wires",
+    "real water channels"
+   ],
+   "correctIndex": 1,
+   "back": "lines used for visualisation",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field visualisation”?",
+   "options": [
+    "measuring mass",
+    "measuring colour",
+    "measuring time",
+    "drawing lines to show field direction and strength"
+   ],
+   "correctIndex": 3,
+   "back": "drawing lines to show field direction and strength",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “N–N field pattern”?",
+   "options": [
+    "no interaction",
+    "repulsion between like poles",
+    "gravity",
+    "attraction between opposite poles"
+   ],
+   "correctIndex": 1,
+   "back": "repulsion between like poles",
+   "explanation": "Figure 4.4c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “N–S field pattern”?",
+   "options": [
+    "attraction between opposite poles",
+    "repulsion between like poles",
+    "no interaction",
+    "electric discharge"
+   ],
+   "correctIndex": 0,
+   "back": "attraction between opposite poles",
+   "explanation": "Figure 4.4b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “strength of the field”?",
+   "options": [
+    "proportional to distance between lines",
+    "inversely proportional to colour",
+    "independent of lines",
+    "proportional to closeness of lines"
+   ],
+   "correctIndex": 3,
+   "back": "proportional to closeness of lines",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform field”?",
+   "options": [
+    "field has no direction",
+    "field lines cross",
+    "field lines are parallel and evenly spaced",
+    "field lines are random"
+   ],
+   "correctIndex": 2,
+   "back": "field lines are parallel and evenly spaced",
+   "explanation": "Section 4.2 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field line direction on a bar magnet”?",
+   "options": [
+    "inside from N to S",
+    "outside from S to N",
+    "outside from N to S",
+    "random"
+   ],
+   "correctIndex": 2,
+   "back": "outside from N to S",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic flux”?",
+   "options": [
+    "total number of field lines passing an area",
+    "energy per time",
+    "mass per area",
+    "charge per mass"
+   ],
+   "correctIndex": 0,
+   "back": "total number of field lines passing an area",
+   "explanation": "Section 4.2 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closed magnetic loop”?",
+   "options": [
+    "field lines that stop",
+    "field lines that cross",
+    "field lines ending at charges",
+    "field lines forming complete loops"
+   ],
+   "correctIndex": 3,
+   "back": "field lines forming complete loops",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric field lines”?",
+   "options": [
+    "never start",
+    "are circular",
+    "start at positive charges and end at negative charges",
+    "form closed loops always"
+   ],
+   "correctIndex": 2,
+   "back": "start at positive charges and end at negative charges",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pole concentration”?",
+   "options": [
+    "field lines crowd near the poles",
+    "field lines spread away from poles",
+    "lines only in the middle",
+    "no lines near poles"
+   ],
+   "correctIndex": 0,
+   "back": "field lines crowd near the poles",
+   "explanation": "Exercise 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field line spacing”?",
+   "options": [
+    "indicator of mass",
+    "indicator of field strength",
+    "indicator of time",
+    "indicator of colour"
+   ],
+   "correctIndex": 1,
+   "back": "indicator of field strength",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “iron filing alignment”?",
+   "options": [
+    "filings fall vertically",
+    "filings stick randomly",
+    "filings line up along lines of the field",
+    "filings melt"
+   ],
+   "correctIndex": 2,
+   "back": "filings line up along lines of the field",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field line continuity”?",
+   "options": [
+    "field lines stop at poles",
+    "field lines have no breaks",
+    "field lines have breaks at poles",
+    "field lines cross poles"
+   ],
+   "correctIndex": 1,
+   "back": "field lines have no breaks",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic field representation”?",
+   "options": [
+    "use of numbers only",
+    "use of lines to show field",
+    "use of text only",
+    "use of pictures of animals"
+   ],
+   "correctIndex": 1,
+   "back": "use of lines to show field",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bar magnet field”?",
+   "options": [
+    "field from a wire",
+    "field from a neon sign",
+    "field from a battery",
+    "field pattern shown by iron filings"
+   ],
+   "correctIndex": 3,
+   "back": "field pattern shown by iron filings",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic line crossing”?",
+   "options": [
+    "allowed only at the poles",
+    "allowed everywhere",
+    "allowed in air only",
+    "not allowed"
+   ],
+   "correctIndex": 3,
+   "back": "not allowed",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compass needle direction”?",
+   "options": [
+    "across the field line",
+    "opposite the field line",
+    "random",
+    "along the field line"
+   ],
+   "correctIndex": 3,
+   "back": "along the field line",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field line arrows”?",
+   "options": [
+    "show direction from N to S outside the magnet",
+    "show temperature",
+    "show mass",
+    "show charge"
+   ],
+   "correctIndex": 0,
+   "back": "show direction from N to S outside the magnet",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “field tangent property”?",
+   "options": [
+    "field direction is across the line",
+    "field direction is random",
+    "field direction is along the line at each point",
+    "field direction is zero"
+   ],
+   "correctIndex": 2,
+   "back": "field direction is along the line at each point",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines can cross each other.",
+   "back": "False",
+   "explanation": "They never cross.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines form closed loops.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The density of field lines shows the field strength.",
+   "back": "True",
+   "explanation": "Section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines start on north poles and end on the same north pole.",
+   "back": "False",
+   "explanation": "They leave N and enter S outside the magnet.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic field lines emerge from the north pole and enter the ______ pole.",
+   "back": "south",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The direction of the field at a point is ______ to the field line.",
+   "back": "tangent",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are magnetic field lines?",
+   "back": "imaginary lines representing the magnetic field direction and strength.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State two properties of magnetic field lines.",
+   "back": "they never cross; they form closed loops; denser lines mean stronger field (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do magnetic and electric field lines differ?",
+   "back": "magnetic lines are closed loops; electric lines start on positive and end on negative charges.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field line property explains why a compass aligns with the field?",
+   "options": [
+    "the lines are straight",
+    "the lines are dense",
+    "the direction is tangent to the field line",
+    "the lines cross"
+   ],
+   "correctIndex": 2,
+   "back": "the direction is tangent to the field line",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

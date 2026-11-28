@@ -1,0 +1,668 @@
+{
+ "summary": "Transistors and their applications. A transistor (bipolar junction transistor, BJT) is a three-terminal, two-junction semiconductor device used to amplify or switch signals by controlling electron flow. NPN has P between two N regions; PNP has N between two P regions. The emitter is heavily doped and supplies carriers; the base is thin and lightly doped; the collector is moderately doped and larger, collecting carriers. The arrow on the emitter shows conventional current direction. For amplification, the base–emitter junction is forward biased and the collector–base junction reverse biased; the collector current is roughly β times the base current, giving current gain β = Ic/Ib.",
+ "keyPoints": [
+  "BJT: three-terminal, two-junction device for amplification or switching.",
+  "NPN: P between two N regions; PNP: N between two P regions.",
+  "Emitter heavily doped; base thin and lightly doped; collector moderately doped.",
+  "Current gain β = Ic / Ib."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Transistors and their applications. A transistor (bipolar junction transistor, BJT) is a three-terminal, two-junction semiconductor device used to amplify or switch signals by controlling electron flow. NPN has P between two N regions; PNP has N between two P regions. The emitter is heavily doped and supplies carriers; the base is thin and lightly doped; the collector is moderately doped and larger, collecting carriers. The arrow on the emitter shows conventional current direction. For amplification, the base–emitter junction is forward biased and the collector–base junction reverse biased; the collector current is roughly β times the base current, giving current gain β = Ic/Ib."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A transistor is used to:",
+   "options": [
+    "generate magnetism",
+    "store electrical charge only",
+    "amplify or switch electronic signals",
+    "rectify AC only"
+   ],
+   "correctIndex": 2,
+   "back": "amplify or switch electronic signals",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bipolar junction transistor (BJT) has:",
+   "options": [
+    "four terminals",
+    "three terminals and two junctions",
+    "no junctions",
+    "two terminals and one junction"
+   ],
+   "correctIndex": 1,
+   "back": "three terminals and two junctions",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An NPN transistor has:",
+   "options": [
+    "a P-type region sandwiched between two N-type regions",
+    "an insulator base",
+    "an N-type region between two P regions",
+    "a metal base"
+   ],
+   "correctIndex": 0,
+   "back": "a P-type region sandwiched between two N-type regions",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A PNP transistor has:",
+   "options": [
+    "an N-type region sandwiched between two P-type regions",
+    "an insulator collector",
+    "a P-type region between two N regions",
+    "a metal emitter"
+   ],
+   "correctIndex": 0,
+   "back": "an N-type region sandwiched between two P-type regions",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The middle region of a transistor is called the:",
+   "options": [
+    "emitter",
+    "gate",
+    "base",
+    "collector"
+   ],
+   "correctIndex": 2,
+   "back": "base",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The emitter is:",
+   "options": [
+    "insulating",
+    "a metal",
+    "lightly doped and thin",
+    "heavily doped and supplies charge carriers"
+   ],
+   "correctIndex": 3,
+   "back": "heavily doped and supplies charge carriers",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The base is:",
+   "options": [
+    "metal",
+    "insulator",
+    "lightly doped and very thin",
+    "heavily doped and large"
+   ],
+   "correctIndex": 2,
+   "back": "lightly doped and very thin",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The collector is:",
+   "options": [
+    "insulating",
+    "moderately doped and slightly larger than base and emitter",
+    "heavily doped and tiny",
+    "lightly doped and thin"
+   ],
+   "correctIndex": 1,
+   "back": "moderately doped and slightly larger than base and emitter",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The arrow in a transistor symbol is placed on:",
+   "options": [
+    "the base",
+    "the case",
+    "the emitter, in the direction of conventional current",
+    "the collector"
+   ],
+   "correctIndex": 2,
+   "back": "the emitter, in the direction of conventional current",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transistor terminals are labelled:",
+   "options": [
+    "X, Y and Z",
+    "P, N and G",
+    "A, B and C",
+    "E, B and C"
+   ],
+   "correctIndex": 3,
+   "back": "E, B and C",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Current gain β is defined as:",
+   "options": [
+    "Ib / Ic",
+    "Ic / Ib",
+    "Ic × Ib",
+    "Ie / Ic"
+   ],
+   "correctIndex": 1,
+   "back": "Ic / Ib",
+   "explanation": "Section 5.4 (gain).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If Ib = 0.1 mA and β = 100, then Ic equals:",
+   "options": [
+    "1 mA",
+    "10 mA",
+    "0.1 mA",
+    "100 mA"
+   ],
+   "correctIndex": 1,
+   "back": "10 mA",
+   "explanation": "Section 5.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For amplification in an NPN transistor, the base–emitter junction is:",
+   "options": [
+    "short-circuited",
+    "open",
+    "forward biased",
+    "reverse biased"
+   ],
+   "correctIndex": 2,
+   "back": "forward biased",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For amplification, the collector–base junction is:",
+   "options": [
+    "open",
+    "reverse biased",
+    "short-circuited",
+    "forward biased"
+   ],
+   "correctIndex": 1,
+   "back": "reverse biased",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A transistor is described as a three-terminal, two-junction device because:",
+   "options": [
+    "it has emitter, base and collector and two P–N junctions",
+    "it has two resistors",
+    "it has three diodes",
+    "it has two magnets"
+   ],
+   "correctIndex": 0,
+   "back": "it has emitter, base and collector and two P–N junctions",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transistors are classified into:",
+   "options": [
+    "A and B",
+    "P and Q",
+    "BJT and FET",
+    "AC and DC"
+   ],
+   "correctIndex": 2,
+   "back": "BJT and FET",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In this section, the transistors studied are:",
+   "options": [
+    "bipolar junction transistors (BJT)",
+    "vacuum tubes",
+    "field effect transistors only",
+    "relays"
+   ],
+   "correctIndex": 0,
+   "back": "bipolar junction transistors (BJT)",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A small base current controls:",
+   "options": [
+    "no collector current",
+    "a large collector current",
+    "the emitter only",
+    "a large base current"
+   ],
+   "correctIndex": 1,
+   "back": "a large collector current",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Varying voltages on the three terminals controls:",
+   "options": [
+    "light only",
+    "current flow through the transistor",
+    "heat only",
+    "magnetic field only"
+   ],
+   "correctIndex": 1,
+   "back": "current flow through the transistor",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “amplification”?",
+   "options": [
+    "increase of signal strength",
+    "removal of signal",
+    "no change",
+    "decrease of signal strength"
+   ],
+   "correctIndex": 0,
+   "back": "increase of signal strength",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “switching”?",
+   "options": [
+    "heating only",
+    "steady current",
+    "zero resistance",
+    "turning current on or off"
+   ],
+   "correctIndex": 3,
+   "back": "turning current on or off",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emitter function”?",
+   "options": [
+    "blocks carriers",
+    "collects carriers",
+    "supplies charge carriers",
+    "stores carriers"
+   ],
+   "correctIndex": 2,
+   "back": "supplies charge carriers",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collector function”?",
+   "options": [
+    "stores carriers",
+    "collects charge carriers",
+    "supplies carriers",
+    "blocks carriers"
+   ],
+   "correctIndex": 1,
+   "back": "collects charge carriers",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “base function”?",
+   "options": [
+    "blocks current only",
+    "controls carrier flow between emitter and collector",
+    "collects current only",
+    "supplies current only"
+   ],
+   "correctIndex": 1,
+   "back": "controls carrier flow between emitter and collector",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heavily doped”?",
+   "options": [
+    "high impurity concentration",
+    "low impurity concentration",
+    "pure material",
+    "no impurity"
+   ],
+   "correctIndex": 0,
+   "back": "high impurity concentration",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lightly doped”?",
+   "options": [
+    "high impurity concentration",
+    "low impurity concentration",
+    "insulator",
+    "metal"
+   ],
+   "correctIndex": 1,
+   "back": "low impurity concentration",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “NPN symbol”?",
+   "options": [
+    "no arrow",
+    "arrow on emitter pointing outward",
+    "arrow on collector",
+    "arrow inward on base"
+   ],
+   "correctIndex": 1,
+   "back": "arrow on emitter pointing outward",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “PNP symbol”?",
+   "options": [
+    "arrow on collector",
+    "no arrow",
+    "arrow on emitter pointing inward",
+    "arrow outward on base"
+   ],
+   "correctIndex": 2,
+   "back": "arrow on emitter pointing inward",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bipolar”?",
+   "options": [
+    "involves only protons",
+    "involves both electrons and holes",
+    "involves only electrons",
+    "involves magnets"
+   ],
+   "correctIndex": 1,
+   "back": "involves both electrons and holes",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “FET”?",
+   "options": [
+    "fixed electron transfer",
+    "field effect transistor",
+    "field electron tube",
+    "fast electronic transistor"
+   ],
+   "correctIndex": 1,
+   "back": "field effect transistor",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transistor in radio”?",
+   "options": [
+    "magnet",
+    "amplifier of weak signals",
+    "heater",
+    "rectifier of AC"
+   ],
+   "correctIndex": 1,
+   "back": "amplifier of weak signals",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transistor as switch”?",
+   "options": [
+    "continuous amplification only",
+    "magnetic only",
+    "on and off control of current",
+    "heating only"
+   ],
+   "correctIndex": 2,
+   "back": "on and off control of current",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current flow control”?",
+   "options": [
+    "no control",
+    "random control",
+    "using small inputs to control large currents",
+    "using large inputs for small currents"
+   ],
+   "correctIndex": 2,
+   "back": "using small inputs to control large currents",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transistor in circuits”?",
+   "options": [
+    "decoration",
+    "insulator",
+    "essential component for electronics",
+    "passive wire"
+   ],
+   "correctIndex": 2,
+   "back": "essential component for electronics",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “three alternating doped regions”?",
+   "options": [
+    "a gas tube",
+    "a single uniform material",
+    "N–P–N or P–N–P sandwiches",
+    "two metals joined"
+   ],
+   "correctIndex": 2,
+   "back": "N–P–N or P–N–P sandwiches",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transistor voltage control”?",
+   "options": [
+    "voltage stops all flow",
+    "voltage has no effect",
+    "voltage creates magnets",
+    "applied voltage changes carrier flow"
+   ],
+   "correctIndex": 3,
+   "back": "applied voltage changes carrier flow",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collector current”?",
+   "options": [
+    "current at emitter only",
+    "current in external wires only",
+    "current at base only",
+    "current collected at the collector"
+   ],
+   "correctIndex": 3,
+   "back": "current collected at the collector",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “base current”?",
+   "options": [
+    "zero current",
+    "current in collector",
+    "large current",
+    "small current entering the base"
+   ],
+   "correctIndex": 3,
+   "back": "small current entering the base",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An NPN transistor has a P region between two N regions.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A transistor is a single-junction device.",
+   "back": "False",
+   "explanation": "It has two junctions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The base of a transistor is heavily doped.",
+   "back": "False",
+   "explanation": "The base is lightly doped and thin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A transistor is a three-terminal, ______-junction device.",
+   "back": "two",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The emitter, base and collector are labelled ______.",
+   "back": "E, B and C",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is current gain?",
+   "back": "the ratio of collector current to base current, β = Ic/Ib.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate β if Ic = 5 mA and Ib = 50 μA.",
+   "back": "β = 5 mA / 0.05 mA = 100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If Ic = 2 mA and Ib = 20 μA, β equals:",
+   "options": [
+    "40",
+    "0.01",
+    "10",
+    "100"
+   ],
+   "correctIndex": 3,
+   "back": "100",
+   "explanation": "Section 5.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If Ib = 0.2 mA and β = 50, Ic equals:",
+   "options": [
+    "250 mA",
+    "0.25 mA",
+    "5 mA",
+    "10 mA"
+   ],
+   "correctIndex": 3,
+   "back": "10 mA",
+   "explanation": "Section 5.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The emitter in an NPN transistor supplies:",
+   "options": [
+    "electrons",
+    "neutrons",
+    "protons",
+    "holes only"
+   ],
+   "correctIndex": 0,
+   "back": "electrons",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The collector in an NPN transistor collects:",
+   "options": [
+    "holes only",
+    "neutrons",
+    "protons",
+    "electrons"
+   ],
+   "correctIndex": 3,
+   "back": "electrons",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A PNP transistor’s emitter supplies:",
+   "options": [
+    "protons",
+    "electrons only",
+    "neutrons",
+    "holes"
+   ],
+   "correctIndex": 3,
+   "back": "holes",
+   "explanation": "Section 5.4.",
+   "difficulty": "hard"
+  }
+ ]
+}

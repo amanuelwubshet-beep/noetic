@@ -1,0 +1,563 @@
+{
+ "summary": "A current-carrying wire in a magnetic field feels a force F = ILB sin θ, perpendicular to both the wire and the field. This force is the sum of the forces on the moving charges in the wire, and it is the basis of electric motors and moving-coil galvanometers. The force is zero when the current runs parallel to the field and largest when it runs perpendicular.",
+ "keyPoints": [
+  "F = ILB sin θ.",
+  "Perpendicular to the wire and the field.",
+  "Largest when the current is perpendicular to B.",
+  "Basis of electric motors and galvanometers."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 5.5 gave the force on one moving charge. A current-carrying wire is a stream of charges, so it feels a force too. This section extends the calculation to a whole wire and explains how this principle drives motors and meters."
+  },
+  {
+   "heading": "Why a wire feels a force",
+   "body": "A current is moving charge. Each moving charge in the wire feels a magnetic force, and the forces are transmitted to the atoms of the conductor. The conductor as a whole experiences a force distributed along its length. This is why a wire in a magnetic field moves."
+  },
+  {
+   "heading": "The force equation",
+   "body": "For a straight wire of length L carrying current I, in a uniform field B, with θ the angle between the current and the field:\n\nF = I L B sin θ\n\nThe force is largest when the current is perpendicular to the field (sin θ = 1) and zero when the current is parallel to it."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A 0.25 m wire carries 6 A in a 0.3 T field at 90°. F = ILB sin 90° = 6 × 0.25 × 0.3 × 1 = 0.45 N."
+  },
+  {
+   "heading": "Direction of the force",
+   "body": "The force is perpendicular to the plane containing the wire and the field. Its direction is given by the right-hand rule: with the fingers along the current and curling towards the field, the thumb points in the direction of the force. Reversing either the current or the field reverses the force."
+  },
+  {
+   "heading": "Applications",
+   "body": "Electric motor: a current-carrying coil in a magnetic field experiences forces that turn it. Moving-coil galvanometer: a coil carries the current to be measured; the forces turn the coil against a spring, and the deflection measures the current. Loudspeaker: a coil attached to a cone is pushed back and forth by a changing current in a magnetic field, moving the air to produce sound."
+  },
+  {
+   "heading": "Review questions",
+   "body": "1. The force is produced because the current consists of moving charges, each of which feels a magnetic force.\n2. The factors are the current, the length of the wire in the field, the field strength and the angle between the current and the field.\n3. The right-hand rule for a straight wire gives the field direction: thumb along the current, fingers curl in the direction of the field.\n4. Using F = ILB: I = F/(LB) = 2.5 N / (400 m × 0.20 T) ≈ 0.031 A. (A 400 m wire is unusually long; check whether the length in the book should be 0.4 m, which would give 31 A. Always check the given values.)"
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting sin θ when the wire is not perpendicular to the field.\n2. Thinking a wire parallel to the field feels a force.\n3. Forgetting the force is perpendicular to both the wire and the field.\n4. Mixing up the force on a wire and the field produced by the wire.\n5. Accepting unrealistic values in review questions without checking them."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A current-carrying wire in a magnetic field experiences:",
+   "options": [
+    "No force at all",
+    "A force only at the ends",
+    "A force on the wire",
+    "A force only along the current"
+   ],
+   "correctIndex": 2,
+   "back": "A force on the wire",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a current-carrying wire is perpendicular to:",
+   "options": [
+    "Gravity",
+    "The wire only",
+    "The plane formed by the field and the wire",
+    "The field only"
+   ],
+   "correctIndex": 2,
+   "back": "The plane formed by the field and the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic force on a straight wire is given by:",
+   "options": [
+    "F = I/LB",
+    "F = ILB sin θ",
+    "F = IL/B",
+    "F = ILB cos θ only"
+   ],
+   "correctIndex": 1,
+   "back": "F = ILB sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In F = ILB sin θ, the angle θ is:",
+   "options": [
+    "Always 90°",
+    "The angle between the current and the field",
+    "The angle to the vertical",
+    "The angle of the wire to the ground"
+   ],
+   "correctIndex": 1,
+   "back": "The angle between the current and the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a wire is zero when the current is:",
+   "options": [
+    "At 45°",
+    "Perpendicular to the field",
+    "Reversed",
+    "Parallel to the field"
+   ],
+   "correctIndex": 3,
+   "back": "Parallel to the field",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a wire is largest when the current is:",
+   "options": [
+    "Parallel to the field",
+    "At the poles",
+    "Perpendicular to the field",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "Perpendicular to the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example: 6 A through 0.25 m of wire in a 0.3 T field at 90° gives a force of:",
+   "options": [
+    "0.45 N",
+    "1.8 N",
+    "4.5 N",
+    "0.045 N"
+   ],
+   "correctIndex": 0,
+   "back": "0.45 N",
+   "explanation": "F = 6 × 0.25 × 0.3 × 1 = 0.45 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An electric motor works because:",
+   "options": [
+    "Current-carrying coils feel forces in a magnetic field",
+    "It is a battery",
+    "Magnets are heated",
+    "Light is emitted"
+   ],
+   "correctIndex": 0,
+   "back": "Current-carrying coils feel forces in a magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A moving coil galvanometer depends on:",
+   "options": [
+    "Gravity",
+    "Light",
+    "Heat",
+    "A force on a current-carrying coil in a magnetic field"
+   ],
+   "correctIndex": 3,
+   "back": "A force on a current-carrying coil in a magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A current-carrying wire can be thought of as:",
+   "options": [
+    "An insulator",
+    "A collection of moving charges",
+    "A collection of stationary charges",
+    "A magnet only"
+   ],
+   "correctIndex": 1,
+   "back": "A collection of moving charges",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on the wire is transmitted to:",
+   "options": [
+    "Nothing",
+    "The material of the conductor, which experiences it along its length",
+    "Only the ends",
+    "Only the middle"
+   ],
+   "correctIndex": 1,
+   "back": "The material of the conductor, which experiences it along its length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 4: a wire of length 400 m in a 0.20 T field has a force of 2.5 N. The current is:",
+   "options": [
+    "400 A",
+    "0.2 A",
+    "2.5 A",
+    "0.031 A"
+   ],
+   "correctIndex": 3,
+   "back": "0.031 A",
+   "explanation": "I = F/(LB) = 2.5/(400 × 0.20) = 0.031 A (check the length given in the text).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 3: the right-hand rule for a straight wire gives:",
+   "options": [
+    "The force on the wire",
+    "The voltage",
+    "The direction of the field around the wire",
+    "The resistance"
+   ],
+   "correctIndex": 2,
+   "back": "The direction of the field around the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2 lists factors affecting the force. Which is NOT one of them?",
+   "options": [
+    "Field strength",
+    "The colour of the wire",
+    "Length",
+    "Current"
+   ],
+   "correctIndex": 1,
+   "back": "The colour of the wire",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a current-carrying wire is increased by:",
+   "options": [
+    "A shorter length only",
+    "A larger current",
+    "A weaker field",
+    "A smaller current"
+   ],
+   "correctIndex": 1,
+   "back": "A larger current",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the current in a wire in a fixed field:",
+   "options": [
+    "Quadruples the force",
+    "Has no effect",
+    "Halves the force",
+    "Doubles the force"
+   ],
+   "correctIndex": 3,
+   "back": "Doubles the force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling the length of the wire in a fixed field:",
+   "options": [
+    "Has no effect",
+    "Doubles the force",
+    "Halves the force",
+    "Quadruples it"
+   ],
+   "correctIndex": 1,
+   "back": "Doubles the force",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the force on a wire is found by:",
+   "options": [
+    "The ammeter",
+    "The right-hand rule (or the motor rule)",
+    "Guessing",
+    "The voltmeter"
+   ],
+   "correctIndex": 1,
+   "back": "The right-hand rule (or the motor rule)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electric motor, the forces on the coil:",
+   "options": [
+    "Change its colour",
+    "Make the coil rotate",
+    "Heat the coil",
+    "Stop the coil"
+   ],
+   "correctIndex": 1,
+   "back": "Make the coil rotate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The loudspeaker works on the same principle as:",
+   "options": [
+    "Heating",
+    "The force on a current-carrying coil in a magnetic field",
+    "Gravity",
+    "Friction"
+   ],
+   "correctIndex": 1,
+   "back": "The force on a current-carrying coil in a magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wire of length 0.5 m carrying 4 A perpendicular to a 0.2 T field feels a force of:",
+   "options": [
+    "0.4 N",
+    "0.04 N",
+    "4 N",
+    "0.2 N"
+   ],
+   "correctIndex": 0,
+   "back": "0.4 N",
+   "explanation": "F = 4 × 0.5 × 0.2 = 0.4 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A wire at 30° to a 0.2 T field carrying 4 A over 0.5 m feels a force of:",
+   "options": [
+    "0 N",
+    "0.2 N",
+    "0.4 N",
+    "0.35 N"
+   ],
+   "correctIndex": 1,
+   "back": "0.2 N",
+   "explanation": "F = 4 × 0.5 × 0.2 × sin 30° = 0.2 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A wire parallel to a field carries current. Its force is:",
+   "options": [
+    "Zero",
+    "Along the field",
+    "Maximum",
+    "Equal to ILB"
+   ],
+   "correctIndex": 0,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The force on a wire is perpendicular to the:",
+   "options": [
+    "Wire and the field",
+    "Ground only",
+    "Current only",
+    "Voltage only"
+   ],
+   "correctIndex": 0,
+   "back": "Wire and the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A current-carrying wire in a magnetic field feels a force.",
+   "back": "True",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force on a wire is zero when the current is parallel to the field.",
+   "back": "True",
+   "explanation": "sin 0° = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force on a wire increases with current.",
+   "back": "True",
+   "explanation": "F = ILB sin θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force on a wire is in the direction of the field.",
+   "back": "False",
+   "explanation": "It is perpendicular to the field and the wire.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric motors use the force on current-carrying coils.",
+   "back": "True",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A moving-coil galvanometer depends on this force.",
+   "back": "True",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The force on a current-carrying wire is always zero.",
+   "back": "False",
+   "explanation": "It is zero only when the current is parallel to the field.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the field doubles the force on a wire.",
+   "back": "True",
+   "explanation": "F is proportional to B.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force on a wire is F = I L B sin ______.",
+   "back": "θ",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force on a wire is zero when the current is ______ to the field.",
+   "back": "parallel",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An electric ______ uses the force on a current-carrying coil.",
+   "back": "motor",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A moving-coil ______ depends on this force.",
+   "back": "galvanometer",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The example force of 0.45 N comes from 6 A, 0.25 m and ______ T.",
+   "back": "0.3",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A wire carrying current behaves as a collection of moving ______.",
+   "back": "charges",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force on the wire is perpendicular to the plane of the field and the ______.",
+   "back": "wire",
+   "explanation": "Section 5.6 summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Review question 4: the current is about ______ A.",
+   "back": "0.031",
+   "explanation": "Worked check.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the force on a current-carrying wire in a uniform field.",
+   "back": "F = ILB sin θ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When is the force on a wire largest?",
+   "back": "When the current is perpendicular to the field.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a current-carrying wire feel a force in a magnetic field?",
+   "back": "Because it is a collection of moving charges, and each charge feels a magnetic force; the total is transmitted to the conductor.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the force on a 0.25 m wire carrying 6 A perpendicular to a 0.3 T field?",
+   "back": "0.45 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What factors affect the force on a current-carrying wire?",
+   "back": "The current, the length of wire in the field, the field strength and the angle between the current and the field.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the force on a wire?",
+   "back": "F = ILB sin θ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is the force zero?",
+   "back": "When the current is parallel to the field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do motors use?",
+   "back": "The force on a current-carrying coil in a magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a moving-coil galvanometer?",
+   "back": "An instrument that uses the force on a current-carrying coil to measure current.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "In which direction is the force on a wire relative to the field?",
+   "back": "Perpendicular to both the wire and the field.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

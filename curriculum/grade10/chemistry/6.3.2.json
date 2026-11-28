@@ -1,0 +1,586 @@
+{
+ "summary": "Alkynes have at least one C≡C triple bond, the -yne ending and the general formula CₙH₂ₙ₋₂ (n ≥ 2). The simplest is ethyne (acetylene, C₂H₂). The series includes propyne, 1-butyne, 1-pentyne and so on. Physical properties follow the same trends as alkanes and alkenes: boiling points rise with chain length (1-decyne, 182 °C).",
+ "keyPoints": [
+  "Alkynes: C≡C, -yne, CₙH₂ₙ₋₂.",
+  "Ethyne (acetylene) is the first member.",
+  "Boiling point rises with chain length.",
+  "Compare with alkenes and alkanes."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The alkyne homologous series, names and physical trends."
+  },
+  {
+   "heading": "Homologous series",
+   "body": "Ethyne C₂H₂, propyne C₃H₄, 1-butyne C₄H₆, 1-pentyne C₅H₈, 1-hexyne C₆H₁₀, and so on."
+  },
+  {
+   "heading": "Physical properties",
+   "body": "Melting and boiling points rise with chain length: ethyne (−82 °C melting, −75 °C boiling) to 1-decyne (−36 °C melting, 182 °C boiling)."
+  },
+  {
+   "heading": "Naming",
+   "body": "Name by counting the carbons, placing the triple bond with the lowest number and ending the name in -yne."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Writing alkyne formulas as CₙH₂ₙ. 2. Forgetting ethyne is acetylene. 3. Mixing up the triple bond position in names."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Alkynes contain:",
+   "options": [
+    "At least one C≡C triple bond",
+    "Only single bonds",
+    "A C=C double bond",
+    "An –OH group"
+   ],
+   "correctIndex": 0,
+   "back": "At least one C≡C triple bond",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The simplest alkyne is:",
+   "options": [
+    "Ethane",
+    "Propyne",
+    "Ethene",
+    "Ethyne (acetylene)"
+   ],
+   "correctIndex": 3,
+   "back": "Ethyne (acetylene)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The general formula of alkynes is:",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂ (n ≥ 2)",
+    "CₙH₂ₙ₋₄"
+   ],
+   "correctIndex": 2,
+   "back": "CₙH₂ₙ₋₂ (n ≥ 2)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes are also called the:",
+   "options": [
+    "Olefin series",
+    "Aromatic series",
+    "Paraffin series",
+    "Acetylene series"
+   ],
+   "correctIndex": 3,
+   "back": "Acetylene series",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes have the name ending:",
+   "options": [
+    "-yne",
+    "-ol",
+    "-ene",
+    "-ane"
+   ],
+   "correctIndex": 0,
+   "back": "-yne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula of ethyne is:",
+   "options": [
+    "C₂H₈",
+    "C₂H₆",
+    "C₂H₄",
+    "C₂H₂"
+   ],
+   "correctIndex": 3,
+   "back": "C₂H₂",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The condensed formula of propyne is:",
+   "options": [
+    "CH≡CH",
+    "CH₃–CH₂–CH₃",
+    "CH₂=CH–CH₃",
+    "CH≡C–CH₃"
+   ],
+   "correctIndex": 3,
+   "back": "CH≡C–CH₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Propyne has the formula:",
+   "options": [
+    "C₃H₂",
+    "C₃H₈",
+    "C₃H₄",
+    "C₃H₆"
+   ],
+   "correctIndex": 2,
+   "back": "C₃H₄",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1-butyne has the formula:",
+   "options": [
+    "C₄H₄",
+    "C₄H₈",
+    "C₄H₁₀",
+    "C₄H₆"
+   ],
+   "correctIndex": 3,
+   "back": "C₄H₆",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1-hexyne has the formula:",
+   "options": [
+    "C₆H₈",
+    "C₆H₁₂",
+    "C₆H₁₀",
+    "C₆H₁₄"
+   ],
+   "correctIndex": 2,
+   "back": "C₆H₁₀",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethyne boils at about:",
+   "options": [
+    "–102 °C",
+    "–75 °C",
+    "100 °C",
+    "0 °C"
+   ],
+   "correctIndex": 1,
+   "back": "–75 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethyne melts at about:",
+   "options": [
+    "100 °C",
+    "–102 °C",
+    "–82 °C",
+    "0 °C"
+   ],
+   "correctIndex": 2,
+   "back": "–82 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "1-decyne boils at about:",
+   "options": [
+    "63 °C",
+    "171 °C",
+    "182 °C",
+    "0 °C"
+   ],
+   "correctIndex": 2,
+   "back": "182 °C",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes compared with alkenes have:",
+   "options": [
+    "Two more hydrogens",
+    "The same hydrogens",
+    "Four more hydrogens",
+    "Two fewer hydrogens per molecule"
+   ],
+   "correctIndex": 3,
+   "back": "Two fewer hydrogens per molecule",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The triple bond in ethyne makes it:",
+   "options": [
+    "Fully saturated",
+    "Very reactive and unsaturated",
+    "Ionic",
+    "Inert"
+   ],
+   "correctIndex": 1,
+   "back": "Very reactive and unsaturated",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethyne is also known as:",
+   "options": [
+    "Acetylene",
+    "Benzene",
+    "Ethene",
+    "Methane"
+   ],
+   "correctIndex": 0,
+   "back": "Acetylene",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which formula corresponds to 1-pentyne?",
+   "options": [
+    "C₅H₁₀",
+    "C₅H₈",
+    "C₅H₆",
+    "C₅H₁₂"
+   ],
+   "correctIndex": 1,
+   "back": "C₅H₈",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An alkyne with 11 carbons would have formula:",
+   "options": [
+    "C₁₁H₁₈",
+    "C₁₁H₂₀",
+    "C₁₁H₂₄",
+    "C₁₁H₂₂"
+   ],
+   "correctIndex": 1,
+   "back": "C₁₁H₂₀",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An alkyne with 12 carbons would have formula:",
+   "options": [
+    "C₁₂H₂₂",
+    "C₁₂H₁₈",
+    "C₁₂H₂₄",
+    "C₁₂H₂₀"
+   ],
+   "correctIndex": 0,
+   "back": "C₁₂H₂₂",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes occur in nature and can be made in the lab. Which is a valid statement?",
+   "options": [
+    "Both are true",
+    "Neither is true",
+    "Only nature is true",
+    "Only lab synthesis is true"
+   ],
+   "correctIndex": 0,
+   "back": "Both are true",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethyne is also called acetylene.",
+   "back": "True",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The alkyne general formula is CₙH₂ₙ.",
+   "back": "False",
+   "explanation": "It is CₙH₂ₙ₋₂.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "1-butyne is CH≡C–CH₂–CH₃.",
+   "back": "True",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkynes have a C=C double bond.",
+   "back": "False",
+   "explanation": "They have a triple bond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkynes contain a carbon–carbon ______ bond.",
+   "back": "triple",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The alkyne series is also called the ______ series.",
+   "back": "acetylene",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkynes have the ending ______.",
+   "back": "-yne",
+   "explanation": "Section 6.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the general formula of alkynes and derive it from ethyne.",
+   "back": "CₙH₂ₙ₋₂; ethyne C₂H₂ fits n = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare the physical states of alkanes, alkenes and alkynes with increasing carbon number.",
+   "back": "All start as gases then become liquids and solids with more carbons; alkynes have boiling points similar to their alkene analogues.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the structure of 1-butyne.",
+   "back": "CH≡C–CH₂–CH₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the functional group of an alkyne?",
+   "back": "The carbon–carbon triple bond.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is acetylene?",
+   "back": "Ethyne.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula of ethyne?",
+   "back": "C₂H₂.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula of propyne?",
+   "back": "C₃H₄.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which family has CₙH₂ₙ₋₂?",
+   "back": "Alkynes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the name of CH≡CH?",
+   "back": "Ethyne.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which name fits CH≡C–CH₂–CH₂–CH₃?",
+   "options": [
+    "1-pentyne",
+    "2-pentene",
+    "1-butyne",
+    "1-hexyne"
+   ],
+   "correctIndex": 0,
+   "back": "1-pentyne",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which name fits CH≡C–CH₃?",
+   "options": [
+    "Ethyne",
+    "Propene",
+    "Propane",
+    "Propyne"
+   ],
+   "correctIndex": 3,
+   "back": "Propyne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Propyne is a gas at room temperature.",
+   "back": "True",
+   "explanation": "Boiling point is about −23 °C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the boiling point of propyne?",
+   "back": "About −23 °C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "1-octyne has the formula:",
+   "options": [
+    "C₈H₁₂",
+    "C₈H₁₆",
+    "C₈H₁₀",
+    "C₈H₁₄"
+   ],
+   "correctIndex": 3,
+   "back": "C₈H₁₄",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "1-nonyne has the formula:",
+   "options": [
+    "C₉H₁₄",
+    "C₉H₁₈",
+    "C₉H₁₆",
+    "C₉H₂₀"
+   ],
+   "correctIndex": 2,
+   "back": "C₉H₁₆",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "1-heptyne has the formula:",
+   "options": [
+    "C₇H₁₀",
+    "C₇H₁₆",
+    "C₇H₁₂",
+    "C₇H₁₄"
+   ],
+   "correctIndex": 2,
+   "back": "C₇H₁₂",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Propyne has how many carbon atoms?",
+   "options": [
+    "Three",
+    "Four",
+    "Five",
+    "Two"
+   ],
+   "correctIndex": 0,
+   "back": "Three",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkyne has four carbons?",
+   "options": [
+    "1-pentyne",
+    "1-butyne",
+    "1-hexyne",
+    "Propyne"
+   ],
+   "correctIndex": 1,
+   "back": "1-butyne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The boiling point of ethyne is:",
+   "options": [
+    "Higher than methane but lower than propyne",
+    "Higher than 1-decyne",
+    "Above 200 °C",
+    "Equal to water"
+   ],
+   "correctIndex": 0,
+   "back": "Higher than methane but lower than propyne",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkynes melting points are generally:",
+   "options": [
+    "Very high at all lengths",
+    "Low and rise with chain length",
+    "Zero",
+    "Negative infinity"
+   ],
+   "correctIndex": 1,
+   "back": "Low and rise with chain length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "1-hexyne is a liquid at room temperature.",
+   "back": "True",
+   "explanation": "Table 6.5 boiling point 72 °C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkynes occur only in the lab.",
+   "back": "False",
+   "explanation": "They occur in nature and can be made in the lab.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the boiling point of 1-hexyne?",
+   "back": "About 72 °C.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

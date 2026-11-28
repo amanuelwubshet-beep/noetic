@@ -1,0 +1,661 @@
+{
+ "summary": "Pressure in fluids at rest. Pascal’s principle (Blaise Pascal, 1653): a change in pressure applied to a confined static fluid is transmitted undiminished to every point of the fluid and to the container walls. Applications include the hydraulic press: F1/A1 = F2/A2, so a small force on a small piston gives a large force on a large piston. Pressure increases with depth: P = P0 + ρgh. Barometers and manometers measure pressure; atmospheric pressure is about 101,325 Pa. Activity 3.3 (holes in a bottle) shows water pressure acts equally in all directions at the same depth.",
+ "keyPoints": [
+  "Pascal’s principle: pressure change is transmitted undiminished.",
+  "Hydraulic press: F1/A1 = F2/A2.",
+  "Depth pressure: P = P0 + ρgh.",
+  "Barometers and manometers measure pressure."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Pressure in fluids at rest. Pascal’s principle (Blaise Pascal, 1653): a change in pressure applied to a confined static fluid is transmitted undiminished to every point of the fluid and to the container walls. Applications include the hydraulic press: F1/A1 = F2/A2, so a small force on a small piston gives a large force on a large piston. Pressure increases with depth: P = P0 + ρgh. Barometers and manometers measure pressure; atmospheric pressure is about 101,325 Pa. Activity 3.3 (holes in a bottle) shows water pressure acts equally in all directions at the same depth."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Pascal’s principle states that a change in pressure applied to a confined static fluid:",
+   "options": [
+    "is only felt at the surface",
+    "is cancelled",
+    "is transmitted undiminished to every point and the walls",
+    "decreases with distance"
+   ],
+   "correctIndex": 2,
+   "back": "is transmitted undiminished to every point and the walls",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Blaise Pascal discovered this principle in:",
+   "options": [
+    "1653",
+    "1687",
+    "1820",
+    "1905"
+   ],
+   "correctIndex": 0,
+   "back": "1653",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a hydraulic press, the relation between forces and areas is:",
+   "options": [
+    "F1A1 = F2A2",
+    "F1/A1 = F2/A2",
+    "F1/F2 = A1A2",
+    "F1 = F2 always"
+   ],
+   "correctIndex": 1,
+   "back": "F1/A1 = F2/A2",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hydraulic press gives a large output force because:",
+   "options": [
+    "the output piston has a larger area",
+    "it has a smaller area",
+    "it uses electricity only",
+    "it has a larger mass"
+   ],
+   "correctIndex": 0,
+   "back": "the output piston has a larger area",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the output area is 10 times the input area, the output force is:",
+   "options": [
+    "zero",
+    "10 times the input force",
+    "one tenth of the input",
+    "equal to input"
+   ],
+   "correctIndex": 1,
+   "back": "10 times the input force",
+   "explanation": "Section 3.2 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pressure at depth h in a fluid of density ρ is:",
+   "options": [
+    "P = ρ/gh",
+    "P = P0 + ρgh",
+    "P = ρ + gh",
+    "P = P0 – ρgh"
+   ],
+   "correctIndex": 1,
+   "back": "P = P0 + ρgh",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure in a fluid at rest increases with:",
+   "options": [
+    "shape of the container only",
+    "colour of the fluid",
+    "height above the surface",
+    "depth"
+   ],
+   "correctIndex": 3,
+   "back": "depth",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At the same depth in a fluid, pressure is:",
+   "options": [
+    "the same in all directions",
+    "zero sideways",
+    "larger downward only",
+    "larger sideways"
+   ],
+   "correctIndex": 0,
+   "back": "the same in all directions",
+   "explanation": "Activity 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.3 with holes in a bottle shows water leaving holes at:",
+   "options": [
+    "different levels only",
+    "no holes",
+    "the same level with arcs of equal reach",
+    "the top only"
+   ],
+   "correctIndex": 2,
+   "back": "the same level with arcs of equal reach",
+   "explanation": "Activity 3.3, Figure 3.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A barometer measures:",
+   "options": [
+    "mass",
+    "temperature",
+    "speed",
+    "atmospheric pressure"
+   ],
+   "correctIndex": 3,
+   "back": "atmospheric pressure",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A manometer measures:",
+   "options": [
+    "pressure of a gas or fluid",
+    "time",
+    "length of a rod only",
+    "colour"
+   ],
+   "correctIndex": 0,
+   "back": "pressure of a gas or fluid",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Standard atmospheric pressure is about:",
+   "options": [
+    "1,013 Pa",
+    "1 MPa",
+    "101,325 Pa",
+    "10 Pa"
+   ],
+   "correctIndex": 2,
+   "back": "101,325 Pa",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pressure at 10 m depth in water (ρ = 1000 kg/m3, g = 10 m/s2, P0 = 0) is:",
+   "options": [
+    "1.0 × 106 Pa",
+    "1.0 × 105 Pa",
+    "1.0 × 103 Pa",
+    "1.0 × 104 Pa"
+   ],
+   "correctIndex": 1,
+   "back": "1.0 × 105 Pa",
+   "explanation": "Section 3.2 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The absolute pressure at 10 m depth in water with P0 = 1.0 × 105 Pa is:",
+   "options": [
+    "3.0 × 105 Pa",
+    "1.0 × 105 Pa",
+    "2.0 × 105 Pa",
+    "1.1 × 105 Pa"
+   ],
+   "correctIndex": 2,
+   "back": "2.0 × 105 Pa",
+   "explanation": "Section 3.2 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Pascal’s principle explains why water sprays from all holes of a container when pressed:",
+   "options": [
+    "pressure is transmitted equally to all points",
+    "gravity pulls water out",
+    "the holes are big",
+    "water is hot"
+   ],
+   "correctIndex": 0,
+   "back": "pressure is transmitted equally to all points",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 3.4 uses two syringes connected by a tube to show:",
+   "options": [
+    "the colour of water",
+    "the speed of sound",
+    "the mass of syringes",
+    "pressure transmission through a fluid"
+   ],
+   "correctIndex": 3,
+   "back": "pressure transmission through a fluid",
+   "explanation": "Activity 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 3.4 the water levels balance when:",
+   "options": [
+    "the sun shines",
+    "the tube is removed",
+    "both syringes are empty",
+    "the beaker loads produce equal pressure on both plungers"
+   ],
+   "correctIndex": 3,
+   "back": "the beaker loads produce equal pressure on both plungers",
+   "explanation": "Activity 3.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The collisions of molecules transmit pressure by:",
+   "options": [
+    "neighbouring molecules colliding with each other",
+    "light transmission",
+    "heat conduction only",
+    "magnetic induction"
+   ],
+   "correctIndex": 0,
+   "back": "neighbouring molecules colliding with each other",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “confined fluid”?",
+   "options": [
+    "fluid in open air",
+    "fluid in a river",
+    "fluid enclosed in a container",
+    "fluid in a waterfall"
+   ],
+   "correctIndex": 2,
+   "back": "fluid enclosed in a container",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydraulic press”?",
+   "options": [
+    "a printing machine",
+    "a paper press",
+    "a kitchen blender",
+    "machine using fluid pressure to multiply force"
+   ],
+   "correctIndex": 3,
+   "back": "machine using fluid pressure to multiply force",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “piston”?",
+   "options": [
+    "a fixed wall",
+    "a movable disk or plunger in a cylinder",
+    "a pipe",
+    "a valve only"
+   ],
+   "correctIndex": 1,
+   "back": "a movable disk or plunger in a cylinder",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “static fluid”?",
+   "options": [
+    "fluid boiling",
+    "fluid at rest",
+    "fluid flowing fast",
+    "fluid freezing"
+   ],
+   "correctIndex": 1,
+   "back": "fluid at rest",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gas pressure on container walls”?",
+   "options": [
+    "collisions of gas particles with walls",
+    "gravity pulling gas",
+    "heat loss",
+    "magnetic attraction"
+   ],
+   "correctIndex": 0,
+   "back": "collisions of gas particles with walls",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “depth” in pressure?",
+   "options": [
+    "vertical distance below the surface",
+    "the mass of fluid",
+    "horizontal distance",
+    "the volume of container"
+   ],
+   "correctIndex": 0,
+   "back": "vertical distance below the surface",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gauge pressure”?",
+   "options": [
+    "pressure above atmospheric pressure",
+    "pressure below zero",
+    "pressure of a vacuum",
+    "absolute zero pressure"
+   ],
+   "correctIndex": 0,
+   "back": "pressure above atmospheric pressure",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vacuum pressure”?",
+   "options": [
+    "no pressure at all in fluids",
+    "pressure above atmospheric",
+    "infinite pressure",
+    "pressure below atmospheric"
+   ],
+   "correctIndex": 3,
+   "back": "pressure below atmospheric",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure gradient”?",
+   "options": [
+    "change of colour with time",
+    "change of mass with volume",
+    "change of charge with current",
+    "change of pressure with position"
+   ],
+   "correctIndex": 3,
+   "back": "change of pressure with position",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mercury barometer”?",
+   "options": [
+    "a barometer using a thermometer",
+    "a barometer using a mercury column",
+    "a barometer using a magnet",
+    "a barometer using a candle"
+   ],
+   "correctIndex": 1,
+   "back": "a barometer using a mercury column",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “U-tube manometer”?",
+   "options": [
+    "an electric meter",
+    "a clock",
+    "a metal bar",
+    "a tube measuring pressure difference by fluid levels"
+   ],
+   "correctIndex": 3,
+   "back": "a tube measuring pressure difference by fluid levels",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrostatic pressure”?",
+   "options": [
+    "pressure due to heat",
+    "pressure due to light",
+    "pressure due to motion",
+    "pressure due to a fluid column at rest"
+   ],
+   "correctIndex": 3,
+   "back": "pressure due to a fluid column at rest",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Pascal’s law” applications?",
+   "options": [
+    "only sound systems",
+    "only radio",
+    "hydraulic brakes and lifts",
+    "only electric circuits"
+   ],
+   "correctIndex": 2,
+   "back": "hydraulic brakes and lifts",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “water spraying from holes”?",
+   "options": [
+    "pressure only at top",
+    "no pressure",
+    "pressure decreasing with depth",
+    "pressure increasing with depth"
+   ],
+   "correctIndex": 3,
+   "back": "pressure increasing with depth",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equal pressure at same depth”?",
+   "options": [
+    "directional pressure only",
+    "no pressure",
+    "isotropic fluid pressure",
+    "random pressure"
+   ],
+   "correctIndex": 2,
+   "back": "isotropic fluid pressure",
+   "explanation": "Activity 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “syringe”?",
+   "options": [
+    "a device with a plunger and barrel",
+    "a pipe only",
+    "a bottle",
+    "a tank"
+   ],
+   "correctIndex": 0,
+   "back": "a device with a plunger and barrel",
+   "explanation": "Activity 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plunger”?",
+   "options": [
+    "the barrel",
+    "the needle",
+    "the sliding part of a syringe",
+    "the label"
+   ],
+   "correctIndex": 2,
+   "back": "the sliding part of a syringe",
+   "explanation": "Activity 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydraulic force multiplication”?",
+   "options": [
+    "output force zero",
+    "output force smaller than input",
+    "output force larger than input by area ratio",
+    "no change"
+   ],
+   "correctIndex": 2,
+   "back": "output force larger than input by area ratio",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fluid depth”?",
+   "options": [
+    "colour of fluid",
+    "width of container",
+    "temperature of fluid",
+    "height of fluid above a point"
+   ],
+   "correctIndex": 3,
+   "back": "height of fluid above a point",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atmospheric pressure at sea level”?",
+   "options": [
+    "about 1 MPa",
+    "about 1 Pa",
+    "about 1 kPa",
+    "about 101 kPa"
+   ],
+   "correctIndex": 3,
+   "back": "about 101 kPa",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure units conversion”?",
+   "options": [
+    "multiply by conversion factor",
+    "add the units",
+    "subtract the units",
+    "ignore the units"
+   ],
+   "correctIndex": 0,
+   "back": "multiply by conversion factor",
+   "explanation": "Section 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure in a closed tank”?",
+   "options": [
+    "pressure from the fluid and gas above it",
+    "pressure only from colour",
+    "no pressure",
+    "pressure only from temperature"
+   ],
+   "correctIndex": 0,
+   "back": "pressure from the fluid and gas above it",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “a manometer reading difference”?",
+   "options": [
+    "pressure difference shown by fluid height",
+    "mass difference",
+    "volume difference",
+    "colour difference"
+   ],
+   "correctIndex": 0,
+   "back": "pressure difference shown by fluid height",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pascal’s principle is named after Blaise Pascal.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pressure decreases with depth in a fluid at rest.",
+   "back": "False",
+   "explanation": "It increases with depth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A barometer measures atmospheric pressure.",
+   "back": "True",
+   "explanation": "Section 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a hydraulic press, F1/A1 = F2/______.",
+   "back": "A2",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pressure at depth is P = P0 + ρ g ______.",
+   "back": "h",
+   "explanation": "Section 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a small force can lift a heavy car in a hydraulic lift.",
+   "back": "The output piston has a larger area, so by Pascal’s principle the output force is larger.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a manometer measure?",
+   "back": "the pressure of a gas or fluid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Pascal’s principle?",
+   "back": "pressure applied to a confined fluid is transmitted undiminished to all points and the walls.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A hydraulic press has input area 0.01 m2 and output area 0.5 m2. An input force of 200 N gives output force of:",
+   "options": [
+    "1000 N",
+    "400 N",
+    "100 N",
+    "10,000 N"
+   ],
+   "correctIndex": 3,
+   "back": "10,000 N",
+   "explanation": "Section 3.2 (calculation).",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "summary": "Electrolysis uses electrical energy to drive a non-spontaneous redox reaction, breaking compounds into elements. In an electrolytic cell the anode is connected to the positive terminal and is where oxidation (loss of electrons) occurs; the cathode is connected to the negative terminal and is where reduction occurs. Cations move to the cathode and anions to the anode. Cell reactions come from adding the two half-reactions.",
+ "keyPoints": [
+  "Electrolysis: electrical energy drives non-spontaneous reaction.",
+  "Anode (+) oxidation; cathode (−) reduction.",
+  "Cations to cathode; anions to anode.",
+  "Cell reaction = sum of half-reactions."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Using electricity to force chemical change. This is the reverse of a galvanic cell."
+  },
+  {
+   "heading": "Definition",
+   "body": "Electrolysis = electrical energy used to drive an otherwise non-spontaneous reaction; \"breakdown by electricity\"."
+  },
+  {
+   "heading": "Electrolytic cell",
+   "body": "Two electrodes and an electrolyte, connected to a battery. The anode (connected to +) loses electrons (oxidation); the cathode (connected to −) gains electrons (reduction)."
+  },
+  {
+   "heading": "Ions",
+   "body": "Cations (positive) move towards the cathode; anions (negative) move towards the anode."
+  },
+  {
+   "heading": "Half-reactions",
+   "body": "Each electrode reaction is a half-reaction. Adding them gives the cell reaction."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Mixing up anode and cathode. 2. Thinking electrolysis produces electricity. 3. Forgetting the cation/anion migration direction."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electrolysis is:",
+   "options": [
+    "A spontaneous reaction producing electricity",
+    "Using electrical energy to drive a non-spontaneous reaction",
+    "Filtering a mixture",
+    "Heating a solution"
+   ],
+   "correctIndex": 1,
+   "back": "Using electrical energy to drive a non-spontaneous reaction",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The word electrolysis means:",
+   "options": [
+    "Freeze by cold",
+    "Build by heat",
+    "Breakdown by electricity",
+    "Mix by light"
+   ],
+   "correctIndex": 2,
+   "back": "Breakdown by electricity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrolytic cell is an electrochemical cell in which:",
+   "options": [
+    "No reaction happens",
+    "A spontaneous reaction occurs",
+    "Electrolysis occurs",
+    "Only heat is produced"
+   ],
+   "correctIndex": 2,
+   "back": "Electrolysis occurs",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, the anode is connected to:",
+   "options": [
+    "The electrolyte",
+    "The negative terminal",
+    "The positive terminal of the battery",
+    "Nothing"
+   ],
+   "correctIndex": 2,
+   "back": "The positive terminal of the battery",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, the cathode is connected to:",
+   "options": [
+    "The negative terminal of the battery",
+    "The positive terminal",
+    "The salt bridge",
+    "Nothing"
+   ],
+   "correctIndex": 0,
+   "back": "The negative terminal of the battery",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons leave an electrolytic cell through the:",
+   "options": [
+    "Electrolyte",
+    "Cathode",
+    "Wire only",
+    "Anode"
+   ],
+   "correctIndex": 3,
+   "back": "Anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons enter an electrolytic cell through the:",
+   "options": [
+    "Battery",
+    "Cathode",
+    "Anode",
+    "Electrolyte"
+   ],
+   "correctIndex": 1,
+   "back": "Cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cations are:",
+   "options": [
+    "Electrons",
+    "Neutral atoms",
+    "Positive ions",
+    "Negative ions"
+   ],
+   "correctIndex": 2,
+   "back": "Positive ions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Anions are:",
+   "options": [
+    "Negative ions",
+    "Photons",
+    "Neutral atoms",
+    "Positive ions"
+   ],
+   "correctIndex": 0,
+   "back": "Negative ions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cations move towards:",
+   "options": [
+    "The battery",
+    "The anode",
+    "The air",
+    "The cathode"
+   ],
+   "correctIndex": 3,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Anions move towards:",
+   "options": [
+    "The air",
+    "The battery",
+    "The cathode",
+    "The anode"
+   ],
+   "correctIndex": 3,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A half-reaction is:",
+   "options": [
+    "A full cell reaction",
+    "A reaction with no electrons",
+    "A neutralisation",
+    "A reaction showing only oxidation or reduction"
+   ],
+   "correctIndex": 3,
+   "back": "A reaction showing only oxidation or reduction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cell reaction is obtained by:",
+   "options": [
+    "Subtracting them",
+    "Adding the half-reactions",
+    "Multiplying them",
+    "Ignoring them"
+   ],
+   "correctIndex": 1,
+   "back": "Adding the half-reactions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolysis, oxidation occurs at:",
+   "options": [
+    "The cathode",
+    "The electrolyte",
+    "The anode",
+    "The battery"
+   ],
+   "correctIndex": 2,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolysis, reduction occurs at:",
+   "options": [
+    "The cathode",
+    "The wire",
+    "The anode",
+    "The electrolyte"
+   ],
+   "correctIndex": 0,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which electrolysis takes place in a secondary (rechargeable) cell during charging?",
+   "options": [
+    "No electrolysis",
+    "Only in galvanic cells",
+    "Electrolysis of the discharged products",
+    "In a fuel cell"
+   ],
+   "correctIndex": 2,
+   "back": "Electrolysis of the discharged products",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A lead-storage battery is an example of:",
+   "options": [
+    "A solar cell",
+    "A fuel cell",
+    "A rechargeable (secondary) galvanic cell",
+    "A primary cell only"
+   ],
+   "correctIndex": 2,
+   "back": "A rechargeable (secondary) galvanic cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolysis is spontaneous.",
+   "back": "False",
+   "explanation": "It is non-spontaneous and needs electrical energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The anode in electrolysis is positive.",
+   "back": "True",
+   "explanation": "Connected to the positive battery terminal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cathode in electrolysis is negative.",
+   "back": "True",
+   "explanation": "Connected to the negative battery terminal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolysis can reverse a spontaneous redox process.",
+   "back": "True",
+   "explanation": "It drives a non-spontaneous one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrolysis uses ______ energy to drive a non-spontaneous reaction.",
+   "back": "electrical",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrons leave an electrolytic cell at the ______.",
+   "back": "anode",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrons enter an electrolytic cell at the ______.",
+   "back": "cathode",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define electrolysis and electrolytic cell.",
+   "back": "Electrolysis: electrical energy drives a non-spontaneous reaction. An electrolytic cell: the electrochemical cell where electrolysis occurs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which electrode is positive in an electrolytic cell and why?",
+   "back": "The anode, because it is connected to the positive terminal of the battery.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What do cation and anion mean?",
+   "back": "Cation: positive ion; anion: negative ion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do cations move towards the cathode?",
+   "back": "Because the cathode is negative, attracting positive ions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how the word electrolysis is built.",
+   "back": "Electro (electricity) plus lysis (to separate or break).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an anion?",
+   "back": "Negative ion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cation?",
+   "back": "Positive ion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where is oxidation during electrolysis?",
+   "back": "At the anode.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where is reduction during electrolysis?",
+   "back": "At the cathode.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a half-reaction?",
+   "back": "A reaction showing oxidation or reduction alone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a non-spontaneous process?",
+   "options": [
+    "Electrolysis of water",
+    "Battery discharge",
+    "Daniell cell discharge",
+    "Zinc in copper sulphate"
+   ],
+   "correctIndex": 0,
+   "back": "Electrolysis of water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the main difference between galvanic and electrolytic cells?",
+   "options": [
+    "Electrolytic produce heat only",
+    "No difference",
+    "Galvanic produce electricity; electrolytic use it",
+    "Galvanic use heat"
+   ],
+   "correctIndex": 2,
+   "back": "Galvanic produce electricity; electrolytic use it",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Galvanic and electrolytic cells both involve redox.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does electrolytic cell need?",
+   "back": "An external electrical source.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, the species that is reduced:",
+   "options": [
+    "Loses electrons",
+    "Is the battery",
+    "Gains electrons",
+    "Is the anode"
+   ],
+   "correctIndex": 2,
+   "back": "Gains electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, the species that is oxidised:",
+   "options": [
+    "Is the salt bridge",
+    "Is at the cathode",
+    "Loses electrons",
+    "Gains electrons"
+   ],
+   "correctIndex": 2,
+   "back": "Loses electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the external circuit of an electrolytic cell, electrons travel:",
+   "options": [
+    "From the battery to the anode only",
+    "From the cathode to the anode through the electrolyte",
+    "From the battery to the cathode, and from the anode back to the battery",
+    "From the electrolyte to the battery"
+   ],
+   "correctIndex": 2,
+   "back": "From the battery to the cathode, and from the anode back to the battery",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The positive terminal of a battery is connected to:",
+   "options": [
+    "The anode",
+    "The electrolyte",
+    "Nothing",
+    "The cathode"
+   ],
+   "correctIndex": 0,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The negative terminal is connected to:",
+   "options": [
+    "The anode",
+    "The electrolyte",
+    "Nothing",
+    "The cathode"
+   ],
+   "correctIndex": 3,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis of a salt requires:",
+   "options": [
+    "Solid ions only",
+    "Ions free to move (molten or dissolved)",
+    "Gases only",
+    "Pure water only"
+   ],
+   "correctIndex": 1,
+   "back": "Ions free to move (molten or dissolved)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A non-spontaneous reaction is one that:",
+   "options": [
+    "Happens on its own",
+    "Releases heat only",
+    "Needs an external energy input",
+    "Is always fast"
+   ],
+   "correctIndex": 2,
+   "back": "Needs an external energy input",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Spontaneous redox produces electricity; electrolysis:",
+   "options": [
+    "Produces sound only",
+    "Uses electricity to make chemical change",
+    "Produces electricity",
+    "Produces light only"
+   ],
+   "correctIndex": 1,
+   "back": "Uses electricity to make chemical change",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Anions move towards the anode.",
+   "back": "True",
+   "explanation": "Opposite charges attract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cations move towards the anode.",
+   "back": "False",
+   "explanation": "They move to the cathode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Positive ions are called ______.",
+   "back": "cations",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electrolysis?",
+   "back": "Electrical energy drives a non-spontaneous reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

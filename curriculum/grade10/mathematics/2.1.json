@@ -1,0 +1,633 @@
+{
+ "summary": "Definition of polynomial functions. A polynomial function in one variable x has the form p(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀, where n is a non-negative integer and aₙ ≠ 0. aₙ is the leading coefficient, aₙxⁿ the leading term, n the degree and a₀ the constant term. Constant (degree 0), linear (degree 1) and quadratic (degree 2) functions are polynomials. The domain of a polynomial is all real numbers. Functions such as |x|, √x and 1/x are not polynomials. Expressions must be rearranged into standard form before reading off the degree and coefficients.",
+ "keyPoints": [
+  "p(x) = aₙxⁿ + … + a₀ with aₙ ≠ 0.",
+  "Degree = highest exponent; leading coefficient = aₙ; constant term = a₀.",
+  "Domain of a polynomial is all real numbers.",
+  "The zero polynomial has no degree."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Definition of polynomial functions. A polynomial function in one variable x has the form p(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + … + a₁x + a₀, where n is a non-negative integer and aₙ ≠ 0. aₙ is the leading coefficient, aₙxⁿ the leading term, n the degree and a₀ the constant term. Constant (degree 0), linear (degree 1) and quadratic (degree 2) functions are polynomials. The domain of a polynomial is all real numbers. Functions such as |x|, √x and 1/x are not polynomials. Expressions must be rearranged into standard form before reading off the degree and coefficients."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A polynomial function in one variable has exponents that are:",
+   "options": [
+    "any real numbers",
+    "negative integers only",
+    "non-negative integers",
+    "fractions only"
+   ],
+   "correctIndex": 2,
+   "back": "non-negative integers",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of a polynomial is:",
+   "options": [
+    "the value at x = 0",
+    "the exponent of the highest power of x",
+    "the constant term",
+    "the number of terms"
+   ],
+   "correctIndex": 1,
+   "back": "the exponent of the highest power of x",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The leading coefficient of p(x) = 3x² + x − 3 is:",
+   "options": [
+    "−3",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The constant term of p(x) = 3x² + x − 3 is:",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "−3"
+   ],
+   "correctIndex": 3,
+   "back": "−3",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of f(x) = −2x + 5 is:",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The leading coefficient of f(x) = −2x + 5 is:",
+   "options": [
+    "2",
+    "−5",
+    "5",
+    "−2"
+   ],
+   "correctIndex": 3,
+   "back": "−2",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of 3x³ − 9x² + 5x + 2 is:",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The leading coefficient of −5x⁴ + 8x³ + 2x² − 3x + 7 is:",
+   "options": [
+    "−5",
+    "8",
+    "7",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "−5",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The constant term of −5x⁴ + 8x³ + 2x² − 3x + 7 is:",
+   "options": [
+    "−5",
+    "7",
+    "8",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "7",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The polynomial 4x⁵ − x⁴ + 3x³ + (5/2)x² + 5x − 2 has degree:",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For g(x) = −2 + 3x³ + (5/2)x² − x⁴ + 4x⁵ + 5x, the leading coefficient is:",
+   "options": [
+    "4",
+    "−1",
+    "5",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Example 1 of 2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = 7 (a non-zero constant) has degree:",
+   "options": [
+    "1",
+    "0",
+    "undefined",
+    "7"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zero polynomial f(x) = 0 has:",
+   "options": [
+    "degree 1",
+    "degree 7",
+    "degree 0",
+    "no degree assigned"
+   ],
+   "correctIndex": 3,
+   "back": "no degree assigned",
+   "explanation": "Note in 2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of the following is a polynomial?",
+   "options": [
+    "f(x) = 1/x",
+    "f(x) = √x",
+    "f(x) = |x|",
+    "f(x) = x⁴ + 2x − 5"
+   ],
+   "correctIndex": 3,
+   "back": "f(x) = x⁴ + 2x − 5",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function is NOT a polynomial?",
+   "options": [
+    "f(x) = 1/x",
+    "f(x) = 2x + 1",
+    "f(x) = x³",
+    "f(x) = 5"
+   ],
+   "correctIndex": 0,
+   "back": "f(x) = 1/x",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function is NOT a polynomial? (2)",
+   "options": [
+    "f(x) = 9",
+    "f(x) = x",
+    "f(x) = |x|",
+    "f(x) = 2x² + 1"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) = |x|",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of a polynomial function is:",
+   "options": [
+    "all positive numbers",
+    "all real numbers",
+    "all numbers except 0",
+    "all integers"
+   ],
+   "correctIndex": 1,
+   "back": "all real numbers",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A constant function f(x) = b (b ≠ 0) is a polynomial of degree:",
+   "options": [
+    "b",
+    "1",
+    "2",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A linear function has the form:",
+   "options": [
+    "f(x) = ax² + b",
+    "f(x) = b",
+    "f(x) = ax + b with a ≠ 0",
+    "f(x) = a/x"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) = ax + b with a ≠ 0",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic function has the form:",
+   "options": [
+    "f(x) = ax + b",
+    "f(x) = ax² + bx + c with a ≠ 0",
+    "f(x) = ax³",
+    "f(x) = a/x"
+   ],
+   "correctIndex": 1,
+   "back": "f(x) = ax² + bx + c with a ≠ 0",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of f(x) = x⁴ + 2x − 5 is:",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of h(x) = (x − 2)(x + 2) is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Activity 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression −x² + 5x + 9 is a polynomial of degree:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 12x³ − 9x² + 3x + 4, the constant term is:",
+   "options": [
+    "−9",
+    "3",
+    "4",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "Exercise 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For h(x) = −7x⁵ + 5x³ − 10, the leading coefficient is:",
+   "options": [
+    "7",
+    "−7",
+    "−10",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "−7",
+   "explanation": "Exercise 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For h(x) = −7x⁵ + 5x³ − 10, the degree is:",
+   "options": [
+    "7",
+    "3",
+    "5",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "Exercise 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For −x² + 3x + 9, the leading coefficient is:",
+   "options": [
+    "9",
+    "1",
+    "3",
+    "−1"
+   ],
+   "correctIndex": 3,
+   "back": "−1",
+   "explanation": "Exercise 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A leading term is:",
+   "options": [
+    "x alone",
+    "a₀",
+    "aₙxⁿ",
+    "the constant"
+   ],
+   "correctIndex": 2,
+   "back": "aₙxⁿ",
+   "explanation": "Definition 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In p(x) = aₙxⁿ + … + a₀, the number aₙ must be:",
+   "options": [
+    "negative",
+    "not zero",
+    "zero",
+    "an integer"
+   ],
+   "correctIndex": 1,
+   "back": "not zero",
+   "explanation": "Definition 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A polynomial in standard form lists terms in:",
+   "options": [
+    "increasing powers of x only",
+    "alphabetical order",
+    "decreasing powers of x",
+    "random order"
+   ],
+   "correctIndex": 2,
+   "back": "decreasing powers of x",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a coefficient?",
+   "options": [
+    "the power of x",
+    "the number multiplying a power of x",
+    "the sum of terms",
+    "the domain"
+   ],
+   "correctIndex": 1,
+   "back": "the number multiplying a power of x",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the constant term?",
+   "options": [
+    "the term with no x",
+    "the coefficient of x",
+    "the leading term",
+    "the term with x²"
+   ],
+   "correctIndex": 0,
+   "back": "the term with no x",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The function f(x) = x³ − x is a polynomial of degree:",
+   "options": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function has degree 0?",
+   "options": [
+    "f(x) = 6",
+    "f(x) = x + 6",
+    "f(x) = 6x²",
+    "f(x) = 6x"
+   ],
+   "correctIndex": 0,
+   "back": "f(x) = 6",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function has degree 1?",
+   "options": [
+    "f(x) = 6",
+    "f(x) = x³",
+    "f(x) = 6x + 1",
+    "f(x) = 6x²"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) = 6x + 1",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function has degree 2?",
+   "options": [
+    "f(x) = 3x³",
+    "f(x) = 3x − 1",
+    "f(x) = 3x² − 1",
+    "f(x) = 3"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) = 3x² − 1",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of f(x) = 2x³ + 1 is:",
+   "options": [
+    "all real numbers",
+    "integers only",
+    "x ≥ 0",
+    "x ≠ 0"
+   ],
+   "correctIndex": 0,
+   "back": "all real numbers",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The degree of a polynomial is the highest power of x.",
+   "back": "True",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The function f(x) = √x is a polynomial.",
+   "back": "False",
+   "explanation": "Polynomials use only non-negative integer powers.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The leading coefficient can be zero.",
+   "back": "False",
+   "explanation": "It must be non-zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The domain of every polynomial is all real numbers.",
+   "back": "True",
+   "explanation": "Definition 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The constant term of 3x² − 4x + 7 is 7.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The highest power of x in a polynomial is its ______.",
+   "back": "degree",
+   "explanation": "Definition 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The coefficient of the highest power of x is the ______ coefficient.",
+   "back": "leading",
+   "explanation": "Definition 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A constant function of non-zero value has degree ______.",
+   "back": "0",
+   "explanation": "Note in 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the degree, leading coefficient and constant term of 3x² + x − 3.",
+   "back": "degree 2; leading coefficient 3; constant term −3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why f(x) = |x| is not a polynomial.",
+   "back": "it is not written as a sum of terms with non-negative integer powers of x (it is piecewise).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polynomial function?",
+   "back": "p(x) = aₙxⁿ + … + a₀ with non-negative integer exponents and aₙ ≠ 0.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the domain of a polynomial function?",
+   "back": "all real numbers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The standard form of 5 + 2x³ − x is:",
+   "options": [
+    "2x³ + 5 − x",
+    "2x³ − x + 5",
+    "x³ + 2 + 5",
+    "5x − 2x³ + 1"
+   ],
+   "correctIndex": 1,
+   "back": "2x³ − x + 5",
+   "explanation": "Definition 2.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

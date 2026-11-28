@@ -1,0 +1,558 @@
+{
+ "summary": "When a solute dissolves, its particles take the places of solvent molecules. Whether this happens depends on the relative strengths of solute-solute, solvent-solvent and solute-solvent forces. The rule \"like dissolves like\" predicts solubility: polar and ionic solutes dissolve in polar solvents such as water; nonpolar solutes dissolve in nonpolar solvents such as hexane, CCl₄ and benzene.",
+ "keyPoints": [
+  "Like dissolves like.",
+  "Polar/ionic solute → polar solvent (water).",
+  "Nonpolar solute → nonpolar solvent (hexane, CCl₄, benzene).",
+  "Polarity from electronegativity differences."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Being able to predict solubility from the forces between particles. Most of the work reduces to the question: are the forces similar?"
+  },
+  {
+   "heading": "Replacement of forces",
+   "body": "Dissolving replaces solute-solute and solvent-solvent attractions with solute-solvent attractions. If the replacements are energetically favourable, the solute dissolves."
+  },
+  {
+   "heading": "Polarity",
+   "body": "A covalent bond is polar when the bonded atoms have different electronegativities and share electrons unequally. A molecule can be polar even with one polar bond (like HF), or through its shape in larger molecules. Ionic compounds have the greatest polarity."
+  },
+  {
+   "heading": "Predicting solubility",
+   "body": "Polar and ionic solutes (NaCl, ethanol) dissolve in polar solvents (water). Nonpolar solutes and elements (oil, iodine) dissolve in nonpolar solvents (hexane, CCl₄, benzene). Oil and water do not mix because their forces differ."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Predicting solubility from mass rather than polarity. 2. Thinking water dissolves all substances. 3. Confusing polar and nonpolar solvents. 4. Forgetting that ionic compounds are highly polar."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The rule \"like dissolves like\" means:",
+   "options": [
+    "Like substances never dissolve",
+    "Substances with similar intermolecular forces dissolve in each other",
+    "Only identical substances dissolve",
+    "Only gases dissolve"
+   ],
+   "correctIndex": 1,
+   "back": "Substances with similar intermolecular forces dissolve in each other",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NaCl, an ionic compound, dissolves best in:",
+   "options": [
+    "Benzene",
+    "Polar solvents such as water",
+    "Carbon tetrachloride",
+    "Hexane"
+   ],
+   "correctIndex": 1,
+   "back": "Polar solvents such as water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanol (C₂H₅OH) dissolves best in:",
+   "options": [
+    "Hexane only",
+    "Polar solvents such as water",
+    "Benzene",
+    "Carbon tetrachloride"
+   ],
+   "correctIndex": 1,
+   "back": "Polar solvents such as water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oil, iodine and hexane dissolve best in:",
+   "options": [
+    "Water only",
+    "Nonpolar solvents",
+    "Salt solutions",
+    "Polar solvents"
+   ],
+   "correctIndex": 1,
+   "back": "Nonpolar solvents",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane (C₆H₁₄) is a:",
+   "options": [
+    "Acid",
+    "Polar solvent",
+    "Ionic compound",
+    "Nonpolar solvent"
+   ],
+   "correctIndex": 3,
+   "back": "Nonpolar solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon tetrachloride (CCl₄) is:",
+   "options": [
+    "Metallic",
+    "Nonpolar",
+    "Polar",
+    "Ionic"
+   ],
+   "correctIndex": 1,
+   "back": "Nonpolar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Polarity of a covalent bond is due to:",
+   "options": [
+    "Heat",
+    "Complete electron transfer only",
+    "Equal sharing",
+    "Unequal sharing of electrons from different electronegativities"
+   ],
+   "correctIndex": 3,
+   "back": "Unequal sharing of electrons from different electronegativities",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In HF, the molecule is polar because:",
+   "options": [
+    "The H–F bond is polar and the molecule is asymmetric",
+    "It is ionic",
+    "It is nonpolar",
+    "It has no bond"
+   ],
+   "correctIndex": 0,
+   "back": "The H–F bond is polar and the molecule is asymmetric",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic compounds have:",
+   "options": [
+    "Covalent sharing only",
+    "Nonpolar bonds only",
+    "No polarity",
+    "The highest polarity (full cations and anions)"
+   ],
+   "correctIndex": 3,
+   "back": "The highest polarity (full cations and anions)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water is a good solvent for ionic compounds because:",
+   "options": [
+    "It is ionic",
+    "It is a gas",
+    "It is a polar solvent that surrounds ions",
+    "It is nonpolar"
+   ],
+   "correctIndex": 2,
+   "back": "It is a polar solvent that surrounds ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane dissolves iodine because:",
+   "options": [
+    "Iodine is a gas",
+    "Hexane is polar",
+    "Both are nonpolar with similar forces",
+    "Iodine is ionic"
+   ],
+   "correctIndex": 2,
+   "back": "Both are nonpolar with similar forces",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Oil does not dissolve in water because:",
+   "options": [
+    "Oil is nonpolar and water is polar",
+    "Oil is ionic",
+    "Oil is a gas",
+    "Water is nonpolar"
+   ],
+   "correctIndex": 0,
+   "back": "Oil is nonpolar and water is polar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Benzene is a:",
+   "options": [
+    "Metal",
+    "Nonpolar solvent",
+    "Ionic compound",
+    "Polar solvent"
+   ],
+   "correctIndex": 1,
+   "back": "Nonpolar solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A polar molecule has:",
+   "options": [
+    "Only ionic bonds",
+    "An uneven distribution of charge",
+    "No bonds",
+    "Even charge"
+   ],
+   "correctIndex": 1,
+   "back": "An uneven distribution of charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Predicting solubility from polarity uses:",
+   "options": [
+    "Only colour",
+    "Only mass",
+    "Knowledge of intermolecular forces",
+    "Only sound"
+   ],
+   "correctIndex": 2,
+   "back": "Knowledge of intermolecular forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic compounds dissolve in polar solvents.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nonpolar compounds dissolve well in water.",
+   "back": "False",
+   "explanation": "They dissolve in nonpolar solvents.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Like dissolves like is a useful rule of thumb.",
+   "back": "True",
+   "explanation": "Section 2.2.1 text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diatomic molecules like HF have only one polar bond.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Substances with similar intermolecular forces ______ each other.",
+   "back": "dissolve",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Polar solvents such as water dissolve ______ compounds.",
+   "back": "ionic",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Nonpolar solvents such as hexane dissolve ______ compounds.",
+   "back": "nonpolar",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does \"like dissolves like\" mean?",
+   "back": "Substances with similar types of intermolecular forces dissolve in each other.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which solvent dissolves ethanol and why?",
+   "back": "Water, because ethanol is polar and water is polar, so their forces are similar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does oil not dissolve in water?",
+   "back": "Oil is nonpolar and water is polar; the forces are not similar, so they do not mix.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What makes a covalent bond polar?",
+   "back": "Different electronegativities of the bonded atoms, which share electrons unequally.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict whether iodine dissolves in water or hexane.",
+   "back": "Hexane, since iodine and hexane are both nonpolar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is polarity?",
+   "back": "Uneven distribution of charge in a bond or molecule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which solvent dissolves NaCl?",
+   "back": "A polar solvent such as water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which solvent dissolves iodine?",
+   "back": "A nonpolar solvent such as hexane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polar bond?",
+   "back": "A bond where electrons are shared unequally.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is \"like dissolves like\"?",
+   "back": "Similar forces dissolve each other.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair dissolves in each other?",
+   "options": [
+    "Oil and water",
+    "Ethanol and water",
+    "Iodine and water",
+    "NaCl and hexane"
+   ],
+   "correctIndex": 1,
+   "back": "Ethanol and water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is unlikely to dissolve?",
+   "options": [
+    "NaCl and hexane",
+    "Ethanol and water",
+    "Iodine and benzene",
+    "Oil and CCl₄"
+   ],
+   "correctIndex": 0,
+   "back": "NaCl and hexane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Benzene and hexane are both:",
+   "options": [
+    "Ionic",
+    "Polar",
+    "Nonpolar",
+    "Metallic"
+   ],
+   "correctIndex": 2,
+   "back": "Nonpolar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CCl₄ is a polar solvent.",
+   "back": "False",
+   "explanation": "It is nonpolar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which solvent dissolves oil?",
+   "back": "A nonpolar solvent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is nonpolar?",
+   "options": [
+    "Ethanol",
+    "Water",
+    "HF",
+    "CCl₄ (symmetric, nonpolar bonds)"
+   ],
+   "correctIndex": 3,
+   "back": "CCl₄ (symmetric, nonpolar bonds)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is polar?",
+   "options": [
+    "CCl₄",
+    "I₂",
+    "Hexane",
+    "H₂O (bent shape with polar bonds)"
+   ],
+   "correctIndex": 3,
+   "back": "H₂O (bent shape with polar bonds)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Iodine (I₂) is:",
+   "options": [
+    "Nonpolar",
+    "Ionic",
+    "Metallic",
+    "Polar"
+   ],
+   "correctIndex": 0,
+   "back": "Nonpolar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanol contains the polar group:",
+   "options": [
+    "–OH",
+    "–Cl",
+    "–Na",
+    "–CH₃ only"
+   ],
+   "correctIndex": 0,
+   "back": "–OH",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane dissolves oil because:",
+   "options": [
+    "Oil is ionic",
+    "Hexane is polar",
+    "Both have similar nonpolar forces",
+    "Hexane is ionic"
+   ],
+   "correctIndex": 2,
+   "back": "Both have similar nonpolar forces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronegativity difference larger means the bond is:",
+   "options": [
+    "More polar",
+    "Ionic always",
+    "Nonpolar",
+    "Less polar"
+   ],
+   "correctIndex": 0,
+   "back": "More polar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic compounds are:",
+   "options": [
+    "Metals",
+    "Gases",
+    "Extremely polar",
+    "Nonpolar"
+   ],
+   "correctIndex": 2,
+   "back": "Extremely polar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "NaCl is extremely polar.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethanol dissolves in hexane better than in water.",
+   "back": "False",
+   "explanation": "It is polar and dissolves better in water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water is a polar solvent.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ethanol is a ______ compound that dissolves in polar solvents.",
+   "back": "polar",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict solubility of NaCl in benzene and justify.",
+   "back": "NaCl will hardly dissolve in benzene because NaCl is ionic and benzene is nonpolar; their forces are very different.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What solvent dissolves CCl₄?",
+   "back": "A nonpolar solvent.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

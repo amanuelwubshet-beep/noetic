@@ -1,0 +1,668 @@
+{
+ "summary": "Diodes and their functions. A diode is a two-terminal device that conducts in one direction only. A P–N junction forms when N-type and P-type semiconductors join; electrons diffuse across and recombine with holes, creating a depletion region with few mobile carriers and a barrier potential of about 0.7 V for silicon and 0.3 V for germanium. The arrow of the symbol points in the direction of conventional current (anode on P side, cathode on N side). Forward bias (P more positive) lowers the barrier and allows current; reverse bias widens the depletion region and blocks current except a tiny leakage. The I–V characteristic shows a threshold, then rapid current rise in forward bias.",
+ "keyPoints": [
+  "Diode conducts one way: forward bias conducts, reverse bias blocks.",
+  "Depletion region forms at the P–N junction.",
+  "Barrier potential: about 0.7 V (Si), 0.3 V (Ge).",
+  "Anode is the P side; cathode is the N side."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Diodes and their functions. A diode is a two-terminal device that conducts in one direction only. A P–N junction forms when N-type and P-type semiconductors join; electrons diffuse across and recombine with holes, creating a depletion region with few mobile carriers and a barrier potential of about 0.7 V for silicon and 0.3 V for germanium. The arrow of the symbol points in the direction of conventional current (anode on P side, cathode on N side). Forward bias (P more positive) lowers the barrier and allows current; reverse bias widens the depletion region and blocks current except a tiny leakage. The I–V characteristic shows a threshold, then rapid current rise in forward bias."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A diode is a two-terminal device that:",
+   "options": [
+    "never conducts",
+    "stores charge only",
+    "conducts in both directions equally",
+    "conducts current in one direction only"
+   ],
+   "correctIndex": 3,
+   "back": "conducts current in one direction only",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A P–N junction is formed when:",
+   "options": [
+    "a metal and an insulator are joined",
+    "two metals are joined",
+    "N-type and P-type semiconductors are joined",
+    "two insulators are joined"
+   ],
+   "correctIndex": 2,
+   "back": "N-type and P-type semiconductors are joined",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Near the junction, the region with very few mobile carriers is called:",
+   "options": [
+    "the depletion region",
+    "the valence shell",
+    "the doping band",
+    "the conduction band"
+   ],
+   "correctIndex": 0,
+   "back": "the depletion region",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The barrier potential of a silicon P–N junction is about:",
+   "options": [
+    "0.07 V",
+    "0.7 V",
+    "0.3 V",
+    "7 V"
+   ],
+   "correctIndex": 1,
+   "back": "0.7 V",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The barrier potential of a germanium P–N junction is about:",
+   "options": [
+    "0.7 V",
+    "0.3 V",
+    "3 V",
+    "0.03 V"
+   ],
+   "correctIndex": 1,
+   "back": "0.3 V",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the diode symbol, the arrowhead points in the direction of:",
+   "options": [
+    "conventional current flow",
+    "heat flow",
+    "electron flow",
+    "light flow"
+   ],
+   "correctIndex": 0,
+   "back": "conventional current flow",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The anode of a diode is connected to the:",
+   "options": [
+    "metal lead only",
+    "P side",
+    "depletion region",
+    "N side"
+   ],
+   "correctIndex": 1,
+   "back": "P side",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cathode of a diode is connected to the:",
+   "options": [
+    "P side",
+    "N side",
+    "the battery only",
+    "depletion region"
+   ],
+   "correctIndex": 1,
+   "back": "N side",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Forward bias means the P side is:",
+   "options": [
+    "connected to the positive terminal",
+    "disconnected",
+    "shorted",
+    "connected to the negative terminal"
+   ],
+   "correctIndex": 0,
+   "back": "connected to the positive terminal",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In forward bias, the diode:",
+   "options": [
+    "conducts current",
+    "stores charge",
+    "heats up only",
+    "blocks current"
+   ],
+   "correctIndex": 0,
+   "back": "conducts current",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In reverse bias, the diode:",
+   "options": [
+    "emits light",
+    "conducts strongly",
+    "blocks current (only tiny leakage)",
+    "becomes a magnet"
+   ],
+   "correctIndex": 2,
+   "back": "blocks current (only tiny leakage)",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reverse bias widens the depletion region, which:",
+   "options": [
+    "decreases the barrier",
+    "increases the barrier",
+    "adds carriers",
+    "removes the junction"
+   ],
+   "correctIndex": 1,
+   "back": "increases the barrier",
+   "explanation": "Section 5.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Forward bias reduces the barrier, so:",
+   "options": [
+    "current flows easily",
+    "the diode breaks",
+    "the depletion region grows",
+    "current is blocked"
+   ],
+   "correctIndex": 0,
+   "back": "current flows easily",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Diodes are made from:",
+   "options": [
+    "silicon, germanium and gallium arsenide",
+    "wood only",
+    "glass only",
+    "paper only"
+   ],
+   "correctIndex": 0,
+   "back": "silicon, germanium and gallium arsenide",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Applying a suitable DC voltage to a diode is called:",
+   "options": [
+    "doping",
+    "rectifying",
+    "amplifying",
+    "biasing"
+   ],
+   "correctIndex": 3,
+   "back": "biasing",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Zero bias means:",
+   "options": [
+    "no external voltage is applied",
+    "maximum voltage is applied",
+    "the diode is hot",
+    "the diode is removed"
+   ],
+   "correctIndex": 0,
+   "back": "no external voltage is applied",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Diodes are useful in:",
+   "options": [
+    "computer chips, solar cells and other devices",
+    "wooden furniture only",
+    "glass only",
+    "fabric only"
+   ],
+   "correctIndex": 0,
+   "back": "computer chips, solar cells and other devices",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons in the N-region diffuse across the junction and:",
+   "options": [
+    "become protons",
+    "leave the diode",
+    "become neutrons",
+    "combine with holes on the P side"
+   ],
+   "correctIndex": 3,
+   "back": "combine with holes on the P side",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After diffusion, the N-region near the junction contains:",
+   "options": [
+    "positive ions left behind",
+    "negative ions left behind",
+    "protons only",
+    "neutral atoms only"
+   ],
+   "correctIndex": 0,
+   "back": "positive ions left behind",
+   "explanation": "Section 5.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric field of the depletion ions:",
+   "options": [
+    "removes the barrier",
+    "generates light",
+    "prevents further diffusion across the junction",
+    "encourages diffusion"
+   ],
+   "correctIndex": 2,
+   "back": "prevents further diffusion across the junction",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “P-type semiconductor”?",
+   "options": [
+    "pure metal",
+    "doped with donors only",
+    "doped with acceptor impurities creating holes",
+    "insulator"
+   ],
+   "correctIndex": 2,
+   "back": "doped with acceptor impurities creating holes",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “N-type semiconductor”?",
+   "options": [
+    "doped with donor impurities giving free electrons",
+    "doped with acceptors only",
+    "metal",
+    "pure insulator"
+   ],
+   "correctIndex": 0,
+   "back": "doped with donor impurities giving free electrons",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “I–V characteristic”?",
+   "options": [
+    "graph of heat against sound",
+    "graph of mass against time",
+    "graph of colour against pH",
+    "graph of current against voltage"
+   ],
+   "correctIndex": 3,
+   "back": "graph of current against voltage",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “threshold voltage”?",
+   "options": [
+    "voltage that stops current",
+    "voltage of infinity",
+    "voltage above which forward current rises quickly",
+    "voltage of zero"
+   ],
+   "correctIndex": 2,
+   "back": "voltage above which forward current rises quickly",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “leakage current”?",
+   "options": [
+    "small current in reverse bias",
+    "zero current always",
+    "large current in forward bias",
+    "current from light only"
+   ],
+   "correctIndex": 0,
+   "back": "small current in reverse bias",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “schematic symbol”?",
+   "options": [
+    "colour of a component",
+    "standard drawing of a component",
+    "photo of a component",
+    "mass of a component"
+   ],
+   "correctIndex": 1,
+   "back": "standard drawing of a component",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “two-terminal component”?",
+   "options": [
+    "device with four connections",
+    "device with three connections",
+    "device with two connections",
+    "device with no connection"
+   ],
+   "correctIndex": 2,
+   "back": "device with two connections",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conventional current”?",
+   "options": [
+    "flow of positive charge direction",
+    "flow of protons only",
+    "flow of neutrons",
+    "flow of electrons direction"
+   ],
+   "correctIndex": 0,
+   "back": "flow of positive charge direction",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bias voltage”?",
+   "options": [
+    "light intensity",
+    "AC voltage only",
+    "DC voltage applied to a diode",
+    "magnetic field"
+   ],
+   "correctIndex": 2,
+   "back": "DC voltage applied to a diode",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silicon diode”?",
+   "options": [
+    "diode made from silicon",
+    "diode made from gold",
+    "diode made from glass",
+    "diode made from wood"
+   ],
+   "correctIndex": 0,
+   "back": "diode made from silicon",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “germanium diode”?",
+   "options": [
+    "diode with higher barrier than silicon",
+    "diode with lower barrier potential than silicon",
+    "diode made of plastic",
+    "diode without barrier"
+   ],
+   "correctIndex": 1,
+   "back": "diode with lower barrier potential than silicon",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solar cell junction”?",
+   "options": [
+    "insulator sheet",
+    "metal wire",
+    "glass pane",
+    "P–N junction converting light to electricity"
+   ],
+   "correctIndex": 3,
+   "back": "P–N junction converting light to electricity",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “barrier potential”?",
+   "options": [
+    "potential difference across a wire",
+    "potential difference in vacuum",
+    "potential difference across depletion region",
+    "potential difference in air"
+   ],
+   "correctIndex": 2,
+   "back": "potential difference across depletion region",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anode”?",
+   "options": [
+    "electrode connected to P side",
+    "electrode in air",
+    "electrode in vacuum",
+    "electrode connected to N side"
+   ],
+   "correctIndex": 0,
+   "back": "electrode connected to P side",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cathode”?",
+   "options": [
+    "electrode in vacuum",
+    "electrode connected to P side",
+    "electrode in air",
+    "electrode connected to N side"
+   ],
+   "correctIndex": 3,
+   "back": "electrode connected to N side",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diode blocking”?",
+   "options": [
+    "prevents current in reverse direction",
+    "allows current in reverse",
+    "amplifies current",
+    "generates current"
+   ],
+   "correctIndex": 0,
+   "back": "prevents current in reverse direction",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diode in circuit”?",
+   "options": [
+    "magnet",
+    "one-way valve for current",
+    "switch only",
+    "fuse"
+   ],
+   "correctIndex": 1,
+   "back": "one-way valve for current",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “depletion width”?",
+   "options": [
+    "region width with few carriers",
+    "region width of a metal",
+    "region width of a wire",
+    "region width with many carriers"
+   ],
+   "correctIndex": 0,
+   "back": "region width with few carriers",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “P–N junction direction”?",
+   "options": [
+    "P side to N side for forward current",
+    "no direction",
+    "N side to P side for forward current",
+    "both directions"
+   ],
+   "correctIndex": 0,
+   "back": "P side to N side for forward current",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Brainstorming 5.3”?",
+   "options": [
+    "question about light",
+    "question about heat",
+    "question about magnets",
+    "question about a device allowing current one way"
+   ],
+   "correctIndex": 3,
+   "back": "question about a device allowing current one way",
+   "explanation": "Brainstorming 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diffusion”?",
+   "options": [
+    "movement of carriers from high to low concentration",
+    "movement of light",
+    "movement of water in a tube",
+    "movement of heat only"
+   ],
+   "correctIndex": 0,
+   "back": "movement of carriers from high to low concentration",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “recombination”?",
+   "options": [
+    "electrons filling holes",
+    "electrons leaving atoms",
+    "electrons becoming neutrons",
+    "electrons becoming protons"
+   ],
+   "correctIndex": 0,
+   "back": "electrons filling holes",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “P–N diode function”?",
+   "options": [
+    "heating",
+    "magnetism",
+    "sound",
+    "rectification and switching"
+   ],
+   "correctIndex": 3,
+   "back": "rectification and switching",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A diode conducts in forward bias.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A diode conducts in reverse bias.",
+   "back": "False",
+   "explanation": "It blocks, except tiny leakage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The barrier potential of silicon is about 0.3 V.",
+   "back": "False",
+   "explanation": "About 0.7 V; germanium is about 0.3 V.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a silicon diode the barrier potential is about ______ V.",
+   "back": "0.7",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The anode of a diode is connected to the ______ side.",
+   "back": "P",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is forward bias?",
+   "back": "the P side more positive than the N side, allowing current.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does reverse bias block current?",
+   "back": "It widens the depletion region and increases the barrier, so carriers cannot cross.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

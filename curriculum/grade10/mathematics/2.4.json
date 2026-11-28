@@ -1,0 +1,592 @@
+{
+ "summary": "Zeros of a polynomial function. A zero (root) of a polynomial f is a real number c with f(c) = 0. The following are equivalent: c is a zero of f; x − c is a factor of f; c is a root of f(x) = 0. Factoring finds zeros: (x − 2)(3x + 4)(1 − 4x) = 0 gives x = 2, x = −4/3 and x = 1/4. Quartics can be solved by substitution: x⁴ − 13x² + 36 = 0 gives x² = 4 or 9, so x = ±2, ±3. If one zero of x³ − 6x² + 11x − 6 is 1, dividing gives (x − 2)(x − 3), so the zeros are 1, 2 and 3. Rational zero test: a rational zero p/q has p dividing the constant term and q dividing the leading coefficient.",
+ "keyPoints": [
+  "Zero c: f(c) = 0.",
+  "Zero ↔ factor x − c ↔ root of f(x) = 0.",
+  "Factor, then set each factor to zero.",
+  "Use substitution for quadratic-in-x² forms.",
+  "Rational zero test lists candidates p/q."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Zeros of a polynomial function. A zero (root) of a polynomial f is a real number c with f(c) = 0. The following are equivalent: c is a zero of f; x − c is a factor of f; c is a root of f(x) = 0. Factoring finds zeros: (x − 2)(3x + 4)(1 − 4x) = 0 gives x = 2, x = −4/3 and x = 1/4. Quartics can be solved by substitution: x⁴ − 13x² + 36 = 0 gives x² = 4 or 9, so x = ±2, ±3. If one zero of x³ − 6x² + 11x − 6 is 1, dividing gives (x − 2)(x − 3), so the zeros are 1, 2 and 3. Rational zero test: a rational zero p/q has p dividing the constant term and q dividing the leading coefficient."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A zero of a polynomial f is a real number c such that:",
+   "options": [
+    "f(0) = c",
+    "f(c) = 0",
+    "f(c) = c",
+    "c = degree of f"
+   ],
+   "correctIndex": 1,
+   "back": "f(c) = 0",
+   "explanation": "Definition 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If c is a zero of f(x), then x − c is:",
+   "options": [
+    "a factor of f(x)",
+    "a root of degree 0",
+    "a remainder",
+    "the leading term"
+   ],
+   "correctIndex": 0,
+   "back": "a factor of f(x)",
+   "explanation": "Theorem of 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of (x − 2)(3x + 4)(1 − 4x) are:",
+   "options": [
+    "−2, 4/3 and 1/4",
+    "2, 4/3 and −1/4",
+    "2, −4/3 and 1/4",
+    "2, −4 and 1"
+   ],
+   "correctIndex": 2,
+   "back": "2, −4/3 and 1/4",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which zero is NOT a zero of (x − 2)(3x + 4)(1 − 4x)?",
+   "options": [
+    "−2",
+    "2",
+    "−4/3",
+    "1/4"
+   ],
+   "correctIndex": 0,
+   "back": "−2",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of x⁴ − 13x² + 36 are:",
+   "options": [
+    "±2 and ±3",
+    "±4 and ±9",
+    "±1 and ±6",
+    "2 and 3 only"
+   ],
+   "correctIndex": 0,
+   "back": "±2 and ±3",
+   "explanation": "Example of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Substituting y = x² in x⁴ − 13x² + 36 gives:",
+   "options": [
+    "y² − 13y + 36 = 0",
+    "y² − 13 + 36 = 0",
+    "y − 13y + 36 = 0",
+    "y² + 13y + 36 = 0"
+   ],
+   "correctIndex": 0,
+   "back": "y² − 13y + 36 = 0",
+   "explanation": "Example of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Factoring y² − 13y + 36 gives:",
+   "options": [
+    "(y + 4)(y + 9)",
+    "(y − 4)(y − 9)",
+    "(y − 2)(y − 18)",
+    "(y − 3)(y − 12)"
+   ],
+   "correctIndex": 1,
+   "back": "(y − 4)(y − 9)",
+   "explanation": "Example of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If x = 1 is a zero of x³ − 6x² + 11x − 6, the other factor after dividing is:",
+   "options": [
+    "x² + 5x + 6",
+    "x² − 6x + 6",
+    "x² − 5x − 6",
+    "x² − 5x + 6"
+   ],
+   "correctIndex": 3,
+   "back": "x² − 5x + 6",
+   "explanation": "Example of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The remaining zeros of x³ − 6x² + 11x − 6 are:",
+   "options": [
+    "2 and 3",
+    "0 and 3",
+    "2 and −3",
+    "−2 and −3"
+   ],
+   "correctIndex": 0,
+   "back": "2 and 3",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The factored form of x³ − 6x² + 11x − 6 is:",
+   "options": [
+    "(x − 1)(x + 2)(x − 3)",
+    "(x − 1)(x − 2)(x − 3)",
+    "(x + 1)(x + 2)(x + 3)",
+    "(x − 6)(x − 2)(x − 1)"
+   ],
+   "correctIndex": 1,
+   "back": "(x − 1)(x − 2)(x − 3)",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of f(x) = x² − 5x + 6 are:",
+   "options": [
+    "−2 and −3",
+    "5 and 6",
+    "2 and −3",
+    "2 and 3"
+   ],
+   "correctIndex": 3,
+   "back": "2 and 3",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A root of the equation f(x) = 0 is also called:",
+   "options": [
+    "an asymptote",
+    "a degree",
+    "a turning point",
+    "a zero of f"
+   ],
+   "correctIndex": 3,
+   "back": "a zero of f",
+   "explanation": "Definition 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of f(x) = x(x − 4) are:",
+   "options": [
+    "4 only",
+    "0 and 4",
+    "0 and −4",
+    "−4 only"
+   ],
+   "correctIndex": 1,
+   "back": "0 and 4",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zero of f(x) = 2x − 6 is:",
+   "options": [
+    "−3",
+    "6",
+    "3",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of f(x) = (x + 1)(x − 5) are:",
+   "options": [
+    "1 and −5",
+    "1 and 5",
+    "−1 and −5",
+    "−1 and 5"
+   ],
+   "correctIndex": 3,
+   "back": "−1 and 5",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The polynomial x² + 4 has real zeros:",
+   "options": [
+    "0 only",
+    "4 and −4",
+    "2 and −2",
+    "none"
+   ],
+   "correctIndex": 3,
+   "back": "none",
+   "explanation": "Activity 2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² + 2x + 1, the zero is:",
+   "options": [
+    "−1 (repeated)",
+    "1 and −1",
+    "0",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "−1 (repeated)",
+   "explanation": "Activity 2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Factor Theorem, 2 is a zero of x³ − 8 because:",
+   "options": [
+    "2 + 8 = 0",
+    "2³ + 8 = 0",
+    "2 − 8 = 0",
+    "2³ − 8 = 0"
+   ],
+   "correctIndex": 3,
+   "back": "2³ − 8 = 0",
+   "explanation": "Theorem of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If 2 is a zero of f(x) and f(x) = (x − 2)g(x), then g(2):",
+   "options": [
+    "may be any value",
+    "must be 2",
+    "must be 0",
+    "must be −2"
+   ],
+   "correctIndex": 0,
+   "back": "may be any value",
+   "explanation": "Theorem of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The rational zero candidates of x² − 5x + 4 are:",
+   "options": [
+    "±3, ±5",
+    "0 only",
+    "±1, ±2, ±4",
+    "±1/2 only"
+   ],
+   "correctIndex": 2,
+   "back": "±1, ±2, ±4",
+   "explanation": "Exercise 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zero multiplicity of x in x²(x − 3) is:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Theorem 12 of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A zero of multiplicity k means (x − c)^k is a factor but (x − c)^(k+1) is:",
+   "options": [
+    "equal to zero",
+    "also a factor",
+    "not a factor",
+    "the leading term"
+   ],
+   "correctIndex": 2,
+   "back": "not a factor",
+   "explanation": "Theorem 12 of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of (x − 2)²(x + 1) are:",
+   "options": [
+    "0 only",
+    "−2 and 1",
+    "2 (multiplicity 2) and −1",
+    "2 and −1 only with multiplicity 1"
+   ],
+   "correctIndex": 2,
+   "back": "2 (multiplicity 2) and −1",
+   "explanation": "Theorem 12 of 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “factor”?",
+   "options": [
+    "the constant term",
+    "a root of the derivative",
+    "a polynomial that divides another exactly",
+    "a term with a power of x"
+   ],
+   "correctIndex": 2,
+   "back": "a polynomial that divides another exactly",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “root”?",
+   "options": [
+    "a value that makes the function zero",
+    "the degree of f",
+    "the largest value of f",
+    "the leading coefficient"
+   ],
+   "correctIndex": 0,
+   "back": "a value that makes the function zero",
+   "explanation": "Definition 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "x² − 5x + 6 = 0 has solutions:",
+   "options": [
+    "x = 2 or x = 3",
+    "x = −2 or x = −3",
+    "x = 5 or x = 6",
+    "x = 1 only"
+   ],
+   "correctIndex": 0,
+   "back": "x = 2 or x = 3",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If f(c) = 0 then x − c is a factor of f.",
+   "back": "True",
+   "explanation": "Factor Theorem.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "x = −4/3 is a zero of (x − 2)(3x + 4)(1 − 4x).",
+   "back": "True",
+   "explanation": "Example of 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The function x² + 4 has real zeros.",
+   "back": "False",
+   "explanation": "It has no real zeros.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The zeros of x⁴ − 13x² + 36 are ±2 and ±3.",
+   "back": "True",
+   "explanation": "Example of 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every polynomial has a real zero.",
+   "back": "False",
+   "explanation": "x² + 4 has none.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "If f(c) = 0, then x − ______ is a factor of f.",
+   "back": "c",
+   "explanation": "Factor Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The zeros of x² − 5x + 6 are 2 and ______.",
+   "back": "3",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A zero of multiplicity 2 appears as a factor squared, such as (x − 2)______.",
+   "back": "2",
+   "explanation": "Theorem 12 of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the zeros of f(x) = (x − 2)(3x + 4)(1 − 4x).",
+   "back": "x = 2, x = −4/3, x = 1/4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the zeros of x⁴ − 13x² + 36.",
+   "back": "x = ±2 and x = ±3 (set y = x²).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given x = 1 is a zero of x³ − 6x² + 11x − 6, find the other zeros.",
+   "back": "2 and 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a zero of a polynomial?",
+   "back": "a real number c with f(c) = 0.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rational zero test?",
+   "back": "candidates are p/q with p a factor of the constant term and q a factor of the leading coefficient.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of x² − 9 are:",
+   "options": [
+    "0 and 9",
+    "±3",
+    "3 only",
+    "±9"
+   ],
+   "correctIndex": 1,
+   "back": "±3",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of x³ − x are:",
+   "options": [
+    "−1 and 2",
+    "0 only",
+    "1 and 2",
+    "−1, 0 and 1"
+   ],
+   "correctIndex": 3,
+   "back": "−1, 0 and 1",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of (x + 3)(x − 4)(2x − 1) are:",
+   "options": [
+    "3, −4 and 1/2",
+    "−3, −4 and 2",
+    "−3, 4 and −1/2",
+    "−3, 4 and 1/2"
+   ],
+   "correctIndex": 3,
+   "back": "−3, 4 and 1/2",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of 2x² − 8 are:",
+   "options": [
+    "±√2 only",
+    "±2",
+    "±8",
+    "±4"
+   ],
+   "correctIndex": 1,
+   "back": "±2",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The zeros of x² − 2x − 8 are:",
+   "options": [
+    "−2 and 4",
+    "−2 and −4",
+    "4 and 8",
+    "2 and −4"
+   ],
+   "correctIndex": 0,
+   "back": "−2 and 4",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The zeros of x² − 2x − 8 are −2 and 4.",
+   "back": "True",
+   "explanation": "(x − 4)(x + 2) = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "x = 0 is a zero of x³ + 2x.",
+   "back": "True",
+   "explanation": "0 + 0 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The zeros of (x − 5)(x + 5) are 5 and ______.",
+   "back": "−5",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cubic polynomial has at most ______ real zeros.",
+   "back": "3",
+   "explanation": "Section 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the zeros of x² − 2x − 8.",
+   "back": "x = 4 and x = −2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor corresponds to the zero x = 3?",
+   "options": [
+    "3x",
+    "x + 3",
+    "x²",
+    "x − 3"
+   ],
+   "correctIndex": 3,
+   "back": "x − 3",
+   "explanation": "Factor Theorem.",
+   "difficulty": "easy"
+  }
+ ]
+}

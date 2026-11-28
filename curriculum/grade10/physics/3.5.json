@@ -1,0 +1,591 @@
+{
+ "summary": "A rigid body is in static equilibrium when it stays at rest. The first condition is that the net external force is zero, ΣF = 0, with ΣFx = 0 and ΣFy = 0 in two dimensions. The second condition is that the net external torque is zero, so the body does not rotate. Torque is τ = F r sin θ, measured in N·m. Equilibrium problems are solved with a free-body diagram, a coordinate system, a force equation and a torque equation about a convenient pivot.",
+ "keyPoints": [
+  "Static equilibrium: at rest, net force and net torque are zero.",
+  "First condition: ΣF = 0 (ΣFx = 0 and ΣFy = 0).",
+  "Second condition: Στ = 0.",
+  "Torque: τ = F r sin θ, in N·m.",
+  "Choose a convenient pivot to remove unknown forces from the torque equation."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "A massive frame hung on a wall by two cables, and a horizontal beam propped by a strut, are both in static equilibrium. This section gives the precise conditions that make an object in equilibrium, shows how to use them in problems, and introduces torque, the quantity that controls rotation."
+  },
+  {
+   "heading": "Static equilibrium",
+   "body": "Static equilibrium is the state of an object or system that remains at rest. Its velocity is zero and its acceleration is zero. Dynamic equilibrium is different: the object moves at a constant velocity, with zero acceleration. Both states satisfy the first condition below."
+  },
+  {
+   "heading": "First condition of equilibrium",
+   "body": "The net external force on the body is zero:\n\nΣF = 0  (Equation 3.11 in two dimensions)\n\nIn two dimensions, this means ΣFx = 0 and ΣFy = 0. Each component of the forces adds to zero separately. This is the condition for no straight-line acceleration."
+  },
+  {
+   "heading": "Why a second condition is needed",
+   "body": "Consider a rod pushed by two equal and opposite forces at its two ends. The net force is zero, but the rod can still turn if the forces are not along the same line. A body with zero net force can therefore still rotate. A second condition is needed to prevent rotation."
+  },
+  {
+   "heading": "Second condition of equilibrium",
+   "body": "A body is in rotational equilibrium when the resultant torque acting on it is zero:\n\nΣτ = 0\n\nThe body does not rotate when the torques in opposite senses cancel. Together, the two conditions give full static equilibrium."
+  },
+  {
+   "heading": "Torque",
+   "body": "Torque is the twisting effect of a force: the force times its lever arm about a pivot. The magnitude is:\n\nτ = F r sin θ\n\nwhere F is the force in newtons, r is the distance from the pivot to the point where the force acts, in metres, and θ is the angle between the force and the line from the point of application to the pivot. Torque is measured in N·m.\n\nA door is an everyday example. The force is most effective far from the hinge and at right angles to the door. Pushing near the hinge, or along the door, produces little or no turning. Figure 3.9 shows the same idea with a nut: a force applied at an angle to one side makes it rotate.\n\nThe choice of pivot is arbitrary, but the same pivot must be used for every torque in the same equation. Choosing a pivot through an unknown force removes that force from the torque equation."
+  },
+  {
+   "heading": "Example: a seesaw balanced by two children",
+   "body": "Consider a 6 m seesaw of negligible mass, pivoted at its centre. A 30 kg girl sits 2.5 m from the pivot. For balance, the torque on each side must be equal: m_A g × 2.5 m = m_B g × x. With m_B = 25 kg, x = (30/25) × 2.5 = 3.0 m. The boy must sit 3.0 m from the pivot.\n\nThe torque exerted by the girl is τ = mgr = 30 × 9.8 × 2.5 = 735 N·m."
+  },
+  {
+   "heading": "Activity 3.7: meter stick",
+   "body": "A uniform meter stick is supported at its 25 cm mark, and a 1 kg rock hangs from its 0 cm end. The centre of mass of the stick is at 50 cm, 25 cm from the pivot. The rock is also 25 cm from the pivot on the other side.\n\nBalance of torques: 1 kg × 25 cm = m × 25 cm, so m = 1 kg. The stick has the same mass as the rock. This is a useful way to find a mass from a balance point."
+  },
+  {
+   "heading": "Procedure for equilibrium problems",
+   "body": "The text recommends this order:\n1. Choose one object and draw a free-body diagram. Show every force acting on it, including gravity, and where each force acts. If you are unsure of a force’s direction, choose one; a negative answer means it is in the opposite direction.\n2. Choose a convenient coordinate system and resolve each force into components.\n3. Write the force equations: ΣFx = 0 and ΣFy = 0.\n4. Write the torque equation about a convenient pivot. Choosing a pivot through an unknown force removes that force from the equation.\n5. Solve the equations for the unknowns and check the answer."
+  },
+  {
+   "heading": "Example 3.7: a cord and an object",
+   "body": "A horizontal cord pulls an object in static equilibrium with force 30 N, and a second cord of force F makes 30° with the horizontal. The horizontal component of F balances the horizontal cord: F cos 30° = 30 N, so F ≈ 30 / 0.866 ≈ 34.6 N. The vertical component supports the weight, so the weight is W = F sin 30° ≈ 17.3 N. (The text’s printed solution is partly illegible here; the working above follows the component method it describes.)"
+  },
+  {
+   "heading": "Uniform board balanced on a pivot",
+   "body": "A uniform board is supported at a pivot P, with a child on each side. Take y upward and x to the right with origin at P. The forces are the normal force F_N from the pivot, the two children’s weights m_A g and m_B g, the weight of the board Mg acting at its centre, and any other forces.\n\nForce equation: F_N − m_A g − Mg − m_B g = 0.\nTorque equation about P: the board’s weight acts at its centre, which is the pivot only if the pivot is at the centre. In the general case the board’s torque is Mg times its lever arm. The children give m_A g (2.5 m) − m_B g (x) + 0 + 0 = 0, so x = (m_A/m_B)(2.5 m) = 3.0 m."
+  },
+  {
+   "heading": "Review question 5: unequal children",
+   "body": "A 26.0 kg child sits 1.60 m from the pivot on a seesaw of negligible mass. A second child of 32.0 kg must sit on the other side at distance x with 26.0 × 1.60 = 32.0 × x, so x = 1.30 m."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting that the second condition is about torque, not force.\n2. Mixing signs: counterclockwise and clockwise torques must have opposite signs.\n3. Using the wrong lever arm: r is the perpendicular distance, which needs sin θ in the formula when the force is angled.\n4. Including the weight of a uniform object as if it acted away from its centre of mass.\n5. Forgetting that an object at rest in equilibrium needs both conditions, not just one."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Static equilibrium means that a body:",
+   "options": [
+    "Moves with constant speed only",
+    "Remains at rest",
+    "Is falling freely",
+    "Is accelerating"
+   ],
+   "correctIndex": 1,
+   "back": "Remains at rest",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first condition of equilibrium is:",
+   "options": [
+    "The mass is zero",
+    "The velocity is maximum",
+    "The net torque is zero",
+    "The net external force is zero"
+   ],
+   "correctIndex": 3,
+   "back": "The net external force is zero",
+   "explanation": "Equation 3.11 gives ΣF = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The second condition of equilibrium is:",
+   "options": [
+    "The momentum is maximum",
+    "The net external torque is zero",
+    "The energy is zero",
+    "The net force is zero"
+   ],
+   "correctIndex": 1,
+   "back": "The net external torque is zero",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For two-dimensional forces, the first condition is written as:",
+   "options": [
+    "ΣFy = mg",
+    "ΣτFx = 0",
+    "ΣF = 1",
+    "ΣFx = 0 and ΣFy = 0"
+   ],
+   "correctIndex": 3,
+   "back": "ΣFx = 0 and ΣFy = 0",
+   "explanation": "Equation 3.11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dynamic equilibrium occurs when:",
+   "options": [
+    "An object moves at constant velocity",
+    "It accelerates",
+    "It is at rest",
+    "It rotates"
+   ],
+   "correctIndex": 0,
+   "back": "An object moves at constant velocity",
+   "explanation": "The first condition holds for both static and dynamic equilibrium.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is a second condition needed beyond ΣF = 0?",
+   "options": [
+    "Because a body may still rotate even if the net force is zero",
+    "Because temperature changes",
+    "Because forces never cancel",
+    "Because mass changes"
+   ],
+   "correctIndex": 0,
+   "back": "Because a body may still rotate even if the net force is zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Torque is:",
+   "options": [
+    "A linear force along a line",
+    "The twisting effect of a force about a pivot",
+    "A type of energy",
+    "A measure of mass"
+   ],
+   "correctIndex": 1,
+   "back": "The twisting effect of a force about a pivot",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of torque is given by:",
+   "options": [
+    "τ = m a",
+    "τ = F + r",
+    "τ = F/r",
+    "τ = F r sin θ"
+   ],
+   "correctIndex": 3,
+   "back": "τ = F r sin θ",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In τ = F r sin θ, θ is:",
+   "options": [
+    "Always 90°",
+    "The angle between the force and the line from the point of application to the pivot",
+    "The temperature angle",
+    "The angle of the pivot"
+   ],
+   "correctIndex": 1,
+   "back": "The angle between the force and the line from the point of application to the pivot",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When the force is perpendicular to the lever arm, the torque is:",
+   "options": [
+    "Equal to the weight",
+    "Minimum",
+    "Zero",
+    "Maximum: τ = F r"
+   ],
+   "correctIndex": 3,
+   "back": "Maximum: τ = F r",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A door is opened most easily when the force is applied:",
+   "options": [
+    "Along the door toward the hinge",
+    "Close to the hinge",
+    "At zero distance",
+    "Far from the hinge and at right angles to the door"
+   ],
+   "correctIndex": 3,
+   "back": "Far from the hinge and at right angles to the door",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 3.9 shows that a force applied at an angle to a nut makes it:",
+   "options": [
+    "Change mass",
+    "Stop moving",
+    "Melt",
+    "Rotate"
+   ],
+   "correctIndex": 3,
+   "back": "Rotate",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Torque is measured in:",
+   "options": [
+    "J/s only",
+    "N·m",
+    "kg/m³",
+    "N"
+   ],
+   "correctIndex": 1,
+   "back": "N·m",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A seesaw is in static equilibrium when:",
+   "options": [
+    "Only the net force is zero",
+    "Both conditions are satisfied",
+    "Only the mass is equal",
+    "Only the children are the same height"
+   ],
+   "correctIndex": 1,
+   "back": "Both conditions are satisfied",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 6 m seesaw with a pivot at its centre. A 30 kg girl sits 2.5 m from the pivot. The boy (25 kg) must sit at:",
+   "options": [
+    "2.0 m",
+    "5.0 m",
+    "2.5 m",
+    "3.0 m from the pivot"
+   ],
+   "correctIndex": 3,
+   "back": "3.0 m from the pivot",
+   "explanation": "m_A × 2.5 = m_B × x → 30 × 2.5 = 25x → x = 3.0 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The torque exerted by the girl on the seesaw in the previous question is about:",
+   "options": [
+    "30 N·m",
+    "294 N·m",
+    "735 N·m",
+    "75 N·m"
+   ],
+   "correctIndex": 2,
+   "back": "735 N·m",
+   "explanation": "τ = m g r = 30 × 9.8 × 2.5 = 735 N·m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 3.7, a 1 kg rock hangs at the 0 cm end of a uniform meter stick supported at the 25 cm mark. The mass of the stick is:",
+   "options": [
+    "Zero",
+    "Greater than 1 kg",
+    "Less than 1 kg",
+    "1 kg, equal to the rock"
+   ],
+   "correctIndex": 3,
+   "back": "1 kg, equal to the rock",
+   "explanation": "Stick centre at 50 cm, 25 cm from pivot; 1 kg × 25 cm = m × 25 cm → m = 1 kg.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the free-body procedure, you first:",
+   "options": [
+    "Draw the whole room",
+    "Calculate the energy only",
+    "Choose one object and draw a free-body diagram",
+    "Measure the time taken"
+   ],
+   "correctIndex": 2,
+   "back": "Choose one object and draw a free-body diagram",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If you are unsure of the direction of a force in a free-body diagram, you should:",
+   "options": [
+    "Choose a direction; a negative answer means the force is the other way",
+    "Guess the mass",
+    "Assume it is zero",
+    "Leave it out"
+   ],
+   "correctIndex": 0,
+   "back": "Choose a direction; a negative answer means the force is the other way",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 3.7, the horizontal component of the cord force F is F cos 30°, which equals:",
+   "options": [
+    "F",
+    "0.87F only with a sine",
+    "0.5F",
+    "0.86F"
+   ],
+   "correctIndex": 3,
+   "back": "0.86F",
+   "explanation": "cos 30° ≈ 0.866 ≈ 0.86.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A uniform board on a pivot with a child at each end: the torque of the board’s weight about the pivot at its centre is:",
+   "options": [
+    "Mg × L/2",
+    "Mg × L",
+    "Zero",
+    "Infinite"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "Its weight acts at the pivot if the pivot is at the centre of mass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the board example (uniform board), the forces are equated in the y-direction using:",
+   "options": [
+    "F_N − m_A g − Mg − m_B g = 0",
+    "F_N = M g only",
+    "F_N + g = 0",
+    "F_N = 0"
+   ],
+   "correctIndex": 0,
+   "back": "F_N − m_A g − Mg − m_B g = 0",
+   "explanation": "Force equation for vertical equilibrium.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 5: a 26.0 kg child sits 1.60 m from the pivot. A 32.0 kg child on the other side balances it at:",
+   "options": [
+    "2.00 m",
+    "0.80 m",
+    "1.30 m",
+    "1.60 m"
+   ],
+   "correctIndex": 2,
+   "back": "1.30 m",
+   "explanation": "26.0 × 1.60 = 32.0 × x → x = 1.30 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In static equilibrium, the net torque about any axis is:",
+   "options": [
+    "Equal to the net force",
+    "Zero",
+    "Equal to the weight",
+    "Maximum"
+   ],
+   "correctIndex": 1,
+   "back": "Zero",
+   "explanation": "Any axis may be chosen with proper convention.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Static equilibrium means the object is at rest.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dynamic equilibrium means the object is at rest.",
+   "back": "False",
+   "explanation": "It moves at constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The first condition of equilibrium is that the net force is zero.",
+   "back": "True",
+   "explanation": "Equation 3.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The second condition is that the net torque about a point is zero.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A body can have zero net force and still rotate.",
+   "back": "True",
+   "explanation": "That is why the second condition is needed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Torque depends on the distance of the force from the pivot.",
+   "back": "True",
+   "explanation": "τ = F r sin θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The torque is greatest when the force is parallel to the lever arm.",
+   "back": "False",
+   "explanation": "It is zero when the force is parallel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Any axis can be used to calculate torque, provided conventions are consistent.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first condition of equilibrium is ΣF = ______.",
+   "back": "0",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The second condition of equilibrium is Στ = ______.",
+   "back": "0",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Torque is measured in newton-metres, N·m, and is written τ = F r ______ θ.",
+   "back": "sin",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the seesaw example, the boy must sit ______ m from the pivot.",
+   "back": "3.0",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The torque of the 30 kg girl at 2.5 m is ______ N·m.",
+   "back": "735",
+   "explanation": "Using g = 9.8 m/s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the two conditions for static equilibrium.",
+   "back": "First: the net external force is zero (ΣFx = 0 and ΣFy = 0). Second: the net external torque about any point is zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is torque needed as a second condition?",
+   "back": "Because a body can have zero net force and still tend to rotate; torque balance prevents rotation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the first steps of solving an equilibrium problem.",
+   "back": "Choose one object, draw a free-body diagram showing all forces and where they act, and choose a coordinate system.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a force at the end of a spanner turn a nut more easily than a force near its centre?",
+   "back": "Because the lever arm r is longer, so the torque τ = F r sin θ is larger for the same force.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are the weights of the board itself zero in the torque equation about the pivot at its centre?",
+   "back": "Because its weight acts through the pivot, so the lever arm is zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is static equilibrium?",
+   "back": "A state where an object remains at rest because the net force and net torque are both zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is dynamic equilibrium?",
+   "back": "Constant velocity, with zero net force.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the units of torque?",
+   "back": "N·m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is torque maximum?",
+   "back": "When the force is perpendicular to the lever arm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define torque in one line.",
+   "back": "The twisting effect of a force about a pivot, τ = F r sin θ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N force acts perpendicular to a lever arm of 0.5 m. The torque is:",
+   "options": [
+    "10.5 N·m",
+    "20 N·m",
+    "5 N·m",
+    "0.05 N·m"
+   ],
+   "correctIndex": 2,
+   "back": "5 N·m",
+   "explanation": "τ = F r sin 90° = 10 × 0.5 = 5 N·m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dynamic equilibrium also satisfies the first condition of equilibrium.",
+   "back": "True",
+   "explanation": "Constant velocity means zero net force.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a free-body diagram?",
+   "back": "A diagram showing every force acting on one chosen object, with where each force acts.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "summary": "Electrical conductivity is the ability to transmit electricity through moving charges. In metals, free valence electrons form a sea that carries current: this is metallic (electronic) conduction. In electrolytes, mobile ions carry current: this is electrolytic conduction. Most nonmetals are poor conductors because they lack mobile electrons; graphite is an exception.",
+ "keyPoints": [
+  "Metallic conduction: free electrons, metal lattice.",
+  "Electrolytic conduction: ions move in liquids and solutions.",
+  "Nonmetals generally insulate; graphite conducts.",
+  "Silver is the best metallic conductor."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Why some materials carry current and others do not, and the two mechanisms of conduction."
+  },
+  {
+   "heading": "Conductors and charge carriers",
+   "body": "Conductors allow charge to pass. Electrons (negative) and ions (positive or negative) are the charge carriers."
+  },
+  {
+   "heading": "Metallic conduction",
+   "body": "Valence electrons are free to move through the metal lattice, which is a regular array of positive ions in a sea of mobile electrons. When electrons enter one end of a wire, they displace electrons ahead, and electrons leave at the other end (Figure 4.3). Silver is the best conductor. Metallic conduction is also called electronic conduction."
+  },
+  {
+   "heading": "Electrolytic conduction",
+   "body": "In molten salts and aqueous electrolytes, ions move to electrodes and carry current."
+  },
+  {
+   "heading": "Nonmetals",
+   "body": "Generally non-conductors because they lack freely moving electrons. Graphite is an exception because its electrons are delocalised."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking electrons move through the wire as individual electrons travelling the whole length. 2. Thinking all liquids conduct. 3. Forgetting that graphite conducts."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In metallic conduction, the charge carriers are:",
+   "options": [
+    "Ions",
+    "Free electrons",
+    "Protons",
+    "Neutrons"
+   ],
+   "correctIndex": 1,
+   "back": "Free electrons",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Metallic lattice can be described as:",
+   "options": [
+    "Gas molecules",
+    "Neutral atoms only",
+    "Positive ions in a sea of mobile electrons",
+    "Ions in water"
+   ],
+   "correctIndex": 2,
+   "back": "Positive ions in a sea of mobile electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Metallic conductivity is also called:",
+   "options": [
+    "Covalent conductivity",
+    "Electronic conductivity",
+    "Ionic conductivity",
+    "Molecular conductivity"
+   ],
+   "correctIndex": 1,
+   "back": "Electronic conductivity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolytic conduction, the charge carriers are:",
+   "options": [
+    "Ions (cations and anions)",
+    "Protons only",
+    "Photons",
+    "Electrons only"
+   ],
+   "correctIndex": 0,
+   "back": "Ions (cations and anions)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Valence electrons in metals are:",
+   "options": [
+    "Absent",
+    "Protons",
+    "Free to move",
+    "Fixed to atoms"
+   ],
+   "correctIndex": 2,
+   "back": "Free to move",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons entering a metal wire:",
+   "options": [
+    "Turn into ions",
+    "Disappear",
+    "Displace electrons at the far end to flow out",
+    "Stop at the entry point"
+   ],
+   "correctIndex": 2,
+   "back": "Displace electrons at the far end to flow out",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolytic conductors include:",
+   "options": [
+    "Pure graphite",
+    "Pure rubber",
+    "Molten salts and aqueous electrolytes",
+    "Pure copper"
+   ],
+   "correctIndex": 2,
+   "back": "Molten salts and aqueous electrolytes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Graphite conducts because:",
+   "options": [
+    "It has no electrons",
+    "It is ionic",
+    "It is a liquid",
+    "It has delocalised electrons"
+   ],
+   "correctIndex": 3,
+   "back": "It has delocalised electrons",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Nonmetals are generally non-conductors because:",
+   "options": [
+    "They have ions",
+    "They lack freely moving electrons",
+    "They are too heavy",
+    "They are gases only"
+   ],
+   "correctIndex": 1,
+   "back": "They lack freely moving electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the wire example, the electrons flow:",
+   "options": [
+    "Not at all",
+    "Only at the middle",
+    "In at one end and out at the other",
+    "Around in a circle inside"
+   ],
+   "correctIndex": 2,
+   "back": "In at one end and out at the other",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals conduct because of free valence electrons.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrolytic conduction involves movement of electrons in solids.",
+   "back": "False",
+   "explanation": "It involves movement of ions in liquids/solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metallic conductivity is also called electronic conductivity.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Silver is the best electrical conductor.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In metals, the charge carriers are ______.",
+   "back": "electrons",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In electrolytes, the charge carriers are ______.",
+   "back": "ions",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Metal lattice: positive ions in a sea of ______ electrons.",
+   "back": "mobile",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how electrons flow through a metal wire.",
+   "back": "Electrons enter one end and displace electrons ahead, pushing them along until electrons exit the other end.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare metallic and electrolytic conduction in one sentence each.",
+   "back": "Metallic: free electrons move through a metal lattice; electrolytic: ions move through a liquid or solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are nonmetals generally poor conductors?",
+   "back": "They lack freely moving electrons (graphite is the exception).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is silver the best metal conductor?",
+   "back": "Its valence electrons are very mobile.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define valence electron in this context.",
+   "back": "An outer-shell electron that is free to move in a metal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is metallic conduction?",
+   "back": "Conduction by free electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electrolytic conduction?",
+   "back": "Conduction by ions in a liquid or solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a metallic lattice?",
+   "back": "Positive ions in a sea of mobile electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which nonmetal conducts?",
+   "back": "Graphite.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electronic conductivity?",
+   "back": "Metallic conductivity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conducts by ions?",
+   "options": [
+    "Graphite",
+    "Copper wire",
+    "Molten NaCl",
+    "Silver wire"
+   ],
+   "correctIndex": 2,
+   "back": "Molten NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conducts by electrons?",
+   "options": [
+    "Molten KCl",
+    "Solution of HCl",
+    "Silver wire",
+    "Aqueous NaCl"
+   ],
+   "correctIndex": 2,
+   "back": "Silver wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic liquids can conduct electricity.",
+   "back": "True",
+   "explanation": "Because ions are mobile.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What conducts in molten salt?",
+   "back": "Ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Conductivity depends on:",
+   "options": [
+    "Colour",
+    "Shape only",
+    "Mass only",
+    "Presence of mobile charged particles"
+   ],
+   "correctIndex": 3,
+   "back": "Presence of mobile charged particles",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance is an insulator when it:",
+   "options": [
+    "Has many free electrons",
+    "Has mobile ions in solution only",
+    "Has no mobile charged particles",
+    "Is a metal"
+   ],
+   "correctIndex": 2,
+   "back": "Has no mobile charged particles",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solid NaCl does not conduct because:",
+   "options": [
+    "It has free electrons",
+    "Its ions are fixed in the lattice",
+    "It is a gas",
+    "It is a metal"
+   ],
+   "correctIndex": 1,
+   "back": "Its ions are fixed in the lattice",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molten NaCl conducts because:",
+   "options": [
+    "It is a metal",
+    "It is gas",
+    "Its ions are free to move",
+    "It has free electrons"
+   ],
+   "correctIndex": 2,
+   "back": "Its ions are free to move",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Distilled water conducts poorly because:",
+   "options": [
+    "It has very few ions",
+    "It is a metal",
+    "It has many electrons",
+    "It is a salt"
+   ],
+   "correctIndex": 0,
+   "back": "It has very few ions",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Tap water conducts better than distilled water because:",
+   "options": [
+    "It is a gas",
+    "It contains metal electrons",
+    "It contains dissolved ions",
+    "It is ionic solid"
+   ],
+   "correctIndex": 2,
+   "back": "It contains dissolved ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Metals with high conductivity have:",
+   "options": [
+    "Many mobile valence electrons",
+    "Liquid form",
+    "Fixed ions only",
+    "No valence electrons"
+   ],
+   "correctIndex": 0,
+   "back": "Many mobile valence electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Copper is a common conductor because:",
+   "options": [
+    "It is a gas",
+    "It is a salt",
+    "It is a liquid",
+    "It has mobile electrons and is ductile"
+   ],
+   "correctIndex": 3,
+   "back": "It has mobile electrons and is ductile",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which metal is the best conductor among those listed?",
+   "options": [
+    "Iron",
+    "Zinc",
+    "Silver",
+    "Lead"
+   ],
+   "correctIndex": 2,
+   "back": "Silver",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrical conduction in metals does not change the metal’s:",
+   "options": [
+    "Temperature only",
+    "Chemical identity",
+    "Colour only",
+    "Mass only"
+   ],
+   "correctIndex": 1,
+   "back": "Chemical identity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons in metals are free to move through the lattice.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ions in solution carry electrical current.",
+   "back": "True",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solid ionic compounds conduct well.",
+   "back": "False",
+   "explanation": "Their ions are fixed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pure water is a good conductor.",
+   "back": "False",
+   "explanation": "It has very few ions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrons in metals are free valence electrons, and the lattice is positive ______.",
+   "back": "ions",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrolytic conduction involves ______ moving in a liquid.",
+   "back": "ions",
+   "explanation": "Section 4.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why molten NaCl conducts but solid NaCl does not.",
+   "back": "In the molten state the ions are free to move; in the solid they are locked in a lattice.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why tap water conducts better than distilled water.",
+   "back": "Tap water has dissolved ions that carry current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why does solid NaCl not conduct?",
+   "back": "Its ions are fixed.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

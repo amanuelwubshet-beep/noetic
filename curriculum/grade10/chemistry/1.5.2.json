@@ -1,0 +1,607 @@
+{
+ "summary": "A mole is the amount of substance containing 6.02 × 10²³ particles (Avogadro’s number). Its molar mass in g/mol equals the molecular or formula mass in amu. Mass, moles and number of particles are linked by n = m/M and N = n × 6.02 × 10²³.",
+ "keyPoints": [
+  "1 mol = 6.02 × 10²³ particles.",
+  "Molar mass M in g/mol = mass of one mole.",
+  "n = m ÷ M.",
+  "Particles = moles × 6.02 × 10²³."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The mole converts between the atomic scale and quantities you can weigh. This section defines the mole and molar mass and uses them in calculations."
+  },
+  {
+   "heading": "Definition of the mole",
+   "body": "One mole contains 6.02 × 10²³ particles (atoms, molecules or formula units). The same number of particles in any substance makes the mole a convenient counting unit, like a dozen."
+  },
+  {
+   "heading": "Molar mass",
+   "body": "The molar mass is the mass of one mole, in g/mol. It has the same number as the molecular or formula mass in amu: H₂O has molar mass 18 g/mol and molecular mass 18 amu."
+  },
+  {
+   "heading": "Calculations",
+   "body": "n = m/M gives moles from mass. m = n × M gives mass from moles. Particles N = n × 6.02 × 10²³. Example: 36 g of H₂O = 36/18 = 2 mol, which contains 1.2 × 10²⁴ molecules."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using amu where g/mol is needed in a mass calculation. 2. Confusing molecules with atoms: 1 mol of O₂ contains 2 mol of O atoms. 3. Forgetting to multiply by the subscript when counting atoms."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The mole is the SI unit for:",
+   "options": [
+    "Amount of substance",
+    "Length",
+    "Temperature",
+    "Mass"
+   ],
+   "correctIndex": 0,
+   "back": "Amount of substance",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of particles in 1 mole is:",
+   "options": [
+    "1 × 10⁶",
+    "6.02 × 10²⁶",
+    "6.02 × 10²⁰",
+    "6.02 × 10²³"
+   ],
+   "correctIndex": 3,
+   "back": "6.02 × 10²³",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of H₂O is:",
+   "options": [
+    "20 g/mol",
+    "16 g/mol",
+    "18 g/mol",
+    "2 g/mol"
+   ],
+   "correctIndex": 2,
+   "back": "18 g/mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of moles in 18 g of H₂O is:",
+   "options": [
+    "1 mol",
+    "18 mol",
+    "2 mol",
+    "0.5 mol"
+   ],
+   "correctIndex": 0,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of molecules in 0.5 mol of H₂O is:",
+   "options": [
+    "3.01 × 10²³",
+    "1 × 10²³",
+    "1.5 × 10²³",
+    "6.02 × 10²³"
+   ],
+   "correctIndex": 0,
+   "back": "3.01 × 10²³",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of 2 mol of NaCl (58.5 g/mol) is:",
+   "options": [
+    "117 g",
+    "234 g",
+    "58.5 g",
+    "29.25 g"
+   ],
+   "correctIndex": 0,
+   "back": "117 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of moles in 98 g of H₂SO₄ (98 g/mol) is:",
+   "options": [
+    "98 mol",
+    "10 mol",
+    "0.1 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of Na₂SO₄ is:",
+   "options": [
+    "96 g/mol",
+    "126 g/mol",
+    "158 g/mol",
+    "142 g/mol"
+   ],
+   "correctIndex": 3,
+   "back": "142 g/mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of CaCO₃ is:",
+   "options": [
+    "100 g/mol",
+    "40 g/mol",
+    "60 g/mol",
+    "120 g/mol"
+   ],
+   "correctIndex": 0,
+   "back": "100 g/mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of 0.25 mol of CO₂ (44 g/mol) is:",
+   "options": [
+    "44 g",
+    "4.4 g",
+    "22 g",
+    "11 g"
+   ],
+   "correctIndex": 3,
+   "back": "11 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "One mole of any substance has the same number of particles.",
+   "back": "True",
+   "explanation": "Avogadro’s number.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The molar mass of a compound in g/mol equals its formula mass in amu.",
+   "back": "True",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "One mole of a substance contains ______ particles.",
+   "back": "6.02 × 10²³",
+   "explanation": "Avogadro.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mass of 2 mol of NaCl is ______ g.",
+   "back": "117",
+   "explanation": "58.5 × 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a mole in your own words.",
+   "back": "The amount of substance that contains 6.02 × 10²³ particles, with a mass in grams equal to the molar mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many moles are 36 g of water?",
+   "back": "2 mol (36 ÷ 18).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the molar mass of ammonia NH₃?",
+   "back": "17 g/mol (14 + 3 × 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is molar mass?",
+   "back": "The mass in grams of one mole.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Avogadro’s number?",
+   "back": "6.02 × 10²³.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you convert grams to moles?",
+   "back": "Divide by molar mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you convert moles to grams?",
+   "back": "Multiply by molar mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the SI unit of amount?",
+   "back": "The mole.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which has more moles: 10 g of H₂ or 10 g of O₂?",
+   "options": [
+    "Cannot tell",
+    "10 g of O₂",
+    "10 g of H₂ (2 g/mol gives 5 mol versus 0.31 mol)",
+    "They are equal"
+   ],
+   "correctIndex": 2,
+   "back": "10 g of H₂ (2 g/mol gives 5 mol versus 0.31 mol)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of atoms in 1 mol of O₂ molecules is:",
+   "options": [
+    "1.2 × 10²⁴",
+    "2.4 × 10²³",
+    "6.02 × 10²³",
+    "3.01 × 10²³"
+   ],
+   "correctIndex": 0,
+   "back": "1.2 × 10²⁴",
+   "explanation": "2 atoms per molecule.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of H atoms in 1 mol of H₂O is:",
+   "options": [
+    "1.2 × 10²⁴",
+    "2.4 × 10²⁴",
+    "6.02 × 10²³",
+    "3.01 × 10²³"
+   ],
+   "correctIndex": 0,
+   "back": "1.2 × 10²⁴",
+   "explanation": "2 H per molecule.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A mole of carbon weighs 12 g.",
+   "back": "True",
+   "explanation": "Atomic mass 12 g/mol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A mole of molecules always contains 6.02 × 10²³ atoms.",
+   "back": "False",
+   "explanation": "It contains 6.02 × 10²³ molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of 3 mol of H₂O (18 g/mol) is:",
+   "options": [
+    "54 g",
+    "18 g",
+    "6 g",
+    "36 g"
+   ],
+   "correctIndex": 0,
+   "back": "54 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of 0.1 mol of CaCO₃ (100 g/mol) is:",
+   "options": [
+    "1 g",
+    "0.1 g",
+    "100 g",
+    "10 g"
+   ],
+   "correctIndex": 3,
+   "back": "10 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of moles in 80 g of NaOH (40 g/mol) is:",
+   "options": [
+    "4 mol",
+    "0.5 mol",
+    "2 mol",
+    "40 mol"
+   ],
+   "correctIndex": 2,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of moles in 17 g of NH₃ (17 g/mol) is:",
+   "options": [
+    "2 mol",
+    "0.1 mol",
+    "1 mol",
+    "17 mol"
+   ],
+   "correctIndex": 2,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of molecules in 2 mol of CO₂ is:",
+   "options": [
+    "3.01 × 10²³",
+    "6.02 × 10²³",
+    "1.2 × 10²⁴",
+    "2.4 × 10²³"
+   ],
+   "correctIndex": 2,
+   "back": "1.2 × 10²⁴",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of molecules in 0.25 mol of O₂ is:",
+   "options": [
+    "6.0 × 10²³",
+    "3.0 × 10²³",
+    "1.5 × 10²³",
+    "2.5 × 10²⁴"
+   ],
+   "correctIndex": 2,
+   "back": "1.5 × 10²³",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of Na⁺ ions in 1 mol of NaCl is:",
+   "options": [
+    "2 × 10²³",
+    "6.02 × 10²³",
+    "3.01 × 10²³",
+    "1.2 × 10²⁴"
+   ],
+   "correctIndex": 1,
+   "back": "6.02 × 10²³",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of atoms in 1 mol of CH₄ is:",
+   "options": [
+    "1.2 × 10²⁴",
+    "6.02 × 10²³",
+    "6.02 × 10²⁴",
+    "3.01 × 10²⁴"
+   ],
+   "correctIndex": 3,
+   "back": "3.01 × 10²⁴",
+   "explanation": "5 atoms per molecule.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of O atoms in 1 mol of CO₂ is:",
+   "options": [
+    "2.4 × 10²⁴",
+    "1.2 × 10²⁴",
+    "6.02 × 10²³",
+    "3.01 × 10²³"
+   ],
+   "correctIndex": 1,
+   "back": "1.2 × 10²⁴",
+   "explanation": "2 per molecule.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of 1 molecule of H₂O is about:",
+   "options": [
+    "18 g",
+    "6.0 × 10⁻²³ g",
+    "3.0 × 10⁻²³ g",
+    "3.0 × 10⁻²⁰ g"
+   ],
+   "correctIndex": 2,
+   "back": "3.0 × 10⁻²³ g",
+   "explanation": "18 g ÷ 6.02 × 10²³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sample contains the most particles?",
+   "options": [
+    "10 g of water",
+    "1 g of carbon",
+    "1 mol of water",
+    "0.5 mol of sodium"
+   ],
+   "correctIndex": 2,
+   "back": "1 mol of water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which has the greatest mass?",
+   "options": [
+    "1 mol of carbon",
+    "1 mol of lead (207 g)",
+    "1 mol of hydrogen",
+    "1 mol of helium"
+   ],
+   "correctIndex": 1,
+   "back": "1 mol of lead (207 g)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A mole of hydrogen gas (H₂) has a mass of:",
+   "options": [
+    "4 g",
+    "1 g",
+    "1.008 g",
+    "2 g"
+   ],
+   "correctIndex": 3,
+   "back": "2 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A mole of oxygen gas (O₂) has a mass of:",
+   "options": [
+    "64 g",
+    "32 g",
+    "8 g",
+    "16 g"
+   ],
+   "correctIndex": 1,
+   "back": "32 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of atoms in 12 g of carbon:",
+   "options": [
+    "6 mol",
+    "12 mol",
+    "0.5 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of molecules in 56 g of N₂ (28 g/mol):",
+   "options": [
+    "1 mol",
+    "4 mol",
+    "0.5 mol",
+    "2 mol"
+   ],
+   "correctIndex": 3,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of a substance is numerically equal to:",
+   "options": [
+    "Its molecular or formula mass",
+    "Its density",
+    "Its volume",
+    "Its number of moles"
+   ],
+   "correctIndex": 0,
+   "back": "Its molecular or formula mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conversion is correct from moles to grams?",
+   "options": [
+    "Mass = moles + molar mass",
+    "Mass = moles × molar mass",
+    "Mass = moles ÷ molar mass",
+    "Mass = molar mass ÷ moles"
+   ],
+   "correctIndex": 1,
+   "back": "Mass = moles × molar mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conversion is correct from grams to molecules?",
+   "options": [
+    "Divide by molar mass, then multiply by 6.02 × 10²³",
+    "Divide by 6.02 × 10²³ only",
+    "Multiply by molar mass only",
+    "Add 6.02 × 10²³"
+   ],
+   "correctIndex": 0,
+   "back": "Divide by molar mass, then multiply by 6.02 × 10²³",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A mole of hydrogen atoms weighs 1 g.",
+   "back": "True",
+   "explanation": "Atomic mass about 1.008 g/mol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One mole of water has a mass of 18 g.",
+   "back": "True",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two different substances with the same moles contain the same number of particles.",
+   "back": "True",
+   "explanation": "That is the purpose of the mole.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Avogadro’s number is a mass.",
+   "back": "False",
+   "explanation": "It is a number of particles per mole.",
+   "difficulty": "easy"
+  }
+ ]
+}

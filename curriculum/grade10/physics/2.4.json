@@ -1,0 +1,562 @@
+{
+ "summary": "For constant acceleration, velocity changes linearly with time. From this, the average velocity is (v₀ + v)/2, the displacement is s = v₀t + ½at², and a time-free equation is v² = v₀² + 2as. Free fall is motion under gravity alone, with downward acceleration g ≈ 9.8 m/s² near the Earth’s surface.",
+ "keyPoints": [
+  "v_av = (v₀ + v)/2 for constant acceleration.",
+  "s = v₀t + ½at² (Equation 2.10).",
+  "v² = v₀² + 2as (Equation 2.12) when time is unknown.",
+  "Free fall: acceleration g ≈ 9.8 m/s² downward, with air resistance neglected.",
+  "For free fall, replace a with g and s with h."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "For uniformly accelerated motion, the average velocity is given by:",
+   "options": [
+    "v_av = v₀ × v",
+    "v_av = (v₀ − v)/2",
+    "v_av = v − v₀",
+    "v_av = (v₀ + v)/2"
+   ],
+   "correctIndex": 3,
+   "back": "v_av = (v₀ + v)/2",
+   "explanation": "Equation 2.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 2.9 states that the displacement is:",
+   "options": [
+    "s = v × t²",
+    "s = v/t",
+    "s = a × t",
+    "s = v_av × t"
+   ],
+   "correctIndex": 3,
+   "back": "s = v_av × t",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 2.10 gives the displacement as:",
+   "options": [
+    "s = ½(v₀ + v)",
+    "s = v₀t − ½at²",
+    "s = v₀t + ½at²",
+    "s = v₀ + at"
+   ],
+   "correctIndex": 2,
+   "back": "s = v₀t + ½at²",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 2.12 relates velocities and displacement as:",
+   "options": [
+    "v = v₀² + as",
+    "v² = v₀ + 2as",
+    "v = v₀ + as",
+    "v² = v₀² + 2as"
+   ],
+   "correctIndex": 3,
+   "back": "v² = v₀² + 2as",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation is used when the time of motion is unknown?",
+   "options": [
+    "Equation 2.1 only",
+    "Equation 2.5 only",
+    "Equation 2.8 only",
+    "Equation 2.12, v² = v₀² + 2as"
+   ],
+   "correctIndex": 3,
+   "back": "Equation 2.12, v² = v₀² + 2as",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object starts from rest (v₀ = 0). Its displacement after time t with acceleration a is:",
+   "options": [
+    "s = 2at",
+    "s = a²t",
+    "s = ½at²",
+    "s = at"
+   ],
+   "correctIndex": 2,
+   "back": "s = ½at²",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car starts from rest and reaches 100 m in 5 s. What is its acceleration?",
+   "options": [
+    "0.8 m/s²",
+    "8 m/s²",
+    "20 m/s²",
+    "4 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "8 m/s²",
+   "explanation": "Example 2.7: a = 2s/t² = 200/25 = 8 m/s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A car starts at 0 and accelerates at 3.5 m/s² to 25 m/s. What displacement does it cover?",
+   "options": [
+    "About 89.3 m",
+    "About 25 m",
+    "About 7.1 m",
+    "About 178.6 m"
+   ],
+   "correctIndex": 0,
+   "back": "About 89.3 m",
+   "explanation": "s = (25² − 0²)/(2 × 3.5) ≈ 89.3 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is not one of the five variables in the uniformly accelerated equations?",
+   "options": [
+    "Initial velocity",
+    "Displacement",
+    "Time",
+    "Mass"
+   ],
+   "correctIndex": 3,
+   "back": "Mass",
+   "explanation": "Section summary lists displacement, time, initial velocity, final velocity and acceleration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Free fall means an object is moving under the influence of:",
+   "options": [
+    "Air resistance and gravity",
+    "Gravity alone",
+    "Friction only",
+    "A rocket engine"
+   ],
+   "correctIndex": 1,
+   "back": "Gravity alone",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The free-fall acceleration is denoted by:",
+   "options": [
+    "v",
+    "g",
+    "a₀",
+    "G"
+   ],
+   "correctIndex": 1,
+   "back": "g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At the Earth’s surface, the value of g is approximately:",
+   "options": [
+    "1.6 m/s²",
+    "9.80 m/s",
+    "10 km/h",
+    "9.80 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "9.80 m/s²",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of g is largest:",
+   "options": [
+    "At the Earth’s surface, decreasing with altitude",
+    "At high altitude",
+    "At the centre of the Earth",
+    "On the Moon"
+   ],
+   "correctIndex": 0,
+   "back": "At the Earth’s surface, decreasing with altitude",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When applying the uniform acceleration equations to free fall, which replacements are made?",
+   "options": [
+    "t → g and s → a",
+    "a → s and g → h",
+    "a → g and s → h",
+    "v → g and a → h"
+   ],
+   "correctIndex": 2,
+   "back": "a → g and s → h",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object released from rest falls freely. Its acceleration is:",
+   "options": [
+    "Zero",
+    "Directed downward",
+    "Directed upward",
+    "Equal to its velocity"
+   ],
+   "correctIndex": 1,
+   "back": "Directed downward",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The stone in Review question 3 is in free fall for 8.0 s. Its speed on reaching the ground is about:",
+   "options": [
+    "9.8 m/s",
+    "78 m/s",
+    "8 m/s",
+    "313.6 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "78 m/s",
+   "explanation": "v = gt = 9.8 × 8.0 ≈ 78.4 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The building height for an 8.0 s free fall is about:",
+   "options": [
+    "78 m",
+    "314 m",
+    "157 m",
+    "9.8 m"
+   ],
+   "correctIndex": 1,
+   "back": "314 m",
+   "explanation": "h = ½gt² = 0.5 × 9.8 × 64 ≈ 313.6 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cyclist travels at 5.6 m/s and accelerates at 0.60 m/s² for 4.0 s. How far does she travel?",
+   "options": [
+    "32 m",
+    "4.8 m",
+    "22.4 m",
+    "27.2 m"
+   ],
+   "correctIndex": 3,
+   "back": "27.2 m",
+   "explanation": "s = 5.6 × 4.0 + ½ × 0.60 × 16 = 27.2 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The same cyclist’s velocity after 4.0 s is:",
+   "options": [
+    "5.6 m/s",
+    "2.4 m/s",
+    "8.0 m/s",
+    "10.0 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "8.0 m/s",
+   "explanation": "v = v₀ + at = 5.6 + 0.60 × 4.0 = 8.0 m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 2.11 links displacement to:",
+   "options": [
+    "a/t",
+    "(v − v₀)/a only",
+    "(v² − v₀²)/(2a)",
+    "v × t only"
+   ],
+   "correctIndex": 2,
+   "back": "(v² − v₀²)/(2a)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation is derived from v_av = s/t together with v = v₀ + at?",
+   "options": [
+    "s = at²",
+    "v² = 2a",
+    "v = s/t",
+    "s = v₀t + ½at²"
+   ],
+   "correctIndex": 3,
+   "back": "s = v₀t + ½at²",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equations of uniformly accelerated motion apply only when acceleration is constant.",
+   "back": "True",
+   "explanation": "The velocity varies linearly with time when acceleration is constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In free fall, air resistance is neglected.",
+   "back": "True",
+   "explanation": "The text assumes no air resistance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A freely falling object experiences an acceleration directed upward.",
+   "back": "False",
+   "explanation": "It is directed downward.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The value of g is about 9.8 m/s² at the Earth’s surface.",
+   "back": "True",
+   "explanation": "Text value 9.80 m/s².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The value of g increases with altitude.",
+   "back": "False",
+   "explanation": "It decreases with increasing altitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equation 2.10 is written as s = v₀t + ½at².",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equation 2.12 can be used without knowing the time.",
+   "back": "True",
+   "explanation": "It is independent of time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object dropped from rest is in free fall once released.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For constant acceleration, the average velocity is (v₀ + v)/______.",
+   "back": "2",
+   "explanation": "Equation 2.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The free-fall acceleration at the Earth’s surface is about ______ m/s².",
+   "back": "9.8",
+   "explanation": "Text value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The displacement equation with time is s = v₀t + ½ a t²; the constant acceleration is written as ______.",
+   "back": "a",
+   "explanation": "Equation 2.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Equation 2.12 is v² = v₀² + 2 a ______.",
+   "back": "s",
+   "explanation": "Displacement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In free fall, the displacement is written as ______ instead of s.",
+   "back": "h",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An object released from rest has an initial velocity of ______.",
+   "back": "zero",
+   "explanation": "v₀ = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 2.7, the car starts from ______.",
+   "back": "rest",
+   "explanation": "Given in the example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The five variables in the uniformly accelerated equations are displacement, time, initial velocity, final velocity and ______.",
+   "back": "acceleration",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When is the equation v² = v₀² + 2as used?",
+   "back": "When the time of motion is not known.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption must be made for the uniform acceleration equations to apply to free fall?",
+   "back": "Air resistance is neglected and g is assumed constant over short vertical distances.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A car starts from rest and reaches 100 m in 5 s. Find its acceleration.",
+   "back": "8 m/s², from s = ½at².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A stone falls freely for 8.0 s. Find its speed on reaching the ground.",
+   "back": "About 78 m/s, from v = gt with g = 9.8 m/s².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the paper in Activity 2.4 not fall in free fall like the book?",
+   "back": "Air resistance is large for the sheet of paper, so it does not fall with the free-fall acceleration.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Equation 2.9?",
+   "back": "s = v_av × t.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is free fall?",
+   "back": "Motion under gravity alone, regardless of the initial motion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the free-fall acceleration g at the Earth’s surface?",
+   "back": "About 9.80 m/s², directed downward.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How does g vary with altitude?",
+   "back": "It decreases with increasing altitude above the Earth’s surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Equation 2.10?",
+   "back": "s = v₀t + ½at².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object is dropped from rest. After 2 s, ignoring air resistance, its speed is about:",
+   "options": [
+    "19.6 m/s",
+    "4.9 m/s",
+    "9.8 m/s",
+    "39.2 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "19.6 m/s",
+   "explanation": "v = gt = 9.8 × 2 = 19.6 m/s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A thrown ball going up has acceleration g directed downward throughout its flight, ignoring air resistance.",
+   "back": "True",
+   "explanation": "Free fall applies to the flight regardless of initial motion.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the speed after time t of a freely falling object released from rest?",
+   "back": "v = gt.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 2.3 defined acceleration. This section puts acceleration into equations, so that the velocity, displacement and time of a uniformly accelerated object can be calculated. Free fall is then treated as a special case, with the acceleration replaced by g."
+  },
+  {
+   "heading": "Velocity as a function of time",
+   "body": "If acceleration is constant, the velocity changes at a steady rate, so a graph of velocity against time is a straight line. Starting from a = (v − v₀)/t, rearranging gives:\n\nv = v₀ + at\n\nThis gives the velocity at any time t."
+  },
+  {
+   "heading": "Average velocity for constant acceleration",
+   "body": "Because velocity changes linearly, its average over the interval is the mean of the starting and final velocities:\n\nv_av = (v₀ + v) / 2  (Equation 2.8)\n\nThis is only valid when acceleration is constant."
+  },
+  {
+   "heading": "Displacement and time",
+   "body": "Displacement is average velocity times time: s = v_av t (Equation 2.9). Taking the initial position as the origin (s₀ = 0), Δs = s. Substitute Equation 2.8 and then v = v₀ + at:\n\ns = v₀t + ½at²  (Equation 2.10)\n\nThe ½ comes from the averaging: the velocity grows steadily from v₀ to v₀ + at, so the average adds half of the change."
+  },
+  {
+   "heading": "Equation without time",
+   "body": "When the time is unknown, eliminate t. Using t = (v − v₀)/a in s = ((v₀ + v)/2)t gives:\n\ns = (v² − v₀²) / (2a)  (Equation 2.11)\n\nRearranging:\n\nv² = v₀² + 2as  (Equation 2.12)\n\nThis is the most useful form when the question does not mention time."
+  },
+  {
+   "heading": "Choosing an equation",
+   "body": "Each equation uses five variables: displacement s, time t, initial velocity v₀, final velocity v and acceleration a. Pick the equation that contains the three quantities you know and the one you want:\n- Missing final velocity: use v = v₀ + at or Equation 2.12 (depending on what else is known).\n- Missing time: use v² = v₀² + 2as.\n- Missing acceleration: use s = v₀t + ½at² or Equation 2.12."
+  },
+  {
+   "heading": "Example 2.7: finding acceleration",
+   "body": "A car starts from rest (v₀ = 0) and covers 100 m in 5 s. Using s = v₀t + ½at² with v₀ = 0: s = ½at², so a = 2s/t² = 200/25 = 8 m/s²."
+  },
+  {
+   "heading": "Example: displacement without time",
+   "body": "A car starts from rest with a = 3.5 m/s² and reaches 25 m/s. Using Equation 2.11 (time not given):\n\ns = (25² − 0²)/(2 × 3.5) = 625/7 ≈ 89.3 m."
+  },
+  {
+   "heading": "Free fall",
+   "body": "A freely falling object moves under gravity alone, regardless of its initial motion. An object released from rest falls freely from the moment it is released. Near the Earth’s surface, with air resistance neglected, all objects fall with the same downward acceleration, g ≈ 9.80 m/s².\n\nThe value of g is largest at the surface, decreases with altitude, and varies slightly with latitude. Over short vertical distances it can be treated as constant.\n\nTo apply the equations: replace a with g and s with h (height or vertical displacement). Activity 2.4 asks why a book is a good example of free fall but a sheet of paper is not: air resistance has a large effect on the paper."
+  },
+  {
+   "heading": "Worked free-fall examples",
+   "body": "Stone dropped from a building (review question 3): released from rest and in free fall for 8.0 s.\n- Speed on reaching the ground: v = gt = 9.8 × 8.0 ≈ 78.4 m/s.\n- Height: h = ½gt² = ½ × 9.8 × 8.0² ≈ 313.6 m.\n\nCyclist (review question 2): starts at 5.6 m/s and accelerates at 0.60 m/s² for 4.0 s.\n- Distance: s = 5.6 × 4.0 + ½ × 0.60 × 4.0² = 22.4 + 4.8 = 27.2 m.\n- Final velocity: v = 5.6 + 0.60 × 4.0 = 8.0 m/s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the equations when acceleration is not constant.\n2. Using s = v₀t + ½at² when v₀ is not zero but forgetting the v₀t term.\n3. Using a negative sign for g when the chosen positive direction is downward (sign conventions must be consistent).\n4. Forgetting that the ½ appears in the displacement formula but not in the velocity formula.\n5. Assuming g changes significantly over a few metres of height."
+  }
+ ]
+}

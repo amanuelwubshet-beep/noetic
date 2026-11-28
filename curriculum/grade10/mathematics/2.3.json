@@ -1,0 +1,598 @@
+{
+ "summary": "Theorems on polynomials. Polynomial Division Theorem: if d(x) ≠ 0 and deg d ≤ deg f, there are unique polynomials q(x) and r(x) with f(x) = d(x)q(x) + r(x), where r(x) = 0 or deg r < deg d. If r = 0, d divides f exactly. Example: for f = −2x³ + x² − 3x + 7 and d = x² − 1, q = −2x + 1 and r = −5x + 8. Remainder Theorem: when a polynomial f(x) is divided by x − c, the remainder is f(c). Factor Theorem: x − c is a factor of f if and only if f(c) = 0. Example: x³ − 1 = (x − 1)(x² + x + 1) since the remainder at x = 1 is 0.",
+ "keyPoints": [
+  "f = d·q + r, with deg r < deg d or r = 0.",
+  "Remainder theorem: remainder of f ÷ (x − c) is f(c).",
+  "Factor theorem: x − c is a factor iff f(c) = 0.",
+  "Division of 354 by 17 is a numerical example of the division idea."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Theorems on polynomials. Polynomial Division Theorem: if d(x) ≠ 0 and deg d ≤ deg f, there are unique polynomials q(x) and r(x) with f(x) = d(x)q(x) + r(x), where r(x) = 0 or deg r < deg d. If r = 0, d divides f exactly. Example: for f = −2x³ + x² − 3x + 7 and d = x² − 1, q = −2x + 1 and r = −5x + 8. Remainder Theorem: when a polynomial f(x) is divided by x − c, the remainder is f(c). Factor Theorem: x − c is a factor of f if and only if f(c) = 0. Example: x³ − 1 = (x − 1)(x² + x + 1) since the remainder at x = 1 is 0."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The Polynomial Division Theorem states f(x) =",
+   "options": [
+    "d(x)q(x) + r(x)",
+    "d(x) + q(x)",
+    "d(x)·r(x)",
+    "q(x)/r(x)"
+   ],
+   "correctIndex": 0,
+   "back": "d(x)q(x) + r(x)",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the division theorem, the remainder r(x) is either zero or has degree:",
+   "options": [
+    "equal to f(x)",
+    "always 1",
+    "greater than d(x)",
+    "less than the degree of d(x)"
+   ],
+   "correctIndex": 3,
+   "back": "less than the degree of d(x)",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If r(x) = 0, then d(x) is said to divide f(x):",
+   "options": [
+    "exactly",
+    "approximately",
+    "only at x = 0",
+    "never"
+   ],
+   "correctIndex": 0,
+   "back": "exactly",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing f(x) = −2x³ + x² − 3x + 7 by d(x) = x² − 1 gives quotient:",
+   "options": [
+    "2x + 1",
+    "−2x − 1",
+    "−2x² + 1",
+    "−2x + 1"
+   ],
+   "correctIndex": 3,
+   "back": "−2x + 1",
+   "explanation": "Example of 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing f(x) = −2x³ + x² − 3x + 7 by d(x) = x² − 1 gives remainder:",
+   "options": [
+    "5x + 8",
+    "−5x + 8",
+    "−5x − 8",
+    "−3x + 7"
+   ],
+   "correctIndex": 1,
+   "back": "−5x + 8",
+   "explanation": "Example of 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For x³ − 1 divided by x − 1, the quotient is:",
+   "options": [
+    "x + 1",
+    "x² + 1",
+    "x² − x + 1",
+    "x² + x + 1"
+   ],
+   "correctIndex": 3,
+   "back": "x² + x + 1",
+   "explanation": "Example of 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x³ − 1 divided by x − 1, the remainder is:",
+   "options": [
+    "1",
+    "2",
+    "−1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Example of 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Remainder Theorem says the remainder when f(x) is divided by x − c is:",
+   "options": [
+    "c",
+    "f′(c)",
+    "f(−c)",
+    "f(c)"
+   ],
+   "correctIndex": 3,
+   "back": "f(c)",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Remainder Theorem, f(x) = x³ + 2x² − 5x + 1 divided by x − 2 leaves remainder:",
+   "options": [
+    "−7",
+    "5",
+    "7",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "7",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Remainder Theorem, f(x) = x⁴ + 1 divided by x + 1 leaves remainder:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Remainder Theorem, f(x) = 6x² − 2x + 3 divided by x − 1 leaves remainder:",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "7",
+   "explanation": "Exercise 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Factor Theorem states that x − c is a factor of f(x) if and only if:",
+   "options": [
+    "f(c) = 0",
+    "c = 0",
+    "f(c) = 1",
+    "f(0) = c"
+   ],
+   "correctIndex": 0,
+   "back": "f(c) = 0",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Is x − 1 a factor of x³ − 1?",
+   "options": [
+    "no, the degree is too low",
+    "no, the remainder is 1",
+    "yes, since the remainder is 0",
+    "yes, since the quotient is 0"
+   ],
+   "correctIndex": 2,
+   "back": "yes, since the remainder is 0",
+   "explanation": "Example of 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Is x + 1 a factor of x³ + 1?",
+   "options": [
+    "no, f(−1) = 1",
+    "yes, since f(1) = 0",
+    "no, f(−1) = 2",
+    "yes, since f(−1) = 0"
+   ],
+   "correctIndex": 3,
+   "back": "yes, since f(−1) = 0",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Is x − 2 a factor of x³ − 8?",
+   "options": [
+    "yes",
+    "only if the degree is 2",
+    "no",
+    "only if x = 0"
+   ],
+   "correctIndex": 0,
+   "back": "yes",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(c) = 0, then c is a:",
+   "options": [
+    "zero of f",
+    "vertex of f",
+    "degree of f",
+    "y-intercept of f only"
+   ],
+   "correctIndex": 0,
+   "back": "zero of f",
+   "explanation": "Definition 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If x − c is a factor of f(x), then:",
+   "options": [
+    "f(c) = c",
+    "f(0) = c",
+    "f(c) = 0",
+    "f(x) = c"
+   ],
+   "correctIndex": 2,
+   "back": "f(c) = 0",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x³ − 6x² + 11x − 6, the value f(1) is:",
+   "options": [
+    "0",
+    "−2",
+    "1",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the division 354 ÷ 17, the quotient q and remainder r satisfy 354 = 17q + r with r less than:",
+   "options": [
+    "17",
+    "34",
+    "354",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "17",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a true statement of the Polynomial Division Theorem?",
+   "options": [
+    "d(x) must be zero",
+    "quotient is never unique",
+    "remainder always has degree equal to d",
+    "quotient and remainder are unique"
+   ],
+   "correctIndex": 3,
+   "back": "quotient and remainder are unique",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x³ + 2x² + 8x + 6 divided by x² + 2x − 1, the degree of the remainder must be less than:",
+   "options": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Exercise 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For d(x) = x − c, the remainder r is a:",
+   "options": [
+    "polynomial of degree 3",
+    "linear function of x",
+    "quadratic",
+    "constant"
+   ],
+   "correctIndex": 3,
+   "back": "constant",
+   "explanation": "Theorem of 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the quotient in polynomial division?",
+   "options": [
+    "the leading term of f",
+    "the constant term",
+    "the polynomial multiplying d(x)",
+    "the remainder"
+   ],
+   "correctIndex": 2,
+   "back": "the polynomial multiplying d(x)",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The division theorem holds only when:",
+   "options": [
+    "f(x) is zero",
+    "d(x) is not zero",
+    "d(x) is a constant zero",
+    "q(x) is zero"
+   ],
+   "correctIndex": 1,
+   "back": "d(x) is not zero",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The factor of x³ − 6x² + 11x − 6 corresponding to zero 1 is:",
+   "options": [
+    "x − 6",
+    "x + 1",
+    "x − 1",
+    "x − 11"
+   ],
+   "correctIndex": 2,
+   "back": "x − 1",
+   "explanation": "Example of 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "If x − 3 is a factor of f(x), then f(3) = 0.",
+   "back": "True",
+   "explanation": "Factor Theorem.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The remainder when f(x) is divided by x − c is f(−c).",
+   "back": "False",
+   "explanation": "It is f(c).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Polynomial Division Theorem applies when d(x) ≠ 0.",
+   "back": "True",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "x² + 1 has a factor x − 1.",
+   "back": "False",
+   "explanation": "f(1) = 2 ≠ 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If remainder r(x) = 0, then d(x) divides f(x) exactly.",
+   "back": "True",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The remainder when f(x) is divided by x − c is f(______).",
+   "back": "c",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "x − c is a factor of f(x) if and only if f(c) = ______.",
+   "back": "0",
+   "explanation": "Factor Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In f = d·q + r, the polynomial q is the ______.",
+   "back": "quotient",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Show that x − 1 is a factor of x³ − 1.",
+   "back": "f(1) = 1 − 1 = 0, so by the Factor Theorem x − 1 is a factor; x³ − 1 = (x − 1)(x² + x + 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the remainder of x³ + 2x² − 5x + 1 divided by x − 2.",
+   "back": "f(2) = 8 + 8 − 10 + 1 = 7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Remainder Theorem?",
+   "back": "the remainder of f(x) ÷ (x − c) is f(c).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Factor Theorem?",
+   "back": "x − c is a factor of f(x) if and only if f(c) = 0.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing x² + 3x + 2 by x + 1 gives quotient:",
+   "options": [
+    "x − 2",
+    "x + 3",
+    "x + 1",
+    "x + 2"
+   ],
+   "correctIndex": 3,
+   "back": "x + 2",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing x² + 3x + 2 by x + 1 gives remainder:",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing x² + 1 by x − 1 gives remainder:",
+   "options": [
+    "−2",
+    "0",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing x³ + 1 by x + 1 gives remainder:",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing x² − 4 by x − 2 gives quotient:",
+   "options": [
+    "x − 4",
+    "x − 2",
+    "x + 2",
+    "x + 4"
+   ],
+   "correctIndex": 2,
+   "back": "x + 2",
+   "explanation": "Theorem 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Remainder Theorem, f(x) = 2x² − 3x + 1 divided by x − 2 leaves remainder:",
+   "options": [
+    "3",
+    "−1",
+    "0",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the Remainder Theorem, f(x) = x³ − 2x divided by x + 2 leaves remainder:",
+   "options": [
+    "−4",
+    "4",
+    "−8",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−4",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "x − 3 is a factor of x² − 9 because:",
+   "options": [
+    "the degree is 3",
+    "the remainder is 9",
+    "the quotient is 0",
+    "the remainder is 0"
+   ],
+   "correctIndex": 3,
+   "back": "the remainder is 0",
+   "explanation": "Factor Theorem.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If f(2) = 5, then the remainder when f(x) is divided by x − 2 is 5.",
+   "back": "True",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "x + 2 is a factor of x² + 4.",
+   "back": "False",
+   "explanation": "f(−2) = 8 ≠ 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The remainder when x⁴ − 1 is divided by x − 1 is ______.",
+   "back": "0",
+   "explanation": "Remainder Theorem.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the quotient q(x) represent?",
+   "back": "the polynomial such that f = d·q + r.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the remainder of x² + 1 divided by x − 1.",
+   "back": "f(1) = 2, so the remainder is 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

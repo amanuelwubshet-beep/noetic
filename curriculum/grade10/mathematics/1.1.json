@@ -1,0 +1,634 @@
+{
+ "summary": "Relations. A relation is a set of ordered pairs, denoted R. Relations pair objects from two sets; order matters, so (a, b) and (b, a) can be different. The Cartesian coordinate system uses two perpendicular axes (x-axis, y-axis) with a common unit length and origin (0,0). The plane is divided into four quadrants: I (+,+), II (−,+), III (−,−), IV (+,−). Patterns can be arithmetic (add or subtract a constant) or geometric (multiply or divide by a constant). Graphs of relations are sets of plotted points, or regions when the relation uses an inequality.",
+ "keyPoints": [
+  "A relation is a set of ordered pairs.",
+  "Order matters in a relation.",
+  "The Cartesian plane has four quadrants.",
+  "Arithmetic patterns add a constant; geometric patterns multiply by a constant.",
+  "Inequality relations are shown as regions."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Relations. A relation is a set of ordered pairs, denoted R. Relations pair objects from two sets; order matters, so (a, b) and (b, a) can be different. The Cartesian coordinate system uses two perpendicular axes (x-axis, y-axis) with a common unit length and origin (0,0). The plane is divided into four quadrants: I (+,+), II (−,+), III (−,−), IV (+,−). Patterns can be arithmetic (add or subtract a constant) or geometric (multiply or divide by a constant). Graphs of relations are sets of plotted points, or regions when the relation uses an inequality."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A relation is defined as:",
+   "options": [
+    "a set of unordered single values only",
+    "a single number",
+    "a set of ordered pairs",
+    "a line with no points"
+   ],
+   "correctIndex": 2,
+   "back": "a set of ordered pairs",
+   "explanation": "Definition 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the relation R, the symbol R stands for:",
+   "options": [
+    "relation",
+    "rule only",
+    "ratio",
+    "radius"
+   ],
+   "correctIndex": 0,
+   "back": "relation",
+   "explanation": "Definition 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ordered pair (a, b), the order is:",
+   "options": [
+    "decided by the graph only",
+    "important",
+    "not important at all",
+    "random"
+   ],
+   "correctIndex": 1,
+   "back": "important",
+   "explanation": "Note on 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The origin of a Cartesian coordinate system has coordinates:",
+   "options": [
+    "(1, 1)",
+    "(0, 0)",
+    "(1, 0)",
+    "(0, 1)"
+   ],
+   "correctIndex": 1,
+   "back": "(0, 0)",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (−3, −5) lies in quadrant:",
+   "options": [
+    "IV",
+    "III",
+    "I",
+    "II"
+   ],
+   "correctIndex": 1,
+   "back": "III",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (−4, 3) lies in quadrant:",
+   "options": [
+    "III",
+    "IV",
+    "I",
+    "II"
+   ],
+   "correctIndex": 3,
+   "back": "II",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (0, 2) lies:",
+   "options": [
+    "on the x-axis",
+    "at the origin",
+    "on the y-axis",
+    "in quadrant I"
+   ],
+   "correctIndex": 2,
+   "back": "on the y-axis",
+   "explanation": "Exercise 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (−2, 0) lies:",
+   "options": [
+    "on the y-axis",
+    "on the x-axis",
+    "at the origin",
+    "in quadrant III"
+   ],
+   "correctIndex": 1,
+   "back": "on the x-axis",
+   "explanation": "Exercise 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In quadrant IV, the signs of (x, y) are:",
+   "options": [
+    "(−, +)",
+    "(+, −)",
+    "(+, +)",
+    "(−, −)"
+   ],
+   "correctIndex": 1,
+   "back": "(+, −)",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first coordinate of a point is called the:",
+   "options": [
+    "vertex",
+    "abscissa",
+    "origin",
+    "ordinate"
+   ],
+   "correctIndex": 1,
+   "back": "abscissa",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The second coordinate of a point is called the:",
+   "options": [
+    "origin",
+    "abscissa",
+    "axis",
+    "ordinate"
+   ],
+   "correctIndex": 3,
+   "back": "ordinate",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The plane with coordinate axes is divided into how many quadrants?",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The next term in the pattern 1, 3, 5, 7, 9 is:",
+   "options": [
+    "11",
+    "10",
+    "13",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "11",
+   "explanation": "Activity 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The missing term in 2, 4, 6, 8, 10, __, 14 is:",
+   "options": [
+    "16",
+    "11",
+    "12",
+    "13"
+   ],
+   "correctIndex": 2,
+   "back": "12",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the pattern 65, 60, 55, 50, 45, __, 35, the missing term is:",
+   "options": [
+    "40",
+    "30",
+    "36",
+    "42"
+   ],
+   "correctIndex": 0,
+   "back": "40",
+   "explanation": "Exercise 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The pattern 4, 8, 12, 16, 20 is an example of a(n):",
+   "options": [
+    "random pattern",
+    "geometric pattern",
+    "none of these",
+    "arithmetic pattern"
+   ],
+   "correctIndex": 3,
+   "back": "arithmetic pattern",
+   "explanation": "Exercise 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the pattern 2, 4, 8, __, 32, the missing term is:",
+   "options": [
+    "16",
+    "20",
+    "12",
+    "14"
+   ],
+   "correctIndex": 0,
+   "back": "16",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The geometric pattern 96, 48, 24, __, 6 has the missing term:",
+   "options": [
+    "12",
+    "9",
+    "10",
+    "18"
+   ],
+   "correctIndex": 0,
+   "back": "12",
+   "explanation": "Exercise 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The geometric pattern 96, 48, 24, 12, 6, __ has the next term:",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Exercise 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the table with output 2n + 3, when n = 6 the output is:",
+   "options": [
+    "18",
+    "9",
+    "15",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "15",
+   "explanation": "Activity 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relationship in the table with inputs 1, 2, 3, 4, 5 and outputs 2, 5, 8, 11, 14 is:",
+   "options": [
+    "output = 3n − 1",
+    "output = n + 1",
+    "output = 3n",
+    "output = 2n"
+   ],
+   "correctIndex": 0,
+   "back": "output = 3n − 1",
+   "explanation": "Activity 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which set of points is in quadrant I?",
+   "options": [
+    "(−3, 2)",
+    "(3, −2)",
+    "(3, 2)",
+    "(−3, −2)"
+   ],
+   "correctIndex": 2,
+   "back": "(3, 2)",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (2, −1) and the point (−1, 2) are:",
+   "options": [
+    "the origin",
+    "the same point",
+    "on the same axis",
+    "different points"
+   ],
+   "correctIndex": 3,
+   "back": "different points",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is in the relation R = {(x, y): y is greater than x}?",
+   "options": [
+    "(4, 2)",
+    "(2, 4)",
+    "(7, 3)",
+    "(5, 5)"
+   ],
+   "correctIndex": 1,
+   "back": "(2, 4)",
+   "explanation": "Example 1 of 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is NOT in the relation R = {(x, y): y is greater than x}?",
+   "options": [
+    "(3, 1)",
+    "(−4, 0)",
+    "(0, 5)",
+    "(2, 4)"
+   ],
+   "correctIndex": 0,
+   "back": "(3, 1)",
+   "explanation": "Example 1 of 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If (4, c) must be in the relation R = {(x, y): y is greater than x}, then c must be:",
+   "options": [
+    "greater than 4",
+    "equal to 4",
+    "less than 4",
+    "any negative number"
+   ],
+   "correctIndex": 0,
+   "back": "greater than 4",
+   "explanation": "Example 1 of 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a relation?",
+   "options": [
+    "a set of ordered pairs",
+    "a single equation only",
+    "a graph only",
+    "a list of unordered numbers"
+   ],
+   "correctIndex": 0,
+   "back": "a set of ordered pairs",
+   "explanation": "Definition 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Given the points (−1, 2) and (2, −1), they are:",
+   "options": [
+    "the same point",
+    "different ordered pairs",
+    "equal ordered pairs",
+    "both on the x-axis"
+   ],
+   "correctIndex": 1,
+   "back": "different ordered pairs",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pair (1, 1) lies on:",
+   "options": [
+    "the y-axis",
+    "the line y = −x",
+    "the line y = x",
+    "the x-axis"
+   ],
+   "correctIndex": 2,
+   "back": "the line y = x",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pair (0, −3) lies on:",
+   "options": [
+    "the origin",
+    "the y-axis",
+    "the x-axis",
+    "quadrant I"
+   ],
+   "correctIndex": 1,
+   "back": "the y-axis",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pattern is a:",
+   "options": [
+    "regularity that repeats predictably",
+    "random list",
+    "single number",
+    "set of unrelated numbers"
+   ],
+   "correctIndex": 0,
+   "back": "regularity that repeats predictably",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An arithmetic pattern is based on:",
+   "options": [
+    "multiplication only",
+    "addition or subtraction of terms",
+    "squaring",
+    "division only"
+   ],
+   "correctIndex": 1,
+   "back": "addition or subtraction of terms",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A geometric pattern is based on:",
+   "options": [
+    "subtraction only",
+    "multiplication or division of terms",
+    "addition only",
+    "counting"
+   ],
+   "correctIndex": 1,
+   "back": "multiplication or division of terms",
+   "explanation": "Section 1.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The even numbers pattern is:",
+   "options": [
+    "1, 3, 5, 7, ...",
+    "3, 6, 9, 12, ...",
+    "1, 2, 4, 8, ...",
+    "2, 4, 6, 8, ..."
+   ],
+   "correctIndex": 3,
+   "back": "2, 4, 6, 8, ...",
+   "explanation": "Example 1 of 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The odd numbers pattern is:",
+   "options": [
+    "1, 2, 3, 4, ...",
+    "2, 4, 6, 8, ...",
+    "1, 4, 9, 16, ...",
+    "1, 3, 5, 7, 9, ..."
+   ],
+   "correctIndex": 3,
+   "back": "1, 3, 5, 7, 9, ...",
+   "explanation": "Example 1 of 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A relation is a set of ordered pairs.",
+   "back": "True",
+   "explanation": "Definition 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the pair (a, b), the order of a and b does not matter.",
+   "back": "False",
+   "explanation": "Order matters in an ordered pair.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The point (0, 2) lies on the x-axis.",
+   "back": "False",
+   "explanation": "It lies on the y-axis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The origin has coordinates (0, 0).",
+   "back": "True",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The pattern 2, 4, 8, 16, 32 is arithmetic.",
+   "back": "False",
+   "explanation": "It is geometric: each term is multiplied by 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A relation is a set of ______ pairs.",
+   "back": "ordered",
+   "explanation": "Definition 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The point where the axes meet is the ______.",
+   "back": "origin",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first coordinate of a point is called the ______.",
+   "back": "abscissa",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Plot (−2, 2) and state its quadrant.",
+   "back": "quadrant II (x negative, y positive).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the next two terms of the pattern 2, 4, 8, __, 32, __.",
+   "back": "16 and 64 (multiply by 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a relation?",
+   "back": "a set of ordered pairs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many quadrants does the Cartesian plane have?",
+   "back": "four.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation R = {(x, y): y = x} contains the pair:",
+   "options": [
+    "(3, −3)",
+    "(3, 4)",
+    "(3, 3)",
+    "(4, 3)"
+   ],
+   "correctIndex": 2,
+   "back": "(3, 3)",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The points (2, 4) and (4, 2) are:",
+   "options": [
+    "different points",
+    "both on the origin",
+    "both on the y-axis",
+    "the same point"
+   ],
+   "correctIndex": 0,
+   "back": "different points",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (5, −3) lies in quadrant:",
+   "options": [
+    "I",
+    "III",
+    "IV",
+    "II"
+   ],
+   "correctIndex": 2,
+   "back": "IV",
+   "explanation": "Section 1.1.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

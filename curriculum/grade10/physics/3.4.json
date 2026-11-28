@@ -1,0 +1,590 @@
+{
+ "summary": "Young’s modulus Y is the ratio of tensile stress to tensile strain, Y = (F⊥/A)/(ΔL/L₀), measured in N/m². It is a property of the material: a stiff material has a large Y and stretches little under a given stress. For a wire hung with a mass, Y = mgL₀/(πr²ΔL). Y is defined within the elastic range, where the stress–strain curve is linear.",
+ "keyPoints": [
+  "Y = (F⊥/A)/(ΔL/L₀), in N/m².",
+  "Y is a property of the material, not of the length or thickness of the sample.",
+  "For a suspended wire: Y = mgL₀/(πr²ΔL).",
+  "Within the elastic range, stress is proportional to strain."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Section 3.3 gave stress and strain separately and Hooke’s law as a proportionality. This section defines the constant of that proportionality for stretching a wire or rod, the Young modulus. It is one of the most useful numbers in engineering: it tells you how much a rope, cable, rod or wire will stretch under a given load."
+  },
+  {
+   "heading": "The Young modulus, defined",
+   "body": "Consider a metal rod of original length L₀ and cross-sectional area A. A force F⊥ acts perpendicularly on the cross-section and stretches the rod to L₀ + ΔL (Figure 3.8a). The tensile stress is F⊥/A and the tensile strain is ΔL/L₀. The Young modulus is their ratio:\n\nY = (F⊥/A) / (ΔL/L₀)  (Equation 3.8)\n\nBecause strain is dimensionless, Y has the same units as stress: newton per square metre, N/m² (pascal).\n\nKey concept: Y tells how easily the material stretches and deforms. Two rods of the same material, different lengths and different thicknesses, have the same Y."
+  },
+  {
+   "heading": "The stress–strain curve",
+   "body": "Figure 3.8b shows the stress–strain curve for a ductile metal under increasing load. Starting at zero, the curve is a straight line through the origin: stress is proportional to strain, which is Hooke’s law. The slope of this straight part is the Young modulus. Past the elastic limit the curve bends, and the material deforms plastically. Y is therefore always measured in the linear, elastic part of the curve."
+  },
+  {
+   "heading": "Wire hung with a mass",
+   "body": "The most common way to measure Y is to hang a mass m from a vertical wire of radius r and length L₀, and measure the extension ΔL. The force is F = mg and the area is A = πr². Substituting into Equation 3.8:\n\nY = mgL₀ / (πr²ΔL)  (Equation 3.9)\n\nEvery quantity on the right can be measured, so Y can be found by experiment."
+  },
+  {
+   "heading": "Worked Example 3.5: piano wire",
+   "body": "A 1.60 m steel piano wire has diameter 0.20 cm. How great is the tension when it stretches 0.25 cm? Use Y = 2 × 10¹¹ N/m².\n\nRadius r = 0.10 cm = 1.0 × 10⁻³ m, so A = πr² = 3.14 × 10⁻⁶ m².\nStrain = ΔL/L₀ = 0.0025 m ÷ 1.60 m = 0.0016.\nRearranging Y = (F/A)/strain: F = Y × strain × A = 2 × 10¹¹ × 0.0016 × 3.14 × 10⁻⁶ ≈ 980 N.\n\nA single piano wire carries a tension of about 980 N, which is roughly the weight of 100 kg. A piano has many such wires, so its frame must carry very large total forces."
+  },
+  {
+   "heading": "Worked Example 3.6: a pendulum",
+   "body": "A pendulum is a 30 kg sphere hung on a 15 m steel wire of area 9 × 10⁻⁶ m² and Y = 200 × 10⁹ N/m².\n\nTensile stress: σ = mg/A = (30 × 9.8) / (9 × 10⁻⁶) ≈ 3.3 × 10⁷ N/m².\nIncrease in length: ΔL = σL₀/Y = (3.3 × 10⁷ × 15) / (2 × 10¹¹) ≈ 2.45 × 10⁻³ m, about 2.45 mm.\n\nThe result shows that even a heavy load produces a small extension in steel: the wire stretches less than a millimetre per metre of length."
+  },
+  {
+   "heading": "Review question 1: why Y does not change",
+   "body": "If both the length and the radius of a wire are doubled, Y stays the same. Y is a property of the material. The length and area change the extension for a given force (ΔL = FL/(AY)), but not the Young modulus itself."
+  },
+  {
+   "heading": "Review question 2: finding Y",
+   "body": "A wire lengthens by 10⁻³ of its length under a stress of 1 × 10⁸ N/m². Y = stress / strain = 1 × 10⁸ / 1 × 10⁻³ = 1 × 10¹¹ N/m²."
+  },
+  {
+   "heading": "Review question 3: scaling a wire",
+   "body": "A wire stretches by 0.01 m under a force F. A wire of the same material with double the length and double the diameter is stretched by the same force. From ΔL = FL/(AY): doubling L doubles ΔL; doubling the diameter multiplies A by 4, which divides ΔL by 4. The net change is ΔL × 2 / 4 = 0.5 × 0.01 = 0.005 m."
+  },
+  {
+   "heading": "Review question 4: heavy load on a wire",
+   "body": "A 200 kg load hangs from a 4.0 m wire of area 2.0 × 10⁻⁶ m² with Y = 8.0 × 10¹⁰ N/m². The force is F = 200 × 9.8 = 1960 N. The extension is ΔL = FL/(AY) = 1960 × 4.0 / (2.0 × 10⁻⁶ × 8.0 × 10¹⁰) ≈ 0.049 m, about 4.9 cm."
+  },
+  {
+   "heading": "Interpreting the value of Y",
+   "body": "Y is large for stiff materials and small for flexible ones. A rubber band has a very small Y and stretches greatly under a small stress. Steel has Y ≈ 2 × 10¹¹ N/m², so under the same stress it stretches far less than rubber. This is why steel is used for cables and beams."
+  },
+  {
+   "heading": "Thomas Young",
+   "body": "Thomas Young (1773–1829), an English physician and physicist, described the elastic properties of solids under tension or compression in one direction. The modulus is named after him."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the final length instead of the original length L₀ in the strain.\n2. Using the diameter where the radius is needed in A = πr².\n3. Giving Y the units of strain or of length. It is N/m².\n4. Thinking Y changes when the wire is longer. It does not.\n5. Using Y beyond the elastic limit, where the stress–strain relation is no longer linear."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Young’s modulus is defined as:",
+   "options": [
+    "Force divided by mass",
+    "Stress times strain",
+    "Tensile stress divided by tensile strain",
+    "Strain divided by stress"
+   ],
+   "correctIndex": 2,
+   "back": "Tensile stress divided by tensile strain",
+   "explanation": "Equation 3.8 and key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Young’s modulus is a property of:",
+   "options": [
+    "The material",
+    "The length of a particular rod only",
+    "The shape of the object only",
+    "The temperature of the room"
+   ],
+   "correctIndex": 0,
+   "back": "The material",
+   "explanation": "Key concept: it tells how easily the material stretches.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of Young’s modulus is:",
+   "options": [
+    "N/m",
+    "kg/m³",
+    "m/N",
+    "N/m²"
+   ],
+   "correctIndex": 3,
+   "back": "N/m²",
+   "explanation": "Strain is dimensionless, so Y has the units of stress.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Equation 3.8, F⊥ is:",
+   "options": [
+    "The force parallel to the length only",
+    "The weight of the rod",
+    "The friction force",
+    "The force applied perpendicular to the cross-sectional area"
+   ],
+   "correctIndex": 3,
+   "back": "The force applied perpendicular to the cross-sectional area",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a wire of radius r hanging with mass m, the area used in Equation 3.9 is:",
+   "options": [
+    "A = πr",
+    "A = πr²",
+    "A = r²/2",
+    "A = 2πr"
+   ],
+   "correctIndex": 1,
+   "back": "A = πr²",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 3.9 for a suspended wire is:",
+   "options": [
+    "Y = mgL₀ / (πr²ΔL)",
+    "Y = mgΔL / (πr²L₀)",
+    "Y = mg / (πr²)",
+    "Y = πr²ΔL / (mgL₀)"
+   ],
+   "correctIndex": 0,
+   "back": "Y = mgL₀ / (πr²ΔL)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A steel piano wire of length 1.60 m stretches 0.25 cm. The strain is:",
+   "options": [
+    "0.16",
+    "0.0025",
+    "0.0016",
+    "0.016"
+   ],
+   "correctIndex": 2,
+   "back": "0.0016",
+   "explanation": "ΔL/L₀ = 0.0025 m ÷ 1.6 m = 0.0016.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 3.5, the cross-sectional area of the piano wire of diameter 0.20 cm is:",
+   "options": [
+    "3.14 × 10⁻⁸ m²",
+    "3.14 × 10⁻⁶ m²",
+    "3.14 × 10⁻⁴ m²",
+    "1.0 × 10⁻⁶ m²"
+   ],
+   "correctIndex": 1,
+   "back": "3.14 × 10⁻⁶ m²",
+   "explanation": "r = 0.10 cm = 1.0 × 10⁻³ m; A = π r² = 3.14 × 10⁻⁶ m².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 3.5, the tension in the piano wire is about:",
+   "options": [
+    "9800 N",
+    "980 N",
+    "98 N",
+    "2.0 × 10¹¹ N"
+   ],
+   "correctIndex": 1,
+   "back": "980 N",
+   "explanation": "F = Y(ΔL/L₀)A = 2 × 10¹¹ × 0.0016 × 3.14 × 10⁻⁶ ≈ 980 N.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must the frame of a piano be strong?",
+   "options": [
+    "Because all the wires carry large tensions",
+    "Because wood is weak",
+    "Because pianos vibrate",
+    "Because pianos are heavy"
+   ],
+   "correctIndex": 0,
+   "back": "Because all the wires carry large tensions",
+   "explanation": "Section text after Example 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Thomas Young described the elastic properties of solids under:",
+   "options": [
+    "Light waves",
+    "Tension or compression in one direction",
+    "Heating only",
+    "Electric current"
+   ],
+   "correctIndex": 1,
+   "back": "Tension or compression in one direction",
+   "explanation": "Do you know? box.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 3.6, the tensile stress on a 30 kg sphere (g = 9.8 m/s²) with A = 9 × 10⁻⁶ m² is about:",
+   "options": [
+    "3.3 × 10⁵ N/m²",
+    "2.9 × 10² N/m²",
+    "9.0 × 10⁻⁶ N/m²",
+    "3.3 × 10⁷ N/m²"
+   ],
+   "correctIndex": 3,
+   "back": "3.3 × 10⁷ N/m²",
+   "explanation": "F = mg = 294 N; σ = 294 / 9 × 10⁻⁶ ≈ 3.3 × 10⁷ N/m².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 3.6, the increase in length of the 15 m steel wire (Y = 200 × 10⁹ N/m²) is about:",
+   "options": [
+    "2.45 mm",
+    "2.45 cm",
+    "0.245 mm",
+    "24.5 mm"
+   ],
+   "correctIndex": 0,
+   "back": "2.45 mm",
+   "explanation": "ΔL = σL₀/Y = 3.27 × 10⁷ × 15 / 2 × 10¹¹ ≈ 2.45 × 10⁻³ m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: a wire increases by 10⁻³ of its length under a stress of 1 × 10⁸ N/m². Its Young modulus is:",
+   "options": [
+    "1 × 10⁸ N/m²",
+    "1 × 10⁵ N/m²",
+    "1 × 10¹¹ N/m²",
+    "1 × 10¹⁴ N/m²"
+   ],
+   "correctIndex": 2,
+   "back": "1 × 10¹¹ N/m²",
+   "explanation": "Y = stress / strain = 10⁸ / 10⁻³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 1: if the length and radius of a wire are both doubled, the Young modulus:",
+   "options": [
+    "Doubles",
+    "Becomes four times as large",
+    "Stays the same",
+    "Halves"
+   ],
+   "correctIndex": 2,
+   "back": "Stays the same",
+   "explanation": "Y is a property of the material.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 3: a wire stretched by 0.01 m by force F. A wire of same material with double length and double diameter is stretched by the same force. Its elongation is:",
+   "options": [
+    "0.0025 m",
+    "0.01 m",
+    "0.005 m",
+    "0.02 m"
+   ],
+   "correctIndex": 2,
+   "back": "0.005 m",
+   "explanation": "ΔL = FL/(AY): doubling L doubles ΔL, doubling diameter quadruples A, so ΔL × 2 ÷ 4 = 0.5 × 0.01 = 0.005 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 4: a 200 kg load hangs from a 4.0 m wire of area 0.20 × 10⁻⁵ m² with Y = 8.00 × 10¹⁰ N/m². The increase in length is about:",
+   "options": [
+    "4.9 cm",
+    "49 cm",
+    "0.049 mm",
+    "0.49 cm"
+   ],
+   "correctIndex": 0,
+   "back": "4.9 cm",
+   "explanation": "F = 200 × 9.8 = 1960 N; ΔL = FL/(AY) = 1960 × 4 / (2 × 10⁻⁶ × 8 × 10¹⁰) ≈ 0.049 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A material with a larger Young modulus:",
+   "options": [
+    "Stretches more for the same stress",
+    "Has no elasticity",
+    "Stretches less for the same stress",
+    "Is always liquid"
+   ],
+   "correctIndex": 2,
+   "back": "Stretches less for the same stress",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Young’s modulus is defined only for:",
+   "options": [
+    "Gases only",
+    "Any deformation, even plastic",
+    "Liquids only",
+    "Deformations within the elastic limit"
+   ],
+   "correctIndex": 3,
+   "back": "Deformations within the elastic limit",
+   "explanation": "Stress–strain is linear only within the elastic range.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 3.8(b), the stress–strain curve for a ductile metal is linear:",
+   "options": [
+    "At zero stress only",
+    "Everywhere",
+    "Beyond the elastic limit only",
+    "Within the elastic range"
+   ],
+   "correctIndex": 3,
+   "back": "Within the elastic range",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rod of length L₀ and cross-section A is stretched by ΔL. The stress is:",
+   "options": [
+    "ΔL/L₀",
+    "F⊥/A",
+    "A/F⊥",
+    "F⊥ × A"
+   ],
+   "correctIndex": 1,
+   "back": "F⊥/A",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2.0 m long steel rod stretches by 0.5 mm under a stress. The strain is:",
+   "options": [
+    "0.00025",
+    "0.025",
+    "0.25",
+    "0.0025"
+   ],
+   "correctIndex": 0,
+   "back": "0.00025",
+   "explanation": "0.0005 m ÷ 2.0 m = 0.00025.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using Y = 2 × 10¹¹ N/m², the stress that gives a strain of 0.001 is:",
+   "options": [
+    "2 × 10⁵ N/m²",
+    "2 × 10¹⁴ N/m²",
+    "2 × 10⁸ N/m²",
+    "2 × 10¹¹ N/m²"
+   ],
+   "correctIndex": 2,
+   "back": "2 × 10⁸ N/m²",
+   "explanation": "σ = Y × strain = 2 × 10¹¹ × 10⁻³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The Young modulus of steel is about 2 × 10¹¹ N/m². A steel wire compared with rubber under the same stress:",
+   "options": [
+    "Stretches exactly the same",
+    "Stretches much less",
+    "Stretches much more",
+    "Breaks at once"
+   ],
+   "correctIndex": 1,
+   "back": "Stretches much less",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Young’s modulus is a property of the material.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Young’s modulus has no units.",
+   "back": "False",
+   "explanation": "It has the units of stress, N/m².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Young’s modulus changes when the length of the wire is doubled.",
+   "back": "False",
+   "explanation": "It is a material property.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equation 3.8 defines Young’s modulus as stress divided by strain.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thomas Young was an English physician and physicist.",
+   "back": "True",
+   "explanation": "Do you know? box.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A large piano tension must be supported by a strong frame.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The stress–strain relation for ductile metals is linear within the elastic range.",
+   "back": "True",
+   "explanation": "Figure 3.8(b) text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The strain in Example 3.5 is 0.0025.",
+   "back": "False",
+   "explanation": "It is 0.0016 (0.0025 m ÷ 1.6 m).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Young’s modulus Y is the ratio of tensile stress to tensile ______.",
+   "back": "strain",
+   "explanation": "Equation 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a suspended wire, the cross-sectional area A = π × r ______.",
+   "back": "²",
+   "explanation": "Equation 3.9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The tension in the piano wire of Example 3.5 is about ______ N.",
+   "back": "980",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The strain for a 2.4 cm extension of a 3 m wire is ______.",
+   "back": "0.008",
+   "explanation": "Worked example earlier.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In review question 2, the Young modulus is ______ × 10¹¹ N/m².",
+   "back": "1",
+   "explanation": "Stress 10⁸ ÷ strain 10⁻³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Young’s modulus of a material is ______ when the wire length is doubled.",
+   "back": "unchanged",
+   "explanation": "Material property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 3.6, the increase in length is about ______ mm.",
+   "back": "2.45",
+   "explanation": "Worked example.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define Young’s modulus and state its SI unit.",
+   "back": "Young’s modulus is the ratio of tensile stress to tensile strain (Y = (F⊥/A)/(ΔL/L₀)); its SI unit is N/m².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the Young modulus of a wire the same whether it is long or short?",
+   "back": "Because it depends only on the material, not on the length or thickness of a particular sample.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How would you find the tension in a steel wire given its Young modulus, length, area and extension?",
+   "back": "Use F = Y(ΔL/L₀)A.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain what the tension in a piano wire implies for its frame.",
+   "back": "Because the strings are stretched under very large tensions, so the frame must resist the total pull.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how a stiff material and a flexible material differ in their Young modulus.",
+   "back": "The stiff material has a larger Young modulus, so the same stress produces a smaller strain.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Young’s modulus?",
+   "back": "Tensile stress divided by tensile strain, Y = (F⊥/A)/(ΔL/L₀).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the SI unit of Y?",
+   "back": "N/m² (pascal).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Who described the elastic properties of solids under one-direction tension?",
+   "back": "Thomas Young (1773–1829).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a larger Y mean?",
+   "back": "The material is stiffer: it stretches less under the same stress.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Equation 3.9 is used when?",
+   "back": "For a wire of radius r hung vertically with mass m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity does Young’s modulus NOT depend on?",
+   "options": [
+    "The material",
+    "The temperature",
+    "The length of the wire",
+    "The composition"
+   ],
+   "correctIndex": 2,
+   "back": "The length of the wire",
+   "explanation": "Review question 1 reasoning.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "summary": "The resultant R = A + B is the single vector with the same overall effect as two vectors acting together. Subtraction is defined through the negative vector: A − B = A + (−B). To draw A − B, place −B at the tip of A and join the tail of A to the tip of −B.",
+ "keyPoints": [
+  "R = A + B gives the resultant of two vectors.",
+  "A − B = A + (−B).",
+  "−B has the same magnitude as B and the opposite direction.",
+  "To draw A − B, place −B at the tip of A.",
+  "Vector addition is commutative: A + B = B + A."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "What does R = A + B represent?",
+   "options": [
+    "The difference of A and B",
+    "The magnitude of A only",
+    "The negative of B",
+    "The resultant of vectors A and B"
+   ],
+   "correctIndex": 3,
+   "back": "The resultant of vectors A and B",
+   "explanation": "Equation 1.1: the resultant replaces the two vectors with the same overall effect.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the negative of a vector B written as?",
+   "options": [
+    "B/2",
+    "2B",
+    "B²",
+    "−B"
+   ],
+   "correctIndex": 3,
+   "back": "−B",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How is A − B defined?",
+   "options": [
+    "A + (−B)",
+    "A × B",
+    "−A + B only",
+    "B + A − 2B"
+   ],
+   "correctIndex": 0,
+   "back": "A + (−B)",
+   "explanation": "Equation 1.2: subtraction is the addition of the negative vector.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Graphically, −B has the same length as B but points:",
+   "options": [
+    "In the opposite direction",
+    "In the same direction",
+    "At right angles",
+    "Along the x-axis"
+   ],
+   "correctIndex": 0,
+   "back": "In the opposite direction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To draw A − B, where does the vector −B start?",
+   "options": [
+    "At the origin always",
+    "At the tip of A",
+    "At the tip of B",
+    "At the tail of A"
+   ],
+   "correctIndex": 1,
+   "back": "At the tip of A",
+   "explanation": "Figure 1.6: draw −B from the tip of A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In A − B, which points join to give the difference?",
+   "options": [
+    "The tail of B and the tip of A only",
+    "The tail of A and the tip of −B",
+    "The tip of A and the tip of B",
+    "The tail of A and the tail of B"
+   ],
+   "correctIndex": 1,
+   "back": "The tail of A and the tip of −B",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Does the order of subtraction change the result of A − B?",
+   "options": [
+    "No, the order does not affect the result",
+    "Only when A is longer than B",
+    "Yes, it always reverses the sign",
+    "Only for perpendicular vectors"
+   ],
+   "correctIndex": 0,
+   "back": "No, the order does not affect the result",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vector subtraction is best described as:",
+   "options": [
+    "The addition of a negative vector",
+    "Averaging two vectors",
+    "Multiplication of two vectors",
+    "Division of magnitudes"
+   ],
+   "correctIndex": 0,
+   "back": "The addition of a negative vector",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What does the resultant of two vectors describe?",
+   "options": [
+    "Their single combined effect",
+    "Their sum of magnitudes only",
+    "Only the longer vector",
+    "The average direction"
+   ],
+   "correctIndex": 0,
+   "back": "Their single combined effect",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of vectors has a resultant of zero when added?",
+   "options": [
+    "A and 2A",
+    "A and A",
+    "A and a perpendicular vector of equal length",
+    "A and −A"
+   ],
+   "correctIndex": 3,
+   "back": "A and −A",
+   "explanation": "A + (−A) = 0: equal and opposite vectors cancel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A and B point in the same direction, the magnitude of A − B is:",
+   "options": [
+    "Zero always",
+    "The product of their magnitudes",
+    "The sum of their magnitudes",
+    "The difference of their magnitudes"
+   ],
+   "correctIndex": 3,
+   "back": "The difference of their magnitudes",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which operation is used to find the resultant of several vectors?",
+   "options": [
+    "Scalar multiplication",
+    "Vector addition",
+    "Vector subtraction only",
+    "Resolution into components"
+   ],
+   "correctIndex": 1,
+   "back": "Vector addition",
+   "explanation": "Section summary: addition finds the resultant of a number of vectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A − B is equal to:",
+   "options": [
+    "−(A + B)",
+    "A + (−B)",
+    "B − A",
+    "−A + B"
+   ],
+   "correctIndex": 1,
+   "back": "A + (−B)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about −B is correct?",
+   "options": [
+    "It has twice the magnitude of B",
+    "It has the same magnitude as B",
+    "It is perpendicular to B",
+    "It has zero magnitude"
+   ],
+   "correctIndex": 1,
+   "back": "It has the same magnitude as B",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a vector quantity used in this section?",
+   "options": [
+    "Mass",
+    "Volume",
+    "Displacement",
+    "Temperature"
+   ],
+   "correctIndex": 2,
+   "back": "Displacement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In R = A + B, R is called:",
+   "options": [
+    "The component",
+    "The negative",
+    "The resultant",
+    "The scale"
+   ],
+   "correctIndex": 2,
+   "back": "The resultant",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 1.4, the resultant of A and B is written as:",
+   "options": [
+    "R",
+    "B",
+    "A − B",
+    "−R"
+   ],
+   "correctIndex": 0,
+   "back": "R",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of two vectors is a single vector that has the same overall effect.",
+   "back": "True",
+   "explanation": "Equation 1.1 and the definition of a resultant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector subtraction is defined as adding the negative of the second vector.",
+   "back": "True",
+   "explanation": "Equation 1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The negative of a vector has the same length but opposite direction.",
+   "back": "True",
+   "explanation": "Figure 1.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changing the order in A − B changes the resultant.",
+   "back": "False",
+   "explanation": "The order of subtraction does not affect the result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A + (−A) equals a non-zero vector.",
+   "back": "False",
+   "explanation": "Equal and opposite vectors cancel to zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "B and −B have the same length.",
+   "back": "True",
+   "explanation": "They differ only in direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The difference A − B is drawn from the tail of A to the head of −B.",
+   "back": "True",
+   "explanation": "Join the tail of A with the tip of −B (Figure 1.6).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector subtraction is a different procedure from vector addition.",
+   "back": "False",
+   "explanation": "Subtraction is addition of a negative vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vector subtraction is the addition of the ______ of a vector.",
+   "back": "negative",
+   "explanation": "A − B = A + (−B).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The negative of a vector B is written as ______.",
+   "back": "−B",
+   "explanation": "It has the same magnitude but opposite direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sum of two vectors is called the ______.",
+   "back": "resultant",
+   "explanation": "R is the resultant vector.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In A − B, the negative vector −B is drawn from the ______ of A.",
+   "back": "tip",
+   "explanation": "Figure 1.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A + B = B + A shows that vector addition is ______.",
+   "back": "commutative",
+   "explanation": "Order does not change the result.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Subtracting B from A gives the difference A ______ B.",
+   "back": "−",
+   "explanation": "Written A − B.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The negative of a vector points in the ______ direction.",
+   "back": "opposite",
+   "explanation": "Same magnitude, opposite direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vector addition finds the ______ of a number of vectors.",
+   "back": "resultant",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain in one sentence how A − B is found graphically.",
+   "back": "Draw −B from the tip of A and join the tail of A to the tip of −B; that vector is A − B.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is vector subtraction a special case of vector addition?",
+   "back": "Because A − B is defined as A + (−B), so only the negative vector needs to be added.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the magnitude of −B if B is 5 units?",
+   "back": "5 units, since the negative has the same magnitude.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If A = 4 units east and B = 4 units east, what is A − B?",
+   "back": "Zero, because −B is 4 units west and cancels A.",
+   "explanation": "Magnitude 4 units east plus 4 units west gives zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does Equation 1.1 state?",
+   "back": "R = A + B: the resultant R is the sum of vectors A and B.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the resultant of two vectors?",
+   "back": "The single vector with the same overall effect as the two vectors together.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the negative of a vector?",
+   "back": "A vector with the same magnitude and opposite direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is A − B?",
+   "back": "A + (−B): the addition of the negative of B to A.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is vector addition commutative?",
+   "back": "Yes: A + B = B + A.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a section summary statement about subtraction?",
+   "back": "Subtraction of a vector is the addition of the negative of the vector.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector is the result of adding a vector of 6 units east to a vector of 6 units west?",
+   "options": [
+    "A 6-unit north vector",
+    "A 12-unit east vector",
+    "A zero vector",
+    "A 12-unit west vector"
+   ],
+   "correctIndex": 2,
+   "back": "A zero vector",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To add B to A graphically, you should:",
+   "options": [
+    "Place the tail of B at the tip of A",
+    "Subtract the lengths",
+    "Place the tail of A at the tip of B",
+    "Draw both from the same origin with no order"
+   ],
+   "correctIndex": 0,
+   "back": "Place the tail of B at the tip of A",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "R = A + B and R = B + A give the same resultant.",
+   "back": "True",
+   "explanation": "Vector addition is commutative (Equation 1.5).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The difference A − B is the same vector as B − A.",
+   "back": "False",
+   "explanation": "B − A is the negative of A − B, pointing the opposite way.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the order of subtraction not change the answer?",
+   "back": "A − B equals A + (−B), and vector addition is commutative, so the result is the same whichever way the vectors are placed.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to a vector when you subtract it from itself?",
+   "back": "The result is the zero vector, since A − A = A + (−A) = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is R in R = A + B?",
+   "back": "The resultant vector of A and B.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Vectors often act together on one object: two pushes, two displacements, two velocities. This section shows how to replace them with one equivalent vector, called the resultant, and how to subtract one vector from another. The rules are the same whether you use drawings or the mathematical methods of the next section."
+  },
+  {
+   "heading": "The resultant",
+   "body": "When several vectors act on an object, their combined effect can be represented by one vector, the resultant. \"Combined effect\" means that an object moved by the resultant ends up in the same place as one moved by the original vectors one after another.\n\nThe resultant is written mathematically as R = A + B (Equation 1.1), where R is the resultant of the vectors A and B. The \"+\" sign for vectors does not mean adding numbers: it means combining directions and magnitudes correctly. Two 3 km displacements in the same direction give 6 km, but a 3 km displacement East and a 3 km displacement North do not give 6 km."
+  },
+  {
+   "heading": "The negative of a vector",
+   "body": "Subtraction needs the negative of a vector. The negative of B is written −B. It has the same magnitude as B and points in the opposite direction (Figure 1.5).\n\nIf B is 5 m East, then −B is 5 m West. If you add B and −B, their combined effect is zero, so B + (−B) = 0. This is why a vector and its negative are described as cancelling each other."
+  },
+  {
+   "heading": "Subtraction: A − B",
+   "body": "Subtraction is defined as adding a negative:\n\nA − B = A + (−B)  (Equation 1.2)\n\nSo to subtract B from A you add −B to A. Graphically (Figure 1.6):\n1. Draw A from its tail.\n2. Draw −B starting at the tip (head) of A. Remember that −B is B turned around, so it has the same length as B but points the other way.\n3. Join the tail of A to the tip of −B. This new arrow is A − B.\n\nThe result does not depend on the order in which you add A and −B, because vector addition is commutative. Drawing −B first and A second gives the same result."
+  },
+  {
+   "heading": "A worked check",
+   "body": "Suppose A = 4 m East and B = 1 m East. Then A − B = 4 m East + 1 m West = 3 m East. The direction is still East because A is longer than B along the same line.\n\nNow suppose A = 4 m East and B = 4 m East. Then A − B = 4 m East + 4 m West = 0. The result is the zero vector, which is the same as saying A is equal to B and nothing is left over.\n\nThese two checks show that subtraction follows the same rule as addition: magnitudes and directions are combined along a line."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Starting −B at the tail of A. It must start at the tip of A.\n2. Reversing the sign of the magnitude instead of the direction. A negative vector keeps a positive magnitude.\n3. Believing that B − A equals A − B. In fact B − A is the negative of A − B: the same length, opposite direction.\n4. Adding magnitudes when the vectors point in different directions. Magnitudes add only when the directions are the same."
+  },
+  {
+   "heading": "Why it matters",
+   "body": "Subtraction is needed to find changes: a change in velocity is v − v₀, and a change in displacement is s − s₀. Both are vector subtractions. Acceleration in Unit 2 (Equation 2.5) is built on this same rule."
+  }
+ ]
+}

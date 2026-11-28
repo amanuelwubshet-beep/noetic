@@ -1,0 +1,556 @@
+{
+ "summary": "Disk Defragmenter. Over time files become fragmented: broken into pieces stored in scattered free space, so the computer slows down while gathering fragments. Disk Defragmenter rearranges files so that each is stored in one sequence, reducing fragmentation, speeding data retrieval and improving overall performance. Access it by typing Disk Defragment in the Windows search box.",
+ "keyPoints": [
+  "Fragmentation: files broken and scattered on the disk.",
+  "Defragmenter rearranges files into contiguous sequences.",
+  "Benefit: faster retrieval and better performance.",
+  "Access via the Windows search box."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Disk Defragmenter. Over time files become fragmented: broken into pieces stored in scattered free space, so the computer slows down while gathering fragments. Disk Defragmenter rearranges files so that each is stored in one sequence, reducing fragmentation, speeding data retrieval and improving overall performance. Access it by typing Disk Defragment in the Windows search box."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Fragmentation means:",
+   "options": [
+    "files are deleted",
+    "files are compressed",
+    "files are encrypted",
+    "files are broken and stored in scattered spaces"
+   ],
+   "correctIndex": 3,
+   "back": "files are broken and stored in scattered spaces",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fragmented files make the computer:",
+   "options": [
+    "colder",
+    "slower to open them",
+    "silent",
+    "faster"
+   ],
+   "correctIndex": 1,
+   "back": "slower to open them",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Defragmenter is a tool that:",
+   "options": [
+    "rearranges files on the disk",
+    "prints files",
+    "encrypts files",
+    "deletes files"
+   ],
+   "correctIndex": 0,
+   "back": "rearranges files on the disk",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "After defragmentation, each file is stored:",
+   "options": [
+    "in one sequence",
+    "on paper",
+    "in the cloud only",
+    "in many scattered parts"
+   ],
+   "correctIndex": 0,
+   "back": "in one sequence",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Defragmentation improves:",
+   "options": [
+    "the speed of the printer only",
+    "the weight of the case",
+    "the efficiency of data retrieval",
+    "the colour of the screen"
+   ],
+   "correctIndex": 2,
+   "back": "the efficiency of data retrieval",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To access Disk Defragmenter, type in the search box:",
+   "options": [
+    "Disk Defragment",
+    "Printer Setup",
+    "Paint",
+    "Calculator"
+   ],
+   "correctIndex": 0,
+   "back": "Disk Defragment",
+   "explanation": "Section 5.3.1 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.8 shows:",
+   "options": [
+    "Notepad",
+    "Disk Defragmenter",
+    "Paint",
+    "Calculator"
+   ],
+   "correctIndex": 1,
+   "back": "Disk Defragmenter",
+   "explanation": "Figure 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Defragmentation can improve overall performance.",
+   "back": "True",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fragmentation makes files stored in one piece.",
+   "back": "False",
+   "explanation": "Fragmentation scatters file pieces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Disk Defragmenter reduces file system ______.",
+   "back": "fragmentation",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fragmentation?",
+   "back": "files broken into pieces stored in scattered disk spaces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a fragmented disk slow the computer?",
+   "back": "it takes longer to gather the scattered parts of files to open them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data retrieval”?",
+   "options": [
+    "deleting data",
+    "getting stored data back",
+    "hiding data",
+    "printing data"
+   ],
+   "correctIndex": 1,
+   "back": "getting stored data back",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “contiguous storage”?",
+   "options": [
+    "file stored on paper",
+    "file stored in a cloud",
+    "file stored in scattered parts",
+    "file stored in one continuous block"
+   ],
+   "correctIndex": 3,
+   "back": "file stored in one continuous block",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unmanaged space”?",
+   "options": [
+    "shelf space",
+    "disk space where file pieces are scattered",
+    "empty paper",
+    "organised disk space"
+   ],
+   "correctIndex": 1,
+   "back": "disk space where file pieces are scattered",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “defragmentation”?",
+   "options": [
+    "deleting files",
+    "breaking files",
+    "process of rearranging fragmented files",
+    "copying files"
+   ],
+   "correctIndex": 2,
+   "back": "process of rearranging fragmented files",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “overall performance”?",
+   "options": [
+    "speed and responsiveness of the computer",
+    "colour of the computer",
+    "weight of the computer",
+    "size of the monitor"
+   ],
+   "correctIndex": 0,
+   "back": "speed and responsiveness of the computer",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Defragmenter deletes unused files.",
+   "back": "False",
+   "explanation": "That is Disk Cleanup.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Defragmenter rearranges files.",
+   "back": "True",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Defragmentation can slow down the computer.",
+   "back": "False",
+   "explanation": "It speeds up retrieval.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Defragmentation stores each file in one ______.",
+   "back": "sequence",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Disk Defragmenter do?",
+   "back": "rearranges files so they are stored in one sequence.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does defragmenting help retrieval speed?",
+   "back": "files are stored together, so the disk reads them faster.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disk”?",
+   "options": [
+    "a paper plate",
+    "a printer tray",
+    "storage device holding files",
+    "a monitor frame"
+   ],
+   "correctIndex": 2,
+   "back": "storage device holding files",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “file system”?",
+   "options": [
+    "method of organising files on a disk",
+    "method of printing",
+    "method of cooking food",
+    "method of drawing"
+   ],
+   "correctIndex": 0,
+   "back": "method of organising files on a disk",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “retrieval speed”?",
+   "options": [
+    "how loud data is",
+    "how slowly data is written",
+    "how quickly data is read",
+    "how big data is"
+   ],
+   "correctIndex": 2,
+   "back": "how quickly data is read",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fragmented disk”?",
+   "options": [
+    "disk with scattered file parts",
+    "blank disk",
+    "disk with all files in one block",
+    "empty disk"
+   ],
+   "correctIndex": 0,
+   "back": "disk with scattered file parts",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Defragmentation improves: (2)",
+   "options": [
+    "screen colour",
+    "keyboard layout",
+    "paper size",
+    "data retrieval efficiency"
+   ],
+   "correctIndex": 3,
+   "back": "data retrieval efficiency",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fragments of a file are stored in:",
+   "options": [
+    "the monitor",
+    "unmanaged space of the disk",
+    "a printer",
+    "a cloud only"
+   ],
+   "correctIndex": 1,
+   "back": "unmanaged space of the disk",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A fragmented disk is slow because:",
+   "options": [
+    "the keyboard is loud",
+    "the screen is small",
+    "the computer must gather scattered file pieces",
+    "the mouse is wireless"
+   ],
+   "correctIndex": 2,
+   "back": "the computer must gather scattered file pieces",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Defragmentation puts each file:",
+   "options": [
+    "into many scattered parts",
+    "into the printer",
+    "outside the disk",
+    "into one sequence on the disk"
+   ],
+   "correctIndex": 3,
+   "back": "into one sequence on the disk",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The tool used to rearrange files is:",
+   "options": [
+    "Paint",
+    "Disk Defragmenter",
+    "Notepad",
+    "Calculator"
+   ],
+   "correctIndex": 1,
+   "back": "Disk Defragmenter",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Defragmenter reduces:",
+   "options": [
+    "paper waste",
+    "battery size",
+    "file system fragmentation",
+    "screen brightness"
+   ],
+   "correctIndex": 2,
+   "back": "file system fragmentation",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Retrieval speed is improved because:",
+   "options": [
+    "files are hidden",
+    "files are deleted",
+    "files are printed",
+    "files are stored together"
+   ],
+   "correctIndex": 3,
+   "back": "files are stored together",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.8 demonstrates:",
+   "options": [
+    "Windows Update",
+    "Disk Defragmenter",
+    "Disk Cleanup",
+    "System Restore"
+   ],
+   "correctIndex": 1,
+   "back": "Disk Defragmenter",
+   "explanation": "Figure 5.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Defragmenter is found by typing in the search box:",
+   "options": [
+    "Disk Cleanup",
+    "Check Disk",
+    "Windows Update",
+    "Disk Defragment"
+   ],
+   "correctIndex": 3,
+   "back": "Disk Defragment",
+   "explanation": "Section 5.3.1 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Defragmenter deletes unused files.",
+   "back": "False",
+   "explanation": "That is Disk Cleanup.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fragmented files can slow a computer.",
+   "back": "True",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Defragmentation can make file retrieval slower.",
+   "back": "False",
+   "explanation": "It makes retrieval faster.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Defragmenter is accessed from the Windows search box.",
+   "back": "True",
+   "explanation": "Section 5.3.1 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fragmentation keeps file pieces together.",
+   "back": "False",
+   "explanation": "It scatters them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Defragmenter stores each file in one ______.",
+   "back": "sequence",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A fragmented disk has files stored in ______ parts.",
+   "back": "scattered",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Defragmenter improves overall ______.",
+   "back": "performance",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does fragmentation slow a computer?",
+   "back": "the computer takes longer to gather file fragments before opening a file.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the search phrase used to access Disk Defragmenter.",
+   "back": "Disk Defragment.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fragmented disk?",
+   "back": "a disk where file pieces are stored in scattered places.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does defragmentation do?",
+   "back": "rearranges file pieces into one continuous sequence.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scattered storage”?",
+   "options": [
+    "file pieces spread across the disk",
+    "file stored in a cloud",
+    "file printed on paper",
+    "file stored in one block"
+   ],
+   "correctIndex": 0,
+   "back": "file pieces spread across the disk",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “defragmenter output”?",
+   "options": [
+    "files printed out",
+    "files deleted",
+    "files stored in contiguous order",
+    "files hidden on the disk"
+   ],
+   "correctIndex": 2,
+   "back": "files stored in contiguous order",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "summary": "Comments in Python. Comments are descriptive texts in source code that the compiler and interpreter ignore; they are not executable. They make code readable for other developers and can serve as notes or reminders to yourself. Python denotes comments with the hash symbol (#); anything after # on a line is ignored. Comments can be single-line or span several lines (each line starts with #). Brainstorming 6.4 asks whether you have noticed comments and what their purpose is.",
+ "keyPoints": [
+  "Comments are ignored by the interpreter.",
+  "# starts a comment in Python.",
+  "Comments improve readability.",
+  "Comments can be single-line or multi-line."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Comments in Python. Comments are descriptive texts in source code that the compiler and interpreter ignore; they are not executable. They make code readable for other developers and can serve as notes or reminders to yourself. Python denotes comments with the hash symbol (#); anything after # on a line is ignored. Comments can be single-line or span several lines (each line starts with #). Brainstorming 6.4 asks whether you have noticed comments and what their purpose is."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Comments in source code are:",
+   "options": [
+    "executed as statements",
+    "printed on screen",
+    "required for every line",
+    "ignored by the compiler and interpreter"
+   ],
+   "correctIndex": 3,
+   "back": "ignored by the compiler and interpreter",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Python, comments are denoted by:",
+   "options": [
+    "/* */",
+    "//",
+    "--",
+    "the hash symbol #"
+   ],
+   "correctIndex": 3,
+   "back": "the hash symbol #",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Anything after # on a line:",
+   "options": [
+    "is ignored by the interpreter",
+    "is saved as a file",
+    "is printed",
+    "is executed"
+   ],
+   "correctIndex": 0,
+   "back": "is ignored by the interpreter",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments help other developers by:",
+   "options": [
+    "running code faster",
+    "explaining what code does",
+    "deleting bugs",
+    "changing colours"
+   ],
+   "correctIndex": 1,
+   "back": "explaining what code does",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A comment can serve as:",
+   "options": [
+    "a note or reminder to yourself",
+    "a network address",
+    "a printer job",
+    "a hardware part"
+   ],
+   "correctIndex": 0,
+   "back": "a note or reminder to yourself",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments can take:",
+   "options": [
+    "only pictures",
+    "only one word",
+    "only numbers",
+    "one line or multiple lines"
+   ],
+   "correctIndex": 3,
+   "back": "one line or multiple lines",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.4 asks about:",
+   "options": [
+    "noticing comments in a program and their purpose",
+    "choosing screen colours",
+    "printing photos",
+    "buying a keyboard"
+   ],
+   "correctIndex": 0,
+   "back": "noticing comments in a program and their purpose",
+   "explanation": "Brainstorming 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments are:",
+   "options": [
+    "printed as output",
+    "not executable statements",
+    "always executed",
+    "compiled into the program as code"
+   ],
+   "correctIndex": 1,
+   "back": "not executable statements",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “source code”?",
+   "options": [
+    "a cable",
+    "text written by the programmer",
+    "a hardware part",
+    "a printed picture"
+   ],
+   "correctIndex": 1,
+   "back": "text written by the programmer",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “readability”?",
+   "options": [
+    "speed of network",
+    "ease of understanding code",
+    "size of file",
+    "colour of code"
+   ],
+   "correctIndex": 1,
+   "back": "ease of understanding code",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “documentation”?",
+   "options": [
+    "a screen cable",
+    "written explanation of code",
+    "a power supply",
+    "a printer tray"
+   ],
+   "correctIndex": 1,
+   "back": "written explanation of code",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inline comment”?",
+   "options": [
+    "a comment placed after code on the same line",
+    "a comment on its own line far away",
+    "a comment inside a picture",
+    "a comment in a printer"
+   ],
+   "correctIndex": 0,
+   "back": "a comment placed after code on the same line",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interpreter”?",
+   "options": [
+    "a printer driver",
+    "program that executes Python code line by line",
+    "a font file",
+    "a sound card"
+   ],
+   "correctIndex": 1,
+   "back": "program that executes Python code line by line",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bug”?",
+   "options": [
+    "a font",
+    "a comment",
+    "a planned feature",
+    "an unexpected problem in a program"
+   ],
+   "correctIndex": 3,
+   "back": "an unexpected problem in a program",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “multi-line comment”?",
+   "options": [
+    "code that prints",
+    "several lines of notes each starting with #",
+    "a single hash with no text",
+    "a loop"
+   ],
+   "correctIndex": 1,
+   "back": "several lines of notes each starting with #",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments are executed by the interpreter.",
+   "back": "False",
+   "explanation": "They are ignored.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Python comments use the # symbol.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments make programs harder to read.",
+   "back": "False",
+   "explanation": "They make code more readable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A comment can be used as a reminder.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments must be printed to the screen.",
+   "back": "False",
+   "explanation": "They are ignored by the interpreter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A comment can span several lines.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Python comments start with the ______ symbol.",
+   "back": "hash (#)",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Comments are ______ by the interpreter.",
+   "back": "ignored",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Comments help make code more ______.",
+   "back": "readable",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two reasons to write comments.",
+   "back": "to explain code for others and to leave reminders (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a Python comment that says this line adds two numbers.",
+   "back": "# this line adds two numbers",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the interpreter do with text after #?",
+   "back": "ignores it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a comment?",
+   "back": "descriptive text in code that is ignored when the program runs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What symbol starts a Python comment?",
+   "back": "#",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is documentation in code?",
+   "back": "written explanations that help readers understand the code.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a valid Python comment?",
+   "options": [
+    "// calculate total",
+    "# calculate total",
+    "/* calculate total */",
+    "calculate total without symbol"
+   ],
+   "correctIndex": 1,
+   "back": "# calculate total",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “code clarity”?",
+   "options": [
+    "how bright the screen is",
+    "how heavy the case is",
+    "how clearly code shows its purpose",
+    "how loud the speakers are"
+   ],
+   "correctIndex": 2,
+   "back": "how clearly code shows its purpose",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “note to self”?",
+   "options": [
+    "a message to a printer",
+    "a screen saver",
+    "a network packet",
+    "a comment reminding the author of something"
+   ],
+   "correctIndex": 3,
+   "back": "a comment reminding the author of something",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-executable text”?",
+   "options": [
+    "text the interpreter does not run",
+    "a function call",
+    "a loop body",
+    "an if branch"
+   ],
+   "correctIndex": 0,
+   "back": "text the interpreter does not run",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “code explanation”?",
+   "options": [
+    "a comment describing what code does",
+    "a picture of a monitor",
+    "a map of a city",
+    "a list of prices"
+   ],
+   "correctIndex": 0,
+   "back": "a comment describing what code does",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “debugging aid”?",
+   "options": [
+    "a dead battery",
+    "comments that help locate problems",
+    "a broken cable",
+    "a missing screen"
+   ],
+   "correctIndex": 1,
+   "back": "comments that help locate problems",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “developer”?",
+   "options": [
+    "person who drives a bus",
+    "person who sells food",
+    "person who repairs roads",
+    "person who writes code"
+   ],
+   "correctIndex": 3,
+   "back": "person who writes code",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hash symbol”?",
+   "options": [
+    "the @ character",
+    "the % character",
+    "the & character",
+    "the # character"
+   ],
+   "correctIndex": 3,
+   "back": "the # character",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program text”?",
+   "options": [
+    "the screen light",
+    "the mouse movement",
+    "the content of the source file",
+    "the printer ink"
+   ],
+   "correctIndex": 2,
+   "back": "the content of the source file",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “code maintenance”?",
+   "options": [
+    "printing code",
+    "never reading code",
+    "updating and understanding code over time",
+    "deleting code at once"
+   ],
+   "correctIndex": 2,
+   "back": "updating and understanding code over time",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments help explain code to:",
+   "options": [
+    "other developers",
+    "fonts only",
+    "printers only",
+    "routers only"
+   ],
+   "correctIndex": 0,
+   "back": "other developers",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A comment on its own line starts with:",
+   "options": [
+    "//",
+    "/*",
+    "--",
+    "#"
+   ],
+   "correctIndex": 3,
+   "back": "#",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments are used as:",
+   "options": [
+    "executable commands",
+    "network packets",
+    "reminders and notes",
+    "hardware drivers"
+   ],
+   "correctIndex": 2,
+   "back": "reminders and notes",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is true about comments?",
+   "options": [
+    "they must be printed",
+    "they change output",
+    "they run",
+    "they do not change program output"
+   ],
+   "correctIndex": 3,
+   "back": "they do not change program output",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “code readability”?",
+   "options": [
+    "how big code is",
+    "how easy code is to follow",
+    "how many colours code has",
+    "how fast code runs"
+   ],
+   "correctIndex": 1,
+   "back": "how easy code is to follow",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “notes for others”?",
+   "options": [
+    "a picture",
+    "a sound file",
+    "comments explaining code",
+    "a printed page"
+   ],
+   "correctIndex": 2,
+   "back": "comments explaining code",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments are ignored when the program runs.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments can be used for reminders.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comments can only be one line.",
+   "back": "False",
+   "explanation": "They can span several lines.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hash # starts a Python comment.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

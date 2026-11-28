@@ -1,0 +1,584 @@
+{
+ "summary": "Symmetrical properties of circles. A circle is the set of points at a constant distance r (the radius) from its centre O. Area A = πr² and circumference P = 2πr. Symmetry: a circle has infinitely many lines of symmetry, every diameter. Theorem 5.1: the line from the centre to the midpoint of a chord is perpendicular to the chord. Theorem 5.2: the perpendicular from the centre to a chord bisects the chord. Theorem 5.3: equal chords of a circle are equidistant from the centre. Example: a chord of length 20 cm at distance 8 cm from the centre has radius √(10² + 8²) = √164 ≈ 12.8 cm. A chord of 16 cm in a circle of radius 10 cm is 6 cm from the centre.",
+ "keyPoints": [
+  "Area πr², circumference 2πr.",
+  "Centre-to-chord-midpoint line is perpendicular to the chord.",
+  "A perpendicular from the centre bisects the chord.",
+  "Equal chords are equidistant from the centre."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Symmetrical properties of circles. A circle is the set of points at a constant distance r (the radius) from its centre O. Area A = πr² and circumference P = 2πr. Symmetry: a circle has infinitely many lines of symmetry, every diameter. Theorem 5.1: the line from the centre to the midpoint of a chord is perpendicular to the chord. Theorem 5.2: the perpendicular from the centre to a chord bisects the chord. Theorem 5.3: equal chords of a circle are equidistant from the centre. Example: a chord of length 20 cm at distance 8 cm from the centre has radius √(10² + 8²) = √164 ≈ 12.8 cm. A chord of 16 cm in a circle of radius 10 cm is 6 cm from the centre."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A circle is the set of points at a constant distance from:",
+   "options": [
+    "its centre",
+    "the origin only",
+    "a chord",
+    "a line"
+   ],
+   "correctIndex": 0,
+   "back": "its centre",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a circle with radius r is:",
+   "options": [
+    "2πr",
+    "πr",
+    "r²",
+    "πr²"
+   ],
+   "correctIndex": 3,
+   "back": "πr²",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The circumference of a circle with radius r is:",
+   "options": [
+    "2πr",
+    "πr²",
+    "πr",
+    "2r²"
+   ],
+   "correctIndex": 0,
+   "back": "2πr",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A diameter of a circle is equal to:",
+   "options": [
+    "r",
+    "2r",
+    "πr",
+    "r/2"
+   ],
+   "correctIndex": 1,
+   "back": "2r",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle has how many lines of symmetry through its centre?",
+   "options": [
+    "one",
+    "two",
+    "infinitely many",
+    "four"
+   ],
+   "correctIndex": 2,
+   "back": "infinitely many",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The segment from the centre to the midpoint of a chord is:",
+   "options": [
+    "the diameter",
+    "perpendicular to the chord",
+    "equal to the radius always",
+    "parallel to the chord"
+   ],
+   "correctIndex": 1,
+   "back": "perpendicular to the chord",
+   "explanation": "Theorem 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A perpendicular from the centre to a chord:",
+   "options": [
+    "bisects the chord",
+    "doubles the chord",
+    "is parallel to the chord",
+    "is equal to the chord"
+   ],
+   "correctIndex": 0,
+   "back": "bisects the chord",
+   "explanation": "Theorem 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equal chords of a circle are:",
+   "options": [
+    "equidistant from the centre",
+    "through the centre",
+    "at different distances",
+    "parallel"
+   ],
+   "correctIndex": 0,
+   "back": "equidistant from the centre",
+   "explanation": "Theorem 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of length 20 cm is at distance 8 cm from the centre. The radius is:",
+   "options": [
+    "√464 cm",
+    "14 cm",
+    "√164 cm",
+    "10 cm"
+   ],
+   "correctIndex": 2,
+   "back": "√164 cm",
+   "explanation": "Example in 5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of length 16 cm in a circle of radius 10 cm is at distance from the centre:",
+   "options": [
+    "6 cm",
+    "8 cm",
+    "10 cm",
+    "√39 cm"
+   ],
+   "correctIndex": 0,
+   "back": "6 cm",
+   "explanation": "Example in 5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of length 10 cm in a circle of radius 8 cm is at distance from the centre:",
+   "options": [
+    "6 cm",
+    "8 cm",
+    "√164 cm",
+    "√39 cm"
+   ],
+   "correctIndex": 3,
+   "back": "√39 cm",
+   "explanation": "Example in 5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the radius is 5 cm and the chord is 8 cm long, the distance from the centre is:",
+   "options": [
+    "4 cm",
+    "√39 cm",
+    "5 cm",
+    "3 cm"
+   ],
+   "correctIndex": 3,
+   "back": "3 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the radius is 13 cm and the chord is 24 cm long, the distance from the centre is:",
+   "options": [
+    "√313 cm",
+    "5 cm",
+    "7 cm",
+    "12 cm"
+   ],
+   "correctIndex": 1,
+   "back": "5 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of 6 cm at distance 4 cm from the centre has radius:",
+   "options": [
+    "5 cm",
+    "√52 cm",
+    "10 cm",
+    "6 cm"
+   ],
+   "correctIndex": 0,
+   "back": "5 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a circle of radius 7 cm is (π = 22/7):",
+   "options": [
+    "44 cm²",
+    "308 cm²",
+    "49 cm²",
+    "154 cm²"
+   ],
+   "correctIndex": 3,
+   "back": "154 cm²",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The circumference of a circle of diameter 14 cm is (π = 22/7):",
+   "options": [
+    "22 cm",
+    "14 cm",
+    "44 cm",
+    "88 cm"
+   ],
+   "correctIndex": 2,
+   "back": "44 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two equal chords in a circle are at distances from the centre that are:",
+   "options": [
+    "different",
+    "equal",
+    "zero",
+    "infinite"
+   ],
+   "correctIndex": 1,
+   "back": "equal",
+   "explanation": "Theorem 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord passing through the centre is a:",
+   "options": [
+    "tangent",
+    "diameter",
+    "radius",
+    "secant of length 0"
+   ],
+   "correctIndex": 1,
+   "back": "diameter",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a chord?",
+   "options": [
+    "a line from the centre to the edge",
+    "a line touching the circle once",
+    "a curve",
+    "a line segment joining two points on a circle"
+   ],
+   "correctIndex": 3,
+   "back": "a line segment joining two points on a circle",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a radius?",
+   "options": [
+    "a segment joining two points on the circle",
+    "a line touching once",
+    "the longest chord",
+    "a segment from the centre to a point on the circle"
+   ],
+   "correctIndex": 3,
+   "back": "a segment from the centre to a point on the circle",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a tangent to a circle?",
+   "options": [
+    "a line through the centre",
+    "a line that cuts the circle twice",
+    "a chord",
+    "a line touching the circle at exactly one point"
+   ],
+   "correctIndex": 3,
+   "back": "a line touching the circle at exactly one point",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The perpendicular bisector of a chord passes through:",
+   "options": [
+    "the centre of the circle",
+    "the origin always",
+    "the circumference only",
+    "an endpoint of the chord"
+   ],
+   "correctIndex": 0,
+   "back": "the centre of the circle",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a circle of radius 5 cm, the longest chord is:",
+   "options": [
+    "20 cm",
+    "√50 cm",
+    "10 cm",
+    "5 cm"
+   ],
+   "correctIndex": 2,
+   "back": "10 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The ratio of circumference to diameter is:",
+   "options": [
+    "2",
+    "π²",
+    "1/π",
+    "π"
+   ],
+   "correctIndex": 3,
+   "back": "π",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If r doubles, the area of the circle:",
+   "options": [
+    "doubles",
+    "stays the same",
+    "becomes half",
+    "becomes four times"
+   ],
+   "correctIndex": 3,
+   "back": "becomes four times",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If r doubles, the circumference:",
+   "options": [
+    "halves",
+    "stays the same",
+    "doubles",
+    "quadruples"
+   ],
+   "correctIndex": 2,
+   "back": "doubles",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle of diameter 10 cm has radius:",
+   "options": [
+    "20 cm",
+    "10 cm",
+    "2.5 cm",
+    "5 cm"
+   ],
+   "correctIndex": 3,
+   "back": "5 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The line from the centre to a chord midpoint is perpendicular to the chord.",
+   "back": "True",
+   "explanation": "Theorem 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A perpendicular from the centre to a chord bisects it.",
+   "back": "True",
+   "explanation": "Theorem 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal chords are at different distances from the centre.",
+   "back": "False",
+   "explanation": "They are equidistant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area of a circle is 2πr.",
+   "back": "False",
+   "explanation": "The area is πr²; 2πr is the circumference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A diameter is the longest chord.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The circumference of a circle is 2π ______.",
+   "back": "r",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The area of a circle is π ______².",
+   "back": "r",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A perpendicular from the centre bisects a ______.",
+   "back": "chord",
+   "explanation": "Theorem 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the radius of a circle with a 20 cm chord at distance 8 cm from the centre.",
+   "back": "√(10² + 8²) = √164 ≈ 12.8 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the circumference of a circle with radius 3.5 cm (π = 22/7).",
+   "back": "2 × 22/7 × 3.5 = 22 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State Theorem 5.2 in words.",
+   "back": "the perpendicular from the centre to a chord bisects the chord.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula for the circle area?",
+   "back": "A = πr².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Theorem 5.3 say?",
+   "back": "equal chords of a circle are equidistant from the centre.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of 30 cm in a circle of radius 17 cm is at distance from the centre:",
+   "options": [
+    "15 cm",
+    "√514 cm",
+    "7 cm",
+    "8 cm"
+   ],
+   "correctIndex": 3,
+   "back": "8 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A chord of 12 cm in a circle of radius 10 cm is at distance from the centre:",
+   "options": [
+    "2 cm",
+    "6 cm",
+    "√44 cm",
+    "8 cm"
+   ],
+   "correctIndex": 3,
+   "back": "8 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle with area 49π cm² has radius:",
+   "options": [
+    "7 cm",
+    "3.5 cm",
+    "14 cm",
+    "49 cm"
+   ],
+   "correctIndex": 0,
+   "back": "7 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circle with circumference 10π cm has radius:",
+   "options": [
+    "5 cm",
+    "2.5 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "correctIndex": 0,
+   "back": "5 cm",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A circle of radius 3 cm has diameter 6 cm.",
+   "back": "True",
+   "explanation": "Section 5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chords equidistant from the centre are equal in length.",
+   "back": "True",
+   "explanation": "Converse of Theorem 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A circle of radius r has circumference ______ πr.",
+   "back": "2",
+   "explanation": "Section 5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance from the centre to a chord is measured along the ______ to the chord.",
+   "back": "perpendicular",
+   "explanation": "Theorem 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the chord length when the radius is 5 cm and the distance from the centre is 3 cm.",
+   "back": "2√(25 − 9) = 8 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a diameter?",
+   "back": "a chord through the centre, equal to 2r.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

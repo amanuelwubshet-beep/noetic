@@ -1,0 +1,592 @@
+{
+ "summary": "Trigonometric identities and equations. The three basic identities: (1) cos²θ + sin²θ = 1; (2) 1 + tan²θ = sec²θ; (3) 1 + cot²θ = csc²θ. They follow from the Pythagoras theorem applied to a right triangle. Quadrant rules fix the sign: in quadrant III both sin and cos are negative; in quadrant II sin is positive and cos negative; in quadrant IV cos is positive and sin negative. Example: if sin x = −3/5 and x is in quadrant III, then cos² x = 1 − 9/25 = 16/25, so cos x = −4/5. Negative angles: sin(−θ) = −sin θ, cos(−θ) = cos θ, tan(−θ) = −tan θ. Complementary angles: sin α = cos β when α + β = 90°. Equations: sin θ = 1/2 in [0°, 360°) gives θ = 30° or 150°.",
+ "keyPoints": [
+  "cos²θ + sin²θ = 1.",
+  "1 + tan²θ = sec²θ; 1 + cot²θ = csc²θ.",
+  "Quadrant determines the sign of the answer.",
+  "sin(−θ) = −sin θ; cos(−θ) = cos θ.",
+  "Solve trig equations using reference angles."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Trigonometric identities and equations. The three basic identities: (1) cos²θ + sin²θ = 1; (2) 1 + tan²θ = sec²θ; (3) 1 + cot²θ = csc²θ. They follow from the Pythagoras theorem applied to a right triangle. Quadrant rules fix the sign: in quadrant III both sin and cos are negative; in quadrant II sin is positive and cos negative; in quadrant IV cos is positive and sin negative. Example: if sin x = −3/5 and x is in quadrant III, then cos² x = 1 − 9/25 = 16/25, so cos x = −4/5. Negative angles: sin(−θ) = −sin θ, cos(−θ) = cos θ, tan(−θ) = −tan θ. Complementary angles: sin α = cos β when α + β = 90°. Equations: sin θ = 1/2 in [0°, 360°) gives θ = 30° or 150°."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The Pythagorean identity states:",
+   "options": [
+    "cos²θ + sin²θ = 1",
+    "cos θ + sin θ = 1",
+    "sin θ = cos θ",
+    "tan θ = 1"
+   ],
+   "correctIndex": 0,
+   "back": "cos²θ + sin²θ = 1",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The identity 1 + tan²θ equals:",
+   "options": [
+    "cot²θ",
+    "sec²θ",
+    "cos²θ",
+    "csc²θ"
+   ],
+   "correctIndex": 1,
+   "back": "sec²θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The identity 1 + cot²θ equals:",
+   "options": [
+    "csc²θ",
+    "sec²θ",
+    "sin²θ",
+    "tan²θ"
+   ],
+   "correctIndex": 0,
+   "back": "csc²θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If sin x = −3/5 and x is in quadrant III, then cos x equals:",
+   "options": [
+    "−4/5",
+    "−3/5",
+    "3/4",
+    "4/5"
+   ],
+   "correctIndex": 0,
+   "back": "−4/5",
+   "explanation": "Example 1 of 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If cos x = −3/5 and x is in quadrant II, then sin x equals:",
+   "options": [
+    "−3/4",
+    "−4/5",
+    "4/5",
+    "3/5"
+   ],
+   "correctIndex": 2,
+   "back": "4/5",
+   "explanation": "Exercise 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If sin x = −5/13 and x is in quadrant IV, then cos x equals:",
+   "options": [
+    "−5/12",
+    "12/13",
+    "5/13",
+    "−12/13"
+   ],
+   "correctIndex": 1,
+   "back": "12/13",
+   "explanation": "Exercise 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In quadrant II, the sign of sin θ is:",
+   "options": [
+    "positive",
+    "undefined",
+    "zero",
+    "negative"
+   ],
+   "correctIndex": 0,
+   "back": "positive",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In quadrant III, the sign of cos θ is:",
+   "options": [
+    "undefined",
+    "zero",
+    "negative",
+    "positive"
+   ],
+   "correctIndex": 2,
+   "back": "negative",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In quadrant IV, the sign of cos θ is:",
+   "options": [
+    "negative",
+    "undefined",
+    "positive",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "positive",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "sin(−θ) equals:",
+   "options": [
+    "sin θ",
+    "cos θ",
+    "−cos θ",
+    "−sin θ"
+   ],
+   "correctIndex": 3,
+   "back": "−sin θ",
+   "explanation": "Note 8 in 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "cos(−θ) equals:",
+   "options": [
+    "−sin θ",
+    "−cos θ",
+    "sin θ",
+    "cos θ"
+   ],
+   "correctIndex": 3,
+   "back": "cos θ",
+   "explanation": "Note 8 in 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "tan(−θ) equals:",
+   "options": [
+    "tan θ",
+    "cot θ",
+    "−cot θ",
+    "−tan θ"
+   ],
+   "correctIndex": 3,
+   "back": "−tan θ",
+   "explanation": "Note 8 in 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If α + β = 90°, then sin α equals:",
+   "options": [
+    "tan β",
+    "cos β",
+    "sin β",
+    "−cos β"
+   ],
+   "correctIndex": 1,
+   "back": "cos β",
+   "explanation": "Note 8 in 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If sin θ = 1/2 with 0° ≤ θ < 360°, then θ equals:",
+   "options": [
+    "30° or 150°",
+    "45° or 135°",
+    "30° only",
+    "60° or 120°"
+   ],
+   "correctIndex": 0,
+   "back": "30° or 150°",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If cos θ = 0 with 0° ≤ θ < 360°, then θ equals:",
+   "options": [
+    "45° or 225°",
+    "90° or 270°",
+    "60° or 300°",
+    "0° or 180°"
+   ],
+   "correctIndex": 1,
+   "back": "90° or 270°",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If tan θ = 1 with 0° ≤ θ < 360°, then θ equals:",
+   "options": [
+    "45° or 225°",
+    "45° only",
+    "90° or 270°",
+    "135° or 315°"
+   ],
+   "correctIndex": 0,
+   "back": "45° or 225°",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve sin θ = 0 for 0° ≤ θ < 360°:",
+   "options": [
+    "θ = 0° or 180°",
+    "θ = 30°",
+    "θ = 90° or 270°",
+    "θ = 45°"
+   ],
+   "correctIndex": 0,
+   "back": "θ = 0° or 180°",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve cos θ = 1 for 0° ≤ θ < 360°:",
+   "options": [
+    "θ = 0°",
+    "θ = 270°",
+    "θ = 180°",
+    "θ = 90°"
+   ],
+   "correctIndex": 0,
+   "back": "θ = 0°",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using cos²θ + sin²θ = 1 with sin θ = 0.6, cos²θ equals:",
+   "options": [
+    "0.36",
+    "0.4",
+    "0.6",
+    "0.64"
+   ],
+   "correctIndex": 3,
+   "back": "0.64",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression sin²θ + cos²θ simplifies to:",
+   "options": [
+    "sin θ",
+    "1",
+    "0",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression (1 − cos²θ)/sin θ simplifies to:",
+   "options": [
+    "cos θ",
+    "tan θ",
+    "sin θ",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "sin θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression sec²θ − tan²θ simplifies to:",
+   "options": [
+    "0",
+    "sec θ",
+    "tan θ",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression csc²θ − cot²θ simplifies to:",
+   "options": [
+    "csc θ",
+    "1",
+    "cot θ",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression tan θ · cos θ simplifies to:",
+   "options": [
+    "cos θ",
+    "1",
+    "sin θ",
+    "tan θ"
+   ],
+   "correctIndex": 2,
+   "back": "sin θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a trigonometric identity?",
+   "options": [
+    "an equation true for all allowed angles",
+    "an equation true for one angle",
+    "a number",
+    "an equation with no solutions"
+   ],
+   "correctIndex": 0,
+   "back": "an equation true for all allowed angles",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a trigonometric equation?",
+   "options": [
+    "a constant",
+    "an equation true for all angles",
+    "an equation true only for specific angles",
+    "an identity"
+   ],
+   "correctIndex": 2,
+   "back": "an equation true only for specific angles",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a reference angle?",
+   "options": [
+    "the largest angle",
+    "the angle at the origin",
+    "the angle of 90°",
+    "the acute angle formed with the x-axis"
+   ],
+   "correctIndex": 3,
+   "back": "the acute angle formed with the x-axis",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "cos²θ + sin²θ = 1 for all θ.",
+   "back": "True",
+   "explanation": "Pythagorean identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "1 + tan²θ = csc²θ.",
+   "back": "False",
+   "explanation": "1 + tan²θ = sec²θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "sin(−θ) = sin θ.",
+   "back": "False",
+   "explanation": "sin(−θ) = −sin θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In quadrant III both sine and cosine are negative.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "sin θ = 1/2 has solutions 30° and 150° in [0°, 360°).",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "cos²θ + sin²θ = ______.",
+   "back": "1",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "1 + cot²θ = ______ θ.",
+   "back": "csc²",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "If sin x = 3/5 and x is in quadrant I, then cos x = ______.",
+   "back": "4/5",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Prove 1 + tan²θ = sec²θ from cos²θ + sin²θ = 1.",
+   "back": "divide cos²θ + sin²θ = 1 by cos²θ to get 1 + tan²θ = sec²θ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find cos x if sin x = −5/13 and x is in quadrant IV.",
+   "back": "cos x = 12/13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve tan θ = 1 for 0° ≤ θ < 360°.",
+   "back": "θ = 45° or 225°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first Pythagorean identity?",
+   "back": "cos²θ + sin²θ = 1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the sign of tan θ in quadrant III?",
+   "back": "positive (since sin and cos are both negative).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If cos θ = 3/5 and θ is in quadrant I, sin θ equals:",
+   "options": [
+    "4/5",
+    "5/3",
+    "−4/5",
+    "3/4"
+   ],
+   "correctIndex": 0,
+   "back": "4/5",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sin²30° + cos²30° equals:",
+   "options": [
+    "1/2",
+    "0",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If cos x = 1/2, then 1 + tan²x equals:",
+   "options": [
+    "3",
+    "4",
+    "1/2",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Section 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Simplify tan θ / sin θ:",
+   "options": [
+    "tan θ",
+    "cos θ",
+    "sin θ",
+    "1/cos θ"
+   ],
+   "correctIndex": 3,
+   "back": "1/cos θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If sin θ = −1/2 in quadrant III, cos θ equals:",
+   "options": [
+    "1/2",
+    "−√3/2",
+    "−1/2",
+    "√3/2"
+   ],
+   "correctIndex": 1,
+   "back": "−√3/2",
+   "explanation": "Section 4.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "sin θ = cos θ at θ = 45°.",
+   "back": "True",
+   "explanation": "Both equal √2/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "cos(−60°) = 1/2.",
+   "back": "True",
+   "explanation": "Cosine is an even function.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "sin(−θ) = −sin ______.",
+   "back": "θ",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find sin θ if cos θ = 4/5 and θ is in quadrant IV.",
+   "back": "sin θ = −3/5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sec θ?",
+   "back": "1/cos θ.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

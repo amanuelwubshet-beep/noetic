@@ -1,0 +1,576 @@
+{
+ "summary": "Electrolysis of a molten ionic compound uses the free ions it contains. In molten NaCl (melting point 801 °C), sodium is reduced at the cathode (Na⁺ + e⁻ → Na) and chloride is oxidised at the anode (Cl⁻ → ½Cl₂ + e⁻), giving the cell reaction Na⁺ + Cl⁻ → Na + ½Cl₂. This is how sodium and other reactive metals (lithium, magnesium, calcium) are made commercially. Molten lead bromide follows the same pattern.",
+ "keyPoints": [
+  "Molten salt: ions free to move.",
+  "Cathode: metal ion reduced (Na⁺ → Na).",
+  "Anode: anion oxidised (Cl⁻ → Cl₂).",
+  "Commercial: Na, Li, Mg, Ca from molten chlorides."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Electrolysis without water: molten salts give pure metals and gases."
+  },
+  {
+   "heading": "Melting",
+   "body": "NaCl melts at 801 °C. When melted, its ions are free to move and conduct."
+  },
+  {
+   "heading": "Molten NaCl",
+   "body": "Cathode: Na⁺ + e⁻ → Na (globules of sodium). Anode: Cl⁻ → ½Cl₂ + e⁻ (chlorine gas). Cell reaction: Na⁺ + Cl⁻ → Na + ½Cl₂."
+  },
+  {
+   "heading": "Commercial use",
+   "body": "Sodium, lithium, magnesium and calcium are produced by electrolysis of molten chlorides."
+  },
+  {
+   "heading": "Experiment 4.4",
+   "body": "Electrolysis of molten lead bromide: lead forms at the cathode and bromine at the anode."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Writing the half-reactions with wrong electrons. 2. Forgetting the cathode is reduction. 3. Thinking solid salts conduct in electrolysis."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Molten NaCl melts at about:",
+   "options": [
+    "500 °C",
+    "0 °C",
+    "100 °C",
+    "801 °C"
+   ],
+   "correctIndex": 3,
+   "back": "801 °C",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When ionic solids melt, they:",
+   "options": [
+    "Dissociate into free-moving ions",
+    "Become metals",
+    "Stay as molecules",
+    "Become gases"
+   ],
+   "correctIndex": 0,
+   "back": "Dissociate into free-moving ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolysis of molten NaCl, sodium forms at:",
+   "options": [
+    "The cathode",
+    "The salt",
+    "The anode",
+    "The battery"
+   ],
+   "correctIndex": 0,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolysis of molten NaCl, chlorine gas forms at:",
+   "options": [
+    "The anode",
+    "The battery",
+    "The electrode wire",
+    "The cathode"
+   ],
+   "correctIndex": 0,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Half-reaction at the cathode for molten NaCl:",
+   "options": [
+    "Cl⁻ → ½Cl₂ + e⁻",
+    "Na⁺ + e⁻ → Na",
+    "Cl₂ → 2Cl⁻",
+    "Na → Na⁺ + e⁻"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺ + e⁻ → Na",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Half-reaction at the anode for molten NaCl:",
+   "options": [
+    "Na → Na⁺ + e⁻ at cathode",
+    "Na⁺ + e⁻ → Na",
+    "Cl⁻ → ½Cl₂ + e⁻",
+    "Cl₂ + 2e⁻ → 2Cl⁻"
+   ],
+   "correctIndex": 2,
+   "back": "Cl⁻ → ½Cl₂ + e⁻",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Cell reaction for molten NaCl electrolysis:",
+   "options": [
+    "2NaCl → Na₂Cl",
+    "Na⁺ + Cl⁻ → Na + ½Cl₂",
+    "Na + Cl₂ → NaCl",
+    "NaCl → Na₂ + Cl"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺ + Cl⁻ → Na + ½Cl₂",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium metal is produced commercially by:",
+   "options": [
+    "Electrolysis of molten NaCl",
+    "Dissolving NaCl",
+    "Filtering NaCl",
+    "Heating NaCl"
+   ],
+   "correctIndex": 0,
+   "back": "Electrolysis of molten NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Metals obtained by electrolysis of their chlorides include:",
+   "options": [
+    "Lithium, magnesium and calcium",
+    "Iron and copper",
+    "Tin only",
+    "Gold and silver"
+   ],
+   "correctIndex": 0,
+   "back": "Lithium, magnesium and calcium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis of molten PbBr₂ forms lead at:",
+   "options": [
+    "The anode",
+    "The solution",
+    "The battery",
+    "The cathode"
+   ],
+   "correctIndex": 3,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis of molten PbBr₂ forms bromine at:",
+   "options": [
+    "The cathode",
+    "The battery",
+    "The anode",
+    "The air"
+   ],
+   "correctIndex": 2,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ions conduct electricity in molten PbBr₂?",
+   "options": [
+    "Electrons only",
+    "Protons only",
+    "Neutral molecules only",
+    "Pb²⁺ and Br⁻"
+   ],
+   "correctIndex": 3,
+   "back": "Pb²⁺ and Br⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A lead-storage battery in discharge forms:",
+   "options": [
+    "Only oxides",
+    "PbSO₄ at both electrodes",
+    "Only gases",
+    "Only metals"
+   ],
+   "correctIndex": 1,
+   "back": "PbSO₄ at both electrodes",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A lead-storage battery is an example of:",
+   "options": [
+    "A solar cell",
+    "A fuel cell",
+    "A secondary (rechargeable) cell",
+    "A primary cell only"
+   ],
+   "correctIndex": 2,
+   "back": "A secondary (rechargeable) cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is true for a secondary cell during recharging?",
+   "options": [
+    "It is an electrolytic process",
+    "It produces electricity",
+    "It is a spontaneous process",
+    "It is a neutralisation"
+   ],
+   "correctIndex": 0,
+   "back": "It is an electrolytic process",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A key feature of electrolysis of molten salts is:",
+   "options": [
+    "The ions are free because the salt is molten",
+    "The salt is dissolved in water",
+    "The salt is a metal",
+    "The salt is a gas"
+   ],
+   "correctIndex": 0,
+   "back": "The ions are free because the salt is molten",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molten ionic compounds conduct electricity.",
+   "back": "True",
+   "explanation": "Ions are free to move.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solid NaCl conducts electricity well.",
+   "back": "False",
+   "explanation": "Its ions are fixed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium forms at the anode in molten NaCl.",
+   "back": "False",
+   "explanation": "It forms at the cathode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chlorine gas forms at the anode.",
+   "back": "True",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sodium forms at the ______ in molten NaCl electrolysis.",
+   "back": "cathode",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Chlorine forms at the ______ in molten NaCl electrolysis.",
+   "back": "anode",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Molten NaCl melts at about ______ °C.",
+   "back": "801",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the cell reaction for electrolysis of molten NaCl.",
+   "back": "Na⁺ + Cl⁻ → Na + ½Cl₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the half-reactions for molten NaCl electrolysis.",
+   "back": "Cathode: Na⁺ + e⁻ → Na. Anode: Cl⁻ → ½Cl₂ + e⁻.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does molten NaCl conduct but solid NaCl does not?",
+   "back": "In the molten state the ions are free to move; in the solid they are fixed in the lattice.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three metals obtained by electrolysis of molten chlorides.",
+   "back": "Lithium, magnesium, calcium (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the products of electrolysis of molten PbBr₂?",
+   "back": "Lead metal at the cathode and bromine at the anode.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fusion?",
+   "back": "Melting an ionic solid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is produced at the cathode in molten NaCl?",
+   "back": "Sodium.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is produced at the anode in molten NaCl?",
+   "back": "Chlorine gas.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which metal comes from molten MgCl₂ electrolysis?",
+   "back": "Magnesium.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is a secondary cell electrolytic when charging?",
+   "back": "Yes, during recharging.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which half-reaction shows oxidation?",
+   "options": [
+    "Na⁺ + e⁻ → Na",
+    "Cl⁻ → ½Cl₂ + e⁻",
+    "Pb²⁺ + 2e⁻ → Pb",
+    "Cu²⁺ + 2e⁻ → Cu"
+   ],
+   "correctIndex": 1,
+   "back": "Cl⁻ → ½Cl₂ + e⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reduction gives electrons to the species.",
+   "back": "True",
+   "explanation": "Gain of electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the cell reaction of molten PbBr₂?",
+   "back": "Pb²⁺ + 2Br⁻ → Pb + Br₂.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is reduced when molten NaCl is electrolysed?",
+   "options": [
+    "Na",
+    "Na⁺",
+    "Cl₂",
+    "Cl⁻"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is oxidised when molten NaCl is electrolysed?",
+   "options": [
+    "Na",
+    "Cl",
+    "Cl⁻",
+    "Na⁺"
+   ],
+   "correctIndex": 2,
+   "back": "Cl⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molten NaCl conducts because:",
+   "options": [
+    "It has free electrons",
+    "It is covalent",
+    "Its ions are free to move",
+    "It is a gas"
+   ],
+   "correctIndex": 2,
+   "back": "Its ions are free to move",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The product at the cathode when molten MgCl₂ is electrolysed is:",
+   "options": [
+    "Chlorine",
+    "Oxygen",
+    "Hydrogen",
+    "Magnesium"
+   ],
+   "correctIndex": 3,
+   "back": "Magnesium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The product at the anode when molten MgCl₂ is electrolysed is:",
+   "options": [
+    "Magnesium",
+    "Hydrogen",
+    "Oxygen",
+    "Chlorine gas"
+   ],
+   "correctIndex": 3,
+   "back": "Chlorine gas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cell reaction for molten MgCl₂ is:",
+   "options": [
+    "MgCl₂ → Mg₂ + Cl",
+    "Mg + Cl₂ → MgCl₂",
+    "Mg²⁺ + 2Cl⁻ → Mg + Cl₂",
+    "Mg + 2Cl → MgCl₂"
+   ],
+   "correctIndex": 2,
+   "back": "Mg²⁺ + 2Cl⁻ → Mg + Cl₂",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Lead bromide melts into:",
+   "options": [
+    "Pb²⁺ and Br⁻ ions",
+    "Only gas",
+    "Only PbBr₂ molecules",
+    "Pb and Br₂ atoms"
+   ],
+   "correctIndex": 0,
+   "back": "Pb²⁺ and Br⁻ ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The product at the cathode of molten PbBr₂ is:",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Lead metal",
+    "Bromine"
+   ],
+   "correctIndex": 2,
+   "back": "Lead metal",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The product at the anode of molten PbBr₂ is:",
+   "options": [
+    "Hydrogen",
+    "Lead metal",
+    "Bromine",
+    "Oxygen"
+   ],
+   "correctIndex": 2,
+   "back": "Bromine",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium is a reactive metal obtained by:",
+   "options": [
+    "Filtration",
+    "Adding water",
+    "Electrolysis of molten NaCl",
+    "Heating NaCl alone"
+   ],
+   "correctIndex": 2,
+   "back": "Electrolysis of molten NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lithium is produced by electrolysis of molten lithium chloride.",
+   "back": "True",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molten salts do not conduct electricity.",
+   "back": "False",
+   "explanation": "They conduct through free ions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In molten NaCl, the cathode product is ______.",
+   "back": "sodium",
+   "explanation": "Section 4.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the anode product of molten NaCl?",
+   "back": "Chlorine gas.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

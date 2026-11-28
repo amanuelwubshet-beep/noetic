@@ -1,0 +1,682 @@
+{
+ "summary": "Projectile motion. A projectile moves only under gravity (g = 9.8 m/s2 downward), ignoring air resistance; its path is a parabola. Horizontal and vertical components are independent, linked by time t. Horizontal: vx = v0x (constant), Δx = v0x t. Vertical (from rest vertically when projected horizontally): vy = gt, Δy = ½ g t2. Time of flight t = √(2Δy/g); range R = v0x √(2Δy/g). Upward motion is taken as positive in some conventions. Examples: a thrown ball, a bullet, a golf ball, a water jet.",
+ "keyPoints": [
+  "Projectile moves under gravity only; path is a parabola.",
+  "Horizontal velocity is constant: Δx = v0x t.",
+  "Vertical: Δy = ½ g t2; vy = gt for horizontal projection.",
+  "Time of flight t = √(2Δy/g); range R = v0x √(2Δy/g)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Projectile motion. A projectile moves only under gravity (g = 9.8 m/s2 downward), ignoring air resistance; its path is a parabola. Horizontal and vertical components are independent, linked by time t. Horizontal: vx = v0x (constant), Δx = v0x t. Vertical (from rest vertically when projected horizontally): vy = gt, Δy = ½ g t2. Time of flight t = √(2Δy/g); range R = v0x √(2Δy/g). Upward motion is taken as positive in some conventions. Examples: a thrown ball, a bullet, a golf ball, a water jet."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A projectile moves under the influence of:",
+   "options": [
+    "magnetic force",
+    "engine thrust",
+    "electric force",
+    "gravity only (air resistance neglected)"
+   ],
+   "correctIndex": 3,
+   "back": "gravity only (air resistance neglected)",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The acceleration due to gravity used is:",
+   "options": [
+    "9.8 m/s2 upward",
+    "10 m/s upward",
+    "0 m/s2",
+    "9.8 m/s2 downward"
+   ],
+   "correctIndex": 3,
+   "back": "9.8 m/s2 downward",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The trajectory of a projectile is:",
+   "options": [
+    "a circle",
+    "a straight line",
+    "a parabola",
+    "a spiral"
+   ],
+   "correctIndex": 2,
+   "back": "a parabola",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The horizontal velocity of a projectile (neglecting air resistance) is:",
+   "options": [
+    "increasing",
+    "constant",
+    "zero",
+    "decreasing to zero"
+   ],
+   "correctIndex": 1,
+   "back": "constant",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a projectile launched horizontally, the initial vertical velocity is:",
+   "options": [
+    "infinite",
+    "9.8 m/s",
+    "equal to the horizontal velocity",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "Section 2.1, horizontal projection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The horizontal distance covered by a projectile is:",
+   "options": [
+    "Δx = v0x t",
+    "Δx = v0x/t",
+    "Δx = ½ g t2",
+    "Δx = g t"
+   ],
+   "correctIndex": 0,
+   "back": "Δx = v0x t",
+   "explanation": "Equation 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical displacement of a horizontally projected object is:",
+   "options": [
+    "Δy = v0x t",
+    "Δy = g t",
+    "Δy = ½ g t2",
+    "Δy = 0"
+   ],
+   "correctIndex": 2,
+   "back": "Δy = ½ g t2",
+   "explanation": "Equation 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical velocity at time t for a horizontal projection is:",
+   "options": [
+    "vy = g t",
+    "vy = v0x t",
+    "vy = 0",
+    "vy = ½ g t2"
+   ],
+   "correctIndex": 0,
+   "back": "vy = g t",
+   "explanation": "Equation 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The time of flight of a projectile falling through height Δy is:",
+   "options": [
+    "t = 2Δy/g",
+    "t = g/Δy",
+    "t = √(2Δy/g)",
+    "t = Δy g"
+   ],
+   "correctIndex": 2,
+   "back": "t = √(2Δy/g)",
+   "explanation": "Section 2.1, time of flight.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of a horizontally projected projectile is:",
+   "options": [
+    "R = g t",
+    "R = v0x/g",
+    "R = v0x √(2Δy/g)",
+    "R = Δy/v0x"
+   ],
+   "correctIndex": 2,
+   "back": "R = v0x √(2Δy/g)",
+   "explanation": "Section 2.1, range.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball is thrown horizontally at 10 m/s from a height of 20 m (g = 10 m/s2). Its time of flight is:",
+   "options": [
+    "0.5 s",
+    "1 s",
+    "2 s",
+    "4 s"
+   ],
+   "correctIndex": 2,
+   "back": "2 s",
+   "explanation": "Section 2.1 (calculation, g = 10).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The same ball’s range in the previous question is:",
+   "options": [
+    "20 m",
+    "100 m",
+    "40 m",
+    "10 m"
+   ],
+   "correctIndex": 0,
+   "back": "20 m",
+   "explanation": "Section 2.1 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object dropped from rest from 5 m (g = 10 m/s2) takes:",
+   "options": [
+    "5 s",
+    "0.5 s",
+    "1 s",
+    "2 s"
+   ],
+   "correctIndex": 2,
+   "back": "1 s",
+   "explanation": "Section 2.1 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The horizontal and vertical components of projectile motion are:",
+   "options": [
+    "zero",
+    "always equal",
+    "dependent on each other",
+    "independent and linked only by time"
+   ],
+   "correctIndex": 3,
+   "back": "independent and linked only by time",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In projectile motion, the time for x and y displacements is:",
+   "options": [
+    "infinite",
+    "the same common time t",
+    "different for each component",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "the same common time t",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of the following is a projectile?",
+   "options": [
+    "a car on a road",
+    "a train on rails",
+    "a rocket with engine thrust",
+    "a ball kicked by a footballer"
+   ],
+   "correctIndex": 3,
+   "back": "a ball kicked by a footballer",
+   "explanation": "Discussion question 2.1 and Figure 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bird flying in air is NOT a projectile because:",
+   "options": [
+    "it is coloured",
+    "it has its own propulsion",
+    "it is small",
+    "it is heavy"
+   ],
+   "correctIndex": 1,
+   "back": "it has its own propulsion",
+   "explanation": "Discussion question 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Air resistance is assumed to be:",
+   "options": [
+    "equal to gravity",
+    "very large",
+    "negligible",
+    "the main force"
+   ],
+   "correctIndex": 2,
+   "back": "negligible",
+   "explanation": "Section 2.1, assumptions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The free-fall acceleration is assumed:",
+   "options": [
+    "constant and always downward",
+    "zero",
+    "variable and upward",
+    "horizontal"
+   ],
+   "correctIndex": 0,
+   "back": "constant and always downward",
+   "explanation": "Section 2.1, assumption 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical motion of a projectile is:",
+   "options": [
+    "zero acceleration",
+    "constant-velocity motion",
+    "uniform circular motion",
+    "constant-acceleration motion"
+   ],
+   "correctIndex": 3,
+   "back": "constant-acceleration motion",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the sign convention for vertical motion mentioned, downward motion is:",
+   "options": [
+    "zero",
+    "always positive",
+    "undefined",
+    "negative (in some conventions)"
+   ],
+   "correctIndex": 3,
+   "back": "negative (in some conventions)",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A projectile fired at an angle has horizontal velocity:",
+   "options": [
+    "v cos θ",
+    "v tan θ",
+    "v/cos θ",
+    "v sin θ"
+   ],
+   "correctIndex": 0,
+   "back": "v cos θ",
+   "explanation": "General projectile result (extends section 2.1).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A projectile fired at an angle has vertical velocity:",
+   "options": [
+    "v cos θ initially",
+    "v initially",
+    "0 initially",
+    "v sin θ initially"
+   ],
+   "correctIndex": 3,
+   "back": "v sin θ initially",
+   "explanation": "General projectile result.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum height of a projectile depends on:",
+   "options": [
+    "only horizontal velocity",
+    "only colour",
+    "the vertical component of initial velocity",
+    "only mass"
+   ],
+   "correctIndex": 2,
+   "back": "the vertical component of initial velocity",
+   "explanation": "General projectile result.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "At the highest point of a projectile’s path, the vertical velocity is:",
+   "options": [
+    "equal to the horizontal velocity",
+    "equal to g",
+    "zero",
+    "maximum"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "General projectile result.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Projectile motion is the combination of:",
+   "options": [
+    "two circular motions",
+    "two uniformly accelerated motions",
+    "two rest states",
+    "uniform horizontal motion and uniformly accelerated vertical motion"
+   ],
+   "correctIndex": 3,
+   "back": "uniform horizontal motion and uniformly accelerated vertical motion",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trajectory”?",
+   "options": [
+    "colour of an object",
+    "a stationary point",
+    "mass of an object",
+    "path followed by a projectile"
+   ],
+   "correctIndex": 3,
+   "back": "path followed by a projectile",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “time of flight”?",
+   "options": [
+    "time to rise only",
+    "time before launch",
+    "time taken to hit the ground",
+    "time to stop"
+   ],
+   "correctIndex": 2,
+   "back": "time taken to hit the ground",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “range”?",
+   "options": [
+    "maximum horizontal distance travelled",
+    "maximum height",
+    "total mass",
+    "initial speed"
+   ],
+   "correctIndex": 0,
+   "back": "maximum horizontal distance travelled",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “parabola”?",
+   "options": [
+    "a zigzag",
+    "a circle",
+    "a straight line",
+    "a symmetric U-shaped curve"
+   ],
+   "correctIndex": 3,
+   "back": "a symmetric U-shaped curve",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “horizontal projection”?",
+   "options": [
+    "object at rest",
+    "projectile launched upward vertically",
+    "projectile launched horizontally from height",
+    "object sliding on a slope"
+   ],
+   "correctIndex": 2,
+   "back": "projectile launched horizontally from height",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “free fall”?",
+   "options": [
+    "motion with friction",
+    "motion with engine thrust",
+    "motion under gravity alone",
+    "motion on a slope"
+   ],
+   "correctIndex": 2,
+   "back": "motion under gravity alone",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “kinematic equation”?",
+   "options": [
+    "an equation for mass",
+    "an equation for charge",
+    "an equation relating displacement, velocity, acceleration and time",
+    "an equation for heat"
+   ],
+   "correctIndex": 2,
+   "back": "an equation relating displacement, velocity, acceleration and time",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “constant acceleration motion”?",
+   "options": [
+    "motion with zero acceleration only",
+    "motion with changing acceleration",
+    "motion where acceleration does not change",
+    "motion in a circle"
+   ],
+   "correctIndex": 2,
+   "back": "motion where acceleration does not change",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cannonball”?",
+   "options": [
+    "a boat engine",
+    "a rope",
+    "a car part",
+    "a projectile fired from a cannon"
+   ],
+   "correctIndex": 3,
+   "back": "a projectile fired from a cannon",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “golf ball flight”?",
+   "options": [
+    "circular motion example",
+    "rotation about axis",
+    "projectile motion example",
+    "rest"
+   ],
+   "correctIndex": 2,
+   "back": "projectile motion example",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “jet of water from a hose”?",
+   "options": [
+    "magnetic motion",
+    "static pressure only",
+    "projectile motion example",
+    "heat transfer"
+   ],
+   "correctIndex": 2,
+   "back": "projectile motion example",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “air resistance”?",
+   "options": [
+    "drag force opposing motion",
+    "normal force",
+    "gravity",
+    "tension"
+   ],
+   "correctIndex": 0,
+   "back": "drag force opposing motion",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gravitational force”?",
+   "options": [
+    "repulsion between charges",
+    "attraction between masses (weight near Earth)",
+    "magnetic attraction",
+    "friction"
+   ],
+   "correctIndex": 1,
+   "back": "attraction between masses (weight near Earth)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “displacement Δy”?",
+   "options": [
+    "time change",
+    "vertical change in position",
+    "velocity change",
+    "horizontal change only"
+   ],
+   "correctIndex": 1,
+   "back": "vertical change in position",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “velocity component”?",
+   "options": [
+    "acceleration only",
+    "part of a velocity along an axis",
+    "mass only",
+    "total speed only"
+   ],
+   "correctIndex": 1,
+   "back": "part of a velocity along an axis",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vector resolution”?",
+   "options": [
+    "splitting a vector into perpendicular components",
+    "dividing two currents",
+    "adding two masses",
+    "multiplying two times"
+   ],
+   "correctIndex": 0,
+   "back": "splitting a vector into perpendicular components",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform motion”?",
+   "options": [
+    "motion at constant velocity",
+    "rotational motion",
+    "oscillatory motion",
+    "accelerated motion"
+   ],
+   "correctIndex": 0,
+   "back": "motion at constant velocity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gravity acceleration on Earth”?",
+   "options": [
+    "about 0.98 m/s2",
+    "about 98 m/s2",
+    "about 3 m/s2",
+    "about 9.8 m/s2"
+   ],
+   "correctIndex": 3,
+   "back": "about 9.8 m/s2",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “landing point of projectile”?",
+   "options": [
+    "where the projectile hits the ground",
+    "the centre of mass",
+    "the highest point",
+    "the launch point"
+   ],
+   "correctIndex": 0,
+   "back": "where the projectile hits the ground",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A horizontally projected ball has zero initial vertical velocity.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The horizontal velocity of a projectile changes due to gravity.",
+   "back": "False",
+   "explanation": "It is constant when air resistance is neglected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The time of flight is t = √(2Δy/______).",
+   "back": "g",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Derive the time of flight for a horizontally projected object.",
+   "back": "Δy = ½ g t2, so t = √(2Δy/g).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the range of a projectile?",
+   "back": "the maximum horizontal distance travelled by the projectile.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+ "summary": "A uniformly accelerated motion has a parabolic position–time graph, a straight-line velocity–time graph and a constant acceleration–time graph. The slope of a position–time graph is the instantaneous velocity (found with a tangent), the slope of a velocity–time graph is the acceleration, and the area under a velocity–time graph is the displacement.",
+ "keyPoints": [
+  "Position–time graph: parabola; slope = instantaneous velocity (use a tangent).",
+  "Velocity–time graph: straight line; slope = acceleration; area = displacement.",
+  "Acceleration–time graph: horizontal line; area = change in velocity.",
+  "A line not through the origin on a v–t graph shows an initial velocity (the intercept)."
+ ],
+ "details": [
+  {
+   "heading": "Why the position–time graph is a parabola",
+   "body": "For uniform acceleration the position–time equation is s = v₀t + ½at² (Equation 2.10 from section 2.4). Position depends on t², not on t. A function with t² is a quadratic, and its graph is a parabola. If the acceleration is positive (speeding up), the curve bends upward; if the acceleration is negative (slowing down), it bends downward.\n\nBecause the curve bends, the object covers different distances in equal time intervals. An object that starts from rest covers distances in the ratio 1 : 3 : 5 : 7 in successive equal intervals, which is visible in the spacing of points on the curve."
+  },
+  {
+   "heading": "Slope of a curved line and the tangent",
+   "body": "A straight line has one slope. A curve has a different slope at each point, so the slope has to be defined at a point. The tangent is a straight line that touches the curve at exactly one point and has the same slope as the curve at that point.\n\nTo find the velocity at time t:\n1. Mark the point on the curve at time t.\n2. Draw the tangent through that point, using a ruler so that the line just touches the curve.\n3. Choose two points on the tangent, far apart, and read their coordinates.\n4. Slope = rise / run = Δs / Δt. This is the instantaneous velocity (Equation 2.16).\n\nThe slope of a tangent should be checked by drawing it at several points: the slope should increase along a curve that bends upward."
+  },
+  {
+   "heading": "Velocity–time graph for uniform acceleration",
+   "body": "Velocity varies linearly with time, v = v₀ + at, so the v–t graph is a straight line. Its slope is the acceleration:\n\nslope = Δv / Δt = a\n\nIf the object starts from rest (v₀ = 0), the line passes through the origin with a positive slope (Figure 2.10a).\n\nIf the object has an initial velocity v₀, the line does not pass through the origin. It crosses the velocity axis at v₀ (ordinate OA in Figure 2.10b). The ordinate at the far end, BD, gives the final velocity v."
+  },
+  {
+   "heading": "Area under a velocity–time graph gives displacement",
+   "body": "Consider uniform acceleration from v₀ at t = 0 to v at time t (Figure 2.11). The area under the graph between 0 and t is a trapezium, with parallel sides v₀ and v and width t. Its area is:\n\nArea = ½ (v₀ + v) t\n\nBut the average velocity is (v₀ + v)/2 and s = v_av t (Equation 2.9). So the area under a v–t graph is exactly the displacement. This works for any shape of v–t graph, not only straight lines: a triangle, a rectangle or any combination of them.\n\nUnits matter: the area of a graph with velocity in m/s and time in s is in metres."
+  },
+  {
+   "heading": "Acceleration–time graph",
+   "body": "For uniform acceleration, a is constant, so the a–t graph is a straight line parallel to the time axis (Figure 2.17c). The area under it between two times is a × Δt = Δv, the change in velocity over that interval. A zero acceleration would give a horizontal line on the time axis, so the area is zero and velocity does not change."
+  },
+  {
+   "heading": "Worked Example 2.12: reading areas",
+   "body": "The velocity–time graph of a truck in Figure 2.14 is split into a triangle, a rectangle and two more triangles. Using the values from the worked solution:\n- Triangle ACB: ½ × 4 s × 4 m/s = 8 m\n- Rectangle CBDE: 8 s × 4 m/s = 32 m\n- Triangle EDF: ½ × 2 s × 4 m/s = 4 m\n- Triangle EHG: ½ × 1 s × 2 m/s = 1 m\n\nTotal displacement = 8 + 32 + 4 + 1 = 45 m. Since the motion in these pieces is all in one direction (no part of the graph lies below the time axis), the total distance equals the displacement.\n\nIf part of a v–t graph lies below the time axis, the area there is negative displacement: the distance is the sum of the absolute areas, while the displacement is the signed sum."
+  },
+  {
+   "heading": "Activity 2.5: truck table",
+   "body": "Activity 2.5 describes a truck that accelerates from rest. The text gives the acceleration as 20.0 m/s² for 5.0 s; the distance is s = ½at² = ½ × 20.0 × 5.0² = 250 m, with final velocity v = at = 100 m/s. Note that such an acceleration is very large for a truck, so check the value before using it in a real calculation. Draw the position–time graph, draw tangents at several points, and check that each tangent slope equals v = at at that time."
+  },
+  {
+   "heading": "Activity 2.6: reading data",
+   "body": "The table gives position against time for uniform acceleration: positions 0, 8, 32, 72, 128 m at times 0, 2, 4, 6, 8 s.\n\nCheck the acceleration: s = ½at². At t = 2 s, 8 = ½a(2)², so a = 4 m/s². At t = 4 s, 32 = ½a(4)², so a = 4 m/s². The acceleration is 4 m/s² throughout.\n\nThe velocities are v = at = 0, 8, 16, 24, 32 m/s at the five times. The slope of the position–time graph at each time equals these values. For example, at t = 2 s the tangent slope should be about 8 m/s, and at t = 4 s about 16 m/s. Compare these with the slopes you measure from your own tangents."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the slope between two points on a curve as the instantaneous velocity. Only a tangent gives the instantaneous slope.\n2. Reading the velocity–time graph's slope as velocity: the slope is acceleration.\n3. Forgetting to add the areas of separate shapes.\n4. Treating a negative area as a positive displacement when the object reverses.\n5. Confusing the area under the a–t graph (change in velocity) with the area under the v–t graph (displacement)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The position–time equation for uniformly accelerated motion is:",
+   "options": [
+    "s = at",
+    "v = s/t",
+    "s = v₀t + ½at²",
+    "s = v₀ + at"
+   ],
+   "correctIndex": 2,
+   "back": "s = v₀t + ½at²",
+   "explanation": "Quadratic in t, so the graph is curved.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of a position–time graph for uniform acceleration is:",
+   "options": [
+    "A circle",
+    "A parabola",
+    "A straight line through the origin",
+    "A horizontal line"
+   ],
+   "correctIndex": 1,
+   "back": "A parabola",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of a velocity–time graph for uniform acceleration is:",
+   "options": [
+    "A parabola",
+    "A circle",
+    "A horizontal line only",
+    "A straight line"
+   ],
+   "correctIndex": 3,
+   "back": "A straight line",
+   "explanation": "Velocity varies linearly with time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of an acceleration–time graph for uniform acceleration is:",
+   "options": [
+    "A horizontal straight line",
+    "A parabola",
+    "A sloping straight line",
+    "A circle"
+   ],
+   "correctIndex": 0,
+   "back": "A horizontal straight line",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "On a position–time graph, the slope at any point gives:",
+   "options": [
+    "The instantaneous velocity",
+    "The displacement",
+    "The acceleration",
+    "The mass"
+   ],
+   "correctIndex": 0,
+   "back": "The instantaneous velocity",
+   "explanation": "Key concept in section 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Because the position–time graph is curved, how is its slope at one point found?",
+   "options": [
+    "Use the average of the first and last points",
+    "Use the area under the curve",
+    "Draw a tangent at that point and measure its slope",
+    "Measure the total height of the curve"
+   ],
+   "correctIndex": 2,
+   "back": "Draw a tangent at that point and measure its slope",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "On a velocity–time graph, the slope gives:",
+   "options": [
+    "The position",
+    "The displacement",
+    "The velocity",
+    "The acceleration"
+   ],
+   "correctIndex": 3,
+   "back": "The acceleration",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "On a velocity–time graph, the area under the graph gives:",
+   "options": [
+    "The displacement",
+    "The acceleration",
+    "The average speed only",
+    "The mass"
+   ],
+   "correctIndex": 0,
+   "back": "The displacement",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "On an acceleration–time graph, the area under the graph gives:",
+   "options": [
+    "The change in velocity",
+    "The initial position",
+    "The average acceleration",
+    "The displacement"
+   ],
+   "correctIndex": 0,
+   "back": "The change in velocity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A particle starts from rest with uniform acceleration. Its velocity–time graph:",
+   "options": [
+    "Is a straight line through the origin with positive slope",
+    "Is a parabola through the origin",
+    "Is a straight line not through the origin",
+    "Is a horizontal line"
+   ],
+   "correctIndex": 0,
+   "back": "Is a straight line through the origin with positive slope",
+   "explanation": "Figure 2.10(a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A particle with an initial velocity under uniform acceleration has a velocity–time graph that:",
+   "options": [
+    "Is horizontal",
+    "Is a straight line not passing through the origin",
+    "Passes through the origin",
+    "Is a parabola"
+   ],
+   "correctIndex": 1,
+   "back": "Is a straight line not passing through the origin",
+   "explanation": "Figure 2.10(b): the intercept gives the initial velocity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "On a velocity–time graph with a line not through the origin, the intercept on the velocity axis gives:",
+   "options": [
+    "The final velocity only",
+    "The initial velocity",
+    "The displacement",
+    "The acceleration"
+   ],
+   "correctIndex": 1,
+   "back": "The initial velocity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 2.10(b), the ordinate BD gives:",
+   "options": [
+    "The displacement",
+    "The time",
+    "The initial velocity",
+    "The final velocity"
+   ],
+   "correctIndex": 3,
+   "back": "The final velocity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 2.10(b), the ordinate OA gives:",
+   "options": [
+    "The distance",
+    "The initial velocity",
+    "The acceleration",
+    "The final velocity"
+   ],
+   "correctIndex": 1,
+   "back": "The initial velocity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area under a velocity–time graph between 0 and t for uniform acceleration is a:",
+   "options": [
+    "Rectangle with height zero",
+    "Circle",
+    "Trapezium, whose area gives displacement",
+    "Triangle only, always"
+   ],
+   "correctIndex": 2,
+   "back": "Trapezium, whose area gives displacement",
+   "explanation": "Figure 2.11: area ABDO.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a trapezium area under v–t, the displacement equals:",
+   "options": [
+    "½at²",
+    "v₀t",
+    "at",
+    "½(v₀ + v)t"
+   ],
+   "correctIndex": 3,
+   "back": "½(v₀ + v)t",
+   "explanation": "Average velocity times time, consistent with Equation 2.9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A car starts from rest and accelerates for 4 s to 4 m/s, then moves at constant velocity. In the first 4 s, the area under its v–t graph is:",
+   "options": [
+    "16 m",
+    "32 m",
+    "8 m",
+    "4 m"
+   ],
+   "correctIndex": 2,
+   "back": "8 m",
+   "explanation": "Triangle: ½ × 4 s × 4 m/s = 8 m (matches s1 in Example 2.12).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.12, the rectangular area for 8 s at 4 m/s is:",
+   "options": [
+    "8 m",
+    "12 m",
+    "4 m",
+    "32 m"
+   ],
+   "correctIndex": 3,
+   "back": "32 m",
+   "explanation": "8 s × 4 m/s = 32 m (matches s2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.12, the triangular area of base 2 s and height 4 m/s is:",
+   "options": [
+    "2 m",
+    "4 m",
+    "8 m",
+    "16 m"
+   ],
+   "correctIndex": 1,
+   "back": "4 m",
+   "explanation": "½ × 2 s × 4 m/s = 4 m (matches s3).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.12, the total displacement from the four areas (8 + 32 + 4 + 1) is:",
+   "options": [
+    "45 m",
+    "25 m",
+    "50 m",
+    "40 m"
+   ],
+   "correctIndex": 0,
+   "back": "45 m",
+   "explanation": "Sum of s1 to s4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 2.6, the position data 0, 8, 32, 72, 128 m at times 0, 2, 4, 6, 8 s show an acceleration of:",
+   "options": [
+    "2 m/s²",
+    "8 m/s²",
+    "16 m/s²",
+    "4 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "4 m/s²",
+   "explanation": "s = ½at²: 8 = ½a(4) gives a = 4 m/s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The velocity at t = 2 s in Activity 2.6 is:",
+   "options": [
+    "16 m/s",
+    "4 m/s",
+    "8 m/s",
+    "2 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "8 m/s",
+   "explanation": "v = at = 4 × 2 = 8 m/s.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moving with constant velocity has a position–time graph that is:",
+   "options": [
+    "A straight line with constant slope",
+    "A horizontal line",
+    "A circle",
+    "A parabola"
+   ],
+   "correctIndex": 0,
+   "back": "A straight line with constant slope",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A position–time graph curving upward for uniform acceleration means:",
+   "options": [
+    "The object is at rest",
+    "The acceleration is zero",
+    "The velocity is decreasing",
+    "The velocity is increasing"
+   ],
+   "correctIndex": 3,
+   "back": "The velocity is increasing",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The acceleration–time graph for uniform acceleration is a line parallel to the time axis. This is because:",
+   "options": [
+    "Time is constant",
+    "Velocity is constant",
+    "Displacement is zero",
+    "Acceleration is constant"
+   ],
+   "correctIndex": 3,
+   "back": "Acceleration is constant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The position–time graph for uniform acceleration is a parabola.",
+   "back": "True",
+   "explanation": "Because s depends on t².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The slope of a position–time graph gives acceleration.",
+   "back": "False",
+   "explanation": "It gives velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The slope of a velocity–time graph gives acceleration.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area under a velocity–time graph gives displacement.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area under an acceleration–time graph gives displacement.",
+   "back": "False",
+   "explanation": "It gives the change in velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A velocity–time graph for uniform acceleration from rest is a straight line through the origin.",
+   "back": "True",
+   "explanation": "Figure 2.10(a).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The position–time graph for uniform acceleration is a ______.",
+   "back": "parabola",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The slope of the tangent to a position–time graph is the ______ velocity.",
+   "back": "instantaneous",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The slope of a velocity–time graph is the ______.",
+   "back": "acceleration",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The area under a velocity–time graph gives the ______.",
+   "back": "displacement",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The area under an acceleration–time graph gives the change in ______.",
+   "back": "velocity",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A velocity–time line that does not pass through the origin shows an initial ______.",
+   "back": "velocity",
+   "explanation": "Figure 2.10(b).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 2.12, the total displacement is ______ m.",
+   "back": "45",
+   "explanation": "Sum of the four areas.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Activity 2.6, the acceleration is ______ m/s².",
+   "back": "4",
+   "explanation": "From s = ½at².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the slope of a curved position–time graph not a constant?",
+   "back": "Because the velocity is changing, so the slope changes from point to point.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you find instantaneous velocity from a position–time graph?",
+   "back": "Draw the tangent at that point and calculate its slope: rise over run (Δs/Δt).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you find displacement from a velocity–time graph?",
+   "back": "Find the area under the graph between the two times; for a triangle or rectangle use the usual area formulas.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the area under an acceleration–time graph represent?",
+   "back": "The change in velocity of the object over the interval.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "In Example 2.12, what is the distance of the triangle from 0 to 4 s with height 4 m/s?",
+   "back": "8 m, from ½ × 4 s × 4 m/s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the shape of a v–t graph for uniform acceleration from rest?",
+   "back": "A straight line through the origin with positive slope.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tangent?",
+   "back": "A straight line that touches a curve at one point and has the same slope as the curve there.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the slope of a s–t graph give?",
+   "back": "The instantaneous velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the area under an a–t graph give?",
+   "back": "The change in velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Equation 2.16?",
+   "back": "Slope = rise/run = Δs/Δt = instantaneous velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For the data in Activity 2.6, the velocity at t = 4 s is:",
+   "options": [
+    "4 m/s",
+    "8 m/s",
+    "16 m/s",
+    "32 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "16 m/s",
+   "explanation": "v = at = 4 × 4 = 16 m/s.",
+   "difficulty": "hard"
+  }
+ ]
+}

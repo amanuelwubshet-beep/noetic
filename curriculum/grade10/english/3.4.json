@@ -1,0 +1,597 @@
+{
+ "summary": "Vocabulary: finding words with the closest meanings to phrases from the passage, such as “not to delay” (punctual), “overlook” (ignore), “highly important” (crucial) and “connected” (related).",
+ "keyPoints": [
+  "Use context to find meanings.",
+  "Synonyms have similar meaning.",
+  "Look for word families."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Vocabulary: finding words with the closest meanings to phrases from the passage, such as “not to delay” (punctual), “overlook” (ignore), “highly important” (crucial) and “connected” (related)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "“Not to delay” means:",
+   "options": [
+    "Lazy",
+    "Punctual",
+    "Careless",
+    "Slow"
+   ],
+   "correctIndex": 1,
+   "back": "Punctual",
+   "explanation": "Unit 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Overlook” means:",
+   "options": [
+    "Ignore or fail to notice",
+    "Watch carefully",
+    "Repair",
+    "Praise"
+   ],
+   "correctIndex": 0,
+   "back": "Ignore or fail to notice",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Highly important” means:",
+   "options": [
+    "Unclear",
+    "Optional",
+    "Trivial",
+    "Crucial"
+   ],
+   "correctIndex": 3,
+   "back": "Crucial",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Connected” means:",
+   "options": [
+    "Separate",
+    "Linked or related",
+    "Empty",
+    "Lost"
+   ],
+   "correctIndex": 1,
+   "back": "Linked or related",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Old way of saying” describes:",
+   "options": [
+    "Recent",
+    "New",
+    "Archaic",
+    "Modern"
+   ],
+   "correctIndex": 2,
+   "back": "Archaic",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word means “delay”?",
+   "options": [
+    "postpone",
+    "begin",
+    "hurry",
+    "arrive"
+   ],
+   "correctIndex": 0,
+   "back": "postpone",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word is a synonym of “crucial”?",
+   "options": [
+    "trivial",
+    "vital",
+    "weak",
+    "small"
+   ],
+   "correctIndex": 1,
+   "back": "vital",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word is a synonym of “overlook”?",
+   "options": [
+    "study",
+    "neglect",
+    "notice",
+    "praise"
+   ],
+   "correctIndex": 1,
+   "back": "neglect",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Crucial” means very important.",
+   "back": "True",
+   "explanation": "Unit 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Overlook” means notice carefully.",
+   "back": "False",
+   "explanation": "It means fail to notice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ______ phrase is an old-fashioned expression.",
+   "back": "archaic",
+   "explanation": "Unit 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two words with similar meaning are called ______.",
+   "back": "synonyms",
+   "explanation": "Unit 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a synonym for “delay”.",
+   "back": "postpone or hold up.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain “connected”.",
+   "back": "Linked or related to something else.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an antonym?",
+   "back": "A word with the opposite meaning.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a phrase?",
+   "back": "A group of words without a full verb-subject structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “context”?",
+   "options": [
+    "Font size",
+    "Dictionary spelling",
+    "Surrounding words",
+    "Length"
+   ],
+   "correctIndex": 2,
+   "back": "Surrounding words",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “synonym”?",
+   "options": [
+    "Similar meaning",
+    "Opposite meaning",
+    "Same sound",
+    "Same spelling"
+   ],
+   "correctIndex": 0,
+   "back": "Similar meaning",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antonym”?",
+   "options": [
+    "Similar meaning",
+    "Same spelling",
+    "Rhyme",
+    "Opposite meaning"
+   ],
+   "correctIndex": 3,
+   "back": "Opposite meaning",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closest meaning”?",
+   "options": [
+    "Unrelated",
+    "Random",
+    "Opposite",
+    "Most similar"
+   ],
+   "correctIndex": 3,
+   "back": "Most similar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Postpone” means:",
+   "options": [
+    "Put off to a later time",
+    "Hurry up",
+    "Repeat",
+    "Begin early"
+   ],
+   "correctIndex": 0,
+   "back": "Put off to a later time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Vital” means:",
+   "options": [
+    "Boring",
+    "Very important",
+    "Unimportant",
+    "Empty"
+   ],
+   "correctIndex": 1,
+   "back": "Very important",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Neglect” means:",
+   "options": [
+    "Repair",
+    "Praise highly",
+    "Pay too little attention to",
+    "Notice carefully"
+   ],
+   "correctIndex": 2,
+   "back": "Pay too little attention to",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Archaic” means:",
+   "options": [
+    "Recent",
+    "Future",
+    "Old-fashioned",
+    "Modern"
+   ],
+   "correctIndex": 2,
+   "back": "Old-fashioned",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Related” means:",
+   "options": [
+    "Separate",
+    "Lost",
+    "Connected",
+    "Empty"
+   ],
+   "correctIndex": 2,
+   "back": "Connected",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Trivial” means:",
+   "options": [
+    "Unimportant",
+    "Vital",
+    "Central",
+    "Crucial"
+   ],
+   "correctIndex": 0,
+   "back": "Unimportant",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Ignore” means:",
+   "options": [
+    "Focus on",
+    "Repair",
+    "Pay no attention to",
+    "Praise"
+   ],
+   "correctIndex": 2,
+   "back": "Pay no attention to",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Crucial” is closest to:",
+   "options": [
+    "Essential",
+    "Weak",
+    "Optional",
+    "Trivial"
+   ],
+   "correctIndex": 0,
+   "back": "Essential",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Linked” is closest to:",
+   "options": [
+    "Connected",
+    "Separate",
+    "Empty",
+    "Broken"
+   ],
+   "correctIndex": 0,
+   "back": "Connected",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Delay” is closest to:",
+   "options": [
+    "Finish",
+    "Begin",
+    "Hurry",
+    "Postpone"
+   ],
+   "correctIndex": 3,
+   "back": "Postpone",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an antonym of “crucial”?",
+   "options": [
+    "vital",
+    "trivial",
+    "essential",
+    "central"
+   ],
+   "correctIndex": 1,
+   "back": "trivial",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an antonym of “connected”?",
+   "options": [
+    "joined",
+    "linked",
+    "related",
+    "separate"
+   ],
+   "correctIndex": 3,
+   "back": "separate",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Vital” and “crucial” are synonyms.",
+   "back": "True",
+   "explanation": "Unit 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Neglect” means to praise.",
+   "back": "False",
+   "explanation": "It means to pay too little attention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Archaic” means modern.",
+   "back": "False",
+   "explanation": "It means old-fashioned.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Do not ______ the importance of time.",
+   "back": "neglect",
+   "explanation": "Unit 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The two words are ______ because they have similar meanings.",
+   "back": "synonyms",
+   "explanation": "Unit 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a synonym for “important”.",
+   "back": "essential or crucial.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use “overlook” in a sentence.",
+   "back": "Do not overlook small details.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a word family?",
+   "back": "Words sharing a root.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is context?",
+   "back": "Surrounding words.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “word meaning in passage”?",
+   "options": [
+    "Length",
+    "Contextual meaning",
+    "Colour",
+    "Spelling"
+   ],
+   "correctIndex": 1,
+   "back": "Contextual meaning",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a glossary?",
+   "options": [
+    "List of word meanings",
+    "List of names",
+    "List of maps",
+    "List of songs"
+   ],
+   "correctIndex": 0,
+   "back": "List of word meanings",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “highly important”?",
+   "options": [
+    "Crucial",
+    "Trivial",
+    "Unclear",
+    "Silent"
+   ],
+   "correctIndex": 0,
+   "back": "Crucial",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “not to delay”?",
+   "options": [
+    "Quiet",
+    "Lazy",
+    "Punctual",
+    "Late"
+   ],
+   "correctIndex": 2,
+   "back": "Punctual",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “old way of saying”?",
+   "options": [
+    "Modern slang",
+    "New term",
+    "Foreign term",
+    "Archaic"
+   ],
+   "correctIndex": 3,
+   "back": "Archaic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Crucial” means:",
+   "options": [
+    "Very important",
+    "Boring",
+    "Unimportant",
+    "Strange"
+   ],
+   "correctIndex": 0,
+   "back": "Very important",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Overlook” is closest to:",
+   "options": [
+    "Praise",
+    "Notice",
+    "Study",
+    "Miss"
+   ],
+   "correctIndex": 3,
+   "back": "Miss",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Highly important” is closest to:",
+   "options": [
+    "Empty",
+    "Old",
+    "Trivial",
+    "Vital"
+   ],
+   "correctIndex": 3,
+   "back": "Vital",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “connected to”?",
+   "options": [
+    "Opposite of",
+    "Related to",
+    "Far from",
+    "Unlike"
+   ],
+   "correctIndex": 1,
+   "back": "Related to",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

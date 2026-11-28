@@ -1,0 +1,576 @@
+{
+ "summary": "Deformation is the change in shape or size of a body under force. Stress is force per unit area, F/A. Strain is the fractional change caused by stress: tensile strain ΔL/L₀, volumetric strain ΔV/V₀, and shearing strain Δx/L₀. Within the elastic limit, Hooke’s law says stress = k × strain, where k is the modulus of elasticity.",
+ "keyPoints": [
+  "Stress = F/A (N/m²).",
+  "Tensile strain = ΔL/L₀; volumetric strain = ΔV/V₀; shear strain = Δx/L₀.",
+  "Strain is dimensionless.",
+  "Hooke’s law: stress = k × strain within the elastic limit.",
+  "A large modulus means a small strain for a given stress."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Forces change the shape and size of objects. Physicists describe the forces with stress (how strongly the force acts on an area) and the response with strain (how much the object changes, relative to its original size). This section defines both, explains the three kinds of strain, and gives Hooke’s law. Section 3.4 uses these to define Young’s modulus."
+  },
+  {
+   "heading": "Deformation",
+   "body": "A deformation is any change in shape or size caused by forces. The text gives examples: squashing, squeezing, ripping, twisting, shearing and pulling objects apart. Even very small forces cause some deformation."
+  },
+  {
+   "heading": "Stress",
+   "body": "If a force F acts on an area A, the stress is the force per unit area:\n\nstress = F / A\n\nThe SI unit is newton per square metre, N/m², also called the pascal (Pa). The same force produces a larger stress on a thin wire than on a thick one, because the same force is spread over a smaller area.\n\nStress is called tensile when the force pulls the object apart along one direction, and compressive when it pushes the object together along one direction. Both act perpendicular to the cross-section."
+  },
+  {
+   "heading": "Strain: the response",
+   "body": "Strain is the fractional change in size or shape caused by stress. It is a ratio, so it has no unit. The three types are:\n\n1. Tensile (or compressive) strain: if a longitudinal force changes the length from L₀ to L₀ + ΔL, the strain is\n   tensile strain = ΔL / L₀  (Equation 3.4)\n\n2. Volumetric strain: if the volume V₀ changes by ΔV without changing shape,\n   volumetric strain = ΔV / V₀  (Equation 3.5)\n\n3. Shearing strain: when the forces are tangential to a face, the object slants. The shearing strain is\n   shearing strain = Δx / L₀  (Equation 3.6)\n   where Δx is the sideways displacement of the top face relative to the bottom, and L₀ is the height.\n\nStrain is dimensionless because it is a ratio of two lengths (or two volumes)."
+  },
+  {
+   "heading": "Hooke’s law",
+   "body": "In 1678, Robert Hooke found experimentally, using a range of solids, that within the elastic limit the stress is directly proportional to the strain:\n\nstress ∝ strain, so stress = k × strain  (Equation 3.7)\n\nThe constant k is called the modulus of elasticity. It measures how stiff the material is: a large k means that a given stress produces only a small strain. The value depends on the material but not on the stress or the strain.\n\nBecause strain has no units, k has the same units as stress, N/m²."
+  },
+  {
+   "heading": "Worked example: a wire with a load",
+   "body": "A wire of original length L₀ = 3 m is loaded with a 10 kg mass. Its cross-sectional area is 6.28 × 10⁻⁷ m², and it stretches by ΔL = 2.4 cm = 2.4 × 10⁻² m.\n\nForce: F = mg = 10 × 9.8 = 98 N.\nTensile stress = F/A = 98 / 6.28 × 10⁻⁷ ≈ 1.56 × 10⁸ N/m².\nTensile strain = ΔL/L₀ = 2.4 × 10⁻² / 3 = 0.008.\n\nThe extension is therefore 0.8% of the original length. Note that 6.28 × 10⁻⁷ m² corresponds to a wire of diameter about 0.9 mm (A = πr² gives r ≈ 0.45 mm)."
+  },
+  {
+   "heading": "Worked example: nylon string (review question 3)",
+   "body": "A nylon string of diameter 2 mm is pulled by a force of 100 N. The radius is 1 mm, so the cross-sectional area is πr² = π(10⁻³)² ≈ 3.14 × 10⁻⁶ m². The stress is σ = 100 / (3.14 × 10⁻⁶) ≈ 3.2 × 10⁷ N/m².\n\nBecause the string is under tension, this is a tensile stress. To find its strain, you need the modulus of elasticity of nylon (given in a table in the text) and Hooke’s law."
+  },
+  {
+   "heading": "Tensile, compressive and shearing stress in practice",
+   "body": "Activity 3.5 asks what kind of stress you apply when you press on the ends of a wooden rod (compressive) and when you pull on them (tensile). Squeezing a sponge sideways produces shear and volume change; pulling a rope produces tensile stress; the forces on the walls of a dam produce compressive stress."
+  },
+  {
+   "heading": "Exercise 3.2: copper and silver wires",
+   "body": "Equal forces on wires of the same length and thickness do not stretch them equally, because copper and silver have different moduli of elasticity. A material with a larger modulus stretches less under the same stress. This is why the modulus is a property of the material and not of the shape of the object."
+  },
+  {
+   "heading": "Hooke’s law in everyday life",
+   "body": "Springs follow Hooke’s law for small stretches: doubling the force doubles the extension. This is why a spring balance works. Hooke’s law stops applying beyond the elastic limit, where stress is no longer proportional to strain (Section 3.1)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the original length in the wrong place. Strain is ΔL divided by the original length L₀, not the final length.\n2. Confusing stress and strain. Stress is a force per area; strain is a fractional change.\n3. Giving strain a unit such as m or N/m². It has none.\n4. Using the diameter where the radius is needed in A = πr².\n5. Applying Hooke’s law beyond the elastic limit."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Stress is defined as:",
+   "options": [
+    "Mass per unit volume",
+    "Force per unit area",
+    "Area per unit force",
+    "Force times area"
+   ],
+   "correctIndex": 1,
+   "back": "Force per unit area",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Tensile strain is:",
+   "options": [
+    "The change in length divided by the original length",
+    "The original length divided by the change",
+    "The force divided by the area",
+    "The mass divided by the volume"
+   ],
+   "correctIndex": 0,
+   "back": "The change in length divided by the original length",
+   "explanation": "Equation 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volumetric strain is:",
+   "options": [
+    "The volume divided by the mass",
+    "The change in volume divided by the original volume",
+    "The change in length divided by the volume",
+    "The force divided by volume"
+   ],
+   "correctIndex": 1,
+   "back": "The change in volume divided by the original volume",
+   "explanation": "Equation 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Shearing strain for tangential forces is given by:",
+   "options": [
+    "F / A",
+    "Δx × L₀",
+    "L₀ / Δx",
+    "Δx / L₀"
+   ],
+   "correctIndex": 3,
+   "back": "Δx / L₀",
+   "explanation": "Equation 3.6, where Δx is the sideways displacement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A strain is:",
+   "options": [
+    "Measured in kg",
+    "Measured in m/s",
+    "Measured in N/m²",
+    "Dimensionless"
+   ],
+   "correctIndex": 3,
+   "back": "Dimensionless",
+   "explanation": "Strain is a ratio of two lengths or volumes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of stress is:",
+   "options": [
+    "N",
+    "kg/m³",
+    "m",
+    "N/m² (pascal)"
+   ],
+   "correctIndex": 3,
+   "back": "N/m² (pascal)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hooke’s law states that within the elastic limit:",
+   "options": [
+    "Stress is directly proportional to strain",
+    "Strain is independent of stress",
+    "Strain is proportional to the square of stress",
+    "Stress is inversely proportional to strain"
+   ],
+   "correctIndex": 0,
+   "back": "Stress is directly proportional to strain",
+   "explanation": "Equation 3.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The constant in Hooke’s law (stress = k × strain) is called:",
+   "options": [
+    "The coefficient of friction",
+    "The density",
+    "The specific gravity",
+    "The modulus of elasticity"
+   ],
+   "correctIndex": 3,
+   "back": "The modulus of elasticity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The modulus of elasticity has the same units as:",
+   "options": [
+    "Density",
+    "Length",
+    "Stress",
+    "Strain"
+   ],
+   "correctIndex": 2,
+   "back": "Stress",
+   "explanation": "Strain is dimensionless, so k has the units of stress.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A large value of the elastic modulus means that:",
+   "options": [
+    "The effect of stress on the object is small",
+    "The object is light",
+    "The object stretches easily",
+    "The object is weak"
+   ],
+   "correctIndex": 0,
+   "back": "The effect of stress on the object is small",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Robert Hooke established his law of elasticity in:",
+   "options": [
+    "1678",
+    "1820",
+    "1543",
+    "1905"
+   ],
+   "correctIndex": 0,
+   "back": "1678",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a compressive stress?",
+   "options": [
+    "Pulling the ends of a steel wire",
+    "Stretching a spring",
+    "Pushing on the ends of a wooden rod",
+    "Pulling on a rubber band"
+   ],
+   "correctIndex": 2,
+   "back": "Pushing on the ends of a wooden rod",
+   "explanation": "Activity 3.5 asks about pressing and pulling on a rod.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a shearing stress?",
+   "options": [
+    "Forces pulling along a single direction",
+    "Pressure from all sides",
+    "Forces acting tangentially along a face, as in Figure 3.7",
+    "Heating a body"
+   ],
+   "correctIndex": 2,
+   "back": "Forces acting tangentially along a face, as in Figure 3.7",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A nylon string of diameter 2 mm is pulled by a 100 N force. Its cross-sectional area is about:",
+   "options": [
+    "3.14 × 10⁻³ m²",
+    "3.14 × 10⁻⁶ m²",
+    "2 × 10⁻³ m²",
+    "1.0 × 10⁻² m²"
+   ],
+   "correctIndex": 1,
+   "back": "3.14 × 10⁻⁶ m²",
+   "explanation": "A = πr² with r = 1 mm = 10⁻³ m: π × 10⁻⁶ ≈ 3.14 × 10⁻⁶ m².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the nylon string in the previous question, the stress is about:",
+   "options": [
+    "3.2 × 10⁷ N/m²",
+    "3.2 × 10⁶ N/m²",
+    "100 N/m²",
+    "1.0 × 10⁶ N/m²"
+   ],
+   "correctIndex": 0,
+   "back": "3.2 × 10⁷ N/m²",
+   "explanation": "σ = F/A = 100 / 3.14 × 10⁻⁶ ≈ 3.2 × 10⁷ N/m².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the wire example, the mass hung from the wire is 10 kg. The force is:",
+   "options": [
+    "98 N",
+    "9.8 N",
+    "10 N",
+    "980 N"
+   ],
+   "correctIndex": 0,
+   "back": "98 N",
+   "explanation": "F = mg = 10 × 9.8 = 98 N.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the wire example, the cross-sectional area is 6.28 × 10⁻⁷ m². The tensile stress is about:",
+   "options": [
+    "98 N/m²",
+    "6.28 × 10⁷ N/m²",
+    "1.56 × 10⁸ N/m²",
+    "1.56 × 10⁶ N/m²"
+   ],
+   "correctIndex": 2,
+   "back": "1.56 × 10⁸ N/m²",
+   "explanation": "98 / 6.28 × 10⁻⁷ ≈ 1.56 × 10⁸ N/m².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same wire example, the extension is 2.4 cm and the original length is 3 m. The tensile strain is:",
+   "options": [
+    "0.008",
+    "0.0008",
+    "0.08",
+    "0.8"
+   ],
+   "correctIndex": 0,
+   "back": "0.008",
+   "explanation": "2.4 × 10⁻² m ÷ 3 m = 0.008.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of quantities is linked by Hooke’s law?",
+   "options": [
+    "Force and time",
+    "Density and mass",
+    "Mass and volume",
+    "Stress and strain"
+   ],
+   "correctIndex": 3,
+   "back": "Stress and strain",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 3.2 asks whether copper and silver wires of equal length, thickness and force stretch equally. The answer is:",
+   "options": [
+    "Only at zero force",
+    "Only if they have the same colour",
+    "No, their moduli of elasticity are different",
+    "Yes, always"
+   ],
+   "correctIndex": 2,
+   "back": "No, their moduli of elasticity are different",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strain is a response to which quantity?",
+   "options": [
+    "Stress",
+    "Density",
+    "Mass only",
+    "Temperature"
+   ],
+   "correctIndex": 0,
+   "back": "Stress",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body under shear stress changes by:",
+   "options": [
+    "A change in colour",
+    "An angle",
+    "A change in volume only",
+    "A change in mass"
+   ],
+   "correctIndex": 1,
+   "back": "An angle",
+   "explanation": "Shearing strain measures the angle turned by a line perpendicular to the fixed plane.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the deformation described when a body changes volume without changing shape?",
+   "options": [
+    "Plastic strain",
+    "Shearing strain",
+    "Tensile strain",
+    "Volumetric strain"
+   ],
+   "correctIndex": 3,
+   "back": "Volumetric strain",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stress is force per unit area.",
+   "back": "True",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strain has units of N/m².",
+   "back": "False",
+   "explanation": "Strain is dimensionless.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hooke’s law applies beyond the elastic limit.",
+   "back": "False",
+   "explanation": "It applies only within the elastic limit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The modulus of elasticity depends on the nature of the material.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tensile stress makes an object longer.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A compressive stress makes an object shorter.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tensile strain is ΔL/L₀.",
+   "back": "True",
+   "explanation": "Equation 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volumetric strain is ΔV/V₀.",
+   "back": "True",
+   "explanation": "Equation 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stress is force per unit ______.",
+   "back": "area",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Strain is the change in length divided by the ______ length.",
+   "back": "original",
+   "explanation": "Equation 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hooke’s law: stress is directly proportional to ______.",
+   "back": "strain",
+   "explanation": "Equation 3.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The constant of proportionality in Hooke’s law is the modulus of ______.",
+   "back": "elasticity",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of stress is N/m², also called the ______.",
+   "back": "pascal",
+   "explanation": "Standard unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The tensile strain for a 2.4 cm extension of a 3 m wire is ______.",
+   "back": "0.008",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The stress in the wire example is about 1.56 × 10⁸ N/m² and the force is ______ N.",
+   "back": "98",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Shearing strain is the angle through which a line perpendicular to the fixed plane is ______.",
+   "back": "turned",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define stress and strain in your own words.",
+   "back": "Stress is force per unit area causing deformation; strain is the fractional change in size or shape that results.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between tensile and compressive stress?",
+   "back": "Tensile stress stretches a body; compressive stress shortens it. Both act along one direction perpendicular to the cross-section.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is Hooke’s law?",
+   "back": "Within the elastic limit, stress is directly proportional to strain: stress = k × strain, where k is the modulus of elasticity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a large modulus of elasticity tell you about a material?",
+   "back": "That the material is stiff: a given stress produces only a small strain.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the modulus of elasticity have the same units as stress?",
+   "back": "Because strain is dimensionless, so k = stress/strain has the units of stress.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is stress?",
+   "back": "Force per unit area, F/A.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is tensile strain?",
+   "back": "ΔL/L₀, the fractional change in length.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is volumetric strain?",
+   "back": "ΔV/V₀.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "State Hooke’s law in one line.",
+   "back": "Stress is directly proportional to strain within the elastic limit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Who established Hooke’s law and when?",
+   "back": "Robert Hooke, in 1678.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a tensile stress?",
+   "options": [
+    "Compressing a block from all sides",
+    "Squeezing a sponge sideways",
+    "Twisting a rod about its axis",
+    "Pulling the ends of a wire apart"
+   ],
+   "correctIndex": 3,
+   "back": "Pulling the ends of a wire apart",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

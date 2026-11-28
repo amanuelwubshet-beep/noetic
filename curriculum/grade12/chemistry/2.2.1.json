@@ -1,0 +1,675 @@
+{
+ "summary": "Electrolytic cells and preferential discharge. In an electrolytic cell, cations migrate to the cathode (negative electrode) where reduction occurs, and anions migrate to the anode (positive electrode) where oxidation occurs. When more than one ion reaches an electrode, only one is preferentially discharged. Factors include position in the electrochemical (activity) series and the concentration of ions. Activity 2.3 asks learners to describe ion migration, label the anode and cathode in molten NaCl, and write half-reactions and the overall reaction.",
+ "keyPoints": [
+  "Cations move to the cathode; anions move to the anode.",
+  "Cathode: reduction; anode: oxidation.",
+  "Preferential discharge: only one ion is discharged at an electrode.",
+  "Activity 2.3 uses molten NaCl."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Electrolytic cells and preferential discharge. In an electrolytic cell, cations migrate to the cathode (negative electrode) where reduction occurs, and anions migrate to the anode (positive electrode) where oxidation occurs. When more than one ion reaches an electrode, only one is preferentially discharged. Factors include position in the electrochemical (activity) series and the concentration of ions. Activity 2.3 asks learners to describe ion migration, label the anode and cathode in molten NaCl, and write half-reactions and the overall reaction."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, cations migrate towards the:",
+   "options": [
+    "salt bridge",
+    "cathode",
+    "outside wire",
+    "anode"
+   ],
+   "correctIndex": 1,
+   "back": "cathode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrolytic cell, anions migrate towards the:",
+   "options": [
+    "cathode",
+    "anode",
+    "salt bridge",
+    "container"
+   ],
+   "correctIndex": 1,
+   "back": "anode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reduction occurs at the:",
+   "options": [
+    "cathode",
+    "salt bridge",
+    "outer wire",
+    "anode"
+   ],
+   "correctIndex": 0,
+   "back": "cathode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation occurs at the:",
+   "options": [
+    "salt bridge",
+    "anode",
+    "cathode",
+    "electrolyte"
+   ],
+   "correctIndex": 1,
+   "back": "anode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In molten NaCl electrolysis, the cathode reaction is:",
+   "options": [
+    "Na → Na+ + e–",
+    "Cl– → Cl2 + 2e–",
+    "Na+ + e– → Na(l)",
+    "H2O → H2 + O2"
+   ],
+   "correctIndex": 2,
+   "back": "Na+ + e– → Na(l)",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In molten NaCl electrolysis, the anode reaction is:",
+   "options": [
+    "2Cl– → Cl2 + 2e–",
+    "Cl2 → 2Cl–",
+    "Na+ + e– → Na",
+    "H2O → H2"
+   ],
+   "correctIndex": 0,
+   "back": "2Cl– → Cl2 + 2e–",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Preferential discharge means:",
+   "options": [
+    "only one of several ions present is discharged at an electrode",
+    "ions are only discharged at the salt bridge",
+    "all ions are discharged",
+    "no ions are discharged"
+   ],
+   "correctIndex": 0,
+   "back": "only one of several ions present is discharged at an electrode",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A factor affecting preferential discharge is:",
+   "options": [
+    "the size of the beaker",
+    "the position of ions in the electrochemical (activity) series",
+    "the height of the room",
+    "the colour of the cell"
+   ],
+   "correctIndex": 1,
+   "back": "the position of ions in the electrochemical (activity) series",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The activity series is used to:",
+   "options": [
+    "compare reactivity and predict displacement or discharge",
+    "measure temperature",
+    "weigh metals",
+    "measure pH only"
+   ],
+   "correctIndex": 0,
+   "back": "compare reactivity and predict displacement or discharge",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a displacement reaction, metal A replaces metal B in solution if:",
+   "options": [
+    "B is a gas",
+    "A is higher in the reactivity series",
+    "they are equal",
+    "A is lower in the series"
+   ],
+   "correctIndex": 1,
+   "back": "A is higher in the reactivity series",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In electrolysis of molten NaCl, which ion is discharged at the cathode?",
+   "options": [
+    "H+",
+    "Cl–",
+    "OH–",
+    "Na+"
+   ],
+   "correctIndex": 3,
+   "back": "Na+",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolysis requires:",
+   "options": [
+    "only a vacuum",
+    "only a solid metal",
+    "an electrolyte and a direct current",
+    "only a gas"
+   ],
+   "correctIndex": 2,
+   "back": "an electrolyte and a direct current",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrolyte is:",
+   "options": [
+    "a non-conducting solid",
+    "a substance that conducts electricity when molten or dissolved",
+    "a pure gas",
+    "a metal only"
+   ],
+   "correctIndex": 1,
+   "back": "a substance that conducts electricity when molten or dissolved",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the diagram, labelling the anode and cathode correctly means:",
+   "options": [
+    "anode is negative and cathode is positive",
+    "both are negative",
+    "both are positive",
+    "anode is positive and cathode is negative"
+   ],
+   "correctIndex": 3,
+   "back": "anode is positive and cathode is negative",
+   "explanation": "Activity 2.3, item 2a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "During electrolysis, electrons flow:",
+   "options": [
+    "from cathode to anode outside",
+    "through the external circuit from anode to cathode (in the external wire)",
+    "nowhere",
+    "inside the electrolyte only"
+   ],
+   "correctIndex": 1,
+   "back": "through the external circuit from anode to cathode (in the external wire)",
+   "explanation": "Section 2.2.1 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In aqueous electrolysis, the discharge depends on:",
+   "options": [
+    "electrochemical series position and ion concentration",
+    "only the time",
+    "only the colour of the cell",
+    "only the volume"
+   ],
+   "correctIndex": 0,
+   "back": "electrochemical series position and ion concentration",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chloride ions at the anode are:",
+   "options": [
+    "reduced to chlorine",
+    "oxidised to chlorine",
+    "unchanged",
+    "converted to sodium"
+   ],
+   "correctIndex": 1,
+   "back": "oxidised to chlorine",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium ions at the cathode are:",
+   "options": [
+    "oxidised to sodium gas",
+    "reduced to sodium metal",
+    "unchanged",
+    "converted to chlorine"
+   ],
+   "correctIndex": 1,
+   "back": "reduced to sodium metal",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The overall reaction for molten NaCl is:",
+   "options": [
+    "Na + Cl → NaCl only",
+    "NaCl + H2O → NaOH + HCl",
+    "2Na+ + 2Cl– → 2Na + Cl2",
+    "NaCl → Na2 + Cl2"
+   ],
+   "correctIndex": 2,
+   "back": "2Na+ + 2Cl– → 2Na + Cl2",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“Migration of ions” means:",
+   "options": [
+    "movement of ions to the top only",
+    "movement of ions towards electrodes of opposite charge",
+    "random escape of ions",
+    "ions disappearing"
+   ],
+   "correctIndex": 1,
+   "back": "movement of ions towards electrodes of opposite charge",
+   "explanation": "Activity 2.3, item 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which electrode attracts cations?",
+   "options": [
+    "cathode",
+    "salt bridge",
+    "anode",
+    "wire"
+   ],
+   "correctIndex": 0,
+   "back": "cathode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which electrode attracts anions?",
+   "options": [
+    "salt bridge",
+    "wire",
+    "cathode",
+    "anode"
+   ],
+   "correctIndex": 3,
+   "back": "anode",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do electrons flow from anode to cathode in the external circuit?",
+   "options": [
+    "because electrons are lost at the anode and gained at the cathode",
+    "because they are attracted to water",
+    "because they are protons",
+    "because the cell is heated"
+   ],
+   "correctIndex": 0,
+   "back": "because electrons are lost at the anode and gained at the cathode",
+   "explanation": "Section 2.2.1 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrolytic cell converts:",
+   "options": [
+    "chemical energy into light",
+    "heat into motion",
+    "electrical energy into chemical change",
+    "light into sound"
+   ],
+   "correctIndex": 2,
+   "back": "electrical energy into chemical change",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrochemical series”?",
+   "options": [
+    "a list of ions or metals by their discharge tendency",
+    "a list of colours",
+    "a list of salts",
+    "a list of gases"
+   ],
+   "correctIndex": 0,
+   "back": "a list of ions or metals by their discharge tendency",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molten electrolyte”?",
+   "options": [
+    "a dissolved sugar",
+    "a solid metal",
+    "a gas",
+    "a liquid ionic substance"
+   ],
+   "correctIndex": 3,
+   "back": "a liquid ionic substance",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “aqueous electrolyte”?",
+   "options": [
+    "a molten metal",
+    "a solid salt",
+    "an ionic solution in water",
+    "a gas"
+   ],
+   "correctIndex": 2,
+   "back": "an ionic solution in water",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “half-reaction”?",
+   "options": [
+    "equation for oxidation or reduction only",
+    "precipitate equation",
+    "neutralisation equation",
+    "equation for the whole cell"
+   ],
+   "correctIndex": 0,
+   "back": "equation for oxidation or reduction only",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “overall reaction”?",
+   "options": [
+    "a rate equation",
+    "a solubility product",
+    "one half-reaction only",
+    "sum of the two half-reactions"
+   ],
+   "correctIndex": 3,
+   "back": "sum of the two half-reactions",
+   "explanation": "Activity 2.3, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “preferential”?",
+   "options": [
+    "equal to others",
+    "random",
+    "never chosen",
+    "chosen above others"
+   ],
+   "correctIndex": 3,
+   "back": "chosen above others",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “discharge” at an electrode?",
+   "options": [
+    "ion becoming a gas only",
+    "ion gaining or losing electrons and becoming an element",
+    "ion leaving the solution",
+    "ion dissolving"
+   ],
+   "correctIndex": 1,
+   "back": "ion gaining or losing electrons and becoming an element",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cation”?",
+   "options": [
+    "neutral atom",
+    "electron",
+    "negative ion",
+    "positive ion"
+   ],
+   "correctIndex": 3,
+   "back": "positive ion",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anion”?",
+   "options": [
+    "neutral atom",
+    "proton",
+    "positive ion",
+    "negative ion"
+   ],
+   "correctIndex": 3,
+   "back": "negative ion",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “salt bridge”?",
+   "options": [
+    "the electrolyte",
+    "a device linking half-cells (not in electrolytic cell)",
+    "a battery",
+    "the anode itself"
+   ],
+   "correctIndex": 1,
+   "back": "a device linking half-cells (not in electrolytic cell)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Figure 2.3”?",
+   "options": [
+    "a titration curve",
+    "electrolytic cell with molten NaCl",
+    "a pH scale",
+    "a galvanic cell with zinc"
+   ],
+   "correctIndex": 1,
+   "back": "electrolytic cell with molten NaCl",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ion migration”?",
+   "options": [
+    "ions sitting still",
+    "ions freezing",
+    "ions evaporating",
+    "movement of ions in an electric field"
+   ],
+   "correctIndex": 3,
+   "back": "movement of ions in an electric field",
+   "explanation": "Activity 2.3, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cathode reduction example” for Cu2+?",
+   "options": [
+    "Cu2+ + 2e– → Cu",
+    "Cu2+ → Cu2 + e–",
+    "Cu → Cu2+ + 2e–",
+    "Cu → Cu–"
+   ],
+   "correctIndex": 0,
+   "back": "Cu2+ + 2e– → Cu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anode oxidation example” for water?",
+   "options": [
+    "O2 → 2H2O",
+    "OH– → O2–",
+    "2H2O → O2 + 4H+ + 4e–",
+    "H2 → 2H+"
+   ],
+   "correctIndex": 2,
+   "back": "2H2O → O2 + 4H+ + 4e–",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current” in electrolysis?",
+   "options": [
+    "flow of gas",
+    "flow of water",
+    "flow of heat",
+    "flow of charge"
+   ],
+   "correctIndex": 3,
+   "back": "flow of charge",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrode”?",
+   "options": [
+    "an insulator",
+    "a gas",
+    "a conductor where reactions occur",
+    "a solvent"
+   ],
+   "correctIndex": 2,
+   "back": "a conductor where reactions occur",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molten NaCl”?",
+   "options": [
+    "solid sodium chloride",
+    "liquid sodium chloride",
+    "gaseous sodium chloride",
+    "aqueous sodium chloride"
+   ],
+   "correctIndex": 1,
+   "back": "liquid sodium chloride",
+   "explanation": "Activity 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrolysis product at anode”?",
+   "options": [
+    "sodium metal",
+    "chlorine gas from molten NaCl",
+    "hydrogen gas",
+    "oxygen gas"
+   ],
+   "correctIndex": 1,
+   "back": "chlorine gas from molten NaCl",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrolysis product at cathode”?",
+   "options": [
+    "hydrogen gas",
+    "water",
+    "sodium metal from molten NaCl",
+    "chlorine gas"
+   ],
+   "correctIndex": 2,
+   "back": "sodium metal from molten NaCl",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decomposition by electricity”?",
+   "options": [
+    "crystallisation",
+    "filtration",
+    "electrolysis",
+    "distillation"
+   ],
+   "correctIndex": 2,
+   "back": "electrolysis",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cations move towards the cathode during electrolysis.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Anions move towards the cathode during electrolysis.",
+   "back": "False",
+   "explanation": "They move to the anode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Preferential discharge means several ions can be discharged at once.",
+   "back": "False",
+   "explanation": "Only one is preferentially discharged.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In molten NaCl, Na+ is reduced at the ______.",
+   "back": "cathode",
+   "explanation": "Activity 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is preferential discharge?",
+   "back": "the selection of one ion to be discharged at an electrode when several are present.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the anode and cathode reactions for molten NaCl.",
+   "back": "Anode: 2Cl– → Cl2 + 2e–; Cathode: Na+ + e– → Na.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

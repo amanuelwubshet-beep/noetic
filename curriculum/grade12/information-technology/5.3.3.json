@@ -1,0 +1,591 @@
+{
+ "summary": "Windows Update. Windows Update keeps the computer up to date with new features and the latest security. It needs an internet connection; it connects to the Microsoft server, then downloads and installs updates. Click the Windows Update icon in the Start menu and choose Download updates. Additional maintenance techniques include running Check Disk weekly (C drive > Properties > Check) to fix errors, and closing unwanted programs that are no longer needed or are halted.",
+ "keyPoints": [
+  "Windows Update: new features and latest security.",
+  "Requires an internet connection to Microsoft servers.",
+  "Check Disk fixes errors; run weekly.",
+  "Close unwanted programs."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Windows Update. Windows Update keeps the computer up to date with new features and the latest security. It needs an internet connection; it connects to the Microsoft server, then downloads and installs updates. Click the Windows Update icon in the Start menu and choose Download updates. Additional maintenance techniques include running Check Disk weekly (C drive > Properties > Check) to fix errors, and closing unwanted programs that are no longer needed or are halted."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Windows Update keeps a computer:",
+   "options": [
+    "up to date with features and security",
+    "quieter",
+    "smaller",
+    "darker"
+   ],
+   "correctIndex": 0,
+   "back": "up to date with features and security",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Windows Update requires:",
+   "options": [
+    "a microphone",
+    "a printer",
+    "an internet connection",
+    "a battery only"
+   ],
+   "correctIndex": 2,
+   "back": "an internet connection",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Windows Update connects to:",
+   "options": [
+    "a farm",
+    "a bakery",
+    "a bus station",
+    "the Microsoft server"
+   ],
+   "correctIndex": 3,
+   "back": "the Microsoft server",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To get updates, click the Windows Update icon in the:",
+   "options": [
+    "Start menu",
+    "keyboard",
+    "speaker",
+    "printer"
+   ],
+   "correctIndex": 0,
+   "back": "Start menu",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Check Disk should be run:",
+   "options": [
+    "every week",
+    "once in ten years",
+    "only at Christmas",
+    "never"
+   ],
+   "correctIndex": 0,
+   "back": "every week",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Check Disk is started from:",
+   "options": [
+    "the keyboard",
+    "the C drive > Properties > Check",
+    "the printer settings",
+    "the wallpaper"
+   ],
+   "correctIndex": 1,
+   "back": "the C drive > Properties > Check",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Check Disk fixes:",
+   "options": [
+    "the monitor size",
+    "paper jams",
+    "errors on the computer",
+    "colours of pictures"
+   ],
+   "correctIndex": 2,
+   "back": "errors on the computer",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unwanted programs should be:",
+   "options": [
+    "left running forever",
+    "hidden from view",
+    "closed or removed when not needed",
+    "always run"
+   ],
+   "correctIndex": 2,
+   "back": "closed or removed when not needed",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.10 shows:",
+   "options": [
+    "a kitchen",
+    "Windows Update",
+    "a map",
+    "a farm"
+   ],
+   "correctIndex": 1,
+   "back": "Windows Update",
+   "explanation": "Figure 5.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.11 shows:",
+   "options": [
+    "a sunrise",
+    "a kitchen",
+    "a bridge",
+    "Disk checkup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk checkup",
+   "explanation": "Figure 5.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update downloads updates from Microsoft.",
+   "back": "True",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update works without internet.",
+   "back": "False",
+   "explanation": "It needs an internet connection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Check Disk should be run weekly.",
+   "back": "True",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Windows Update adds new ______ and security.",
+   "back": "features",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Windows Update do?",
+   "back": "keeps the computer up to date with features and security.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to run Check Disk.",
+   "back": "click the C drive, select Properties, then choose the Check button.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “security update”?",
+   "options": [
+    "a new wallpaper",
+    "patch that protects against threats",
+    "a new game",
+    "a new font"
+   ],
+   "correctIndex": 1,
+   "back": "patch that protects against threats",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “error check”?",
+   "options": [
+    "scan for disk problems",
+    "paint the disk",
+    "clean the screen",
+    "paper the disk"
+   ],
+   "correctIndex": 0,
+   "back": "scan for disk problems",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Microsoft server”?",
+   "options": [
+    "farm server",
+    "bus server",
+    "bakery server",
+    "server providing Windows updates"
+   ],
+   "correctIndex": 3,
+   "back": "server providing Windows updates",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “halted program”?",
+   "options": [
+    "program that runs fast",
+    "program that is new",
+    "program that is free",
+    "program that stopped working"
+   ],
+   "correctIndex": 3,
+   "back": "program that stopped working",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “regular maintenance”?",
+   "options": [
+    "routine upkeep",
+    "one-time repair",
+    "random action",
+    "ignoring the computer"
+   ],
+   "correctIndex": 0,
+   "back": "routine upkeep",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Download update”?",
+   "options": [
+    "hide windows",
+    "fetch and install new Windows content",
+    "print windows",
+    "delete windows"
+   ],
+   "correctIndex": 1,
+   "back": "fetch and install new Windows content",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disk errors”?",
+   "options": [
+    "sound faults",
+    "paper faults",
+    "faults on the disk",
+    "colour faults"
+   ],
+   "correctIndex": 2,
+   "back": "faults on the disk",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Start menu”?",
+   "options": [
+    "a restaurant menu",
+    "a bus route",
+    "Windows menu for apps and settings",
+    "a farm plan"
+   ],
+   "correctIndex": 2,
+   "back": "Windows menu for apps and settings",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “computer health”?",
+   "options": [
+    "stable and secure operation",
+    "a visible body",
+    "a broken screen",
+    "a silent keyboard"
+   ],
+   "correctIndex": 0,
+   "back": "stable and secure operation",
+   "explanation": "Brainstorming 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Windows Update keeps a computer up to date with:",
+   "options": [
+    "new features and latest security",
+    "new screens only",
+    "new keyboards only",
+    "new speakers only"
+   ],
+   "correctIndex": 0,
+   "back": "new features and latest security",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Updates are downloaded from:",
+   "options": [
+    "a farm",
+    "the Microsoft server",
+    "a camera",
+    "a printer"
+   ],
+   "correctIndex": 1,
+   "back": "the Microsoft server",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Windows Update is opened from:",
+   "options": [
+    "the screen cable",
+    "the printer",
+    "the mouse wheel",
+    "the Start menu"
+   ],
+   "correctIndex": 3,
+   "back": "the Start menu",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Check Disk is run from the C drive by choosing:",
+   "options": [
+    "Properties then Check",
+    "Copy then Paste",
+    "Format then Save",
+    "Delete then Print"
+   ],
+   "correctIndex": 0,
+   "back": "Properties then Check",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Check Disk should be run: (2)",
+   "options": [
+    "never",
+    "only when a printer fails",
+    "once in a decade",
+    "every week"
+   ],
+   "correctIndex": 3,
+   "back": "every week",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unwanted programs should be closed:",
+   "options": [
+    "hidden on purpose",
+    "never closed",
+    "when they are not needed or halted",
+    "always left open"
+   ],
+   "correctIndex": 2,
+   "back": "when they are not needed or halted",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.10 is about:",
+   "options": [
+    "Disk Defragmenter",
+    "Disk Cleanup",
+    "System Restore",
+    "Windows Update"
+   ],
+   "correctIndex": 3,
+   "back": "Windows Update",
+   "explanation": "Figure 5.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.11 is about:",
+   "options": [
+    "Windows Update",
+    "Disk Defragmenter",
+    "System Restore",
+    "Disk checkup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk checkup",
+   "explanation": "Figure 5.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update needs an internet connection.",
+   "back": "True",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Check Disk is run only when there is a problem.",
+   "back": "False",
+   "explanation": "It should be run weekly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update does not affect security.",
+   "back": "False",
+   "explanation": "It keeps security up to date.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Halted programs should be closed.",
+   "back": "True",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update downloads updates from a bakery.",
+   "back": "False",
+   "explanation": "It downloads from Microsoft.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Check Disk fixes ______ on the computer.",
+   "back": "errors",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Windows Update connects to the ______ server.",
+   "back": "Microsoft",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Check Disk is accessed from the C drive ______.",
+   "back": "Properties",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is Windows Update important?",
+   "back": "it keeps features and security current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why run Check Disk weekly even without problems?",
+   "back": "to make sure the computer stays error free.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Check Disk?",
+   "back": "a tool that fixes disk errors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Download update do?",
+   "back": "fetches and installs Windows updates.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “update installation”?",
+   "options": [
+    "adding new updates to Windows",
+    "hiding Windows",
+    "removing Windows",
+    "printing Windows"
+   ],
+   "correctIndex": 0,
+   "back": "adding new updates to Windows",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disk checkup”?",
+   "options": [
+    "freezing the disk",
+    "scanning the disk for faults",
+    "painting the disk",
+    "burning the disk"
+   ],
+   "correctIndex": 1,
+   "back": "scanning the disk for faults",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “security patch”?",
+   "options": [
+    "a new game",
+    "a new wallpaper",
+    "a new font",
+    "update that closes a security weakness"
+   ],
+   "correctIndex": 3,
+   "back": "update that closes a security weakness",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “error-free computer”?",
+   "options": [
+    "computer with no power",
+    "computer with many errors",
+    "computer with no screen",
+    "computer without disk errors"
+   ],
+   "correctIndex": 3,
+   "back": "computer without disk errors",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “halted program”? (2)",
+   "options": [
+    "program that runs fast",
+    "program that is free",
+    "program that stopped due to a problem",
+    "program that is new"
+   ],
+   "correctIndex": 2,
+   "back": "program that stopped due to a problem",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

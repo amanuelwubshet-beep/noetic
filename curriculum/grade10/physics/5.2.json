@@ -1,0 +1,563 @@
+{
+ "summary": "A magnetic field is the region around a magnet or a moving electric charge in which magnetic force acts. It is shown with magnetic field lines, which never intersect, form closed loops, run from the North pole to the South pole outside a magnet, and are closest together where the field is strongest.",
+ "keyPoints": [
+  "Magnetic field: region around a magnet or moving charge where magnetic force acts.",
+  "Field lines never intersect and form closed loops.",
+  "Outside a magnet: North to South. Inside: South to North.",
+  "Density of lines shows field strength."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Magnets act at a distance, just as electric charges do. The magnetic field describes that action. This section defines the field, shows how to map it with a compass, lists the properties of magnetic field lines, and compares magnetic and electric fields."
+  },
+  {
+   "heading": "Magnetic field",
+   "body": "A magnetic field is the region around a magnet or around a moving electric charge within which the force of magnetism acts. Two facts follow: a magnet creates a field around itself, and a current in a wire (a stream of moving charges) also creates a field."
+  },
+  {
+   "heading": "Mapping the field with a compass",
+   "body": "Magnetic field lines are drawn with a compass needle. Place a magnet on a sheet of paper and put a compass near it. The needle lines up with the local field. Mark the needle’s direction, move the compass to the next point along the line, and repeat. Joining the marks gives a field line. Repeat from different starting points to fill the map."
+  },
+  {
+   "heading": "Properties of magnetic field lines",
+   "body": "1. Magnetic field lines never intersect. At any point the field has one direction.\n2. Magnetic field lines form closed loops. Unlike electric field lines, which start and end on charges, magnetic lines have no beginning or end.\n3. Outside a magnet, field lines emerge from the North pole and terminate at the South pole. Inside the magnet, they run from South to North, which completes each loop.\n4. The closeness of the lines is proportional to the strength of the field. Where lines are close, the field is strong; where they are far apart, it is weak.\n5. The field is stronger at the poles, because the lines are denser there."
+  },
+  {
+   "heading": "Reading Figure 5.3",
+   "body": "Figure 5.3 shows the field lines of a bar magnet: lines spread out from the North end, curve round the outside, and enter the South end. The loops are densest at the two ends, which is why a magnet is most attractive there, as in Section 5.1."
+  },
+  {
+   "heading": "Where the field is weakest (Exercise 5.4)",
+   "body": "Far from the magnet, the field lines are widely spaced, so the field is weakest there. The strongest part is close to the poles, where the lines are most crowded."
+  },
+  {
+   "heading": "Magnetic and electric fields compared (Exercise 5.5)",
+   "body": "Similarities: both are regions of force, both are drawn with field lines that show direction and strength, and both are produced by charges (magnetic fields by moving charges as well as magnets).\n\nDifferences: electric field lines start on positive charges and end on negative charges, so they do not form closed loops. Magnetic field lines always form closed loops. Electric fields act on stationary charges; magnetic fields act on moving charges and on magnets."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking magnetic field lines are physical wires or can be seen directly.\n2. Thinking the field lines inside a magnet run North to South. They run South to North.\n3. Thinking lines close together mean a weak field. Closer lines mean a stronger field.\n4. Thinking magnetic field lines can cross.\n5. Forgetting that moving charges also create magnetic fields."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A magnetic field is:",
+   "options": [
+    "A region with no force",
+    "The region around a magnet or moving charge where magnetic force acts",
+    "A type of heat",
+    "The region around a battery only"
+   ],
+   "correctIndex": 1,
+   "back": "The region around a magnet or moving charge where magnetic force acts",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines are used to represent:",
+   "options": [
+    "The colour of a magnet",
+    "The mass of a magnet",
+    "The temperature",
+    "The direction and strength of a magnetic field"
+   ],
+   "correctIndex": 3,
+   "back": "The direction and strength of a magnetic field",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass needle can be used to:",
+   "options": [
+    "Measure temperature",
+    "Measure mass",
+    "Draw magnetic field lines on paper",
+    "Generate current"
+   ],
+   "correctIndex": 2,
+   "back": "Draw magnetic field lines on paper",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines never:",
+   "options": [
+    "Get closer together",
+    "Intersect each other",
+    "Point in a direction",
+    "Form closed loops"
+   ],
+   "correctIndex": 1,
+   "back": "Intersect each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines form:",
+   "options": [
+    "Closed loops",
+    "Circles around the poles only",
+    "Open lines that end at infinity",
+    "Straight lines only"
+   ],
+   "correctIndex": 0,
+   "back": "Closed loops",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Outside a magnet, field lines:",
+   "options": [
+    "Emerge from the South pole",
+    "Emerge from the North pole and terminate at the South pole",
+    "Do not exist",
+    "Go in circles around the magnet"
+   ],
+   "correctIndex": 1,
+   "back": "Emerge from the North pole and terminate at the South pole",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inside a magnet, field lines run:",
+   "options": [
+    "Nowhere",
+    "Sideways only",
+    "From the North pole to the South pole",
+    "From the South pole to the North pole"
+   ],
+   "correctIndex": 3,
+   "back": "From the South pole to the North pole",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The field is strongest where the field lines are:",
+   "options": [
+    "Absent",
+    "Furthest apart",
+    "Closest together",
+    "Crossing"
+   ],
+   "correctIndex": 2,
+   "back": "Closest together",
+   "explanation": "Density of lines is proportional to strength.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field is stronger at the poles because:",
+   "options": [
+    "The poles are hotter",
+    "The poles are electric",
+    "The field lines are denser there",
+    "The poles are heavier"
+   ],
+   "correctIndex": 2,
+   "back": "The field lines are denser there",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic field lines are:",
+   "options": [
+    "Imaginary lines used to represent the field",
+    "Light beams",
+    "Real physical wires",
+    "Solid rods"
+   ],
+   "correctIndex": 0,
+   "back": "Imaginary lines used to represent the field",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.3 shows the magnetic field lines of:",
+   "options": [
+    "A resistor",
+    "A battery",
+    "A bar magnet",
+    "A lamp"
+   ],
+   "correctIndex": 2,
+   "back": "A bar magnet",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electric field is a region where:",
+   "options": [
+    "A charge experiences a force",
+    "Heat flows",
+    "A magnet experiences a force only",
+    "Light is produced"
+   ],
+   "correctIndex": 0,
+   "back": "A charge experiences a force",
+   "explanation": "Section 5.2 comparison.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Similar to electric fields, magnetic field lines show:",
+   "options": [
+    "The mass of the source",
+    "The direction and strength of the field",
+    "Nothing",
+    "The colour of the source"
+   ],
+   "correctIndex": 1,
+   "back": "The direction and strength of the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A difference between electric and magnetic fields is that:",
+   "options": [
+    "Electric field lines form closed loops",
+    "Magnetic fields have no direction",
+    "Electric fields are never produced by charges",
+    "Magnetic field lines always form closed loops"
+   ],
+   "correctIndex": 3,
+   "back": "Magnetic field lines always form closed loops",
+   "explanation": "Magnetic lines form closed loops; electric lines start on positive and end on negative charges.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a property of magnetic field lines?",
+   "options": [
+    "They start at South poles",
+    "They end at North poles only",
+    "They never intersect",
+    "They cross at poles"
+   ],
+   "correctIndex": 2,
+   "back": "They never intersect",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Where is the magnetic field of a bar magnet weakest?",
+   "options": [
+    "At the poles",
+    "Inside the magnet at the North pole",
+    "Between the poles, close together",
+    "Far from the magnet, where the lines are widely spaced"
+   ],
+   "correctIndex": 3,
+   "back": "Far from the magnet, where the lines are widely spaced",
+   "explanation": "Exercise 5.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Can magnetic field lines be seen with the naked eye?",
+   "options": [
+    "Yes, in the dark",
+    "No, they are represented by iron filings or compass needles",
+    "Yes, as sounds",
+    "Yes, always as bright lines"
+   ],
+   "correctIndex": 1,
+   "back": "No, they are represented by iron filings or compass needles",
+   "explanation": "Exercise 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass needle placed near a magnet points:",
+   "options": [
+    "Away from the magnet always",
+    "Towards the moon",
+    "Randomly",
+    "Along the local field line"
+   ],
+   "correctIndex": 3,
+   "back": "Along the local field line",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strength of a magnetic field is shown by:",
+   "options": [
+    "The length of the magnet",
+    "The closeness of the field lines",
+    "The colour of the lines",
+    "The mass of the lines"
+   ],
+   "correctIndex": 1,
+   "back": "The closeness of the field lines",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A region where the field lines are equally spaced and parallel is:",
+   "options": [
+    "A zero field",
+    "A pole",
+    "A closed loop",
+    "A uniform field"
+   ],
+   "correctIndex": 3,
+   "back": "A uniform field",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Between two opposite poles, field lines:",
+   "options": [
+    "Cross each other",
+    "Run in circles",
+    "Run from North to South across the gap",
+    "Vanish"
+   ],
+   "correctIndex": 2,
+   "back": "Run from North to South across the gap",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Between two like poles, field lines:",
+   "options": [
+    "Vanish",
+    "Bend away from each other",
+    "Converge into one point",
+    "Form a loop"
+   ],
+   "correctIndex": 1,
+   "back": "Bend away from each other",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A bar magnet has its field lines emerging from:",
+   "options": [
+    "Its North pole",
+    "Nowhere",
+    "Its middle",
+    "Its South pole"
+   ],
+   "correctIndex": 0,
+   "back": "Its North pole",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field lines enter a magnet at its:",
+   "options": [
+    "Middle",
+    "North pole",
+    "Corners",
+    "South pole"
+   ],
+   "correctIndex": 3,
+   "back": "South pole",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines form closed loops.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines intersect at the poles.",
+   "back": "False",
+   "explanation": "They never intersect.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Outside a magnet, field lines run from North to South.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The closer the field lines, the weaker the field.",
+   "back": "False",
+   "explanation": "Closer lines mean a stronger field.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A moving charge produces a magnetic field.",
+   "back": "True",
+   "explanation": "Section 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field lines can be seen with the naked eye.",
+   "back": "False",
+   "explanation": "They are represented, not seen directly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Figure 5.3 shows the field of a bar magnet.",
+   "back": "True",
+   "explanation": "Figure 5.3 caption.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnetic field is strongest at the poles.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic field lines form ______ loops.",
+   "back": "closed",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Field lines outside a magnet start at its ______ pole.",
+   "back": "North",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The strength of a magnetic field is shown by the ______ of the field lines.",
+   "back": "closeness",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A magnetic field is produced by a magnet or by moving electric ______.",
+   "back": "charges",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic field lines never ______ each other.",
+   "back": "intersect",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Field lines inside a magnet run from the South pole to the ______ pole.",
+   "back": "North",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A compass needle is used to draw magnetic field ______.",
+   "back": "lines",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric field lines start on positive charges, but magnetic field lines form ______ loops.",
+   "back": "closed",
+   "explanation": "Section 5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a magnetic field.",
+   "back": "The region around a magnet or moving electric charge within which the force of magnetism acts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List three properties of magnetic field lines.",
+   "back": "They never intersect; they form closed loops; they emerge from the North pole and enter at the South pole outside the magnet.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can you draw magnetic field lines using a compass?",
+   "back": "Place a compass near a magnet on paper, mark the direction of the needle at each point, and join the marks into lines.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Where is a magnetic field strongest and why?",
+   "back": "At the poles, because the field lines are closest together there.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare electric and magnetic fields in one difference.",
+   "back": "Electric field lines start on positive charges and end on negative ones; magnetic field lines form closed loops.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a magnetic field?",
+   "back": "The region around a magnet or moving charge in which magnetic force acts.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do magnetic field lines show?",
+   "back": "The direction and strength of the magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Do magnetic field lines cross?",
+   "back": "No, they never intersect.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What shape do magnetic field lines make?",
+   "back": "Closed loops.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where is a magnetic field strongest?",
+   "back": "Where its field lines are closest together, usually at the poles.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "summary": "Applications of polynomial functions. Many real problems model area, volume or profit as a polynomial. Example: a rectangle with perimeter 56 m has x + y = 28, so area A = x(28 − x) = −x² + 28x = 196 − (x − 14)². The maximum area is 196 m² at x = 14 m, y = 14 m (a square). Another example: x − y = 16 and A = xy gives A = x(x − 16) = (x − 8)² − 64, so the minimum area is −64 at x = 8, y = −8. For an open box made from a sheet, the volume V can be a cubic polynomial in the cut length x, such as V = 4x³ − 260x² + 4000x, and is evaluated by substitution.",
+ "keyPoints": [
+  "Model real quantities with polynomials.",
+  "Area of rectangle with fixed perimeter 2x + 2y = 56 is maximised at a square.",
+  "Completing the square locates the maximum or minimum.",
+  "Substitute values into the model to evaluate."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of polynomial functions. Many real problems model area, volume or profit as a polynomial. Example: a rectangle with perimeter 56 m has x + y = 28, so area A = x(28 − x) = −x² + 28x = 196 − (x − 14)². The maximum area is 196 m² at x = 14 m, y = 14 m (a square). Another example: x − y = 16 and A = xy gives A = x(x − 16) = (x − 8)² − 64, so the minimum area is −64 at x = 8, y = −8. For an open box made from a sheet, the volume V can be a cubic polynomial in the cut length x, such as V = 4x³ − 260x² + 4000x, and is evaluated by substitution."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A rectangle has perimeter 56 m. Then x + y equals:",
+   "options": [
+    "112",
+    "28",
+    "56",
+    "14"
+   ],
+   "correctIndex": 1,
+   "back": "28",
+   "explanation": "Example of 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a rectangle with x + y = 28 is A =",
+   "options": [
+    "x + 28 − x",
+    "x(28 − x)",
+    "x² + 28",
+    "28x"
+   ],
+   "correctIndex": 1,
+   "back": "x(28 − x)",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Writing A = −x² + 28x, the maximum value of A is:",
+   "options": [
+    "14",
+    "784",
+    "28",
+    "196"
+   ],
+   "correctIndex": 3,
+   "back": "196",
+   "explanation": "Example of 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum area of 196 m² is reached when x equals:",
+   "options": [
+    "14",
+    "7",
+    "28",
+    "196"
+   ],
+   "correctIndex": 0,
+   "back": "14",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At maximum area in the perimeter problem, the rectangle is:",
+   "options": [
+    "a 20 by 8 rectangle",
+    "a 1 by 27 rectangle",
+    "a 10 by 18 rectangle",
+    "a square of side 14 m"
+   ],
+   "correctIndex": 3,
+   "back": "a square of side 14 m",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Completing the square: −x² + 28x = 196 − (x − ______)².",
+   "options": [
+    "−14",
+    "14",
+    "7",
+    "28"
+   ],
+   "correctIndex": 1,
+   "back": "14",
+   "explanation": "Example of 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For x − y = 16 and A = xy, the area in terms of x is:",
+   "options": [
+    "x² − 16x",
+    "x² + 16x",
+    "x + 16",
+    "16x − x"
+   ],
+   "correctIndex": 0,
+   "back": "x² − 16x",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A = x² − 16x can be written as:",
+   "options": [
+    "(x − 8)² + 64",
+    "(x + 8)² − 64",
+    "(x − 8)² − 64",
+    "(x − 16)² + 64"
+   ],
+   "correctIndex": 2,
+   "back": "(x − 8)² − 64",
+   "explanation": "Example of 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The minimum value of A = (x − 8)² − 64 is:",
+   "options": [
+    "0",
+    "64",
+    "−64",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "−64",
+   "explanation": "Example of 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The minimum of A = x² − 16x occurs at x equal to:",
+   "options": [
+    "16",
+    "8",
+    "−8",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "Example of 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When x = 8 in x − y = 16, the value of y is:",
+   "options": [
+    "16",
+    "0",
+    "8",
+    "−8"
+   ],
+   "correctIndex": 3,
+   "back": "−8",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A(x) = 51x − x², the maximum occurs at x equal to:",
+   "options": [
+    "25.5",
+    "51",
+    "1",
+    "25"
+   ],
+   "correctIndex": 0,
+   "back": "25.5",
+   "explanation": "Exercise 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For the box volume V = 4x³ − 260x² + 4000x, V at x = 20 is:",
+   "options": [
+    "8000",
+    "0",
+    "4000",
+    "−8000"
+   ],
+   "correctIndex": 0,
+   "back": "8000",
+   "explanation": "Exercise 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Compute V at x = 20 from V = 4x³ − 260x² + 4000x: 4(8000) − 260(400) + 4000(20) =",
+   "options": [
+    "8000",
+    "0",
+    "−16000",
+    "32000"
+   ],
+   "correctIndex": 0,
+   "back": "8000",
+   "explanation": "Exercise 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic area model with negative leading coefficient has a:",
+   "options": [
+    "maximum",
+    "minimum",
+    "zero value only",
+    "no extreme value"
+   ],
+   "correctIndex": 0,
+   "back": "maximum",
+   "explanation": "Section 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic area model with positive leading coefficient has a:",
+   "options": [
+    "no extreme value",
+    "minimum",
+    "maximum",
+    "zero value only"
+   ],
+   "correctIndex": 1,
+   "back": "minimum",
+   "explanation": "Section 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an application of polynomial functions?",
+   "options": [
+    "naming a colour",
+    "modelling area or volume in terms of a length",
+    "listing a set of words",
+    "drawing a picture"
+   ],
+   "correctIndex": 1,
+   "back": "modelling area or volume in terms of a length",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a perimeter of 2x + 2y, the value of y in terms of x when the perimeter is 56 is:",
+   "options": [
+    "28 + x",
+    "x − 28",
+    "28 − x",
+    "56 − x"
+   ],
+   "correctIndex": 2,
+   "back": "28 − x",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of a square of side s is:",
+   "options": [
+    "s³",
+    "2s",
+    "4s",
+    "s²"
+   ],
+   "correctIndex": 3,
+   "back": "s²",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The perimeter of a square of side s is:",
+   "options": [
+    "s²",
+    "2s",
+    "4s",
+    "s + 4"
+   ],
+   "correctIndex": 2,
+   "back": "4s",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a cube of side s is:",
+   "options": [
+    "3s",
+    "s³",
+    "4s",
+    "s²"
+   ],
+   "correctIndex": 1,
+   "back": "s³",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a rectangle has length x and width 10 − x, its maximum area is at x equal to:",
+   "options": [
+    "20",
+    "2",
+    "10",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a rectangle has length x and width 10 − x, its maximum area equals:",
+   "options": [
+    "25",
+    "10",
+    "100",
+    "50"
+   ],
+   "correctIndex": 0,
+   "back": "25",
+   "explanation": "Section 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum area of a rectangle with perimeter 20 m is:",
+   "options": [
+    "20 m²",
+    "10 m²",
+    "100 m²",
+    "25 m²"
+   ],
+   "correctIndex": 3,
+   "back": "25 m²",
+   "explanation": "Section 2.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The completed-square form A = 196 − (x − 14)² shows the maximum is when:",
+   "options": [
+    "x = 196",
+    "x = 0",
+    "x = 28",
+    "(x − 14)² = 0"
+   ],
+   "correctIndex": 3,
+   "back": "(x − 14)² = 0",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rectangle with perimeter 56 m and maximum area is a square.",
+   "back": "True",
+   "explanation": "Example of 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The minimum of A = (x − 8)² − 64 is 64.",
+   "back": "False",
+   "explanation": "The minimum value is −64.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A model of area can be a quadratic polynomial.",
+   "back": "True",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Substitution is used to find the value of a model at a given x.",
+   "back": "True",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume model V = 4x³ − 260x² + 4000x is a quadratic.",
+   "back": "False",
+   "explanation": "It is a cubic (degree 3).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Maximum area 196 occurs when x = ______.",
+   "back": "14",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The minimum of (x − 8)² − 64 is ______.",
+   "back": "−64",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the box model, the degree of V is ______.",
+   "back": "3",
+   "explanation": "Exercise 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Show that A = x(28 − x) has maximum 196.",
+   "back": "A = 196 − (x − 14)² ≤ 196, equal when x = 14.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find V when x = 20 for V = 4x³ − 260x² + 4000x.",
+   "back": "V = 32000 − 104000 + 80000 = 8000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the maximum area of a rectangle with perimeter 56 m?",
+   "back": "196 m².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When does the maximum area of the perimeter-56 rectangle occur?",
+   "back": "when x = 14 m (a square).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle has perimeter 20 m and length x. Its width is:",
+   "options": [
+    "20 − x",
+    "10 − x",
+    "x − 10",
+    "20 − 2x"
+   ],
+   "correctIndex": 1,
+   "back": "10 − x",
+   "explanation": "Example of 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area of the rectangle with perimeter 20 m and length x is:",
+   "options": [
+    "x(10 − x)",
+    "x(20 − x)",
+    "20x",
+    "10 − x²"
+   ],
+   "correctIndex": 0,
+   "back": "x(10 − x)",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The area x(10 − x) is largest when x equals:",
+   "options": [
+    "2",
+    "20",
+    "5",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a cube of side x = 3 is:",
+   "options": [
+    "27",
+    "9",
+    "81",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "27",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A square has side x + 2. Its area is:",
+   "options": [
+    "x² + 4",
+    "2x + 4",
+    "x² + 4x + 4",
+    "x + 4"
+   ],
+   "correctIndex": 2,
+   "back": "x² + 4x + 4",
+   "explanation": "Section 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The minimum of A = (x − 3)² + 5 is:",
+   "options": [
+    "3",
+    "−3",
+    "−5",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A = (x − 3)² + 5 is minimised when x equals:",
+   "options": [
+    "3",
+    "−5",
+    "5",
+    "−3"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rectangle with perimeter 56 m has x + y = 28.",
+   "back": "True",
+   "explanation": "Example of 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The maximum of A = 196 − (x − 14)² is 196.",
+   "back": "True",
+   "explanation": "Example of 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A square of side 14 m has area ______ m².",
+   "back": "196",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a rectangle with x + y = 28, y = ______ − x.",
+   "back": "28",
+   "explanation": "Example of 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "For a rectangle with length x and width 28 − x, write its area.",
+   "back": "A = x(28 − x) = −x² + 28x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the area model for x − y = 16?",
+   "back": "A = x(x − 16) = x² − 16x.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

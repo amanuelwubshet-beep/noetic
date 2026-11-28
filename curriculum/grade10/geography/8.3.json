@@ -1,0 +1,598 @@
+{
+ "summary": "Geographic data is represented by graphical visualisation or by maps. There are two main forms: hardcopy (analogue, such as paper maps) and digital. Digital data are increasingly important: they are easy to copy and transmit at high speed, store densely, resist physical deterioration and are easy to transform and analyse. A map models the real world by features (points, lines, areas), each with a location in a coordinate system and attributes describing its characteristics.",
+ "keyPoints": [
+  "Two forms: analogue (hardcopy) and digital.",
+  "Digital advantages: copy, transmit, store, analyse.",
+  "Map features: points, lines, areas.",
+  "Each feature: location + attributes."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Geographic data is represented by graphical visualisation or by maps. There are two main forms: hardcopy (analogue, such as paper maps) and digital. Digital data are increasingly important: they are easy to copy and transmit at high speed, store densely, resist physical deterioration and are easy to transform and analyse. A map models the real world by features (points, lines, areas), each with a location in a coordinate system and attributes describing its characteristics."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The two main forms of geographic data are:",
+   "options": [
+    "Paper and glass",
+    "Sound and text",
+    "Analogue and digital",
+    "Metal and wood"
+   ],
+   "correctIndex": 2,
+   "back": "Analogue and digital",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital data is:",
+   "options": [
+    "Slow to transmit",
+    "Impossible to copy",
+    "Easy to copy and transmit",
+    "Only on paper"
+   ],
+   "correctIndex": 2,
+   "back": "Easy to copy and transmit",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A map’s features can be:",
+   "options": [
+    "Points, lines and areas",
+    "Only sounds",
+    "Only colours",
+    "Only paragraphs"
+   ],
+   "correctIndex": 0,
+   "back": "Points, lines and areas",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Map features are located by:",
+   "options": [
+    "Coordinates",
+    "Recipes",
+    "Songs",
+    "Clocks"
+   ],
+   "correctIndex": 0,
+   "back": "Coordinates",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Attributes of a feature are:",
+   "options": [
+    "Its characteristics",
+    "Its nearest town only",
+    "Its location only",
+    "Its date only"
+   ],
+   "correctIndex": 0,
+   "back": "Its characteristics",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital format is increasingly important today.",
+   "back": "True",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital data deteriorates faster than paper.",
+   "back": "False",
+   "explanation": "It is less subject to deterioration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A map is a ______ of the real world.",
+   "back": "model",
+   "explanation": "Section 8.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why digital data is valuable.",
+   "back": "Easy to store, copy, transmit and analyse at high speed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is hardcopy?",
+   "back": "Printed or paper data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which form is paper?",
+   "options": [
+    "Cloud",
+    "Virtual",
+    "Analogue",
+    "Digital"
+   ],
+   "correctIndex": 2,
+   "back": "Analogue",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is a coordinate system used for?",
+   "options": [
+    "Making music",
+    "Cooking",
+    "Locating features",
+    "Painting"
+   ],
+   "correctIndex": 2,
+   "back": "Locating features",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a point feature example?",
+   "options": [
+    "A river",
+    "A road",
+    "A well",
+    "A forest"
+   ],
+   "correctIndex": 2,
+   "back": "A well",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a line feature example?",
+   "options": [
+    "A lake",
+    "A plain",
+    "A road",
+    "A field"
+   ],
+   "correctIndex": 2,
+   "back": "A road",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an area feature example?",
+   "options": [
+    "A lake",
+    "A line road",
+    "A point well",
+    "A node"
+   ],
+   "correctIndex": 0,
+   "back": "A lake",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a node?",
+   "options": [
+    "A point where lines meet",
+    "A river source",
+    "A lake shore",
+    "A desert dune"
+   ],
+   "correctIndex": 0,
+   "back": "A point where lines meet",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are map features?",
+   "back": "Points, lines, and areas representing real things.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Maps are models of the real world.",
+   "back": "True",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Geographic data representation is:",
+   "options": [
+    "Weather only",
+    "Music notation",
+    "Graphical visualisation or maps of an area",
+    "Cooking recipes"
+   ],
+   "correctIndex": 2,
+   "back": "Graphical visualisation or maps of an area",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which two formats hold geographic data?",
+   "options": [
+    "Hardcopy (analogue) and digital",
+    "Sound and text",
+    "Paper and ink",
+    "Glass and metal"
+   ],
+   "correctIndex": 0,
+   "back": "Hardcopy (analogue) and digital",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital data can be:",
+   "options": [
+    "Stored at high density and copied quickly",
+    "Only drawn by hand",
+    "Only destroyed",
+    "Only read on paper"
+   ],
+   "correctIndex": 0,
+   "back": "Stored at high density and copied quickly",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital data is less subject to:",
+   "options": [
+    "Storage",
+    "Physical deterioration than paper",
+    "Transmission",
+    "Copying"
+   ],
+   "correctIndex": 1,
+   "back": "Physical deterioration than paper",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A map represents features as:",
+   "options": [
+    "Only numbers",
+    "Only colours",
+    "Points, lines and areas",
+    "Only words"
+   ],
+   "correctIndex": 2,
+   "back": "Points, lines and areas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Each map feature has:",
+   "options": [
+    "A location and attributes",
+    "Only a colour",
+    "Only a size",
+    "Only a name"
+   ],
+   "correctIndex": 0,
+   "back": "A location and attributes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Attributes describe:",
+   "options": [
+    "A feature’s characteristics",
+    "Its weight only",
+    "Its location only",
+    "Its time only"
+   ],
+   "correctIndex": 0,
+   "back": "A feature’s characteristics",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Location is defined using:",
+   "options": [
+    "A song",
+    "A coordinate system",
+    "A recipe",
+    "A calendar"
+   ],
+   "correctIndex": 1,
+   "back": "A coordinate system",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital data is easy to transform and analyse.",
+   "back": "True",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Paper maps are better than digital data for storage.",
+   "back": "False",
+   "explanation": "Digital storage is denser.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Digital data are less subject to physical ______ than paper.",
+   "back": "deterioration",
+   "explanation": "Section 8.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List advantages of digital over analogue data.",
+   "back": "Easy copying and transmission, dense storage, less deterioration, easy processing.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a map?",
+   "back": "A model of the real world showing features and attributes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is analogue format?",
+   "back": "Hardcopy such as paper maps.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an attribute?",
+   "back": "A characteristic of a feature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a node?",
+   "back": "A point where lines meet.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which format is the paper map?",
+   "options": [
+    "Analogue",
+    "Digital",
+    "Virtual",
+    "Binary"
+   ],
+   "correctIndex": 0,
+   "back": "Analogue",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which device uses digital geographic data?",
+   "options": [
+    "Paper pad",
+    "Stone tablet",
+    "Wooden desk",
+    "Personal computer"
+   ],
+   "correctIndex": 3,
+   "back": "Personal computer",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a feature type?",
+   "options": [
+    "Point",
+    "Sound",
+    "Colour",
+    "Temperature"
+   ],
+   "correctIndex": 0,
+   "back": "Point",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital data can be transmitted at high speeds.",
+   "back": "True",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Analogue data is stored on:",
+   "options": [
+    "Flash drives",
+    "Paper or other hardcopy",
+    "Digital servers",
+    "Cloud storage"
+   ],
+   "correctIndex": 1,
+   "back": "Paper or other hardcopy",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital maps can be used on:",
+   "options": [
+    "Computers and the internet",
+    "Paper only",
+    "Wood only",
+    "Stone only"
+   ],
+   "correctIndex": 0,
+   "back": "Computers and the internet",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital data can be stored in:",
+   "options": [
+    "Only paper boxes",
+    "Only jars",
+    "Very small spaces at high density",
+    "Huge rooms only"
+   ],
+   "correctIndex": 2,
+   "back": "Very small spaces at high density",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a point feature?",
+   "options": [
+    "A lake",
+    "A river",
+    "A well",
+    "A road"
+   ],
+   "correctIndex": 2,
+   "back": "A well",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a line feature?",
+   "options": [
+    "A lake",
+    "A forest",
+    "A plain",
+    "A river"
+   ],
+   "correctIndex": 3,
+   "back": "A river",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an area feature?",
+   "options": [
+    "A signpost",
+    "A well",
+    "A bridge",
+    "A forest"
+   ],
+   "correctIndex": 3,
+   "back": "A forest",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element defines location in a map?",
+   "options": [
+    "Song title",
+    "Price tag",
+    "Coordinate system",
+    "Recipe"
+   ],
+   "correctIndex": 2,
+   "back": "Coordinate system",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element describes feature characteristics?",
+   "options": [
+    "Titles only",
+    "Attributes",
+    "Coordinates",
+    "Colours only"
+   ],
+   "correctIndex": 1,
+   "back": "Attributes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Grid-cell data is a type of:",
+   "options": [
+    "Geographic data structure",
+    "Food grain",
+    "Music format",
+    "Fabric pattern"
+   ],
+   "correctIndex": 0,
+   "back": "Geographic data structure",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A node is best described as:",
+   "options": [
+    "A desert",
+    "A river mouth only",
+    "A polygon interior",
+    "A point where lines join"
+   ],
+   "correctIndex": 3,
+   "back": "A point where lines join",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Digital data are easy to:",
+   "options": [
+    "Only burn",
+    "Only print",
+    "Transform, process and analyse",
+    "Only hide"
+   ],
+   "correctIndex": 2,
+   "back": "Transform, process and analyse",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Digital geographic data copy easily.",
+   "back": "True",
+   "explanation": "Section 8.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

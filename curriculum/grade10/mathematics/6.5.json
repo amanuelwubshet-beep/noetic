@@ -1,0 +1,570 @@
+{
+ "summary": "Applications of solid figures. Volume and surface area solve practical problems: the volume of a tank or car boot (capacity), the material needed to make a cone or funnel (surface area), and the cardboard needed for a box. Example: a bucket shaped as a frustum of a cone with base radius 10 cm, top radius 13 cm and slant height 20 cm has height h = √(20² − 3²) = √391 cm and volume V = (πh/3)(13² + 10² + 13 × 10) = 399π√391/3 cm³, about 8.26 litres (using π = 3.14). Its lateral surface area is πl(r + r′) = 20π(13 + 10) = 460π cm². A container of radius 2 and height 5 holds 20π cm³ (about 62.8 cm³), and 1000 cm³ is 1 litre.",
+ "keyPoints": [
+  "Volume gives capacity; surface area gives material needed.",
+  "Frustum bucket: h from the slant height and radius difference.",
+  "Use π = 3.14 when asked and round as instructed.",
+  "1 litre = 1000 cm³."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of solid figures. Volume and surface area solve practical problems: the volume of a tank or car boot (capacity), the material needed to make a cone or funnel (surface area), and the cardboard needed for a box. Example: a bucket shaped as a frustum of a cone with base radius 10 cm, top radius 13 cm and slant height 20 cm has height h = √(20² − 3²) = √391 cm and volume V = (πh/3)(13² + 10² + 13 × 10) = 399π√391/3 cm³, about 8.26 litres (using π = 3.14). Its lateral surface area is πl(r + r′) = 20π(13 + 10) = 460π cm². A container of radius 2 and height 5 holds 20π cm³ (about 62.8 cm³), and 1000 cm³ is 1 litre."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Volume of a container tells us its:",
+   "options": [
+    "weight only",
+    "colour",
+    "length only",
+    "capacity"
+   ],
+   "correctIndex": 3,
+   "back": "capacity",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Surface area tells us the:",
+   "options": [
+    "number of faces only",
+    "mass only",
+    "capacity",
+    "material needed to make the object"
+   ],
+   "correctIndex": 3,
+   "back": "material needed to make the object",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "1 litre equals:",
+   "options": [
+    "100 cm³",
+    "10 cm³",
+    "1 cm³",
+    "1000 cm³"
+   ],
+   "correctIndex": 3,
+   "back": "1000 cm³",
+   "explanation": "Example in 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bucket is a frustum with base radius 10 cm, top radius 13 cm and slant height 20 cm. Its height is:",
+   "options": [
+    "√410 cm",
+    "√300 cm",
+    "√391 cm",
+    "√500 cm"
+   ],
+   "correctIndex": 2,
+   "back": "√391 cm",
+   "explanation": "Example in 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The height of the bucket is found using:",
+   "options": [
+    "the sine rule",
+    "the area formula",
+    "the Pythagorean theorem with slant height 20 and radius difference 3",
+    "the volume of a sphere"
+   ],
+   "correctIndex": 2,
+   "back": "the Pythagorean theorem with slant height 20 and radius difference 3",
+   "explanation": "Example in 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The lateral surface area of the bucket is:",
+   "options": [
+    "260π cm²",
+    "330π cm²",
+    "400π cm²",
+    "460π cm²"
+   ],
+   "correctIndex": 3,
+   "back": "460π cm²",
+   "explanation": "Example in 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 2 and height 5 has volume:",
+   "options": [
+    "40π cm³",
+    "10π cm³",
+    "5π cm³",
+    "20π cm³"
+   ],
+   "correctIndex": 3,
+   "back": "20π cm³",
+   "explanation": "Example in 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 2 and height 5 holds about (π = 3.14):",
+   "options": [
+    "125.6 cm³",
+    "62.8 cm³",
+    "31.4 cm³",
+    "10 cm³"
+   ],
+   "correctIndex": 1,
+   "back": "62.8 cm³",
+   "explanation": "Example in 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a cone-shaped funnel is used to find its:",
+   "options": [
+    "colour",
+    "capacity",
+    "height only",
+    "cost of wire only"
+   ],
+   "correctIndex": 1,
+   "back": "capacity",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Material cost for a cone-shaped funnel depends on its:",
+   "options": [
+    "height only",
+    "volume only",
+    "surface area",
+    "capacity only"
+   ],
+   "correctIndex": 2,
+   "back": "surface area",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cardboard needed for a box depends on its:",
+   "options": [
+    "volume",
+    "height only",
+    "mass",
+    "surface area"
+   ],
+   "correctIndex": 3,
+   "back": "surface area",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Density needs both mass and:",
+   "options": [
+    "colour",
+    "height only",
+    "volume",
+    "surface area"
+   ],
+   "correctIndex": 2,
+   "back": "volume",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car boot space is measured by its:",
+   "options": [
+    "volume",
+    "colour",
+    "surface area",
+    "length only"
+   ],
+   "correctIndex": 0,
+   "back": "volume",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using π = 3.14, the volume (πh/3)(13² + 10² + 130) with h = √391 is about:",
+   "options": [
+    "826 litres",
+    "8.26 litres",
+    "82.6 litres",
+    "0.83 litres"
+   ],
+   "correctIndex": 1,
+   "back": "8.26 litres",
+   "explanation": "Example in 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone-shaped cup of radius 4 and height 6 holds (π = 3.14):",
+   "options": [
+    "50 cm³",
+    "200 cm³",
+    "100.48 cm³",
+    "24 cm³"
+   ],
+   "correctIndex": 2,
+   "back": "100.48 cm³",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A box 10 × 8 × 5 has volume:",
+   "options": [
+    "400 cm³",
+    "200 cm³",
+    "100 cm³",
+    "230 cm³"
+   ],
+   "correctIndex": 0,
+   "back": "400 cm³",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A box 10 × 8 × 5 has total surface area:",
+   "options": [
+    "400 cm²",
+    "340 cm²",
+    "250 cm²",
+    "180 cm²"
+   ],
+   "correctIndex": 1,
+   "back": "340 cm²",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A spherical ball of radius 3 has volume (π = 3.14):",
+   "options": [
+    "37.68 cm³",
+    "84.78 cm³",
+    "113.04 cm³",
+    "28.26 cm³"
+   ],
+   "correctIndex": 2,
+   "back": "113.04 cm³",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a practical use of surface area?",
+   "options": [
+    "counting people",
+    "measuring time",
+    "estimating fuel for a car",
+    "estimating paint or material needed"
+   ],
+   "correctIndex": 3,
+   "back": "estimating paint or material needed",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a practical use of volume?",
+   "options": [
+    "estimating how much liquid a container holds",
+    "estimating wall height",
+    "measuring sound",
+    "counting edges"
+   ],
+   "correctIndex": 0,
+   "back": "estimating how much liquid a container holds",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a tank of radius 2 m and height 3 m is filled, its capacity is about (π = 3.14):",
+   "options": [
+    "18.84 m³",
+    "37.68 m³",
+    "75.36 m³",
+    "12.56 m³"
+   ],
+   "correctIndex": 1,
+   "back": "37.68 m³",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume is needed to find density.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surface area gives the capacity of a container.",
+   "back": "False",
+   "explanation": "Volume gives capacity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The bucket example uses π = 3.14.",
+   "back": "True",
+   "explanation": "Example in 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "1 litre equals 100 cm³.",
+   "back": "False",
+   "explanation": "1 litre equals 1000 cm³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cardboard for a box depends on its surface area.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Volume gives the ______ of a container.",
+   "back": "capacity",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Surface area gives the ______ needed to make an object.",
+   "back": "material",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The bucket example uses π = 3.14 and rounds to ______ decimal places.",
+   "back": "two",
+   "explanation": "Example in 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a manufacturer need surface area for a funnel?",
+   "back": "to determine how much material goes into it, which sets the material cost.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 8260 cm³ to litres.",
+   "back": "8.26 litres.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the lateral surface area of the bucket with l = 20, r = 13, r′ = 10.",
+   "back": "20π(13 + 10) = 460π cm².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is capacity?",
+   "back": "the volume a container can hold.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is surface area used for in practice?",
+   "back": "estimating the material needed to make an object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pipe of radius 1 and length 10 has volume (π = 3.14):",
+   "options": [
+    "3.14",
+    "31.4",
+    "314",
+    "10.5"
+   ],
+   "correctIndex": 1,
+   "back": "31.4",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 10 cm and height 20 cm holds (π = 3.14):",
+   "options": [
+    "12.56 litres",
+    "1.256 litres",
+    "125.6 litres",
+    "6.28 litres"
+   ],
+   "correctIndex": 3,
+   "back": "6.28 litres",
+   "explanation": "Example in 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting 2500 cm³ to litres gives:",
+   "options": [
+    "0.25 litres",
+    "2.5 litres",
+    "250 litres",
+    "25 litres"
+   ],
+   "correctIndex": 1,
+   "back": "2.5 litres",
+   "explanation": "Example in 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A box 5 × 4 × 2 has surface area:",
+   "options": [
+    "40 cm²",
+    "100 cm²",
+    "76 cm²",
+    "20 cm²"
+   ],
+   "correctIndex": 2,
+   "back": "76 cm²",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball of radius 2 has surface area (π = 3.14):",
+   "options": [
+    "25.12 cm²",
+    "100.48 cm²",
+    "50.24 cm²",
+    "12.56 cm²"
+   ],
+   "correctIndex": 2,
+   "back": "50.24 cm²",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A funnel cone of radius 3 and height 4 holds (π = 3.14):",
+   "options": [
+    "37.68 cm³",
+    "25.12 cm³",
+    "12.56 cm³",
+    "113.04 cm³"
+   ],
+   "correctIndex": 0,
+   "back": "37.68 cm³",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surface area helps estimate the paint needed.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume is measured in cubic units.",
+   "back": "True",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cylinder of radius r and height h has volume π r² ______.",
+   "back": "h",
+   "explanation": "Section 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "To convert cm³ to litres, divide by ______.",
+   "back": "1000",
+   "explanation": "Example in 6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a cylinder of radius 10 cm and height 20 cm in litres (π = 3.14).",
+   "back": "6.28 litres.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does volume matter for a car boot?",
+   "back": "it shows how much luggage the boot can hold.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is density?",
+   "back": "mass per unit volume.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many cm³ are in a litre?",
+   "back": "1000.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which formula finds the liquid a tank holds?",
+   "options": [
+    "volume formula",
+    "Pythagoras only",
+    "percentage",
+    "surface area formula"
+   ],
+   "correctIndex": 0,
+   "back": "volume formula",
+   "explanation": "Section 6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone funnel of radius 2 and height 6 has capacity (π = 3.14):",
+   "options": [
+    "12.56 cm³",
+    "37.68 cm³",
+    "25.12 cm³",
+    "75.36 cm³"
+   ],
+   "correctIndex": 2,
+   "back": "25.12 cm³",
+   "explanation": "Section 6.5.",
+   "difficulty": "hard"
+  }
+ ]
+}

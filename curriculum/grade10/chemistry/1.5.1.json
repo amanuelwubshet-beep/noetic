@@ -1,0 +1,618 @@
+{
+ "summary": "The mole concept links mass to particle number. This sub-section applies it to empirical and molecular formulas: convert percentages to grams, convert grams to moles, divide to get the simplest ratio, then multiply by n to get the molecular formula.",
+ "keyPoints": [
+  "Empirical formula from percentage composition.",
+  "n = molar mass ÷ empirical mass.",
+  "Molecular formula = n × empirical formula.",
+  "Check the mass ratio carefully."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Empirical and molecular formulas describe the composition of a compound. This section shows how to find them from percentage analysis and molar mass."
+  },
+  {
+   "heading": "Empirical formula steps",
+   "body": "1. Take 100 g of sample so percentages become grams. 2. Divide each mass by its atomic mass to get moles. 3. Divide every mole value by the smallest. 4. Multiply by a small whole number if needed to get whole numbers."
+  },
+  {
+   "heading": "Example: NaCl",
+   "body": "39.3 g Na ÷ 23 = 1.71 mol; 60.7 g Cl ÷ 35.5 = 1.71 mol. Ratio 1 : 1, so the empirical formula is NaCl."
+  },
+  {
+   "heading": "Molecular formula",
+   "body": "Compare the molar mass with the empirical formula mass: n = molecular mass ÷ empirical mass. The molecular formula is n times the empirical formula. Example: CH₃O (31.03) with molar mass 62.07 gives n = 2 and C₂H₆O₂."
+  },
+  {
+   "heading": "Example: 92.3% carbon, molar mass 78.1",
+   "body": "The rest is hydrogen (7.7%). Empirical formula CH (mass 13). n = 78.1 ÷ 13 = 6, so the molecular formula is C₆H₆."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Not dividing by the smallest mole value. 2. Rounding moles too early (keep 2–3 decimals). 3. Forgetting the factor n. 4. Using % as grams without a 100 g basis. 5. Mixing up empirical and molecular formula masses."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The empirical formula is the:",
+   "options": [
+    "Simplest whole-number ratio of atoms in a compound",
+    "Actual molecular formula always",
+    "Mass of the compound",
+    "Number of moles"
+   ],
+   "correctIndex": 0,
+   "back": "Simplest whole-number ratio of atoms in a compound",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An empirical formula is found from:",
+   "options": [
+    "Density only",
+    "Volume only",
+    "Percentage composition or mass data",
+    "Colour only"
+   ],
+   "correctIndex": 2,
+   "back": "Percentage composition or mass data",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a compound containing 39.3% Na and 60.7% Cl, the mole ratio is:",
+   "options": [
+    "3 : 1",
+    "2 : 1",
+    "1 : 2",
+    "1 : 1"
+   ],
+   "correctIndex": 3,
+   "back": "1 : 1",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular formula relates to the empirical formula by:",
+   "options": [
+    "A whole-number multiple n",
+    "Subtraction only",
+    "Addition of a constant",
+    "A fraction"
+   ],
+   "correctIndex": 0,
+   "back": "A whole-number multiple n",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "n is found as:",
+   "options": [
+    "Molecular mass × empirical mass",
+    "Empirical mass ÷ molecular mass",
+    "Molecular mass ÷ empirical formula mass",
+    "Mass ÷ moles"
+   ],
+   "correctIndex": 2,
+   "back": "Molecular mass ÷ empirical formula mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of C₆H₆ is:",
+   "options": [
+    "C₂H₂",
+    "CH",
+    "C₃H₃",
+    "C₆H₆"
+   ],
+   "correctIndex": 1,
+   "back": "CH",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of C₂H₆O₂ is:",
+   "options": [
+    "CH₃O",
+    "CH₃O₂",
+    "C₂H₆O₂",
+    "C₂HO"
+   ],
+   "correctIndex": 0,
+   "back": "CH₃O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of a compound with 56.5% K, 8.7% C and 34.8% O is:",
+   "options": [
+    "KCO₂",
+    "K₃C₂O",
+    "KCO₃",
+    "K₂CO₃"
+   ],
+   "correctIndex": 3,
+   "back": "K₂CO₃",
+   "explanation": "Mole ratios: K 1.45, C 0.725, O 2.175 → divide by 0.725 gives 2 : 1 : 3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole of each element is found by dividing the mass by:",
+   "options": [
+    "Charge",
+    "Atomic mass",
+    "Volume",
+    "Density"
+   ],
+   "correctIndex": 1,
+   "back": "Atomic mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of C, H and Cl has molar mass 99 g/mol. Its percentage of carbon is 24.3%. The mass of carbon in one mole is about:",
+   "options": [
+    "24 g",
+    "12 g",
+    "4 g",
+    "99 g"
+   ],
+   "correctIndex": 0,
+   "back": "24 g",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Empirical formulas always equal molecular formulas.",
+   "back": "False",
+   "explanation": "Not for compounds where n > 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molecular formula = n × empirical formula.",
+   "back": "True",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The empirical formula of C₂H₂ is ______.",
+   "back": "CH",
+   "explanation": "Simplest ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "n for CH₃O with molar mass 62.07 g/mol is ______.",
+   "back": "2",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between an empirical and a molecular formula?",
+   "back": "The empirical formula is the simplest ratio of atoms; the molecular formula is the actual number of atoms in a molecule (a whole-number multiple of the empirical formula).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the steps to find an empirical formula from percentages.",
+   "back": "Convert % to grams, divide each by atomic mass to get moles, divide by the smallest, and convert to whole numbers.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the molecular formula of a compound with empirical formula CH₃O and molar mass 62.07 g/mol.",
+   "back": "C₂H₆O₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the molecular formula of 92.3% C, molar mass 78.1 g/mol.",
+   "back": "C₆H₆ (empirical CH, n = 6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must you divide by the smallest mole value?",
+   "back": "To give the simplest whole-number ratio.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an empirical formula?",
+   "back": "The simplest whole-number ratio of atoms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is n?",
+   "back": "Molecular mass ÷ empirical formula mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first step to find an empirical formula from percentages?",
+   "back": "Assume 100 g and convert % to grams.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do you divide the grams by?",
+   "back": "Atomic mass to get moles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What gives whole numbers?",
+   "back": "Dividing by the smallest mole value, then scaling.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular formula of a compound whose empirical formula is NO₂ and molar mass 92 is:",
+   "options": [
+    "N₃O₆",
+    "N₂O₂",
+    "NO₂",
+    "N₂O₄"
+   ],
+   "correctIndex": 3,
+   "back": "N₂O₄",
+   "explanation": "Empirical mass 46; n = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of Na₂O₂ is:",
+   "options": [
+    "Na₂O",
+    "NaO",
+    "Na₂O₂",
+    "NaO₂"
+   ],
+   "correctIndex": 1,
+   "back": "NaO",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of 40% C, 6.7% H and 53.3% O has empirical formula:",
+   "options": [
+    "CHO",
+    "C₂H₂O",
+    "CH₄O",
+    "CH₂O"
+   ],
+   "correctIndex": 3,
+   "back": "CH₂O",
+   "explanation": "Moles: 3.33, 6.65, 3.33 → 1:2:1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound with empirical formula CH₂O and molar mass 180 has molecular formula:",
+   "options": [
+    "C₃H₆O₃",
+    "CH₂O",
+    "C₂H₄O₂",
+    "C₆H₁₂O₆"
+   ],
+   "correctIndex": 3,
+   "back": "C₆H₁₂O₆",
+   "explanation": "Empirical mass 30; n = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percentages can be used directly as masses in grams if the sample is 100 g.",
+   "back": "True",
+   "explanation": "Standard method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An empirical mass of 30 and molar mass 60 give n = ______.",
+   "back": "2",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of C₆H₁₂O₆ is:",
+   "options": [
+    "C₂H₄O₂",
+    "C₃H₆O₃",
+    "C₆H₁₂O₆",
+    "CH₂O"
+   ],
+   "correctIndex": 3,
+   "back": "CH₂O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of C₂H₄ is:",
+   "options": [
+    "CH",
+    "CH₂",
+    "C₂H₂",
+    "C₂H₄"
+   ],
+   "correctIndex": 1,
+   "back": "CH₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula of N₂O₄ is:",
+   "options": [
+    "NO₂",
+    "N₂O",
+    "N₂O₄",
+    "NO"
+   ],
+   "correctIndex": 0,
+   "back": "NO₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of 75% C and 25% H has empirical formula:",
+   "options": [
+    "C₂H₂",
+    "CH₃",
+    "CH₄",
+    "CH₂"
+   ],
+   "correctIndex": 2,
+   "back": "CH₄",
+   "explanation": "C 6.25 : H 25 = 1 : 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of 85.7% C and 14.3% H has empirical formula:",
+   "options": [
+    "CH₄",
+    "CH₂",
+    "C₂H₄",
+    "CH"
+   ],
+   "correctIndex": 1,
+   "back": "CH₂",
+   "explanation": "C 7.14 : H 14.3 = 1 : 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of 52.2% C, 13.0% H and 34.8% O has empirical formula:",
+   "options": [
+    "C₃H₈O",
+    "C₂H₄O",
+    "CH₃O",
+    "C₂H₆O"
+   ],
+   "correctIndex": 3,
+   "back": "C₂H₆O",
+   "explanation": "Moles 4.35 : 12.9 : 2.175 → 2 : 6 : 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Empirical formula CH and molar mass 26 g/mol give molecular formula:",
+   "options": [
+    "CH",
+    "C₄H₄",
+    "C₂H₂",
+    "C₃H₃"
+   ],
+   "correctIndex": 2,
+   "back": "C₂H₂",
+   "explanation": "n = 26/13 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Empirical formula CH₂ and molar mass 56 g/mol give molecular formula:",
+   "options": [
+    "C₂H₄",
+    "C₄H₈",
+    "C₃H₆",
+    "C₅H₁₀"
+   ],
+   "correctIndex": 1,
+   "back": "C₄H₈",
+   "explanation": "n = 56/14 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Empirical formula CH₂O and molar mass 60 g/mol give molecular formula:",
+   "options": [
+    "C₃H₆O₃",
+    "CH₂O",
+    "C₂H₄O₂",
+    "C₄H₈O₄"
+   ],
+   "correctIndex": 2,
+   "back": "C₂H₄O₂",
+   "explanation": "n = 60/30 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Empirical formula NO₂ and molar mass 46 g/mol give molecular formula:",
+   "options": [
+    "N₂O₄",
+    "N₂O₂",
+    "N₃O₆",
+    "NO₂"
+   ],
+   "correctIndex": 3,
+   "back": "NO₂",
+   "explanation": "n = 46/46 = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Empirical mass 14 and molar mass 42 give n equal to:",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An empirical formula has mass 31 and molecular mass 62. The number n is:",
+   "options": [
+    "1",
+    "4",
+    "3",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound has empirical formula equal to its molecular formula?",
+   "options": [
+    "C₂H₆O₂",
+    "C₆H₆",
+    "N₂O₄",
+    "NaCl"
+   ],
+   "correctIndex": 3,
+   "back": "NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is the empirical formula and molecular formula of ethylene?",
+   "options": [
+    "CH₂ and C₂H₄",
+    "CH₂O and C₂H₄O₂",
+    "CH and C₂H₂",
+    "C and C₂"
+   ],
+   "correctIndex": 0,
+   "back": "CH₂ and C₂H₄",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage composition of water: oxygen by mass is about:",
+   "options": [
+    "88.9%",
+    "50%",
+    "33%",
+    "11.1%"
+   ],
+   "correctIndex": 0,
+   "back": "88.9%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sample of 10 g of compound has 4 g of C. The percentage of C is:",
+   "options": [
+    "60%",
+    "40%",
+    "4%",
+    "10%"
+   ],
+   "correctIndex": 1,
+   "back": "40%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To convert percentages to moles, you first assume a sample of:",
+   "options": [
+    "100 g",
+    "1 mol",
+    "1 L",
+    "10 mg"
+   ],
+   "correctIndex": 0,
+   "back": "100 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mole ratio from the percentages is found by dividing each mass by:",
+   "options": [
+    "Its atomic mass",
+    "Avogadro’s number",
+    "Its molar mass",
+    "Its density"
+   ],
+   "correctIndex": 0,
+   "back": "Its atomic mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rounding moles too early can cause:",
+   "options": [
+    "A wrong whole-number ratio",
+    "Exact answers",
+    "Higher density",
+    "No error"
+   ],
+   "correctIndex": 0,
+   "back": "A wrong whole-number ratio",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An empirical formula can have a fraction in its subscripts.",
+   "back": "False",
+   "explanation": "Subscripts must be whole numbers.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "summary": "Mechanism of photosynthesis. Photosynthesis has two linked stages. The light reaction (light-dependent) takes place in the grana, where chlorophyll in photosystems absorbs light mainly in the blue and red ranges. Light splits water molecules into H⁺ and O₂ (photolysis); the O₂ is released through the stomata. Excited electrons pass down the electron transport system and generate high-energy ATP. The ATP and H⁺ from the light reaction are used in the stroma. The dark reaction (light-independent) occurs in the stroma, where CO₂ is fixed (carbon fixation) using ATP and H⁺, and glucose is the immediate product. Overall: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in sunlight with chlorophyll. Activity 2.13 asks about the source of oxygen, the reactants and products, and the importance of water.",
+ "keyPoints": [
+  "Light reaction in the grana: photolysis of water releases O₂.",
+  "Electron transport produces ATP.",
+  "Dark reaction in the stroma fixes CO₂ into glucose.",
+  "Overall equation: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Mechanism of photosynthesis. Photosynthesis has two linked stages. The light reaction (light-dependent) takes place in the grana, where chlorophyll in photosystems absorbs light mainly in the blue and red ranges. Light splits water molecules into H⁺ and O₂ (photolysis); the O₂ is released through the stomata. Excited electrons pass down the electron transport system and generate high-energy ATP. The ATP and H⁺ from the light reaction are used in the stroma. The dark reaction (light-independent) occurs in the stroma, where CO₂ is fixed (carbon fixation) using ATP and H⁺, and glucose is the immediate product. Overall: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in sunlight with chlorophyll. Activity 2.13 asks about the source of oxygen, the reactants and products, and the importance of water."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The light reaction of photosynthesis takes place in the:",
+   "options": [
+    "stroma",
+    "root hairs",
+    "cuticle",
+    "grana"
+   ],
+   "correctIndex": 3,
+   "back": "grana",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dark reaction takes place in the:",
+   "options": [
+    "stroma",
+    "epidermis",
+    "grana",
+    "cuticle"
+   ],
+   "correctIndex": 0,
+   "back": "stroma",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The light reaction is also called the:",
+   "options": [
+    "carbon fixation stage",
+    "light-dependent stage",
+    "light-independent stage",
+    "photolysis stage only"
+   ],
+   "correctIndex": 1,
+   "back": "light-dependent stage",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The dark reaction is also called the:",
+   "options": [
+    "photolysis stage",
+    "electron stage",
+    "light-dependent stage",
+    "light-independent stage"
+   ],
+   "correctIndex": 3,
+   "back": "light-independent stage",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photolysis is the:",
+   "options": [
+    "breaking of glucose",
+    "making of starch",
+    "splitting of water molecules by light",
+    "burning of food"
+   ],
+   "correctIndex": 2,
+   "back": "splitting of water molecules by light",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "During photolysis water is split into:",
+   "options": [
+    "CO₂ and H₂",
+    "glucose and O₂",
+    "N₂ and O₂",
+    "H⁺ and O₂"
+   ],
+   "correctIndex": 3,
+   "back": "H⁺ and O₂",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxygen from photosynthesis is:",
+   "options": [
+    "used up in the chloroplast",
+    "released through leaf stomata",
+    "turned into starch",
+    "stored in the root"
+   ],
+   "correctIndex": 1,
+   "back": "released through leaf stomata",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The source of the oxygen released in photosynthesis is:",
+   "options": [
+    "glucose",
+    "carbon dioxide",
+    "water",
+    "chlorophyll"
+   ],
+   "correctIndex": 2,
+   "back": "water",
+   "explanation": "Activity 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons excited in chlorophyll pass down the electron transport system to produce:",
+   "options": [
+    "starch",
+    "ATP",
+    "protein",
+    "DNA"
+   ],
+   "correctIndex": 1,
+   "back": "ATP",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ATP and H⁺ from the light reaction are used in the:",
+   "options": [
+    "root cap",
+    "cuticle",
+    "stroma",
+    "vacuole"
+   ],
+   "correctIndex": 2,
+   "back": "stroma",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon fixation means:",
+   "options": [
+    "O₂ is released",
+    "CO₂ is combined into organic compounds",
+    "water is split",
+    "ATP is broken down"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂ is combined into organic compounds",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The immediate result of the dark reaction is:",
+   "options": [
+    "glucose (a carbohydrate)",
+    "oxygen",
+    "water",
+    "carbon dioxide"
+   ],
+   "correctIndex": 0,
+   "back": "glucose (a carbohydrate)",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The overall equation of photosynthesis is:",
+   "options": [
+    "O₂ + H₂O → CO₂",
+    "6CO₂ → 6O₂",
+    "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+    "C₆H₁₂O₆ → 6CO₂ + 6H₂O"
+   ],
+   "correctIndex": 2,
+   "back": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the overall equation, the reactants are:",
+   "options": [
+    "glucose and oxygen",
+    "oxygen and nitrogen",
+    "starch and water",
+    "carbon dioxide and water"
+   ],
+   "correctIndex": 3,
+   "back": "carbon dioxide and water",
+   "explanation": "Activity 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the overall equation, the products are:",
+   "options": [
+    "ATP and H⁺",
+    "nitrogen and water",
+    "carbon dioxide and water",
+    "glucose and oxygen"
+   ],
+   "correctIndex": 3,
+   "back": "glucose and oxygen",
+   "explanation": "Activity 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water is important because it:",
+   "options": [
+    "is split in photolysis to release oxygen and give H⁺",
+    "is stored as starch",
+    "cools the leaf only",
+    "is a fuel"
+   ],
+   "correctIndex": 0,
+   "back": "is split in photolysis to release oxygen and give H⁺",
+   "explanation": "Activity 2.13.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The dark reaction can occur without light as long as:",
+   "options": [
+    "there is no stroma",
+    "there is no water",
+    "ATP and H⁺ from the light reaction are supplied",
+    "there is no CO₂"
+   ],
+   "correctIndex": 2,
+   "back": "ATP and H⁺ from the light reaction are supplied",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Chlorophyll absorbs sunlight maximally in the:",
+   "options": [
+    "blue and red range",
+    "infrared only",
+    "green range",
+    "yellow range only"
+   ],
+   "correctIndex": 0,
+   "back": "blue and red range",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photosystems and electron transport systems are organised in the:",
+   "options": [
+    "root hairs",
+    "grana",
+    "pith",
+    "cuticle"
+   ],
+   "correctIndex": 1,
+   "back": "grana",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “photochemical reaction”?",
+   "options": [
+    "a reaction driven by heat only",
+    "a reaction with no energy",
+    "a chemical reaction driven by light",
+    "a reaction in the root"
+   ],
+   "correctIndex": 2,
+   "back": "a chemical reaction driven by light",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzymatic reaction”?",
+   "options": [
+    "a reaction in water only",
+    "a reaction catalysed by enzymes",
+    "a reaction that splits atoms",
+    "a reaction in sunlight only"
+   ],
+   "correctIndex": 1,
+   "back": "a reaction catalysed by enzymes",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron transport system”?",
+   "options": [
+    "a chain that makes seeds",
+    "a chain that carries water",
+    "a chain that passes electrons to make ATP",
+    "a chain that carries sugar only"
+   ],
+   "correctIndex": 2,
+   "back": "a chain that passes electrons to make ATP",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “high-energy ATP”?",
+   "options": [
+    "a root hormone",
+    "a mineral",
+    "an energy carrier made in the light reaction",
+    "a type of cell wall"
+   ],
+   "correctIndex": 2,
+   "back": "an energy carrier made in the light reaction",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The light reaction takes place in the grana.",
+   "back": "True",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dark reaction requires light to occur.",
+   "back": "False",
+   "explanation": "It occurs in the absence of light if ATP and H⁺ are supplied.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Photolysis releases oxygen.",
+   "back": "True",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glucose is the immediate result of the dark reaction.",
+   "back": "True",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The overall equation releases carbon dioxide as a product.",
+   "back": "False",
+   "explanation": "CO₂ is a reactant; O₂ is released.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The light reaction is in the ______.",
+   "back": "grana",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The dark reaction is in the ______.",
+   "back": "stroma",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Photolysis splits ______ molecules.",
+   "back": "water",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Carbon dioxide is fixed in the ______ reaction.",
+   "back": "dark",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the source of the oxygen released in photosynthesis?",
+   "back": "water, split during photolysis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the overall equation of photosynthesis.",
+   "back": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in sunlight with chlorophyll).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is water important for the air we breathe?",
+   "back": "photolysis of water releases the oxygen in the air.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the immediate product of the dark reaction?",
+   "back": "glucose.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is photolysis?",
+   "back": "splitting of water by light.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is carbon fixation?",
+   "back": "the combining of CO₂ into organic compounds in the dark reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the light reaction?",
+   "back": "the light-dependent stage in the grana producing ATP and O₂.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the dark reaction?",
+   "back": "the light-independent stage in the stroma producing glucose.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “light-independent”?",
+   "options": [
+    "needs light always",
+    "is in the cuticle",
+    "is in the root",
+    "does not need light directly"
+   ],
+   "correctIndex": 3,
+   "back": "does not need light directly",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “glucose”?",
+   "options": [
+    "a fat",
+    "a pigment",
+    "a simple sugar made by photosynthesis",
+    "a protein"
+   ],
+   "correctIndex": 2,
+   "back": "a simple sugar made by photosynthesis",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stomata” in relation to oxygen?",
+   "options": [
+    "the storage of water",
+    "the entrance for sunlight",
+    "the exit for oxygen from the leaf",
+    "the production of ATP"
+   ],
+   "correctIndex": 2,
+   "back": "the exit for oxygen from the leaf",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “photosystem”?",
+   "options": [
+    "a flower part",
+    "a seed coat",
+    "a root structure",
+    "a light-absorbing unit of chlorophyll in the grana"
+   ],
+   "correctIndex": 3,
+   "back": "a light-absorbing unit of chlorophyll in the grana",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “H⁺ ion”?",
+   "options": [
+    "a salt crystal",
+    "a sugar molecule",
+    "an electron in a metal",
+    "a proton used in the dark reaction"
+   ],
+   "correctIndex": 3,
+   "back": "a proton used in the dark reaction",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sub reactions”?",
+   "options": [
+    "the two stages that make up photosynthesis",
+    "the flowers and pollen",
+    "the roots and stems",
+    "the seeds and fruits"
+   ],
+   "correctIndex": 0,
+   "back": "the two stages that make up photosynthesis",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “photosynthesis as a sum of two reactions”?",
+   "options": [
+    "pollination plus fertilisation",
+    "light plus water only",
+    "light reaction plus dark reaction",
+    "dark plus soil only"
+   ],
+   "correctIndex": 2,
+   "back": "light reaction plus dark reaction",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The light reaction produces ATP and H⁺ for the:",
+   "options": [
+    "cuticle",
+    "pollen",
+    "light reaction only",
+    "dark reaction"
+   ],
+   "correctIndex": 3,
+   "back": "dark reaction",
+   "explanation": "Section 2.7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The stroma is the fluid of the:",
+   "options": [
+    "cuticle",
+    "vacuole",
+    "chloroplast",
+    "root"
+   ],
+   "correctIndex": 2,
+   "back": "chloroplast",
+   "explanation": "Figure 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The light reaction produces O₂.",
+   "back": "True",
+   "explanation": "Photolysis of water.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "summary": "Molality is moles of solute per kilogram of solvent, m = mol/kg. It is based on masses, so it does not change with temperature, and masses are additive. For dilute aqueous solutions, molality and molarity are nearly the same because 1 L of water is about 1 kg. Example 2.10: 32.0 g CaCl₂ in 0.271 kg water gives 1.06 m.",
+ "keyPoints": [
+  "m = moles of solute ÷ kg of solvent.",
+  "Uses solvent mass, not solution volume.",
+  "Temperature independent.",
+  "Example: 1.06 m CaCl₂."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "A concentration that does not depend on volume, so it stays fixed as temperature changes. This matters for physical-property work."
+  },
+  {
+   "heading": "Definition",
+   "body": "Molality (m) = amount of solute (mol) ÷ mass of solvent (kg) (Equation 2.13). Note it uses solvent, not solution."
+  },
+  {
+   "heading": "Advantages over molarity",
+   "body": "Molal solutions are based on masses, which do not change with temperature. Masses add exactly on mixing."
+  },
+  {
+   "heading": "Example 2.10",
+   "body": "CaCl₂ (111 g/mol): 32.0 g ÷ 111 g/mol = 0.288 mol. Solvent 271 g = 0.271 kg. Molality = 0.288/0.271 = 1.06 m."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using solution mass instead of solvent mass. 2. Forgetting to convert grams of solvent to kilograms. 3. Confusing m (molality) with M (molarity)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Molality is:",
+   "options": [
+    "Grams per litre",
+    "Percent by mass",
+    "Moles of solute per kilogram of solvent",
+    "Moles per litre of solution"
+   ],
+   "correctIndex": 2,
+   "back": "Moles of solute per kilogram of solvent",
+   "explanation": "Equation 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality is measured in:",
+   "options": [
+    "%",
+    "mol/kg (m)",
+    "g/mol",
+    "mol/L"
+   ],
+   "correctIndex": 1,
+   "back": "mol/kg (m)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality uses the mass of:",
+   "options": [
+    "Solvent",
+    "Volume",
+    "Solution",
+    "Solute only"
+   ],
+   "correctIndex": 0,
+   "back": "Solvent",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality is preferred over molarity when:",
+   "options": [
+    "Solutions are gases",
+    "Solutes are liquids",
+    "Temperature may change",
+    "Temperature is constant"
+   ],
+   "correctIndex": 2,
+   "back": "Temperature may change",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Masses are additive, so mixing 500 g with 500 g gives:",
+   "options": [
+    "Less than 1000 g",
+    "1000 g",
+    "Variable",
+    "More than 1000 g"
+   ],
+   "correctIndex": 1,
+   "back": "1000 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For water, 1 L has a mass of about:",
+   "options": [
+    "1 kg",
+    "1 mg",
+    "1 g",
+    "10 kg"
+   ],
+   "correctIndex": 0,
+   "back": "1 kg",
+   "explanation": "Makes molality and molarity nearly equal for dilute aqueous solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.10: 32.0 g CaCl₂ (111 g/mol) in 271 g water. Molality is:",
+   "options": [
+    "0.12 m",
+    "0.32 m",
+    "1.06 m",
+    "11.8 m"
+   ],
+   "correctIndex": 2,
+   "back": "1.06 m",
+   "explanation": "(32.0/111)/0.271 = 1.06 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 1 mol solute in 1 kg water is:",
+   "options": [
+    "2 m",
+    "1 m",
+    "1 M",
+    "0.5 m"
+   ],
+   "correctIndex": 1,
+   "back": "1 m",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 0.5 mol solute in 250 g water is:",
+   "options": [
+    "4 m",
+    "0.25 m",
+    "0.5 m",
+    "2 m"
+   ],
+   "correctIndex": 3,
+   "back": "2 m",
+   "explanation": "0.5 mol / 0.25 kg = 2 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of solute for 2 m in 0.5 kg solvent is:",
+   "options": [
+    "0.25 mol",
+    "4 mol",
+    "2 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of water for 1 m solution with 0.5 mol solute is:",
+   "options": [
+    "5 kg",
+    "5 g",
+    "500 g",
+    "50 g"
+   ],
+   "correctIndex": 2,
+   "back": "500 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality does not change with:",
+   "options": [
+    "Solute amount",
+    "Pressure only",
+    "Solvent mass",
+    "Temperature"
+   ],
+   "correctIndex": 3,
+   "back": "Temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality is a ratio of:",
+   "options": [
+    "Moles of solute to mass of solvent",
+    "Moles to moles",
+    "Mass to volume",
+    "Volume to mass"
+   ],
+   "correctIndex": 0,
+   "back": "Moles of solute to mass of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality is preferred for:",
+   "options": [
+    "Simple dilution",
+    "Colour matching",
+    "Titration volumes",
+    "Studies of physical properties"
+   ],
+   "correctIndex": 3,
+   "back": "Studies of physical properties",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution of 58.5 g NaCl in 1 kg water has molality:",
+   "options": [
+    "0.5 m",
+    "2 m",
+    "58.5 m",
+    "1 m"
+   ],
+   "correctIndex": 3,
+   "back": "1 m",
+   "explanation": "58.5/58.5 = 1 mol per kg.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality and molarity are nearly the same for:",
+   "options": [
+    "Molten salts",
+    "Pure solids",
+    "Concentrated gases",
+    "Dilute aqueous solutions"
+   ],
+   "correctIndex": 3,
+   "back": "Dilute aqueous solutions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molality includes the solvent mass only.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molality changes when the solution is heated.",
+   "back": "False",
+   "explanation": "It does not, since mass is unchanged.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Masses are additive, unlike volumes.",
+   "back": "True",
+   "explanation": "Section 2.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Molality is moles of solute per kg of ______.",
+   "back": "solvent",
+   "explanation": "Equation 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molality in Example 2.10 is ______ m.",
+   "back": "1.06",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define molality.",
+   "back": "Moles of solute per kilogram of solvent.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the molality of 32.0 g CaCl₂ in 271 g water.",
+   "back": "1.06 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is molality preferred for physical-property studies?",
+   "back": "Because it uses masses, which do not change with temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many moles of solute are in 2 kg of 0.5 m solution?",
+   "back": "1 mol of solute per kg means 2 kg needs 1 mol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When are molality and molarity nearly equal?",
+   "back": "For dilute aqueous solutions, because 1 L of water is about 1 kg.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is molality?",
+   "back": "mol per kg of solvent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the unit of molality?",
+   "back": "mol/kg (m).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molality for 1 mol in 1 kg water?",
+   "back": "1 m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is molality temperature independent?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is molality based on solution volume?",
+   "back": "No.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 0.2 mol NaCl in 400 g water is:",
+   "options": [
+    "0.05 m",
+    "0.2 m",
+    "0.5 m",
+    "2 m"
+   ],
+   "correctIndex": 2,
+   "back": "0.5 m",
+   "explanation": "0.2/0.4 = 0.5 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 90 g water with 0.5 mol solute is:",
+   "options": [
+    "9 m",
+    "0.0056 m",
+    "0.5 m",
+    "5.6 m"
+   ],
+   "correctIndex": 3,
+   "back": "5.6 m",
+   "explanation": "0.5/0.09 = 5.56 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molality can be found from moles and kilograms of solvent.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 0.5 mol in 0.25 kg?",
+   "back": "2 m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 1 mol glucose (180 g/mol) in 2 kg water is:",
+   "options": [
+    "1 m",
+    "0.25 m",
+    "0.5 m",
+    "2 m"
+   ],
+   "correctIndex": 2,
+   "back": "0.5 m",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 36 g glucose in 1 kg water is:",
+   "options": [
+    "2 m",
+    "0.036 m",
+    "0.2 m",
+    "36 m"
+   ],
+   "correctIndex": 2,
+   "back": "0.2 m",
+   "explanation": "36/180 = 0.2 mol per kg.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of water needed for 0.5 mol solute at 2 m is:",
+   "options": [
+    "250 g",
+    "500 g",
+    "25 g",
+    "2.5 kg"
+   ],
+   "correctIndex": 0,
+   "back": "250 g",
+   "explanation": "0.5 mol ÷ 2 mol/kg = 0.25 kg = 250 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of solute needed for 1 kg water at 0.5 m of NaCl (58.5 g/mol) is:",
+   "options": [
+    "117 g",
+    "58.5 g",
+    "5.85 g",
+    "29.25 g"
+   ],
+   "correctIndex": 3,
+   "back": "29.25 g",
+   "explanation": "0.5 mol × 58.5 = 29.25 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 0.25 mol in 500 g of water is:",
+   "options": [
+    "0.5 m",
+    "1 m",
+    "0.25 m",
+    "2 m"
+   ],
+   "correctIndex": 0,
+   "back": "0.5 m",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality of 10 g NaOH (40 g/mol) in 250 g water is:",
+   "options": [
+    "1 m",
+    "0.1 m",
+    "4 m",
+    "0.25 m"
+   ],
+   "correctIndex": 0,
+   "back": "1 m",
+   "explanation": "0.25 mol ÷ 0.25 kg = 1 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality is based on:",
+   "options": [
+    "Volume of solution",
+    "Mass of solution",
+    "Volume of solvent",
+    "Mass of solvent"
+   ],
+   "correctIndex": 3,
+   "back": "Mass of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property stops molality from changing with temperature?",
+   "options": [
+    "Density changes",
+    "Masses do not change with temperature",
+    "Pressure changes",
+    "Volumes change"
+   ],
+   "correctIndex": 1,
+   "back": "Masses do not change with temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixing 500 g and 500 g of two solutions gives:",
+   "options": [
+    "More than 1000 g",
+    "1000 g of final mass",
+    "Less than 1000 g",
+    "No fixed mass"
+   ],
+   "correctIndex": 1,
+   "back": "1000 g of final mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molality uses kilograms of solvent.",
+   "back": "True",
+   "explanation": "Equation 2.13.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molality uses litres of solution.",
+   "back": "False",
+   "explanation": "It uses solvent mass.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For dilute aqueous solutions molality is close to molarity.",
+   "back": "True",
+   "explanation": "1 L water ≈ 1 kg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Molality is the number of moles of solute per ______ of solvent.",
+   "back": "kilogram",
+   "explanation": "Equation 2.13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate molality for 0.5 mol solute in 250 g solvent.",
+   "back": "2 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the m in molality stand for?",
+   "back": "Molal (mol/kg).",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

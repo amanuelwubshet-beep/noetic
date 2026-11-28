@@ -1,0 +1,576 @@
+{
+ "summary": "In a reaction with two reactants, the one used up first is the limiting reactant and sets the amount of product. The excess reactant remains. To find the limiting reactant, calculate the product each reactant could give and take the smaller. Example 1.32: Mg with HCl gives 0.26 mol H₂, limited by HCl.",
+ "keyPoints": [
+  "Limiting reactant: used up first; sets product.",
+  "Excess reactant: left over.",
+  "Method: product from each reactant; smallest wins.",
+  "Analogies: dancers and sandwiches."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Reactions are rarely run with exact amounts. This section explains how to decide which reactant limits the reaction and how much product forms."
+  },
+  {
+   "heading": "Analogies",
+   "body": "In the dance contest, 14 men and 9 women give 9 pairs; the women limit the pairs and 5 men are left over. In sandwich-making (2 bread + 1 cheese → 1 sandwich), 7 bread and 2 cheese give 2 sandwiches; the cheese limits and 3 bread slices are left."
+  },
+  {
+   "heading": "Definitions",
+   "body": "The limiting reactant is completely consumed first, so the reaction stops when it is used up. Excess reactants are present in amounts greater than needed for the limiting reactant. The yield is calculated using the limiting reactant and is the smallest."
+  },
+  {
+   "heading": "Example 1.32",
+   "body": "Mg + 2HCl → MgCl₂ + H₂, with 0.30 mol Mg and 0.52 mol HCl. From Mg: 0.30 mol H₂. From HCl: 0.52 ÷ 2 = 0.26 mol H₂. The smaller value is 0.26 mol, so HCl is limiting. Mg is excess: 0.30 − 0.26 = 0.04 mol remains."
+  },
+  {
+   "heading": "Method",
+   "body": "Divide each reactant’s moles by its coefficient. The smallest value identifies the limiting reactant. Then calculate the product from that reactant."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Choosing the reactant with fewer grams instead of fewer moles-per-coefficient. 2. Forgetting to divide by coefficients. 3. Using the excess reactant to calculate the yield. 4. Forgetting to leave excess reactant in the calculation of unused amounts."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The limiting reactant is:",
+   "options": [
+    "The reactant left over",
+    "The solvent",
+    "The reactant completely consumed first, which limits the product",
+    "The catalyst"
+   ],
+   "correctIndex": 2,
+   "back": "The reactant completely consumed first, which limits the product",
+   "explanation": "Section 1.6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The excess reactant is:",
+   "options": [
+    "The reactant present in more than the amount needed",
+    "The catalyst",
+    "The product",
+    "The limiting reactant"
+   ],
+   "correctIndex": 0,
+   "back": "The reactant present in more than the amount needed",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The amount of product is determined by:",
+   "options": [
+    "The excess reactant",
+    "The limiting reactant",
+    "The solvent",
+    "The temperature alone"
+   ],
+   "correctIndex": 1,
+   "back": "The limiting reactant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the dance contest analogy, 14 men and 9 women give how many pairs?",
+   "options": [
+    "23 pairs",
+    "5 pairs",
+    "14 pairs",
+    "9 pairs"
+   ],
+   "correctIndex": 3,
+   "back": "9 pairs",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the dance contest, the women are the:",
+   "options": [
+    "Solvent",
+    "Limiting group",
+    "Catalyst",
+    "Excess group"
+   ],
+   "correctIndex": 1,
+   "back": "Limiting group",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the dance contest, the men left without partners are:",
+   "options": [
+    "14",
+    "9",
+    "5",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the sandwich analogy (2 bread + 1 cheese → 1 sandwich), 7 bread and 2 cheese make:",
+   "options": [
+    "2 sandwiches",
+    "7 sandwiches",
+    "3 sandwiches",
+    "1 sandwich"
+   ],
+   "correctIndex": 0,
+   "back": "2 sandwiches",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the sandwich analogy, the excess ingredient is:",
+   "options": [
+    "Both equal",
+    "Bread (3 slices left over)",
+    "Neither",
+    "Cheese"
+   ],
+   "correctIndex": 1,
+   "back": "Bread (3 slices left over)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The yield of product is calculated using:",
+   "options": [
+    "The limiting reactant",
+    "The average of both",
+    "The solvent",
+    "The excess reactant"
+   ],
+   "correctIndex": 0,
+   "back": "The limiting reactant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg + 2HCl → MgCl₂ + H₂, 0.30 mol Mg and 0.52 mol HCl. HCl gives H₂ of:",
+   "options": [
+    "0.26 mol",
+    "0.15 mol",
+    "0.52 mol",
+    "0.30 mol"
+   ],
+   "correctIndex": 0,
+   "back": "0.26 mol",
+   "explanation": "0.52 ÷ 2 = 0.26 mol H₂.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same reaction, Mg would give H₂ of:",
+   "options": [
+    "0.52 mol",
+    "0.30 mol",
+    "0.15 mol",
+    "0.26 mol"
+   ],
+   "correctIndex": 1,
+   "back": "0.30 mol",
+   "explanation": "1 mol Mg gives 1 mol H₂.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.32, the limiting reactant is:",
+   "options": [
+    "Mg",
+    "HCl",
+    "MgCl₂",
+    "H₂"
+   ],
+   "correctIndex": 1,
+   "back": "HCl",
+   "explanation": "HCl gives the smaller H₂ yield (0.26 mol).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.32, the excess reactant is:",
+   "options": [
+    "Water",
+    "Magnesium (0.04 mol left)",
+    "HCl",
+    "H₂"
+   ],
+   "correctIndex": 1,
+   "back": "Magnesium (0.04 mol left)",
+   "explanation": "0.30 − 0.26 = 0.04 mol Mg in excess (uses 0.26 mol).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The amount of Mg left unreacted in Example 1.32 is:",
+   "options": [
+    "0.52 mol",
+    "0.30 mol",
+    "0.26 mol",
+    "0.04 mol"
+   ],
+   "correctIndex": 3,
+   "back": "0.04 mol",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "To find the limiting reactant, you must:",
+   "options": [
+    "Calculate the product yield from each reactant and take the smallest",
+    "Add the amounts together",
+    "Ignore the equation",
+    "Use only the larger amount"
+   ],
+   "correctIndex": 0,
+   "back": "Calculate the product yield from each reactant and take the smallest",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best way to identify the limiting reactant?",
+   "options": [
+    "Compare the densities",
+    "Compare moles of each reactant divided by its coefficient",
+    "Compare the colour of reactants",
+    "Compare the boiling points"
+   ],
+   "correctIndex": 1,
+   "back": "Compare moles of each reactant divided by its coefficient",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a reaction 2A + 3B → products, with 4 mol A and 6 mol B, the limiting reactant is:",
+   "options": [
+    "A only",
+    "Both (4 ÷ 2 = 2 and 6 ÷ 3 = 2)",
+    "Neither",
+    "B only"
+   ],
+   "correctIndex": 1,
+   "back": "Both (4 ÷ 2 = 2 and 6 ÷ 3 = 2)",
+   "explanation": "Equal ratios mean both are used up together.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "With 5 mol A and 2 mol B in 2A + 3B, the limiting reactant is:",
+   "options": [
+    "B (2 ÷ 3 = 0.67 < 5 ÷ 2 = 2.5)",
+    "Neither",
+    "Both equally",
+    "A"
+   ],
+   "correctIndex": 0,
+   "back": "B (2 ÷ 3 = 0.67 < 5 ÷ 2 = 2.5)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When the limiting reactant is used up:",
+   "options": [
+    "The reaction speeds up",
+    "No more product can form",
+    "Products continue forming",
+    "Excess reactant reacts instead"
+   ],
+   "correctIndex": 1,
+   "back": "No more product can form",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Excess reactants are:",
+   "options": [
+    "Used up first",
+    "Always gases",
+    "Left over at the end of the reaction",
+    "The products"
+   ],
+   "correctIndex": 2,
+   "back": "Left over at the end of the reaction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The yield determined by the limiting reactant is the:",
+   "options": [
+    "Largest calculated yield",
+    "Zero",
+    "Smallest calculated yield",
+    "Average yield"
+   ],
+   "correctIndex": 2,
+   "back": "Smallest calculated yield",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The limiting reactant limits the amount of product formed.",
+   "back": "True",
+   "explanation": "Section 1.6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The excess reactant is always the one with the smaller number of moles.",
+   "back": "False",
+   "explanation": "It is the reactant with more than enough.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the sandwich analogy, the cheese is the limiting ingredient.",
+   "back": "True",
+   "explanation": "Section 1.6.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 1.32, magnesium is in excess.",
+   "back": "True",
+   "explanation": "Mg is more than needed for 0.26 mol HCl.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The product yield can be larger than the limiting reactant allows.",
+   "back": "False",
+   "explanation": "It cannot exceed what the limiting reactant allows.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The reactant completely consumed first is called the ______ reactant.",
+   "back": "limiting",
+   "explanation": "Section 1.6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 1.32, the H₂ produced is ______ mol.",
+   "back": "0.26",
+   "explanation": "Section 1.6.5 example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the dance contest with 14 men and 9 women, ______ men are left without partners.",
+   "back": "5",
+   "explanation": "Activity 1.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Reactants present in more than needed are called ______ reactants.",
+   "back": "excess",
+   "explanation": "Section 1.6.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define the limiting reactant and excess reactant.",
+   "back": "The limiting reactant is used up first and sets the product amount; the excess reactant is present in more than the needed amount.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to find the limiting reactant in Mg + 2HCl with 0.30 mol Mg and 0.52 mol HCl.",
+   "back": "Calculate the H₂ from each: Mg gives 0.30 mol, HCl gives 0.26 mol; the smaller, 0.26 mol, shows HCl is limiting.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How much magnesium is left over in Example 1.32?",
+   "back": "0.04 mol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the yield of a product?",
+   "back": "The amount formed, calculated from the limiting reactant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the excess reactant important?",
+   "back": "It shows how much of a reagent is wasted or left, which is useful for cost and safety.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the limiting reactant?",
+   "back": "The reactant that is completely consumed first.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the excess reactant?",
+   "back": "The reactant left over.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What sets the product amount?",
+   "back": "The limiting reactant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you find the limiting reactant?",
+   "back": "Compare the product each reactant could give.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the H₂ in Example 1.32?",
+   "back": "0.26 mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ with 4 mol H₂ and 1 mol O₂, which is limiting?",
+   "options": [
+    "Both",
+    "H₂",
+    "O₂ (1 ÷ 1 = 1 < 4 ÷ 2 = 2)",
+    "Neither"
+   ],
+   "correctIndex": 2,
+   "back": "O₂ (1 ÷ 1 = 1 < 4 ÷ 2 = 2)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ with 4 mol H₂ and 1 mol O₂, the water formed is:",
+   "options": [
+    "8 mol",
+    "2 mol",
+    "4 mol",
+    "1 mol"
+   ],
+   "correctIndex": 1,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The reactant with the smaller number of moles is always the limiting reactant.",
+   "back": "False",
+   "explanation": "The coefficients matter: compare moles divided by coefficient.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The excess reactant is consumed completely in the reaction.",
+   "back": "False",
+   "explanation": "Some of it remains unused.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 4NH₃ + 5O₂ → 4NO + 6H₂O with 8 mol NH₃ and 8 mol O₂, which is limiting?",
+   "options": [
+    "O₂ (8 ÷ 5 = 1.6 < 8 ÷ 4 = 2)",
+    "Both",
+    "NH₃",
+    "Neither"
+   ],
+   "correctIndex": 0,
+   "back": "O₂ (8 ÷ 5 = 1.6 < 8 ÷ 4 = 2)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Al + 3Cl₂ → 2AlCl₃ with 2 mol Al and 3 mol Cl₂, which is limiting?",
+   "options": [
+    "Cl₂",
+    "Both (1 and 1)",
+    "Neither",
+    "Al"
+   ],
+   "correctIndex": 1,
+   "back": "Both (1 and 1)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In H₂ + Cl₂ → 2HCl with 1 mol H₂ and 2 mol Cl₂, the limiting reactant is:",
+   "options": [
+    "Neither",
+    "Cl₂",
+    "Both",
+    "H₂"
+   ],
+   "correctIndex": 3,
+   "back": "H₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In H₂ + Cl₂ → 2HCl with 1 mol H₂ and 2 mol Cl₂, the HCl formed is:",
+   "options": [
+    "4 mol",
+    "2 mol",
+    "0.5 mol",
+    "1 mol"
+   ],
+   "correctIndex": 1,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The limiting reactant can be identified by comparing mole ratios from the equation.",
+   "back": "True",
+   "explanation": "Section 1.6.5 method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the H₂ limiting example result?",
+   "back": "2 mol HCl.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

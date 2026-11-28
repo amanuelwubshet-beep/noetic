@@ -1,0 +1,549 @@
+{
+ "summary": "A body can be charged by friction (rubbing, giving opposite charges), by conduction (contact with a charged body, giving the same sign), or by induction (bringing a charged body near without contact). Charging does not create charge; it transfers electrons. Charged bodies also attract neutral ones by polarising them.",
+ "keyPoints": [
+  "Friction: opposite charges on the two bodies.",
+  "Conduction: contact, same sign, weaker charge.",
+  "Induction: charge without contact.",
+  "Electrons move; the total charge is conserved."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Once you know that charge comes in two types and is conserved, the next question is how an object gets charged. This section describes three ways: rubbing, contact, and induction. Each one is a transfer of electrons, not creation of charge."
+  },
+  {
+   "heading": "Charging by friction (rubbing)",
+   "body": "When two different insulating materials are rubbed together, electrons can move from one surface to the other. The body that loses electrons becomes positive; the body that gains them becomes negative. Both bodies end with equal and opposite charges, so the total charge is zero.\n\nTypical examples: rubbing a glass rod with silk makes the glass positive; rubbing a rubber or polythene rod with fur makes it negative. Which material gains or loses electrons depends on the materials, which is why the order of materials matters."
+  },
+  {
+   "heading": "Charging by conduction (contact)",
+   "body": "Figure 4.2 shows a positively charged aluminium plate touching a neutral metal sphere. The aluminium plate has a shortage of electrons. When they touch, electrons on the sphere move towards the plate until the charge is shared. The sphere loses electrons and becomes positive.\n\nKey points: the two bodies end with the same sign of charge; each has a smaller charge than the original plate; and the sphere must be a conductor so that electrons can move freely. If the plate had been negative, electrons would have moved from the plate to the sphere, and the sphere would have become negative."
+  },
+  {
+   "heading": "Charging by induction",
+   "body": "Induction charges a body without contact. A charged body is brought close to a neutral conductor. The nearby charge pulls opposite charges towards the near side and pushes like charges to the far side. If the near side is then earthed or connected to a conductor, charge flows through the connection and the body is left with a charge of the opposite sign to the charged object. Induction explains why a charged object attracts neutral objects: even without net charge, the nearby side becomes oppositely charged and is attracted."
+  },
+  {
+   "heading": "Activity 4.2: charged pen and paper",
+   "body": "Tear paper into small pieces, charge a plastic pen by rubbing it on hair or fabric, and bring it near the pieces. Neutral pieces are attracted because they are polarised by the nearby charge. After a while they fall off, because they pick up charge from the pen and are repelled, or because the charge leaks away. A conducting sphere with a large charge makes the paper jump off, because the paper picks up charge of the same sign and is repelled. These observations are the basis of the electroscope, which detects charge (Section 4.3)."
+  },
+  {
+   "heading": "Exercise 4.3: smoke and a charged object",
+   "body": "Charge an object by friction and bring it near rising smoke. The smoke particles are neutral, but the charged object polarises them, so they are attracted and the smoke bends toward the object. This is the same mechanism as Activity 4.2."
+  },
+  {
+   "heading": "Charge is transferred, not created",
+   "body": "In every method of charging, electrons move from one body to another. The total charge of the system does not change. This follows from the conservation law in Section 4.1 and is a key check for any charging problem: the sum of the charges before and after must be the same."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking that rubbing creates charge. It transfers electrons.\n2. Thinking that conduction gives opposite signs. It gives the same sign.\n3. Forgetting that the charge is shared, so the final charge is smaller than the original.\n4. Thinking that neutral objects cannot be attracted by charged ones. Induction explains the attraction.\n5. Forgetting that conduction needs a conductor so that electrons can move."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Charging by friction (rubbing) leaves the two bodies with:",
+   "options": [
+    "The same sign of charge",
+    "No charge",
+    "Opposite signs of charge",
+    "Neutral charge"
+   ],
+   "correctIndex": 2,
+   "back": "Opposite signs of charge",
+   "explanation": "Key concept in section 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charging by conduction leaves the charged and uncharged body with:",
+   "options": [
+    "The same sign of charge, but weaker",
+    "Opposite signs",
+    "Stronger charge than the original",
+    "No charge"
+   ],
+   "correctIndex": 0,
+   "back": "The same sign of charge, but weaker",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In charging by conduction, a positively charged aluminium plate touches a neutral sphere. Electrons move:",
+   "options": [
+    "From the plate to the sphere",
+    "Only protons move",
+    "From the sphere to the plate",
+    "Nowhere"
+   ],
+   "correctIndex": 2,
+   "back": "From the sphere to the plate",
+   "explanation": "Figure 4.2: electrons migrate to the plate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After touching a positively charged plate, the neutral sphere becomes:",
+   "options": [
+    "Neutral",
+    "Charged with no sign",
+    "Negatively charged",
+    "Positively charged"
+   ],
+   "correctIndex": 3,
+   "back": "Positively charged",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.2: a charged plastic pen attracts small pieces of paper because:",
+   "options": [
+    "Pens are heavy",
+    "Paper repels charge",
+    "Paper is magnetic",
+    "Charged objects attract neutral objects by induction"
+   ],
+   "correctIndex": 3,
+   "back": "Charged objects attract neutral objects by induction",
+   "explanation": "Neutral pieces are polarised by the nearby charge and then attracted.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.2: pieces of paper fall off a charged pen after a short while because:",
+   "options": [
+    "The charge leaks away or the paper picks up charge and is repelled",
+    "The pen loses mass",
+    "Gravity is switched off",
+    "Paper becomes magnetic"
+   ],
+   "correctIndex": 0,
+   "back": "The charge leaks away or the paper picks up charge and is repelled",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.2: a paper \"jumps\" off a highly charged conducting sphere. This happens because:",
+   "options": [
+    "The paper picks up the same charge as the sphere and is repelled",
+    "It is attracted by the sphere’s weight",
+    "The sphere is neutral",
+    "It is heated"
+   ],
+   "correctIndex": 0,
+   "back": "The paper picks up the same charge as the sphere and is repelled",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.3: a charged object is brought near smoke from a wooden splint. The smoke:",
+   "options": [
+    "Turns blue",
+    "Is attracted to the charged object",
+    "Is repelled strongly",
+    "Stops rising at once"
+   ],
+   "correctIndex": 1,
+   "back": "Is attracted to the charged object",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material becomes negatively charged by rubbing with fur?",
+   "options": [
+    "Silk",
+    "Glass",
+    "Rubber or polythene",
+    "Wood"
+   ],
+   "correctIndex": 2,
+   "back": "Rubber or polythene",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Charging by friction works because:",
+   "options": [
+    "The objects are heated only",
+    "Electrons are transferred between the rubbed surfaces",
+    "Mass is converted to charge",
+    "Protons are destroyed"
+   ],
+   "correctIndex": 1,
+   "back": "Electrons are transferred between the rubbed surfaces",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes induction?",
+   "options": [
+    "Contact transfers charge",
+    "A charge is set up on a nearby neutral object without contact",
+    "Heating creates charge",
+    "Light creates charge"
+   ],
+   "correctIndex": 1,
+   "back": "A charge is set up on a nearby neutral object without contact",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In charging by conduction, the final charge of the sphere is:",
+   "options": [
+    "Zero always",
+    "Smaller than the original charge of the plate",
+    "Negative",
+    "Larger than the plate’s charge"
+   ],
+   "correctIndex": 1,
+   "back": "Smaller than the original charge of the plate",
+   "explanation": "Charge is shared between the two bodies.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must the metal sphere be a conductor for conduction charging?",
+   "options": [
+    "So it is heavy",
+    "So it is magnetic",
+    "So that electrons can move freely over its surface",
+    "So it stays neutral"
+   ],
+   "correctIndex": 2,
+   "back": "So that electrons can move freely over its surface",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A plastic rod is rubbed with wool and becomes negative. The wool becomes:",
+   "options": [
+    "Negative",
+    "Stronger",
+    "Positive",
+    "Neutral"
+   ],
+   "correctIndex": 2,
+   "back": "Positive",
+   "explanation": "Electrons move from the wool to the rod; conservation of charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two uncharged objects are rubbed together. The total charge of the pair afterwards is:",
+   "options": [
+    "Negative",
+    "Zero",
+    "Positive",
+    "Equal to the rubbing force"
+   ],
+   "correctIndex": 1,
+   "back": "Zero",
+   "explanation": "Charge is conserved.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A glass rod with a positive charge touches a neutral metal ball. Charge is shared, so the ball becomes:",
+   "options": [
+    "Positively charged",
+    "Uncharged and magnetic",
+    "Negatively charged",
+    "Neutral"
+   ],
+   "correctIndex": 0,
+   "back": "Positively charged",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which action produces opposite charges on two bodies?",
+   "options": [
+    "Conduction between identical metal bodies",
+    "Induction with no contact",
+    "Friction or rubbing",
+    "Heating one body"
+   ],
+   "correctIndex": 2,
+   "back": "Friction or rubbing",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which action produces the same sign of charge on both bodies?",
+   "options": [
+    "Conduction",
+    "Breaking a magnet",
+    "Friction",
+    "Rubbing two insulators"
+   ],
+   "correctIndex": 0,
+   "back": "Conduction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In friction charging, the two bodies end with:",
+   "options": [
+    "Zero charge always",
+    "Equal and opposite charges",
+    "Equal and same-sign charges",
+    "Positive charges only"
+   ],
+   "correctIndex": 1,
+   "back": "Equal and opposite charges",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electroscope is used to:",
+   "options": [
+    "Measure mass",
+    "Measure temperature",
+    "Detect whether a body is charged",
+    "Generate current"
+   ],
+   "correctIndex": 2,
+   "back": "Detect whether a body is charged",
+   "explanation": "Section 4.3 later; the principle is charge detection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rubbing two objects can transfer electrons from one to the other.",
+   "back": "True",
+   "explanation": "Basis of friction charging.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charging by conduction gives the two bodies opposite charges.",
+   "back": "False",
+   "explanation": "It gives them the same sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charging by friction gives the two bodies opposite signs.",
+   "back": "True",
+   "explanation": "Key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A charged object can attract neutral pieces of paper.",
+   "back": "True",
+   "explanation": "Activity 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In charging by conduction, the metal sphere loses electrons to a positive plate.",
+   "back": "True",
+   "explanation": "Figure 4.2 text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charge is created during rubbing.",
+   "back": "False",
+   "explanation": "Charge is transferred, not created.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A conductor allows charge to move freely.",
+   "back": "True",
+   "explanation": "Conduction charging depends on this.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A neutral object is attracted to a charged object by induction.",
+   "back": "True",
+   "explanation": "Polarisation makes the attraction possible.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Charging by rubbing leaves the two bodies with ______ signs of charge.",
+   "back": "opposite",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Charging by conduction leaves both bodies with the ______ sign of charge.",
+   "back": "same",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In conduction charging of a metal sphere by a positive plate, electrons flow ______ the plate.",
+   "back": "to",
+   "explanation": "Figure 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When charge is transferred by rubbing, electrons move from one body to the ______.",
+   "back": "other",
+   "explanation": "Basic friction charging.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Charging without contact is called ______.",
+   "back": "induction",
+   "explanation": "Basic electrostatics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A material that allows electrons to flow freely is a ______.",
+   "back": "conductor",
+   "explanation": "Basic electrostatics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Neutral pieces of paper are attracted to a charged pen by ______.",
+   "back": "induction",
+   "explanation": "Activity 4.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The charge given to a neutral sphere by conduction from a positive plate is ______.",
+   "back": "positive",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe charging by rubbing in your own words.",
+   "back": "Two insulating materials are rubbed together; electrons move from one to the other, so one becomes positive and the other negative.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe charging by conduction in steps.",
+   "back": "A charged body touches a neutral conductor; electrons move to or from the neutral body until the charge is shared, so both have the same sign.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do the pieces of paper in Activity 4.2 first get attracted to the pen?",
+   "back": "A neutral piece of paper is polarised by the nearby charge, so the nearer side becomes oppositely charged and is attracted.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a charged sphere make paper jump away?",
+   "back": "The paper picks up charge of the same sign from the sphere, so it is repelled.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why conduction charging gives a weaker charge than the original.",
+   "back": "The original charge is shared between the two bodies, so each ends with less than the original charge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is charging by friction?",
+   "back": "Charging by rubbing, which transfers electrons so the two bodies have opposite charges.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is charging by conduction?",
+   "back": "Charging by contact with a charged body, leaving both bodies with the same sign.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is induction?",
+   "back": "Charging a body without contact by bringing a charged body near it.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a conductor?",
+   "back": "A material in which electrons can move freely.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What did Figure 4.2 show?",
+   "back": "A positively charged aluminium plate touching a neutral sphere, with electrons moving to the plate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material is typically charged positively by rubbing with fur?",
+   "options": [
+    "Glass rod",
+    "Plastic pen",
+    "Rubber rod",
+    "Polythene rod"
+   ],
+   "correctIndex": 0,
+   "back": "Glass rod",
+   "explanation": "Glass gives electrons to fur and becomes positive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement is true of a charged plastic pen rubbed on fabric?",
+   "options": [
+    "It has gained or lost electrons",
+    "It has no electrons left",
+    "It has created new charge",
+    "It has become a magnet"
+   ],
+   "correctIndex": 0,
+   "back": "It has gained or lost electrons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charging by induction requires the two bodies to touch.",
+   "back": "False",
+   "explanation": "Induction works without contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the charge on a body that loses electrons?",
+   "back": "Positive.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

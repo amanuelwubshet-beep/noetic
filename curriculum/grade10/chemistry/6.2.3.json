@@ -1,0 +1,607 @@
+{
+ "summary": "The IUPAC system names alkanes systematically: the longest chain gives the parent name (meth-, eth-, prop-, but-, pent-, hex-, hept-, oct-, non-, dec-) ending in -ane, and substituents are given numbers. Lower members also have common names: n- (straight chain), iso- (CH₃ on the second-to-last carbon) and neo- (central carbon with four carbon neighbours). Examples: isobutane = 2-methylpropane, neopentane = 2,2-dimethylpropane.",
+ "keyPoints": [
+  "IUPAC: longest chain + -ane; substituent locants.",
+  "Parent names: meth, eth, prop, but, pent, hex, hept, oct, non, dec.",
+  "Common prefixes: n-, iso-, neo-.",
+  "Isobutane = 2-methylpropane."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "How alkanes are named and how structures are drawn from names."
+  },
+  {
+   "heading": "Common names",
+   "body": "n- = continuous straight chain; iso- = all carbons form a chain except the one next to the last; neo- = central carbon bonded to four other carbons."
+  },
+  {
+   "heading": "IUPAC names",
+   "body": "Choose the longest chain, name it with the alkane stem and -ane, number the chain to give substituents the lowest numbers, and name substituents (methyl, ethyl) in front."
+  },
+  {
+   "heading": "Examples",
+   "body": "Isobutane = 2-methylpropane; isopentane = 2-methylbutane; neopentane = 2,2-dimethylpropane; neohexane = 2,2-dimethylbutane."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Choosing a shorter chain as the parent. 2. Giving substituents high numbers. 3. Forgetting that IUPAC is the systematic standard."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The IUPAC system is used to:",
+   "options": [
+    "Weigh molecules",
+    "Measure density",
+    "Count atoms",
+    "Name organic compounds systematically"
+   ],
+   "correctIndex": 3,
+   "back": "Name organic compounds systematically",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix n- in a common name means:",
+   "options": [
+    "New",
+    "Neutral",
+    "Nitrogen",
+    "Normal (straight) chain"
+   ],
+   "correctIndex": 3,
+   "back": "Normal (straight) chain",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix iso- in a common name means:",
+   "options": [
+    "The chain with a CH₃ on the second-to-last carbon",
+    "A double bond",
+    "A ring",
+    "An ion"
+   ],
+   "correctIndex": 0,
+   "back": "The chain with a CH₃ on the second-to-last carbon",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix neo- in a common name means:",
+   "options": [
+    "The central carbon bonded to four other carbons",
+    "An ionic site",
+    "A double bond",
+    "A triple bond"
+   ],
+   "correctIndex": 0,
+   "back": "The central carbon bonded to four other carbons",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Isobutane has the name in IUPAC as:",
+   "options": [
+    "Pentane",
+    "Butane",
+    "2-methylpropane",
+    "Propene"
+   ],
+   "correctIndex": 2,
+   "back": "2-methylpropane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Neopentane is:",
+   "options": [
+    "Pentane",
+    "Butane",
+    "Hexane",
+    "2,2-dimethylpropane"
+   ],
+   "correctIndex": 3,
+   "back": "2,2-dimethylpropane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for CH₃CH₂CH₂CH₃ is:",
+   "options": [
+    "Pentane",
+    "Propane",
+    "Butane",
+    "Ethane"
+   ],
+   "correctIndex": 2,
+   "back": "Butane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for CH₃CH₂CH₃ is:",
+   "options": [
+    "Ethane",
+    "Propane",
+    "Butane",
+    "Methane"
+   ],
+   "correctIndex": 1,
+   "back": "Propane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An alkyl group from methane is:",
+   "options": [
+    "Vinyl",
+    "Methyl (–CH₃)",
+    "Ethyl",
+    "Propyl"
+   ],
+   "correctIndex": 1,
+   "back": "Methyl (–CH₃)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An alkyl group from ethane is:",
+   "options": [
+    "Ethyl (–C₂H₅)",
+    "Methyl",
+    "Propyl",
+    "Butyl"
+   ],
+   "correctIndex": 0,
+   "back": "Ethyl (–C₂H₅)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In IUPAC naming, the longest carbon chain is:",
+   "options": [
+    "A ring",
+    "Ignored",
+    "Always two carbons",
+    "The parent chain"
+   ],
+   "correctIndex": 3,
+   "back": "The parent chain",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Substituent groups in IUPAC names are given:",
+   "options": [
+    "Letters only",
+    "Lowest possible numbers",
+    "Random numbers",
+    "Highest numbers"
+   ],
+   "correctIndex": 1,
+   "back": "Lowest possible numbers",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2-methylbutane, the methyl group is on carbon:",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of carbon atoms in “pent-” is:",
+   "options": [
+    "Five",
+    "Three",
+    "Six",
+    "Four"
+   ],
+   "correctIndex": 0,
+   "back": "Five",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of carbon atoms in “hex-” is:",
+   "options": [
+    "Four",
+    "Seven",
+    "Five",
+    "Six"
+   ],
+   "correctIndex": 3,
+   "back": "Six",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of carbon atoms in “oct-” is:",
+   "options": [
+    "Nine",
+    "Seven",
+    "Eight",
+    "Six"
+   ],
+   "correctIndex": 2,
+   "back": "Eight",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name ending for alkanes is:",
+   "options": [
+    "-ene",
+    "-ane",
+    "-ol",
+    "-yne"
+   ],
+   "correctIndex": 1,
+   "back": "-ane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for CH₄ is:",
+   "options": [
+    "Butane",
+    "Methane",
+    "Propane",
+    "Ethane"
+   ],
+   "correctIndex": 1,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for C₂H₆ is:",
+   "options": [
+    "Ethene",
+    "Ethane",
+    "Methane",
+    "Ethyne"
+   ],
+   "correctIndex": 1,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The structure of 2-methylpropane is:",
+   "options": [
+    "C₂H₆",
+    "CH₄",
+    "CH₃CH₂CH₃",
+    "(CH₃)₂CHCH₃"
+   ],
+   "correctIndex": 3,
+   "back": "(CH₃)₂CHCH₃",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a correct name for CH₃CH(CH₃)CH₂CH₃?",
+   "options": [
+    "Pentane",
+    "2-methylbutane",
+    "Isopentane only",
+    "2-methylpentane"
+   ],
+   "correctIndex": 1,
+   "back": "2-methylbutane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which name describes a straight chain of six carbons?",
+   "options": [
+    "Neohexane",
+    "Isohexane",
+    "Hexene",
+    "Hexane"
+   ],
+   "correctIndex": 3,
+   "back": "Hexane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The prefix n- indicates a continuous straight chain.",
+   "back": "True",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IUPAC names must always use common names.",
+   "back": "False",
+   "explanation": "IUPAC is the systematic system.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Neo- indicates a central carbon with four carbon neighbours.",
+   "back": "True",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The prefix ______ indicates a straight carbon chain.",
+   "back": "n-",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In IUPAC names, the parent alkane ends in ______.",
+   "back": "-ane",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the structural formula of 2-methylpropane.",
+   "back": "(CH₃)₂CHCH₃ (isobutane).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the IUPAC name of neopentane.",
+   "back": "2,2-dimethylpropane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we need IUPAC names?",
+   "back": "To name compounds systematically so every chemist can identify the same structure.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What do the common prefixes n-, iso- and neo- mean?",
+   "back": "n-: straight chain; iso-: CH₃ on the second-to-last carbon; neo-: central carbon bonded to four carbons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is isobutane’s IUPAC name?",
+   "back": "2-methylpropane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is isopentane’s IUPAC name?",
+   "back": "2-methylbutane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is neohexane’s IUPAC name?",
+   "back": "2,2-dimethylbutane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a methyl group?",
+   "back": "–CH₃.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the parent chain?",
+   "back": "The longest carbon chain.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which name fits a 5-carbon straight alkane?",
+   "options": [
+    "Hexane",
+    "Butane",
+    "Propane",
+    "Pentane"
+   ],
+   "correctIndex": 3,
+   "back": "Pentane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which fits a 3-carbon alkane?",
+   "options": [
+    "Ethane",
+    "Pentane",
+    "Butane",
+    "Propane"
+   ],
+   "correctIndex": 3,
+   "back": "Propane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which fits a 7-carbon alkane?",
+   "options": [
+    "Hexane",
+    "Heptane",
+    "Nonane",
+    "Octane"
+   ],
+   "correctIndex": 1,
+   "back": "Heptane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which fits a 9-carbon alkane?",
+   "options": [
+    "Nonane",
+    "Heptane",
+    "Decane",
+    "Octane"
+   ],
+   "correctIndex": 0,
+   "back": "Nonane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which fits a 10-carbon alkane?",
+   "options": [
+    "Dodecane",
+    "Decane",
+    "Undecane",
+    "Nonane"
+   ],
+   "correctIndex": 1,
+   "back": "Decane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Isopentane is 2-methylbutane.",
+   "back": "True",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "2-methylpropane and isobutane are the same compound.",
+   "back": "True",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 2-methylbutane commonly called?",
+   "back": "Isopentane.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The parent name for six carbons is:",
+   "options": [
+    "Pentane",
+    "Hexene",
+    "Heptane",
+    "Hexane"
+   ],
+   "correctIndex": 3,
+   "back": "Hexane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The parent name for four carbons is:",
+   "options": [
+    "Propane",
+    "Butane",
+    "Pentane",
+    "Ethane"
+   ],
+   "correctIndex": 1,
+   "back": "Butane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "2,3-dimethylbutane has how many methyl groups?",
+   "options": [
+    "Two",
+    "Four",
+    "One",
+    "Three"
+   ],
+   "correctIndex": 0,
+   "back": "Two",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a name like 2-methylpentane, the number 2 indicates:",
+   "options": [
+    "The position of the methyl group",
+    "The molar mass",
+    "The number of carbons",
+    "The number of bonds"
+   ],
+   "correctIndex": 0,
+   "back": "The position of the methyl group",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which name corresponds to CH₃CH₂CH(CH₃)CH₃?",
+   "options": [
+    "2-methylbutane",
+    "Isohexane",
+    "Pentane",
+    "2-ethylpropane"
+   ],
+   "correctIndex": 0,
+   "back": "2-methylbutane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Numbers in IUPAC names indicate substituent positions.",
+   "back": "True",
+   "explanation": "Section 6.2.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

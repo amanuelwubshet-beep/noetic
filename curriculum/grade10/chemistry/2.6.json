@@ -1,0 +1,593 @@
+{
+ "summary": "In solution, a reaction is solved by converting volumes and molarities into moles (n = MV), applying the mole ratio from the balanced equation, and converting back to the required unit. Example 2.19 shows equal volumes of 0.104 M H₂SO₄ and NaOH require 0.208 M NaOH; Example 2.20 shows 45 mL of 0.63 M Mg(NO₃)₂ gives 1.65 g of Mg(OH)₂.",
+ "keyPoints": [
+  "MV = n, with V in litres.",
+  "Use the mole ratio from the balanced equation.",
+  "Four steps: balance, moles, ratio, convert.",
+  "Example: 0.208 M NaOH; 1.65 g Mg(OH)₂."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Reactions in solution are solved with the mole method, with a step that converts volumes and molarities into moles."
+  },
+  {
+   "heading": "Steps",
+   "body": "1. Balance the equation. 2. Moles of one substance from molarity × litres. 3. Relate to the other using the coefficient ratio. 4. Convert to the required unit."
+  },
+  {
+   "heading": "Example 2.19: mole–mole",
+   "body": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. With equal volumes, n(NaOH) / n(H₂SO₄) = 2/1, so M(NaOH) = 2 × 0.104 = 0.208 M. The volumes cancel."
+  },
+  {
+   "heading": "Example 2.20: mole–mass",
+   "body": "2NaOH + Mg(NO₃)₂ → Mg(OH)₂ + 2NaNO₃. n(Mg(NO₃)₂) = 0.63 mol/L × 0.045 L = 0.02835 mol. Mole ratio 1 : 1 gives 0.02835 mol Mg(OH)₂. Mass = 0.02835 × 58.3 ≈ 1.65 g."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using mL instead of L in MV. 2. Forgetting the coefficient ratio (2:1 in H₂SO₄ with NaOH). 3. Confusing the reactant and product in the ratio."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In solution stoichiometry, the amount of solute is found from:",
+   "options": [
+    "n = m × V",
+    "n = V ÷ M",
+    "n = M × V",
+    "n = M ÷ V"
+   ],
+   "correctIndex": 2,
+   "back": "n = M × V",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step of a solution stoichiometry problem is to:",
+   "options": [
+    "Measure the volume",
+    "Weigh the solute",
+    "Find the density",
+    "Balance the equation"
+   ],
+   "correctIndex": 3,
+   "back": "Balance the equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Coefficients in a balanced equation indicate:",
+   "options": [
+    "Volume ratios only",
+    "Colour ratios",
+    "Mass ratios",
+    "Mole ratios"
+   ],
+   "correctIndex": 3,
+   "back": "Mole ratios",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.19: 0.104 M H₂SO₄ reacts with NaOH (equal volumes). The NaOH concentration required is:",
+   "options": [
+    "0.052 M",
+    "0.104 M",
+    "0.208 M",
+    "0.416 M"
+   ],
+   "correctIndex": 2,
+   "back": "0.208 M",
+   "explanation": "H₂SO₄ + 2NaOH: NaOH = 2 × 0.104 M = 0.208 M.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For 0.104 M HCl with NaOH (equal volumes, 1:1), NaOH molarity required is:",
+   "options": [
+    "0.052 M",
+    "0.2 M",
+    "0.104 M",
+    "0.208 M"
+   ],
+   "correctIndex": 2,
+   "back": "0.104 M",
+   "explanation": "HCl + NaOH is 1:1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.20: 45 mL of 0.63 M Mg(NO₃)₂ gives moles:",
+   "options": [
+    "0.02835 mol",
+    "0.283 mol",
+    "0.045 mol",
+    "0.63 mol"
+   ],
+   "correctIndex": 0,
+   "back": "0.02835 mol",
+   "explanation": "0.63 × 0.045 = 0.02835 mol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.20: mass of Mg(OH)₂ (58.3 g/mol) from 0.02835 mol is:",
+   "options": [
+    "0.63 g",
+    "1.65 g",
+    "58.3 g",
+    "2.83 g"
+   ],
+   "correctIndex": 1,
+   "back": "1.65 g",
+   "explanation": "0.02835 × 58.3 ≈ 1.65 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.20, the mole ratio of Mg(NO₃)₂ to Mg(OH)₂ is:",
+   "options": [
+    "1 : 3",
+    "1 : 1",
+    "2 : 1",
+    "1 : 2"
+   ],
+   "correctIndex": 1,
+   "back": "1 : 1",
+   "explanation": "Equation: 2NaOH + Mg(NO₃)₂ → Mg(OH)₂ + 2NaNO₃.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a titration, when 25 mL of 0.1 M HCl is neutralised by NaOH of 0.1 M (1:1), the NaOH volume is:",
+   "options": [
+    "25 mL",
+    "12.5 mL",
+    "100 mL",
+    "50 mL"
+   ],
+   "correctIndex": 0,
+   "back": "25 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "25 mL of 0.1 M H₂SO₄ is neutralised by NaOH (2:1). Moles of NaOH needed are:",
+   "options": [
+    "0.1 mol",
+    "0.01 mol",
+    "0.0025 mol",
+    "0.005 mol"
+   ],
+   "correctIndex": 3,
+   "back": "0.005 mol",
+   "explanation": "0.025 L × 0.1 = 0.0025 mol H₂SO₄; NaOH = 0.005 mol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of AgCl from 50 mL of 0.1 M AgNO₃ with excess NaCl (AgCl = 143.3 g/mol) is:",
+   "options": [
+    "0.143 g",
+    "1.43 g",
+    "7.17 g",
+    "0.717 g"
+   ],
+   "correctIndex": 3,
+   "back": "0.717 g",
+   "explanation": "0.005 mol × 143.3 g/mol = 0.717 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of BaSO₄ from 100 mL of 0.05 M Na₂SO₄ (BaSO₄ = 233.4 g/mol) with excess BaCl₂ is:",
+   "options": [
+    "0.117 g",
+    "1.17 g",
+    "11.7 g",
+    "2.33 g"
+   ],
+   "correctIndex": 1,
+   "back": "1.17 g",
+   "explanation": "0.005 mol × 233.4 ≈ 1.17 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of solution from 0.2 mol in 500 mL is:",
+   "options": [
+    "0.4 M",
+    "0.1 M",
+    "2 M",
+    "0.2 M"
+   ],
+   "correctIndex": 0,
+   "back": "0.4 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 1 M NaOH needed for 0.5 mol of NaOH is:",
+   "options": [
+    "0.5 L",
+    "5 L",
+    "0.5 mL",
+    "2 L"
+   ],
+   "correctIndex": 0,
+   "back": "0.5 L",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Step 4 of solution stoichiometry is:",
+   "options": [
+    "Filter",
+    "Convert to the desired units",
+    "Balance again",
+    "Measure density"
+   ],
+   "correctIndex": 1,
+   "back": "Convert to the desired units",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solution stoichiometry combines:",
+   "options": [
+    "Volume only",
+    "Molarity and mole-ratio calculations",
+    "Colour and pH only",
+    "Density and temperature"
+   ],
+   "correctIndex": 1,
+   "back": "Molarity and mole-ratio calculations",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In MV = n, the volume must be in:",
+   "options": [
+    "m³ only",
+    "cm³",
+    "mL",
+    "Litres"
+   ],
+   "correctIndex": 3,
+   "back": "Litres",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of NaOH needed to react with 20 mL of 0.5 M HCl at 0.5 M NaOH (1:1) is:",
+   "options": [
+    "40 mL",
+    "10 mL",
+    "20 mL",
+    "5 mL"
+   ],
+   "correctIndex": 2,
+   "back": "20 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solution stoichiometry uses the mole method with molarity.",
+   "back": "True",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal volumes of equimolar 1:1 reactants react completely with each other.",
+   "back": "True",
+   "explanation": "Balanced 1:1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 2:1 mole ratio means two moles of one per mole of the other.",
+   "back": "True",
+   "explanation": "Coefficient ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Example 2.19 gives a NaOH molarity of ______ M.",
+   "back": "0.208",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Example 2.20 gives Mg(OH)₂ mass ______ g.",
+   "back": "1.65",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the four steps of solution stoichiometry.",
+   "back": "Balance the equation; find moles from volume and molarity; relate to the other substance by mole ratio; convert to the desired units.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the NaOH molarity needed for 0.104 M H₂SO₄ of equal volume.",
+   "back": "0.208 M.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mass of Mg(OH)₂ from 45 mL of 0.63 M Mg(NO₃)₂.",
+   "back": "About 1.65 g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is volume divided into litres before use in MV = n?",
+   "back": "Because molarity is in mol/L, so the product gives moles only when V is in litres.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the volumes cancel in Example 2.19.",
+   "back": "Because the volumes are equal, so the ratio of molarities equals the ratio of moles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is n = MV?",
+   "back": "Moles = molarity × litres.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the coefficient ratio of H₂SO₄ to NaOH?",
+   "back": "1 : 2.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molar mass of Mg(OH)₂?",
+   "back": "58.3 g/mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first step?",
+   "back": "Balance the equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mole-mole?",
+   "back": "Mole ratio between two substances.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 0.5 M H₂SO₄ that reacts with 40 mL of 1 M NaOH (H₂SO₄ + 2NaOH) is:",
+   "options": [
+    "80 mL",
+    "40 mL",
+    "20 mL",
+    "10 mL"
+   ],
+   "correctIndex": 1,
+   "back": "40 mL",
+   "explanation": "NaOH = 0.04 mol; H₂SO₄ = 0.02 mol; V = 0.02/0.5 = 0.04 L = 40 mL.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acid-base titrations use MV = n for both reactants.",
+   "back": "True",
+   "explanation": "Solution stoichiometry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Moles from 25 mL of 0.2 M solution?",
+   "back": "0.005 mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of HCl in 50 mL of 0.2 M HCl is:",
+   "options": [
+    "0.01 mol",
+    "0.001 mol",
+    "0.1 mol",
+    "0.02 mol"
+   ],
+   "correctIndex": 0,
+   "back": "0.01 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of NaOH needed for 0.01 mol HCl (1:1) is:",
+   "options": [
+    "0.005 mol",
+    "0.02 mol",
+    "0.1 mol",
+    "0.01 mol"
+   ],
+   "correctIndex": 3,
+   "back": "0.01 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 0.1 M NaOH needed for 0.01 mol HCl is:",
+   "options": [
+    "50 mL",
+    "1 L",
+    "10 mL",
+    "100 mL"
+   ],
+   "correctIndex": 3,
+   "back": "100 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of HNO₃ if 25 mL reacts with 50 mL of 0.1 M NaOH (1:1) is:",
+   "options": [
+    "0.05 M",
+    "0.2 M",
+    "0.1 M",
+    "0.4 M"
+   ],
+   "correctIndex": 1,
+   "back": "0.2 M",
+   "explanation": "0.005 mol NaOH = 0.005 mol HNO₃; 0.005/0.025 = 0.2 M.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of H₃PO₄ if 20 mL reacts with 60 mL of 0.1 M NaOH (H₃PO₄ + 3NaOH) is:",
+   "options": [
+    "0.3 M",
+    "0.2 M",
+    "0.1 M",
+    "0.05 M"
+   ],
+   "correctIndex": 2,
+   "back": "0.1 M",
+   "explanation": "0.006 mol NaOH → 0.002 mol H₃PO₄; 0.002/0.02 = 0.1 M.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of CaCO₃ (100 g/mol) needed to react with 0.05 mol HCl (CaCO₃ + 2HCl) is:",
+   "options": [
+    "2.5 g",
+    "5 g",
+    "0.5 g",
+    "1 g"
+   ],
+   "correctIndex": 0,
+   "back": "2.5 g",
+   "explanation": "0.025 mol CaCO₃ × 100 = 2.5 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 0.2 M HCl reacting with 0.5 g CaCO₃ (CaCO₃ + 2HCl) is:",
+   "options": [
+    "50 mL",
+    "25 mL",
+    "5 mL",
+    "100 mL"
+   ],
+   "correctIndex": 0,
+   "back": "50 mL",
+   "explanation": "0.005 mol CaCO₃ → 0.01 mol HCl; V = 0.01/0.2 = 0.05 L = 50 mL.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Zn needed for 0.1 mol of H₂ from Zn + 2HCl is:",
+   "options": [
+    "6.5 g",
+    "0.65 g",
+    "65 g",
+    "3.25 g"
+   ],
+   "correctIndex": 0,
+   "back": "6.5 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of AgNO₃ in 20 mL of 0.5 M solution is:",
+   "options": [
+    "0.001 mol",
+    "0.25 mol",
+    "0.1 mol",
+    "0.01 mol"
+   ],
+   "correctIndex": 3,
+   "back": "0.01 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of AgCl from 20 mL of 0.5 M AgNO₃ with excess NaCl is:",
+   "options": [
+    "2.87 g",
+    "14.3 g",
+    "0.143 g",
+    "1.43 g"
+   ],
+   "correctIndex": 3,
+   "back": "1.43 g",
+   "explanation": "0.01 mol × 143.3 = 1.433 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of 2 M NaOH needed to produce 0.5 mol Mg(OH)₂ from Mg²⁺ (2NaOH per Mg(OH)₂) is:",
+   "options": [
+    "1 L",
+    "0.5 L",
+    "2 L",
+    "0.25 L"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 L",
+   "explanation": "1 mol NaOH per 0.5 mol → 1 mol needed? Mg(OH)₂ needs 2 NaOH: 1 mol NaOH ÷ 2 M = 0.5 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mole ratio from the equation is used in solution stoichiometry.",
+   "back": "True",
+   "explanation": "Section 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume must be in litres when using MV = n.",
+   "back": "True",
+   "explanation": "Units.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For HCl + NaOH (1:1), 0.01 mol HCl needs ______ mol NaOH.",
+   "back": "0.01",
+   "explanation": "Equation ratio 1:1.",
+   "difficulty": "medium"
+  }
+ ]
+}

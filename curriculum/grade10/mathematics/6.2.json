@@ -1,0 +1,605 @@
+{
+ "summary": "Pyramids, cones and spheres. A pyramid has a polygonal base and a single apex; its lateral faces are triangles. Volume of a pyramid: V = (1/3) × base area × height. A pyramid with an n-sided base has n lateral faces (an octagon gives 8; a decagon gives 10). A right circular cone with radius r, height h and slant height l = √(r² + h²): V = (1/3)πr²h, lateral area πrl, total area πr² + πrl. Example: r = 3, h = 4 gives l = 5, V = 12π, LSA = 15π, TSA = 24π. Sphere of radius r: V = (4/3)πr³, surface area 4πr². Example: r = 3 gives V = 36π and SA = 36π; r = 6 gives V = 288π and SA = 144π.",
+ "keyPoints": [
+  "Pyramid volume: (1/3) × base × height.",
+  "A pyramid with n-sided base has n lateral faces.",
+  "Cone: V = (1/3)πr²h, l = √(r² + h²).",
+  "Sphere: V = (4/3)πr³ and SA = 4πr²."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Pyramids, cones and spheres. A pyramid has a polygonal base and a single apex; its lateral faces are triangles. Volume of a pyramid: V = (1/3) × base area × height. A pyramid with an n-sided base has n lateral faces (an octagon gives 8; a decagon gives 10). A right circular cone with radius r, height h and slant height l = √(r² + h²): V = (1/3)πr²h, lateral area πrl, total area πr² + πrl. Example: r = 3, h = 4 gives l = 5, V = 12π, LSA = 15π, TSA = 24π. Sphere of radius r: V = (4/3)πr³, surface area 4πr². Example: r = 3 gives V = 36π and SA = 36π; r = 6 gives V = 288π and SA = 144π."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The volume of a pyramid is:",
+   "options": [
+    "(1/2) × base area × height",
+    "base area × height",
+    "(1/3) × base area × height",
+    "base area + height"
+   ],
+   "correctIndex": 2,
+   "back": "(1/3) × base area × height",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pyramid whose base is an octagon has how many lateral faces?",
+   "options": [
+    "6",
+    "10",
+    "16",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pyramid whose base is a decagon has how many lateral faces?",
+   "options": [
+    "10",
+    "20",
+    "8",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pyramid whose base has n sides has how many lateral faces?",
+   "options": [
+    "n + 1",
+    "n",
+    "n − 1",
+    "2n"
+   ],
+   "correctIndex": 1,
+   "back": "n",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The lateral faces of a pyramid are:",
+   "options": [
+    "trapezia only",
+    "circles",
+    "triangles",
+    "rectangles"
+   ],
+   "correctIndex": 2,
+   "back": "triangles",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The apex of a pyramid is:",
+   "options": [
+    "the vertex not on the base",
+    "the midpoint of an edge",
+    "a side of the base",
+    "the centre of the base"
+   ],
+   "correctIndex": 0,
+   "back": "the vertex not on the base",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A square pyramid with base area 36 and height 4 has volume:",
+   "options": [
+    "36",
+    "144",
+    "48",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "48",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of radius 3 and height 4 has slant height:",
+   "options": [
+    "4",
+    "7",
+    "√7",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of radius 3 and height 4 has volume:",
+   "options": [
+    "12π",
+    "24π",
+    "36π",
+    "4π"
+   ],
+   "correctIndex": 0,
+   "back": "12π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of radius 3 and height 4 has lateral surface area:",
+   "options": [
+    "12π",
+    "15π",
+    "24π",
+    "9π"
+   ],
+   "correctIndex": 1,
+   "back": "15π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of radius 3 and height 4 has total surface area:",
+   "options": [
+    "36π",
+    "15π",
+    "24π",
+    "12π"
+   ],
+   "correctIndex": 2,
+   "back": "24π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a cone is:",
+   "options": [
+    "(1/3)πr²h",
+    "πr²h",
+    "(4/3)πr³",
+    "(1/2)πr²h"
+   ],
+   "correctIndex": 0,
+   "back": "(1/3)πr²h",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The slant height of a cone is:",
+   "options": [
+    "√(r² − h²)",
+    "r − h",
+    "√(r² + h²)",
+    "r + h"
+   ],
+   "correctIndex": 2,
+   "back": "√(r² + h²)",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 3 has volume:",
+   "options": [
+    "12π",
+    "27π",
+    "9π",
+    "36π"
+   ],
+   "correctIndex": 3,
+   "back": "36π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 3 has surface area:",
+   "options": [
+    "12π",
+    "18π",
+    "36π",
+    "9π"
+   ],
+   "correctIndex": 2,
+   "back": "36π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 6 has volume:",
+   "options": [
+    "72π",
+    "36π",
+    "144π",
+    "288π"
+   ],
+   "correctIndex": 3,
+   "back": "288π",
+   "explanation": "Section 6.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 6 has surface area:",
+   "options": [
+    "288π",
+    "36π",
+    "72π",
+    "144π"
+   ],
+   "correctIndex": 3,
+   "back": "144π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 2 has volume:",
+   "options": [
+    "8π",
+    "16π",
+    "4π/3",
+    "32π/3"
+   ],
+   "correctIndex": 3,
+   "back": "32π/3",
+   "explanation": "Section 6.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The surface area of a sphere is:",
+   "options": [
+    "4πr³",
+    "2πr",
+    "πr²",
+    "4πr²"
+   ],
+   "correctIndex": 3,
+   "back": "4πr²",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a sphere is:",
+   "options": [
+    "4πr²",
+    "πr³",
+    "(1/3)πr³",
+    "(4/3)πr³"
+   ],
+   "correctIndex": 3,
+   "back": "(4/3)πr³",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone and a cylinder have the same base and height. The cone volume is:",
+   "options": [
+    "one half of the cylinder volume",
+    "twice the cylinder volume",
+    "equal to the cylinder volume",
+    "one third of the cylinder volume"
+   ],
+   "correctIndex": 3,
+   "back": "one third of the cylinder volume",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone with radius 6 and height 9 has volume:",
+   "options": [
+    "36π",
+    "54π",
+    "216π",
+    "108π"
+   ],
+   "correctIndex": 3,
+   "back": "108π",
+   "explanation": "Section 6.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A square pyramid with base side 4 and height 6 has volume:",
+   "options": [
+    "16",
+    "96",
+    "48",
+    "32"
+   ],
+   "correctIndex": 3,
+   "back": "32",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pyramid with base area 30 and height 9 has volume:",
+   "options": [
+    "30",
+    "90",
+    "45",
+    "270"
+   ],
+   "correctIndex": 1,
+   "back": "90",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the altitude of a pyramid?",
+   "options": [
+    "a slanted edge",
+    "a lateral face",
+    "the base side",
+    "the perpendicular from the apex to the base plane"
+   ],
+   "correctIndex": 3,
+   "back": "the perpendicular from the apex to the base plane",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a circular cone?",
+   "options": [
+    "a solid with a circular base and one apex",
+    "a solid with square faces",
+    "a solid with two circular bases",
+    "a solid with no apex"
+   ],
+   "correctIndex": 0,
+   "back": "a solid with a circular base and one apex",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a sphere?",
+   "options": [
+    "a cylinder with no bases",
+    "a pyramid with a round base",
+    "a solid with flat faces",
+    "the set of points at a fixed distance from the centre"
+   ],
+   "correctIndex": 3,
+   "back": "the set of points at a fixed distance from the centre",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the slant height of a pyramid?",
+   "options": [
+    "the vertical height",
+    "the base diagonal",
+    "the height of a lateral face",
+    "the apex distance"
+   ],
+   "correctIndex": 2,
+   "back": "the height of a lateral face",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the radius of a sphere doubles, its volume:",
+   "options": [
+    "becomes eight times",
+    "becomes four times",
+    "is unchanged",
+    "doubles"
+   ],
+   "correctIndex": 0,
+   "back": "becomes eight times",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the radius of a sphere doubles, its surface area:",
+   "options": [
+    "doubles",
+    "becomes four times",
+    "becomes eight times",
+    "is unchanged"
+   ],
+   "correctIndex": 1,
+   "back": "becomes four times",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a pyramid is one third of base area times height.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A cone has two lateral faces.",
+   "back": "False",
+   "explanation": "A cone has one curved lateral surface.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The surface area of a sphere is 4πr².",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a sphere is 4πr².",
+   "back": "False",
+   "explanation": "Its volume is (4/3)πr³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A pyramid with an octagon base has 8 lateral faces.",
+   "back": "True",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The volume of a cone is (1/3)π r² ______.",
+   "back": "h",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The surface area of a sphere is 4π ______².",
+   "back": "r",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A pyramid with a decagon base has ______ lateral faces.",
+   "back": "10",
+   "explanation": "Exercise in 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume and total surface area of a cone of radius 3 and height 4.",
+   "back": "V = 12π; TSA = 9π + 15π = 24π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a sphere of radius 3.",
+   "back": "V = (4/3)π × 27 = 36π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a square pyramid with base area 36 and height 4.",
+   "back": "V = (1/3) × 36 × 4 = 48.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the slant height of a cone with r = 3 and h = 4?",
+   "back": "5 (since √(9 + 16) = 5).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the surface area of a sphere of radius r?",
+   "back": "4πr².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone with radius 5 and height 12 has slant height:",
+   "options": [
+    "60",
+    "17",
+    "13",
+    "7"
+   ],
+   "correctIndex": 2,
+   "back": "13",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone with radius 5 and height 12 has volume:",
+   "options": [
+    "300π",
+    "25π",
+    "100π",
+    "60π"
+   ],
+   "correctIndex": 2,
+   "back": "100π",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sphere of radius 1 has volume:",
+   "options": [
+    "4π/3",
+    "2π/3",
+    "π",
+    "4π"
+   ],
+   "correctIndex": 0,
+   "back": "4π/3",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pyramid with square base of side 3 and height 5 has volume:",
+   "options": [
+    "30",
+    "45",
+    "15",
+    "9"
+   ],
+   "correctIndex": 2,
+   "back": "15",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A cone has a slant height longer than its height.",
+   "back": "True",
+   "explanation": "l = √(r² + h²) > h.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The slant height of a cone is √(r² + ______²).",
+   "back": "h",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the slant height of a cone with radius 5 and height 12.",
+   "back": "√(25 + 144) = 13.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

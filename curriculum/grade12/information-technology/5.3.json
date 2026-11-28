@@ -1,0 +1,549 @@
+{
+ "summary": "Tools to speed up a computer system. System tools maintain performance: Disk Defragmenter, Disk Cleanup and Windows Update, plus System Restore, scheduled disk checks and closing unwanted programs. Brainstorming 5.3 asks how installing Windows updates maintains computer health and functionality. Activity 5.5 asks learners to name the major tools that speed up systems and explain their benefits.",
+ "keyPoints": [
+  "System tools: Disk Defragmenter, Disk Cleanup, Windows Update.",
+  "Maintenance keeps performance and health.",
+  "Updates improve features and security.",
+  "Activity 5.5: explain benefits of each tool."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Tools to speed up a computer system. System tools maintain performance: Disk Defragmenter, Disk Cleanup and Windows Update, plus System Restore, scheduled disk checks and closing unwanted programs. Brainstorming 5.3 asks how installing Windows updates maintains computer health and functionality. Activity 5.5 asks learners to name the major tools that speed up systems and explain their benefits."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The system tools for computer maintenance listed are:",
+   "options": [
+    "Chrome, Firefox and Edge only",
+    "Word, Excel and PowerPoint",
+    "Paint, Notepad and Calculator",
+    "Disk defragmenter, Disk cleanup and Windows update"
+   ],
+   "correctIndex": 3,
+   "back": "Disk defragmenter, Disk cleanup and Windows update",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 5.3 asks how installing Windows updates helps:",
+   "options": [
+    "change the wallpaper",
+    "maintain computer health and functionality",
+    "reduce screen size",
+    "make the keyboard louder"
+   ],
+   "correctIndex": 1,
+   "back": "maintain computer health and functionality",
+   "explanation": "Brainstorming 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Tools that speed up computers help by:",
+   "options": [
+    "hiding files",
+    "removing monitors",
+    "making the computer heavier",
+    "maintaining performance and health"
+   ],
+   "correctIndex": 3,
+   "back": "maintaining performance and health",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.5 asks learners to:",
+   "options": [
+    "sing a song",
+    "draw a map",
+    "mention system tools that speed up systems and explain their benefits",
+    "cook a meal"
+   ],
+   "correctIndex": 2,
+   "back": "mention system tools that speed up systems and explain their benefits",
+   "explanation": "Activity 5.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Other maintenance techniques mentioned include:",
+   "options": [
+    "check disk and closing unwanted programs",
+    "polishing the screen",
+    "painting the case",
+    "buying new paper"
+   ],
+   "correctIndex": 0,
+   "back": "check disk and closing unwanted programs",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "System tools are accessed through:",
+   "options": [
+    "the mouse wheel",
+    "the power cable only",
+    "Windows search box or Start menu",
+    "the printer lid"
+   ],
+   "correctIndex": 2,
+   "back": "Windows search box or Start menu",
+   "explanation": "Section 5.3 notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “system tool”?",
+   "options": [
+    "a font",
+    "utility that maintains the computer",
+    "a photo",
+    "a game"
+   ],
+   "correctIndex": 1,
+   "back": "utility that maintains the computer",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “computer maintenance”?",
+   "options": [
+    "keeping a computer working well",
+    "ignoring a computer",
+    "selling a computer",
+    "breaking a computer"
+   ],
+   "correctIndex": 0,
+   "back": "keeping a computer working well",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “performance”?",
+   "options": [
+    "weight of a computer",
+    "colour of a computer",
+    "speed and efficiency of a computer",
+    "size of a computer"
+   ],
+   "correctIndex": 2,
+   "back": "speed and efficiency of a computer",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “health of a computer”?",
+   "options": [
+    "condition of the system being stable and secure",
+    "shape of the keyboard",
+    "size of the screen",
+    "colour of the case"
+   ],
+   "correctIndex": 0,
+   "back": "condition of the system being stable and secure",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Defragmenter is one of the Windows system tools.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update is listed among maintenance tools.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Maintenance tools never affect speed.",
+   "back": "False",
+   "explanation": "They help maintain speed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The three listed system tools include Disk ______.",
+   "back": "Defragmenter",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Windows ______ downloads updates from Microsoft.",
+   "back": "Update",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does installing updates help?",
+   "back": "it keeps features and security current.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two system tools.",
+   "back": "Disk Defragmenter, Disk Cleanup, Windows Update (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a system tool?",
+   "back": "a utility that helps maintain and speed up the computer.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does maintenance achieve?",
+   "back": "keeps the computer working well.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Defragmenter is used to:",
+   "options": [
+    "create web pages",
+    "rearrange files on the disk",
+    "print documents",
+    "edit photos"
+   ],
+   "correctIndex": 1,
+   "back": "rearrange files on the disk",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup is used to:",
+   "options": [
+    "delete unused and unwanted files",
+    "update the BIOS",
+    "install printers",
+    "format the monitor"
+   ],
+   "correctIndex": 0,
+   "back": "delete unused and unwanted files",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Windows Update is used to:",
+   "options": [
+    "erase the hard disk",
+    "remove antivirus",
+    "download and install updates from Microsoft",
+    "delete the Start menu"
+   ],
+   "correctIndex": 2,
+   "back": "download and install updates from Microsoft",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is associated with fixing disk errors?",
+   "options": [
+    "Snipping Tool",
+    "Calculator",
+    "Check Disk",
+    "Paint"
+   ],
+   "correctIndex": 2,
+   "back": "Check Disk",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool creates restore points?",
+   "options": [
+    "Calculator",
+    "Disk Cleanup",
+    "System Restore",
+    "Paint"
+   ],
+   "correctIndex": 2,
+   "back": "System Restore",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Maintenance tasks are most useful when they are:",
+   "options": [
+    "done by printing",
+    "never done",
+    "done regularly",
+    "done only once"
+   ],
+   "correctIndex": 2,
+   "back": "done regularly",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Installing updates improves:",
+   "options": [
+    "security and features",
+    "the paper size",
+    "the mouse shape",
+    "the keyboard colour"
+   ],
+   "correctIndex": 0,
+   "back": "security and features",
+   "explanation": "Brainstorming 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "System tools are used to:",
+   "options": [
+    "slow down a computer",
+    "break hardware",
+    "speed up and maintain a computer",
+    "hide files"
+   ],
+   "correctIndex": 2,
+   "back": "speed up and maintain a computer",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is best for freeing space from old Internet files?",
+   "options": [
+    "Disk Defragmenter",
+    "System Restore",
+    "Windows Update",
+    "Disk Cleanup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk Cleanup",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool rearranges fragmented files?",
+   "options": [
+    "Disk Cleanup",
+    "Windows Update",
+    "Disk Defragmenter",
+    "Check Disk"
+   ],
+   "correctIndex": 2,
+   "back": "Disk Defragmenter",
+   "explanation": "Section 5.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool needs an internet connection?",
+   "options": [
+    "Disk Cleanup",
+    "System Restore",
+    "Disk Defragmenter",
+    "Windows Update"
+   ],
+   "correctIndex": 3,
+   "back": "Windows Update",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is run weekly for error checking?",
+   "options": [
+    "Windows Update only",
+    "Disk Defragmenter only",
+    "Check Disk",
+    "System Restore"
+   ],
+   "correctIndex": 2,
+   "back": "Check Disk",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup is used to delete unused files.",
+   "back": "True",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Windows Update is not related to security.",
+   "back": "False",
+   "explanation": "It keeps security current.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "System tools are used only by professionals.",
+   "back": "False",
+   "explanation": "Users can use them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Defragmenter is a maintenance tool.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "System Restore never saves settings.",
+   "back": "False",
+   "explanation": "It saves settings in restore points.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Check ______ fixes errors on the computer.",
+   "back": "Disk",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "System ______ creates restore points.",
+   "back": "Restore",
+   "explanation": "Section 5.3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Windows ______ downloads updates.",
+   "back": "Update",
+   "explanation": "Section 5.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should maintenance be done regularly?",
+   "back": "to keep performance, health and security in good condition.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one tool and its purpose.",
+   "back": "Disk Cleanup: frees space by removing unused files (or any valid pair).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does Activity 5.5 ask for?",
+   "back": "the major system tools and the benefits of each.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Check Disk?",
+   "back": "a tool that scans and fixes disk errors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Windows Update?",
+   "back": "a service that downloads and installs updates from Microsoft.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Disk Defragmenter?",
+   "back": "a tool that rearranges files into single sequences.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is System Restore?",
+   "back": "a tool that restores system settings to a saved point.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “speed up tools”?",
+   "options": [
+    "tools that slow the computer",
+    "tools that improve computer performance",
+    "tools that break hardware",
+    "tools that hide data"
+   ],
+   "correctIndex": 1,
+   "back": "tools that improve computer performance",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “maintenance tools”?",
+   "options": [
+    "tools that print",
+    "tools that remove screens",
+    "tools that keep a system healthy",
+    "tools that damage a system"
+   ],
+   "correctIndex": 2,
+   "back": "tools that keep a system healthy",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “preventive maintenance”?",
+   "options": [
+    "actions that hide errors",
+    "actions that delete files",
+    "actions taken after a crash only",
+    "actions taken before problems occur"
+   ],
+   "correctIndex": 3,
+   "back": "actions taken before problems occur",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “system health”?",
+   "options": [
+    "colour of the case",
+    "weight of the device",
+    "size of the mouse",
+    "condition of a stable and secure computer"
+   ],
+   "correctIndex": 3,
+   "back": "condition of a stable and secure computer",
+   "explanation": "Brainstorming 5.3.",
+   "difficulty": "easy"
+  }
+ ]
+}

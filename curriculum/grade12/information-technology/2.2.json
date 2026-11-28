@@ -1,0 +1,583 @@
+{
+ "summary": "Cloud computing (overview). Cloud computing stores and accesses data and computing services over the internet rather than on a personal computer. Servers, storage, networking and databases are available on demand. The brainstorming question asks why it is called “cloud”: the services are remote and accessed through the internet, like a cloud of resources. The section covers introduction, benefits, limitations, types of cloud and cloud services.",
+ "keyPoints": [
+  "Cloud computing: data and services over the internet.",
+  "Services are on demand.",
+  "Covers introduction, benefits, limitations, types and services."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Cloud computing (overview). Cloud computing stores and accesses data and computing services over the internet rather than on a personal computer. Servers, storage, networking and databases are available on demand. The brainstorming question asks why it is called “cloud”: the services are remote and accessed through the internet, like a cloud of resources. The section covers introduction, benefits, limitations, types of cloud and cloud services."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Cloud computing is:",
+   "options": [
+    "storing data only on a personal computer",
+    "a type of cloud weather",
+    "storing and accessing data and computing services over the internet",
+    "a printing service"
+   ],
+   "correctIndex": 2,
+   "back": "storing and accessing data and computing services over the internet",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 2.2 asks why it is called “cloud”. A reason is:",
+   "options": [
+    "clouds are used to store data",
+    "services are remote and accessed through the internet",
+    "it is a weather report",
+    "it is a painting"
+   ],
+   "correctIndex": 1,
+   "back": "services are remote and accessed through the internet",
+   "explanation": "Brainstorming 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Section 2.2 covers:",
+   "options": [
+    "introduction, benefits, limitations, types and services of cloud computing",
+    "only fishing",
+    "only cooking",
+    "only printing"
+   ],
+   "correctIndex": 0,
+   "back": "introduction, benefits, limitations, types and services of cloud computing",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud services are available:",
+   "options": [
+    "on-demand",
+    "never",
+    "only once a year",
+    "only on paper"
+   ],
+   "correctIndex": 0,
+   "back": "on-demand",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud services include: #1",
+   "options": [
+    "farm tools",
+    "servers, storage, networking and databases",
+    "cooking pans",
+    "sports balls"
+   ],
+   "correctIndex": 1,
+   "back": "servers, storage, networking and databases",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main purpose of cloud computing is:",
+   "options": [
+    "to store data on paper",
+    "to avoid the internet",
+    "easy and flexible access to computing resources",
+    "to remove software"
+   ],
+   "correctIndex": 2,
+   "back": "easy and flexible access to computing resources",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing allows many users from:",
+   "options": [
+    "paper archives",
+    "a single data centre",
+    "many separate planets",
+    "one computer only"
+   ],
+   "correctIndex": 1,
+   "back": "a single data centre",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing does not store data on:",
+   "options": [
+    "a server",
+    "the internet",
+    "a data centre",
+    "your personal computer"
+   ],
+   "correctIndex": 3,
+   "back": "your personal computer",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gmail is an example of a:",
+   "options": [
+    "mining service",
+    "cloud-based service",
+    "paper service",
+    "farm service"
+   ],
+   "correctIndex": 1,
+   "back": "cloud-based service",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Spotify, Netflix and Kindle are examples of:",
+   "options": [
+    "cloud-based entertainment services",
+    "sports equipment",
+    "paper tools",
+    "farm machines"
+   ],
+   "correctIndex": 0,
+   "back": "cloud-based entertainment services",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PayPal is an example of:",
+   "options": [
+    "a school",
+    "a hospital",
+    "cloud-based e-commerce service",
+    "a sports club"
+   ],
+   "correctIndex": 2,
+   "back": "cloud-based e-commerce service",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Google Maps is an example of:",
+   "options": [
+    "a cloud-based service",
+    "a paper atlas",
+    "a paper map",
+    "a stone map"
+   ],
+   "correctIndex": 0,
+   "back": "a cloud-based service",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adobe Creative Cloud is an example of:",
+   "options": [
+    "a paper book",
+    "a cloud-based creative service",
+    "a paint brush",
+    "a camera lens"
+   ],
+   "correctIndex": 1,
+   "back": "a cloud-based creative service",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Users access cloud services:",
+   "options": [
+    "over the internet",
+    "only by post",
+    "only by telegraph",
+    "only by radio"
+   ],
+   "correctIndex": 0,
+   "back": "over the internet",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing is experienced:",
+   "options": [
+    "only in offices",
+    "by no one",
+    "only by experts",
+    "by almost everyone at some point"
+   ],
+   "correctIndex": 3,
+   "back": "by almost everyone at some point",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “on-demand service”?",
+   "options": [
+    "available never",
+    "available when requested",
+    "available only at night",
+    "available once"
+   ],
+   "correctIndex": 1,
+   "back": "available when requested",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote server”?",
+   "options": [
+    "server on paper",
+    "server in your hand",
+    "server accessed over a network",
+    "server in a book"
+   ],
+   "correctIndex": 2,
+   "back": "server accessed over a network",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data centre”?",
+   "options": [
+    "a shop window",
+    "facility housing many servers",
+    "a school room",
+    "a farm barn"
+   ],
+   "correctIndex": 1,
+   "back": "facility housing many servers",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “internet-based access”?",
+   "options": [
+    "use of services through the web",
+    "use of paper forms",
+    "use of radio waves only",
+    "use of cassettes"
+   ],
+   "correctIndex": 0,
+   "back": "use of services through the web",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cloud-based services for email”?",
+   "options": [
+    "email printed on paper",
+    "email hosted online",
+    "email spoken aloud",
+    "email carved in stone"
+   ],
+   "correctIndex": 1,
+   "back": "email hosted online",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “document management in the cloud”?",
+   "options": [
+    "burying documents",
+    "burning documents",
+    "storing documents in a drawer",
+    "storing and handling documents online"
+   ],
+   "correctIndex": 3,
+   "back": "storing and handling documents online",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “e-commerce”?",
+   "options": [
+    "bartering crops",
+    "selling in a market",
+    "trading livestock",
+    "buying and selling online"
+   ],
+   "correctIndex": 3,
+   "back": "buying and selling online",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IT services”?",
+   "options": [
+    "farming services",
+    "information technology support services",
+    "mining services",
+    "cooking services"
+   ],
+   "correctIndex": 1,
+   "back": "information technology support services",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardware and software components” for cloud?",
+   "options": [
+    "items for farming",
+    "items for cooking",
+    "items for building",
+    "parts needed for cloud computing to work"
+   ],
+   "correctIndex": 3,
+   "back": "parts needed for cloud computing to work",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing stores all data on your personal computer.",
+   "back": "False",
+   "explanation": "It stores data remotely.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing services are available on demand.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gmail is a cloud-based service.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing is a form of weather forecasting.",
+   "back": "False",
+   "explanation": "It is about computing services over the internet.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Many users can access a cloud data centre.",
+   "back": "True",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing has no link with the internet.",
+   "back": "False",
+   "explanation": "It is delivered over the internet.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud computing stores data and services over the ______.",
+   "back": "internet",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Servers, storage and databases are available on-______.",
+   "back": "demand",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Netflix and Spotify are cloud-based ______ services.",
+   "back": "entertainment",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud services allow access from a single ______ centre.",
+   "back": "data",
+   "explanation": "Section 2.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why cloud computing is called cloud computing.",
+   "back": "services are remote and accessed through the internet from a shared pool of resources.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two cloud-based services from the text.",
+   "back": "Gmail, Google Maps, Amazon, Netflix, PayPal, Spotify (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cloud computing?",
+   "back": "storing and accessing data and computing services over the internet.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does on-demand mean in cloud computing?",
+   "back": "services are available whenever users request them.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing offers services over:",
+   "options": [
+    "the internet",
+    "the telephone only",
+    "the railway",
+    "the postal service"
+   ],
+   "correctIndex": 0,
+   "back": "the internet",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The brainstorming question is about:",
+   "options": [
+    "the name cloud",
+    "the weight of computers",
+    "the price of software",
+    "the colour of servers"
+   ],
+   "correctIndex": 0,
+   "back": "the name cloud",
+   "explanation": "Brainstorming 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud services include: #2",
+   "options": [
+    "cooking tools only",
+    "mining tools only",
+    "farming tools only",
+    "data storage, networking and databases"
+   ],
+   "correctIndex": 3,
+   "back": "data storage, networking and databases",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing removes the need for:",
+   "options": [
+    "any electricity",
+    "storing all data on a personal computer",
+    "any software",
+    "internet access"
+   ],
+   "correctIndex": 1,
+   "back": "storing all data on a personal computer",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing is about remote data and services.",
+   "back": "True",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloud computing stores data only in homes.",
+   "back": "False",
+   "explanation": "It stores data in remote data centres.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud computing is delivered over the ______.",
+   "back": "internet",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cloud computing? (2)",
+   "back": "storing and accessing data and services over the internet.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the term cloud used?",
+   "back": "because the services are remote and accessed over the internet.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote resources”?",
+   "options": [
+    "resources located away from the user",
+    "resources on paper",
+    "resources in the user’s pocket",
+    "resources on the desk"
+   ],
+   "correctIndex": 0,
+   "back": "resources located away from the user",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pool of resources”?",
+   "options": [
+    "shared group of computing resources",
+    "a swimming pool",
+    "a water tank",
+    "a fish pond"
+   ],
+   "correctIndex": 0,
+   "back": "shared group of computing resources",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “internet-delivered service”?",
+   "options": [
+    "service delivered by post",
+    "service delivered by drum",
+    "service provided online",
+    "service delivered by hand"
+   ],
+   "correctIndex": 2,
+   "back": "service provided online",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

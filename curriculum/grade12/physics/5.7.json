@@ -1,0 +1,619 @@
+{
+ "summary": "Applications of electronics. Electronics is used in aerospace (space shuttles, satellite power supplies, aircraft power management and instruments measuring temperature, pressure and altitude), medicine (X-ray, MRI, robotic check-ups, needle-free diabetes care), automobiles (engine control units, telematics, in-car entertainment, driver assistance, active safety), agriculture (sensors monitoring crops, soil moisture, nutrients and salinity), communication (acquisition, processing, storage, display and transfer of information), and residential equipment. Electronic gadgets range from alarm watches to computers, mobile phones and camcorders.",
+ "keyPoints": [
+  "Aerospace: satellites, aircraft power and instruments.",
+  "Medicine: MRI, X-ray and robotic check-ups.",
+  "Automobiles: engine control units, driver assistance.",
+  "Agriculture: crop, moisture and salinity sensors."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of electronics. Electronics is used in aerospace (space shuttles, satellite power supplies, aircraft power management and instruments measuring temperature, pressure and altitude), medicine (X-ray, MRI, robotic check-ups, needle-free diabetes care), automobiles (engine control units, telematics, in-car entertainment, driver assistance, active safety), agriculture (sensors monitoring crops, soil moisture, nutrients and salinity), communication (acquisition, processing, storage, display and transfer of information), and residential equipment. Electronic gadgets range from alarm watches to computers, mobile phones and camcorders."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electronics is used in aerospace for:",
+   "options": [
+    "satellite power supplies and aircraft instruments",
+    "building wooden furniture",
+    "baking bread",
+    "weaving cloth only"
+   ],
+   "correctIndex": 0,
+   "back": "satellite power supplies and aircraft instruments",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first electronic parts used in cars were:",
+   "options": [
+    "windscreens",
+    "radios only",
+    "seat belts",
+    "engine control units"
+   ],
+   "correctIndex": 3,
+   "back": "engine control units",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronics in medicine includes:",
+   "options": [
+    "only wooden splints",
+    "only candles",
+    "only bicycles",
+    "X-ray and MRI machines"
+   ],
+   "correctIndex": 3,
+   "back": "X-ray and MRI machines",
+   "explanation": "Section 5.7, item 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A recent medical innovation mentioned is:",
+   "options": [
+    "wooden crutches",
+    "paper bandages",
+    "needle-free diabetes care",
+    "stone knives"
+   ],
+   "correctIndex": 2,
+   "back": "needle-free diabetes care",
+   "explanation": "Section 5.7, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Agricultural electronics monitors:",
+   "options": [
+    "only the sea level",
+    "only ocean tides",
+    "only the weather in the sky",
+    "crop quality, moisture, nutrition and salinity"
+   ],
+   "correctIndex": 3,
+   "back": "crop quality, moisture, nutrition and salinity",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronic devices for communication are used for:",
+   "options": [
+    "only heating food",
+    "only cutting metal",
+    "only lighting rooms",
+    "acquisition, processing, storage, display and transfer of information"
+   ],
+   "correctIndex": 3,
+   "back": "acquisition, processing, storage, display and transfer of information",
+   "explanation": "Section 5.7, item 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Automobile electronics include:",
+   "options": [
+    "wooden wheels",
+    "telematics and in-car entertainment",
+    "horse carts",
+    "hand-cranked engines"
+   ],
+   "correctIndex": 1,
+   "back": "telematics and in-car entertainment",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Modern cars use electronics in:",
+   "options": [
+    "only the seats",
+    "only the mirror",
+    "only the paint",
+    "engine, transmission, chassis and safety systems"
+   ],
+   "correctIndex": 3,
+   "back": "engine, transmission, chassis and safety systems",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronic gadgets range from:",
+   "options": [
+    "only radios",
+    "only lamps",
+    "only televisions",
+    "small alarm watches to complex computers"
+   ],
+   "correctIndex": 3,
+   "back": "small alarm watches to complex computers",
+   "explanation": "Section 5.7 introduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Aircraft instruments measure:",
+   "options": [
+    "taste and smell",
+    "colour and shape",
+    "sound pitch only",
+    "temperature, pressure and elevation"
+   ],
+   "correctIndex": 3,
+   "back": "temperature, pressure and elevation",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An e-Agri sensor centre produces sensors to monitor:",
+   "options": [
+    "rocks",
+    "planets",
+    "crops above and below the land",
+    "stars"
+   ],
+   "correctIndex": 2,
+   "back": "crops above and below the land",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Robotic check-ups are an example of electronics in:",
+   "options": [
+    "fashion",
+    "cooking",
+    "medicine",
+    "sports"
+   ],
+   "correctIndex": 2,
+   "back": "medicine",
+   "explanation": "Section 5.7, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronics in homes is used in:",
+   "options": [
+    "residential equipment for comfort and convenience",
+    "building bridges",
+    "mining coal",
+    "paper making"
+   ],
+   "correctIndex": 0,
+   "back": "residential equipment for comfort and convenience",
+   "explanation": "Section 5.7, item 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 5.6 asks learners to list:",
+   "options": [
+    "devices in their living area that use electricity",
+    "rivers in the country",
+    "trees in the forest",
+    "stones in the yard"
+   ],
+   "correctIndex": 0,
+   "back": "devices in their living area that use electricity",
+   "explanation": "Brainstorming 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “telematics”?",
+   "options": [
+    "cooking in vehicles",
+    "painting in vehicles",
+    "farming in vehicles",
+    "integrated telecommunication and informatics in vehicles"
+   ],
+   "correctIndex": 3,
+   "back": "integrated telecommunication and informatics in vehicles",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “driver assistance”?",
+   "options": [
+    "horse harness",
+    "wooden brakes",
+    "manual steering only",
+    "electronic systems helping drivers"
+   ],
+   "correctIndex": 3,
+   "back": "electronic systems helping drivers",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “space shuttle”?",
+   "options": [
+    "a sailing boat",
+    "a reusable spacecraft",
+    "a horse cart",
+    "a steam engine"
+   ],
+   "correctIndex": 1,
+   "back": "a reusable spacecraft",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “satellite power supply”?",
+   "options": [
+    "food supply",
+    "electrical supply in orbiting spacecraft",
+    "coal supply",
+    "water supply"
+   ],
+   "correctIndex": 1,
+   "back": "electrical supply in orbiting spacecraft",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “salinity”?",
+   "options": [
+    "salt content of soil or water",
+    "sweetness",
+    "sound",
+    "colour"
+   ],
+   "correctIndex": 0,
+   "back": "salt content of soil or water",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “soil moisture sensor”?",
+   "options": [
+    "device measuring water content in soil",
+    "device measuring tides",
+    "device measuring wind",
+    "device measuring sunlight"
+   ],
+   "correctIndex": 0,
+   "back": "device measuring water content in soil",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “passenger comfort system”?",
+   "options": [
+    "fuel tank",
+    "wooden seat",
+    "manual window",
+    "electronics improving comfort in vehicles"
+   ],
+   "correctIndex": 3,
+   "back": "electronics improving comfort in vehicles",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “camcorder”?",
+   "options": [
+    "handheld video recorder",
+    "bicycle",
+    "steam engine",
+    "cooking pot"
+   ],
+   "correctIndex": 0,
+   "back": "handheld video recorder",
+   "explanation": "Section 5.7 introduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mobile phone”?",
+   "options": [
+    "glass jar",
+    "handheld communication device",
+    "paper book",
+    "wooden box"
+   ],
+   "correctIndex": 1,
+   "back": "handheld communication device",
+   "explanation": "Section 5.7 introduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alarm watch”?",
+   "options": [
+    "mechanical clock with weights only",
+    "watch with electronic alarm",
+    "sundial",
+    "hourglass"
+   ],
+   "correctIndex": 1,
+   "back": "watch with electronic alarm",
+   "explanation": "Section 5.7 introduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electronics in agriculture”?",
+   "options": [
+    "hand tools only",
+    "fire only",
+    "animal labour only",
+    "sensors and devices improving farming"
+   ],
+   "correctIndex": 3,
+   "back": "sensors and devices improving farming",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electronics is used in satellites.",
+   "back": "True",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electronics is not used in agriculture.",
+   "back": "False",
+   "explanation": "Sensors monitor soil and crops.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Engine control units were among the first electronics in cars.",
+   "back": "True",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "MRI machines combine physics and electronics.",
+   "back": "True",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Residential electronics are used only in factories.",
+   "back": "False",
+   "explanation": "They are used in homes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electronics in aerospace includes space ______ and satellite power supplies.",
+   "back": "shuttles",
+   "explanation": "Section 5.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Engine control units were the first electronic pieces used in ______.",
+   "back": "cars",
+   "explanation": "Section 5.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electronic sensors measure soil ______ and salinity.",
+   "back": "moisture",
+   "explanation": "Section 5.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is telematics?",
+   "back": "integrated telecommunications and informatics in vehicles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a satellite power supply?",
+   "back": "electrical supply system for a spacecraft.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two medical uses of electronics.",
+   "back": "X-ray, MRI, robotic check-ups, needle-free diabetes care (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two agricultural uses of electronics.",
+   "back": "crop monitoring sensors, soil moisture and salinity sensors (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two automobile uses of electronics.",
+   "back": "engine control, telematics, in-car entertainment, driver assistance (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does electronics in communication do with information?",
+   "back": "acquires, processes, stores, displays, analyses, protects and transfers it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronics in aircraft is used to measure:",
+   "options": [
+    "temperature, pressure and elevation",
+    "colour",
+    "taste",
+    "smell"
+   ],
+   "correctIndex": 0,
+   "back": "temperature, pressure and elevation",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronic items in a home include:",
+   "options": [
+    "mobile phones and camcorders",
+    "wooden furniture",
+    "paper books",
+    "clay pots"
+   ],
+   "correctIndex": 0,
+   "back": "mobile phones and camcorders",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronics improves diagnosis in medicine through:",
+   "options": [
+    "bloodletting",
+    "sundials",
+    "candles",
+    "X-ray and MRI machines"
+   ],
+   "correctIndex": 3,
+   "back": "X-ray and MRI machines",
+   "explanation": "Section 5.7, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Robotic check-ups in medicine are an example of:",
+   "options": [
+    "electronics in healthcare",
+    "fashion only",
+    "agriculture only",
+    "chemistry only"
+   ],
+   "correctIndex": 0,
+   "back": "electronics in healthcare",
+   "explanation": "Section 5.7, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Monitoring crops above and below land is done by:",
+   "options": [
+    "animals only",
+    "electronic sensors",
+    "hand tools",
+    "paper charts"
+   ],
+   "correctIndex": 1,
+   "back": "electronic sensors",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Passenger comfort in cars involves:",
+   "options": [
+    "manual crank windows only",
+    "horse harnesses",
+    "wooden seats",
+    "electronic entertainment and comfort systems"
+   ],
+   "correctIndex": 3,
+   "back": "electronic entertainment and comfort systems",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Active safety in cars uses:",
+   "options": [
+    "wooden bumpers",
+    "electronics to help prevent accidents",
+    "stone barriers",
+    "rope belts"
+   ],
+   "correctIndex": 1,
+   "back": "electronics to help prevent accidents",
+   "explanation": "Section 5.7, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The communication application of electronics includes:",
+   "options": [
+    "building roads",
+    "transfer of information",
+    "cooking food",
+    "growing crops"
+   ],
+   "correctIndex": 1,
+   "back": "transfer of information",
+   "explanation": "Section 5.7, item 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The term “electronic gadgets” refers to:",
+   "options": [
+    "hand tools",
+    "objects made of wood",
+    "devices using electronics to simplify tasks",
+    "mechanical clocks only"
+   ],
+   "correctIndex": 2,
+   "back": "devices using electronics to simplify tasks",
+   "explanation": "Section 5.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “e-Agri”?",
+   "options": [
+    "electronic cooking",
+    "electronic agriculture sensor initiative",
+    "electronic animal training",
+    "electronic painting"
+   ],
+   "correctIndex": 1,
+   "back": "electronic agriculture sensor initiative",
+   "explanation": "Section 5.7, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “aerospace industry”?",
+   "options": [
+    "fishing industry",
+    "mining industry",
+    "industry making aircraft and spacecraft",
+    "farming industry"
+   ],
+   "correctIndex": 2,
+   "back": "industry making aircraft and spacecraft",
+   "explanation": "Section 5.7, item 1.",
+   "difficulty": "easy"
+  }
+ ]
+}

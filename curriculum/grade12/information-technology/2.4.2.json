@@ -1,0 +1,584 @@
+{
+ "summary": "How IoT works: four components. (1) Sensors/devices collect data from the environment; examples include temperature, proximity, humidity, smoke, water quality, infrared and motion sensors. A smartphone may have several sensors but is more than a sensor. (2) Connectivity sends the data to the cloud by cellular, satellite, Wi-Fi, Bluetooth or Ethernet, depending on the application. (3) Data processing by software can be simple (checking a temperature limit) or complex (computer vision detecting intruders), with users stepping in when needed. (4) User interface delivers information to users via alerts such as email, text or notifications.",
+ "keyPoints": [
+  "Four components: sensors, connectivity, data processing, user interface.",
+  "Sensors: temperature, proximity, humidity, smoke, motion.",
+  "Connectivity: cellular, satellite, Wi-Fi, Bluetooth, Ethernet.",
+  "Processing can be simple or complex (computer vision)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "How IoT works: four components. (1) Sensors/devices collect data from the environment; examples include temperature, proximity, humidity, smoke, water quality, infrared and motion sensors. A smartphone may have several sensors but is more than a sensor. (2) Connectivity sends the data to the cloud by cellular, satellite, Wi-Fi, Bluetooth or Ethernet, depending on the application. (3) Data processing by software can be simple (checking a temperature limit) or complex (computer vision detecting intruders), with users stepping in when needed. (4) User interface delivers information to users via alerts such as email, text or notifications."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A complete IoT system integrates how many components?",
+   "options": [
+    "three",
+    "six",
+    "two",
+    "four"
+   ],
+   "correctIndex": 3,
+   "back": "four",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first component of IoT is:",
+   "options": [
+    "the cloud only",
+    "the user interface",
+    "sensors or devices that collect data",
+    "the paper form"
+   ],
+   "correctIndex": 2,
+   "back": "sensors or devices that collect data",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A smartphone is described as:",
+   "options": [
+    "only a battery",
+    "only a sensor",
+    "only a printer",
+    "a device with several sensors but more than a sensor"
+   ],
+   "correctIndex": 3,
+   "back": "a device with several sensors but more than a sensor",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A temperature sensor is an example of:",
+   "options": [
+    "a radio",
+    "a sensor type used in IoT",
+    "a drum",
+    "a book"
+   ],
+   "correctIndex": 1,
+   "back": "a sensor type used in IoT",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Proximity and motion sensors are:",
+   "options": [
+    "ship sails",
+    "examples of sensor types",
+    "farm gates",
+    "cooking tools"
+   ],
+   "correctIndex": 1,
+   "back": "examples of sensor types",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The connectivity component sends data to:",
+   "options": [
+    "a paper archive",
+    "the cloud through methods such as Wi-Fi or Bluetooth",
+    "a wall",
+    "a bin"
+   ],
+   "correctIndex": 1,
+   "back": "the cloud through methods such as Wi-Fi or Bluetooth",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Connectivity options include:",
+   "options": [
+    "wood and nails",
+    "paper and ink",
+    "cellular, satellite, Wi-Fi, Bluetooth and Ethernet",
+    "smoke and drums"
+   ],
+   "correctIndex": 2,
+   "back": "cellular, satellite, Wi-Fi, Bluetooth and Ethernet",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data processing can involve:",
+   "options": [
+    "only cooking",
+    "only printing",
+    "only painting",
+    "checking a temperature limit or computer vision"
+   ],
+   "correctIndex": 3,
+   "back": "checking a temperature limit or computer vision",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Computer vision in IoT can detect:",
+   "options": [
+    "intruders in the house",
+    "ocean waves",
+    "crops in fields",
+    "clouds in the sky"
+   ],
+   "correctIndex": 0,
+   "back": "intruders in the house",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The user interface delivers information via:",
+   "options": [
+    "alerts such as email, text or notifications",
+    "smoke signals",
+    "paper letters only",
+    "drum beats"
+   ],
+   "correctIndex": 0,
+   "back": "alerts such as email, text or notifications",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a temperature becomes too high, the user:",
+   "options": [
+    "must print it",
+    "may step in at this point",
+    "must ignore it",
+    "must sleep"
+   ],
+   "correctIndex": 1,
+   "back": "may step in at this point",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “proximity sensor”?",
+   "options": [
+    "sensor measuring time",
+    "sensor measuring rain",
+    "sensor measuring light",
+    "sensor detecting nearby objects"
+   ],
+   "correctIndex": 3,
+   "back": "sensor detecting nearby objects",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “humidity sensor”?",
+   "options": [
+    "sensor measuring colour",
+    "sensor measuring moisture in air",
+    "sensor measuring speed",
+    "sensor measuring sound"
+   ],
+   "correctIndex": 1,
+   "back": "sensor measuring moisture in air",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smoke sensor”?",
+   "options": [
+    "sensor detecting light",
+    "sensor detecting smoke",
+    "sensor detecting sugar",
+    "sensor detecting sound"
+   ],
+   "correctIndex": 1,
+   "back": "sensor detecting smoke",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “water quality sensor”?",
+   "options": [
+    "sensor measuring water condition",
+    "sensor measuring sun",
+    "sensor measuring wind",
+    "sensor measuring snow"
+   ],
+   "correctIndex": 0,
+   "back": "sensor measuring water condition",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “infrared sensor”?",
+   "options": [
+    "sensor detecting colour",
+    "sensor detecting infrared radiation",
+    "sensor detecting words",
+    "sensor detecting sugar"
+   ],
+   "correctIndex": 1,
+   "back": "sensor detecting infrared radiation",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “accelerometer”?",
+   "options": [
+    "sensor measuring acceleration",
+    "device storing water",
+    "device cooking",
+    "device printing paper"
+   ],
+   "correctIndex": 0,
+   "back": "sensor measuring acceleration",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Ethernet”?",
+   "options": [
+    "wired network connection",
+    "smoke signal",
+    "wireless radio only",
+    "drum signal"
+   ],
+   "correctIndex": 0,
+   "back": "wired network connection",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cellular connectivity”?",
+   "options": [
+    "wired paper link",
+    "drum link",
+    "smoke link",
+    "mobile network connection"
+   ],
+   "correctIndex": 3,
+   "back": "mobile network connection",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “satellite connectivity”?",
+   "options": [
+    "link via paper",
+    "link via drums",
+    "link via telephone poles only",
+    "link via satellites"
+   ],
+   "correctIndex": 3,
+   "back": "link via satellites",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data processing software”?",
+   "options": [
+    "programs that cook food",
+    "programs that print paper",
+    "programs that analyse sensor data",
+    "programs that paint"
+   ],
+   "correctIndex": 2,
+   "back": "programs that analyse sensor data",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alert”?",
+   "options": [
+    "hidden message",
+    "blank screen",
+    "notification to inform a user",
+    "silent storage"
+   ],
+   "correctIndex": 2,
+   "back": "notification to inform a user",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sensors collect data from the environment.",
+   "back": "True",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data processing happens before data reaches the cloud.",
+   "back": "False",
+   "explanation": "It happens after transfer to the cloud.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Connectivity can use Wi-Fi.",
+   "back": "True",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The user interface is the first component.",
+   "back": "False",
+   "explanation": "Sensors are first; the interface is fourth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A smartphone is only a sensor.",
+   "back": "False",
+   "explanation": "It is more than a sensor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Computer vision is a simple temperature check.",
+   "back": "False",
+   "explanation": "It is a complex processing example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first component is sensors or ______.",
+   "back": "devices",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Connectivity sends collected data to the ______.",
+   "back": "cloud",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The fourth component is the ______ interface.",
+   "back": "user",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the four components of an IoT system.",
+   "back": "sensors/devices, connectivity, data processing, user interface.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must connectivity be chosen carefully?",
+   "back": "the best option depends on the specific IoT application required.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is connectivity in IoT?",
+   "back": "the methods used to send data from devices to the cloud.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is data processing in IoT?",
+   "back": "software analysing transferred data for decisions or alerts.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sensors collect data from:",
+   "options": [
+    "the environment",
+    "the cloud only",
+    "the user only",
+    "the printer"
+   ],
+   "correctIndex": 0,
+   "back": "the environment",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Multiple sensors can be bundled together in:",
+   "options": [
+    "paper files",
+    "different countries",
+    "one device",
+    "separate buildings"
+   ],
+   "correctIndex": 2,
+   "back": "one device",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Connectivity option depends on:",
+   "options": [
+    "the specific IoT application required",
+    "the colour of the device",
+    "the weight of the device",
+    "the price of paper"
+   ],
+   "correctIndex": 0,
+   "back": "the specific IoT application required",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data processing software works after data is:",
+   "options": [
+    "printed",
+    "created on paper",
+    "stored in a box",
+    "transferred to the cloud"
+   ],
+   "correctIndex": 3,
+   "back": "transferred to the cloud",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Checking whether a temperature reading is within limits is:",
+   "options": [
+    "a simple processing task",
+    "a complex vision task",
+    "a cooking task",
+    "a printing task"
+   ],
+   "correctIndex": 0,
+   "back": "a simple processing task",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sending an email alert is part of:",
+   "options": [
+    "sensor component",
+    "connectivity component",
+    "storage component",
+    "the user interface component"
+   ],
+   "correctIndex": 3,
+   "back": "the user interface component",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wi-Fi and Bluetooth are connectivity methods.",
+   "back": "True",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An alert can be sent by text message.",
+   "back": "True",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Computer vision is always simple.",
+   "back": "False",
+   "explanation": "It can be highly complicated.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Smoke, humidity and infrared are types of ______.",
+   "back": "sensors",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a proximity sensor?",
+   "back": "a sensor that detects nearby objects.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two connectivity options.",
+   "back": "cellular, satellite, Wi-Fi, Bluetooth, Ethernet (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A household IoT system detects an intruder using:",
+   "options": [
+    "bell only",
+    "computer vision in processing",
+    "paper maps",
+    "candles"
+   ],
+   "correctIndex": 1,
+   "back": "computer vision in processing",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “motion sensor”?",
+   "options": [
+    "sensor detecting sound",
+    "sensor detecting smell",
+    "sensor detecting taste",
+    "sensor detecting movement"
+   ],
+   "correctIndex": 3,
+   "back": "sensor detecting movement",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensor data”?",
+   "options": [
+    "measurements collected by sensors",
+    "colour of furniture",
+    "text printed on paper",
+    "sound of birds"
+   ],
+   "correctIndex": 0,
+   "back": "measurements collected by sensors",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

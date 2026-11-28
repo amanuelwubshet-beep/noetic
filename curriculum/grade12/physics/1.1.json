@@ -1,0 +1,696 @@
+{
+ "summary": "Physics and other sciences. Physics underlies chemistry (atoms, bonds, energy and equilibrium), biology (Newtonian mechanics of motion and balance, fluid flow and blood circulation, sound from the vocal cords, electrical signals in neurons), geology (economically useful deposits) and astronomy. Spectroscopy, the study of matter’s interaction with electromagnetic radiation, is a shared tool. A body is in stable equilibrium when its centre of mass is over its base of support; a wider base and lower centre of gravity make it harder to topple.",
+ "keyPoints": [
+  "Physics underlies chemistry through atoms, bonds and energy.",
+  "Newtonian mechanics explains stability: centre of mass over the base of support.",
+  "Sound is produced by vibrating vocal cords; nerve signals are electrical pulses.",
+  "Spectroscopy studies matter’s interaction with electromagnetic radiation."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Physics and other sciences. Physics underlies chemistry (atoms, bonds, energy and equilibrium), biology (Newtonian mechanics of motion and balance, fluid flow and blood circulation, sound from the vocal cords, electrical signals in neurons), geology (economically useful deposits) and astronomy. Spectroscopy, the study of matter’s interaction with electromagnetic radiation, is a shared tool. A body is in stable equilibrium when its centre of mass is over its base of support; a wider base and lower centre of gravity make it harder to topple."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Physics and chemistry overlap when the system under study involves:",
+   "options": [
+    "matter composed of electrons and nuclei",
+    "only magnetic fields",
+    "only sound waves",
+    "only living cells"
+   ],
+   "correctIndex": 0,
+   "back": "matter composed of electrons and nuclei",
+   "explanation": "Section 1.1, physics and chemistry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Spectroscopy is the study of:",
+   "options": [
+    "the speed of sound",
+    "the mass of atoms only",
+    "the colour of salts",
+    "the interaction between matter and electromagnetic radiation as a function of wavelength or frequency"
+   ],
+   "correctIndex": 3,
+   "back": "the interaction between matter and electromagnetic radiation as a function of wavelength or frequency",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most of what we know about the structure of atoms and molecules comes from:",
+   "options": [
+    "sound recordings",
+    "cooking experiments",
+    "magnetic compasses",
+    "spectroscopic study"
+   ],
+   "correctIndex": 3,
+   "back": "spectroscopic study",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The physics of heat energy tells chemists:",
+   "options": [
+    "what colour a salt is",
+    "how loud a reaction is",
+    "whether a reaction is energetically possible in the direction written",
+    "how old a molecule is"
+   ],
+   "correctIndex": 2,
+   "back": "whether a reaction is energetically possible in the direction written",
+   "explanation": "Section 1.1, physics and chemistry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Physics explains covalent bonding through the physics of:",
+   "options": [
+    "atoms and subatomic particles",
+    "sound waves only",
+    "ocean tides only",
+    "magnetic rocks only"
+   ],
+   "correctIndex": 0,
+   "back": "atoms and subatomic particles",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "According to Newtonian mechanics, a body is in stable equilibrium if its centre of mass is:",
+   "options": [
+    "at the top of the body",
+    "directly over its base of support",
+    "below the ground",
+    "outside its base"
+   ],
+   "correctIndex": 1,
+   "back": "directly over its base of support",
+   "explanation": "Section 1.1, physics and biology.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A person falls when their centre of gravity is displaced:",
+   "options": [
+    "above the head",
+    "inside the feet",
+    "at the knees only",
+    "beyond the position of the feet"
+   ],
+   "correctIndex": 3,
+   "back": "beyond the position of the feet",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wider base of support makes a body:",
+   "options": [
+    "less stable",
+    "unstable always",
+    "more stable",
+    "lighter"
+   ],
+   "correctIndex": 2,
+   "back": "more stable",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lowering the centre of gravity makes a body:",
+   "options": [
+    "easier to topple",
+    "lighter",
+    "harder to topple",
+    "hotter"
+   ],
+   "correctIndex": 2,
+   "back": "harder to topple",
+   "explanation": "Section 1.1 (implied).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Standing on one foot is harder than on two because:",
+   "options": [
+    "the mass is larger",
+    "the blood is slower",
+    "the base of support is smaller",
+    "the gravity is weaker"
+   ],
+   "correctIndex": 2,
+   "back": "the base of support is smaller",
+   "explanation": "Discussion question 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The torque produced by the weight of a body tends to:",
+   "options": [
+    "cancel friction",
+    "keep the body still always",
+    "make the body fall if the centre of mass is outside the base",
+    "lift the body"
+   ],
+   "correctIndex": 2,
+   "back": "make the body fall if the centre of mass is outside the base",
+   "explanation": "Section 1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sound is a:",
+   "options": [
+    "electromagnetic wave",
+    "light wave",
+    "mechanical wave produced by vibrating bodies",
+    "heat wave"
+   ],
+   "correctIndex": 2,
+   "back": "mechanical wave produced by vibrating bodies",
+   "explanation": "Section 1.1, physics and biology.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Human voice is produced when the vocal cords:",
+   "options": [
+    "come together and vibrate as air passes through them during exhalation",
+    "are removed",
+    "vibrate during inhalation only",
+    "stay still"
+   ],
+   "correctIndex": 0,
+   "back": "come together and vibrate as air passes through them during exhalation",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Air vibrations reaching the ear cause the:",
+   "options": [
+    "eyes to close",
+    "eardrum to vibrate",
+    "lungs to expand",
+    "heart to beat"
+   ],
+   "correctIndex": 1,
+   "back": "eardrum to vibrate",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Nerve signals in living organisms are:",
+   "options": [
+    "magnetic monopoles",
+    "sound waves only",
+    "heat waves",
+    "electrical pulses transmitted by neurons"
+   ],
+   "correctIndex": 3,
+   "back": "electrical pulses transmitted by neurons",
+   "explanation": "Section 1.1, physics and electricity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The centre of the nervous network that stores and analyses information is:",
+   "options": [
+    "the brain",
+    "the skin",
+    "the kidney",
+    "the liver"
+   ],
+   "correctIndex": 0,
+   "back": "the brain",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fluid flow concepts such as viscosity and continuity help explain:",
+   "options": [
+    "the colour of leaves",
+    "blood circulation and blood pressure",
+    "the motion of planets",
+    "the melting of metals"
+   ],
+   "correctIndex": 1,
+   "back": "blood circulation and blood pressure",
+   "explanation": "Section 1.1, physics and biology.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Soft-bodied animals such as the earthworm use which principle to produce body motion?",
+   "options": [
+    "Ohm’s law",
+    "Kepler’s law",
+    "Archimedes’ principle",
+    "Pascal’s principle"
+   ],
+   "correctIndex": 3,
+   "back": "Pascal’s principle",
+   "explanation": "Section 1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Physics concepts in the human body include:",
+   "options": [
+    "the mechanics of human motion and the optics of the eye",
+    "only chemical reactions",
+    "only colour",
+    "only sound waves"
+   ],
+   "correctIndex": 0,
+   "back": "the mechanics of human motion and the optics of the eye",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Economically useful geological deposits include:",
+   "options": [
+    "only cloud",
+    "only ice",
+    "ore minerals, fossil fuels and groundwater reservoirs",
+    "only sand"
+   ],
+   "correctIndex": 2,
+   "back": "ore minerals, fossil fuels and groundwater reservoirs",
+   "explanation": "Section 1.1 (geology).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Physics and astronomy share the study of:",
+   "options": [
+    "soil layers",
+    "plant cells",
+    "motion and forces of celestial bodies",
+    "bacteria"
+   ],
+   "correctIndex": 2,
+   "back": "motion and forces of celestial bodies",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which science studies minute entities such as atoms, molecules and ions?",
+   "options": [
+    "astronomy",
+    "biology only",
+    "chemistry",
+    "geology"
+   ],
+   "correctIndex": 2,
+   "back": "chemistry",
+   "explanation": "Discussion question 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Spectroscopic techniques are developed by:",
+   "options": [
+    "collaborative work of physicists and chemists",
+    "farmers only",
+    "engineers only",
+    "musicians only"
+   ],
+   "correctIndex": 0,
+   "back": "collaborative work of physicists and chemists",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which concept is applied in separating dissolved salt from water by evaporation?",
+   "options": [
+    "refraction",
+    "nuclear fission",
+    "heat energy and phase change",
+    "magnetism"
+   ],
+   "correctIndex": 2,
+   "back": "heat energy and phase change",
+   "explanation": "Brainstorming question 1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The matter and electricity studied in physics are fundamental to understanding:",
+   "options": [
+    "atomic and molecular structure",
+    "only fashion",
+    "only weather forecasting",
+    "only tourism"
+   ],
+   "correctIndex": 0,
+   "back": "atomic and molecular structure",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which concept helps explain how an athlete runs fast?",
+   "options": [
+    "only geology",
+    "Newtonian mechanics combined with biology",
+    "only chemistry",
+    "only astronomy"
+   ],
+   "correctIndex": 1,
+   "back": "Newtonian mechanics combined with biology",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The fastest land animal, the cheetah, is explained partly by:",
+   "options": [
+    "its sleep only",
+    "mechanics of its body and limbs",
+    "its diet only",
+    "its colour only"
+   ],
+   "correctIndex": 1,
+   "back": "mechanics of its body and limbs",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stable equilibrium”?",
+   "options": [
+    "a body has no mass",
+    "a body moves uniformly without forces",
+    "a body returns to rest after a small disturbance",
+    "a body accelerates forever"
+   ],
+   "correctIndex": 2,
+   "back": "a body returns to rest after a small disturbance",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “centre of gravity”?",
+   "options": [
+    "the surface of a body",
+    "the point where the weight of a body acts",
+    "the hottest point",
+    "the top of a body"
+   ],
+   "correctIndex": 1,
+   "back": "the point where the weight of a body acts",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “viscosity”?",
+   "options": [
+    "ability to freeze",
+    "ability to conduct electricity",
+    "ability to glow",
+    "resistance of a fluid to flow"
+   ],
+   "correctIndex": 3,
+   "back": "resistance of a fluid to flow",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equation of continuity”?",
+   "options": [
+    "pressure is zero in fluids",
+    "energy is always lost",
+    "flow rate stays constant in a steady pipe flow",
+    "force equals mass times acceleration"
+   ],
+   "correctIndex": 2,
+   "back": "flow rate stays constant in a steady pipe flow",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “turbulent flow”?",
+   "options": [
+    "smooth, steady flow",
+    "no flow at all",
+    "irregular, chaotic fluid flow",
+    "flow of gases only"
+   ],
+   "correctIndex": 2,
+   "back": "irregular, chaotic fluid flow",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interdisciplinary”?",
+   "options": [
+    "combining several fields of study",
+    "studying one field only",
+    "working alone",
+    "avoiding other fields"
+   ],
+   "correctIndex": 0,
+   "back": "combining several fields of study",
+   "explanation": "Section 1.3 link.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “neuron”?",
+   "options": [
+    "a red blood cell",
+    "a bone cell",
+    "a muscle fibre only",
+    "a specialised cell transmitting electrical signals"
+   ],
+   "correctIndex": 3,
+   "back": "a specialised cell transmitting electrical signals",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “eardrum”?",
+   "options": [
+    "a bone in the arm",
+    "a valve in the heart",
+    "a lens in the eye",
+    "membrane that vibrates with sound"
+   ],
+   "correctIndex": 3,
+   "back": "membrane that vibrates with sound",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “optical imaging system of the eye”?",
+   "options": [
+    "the eye forming images using light",
+    "an electrical circuit",
+    "a sound system",
+    "a magnetic field"
+   ],
+   "correctIndex": 0,
+   "back": "the eye forming images using light",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “control of muscle movement”?",
+   "options": [
+    "governed by electrical interactions in the nervous system",
+    "purely magnetic",
+    "purely gravitational",
+    "purely chemical"
+   ],
+   "correctIndex": 0,
+   "back": "governed by electrical interactions in the nervous system",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molecules” in physics-chemistry link?",
+   "options": [
+    "single electrons",
+    "groups of atoms joined by bonds",
+    "photons only",
+    "free protons"
+   ],
+   "correctIndex": 1,
+   "back": "groups of atoms joined by bonds",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “energetically favourable”?",
+   "options": [
+    "a process that is impossible",
+    "a process at absolute zero",
+    "a process with no energy",
+    "a process requiring or releasing energy that makes it likely"
+   ],
+   "correctIndex": 3,
+   "back": "a process requiring or releasing energy that makes it likely",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quantitative insight”?",
+   "options": [
+    "a story",
+    "a guess",
+    "a measurable understanding with numbers",
+    "a feeling"
+   ],
+   "correctIndex": 2,
+   "back": "a measurable understanding with numbers",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “macroscopic properties”?",
+   "options": [
+    "properties of electrons only",
+    "properties seen at large scale",
+    "properties of single atoms only",
+    "properties of photons"
+   ],
+   "correctIndex": 1,
+   "back": "properties seen at large scale",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “constituent molecules and atoms”?",
+   "options": [
+    "the parts that make up a substance",
+    "the label on a substance",
+    "the container of a substance",
+    "the colour of a substance"
+   ],
+   "correctIndex": 0,
+   "back": "the parts that make up a substance",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnetic radiation”?",
+   "options": [
+    "seismic waves",
+    "water waves",
+    "waves of electric and magnetic fields such as light",
+    "sound in air"
+   ],
+   "correctIndex": 2,
+   "back": "waves of electric and magnetic fields such as light",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vibrational disturbance”?",
+   "options": [
+    "a broken wire",
+    "a dissolved salt",
+    "a stationary object",
+    "vibration passed from particle to particle"
+   ],
+   "correctIndex": 3,
+   "back": "vibration passed from particle to particle",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stimulus” for neurons?",
+   "options": [
+    "a bone fracture",
+    "an event causing a nerve response",
+    "a sleep state",
+    "a dead cell"
+   ],
+   "correctIndex": 1,
+   "back": "an event causing a nerve response",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “base of support”?",
+   "options": [
+    "the hair",
+    "the shadow of a body",
+    "the area under a body that supports it",
+    "the top of the head"
+   ],
+   "correctIndex": 2,
+   "back": "the area under a body that supports it",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “torque”?",
+   "options": [
+    "a sound level",
+    "a turning effect of a force",
+    "a colour",
+    "a heat amount"
+   ],
+   "correctIndex": 1,
+   "back": "a turning effect of a force",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics underlies the behaviour of matter in chemistry.",
+   "back": "True",
+   "explanation": "Section 1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A body falls if its centre of gravity lies inside its base of support.",
+   "back": "False",
+   "explanation": "It falls when the centre of gravity moves beyond the base.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A body is in stable equilibrium when its centre of mass is over its base of ______.",
+   "back": "support",
+   "explanation": "Section 1.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

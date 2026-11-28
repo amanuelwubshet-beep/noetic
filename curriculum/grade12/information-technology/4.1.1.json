@@ -1,0 +1,584 @@
+{
+ "summary": "Elements of XML documents. An XML document must contain one root element that is the parent of all other elements (for example <people>). A complete document has an XML declaration (<?xml version=\"1.0\" encoding=\"UTF-8\"?>), an optional DOCTYPE with element declarations (ELEMENT people (person+), person (name), name (first, last), first and last (#PCDATA)), and the data elements (<person><name><first>Haile</first><last>Gebrselassie</last></name></person>). Element names are chosen to suit the document and must follow the basic rules for creating tags. The declaration describes version and encoding, and encoding specifies the character set (UTF-8).",
+ "keyPoints": [
+  "One root element is the parent of all others.",
+  "XML declaration: version and encoding.",
+  "DOCTYPE defines elements and structure.",
+  "Element names must follow tag rules."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Elements of XML documents. An XML document must contain one root element that is the parent of all other elements (for example <people>). A complete document has an XML declaration (<?xml version=\"1.0\" encoding=\"UTF-8\"?>), an optional DOCTYPE with element declarations (ELEMENT people (person+), person (name), name (first, last), first and last (#PCDATA)), and the data elements (<person><name><first>Haile</first><last>Gebrselassie</last></name></person>). Element names are chosen to suit the document and must follow the basic rules for creating tags. The declaration describes version and encoding, and encoding specifies the character set (UTF-8)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An XML document must contain:",
+   "options": [
+    "no elements",
+    "only text outside tags",
+    "one root element that is the parent of all others",
+    "many roots with no parents"
+   ],
+   "correctIndex": 2,
+   "back": "one root element that is the parent of all others",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The root element in the example is:",
+   "options": [
+    "person",
+    "people",
+    "name",
+    "first"
+   ],
+   "correctIndex": 1,
+   "back": "people",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An XML declaration typically includes:",
+   "options": [
+    "colour and font",
+    "version and encoding",
+    "price and date",
+    "size and weight"
+   ],
+   "correctIndex": 1,
+   "back": "version and encoding",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the XML declaration, encoding=\"UTF-8\" specifies:",
+   "options": [
+    "the screen size",
+    "the colour palette",
+    "the printer type",
+    "the character set used"
+   ],
+   "correctIndex": 3,
+   "back": "the character set used",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the DOCTYPE example, person is defined as containing:",
+   "options": [
+    "name",
+    "address only",
+    "grade only",
+    "age only"
+   ],
+   "correctIndex": 0,
+   "back": "name",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the example, name contains:",
+   "options": [
+    "only an image",
+    "only a number",
+    "only a date",
+    "first and last"
+   ],
+   "correctIndex": 3,
+   "back": "first and last",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "#PCDATA in the example means:",
+   "options": [
+    "a sound",
+    "a number only",
+    "parsed character data (text)",
+    "a picture"
+   ],
+   "correctIndex": 2,
+   "back": "parsed character data (text)",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The notation person+ in ELEMENT people means:",
+   "options": [
+    "exactly two persons only",
+    "exactly zero persons",
+    "no persons",
+    "one or more person elements"
+   ],
+   "correctIndex": 3,
+   "back": "one or more person elements",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The example lists the names of:",
+   "options": [
+    "two athletes",
+    "two cars",
+    "two schools",
+    "two farms"
+   ],
+   "correctIndex": 0,
+   "back": "two athletes",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first name of the first athlete is:",
+   "options": [
+    "Derartu",
+    "Tulu",
+    "Haile",
+    "Gebrselassie"
+   ],
+   "correctIndex": 2,
+   "back": "Haile",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The last name of the second athlete is:",
+   "options": [
+    "Tulu",
+    "Derartu",
+    "Haile",
+    "Gebrselassie"
+   ],
+   "correctIndex": 0,
+   "back": "Tulu",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Element names:",
+   "options": [
+    "can be chosen to suit the document",
+    "must match HTML tags",
+    "must be numbers",
+    "must be images"
+   ],
+   "correctIndex": 0,
+   "back": "can be chosen to suit the document",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Basic rules for creating tags must be followed, meaning:",
+   "options": [
+    "each opening tag has a matching closing tag",
+    "tags are never closed",
+    "tags are random",
+    "tags are in capitals only"
+   ],
+   "correctIndex": 0,
+   "back": "each opening tag has a matching closing tag",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 4.1 shows:",
+   "options": [
+    "XML document structure and an example",
+    "a car engine",
+    "a kitchen",
+    "a bridge"
+   ],
+   "correctIndex": 0,
+   "back": "XML document structure and an example",
+   "explanation": "Figure 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “root element”?",
+   "options": [
+    "an attribute",
+    "the top-level element containing all others",
+    "a comment",
+    "a leaf element"
+   ],
+   "correctIndex": 1,
+   "back": "the top-level element containing all others",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “processing instruction”?",
+   "options": [
+    "a picture",
+    "a sound",
+    "instruction on how the XML should be processed",
+    "a colour"
+   ],
+   "correctIndex": 2,
+   "back": "instruction on how the XML should be processed",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DOCTYPE”?",
+   "options": [
+    "declaration of the document’s structure",
+    "a table",
+    "a font",
+    "a picture"
+   ],
+   "correctIndex": 0,
+   "back": "declaration of the document’s structure",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nested elements”?",
+   "options": [
+    "elements placed outside all elements",
+    "elements with images",
+    "elements with no tags",
+    "elements placed inside other elements"
+   ],
+   "correctIndex": 3,
+   "back": "elements placed inside other elements",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closing tag”?",
+   "options": [
+    "tag starting a document",
+    "tag adding sound",
+    "tag adding colour",
+    "tag ending an element"
+   ],
+   "correctIndex": 3,
+   "back": "tag ending an element",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “opening tag”?",
+   "options": [
+    "tag starting an element",
+    "tag removing data",
+    "tag ending an element",
+    "tag adding pictures"
+   ],
+   "correctIndex": 0,
+   "back": "tag starting an element",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An XML document must have a root element.",
+   "back": "True",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The XML declaration is optional in all cases.",
+   "back": "False",
+   "explanation": "It is usually included at the beginning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Name elements in the example contain first and last elements.",
+   "back": "True",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "XML element names must match HTML tags exactly.",
+   "back": "False",
+   "explanation": "XML elements are custom.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The DOCTYPE in the example defines people as containing person elements.",
+   "back": "True",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "UTF-8 is used in the XML example as encoding.",
+   "back": "True",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The root element in the example is ______.",
+   "back": "people",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An XML document must have one ______ element.",
+   "back": "root",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The declaration starts with <?xml version=\"1.0\"…?>, which is called the ______ declaration.",
+   "back": "XML",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a minimal XML document with a root element named school and one child element named student.",
+   "back": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><school><student></student></school>",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of the DOCTYPE in the example?",
+   "back": "it declares the document’s element structure.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a root element?",
+   "back": "the top element containing all other elements of an XML document.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is #PCDATA?",
+   "back": "parsed character data, meaning text content of an element.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The root element in the example contains:",
+   "options": [
+    "only a colour",
+    "only a title",
+    "person elements",
+    "only a page number"
+   ],
+   "correctIndex": 2,
+   "back": "person elements",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The name element contains:",
+   "options": [
+    "only a number",
+    "first and last elements",
+    "only an image",
+    "only a date"
+   ],
+   "correctIndex": 1,
+   "back": "first and last elements",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first element holds:",
+   "options": [
+    "a last name",
+    "a city",
+    "a first name",
+    "a date"
+   ],
+   "correctIndex": 2,
+   "back": "a first name",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The last element holds:",
+   "options": [
+    "a last name",
+    "a city",
+    "a first name",
+    "a date"
+   ],
+   "correctIndex": 0,
+   "back": "a last name",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "ELEMENT declarations describe:",
+   "options": [
+    "the colour of text",
+    "the price of software",
+    "the speed of the file",
+    "the allowed structure of the document"
+   ],
+   "correctIndex": 3,
+   "back": "the allowed structure of the document",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ?xml declaration is placed:",
+   "options": [
+    "at the end",
+    "in a comment",
+    "at the start of the document",
+    "in the middle"
+   ],
+   "correctIndex": 2,
+   "back": "at the start of the document",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The DOCTYPE is always required in XML.",
+   "back": "False",
+   "explanation": "It is optional in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each opening tag needs a closing tag.",
+   "back": "True",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The root element can have a parent element.",
+   "back": "False",
+   "explanation": "It is the top element.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The root element is the parent of all other ______.",
+   "back": "elements",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a DOCTYPE?",
+   "back": "a declaration of the document’s structure and elements.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the element declaration person+ allow?",
+   "back": "one or more person elements.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “child element”?",
+   "options": [
+    "an element placed inside another",
+    "the top element",
+    "a comment",
+    "a declaration"
+   ],
+   "correctIndex": 0,
+   "back": "an element placed inside another",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “parent element”?",
+   "options": [
+    "a declaration",
+    "an element inside another",
+    "an element that contains others",
+    "a comment"
+   ],
+   "correctIndex": 2,
+   "back": "an element that contains others",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XML comment”?",
+   "options": [
+    "a data value",
+    "a tag name",
+    "a declaration",
+    "text ignored by processing"
+   ],
+   "correctIndex": 3,
+   "back": "text ignored by processing",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “well-formed XML”?",
+   "options": [
+    "XML with no tags",
+    "XML with images",
+    "XML with errors",
+    "XML following the basic syntax rules"
+   ],
+   "correctIndex": 3,
+   "back": "XML following the basic syntax rules",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “element name”?",
+   "options": [
+    "the value stored",
+    "the label of an element",
+    "the colour",
+    "the file size"
+   ],
+   "correctIndex": 1,
+   "back": "the label of an element",
+   "explanation": "Section 4.1.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

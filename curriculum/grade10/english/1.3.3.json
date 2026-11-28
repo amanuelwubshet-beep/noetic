@@ -1,0 +1,632 @@
+{
+ "summary": "Word formation using prefixes. A prefix is a group of letters added to the beginning of a word to change its meaning. Common prefixes include anti- (against), im-/in- (not), re- (again), dis- (not/reverse), auto- (self) and co- (together).",
+ "keyPoints": [
+  "A prefix is added to the start of a word.",
+  "anti- means against; re- means again; auto- means self.",
+  "im-/in-/dis- often make a word negative."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Word formation using prefixes. A prefix is a group of letters added to the beginning of a word to change its meaning. Common prefixes include anti- (against), im-/in- (not), re- (again), dis- (not/reverse), auto- (self) and co- (together)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A prefix is:",
+   "options": [
+    "A full sentence",
+    "A group of letters added to the beginning of a word",
+    "A letter added at the end",
+    "A punctuation mark"
+   ],
+   "correctIndex": 1,
+   "back": "A group of letters added to the beginning of a word",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix “anti-” means:",
+   "options": [
+    "Again",
+    "Against",
+    "Under",
+    "Self"
+   ],
+   "correctIndex": 1,
+   "back": "Against",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix “re-” means:",
+   "options": [
+    "Again",
+    "Not",
+    "Against",
+    "Self"
+   ],
+   "correctIndex": 0,
+   "back": "Again",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix “auto-” means:",
+   "options": [
+    "Against",
+    "Before",
+    "Together",
+    "Self"
+   ],
+   "correctIndex": 3,
+   "back": "Self",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix “co-” means:",
+   "options": [
+    "Under",
+    "Again",
+    "Against",
+    "Together"
+   ],
+   "correctIndex": 3,
+   "back": "Together",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The prefix “dis-” usually means:",
+   "options": [
+    "Not or the reverse",
+    "Again",
+    "Very much",
+    "Together"
+   ],
+   "correctIndex": 0,
+   "back": "Not or the reverse",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Impossible” is formed with which prefix?",
+   "options": [
+    "im-",
+    "auto-",
+    "co-",
+    "re-"
+   ],
+   "correctIndex": 0,
+   "back": "im-",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Reread” is formed with which prefix?",
+   "options": [
+    "dis-",
+    "re-",
+    "co-",
+    "anti-"
+   ],
+   "correctIndex": 1,
+   "back": "re-",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Antisocial” means:",
+   "options": [
+    "Again social",
+    "Very social",
+    "Against social norms",
+    "Self-social"
+   ],
+   "correctIndex": 2,
+   "back": "Against social norms",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Autobiography” means:",
+   "options": [
+    "A story told by others",
+    "A book of maps",
+    "A life story written by oneself",
+    "A story about cars"
+   ],
+   "correctIndex": 2,
+   "back": "A life story written by oneself",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Cooperate” means:",
+   "options": [
+    "Work again",
+    "Work together",
+    "Work against",
+    "Work alone"
+   ],
+   "correctIndex": 1,
+   "back": "Work together",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Disagree” means:",
+   "options": [
+    "Agree together",
+    "Agree strongly",
+    "Agree again",
+    "Not agree"
+   ],
+   "correctIndex": 3,
+   "back": "Not agree",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Inactive” means:",
+   "options": [
+    "Active together",
+    "Very active",
+    "Not active",
+    "Active again"
+   ],
+   "correctIndex": 2,
+   "back": "Not active",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Rewrite” means:",
+   "options": [
+    "Write against",
+    "Write after death",
+    "Write again",
+    "Write alone"
+   ],
+   "correctIndex": 2,
+   "back": "Write again",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Incorrect” means:",
+   "options": [
+    "Correct together",
+    "Not correct",
+    "Very correct",
+    "Correct again"
+   ],
+   "correctIndex": 1,
+   "back": "Not correct",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The prefix “re-” means again.",
+   "back": "True",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The prefix “anti-” means together.",
+   "back": "False",
+   "explanation": "It means against.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Prefixes are added to the end of words.",
+   "back": "False",
+   "explanation": "They are added to the beginning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The prefix “co-” in “cooperate” means ______.",
+   "back": "together",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The prefix “auto-” means ______.",
+   "back": "self",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Form a word with the prefix “dis-”.",
+   "back": "dislike, disagree, disconnect (any one).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the prefix “im-” usually do?",
+   "back": "It makes the word mean not.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a prefix?",
+   "back": "A group of letters placed before a root word.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a root word?",
+   "back": "The base part of a word.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses the prefix “in-”?",
+   "options": [
+    "Replay",
+    "Incomplete",
+    "Autograph",
+    "Antiwar"
+   ],
+   "correctIndex": 1,
+   "back": "Incomplete",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses “anti-”?",
+   "options": [
+    "Reread",
+    "Antibiotic",
+    "Impossible",
+    "Coexist"
+   ],
+   "correctIndex": 1,
+   "back": "Antibiotic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses “co-”?",
+   "options": [
+    "Dislike",
+    "Autobiography",
+    "Replace",
+    "Coexist"
+   ],
+   "correctIndex": 3,
+   "back": "Coexist",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses “dis-”?",
+   "options": [
+    "Disappear",
+    "Coauthor",
+    "Antiseptic",
+    "Rerun"
+   ],
+   "correctIndex": 0,
+   "back": "Disappear",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses “auto-”?",
+   "options": [
+    "Replay",
+    "Insane",
+    "Coworker",
+    "Automatic"
+   ],
+   "correctIndex": 3,
+   "back": "Automatic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word uses “re-”?",
+   "options": [
+    "Inactive",
+    "Antidote",
+    "Cooperate",
+    "Redo"
+   ],
+   "correctIndex": 3,
+   "back": "Redo",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “prefix formation”?",
+   "options": [
+    "Removing the last letter",
+    "Adding a prefix to change meaning",
+    "Adding a number",
+    "Changing the vowel only"
+   ],
+   "correctIndex": 1,
+   "back": "Adding a prefix to change meaning",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which prefix means “below” or “under”?",
+   "options": [
+    "over-",
+    "anti-",
+    "co-",
+    "under-"
+   ],
+   "correctIndex": 3,
+   "back": "under-",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the effect of prefixes?",
+   "options": [
+    "They change the spelling only",
+    "They change the sound only",
+    "They change the meaning",
+    "They change nothing"
+   ],
+   "correctIndex": 2,
+   "back": "They change the meaning",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “word formation”?",
+   "options": [
+    "Translating words",
+    "Deleting words",
+    "Making new words",
+    "Pronouncing words"
+   ],
+   "correctIndex": 2,
+   "back": "Making new words",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word means “before the time”?",
+   "options": [
+    "Premature",
+    "Re-time",
+    "Anti-time",
+    "Postpone"
+   ],
+   "correctIndex": 0,
+   "back": "Premature",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“Antivirus” means:",
+   "options": [
+    "For viruses",
+    "Against viruses",
+    "Full of viruses",
+    "Again virus"
+   ],
+   "correctIndex": 1,
+   "back": "Against viruses",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Imperfect” means:",
+   "options": [
+    "Perfect again",
+    "Very perfect",
+    "Perfectly together",
+    "Not perfect"
+   ],
+   "correctIndex": 3,
+   "back": "Not perfect",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Inexpensive” means:",
+   "options": [
+    "Expensive again",
+    "Not expensive",
+    "Expensive together",
+    "Very expensive"
+   ],
+   "correctIndex": 1,
+   "back": "Not expensive",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Reconsider” means:",
+   "options": [
+    "Ignore",
+    "Consider again",
+    "Consider against",
+    "Consider alone"
+   ],
+   "correctIndex": 1,
+   "back": "Consider again",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Disconnect” means:",
+   "options": [
+    "Connect again",
+    "Connect strongly",
+    "Connect together",
+    "Stop connecting"
+   ],
+   "correctIndex": 3,
+   "back": "Stop connecting",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Automobile” means:",
+   "options": [
+    "A form of music",
+    "A type of bread",
+    "A kind of tree",
+    "A self-moving vehicle (car)"
+   ],
+   "correctIndex": 3,
+   "back": "A self-moving vehicle (car)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Coexist” means:",
+   "options": [
+    "Live apart",
+    "Live again",
+    "Live against",
+    "Live together"
+   ],
+   "correctIndex": 3,
+   "back": "Live together",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Antisocial” contains which prefix?",
+   "options": [
+    "co-",
+    "auto-",
+    "anti-",
+    "re-"
+   ],
+   "correctIndex": 2,
+   "back": "anti-",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Impolite” contains which prefix?",
+   "options": [
+    "dis-",
+    "re-",
+    "im-",
+    "auto-"
+   ],
+   "correctIndex": 2,
+   "back": "im-",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Unhappy” is not a prefix case: which prefix shows not?",
+   "options": [
+    "re-",
+    "anti-",
+    "un-",
+    "co-"
+   ],
+   "correctIndex": 2,
+   "back": "un-",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Redo” means:",
+   "options": [
+    "Do against",
+    "Do alone",
+    "Do together",
+    "Do again"
+   ],
+   "correctIndex": 3,
+   "back": "Do again",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word has the prefix “re-”?",
+   "options": [
+    "Rest",
+    "Rope",
+    "Replay",
+    "Repaint only"
+   ],
+   "correctIndex": 2,
+   "back": "Replay",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Disappear” has the prefix dis-.",
+   "back": "True",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Co-worker” means a worker against others.",
+   "back": "False",
+   "explanation": "It means a worker together with others.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The prefix “anti-” means ______.",
+   "back": "against",
+   "explanation": "Unit 1.3.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

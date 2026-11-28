@@ -1,0 +1,647 @@
+{
+ "summary": "Safety and high pressure. Pressures far above 1 atm (usually above 50 atm) count as high pressure. Applications: pressure cookers, LPG gas cylinders, high-pressure gas storage for laboratory and medical use, tyre inflators and high-pressure washers. High pressure transforms materials and kills microorganisms; the process used to preserve food, pascalisation, extends shelf life of juice, fish, meat and dairy. High-pressure equipment includes compressors (which increase gas pressure by reducing volume), pipes, vessels, steam generators and safety accessories. Heated pressure equipment producing steam or superheated water above 110°C and larger than 2 litres is a regulated risk. Safety measures include relief valves, correct inspection and training.",
+ "keyPoints": [
+  "High pressure: well above 1 atm, usually > 50 atm.",
+  "Applications: cookers, LPG cylinders, tyres, pressure washers, pascalisation.",
+  "A compressor increases gas pressure by reducing its volume.",
+  "Safety accessories and regular inspection reduce high-pressure risks."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Safety and high pressure. Pressures far above 1 atm (usually above 50 atm) count as high pressure. Applications: pressure cookers, LPG gas cylinders, high-pressure gas storage for laboratory and medical use, tyre inflators and high-pressure washers. High pressure transforms materials and kills microorganisms; the process used to preserve food, pascalisation, extends shelf life of juice, fish, meat and dairy. High-pressure equipment includes compressors (which increase gas pressure by reducing volume), pipes, vessels, steam generators and safety accessories. Heated pressure equipment producing steam or superheated water above 110°C and larger than 2 litres is a regulated risk. Safety measures include relief valves, correct inspection and training."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "High pressure is generally considered to be:",
+   "options": [
+    "0.1 atm",
+    "below 1 atm",
+    "far greater than 1 atmosphere, usually above 50 atm",
+    "equal to 1 atm"
+   ],
+   "correctIndex": 2,
+   "back": "far greater than 1 atmosphere, usually above 50 atm",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pressure cooker in a kitchen works by:",
+   "options": [
+    "operating at high pressure to cook food faster",
+    "cooling food",
+    "drying food only",
+    "freezing food"
+   ],
+   "correctIndex": 0,
+   "back": "operating at high pressure to cook food faster",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "LPG cylinders contain gas at:",
+   "options": [
+    "low pressure only",
+    "high pressure used as fuel",
+    "vacuum",
+    "zero pressure"
+   ],
+   "correctIndex": 1,
+   "back": "high pressure used as fuel",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tyre inflators use:",
+   "options": [
+    "vacuum to fill tyres",
+    "high pressure to fill tyres",
+    "sound to fill tyres",
+    "ice to fill tyres"
+   ],
+   "correctIndex": 1,
+   "back": "high pressure to fill tyres",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "High-pressure washers are used to:",
+   "options": [
+    "heat metals",
+    "clean surfaces using high-pressure water",
+    "generate electricity only",
+    "grow crops"
+   ],
+   "correctIndex": 1,
+   "back": "clean surfaces using high-pressure water",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pascalisation is a process that:",
+   "options": [
+    "adds sugar to food",
+    "boils food",
+    "freezes food",
+    "uses high pressure to destroy microorganisms"
+   ],
+   "correctIndex": 3,
+   "back": "uses high pressure to destroy microorganisms",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pascalisation is used to:",
+   "options": [
+    "make food sweeter",
+    "increase the shelf life of perishable foods",
+    "make food hotter",
+    "make food colder"
+   ],
+   "correctIndex": 1,
+   "back": "increase the shelf life of perishable foods",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compressor increases the pressure of a gas by:",
+   "options": [
+    "reducing its volume",
+    "heating it only",
+    "increasing its volume",
+    "removing its mass"
+   ],
+   "correctIndex": 0,
+   "back": "reducing its volume",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compressor is similar to a pump because both:",
+   "options": [
+    "cool the fluid",
+    "increase the pressure on a fluid and transport it through pipes",
+    "decrease pressure",
+    "make sound"
+   ],
+   "correctIndex": 1,
+   "back": "increase the pressure on a fluid and transport it through pipes",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heated pressure equipment is intended for:",
+   "options": [
+    "small cups of tea",
+    "steam or superheated water above 110°C with volume over 2 litres",
+    "decorative glass",
+    "cold water below 0°C"
+   ],
+   "correctIndex": 1,
+   "back": "steam or superheated water above 110°C with volume over 2 litres",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "High-pressure equipment includes:",
+   "options": [
+    "only glass beakers",
+    "compressors, high-pressure vessels, piping, valves and safety accessories",
+    "only paper",
+    "only wooden tables"
+   ],
+   "correctIndex": 1,
+   "back": "compressors, high-pressure vessels, piping, valves and safety accessories",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A steam generator is part of:",
+   "options": [
+    "a ceiling fan",
+    "high-pressure equipment",
+    "a paper press",
+    "a bicycle wheel"
+   ],
+   "correctIndex": 1,
+   "back": "high-pressure equipment",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Many materials change their physical and chemical characteristics under:",
+   "options": [
+    "zero pressure",
+    "high pressure",
+    "only magnetic fields",
+    "only sound"
+   ],
+   "correctIndex": 1,
+   "back": "high pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "High pressure studies on materials are mainly done for:",
+   "options": [
+    "plasma only",
+    "solids",
+    "gases only",
+    "liquids only"
+   ],
+   "correctIndex": 1,
+   "back": "solids",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Nasal snoring in the figure is caused by:",
+   "options": [
+    "the heart beating",
+    "the soft palate opening and closing as air starts and stops",
+    "the eyes blinking",
+    "magnetic pulses"
+   ],
+   "correctIndex": 1,
+   "back": "the soft palate opening and closing as air starts and stops",
+   "explanation": "Figure 3.27.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which high-pressure application is used by bicycle and car owners?",
+   "options": [
+    "drilling oil wells only",
+    "glass blowing only",
+    "tyre inflation",
+    "rock blasting only"
+   ],
+   "correctIndex": 2,
+   "back": "tyre inflation",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gas cylinders are used to seal gases at high pressure for:",
+   "options": [
+    "laboratory or medical use",
+    "gardening only",
+    "cooking food on open fire",
+    "sports only"
+   ],
+   "correctIndex": 0,
+   "back": "laboratory or medical use",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Safety measures for high pressure include:",
+   "options": [
+    "inspection, safety valves and training",
+    "ignoring warnings",
+    "removing gauges",
+    "increasing pressure without checks"
+   ],
+   "correctIndex": 0,
+   "back": "inspection, safety valves and training",
+   "explanation": "Section 3.5 learning outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “safety accessory”?",
+   "options": [
+    "device that cooks food",
+    "device that protects against over-pressure",
+    "device that increases pressure",
+    "device that makes noise"
+   ],
+   "correctIndex": 1,
+   "back": "device that protects against over-pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “high-pressure vessel”?",
+   "options": [
+    "glass sheet",
+    "paper bag",
+    "container designed for high internal pressure",
+    "open tray"
+   ],
+   "correctIndex": 2,
+   "back": "container designed for high internal pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure relief valve”?",
+   "options": [
+    "valve that releases excess pressure",
+    "valve that cools water",
+    "valve that increases pressure",
+    "valve that sucks gas in"
+   ],
+   "correctIndex": 0,
+   "back": "valve that releases excess pressure",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “superheated water”?",
+   "options": [
+    "ice water",
+    "water heated above its normal boiling point under pressure",
+    "salt water",
+    "frozen water"
+   ],
+   "correctIndex": 1,
+   "back": "water heated above its normal boiling point under pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure cooker safety”?",
+   "options": [
+    "uses vacuum",
+    "prevents explosion by releasing steam at set pressure",
+    "keeps pressure unlimited",
+    "removes lid safety"
+   ],
+   "correctIndex": 1,
+   "back": "prevents explosion by releasing steam at set pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pascal (unit)”?",
+   "options": [
+    "unit of current",
+    "unit of energy",
+    "SI unit of pressure",
+    "unit of time"
+   ],
+   "correctIndex": 2,
+   "back": "SI unit of pressure",
+   "explanation": "Section 3.1 link.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atmosphere (unit)”?",
+   "options": [
+    "unit of length",
+    "standard pressure unit ≈ 101,325 Pa",
+    "unit of time",
+    "unit of mass"
+   ],
+   "correctIndex": 1,
+   "back": "standard pressure unit ≈ 101,325 Pa",
+   "explanation": "Section 3.1 link.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “microorganism activity reduction”?",
+   "options": [
+    "unaffected by pressure",
+    "accelerated by cold",
+    "killed or reduced by high pressure",
+    "increased by high pressure"
+   ],
+   "correctIndex": 2,
+   "back": "killed or reduced by high pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “perishable food”?",
+   "options": [
+    "metal food",
+    "dry stones",
+    "food that spoils quickly",
+    "food that lasts forever"
+   ],
+   "correctIndex": 2,
+   "back": "food that spoils quickly",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dairy product”?",
+   "options": [
+    "bread flour",
+    "milk and cheese products",
+    "petroleum",
+    "steel"
+   ],
+   "correctIndex": 1,
+   "back": "milk and cheese products",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “environmental engineering”?",
+   "options": [
+    "designing toys",
+    "cooking food",
+    "painting walls",
+    "field applying engineering to nature protection"
+   ],
+   "correctIndex": 3,
+   "back": "field applying engineering to nature protection",
+   "explanation": "Section 3.5 link.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “material science”?",
+   "options": [
+    "study of cooking",
+    "study of stars",
+    "study of rivers",
+    "study of material properties and structures"
+   ],
+   "correctIndex": 3,
+   "back": "study of material properties and structures",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pharmacy” in high pressure?",
+   "options": [
+    "use of high pressure in drug and medicine processes",
+    "use in sport",
+    "use in fashion",
+    "use in music"
+   ],
+   "correctIndex": 0,
+   "back": "use of high pressure in drug and medicine processes",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “high pressure’s effect on biology”?",
+   "options": [
+    "creates sound",
+    "increases microbial growth only",
+    "reduces microbial activity",
+    "has no effect"
+   ],
+   "correctIndex": 2,
+   "back": "reduces microbial activity",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compressor storage tank”?",
+   "options": [
+    "cold storage",
+    "empty tank",
+    "liquid food tank",
+    "container storing compressed gas"
+   ],
+   "correctIndex": 3,
+   "back": "container storing compressed gas",
+   "explanation": "Figure 3.28.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “high pressure piping”?",
+   "options": [
+    "pipes with fittings able to carry high pressure fluids",
+    "paper tubes",
+    "glass tubes for light",
+    "rubber balls"
+   ],
+   "correctIndex": 0,
+   "back": "pipes with fittings able to carry high pressure fluids",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "High pressure means pressure well above one atmosphere.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pascalisation increases microbial activity in food.",
+   "back": "False",
+   "explanation": "It reduces microbial activity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A compressor increases gas pressure by increasing its volume.",
+   "back": "False",
+   "explanation": "It reduces volume.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "LPG cylinders store gas under high pressure.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "High pressure is most often considered to be above ______ atm.",
+   "back": "50",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pascalisation extends the ______ of perishable foods.",
+   "back": "shelf life",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is pascalisation?",
+   "back": "using high pressure to reduce microorganisms in food.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a compressor?",
+   "back": "a machine that increases gas pressure by reducing volume.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List two applications of high pressure from the text.",
+   "back": "pressure cookers, LPG cylinders, tyre inflators, high-pressure washers (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two safety measures for high-pressure systems.",
+   "back": "regular inspection, safety valves, trained operators (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an application of high pressure in the kitchen?",
+   "options": [
+    "refrigerator fan",
+    "microwave magnet",
+    "toaster coil",
+    "pressure cooker"
+   ],
+   "correctIndex": 3,
+   "back": "pressure cooker",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a high-pressure system in vehicles?",
+   "options": [
+    "radio",
+    "tyre inflation",
+    "headlight bulb",
+    "windscreen wiper"
+   ],
+   "correctIndex": 1,
+   "back": "tyre inflation",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "High-pressure treatment of juice is used to:",
+   "options": [
+    "increase shelf life",
+    "make it dark",
+    "make it spicy",
+    "make it freeze"
+   ],
+   "correctIndex": 0,
+   "back": "increase shelf life",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is important when designing high-pressure vessels?",
+   "options": [
+    "shape only",
+    "colour of the vessel",
+    "strength to withstand internal pressure",
+    "label only"
+   ],
+   "correctIndex": 2,
+   "back": "strength to withstand internal pressure",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a common cause of risk in high-pressure systems?",
+   "options": [
+    "cool water",
+    "leaks or over-pressure",
+    "dry air",
+    "low pressure"
+   ],
+   "correctIndex": 1,
+   "back": "leaks or over-pressure",
+   "explanation": "Section 3.5 learning outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Steam above 110°C in large volume is considered:",
+   "options": [
+    "a cold liquid",
+    "a harmless gas",
+    "a hazard requiring safety control",
+    "a vacuum"
+   ],
+   "correctIndex": 2,
+   "back": "a hazard requiring safety control",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  }
+ ]
+}

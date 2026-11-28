@@ -1,0 +1,615 @@
+{
+ "summary": "Molecular mass and formula mass are sums of atomic masses. The mole links mass to number of particles: one mole contains 6.02 × 10²³ particles and has a mass in grams equal to its molecular or formula mass in amu. Empirical formulas give the simplest ratio; molecular formulas are multiples of them.",
+ "keyPoints": [
+  "MM = sum of atomic masses in a molecule; FM for ionic compounds.",
+  "1 mol = 6.02 × 10²³ particles; molar mass in g/mol.",
+  "n = mass ÷ molar mass.",
+  "Empirical formula → molecular formula using n = molecular mass ÷ empirical mass."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Chemists need to count atoms and molecules that are too small to count. This section introduces molecular and formula masses, the mole and the formulas that describe composition."
+  },
+  {
+   "heading": "Molecular and formula mass",
+   "body": "Molecular mass is the sum of the masses of all atoms in a molecule: H₂O = 2(1) + 16 = 18 amu; CO₂ = 12 + 2(16) = 44 amu. Ionic compounds are made of formula units, whose mass is the formula mass: NaCl = 23 + 35.5 = 58.5 amu."
+  },
+  {
+   "heading": "Worked formula masses",
+   "body": "Ca(OH)₂: 40 + 2 × (16 + 1) = 74 amu. The text prints 76 amu because it counts two hydrogens per OH, which is an error; the correct value is 74 amu."
+  },
+  {
+   "heading": "Percentage composition",
+   "body": "The percentage of an element is its mass in one formula unit divided by the total mass, × 100. Hydrogen in H₂O is 2/18 × 100 ≈ 11.1%; sodium in NaCl is 23/58.5 × 100 ≈ 39.3%."
+  },
+  {
+   "heading": "The mole",
+   "body": "A mole is the amount that contains 6.02 × 10²³ particles (Avogadro’s number). The molar mass of a substance in grams per mole equals its molecular or formula mass in amu. Moles = mass ÷ molar mass."
+  },
+  {
+   "heading": "Using moles in formulas",
+   "body": "In Cu₃(PO₄)₂ one formula unit has 3 Cu, 2 P and 8 O atoms. So 1.00 mol of the compound contains 8.00 mol of O atoms. In 2.5 mol of Na₂CO₃ there are 5.0 mol of Na."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Counting atoms without multiplying by the subscript and by the bracket multiplier. 2. Mixing up amu and g/mol (numbers match, units differ). 3. Using molecular mass for ionic compounds when formula mass is intended. 4. Miscounting H in OH groups."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Molecular mass is:",
+   "options": [
+    "The volume of a molecule",
+    "The sum of the masses of all atoms in a molecule",
+    "The mass of one atom",
+    "The mass of one mole"
+   ],
+   "correctIndex": 1,
+   "back": "The sum of the masses of all atoms in a molecule",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of H₂O is:",
+   "options": [
+    "2 amu",
+    "18 amu",
+    "20 amu",
+    "16 amu"
+   ],
+   "correctIndex": 1,
+   "back": "18 amu",
+   "explanation": "Example 1.17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of CO₂ is:",
+   "options": [
+    "12 amu",
+    "28 amu",
+    "44 amu",
+    "32 amu"
+   ],
+   "correctIndex": 2,
+   "back": "44 amu",
+   "explanation": "Example 1.17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A formula unit is:",
+   "options": [
+    "A molecule of water",
+    "A single ion",
+    "The smallest unit that retains the identity of an ionic compound",
+    "A mole of salt"
+   ],
+   "correctIndex": 2,
+   "back": "The smallest unit that retains the identity of an ionic compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Formula mass is used mostly for:",
+   "options": [
+    "Gases only",
+    "Ionic compounds",
+    "Metals only",
+    "Liquids only"
+   ],
+   "correctIndex": 1,
+   "back": "Ionic compounds",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula mass of NaCl is:",
+   "options": [
+    "23 amu",
+    "35.5 amu",
+    "58.5 amu",
+    "40 amu"
+   ],
+   "correctIndex": 2,
+   "back": "58.5 amu",
+   "explanation": "Example 1.18.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula mass of Ca(OH)₂ is:",
+   "options": [
+    "36 amu",
+    "76 amu",
+    "74 amu (40 + 2 × 17)",
+    "40 amu"
+   ],
+   "correctIndex": 2,
+   "back": "74 amu (40 + 2 × 17)",
+   "explanation": "The text prints 76 amu, which double-counts H; correct value 74 amu.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of CH₄ is:",
+   "options": [
+    "12 amu",
+    "16 amu",
+    "20 amu",
+    "14 amu"
+   ],
+   "correctIndex": 1,
+   "back": "16 amu",
+   "explanation": "Exercise 1.8 question 8a.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of NO₂ is:",
+   "options": [
+    "30 amu",
+    "32 amu",
+    "44 amu",
+    "46 amu"
+   ],
+   "correctIndex": 3,
+   "back": "46 amu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of SO₃ is:",
+   "options": [
+    "48 amu",
+    "80 amu",
+    "96 amu",
+    "64 amu"
+   ],
+   "correctIndex": 1,
+   "back": "80 amu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular mass of C₆H₆ is:",
+   "options": [
+    "66 amu",
+    "78 amu",
+    "84 amu",
+    "72 amu"
+   ],
+   "correctIndex": 1,
+   "back": "78 amu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula mass of Na₂SO₄ is:",
+   "options": [
+    "142 amu",
+    "158 amu",
+    "96 amu",
+    "126 amu"
+   ],
+   "correctIndex": 0,
+   "back": "142 amu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula mass of Ca₃(PO₄)₂ is:",
+   "options": [
+    "340 amu",
+    "278 amu",
+    "310 amu",
+    "246 amu"
+   ],
+   "correctIndex": 2,
+   "back": "310 amu",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage of hydrogen in H₂O is about:",
+   "options": [
+    "5.6%",
+    "11.1%",
+    "2%",
+    "88.9%"
+   ],
+   "correctIndex": 1,
+   "back": "11.1%",
+   "explanation": "2/18 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage of sodium in NaCl is about:",
+   "options": [
+    "23%",
+    "60.7%",
+    "39.3%",
+    "50%"
+   ],
+   "correctIndex": 2,
+   "back": "39.3%",
+   "explanation": "23/58.5 × 100.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mole is the amount of substance containing:",
+   "options": [
+    "10⁶ particles",
+    "1 gram",
+    "1 litre",
+    "6.02 × 10²³ particles (Avogadro’s number)"
+   ],
+   "correctIndex": 3,
+   "back": "6.02 × 10²³ particles (Avogadro’s number)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molar mass is:",
+   "options": [
+    "The number of atoms",
+    "The mass of one atom",
+    "The volume of one mole",
+    "The mass of one mole of a substance, in g/mol"
+   ],
+   "correctIndex": 3,
+   "back": "The mass of one mole of a substance, in g/mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of a substance in grams equals its:",
+   "options": [
+    "Atomic number",
+    "Number of electrons",
+    "Molecular or formula mass in amu",
+    "Density"
+   ],
+   "correctIndex": 2,
+   "back": "Molecular or formula mass in amu",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of moles equals:",
+   "options": [
+    "Mass plus molar mass",
+    "Mass divided by molar mass",
+    "Molar mass divided by mass",
+    "Mass times molar mass"
+   ],
+   "correctIndex": 1,
+   "back": "Mass divided by molar mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 1.5.2 Q7: 0.372 mol of a compound weighs 152 g. Its molar mass is about:",
+   "options": [
+    "0.00245 g/mol",
+    "56.5 g/mol",
+    "409 g/mol",
+    "152 g/mol"
+   ],
+   "correctIndex": 2,
+   "back": "409 g/mol",
+   "explanation": "152 ÷ 0.372 ≈ 408.6 g/mol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An empirical formula gives:",
+   "options": [
+    "The mass of the sample",
+    "The simplest whole-number ratio of atoms",
+    "The actual number of atoms in a molecule",
+    "The volume of the gas"
+   ],
+   "correctIndex": 1,
+   "back": "The simplest whole-number ratio of atoms",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A molecular formula is:",
+   "options": [
+    "A ratio of masses",
+    "Always the same as the empirical formula",
+    "A whole-number multiple of the empirical formula",
+    "Always smaller"
+   ],
+   "correctIndex": 2,
+   "back": "A whole-number multiple of the empirical formula",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound has an empirical formula CH₃O (mass 31.03) and molecular mass 62.07. Its molecular formula is:",
+   "options": [
+    "C₂H₆O₂",
+    "C₂H₃O",
+    "C₃H₉O₃",
+    "CH₃O"
+   ],
+   "correctIndex": 0,
+   "back": "C₂H₆O₂",
+   "explanation": "n = 62.07 ÷ 31.03 = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound is 92.3% C and has molar mass 78.1 g/mol. Its molecular formula is:",
+   "options": [
+    "C₆H₆",
+    "CH",
+    "C₃H₃",
+    "C₂H₂"
+   ],
+   "correctIndex": 0,
+   "back": "C₆H₆",
+   "explanation": "CH empirical mass 13; n = 78.1/13 = 6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cu₃(PO₄)₂, one formula unit contains how many oxygen atoms?",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "4 O in each PO₄ × 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In K₂CO₃, one formula unit contains:",
+   "options": [
+    "3 O atoms",
+    "2 O atoms",
+    "1 O atom",
+    "4 O atoms"
+   ],
+   "correctIndex": 0,
+   "back": "3 O atoms",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1.00 mole of Cu₃(PO₄)₂ contains how many moles of oxygen atoms?",
+   "options": [
+    "4.00 mol",
+    "2.00 mol",
+    "8.00 mol",
+    "6.00 mol"
+   ],
+   "correctIndex": 2,
+   "back": "8.00 mol",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "2.5 mole of Na₂CO₃ contains how many moles of sodium atoms?",
+   "options": [
+    "2.5 mol",
+    "5.0 mol",
+    "1.25 mol",
+    "7.5 mol"
+   ],
+   "correctIndex": 1,
+   "back": "5.0 mol",
+   "explanation": "2 Na per formula unit × 2.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "2 moles of Al₂(SO₄)₃ contains how many moles of sulphur atoms?",
+   "options": [
+    "2 mol",
+    "3 mol",
+    "12 mol",
+    "6 mol"
+   ],
+   "correctIndex": 3,
+   "back": "6 mol",
+   "explanation": "3 S × 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The empirical formula for 39.3% Na and 60.7% Cl is:",
+   "options": [
+    "NaCl₂",
+    "Na₂Cl",
+    "NaCl",
+    "Na₃Cl"
+   ],
+   "correctIndex": 2,
+   "back": "NaCl",
+   "explanation": "Na: 39.3/23 = 1.71; Cl: 60.7/35.5 = 1.71; ratio 1:1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Percentage composition by mass means:",
+   "options": [
+    "Density",
+    "Number of atoms",
+    "The mass of each element as a percentage of the compound’s mass",
+    "Volume percentage"
+   ],
+   "correctIndex": 2,
+   "back": "The mass of each element as a percentage of the compound’s mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Avogadro’s number is:",
+   "options": [
+    "6.02 × 10²³",
+    "6.02 × 10²⁶",
+    "1.60 × 10⁻¹⁹",
+    "6.02 × 10¹⁹"
+   ],
+   "correctIndex": 0,
+   "back": "6.02 × 10²³",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molecular mass is the sum of the atomic masses in a molecule.",
+   "back": "True",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Formula mass is mainly used for covalent molecules.",
+   "back": "False",
+   "explanation": "It is mainly used for ionic compounds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A mole contains 6.02 × 10²³ particles.",
+   "back": "True",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molar mass of a substance in g/mol equals its molecular mass in amu.",
+   "back": "True",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An empirical formula can be a multiple of the molecular formula.",
+   "back": "False",
+   "explanation": "It is the simplest ratio, so the molecular formula is a multiple of it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The formula mass of Ca(OH)₂ is 76 amu.",
+   "back": "False",
+   "explanation": "It is 74 amu.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Number of moles = mass ÷ molar mass.",
+   "back": "True",
+   "explanation": "Basic relation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In NaCl, sodium is the larger percentage by mass.",
+   "back": "False",
+   "explanation": "Chlorine is the larger percentage (60.7%).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molecular mass of H₂O is ______ amu.",
+   "back": "18",
+   "explanation": "Example 1.17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The formula mass of NaCl is ______ amu.",
+   "back": "58.5",
+   "explanation": "Example 1.18.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "One mole contains ______ particles.",
+   "back": "6.02 × 10²³",
+   "explanation": "Section 1.5.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molecular mass of CO₂ is ______ amu.",
+   "back": "44",
+   "explanation": "Example 1.17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The empirical formula of a 1:1 Na:Cl compound is ______.",
+   "back": "NaCl",
+   "explanation": "Q5a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molecular formula of CH₃O with mass 62.07 is C₂H₆O₂ because n = ______.",
+   "back": "2",
+   "explanation": "Section 1.5.2 example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define molecular mass and formula mass.",
+   "back": "Molecular mass is the sum of atomic masses in a molecule; formula mass is the sum of atomic masses in a formula unit, mainly used for ionic compounds.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the molecular mass of Na₂SO₄.",
+   "back": "142 amu: 2(23) + 32 + 4(16).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many moles of carbon are in 2 moles of CO₂?",
+   "back": "2 mol, since each CO₂ contains one carbon atom.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the molecular formula can differ from the empirical formula.",
+   "back": "The molecular formula is a whole-number multiple (n) of the empirical formula, determined from the molar mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

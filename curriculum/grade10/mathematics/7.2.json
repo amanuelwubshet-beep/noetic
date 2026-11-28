@@ -1,0 +1,598 @@
+{
+ "summary": "Midpoint and division of a line segment. The midpoint of P(x₁, y₁) and Q(x₂, y₂) is M = ((x₁ + x₂)/2, (y₁ + y₂)/2). A point C divides PQ internally in the ratio p : q (PC : CQ = p : q) at C = ((q x₁ + p x₂)/(p + q), (q y₁ + p y₂)/(p + q)). Example: a 15 cm segment AB with C dividing it in ratio 2 : 1 gives AC = 10 cm and CB = 5 cm. Example: P(1, 2) and Q(7, 8) in ratio 1 : 2 gives C = (3, 4). Example: the midpoint of (2, 3) and (8, −1) is (5, 1).",
+ "keyPoints": [
+  "Midpoint: average of the coordinates.",
+  "Section formula: C = (q x₁ + p x₂)/(p + q), similarly for y.",
+  "Ratio p : q gives PC : CQ.",
+  "A line segment of length 15 divided 2 : 1 gives 10 and 5."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Midpoint and division of a line segment. The midpoint of P(x₁, y₁) and Q(x₂, y₂) is M = ((x₁ + x₂)/2, (y₁ + y₂)/2). A point C divides PQ internally in the ratio p : q (PC : CQ = p : q) at C = ((q x₁ + p x₂)/(p + q), (q y₁ + p y₂)/(p + q)). Example: a 15 cm segment AB with C dividing it in ratio 2 : 1 gives AC = 10 cm and CB = 5 cm. Example: P(1, 2) and Q(7, 8) in ratio 1 : 2 gives C = (3, 4). Example: the midpoint of (2, 3) and (8, −1) is (5, 1)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The midpoint of P(x₁, y₁) and Q(x₂, y₂) is:",
+   "options": [
+    "((x₁ − x₂)/2, (y₁ − y₂)/2)",
+    "(x₁x₂, y₁y₂)",
+    "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+    "(x₁ + x₂, y₁ + y₂)"
+   ],
+   "correctIndex": 2,
+   "back": "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (2, 3) and (8, −1) is:",
+   "options": [
+    "(5, 1)",
+    "(6, 1)",
+    "(3, 4)",
+    "(10, 2)"
+   ],
+   "correctIndex": 0,
+   "back": "(5, 1)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (0, 0) and (6, 8) is:",
+   "options": [
+    "(6, 4)",
+    "(3, 8)",
+    "(3, 4)",
+    "(6, 8)"
+   ],
+   "correctIndex": 2,
+   "back": "(3, 4)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (−4, 2) and (2, −6) is:",
+   "options": [
+    "(1, 2)",
+    "(−1, −2)",
+    "(−3, −2)",
+    "(−2, −4)"
+   ],
+   "correctIndex": 1,
+   "back": "(−1, −2)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A point C divides PQ in ratio p : q internally. Then PC : CQ equals:",
+   "options": [
+    "(p + q) : q",
+    "q : p",
+    "p : q",
+    "p : (p + q)"
+   ],
+   "correctIndex": 2,
+   "back": "p : q",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (0, 0) to (15, 0) in ratio 2 : 1 from the first point is at x =",
+   "options": [
+    "5",
+    "7.5",
+    "10",
+    "15"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A segment of length 15 cm divided in ratio 2 : 1 gives the longer part:",
+   "options": [
+    "15 cm",
+    "5 cm",
+    "7.5 cm",
+    "10 cm"
+   ],
+   "correctIndex": 3,
+   "back": "10 cm",
+   "explanation": "Example in 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A segment of length 15 cm divided in ratio 2 : 1 gives the shorter part:",
+   "options": [
+    "15 cm",
+    "5 cm",
+    "7.5 cm",
+    "10 cm"
+   ],
+   "correctIndex": 1,
+   "back": "5 cm",
+   "explanation": "Example in 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the section formula for P(1, 2), Q(7, 8) with ratio 1 : 2, the point is:",
+   "options": [
+    "(5, 6)",
+    "(3, 4)",
+    "(4, 5)",
+    "(2, 3)"
+   ],
+   "correctIndex": 1,
+   "back": "(3, 4)",
+   "explanation": "Example in 7.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing PQ in ratio 1 : 1 is:",
+   "options": [
+    "the midpoint",
+    "P",
+    "Q",
+    "the origin"
+   ],
+   "correctIndex": 0,
+   "back": "the midpoint",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For ratio 1 : 3, the point is closer to:",
+   "options": [
+    "P",
+    "the origin",
+    "the midpoint",
+    "Q"
+   ],
+   "correctIndex": 0,
+   "back": "P",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For ratio 3 : 1, the point is closer to:",
+   "options": [
+    "Q",
+    "the origin",
+    "the midpoint",
+    "P"
+   ],
+   "correctIndex": 0,
+   "back": "Q",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (3, −5) and (−1, 7) is:",
+   "options": [
+    "(1, 1)",
+    "(4, −12)",
+    "(2, 2)",
+    "(−2, 6)"
+   ],
+   "correctIndex": 0,
+   "back": "(1, 1)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (0, 4) and (6, 0) is:",
+   "options": [
+    "(6, 2)",
+    "(6, 4)",
+    "(3, 4)",
+    "(3, 2)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 2)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (2, 2) and (8, 8) in ratio 1 : 2 is:",
+   "options": [
+    "(4, 4)",
+    "(6, 6)",
+    "(5, 5)",
+    "(3, 3)"
+   ],
+   "correctIndex": 0,
+   "back": "(4, 4)",
+   "explanation": "Section 7.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (0, 0) and (9, 0) in ratio 1 : 2 is:",
+   "options": [
+    "(3, 0)",
+    "(9, 0)",
+    "(6, 0)",
+    "(4.5, 0)"
+   ],
+   "correctIndex": 0,
+   "back": "(3, 0)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (0, 0) and (9, 0) in ratio 2 : 1 is:",
+   "options": [
+    "(3, 0)",
+    "(4.5, 0)",
+    "(9, 0)",
+    "(6, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(6, 0)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ratio of two numbers a and b is:",
+   "options": [
+    "b : a",
+    "a − b",
+    "a : b",
+    "a + b"
+   ],
+   "correctIndex": 2,
+   "back": "a : b",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the midpoint?",
+   "options": [
+    "the point farthest from the origin",
+    "the point halfway along a segment",
+    "the end of a segment",
+    "the point at a right angle"
+   ],
+   "correctIndex": 1,
+   "back": "the point halfway along a segment",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes internal division?",
+   "options": [
+    "division of a line into two lines",
+    "division of a point",
+    "division outside the segment",
+    "division of a segment between its endpoints"
+   ],
+   "correctIndex": 3,
+   "back": "division of a segment between its endpoints",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the midpoint of (a, b) and (4, 6) is (3, 5), then (a, b) equals:",
+   "options": [
+    "(7, 11)",
+    "(2, 4)",
+    "(6, 10)",
+    "(1, −1)"
+   ],
+   "correctIndex": 1,
+   "back": "(2, 4)",
+   "explanation": "Section 7.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of two points lies:",
+   "options": [
+    "on the segment joining them",
+    "on the axis always",
+    "at one endpoint",
+    "off the segment"
+   ],
+   "correctIndex": 0,
+   "back": "on the segment joining them",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If C is the midpoint of AB and A = (0, 0), C = (3, 4), then B is:",
+   "options": [
+    "(6, 8)",
+    "(3, 4)",
+    "(9, 12)",
+    "(1.5, 2)"
+   ],
+   "correctIndex": 0,
+   "back": "(6, 8)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the segment AB has length 20 and is divided 3 : 2 from A, then the part from A is:",
+   "options": [
+    "20",
+    "10",
+    "8",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "Section 7.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the segment AB has length 20 and is divided 3 : 2 from A, the part from B is:",
+   "options": [
+    "8",
+    "20",
+    "10",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "8",
+   "explanation": "Section 7.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (−2, −2) and (2, 2) is:",
+   "options": [
+    "(−2, −2)",
+    "(0, 0)",
+    "(1, 1)",
+    "(2, 2)"
+   ],
+   "correctIndex": 1,
+   "back": "(0, 0)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The midpoint of two points lies between them.",
+   "back": "True",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In ratio 2 : 1, the point is closer to the first point.",
+   "back": "False",
+   "explanation": "It is closer to the second point.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The midpoint corresponds to ratio 1 : 1.",
+   "back": "True",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The midpoint of (0, 0) and (4, 6) is (2, 3).",
+   "back": "True",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 15 cm segment divided 2 : 1 has parts 10 and 5.",
+   "back": "True",
+   "explanation": "Example in 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The midpoint of (2, 3) and (8, −1) is (5, ______).",
+   "back": "1",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A segment divided in ratio 2 : 1 gives parts in the ratio 2 : ______.",
+   "back": "1",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ratio p : q is written as PC : CQ, where C divides PQ ______.",
+   "back": "internally",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the midpoint of (2, 3) and (8, −1).",
+   "back": "(5, 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the point dividing (1, 2) and (7, 8) in ratio 1 : 2.",
+   "back": "(3, 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 15 cm segment is divided in ratio 2 : 1. Find both parts.",
+   "back": "10 cm and 5 cm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the midpoint formula?",
+   "back": "((x₁ + x₂)/2, (y₁ + y₂)/2).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the section formula for internal division in ratio p : q?",
+   "back": "C = ((q x₁ + p x₂)/(p + q), (q y₁ + p y₂)/(p + q)).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (1, 1) and (5, 9) is:",
+   "options": [
+    "(4, 8)",
+    "(2, 4)",
+    "(6, 10)",
+    "(3, 5)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 5)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (−6, 4) and (2, −8) is:",
+   "options": [
+    "(−4, −2)",
+    "(−2, −2)",
+    "(−2, 4)",
+    "(2, −2)"
+   ],
+   "correctIndex": 1,
+   "back": "(−2, −2)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (7, −3) and (1, 5) is:",
+   "options": [
+    "(4, −4)",
+    "(8, 2)",
+    "(3, 4)",
+    "(4, 1)"
+   ],
+   "correctIndex": 3,
+   "back": "(4, 1)",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (0, 0) and (12, 0) in ratio 1 : 3 is:",
+   "options": [
+    "(6, 0)",
+    "(9, 0)",
+    "(4, 0)",
+    "(3, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 0)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point dividing (0, 0) and (12, 0) in ratio 3 : 1 is:",
+   "options": [
+    "(9, 0)",
+    "(6, 0)",
+    "(3, 0)",
+    "(4, 0)"
+   ],
+   "correctIndex": 0,
+   "back": "(9, 0)",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A segment of length 24 divided 1 : 1 gives each part:",
+   "options": [
+    "6",
+    "24",
+    "8",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A segment of length 24 divided 1 : 3 gives the shorter part:",
+   "options": [
+    "18",
+    "6",
+    "12",
+    "8"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The midpoint of (2, 2) and (4, 4) is (3, 3).",
+   "back": "True",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dividing a segment in ratio 3 : 1 puts the point nearer the second endpoint.",
+   "back": "True",
+   "explanation": "Section 7.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The midpoint of (0, 4) and (6, 0) is (3, ______).",
+   "back": "2",
+   "explanation": "Section 7.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the point dividing (0, 0) and (12, 0) in ratio 1 : 3.",
+   "back": "(3, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

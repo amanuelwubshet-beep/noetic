@@ -1,0 +1,547 @@
+{
+ "summary": "Ionic compounds dissolve in water to varying extents. Soluble substances dissolve at least 1 g per 100 mL; some are readily soluble (KCl), some slightly soluble (Ca(OH)₂), and some insoluble (AgCl). Dissolved ionic compounds exist as hydrated cations and anions, each surrounded by water molecules.",
+ "keyPoints": [
+  "Soluble: ≥ 1 g per 100 mL water.",
+  "KCl readily soluble; Ca(OH)₂ slightly; AgCl insoluble.",
+  "Hydration: ions surrounded by water.",
+  "Solubility classes are qualitative."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Solubility of ionic solids in water, and what the dissolved species look like."
+  },
+  {
+   "heading": "Solubility classes",
+   "body": "A soluble ionic compound dissolves at least 1 g in 100 mL of water. Chemists describe substances as soluble, slightly soluble or insoluble. KCl is readily soluble, Ca(OH)₂ is slightly soluble and AgCl is insoluble."
+  },
+  {
+   "heading": "Hydration",
+   "body": "In solution, soluble ionic compounds exist as hydrated cations and anions. Each ion is surrounded by water molecules, oriented by their polarity (Figure 2.8 shows Na⁺ and Cl⁻ hydrated as NaCl dissolves)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Saying ionic compounds are soluble because they are ionic; solubility varies. 2. Writing NaCl(aq) as NaCl molecules. 3. Confusing hydration with reaction with water."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Many ionic compounds are soluble in water, defined as at least:",
+   "options": [
+    "1 g dissolved in 100 mL water",
+    "1 kg in 1 L",
+    "1 mg in 100 mL",
+    "10 g in 1 mL"
+   ],
+   "correctIndex": 0,
+   "back": "1 g dissolved in 100 mL water",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "KCl is:",
+   "options": [
+    "Readily soluble in water",
+    "A gas",
+    "Insoluble",
+    "Slightly soluble only"
+   ],
+   "correctIndex": 0,
+   "back": "Readily soluble in water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "AgCl is:",
+   "options": [
+    "Readily soluble",
+    "A gas",
+    "Insoluble in water",
+    "Soluble in water"
+   ],
+   "correctIndex": 2,
+   "back": "Insoluble in water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ca(OH)₂ is:",
+   "options": [
+    "Insoluble",
+    "A gas",
+    "Slightly soluble in water",
+    "Readily soluble"
+   ],
+   "correctIndex": 2,
+   "back": "Slightly soluble in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Soluble ionic compounds exist in water as:",
+   "options": [
+    "Gas bubbles",
+    "Solid crystals",
+    "Hydrated cations and anions",
+    "Neutral molecules only"
+   ],
+   "correctIndex": 2,
+   "back": "Hydrated cations and anions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.8 shows hydration of:",
+   "options": [
+    "Metal atoms",
+    "Na⁺ and Cl⁻ ions as NaCl dissolves",
+    "Water molecules only",
+    "Gas molecules"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺ and Cl⁻ ions as NaCl dissolves",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydration means:",
+   "options": [
+    "Ions surrounded by water molecules",
+    "Ions combined into compounds",
+    "Ions evaporating",
+    "Water breaking into gases"
+   ],
+   "correctIndex": 0,
+   "back": "Ions surrounded by water molecules",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Qualitative solubility terms include:",
+   "options": [
+    "Hot and cold",
+    "Gas and liquid",
+    "Soluble, slightly soluble and insoluble",
+    "Acidic and basic"
+   ],
+   "correctIndex": 2,
+   "back": "Soluble, slightly soluble and insoluble",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An insoluble ionic compound is one that:",
+   "options": [
+    "Is a gas",
+    "Dissolves completely",
+    "Is a liquid",
+    "Hardly dissolves in water"
+   ],
+   "correctIndex": 3,
+   "back": "Hardly dissolves in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solubility of ionic compounds in water depends on:",
+   "options": [
+    "The ions and their interaction with water",
+    "Mass only",
+    "Volume only",
+    "Colour only"
+   ],
+   "correctIndex": 0,
+   "back": "The ions and their interaction with water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "All ionic compounds are soluble in water.",
+   "back": "False",
+   "explanation": "Not all are soluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "KCl is readily soluble.",
+   "back": "True",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "AgCl is soluble in water.",
+   "back": "False",
+   "explanation": "It is insoluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dissolved ions in water are hydrated.",
+   "back": "True",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "AgCl is an example of an ______ compound in water.",
+   "back": "insoluble",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "KCl is ______ soluble in water.",
+   "back": "readily",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Soluble ionic compounds exist as hydrated ______ and anions.",
+   "back": "cations",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does \"soluble\" mean for an ionic compound in this section?",
+   "back": "At least 1 g dissolves in 100 mL of water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example each of readily soluble, slightly soluble and insoluble ionic compounds.",
+   "back": "KCl (readily), Ca(OH)₂ (slightly), AgCl (insoluble).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is hydration?",
+   "back": "Ions in solution surrounded by water molecules.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are ionic compounds like NaCl soluble in water?",
+   "back": "Water molecules surround and separate the ions because they are polar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hydrated ion?",
+   "back": "An ion surrounded by water molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is AgCl soluble?",
+   "back": "No, insoluble.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is KCl soluble?",
+   "back": "Yes, readily soluble.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the threshold for soluble?",
+   "back": "1 g per 100 mL water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the three qualitative solubility classes?",
+   "back": "Soluble, slightly soluble, insoluble.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is an example of a hydrated ion in NaCl solution?",
+   "options": [
+    "NaCl(s)",
+    "Na⁺(aq)",
+    "Cl₂(g)",
+    "Na(s)"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺(aq)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water molecules surround ions as they dissolve.",
+   "back": "True",
+   "explanation": "Hydration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which is more soluble: KCl or Ca(OH)₂?",
+   "back": "KCl.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best description of a readily soluble compound?",
+   "options": [
+    "It forms a gas",
+    "It dissolves easily to a large extent in water",
+    "It is a metal",
+    "It never dissolves"
+   ],
+   "correctIndex": 1,
+   "back": "It dissolves easily to a large extent in water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is readily soluble in water?",
+   "options": [
+    "AgCl",
+    "BaSO₄",
+    "NaCl",
+    "PbI₂"
+   ],
+   "correctIndex": 2,
+   "back": "NaCl",
+   "explanation": "NaCl is soluble; AgCl, BaSO₄ and PbI₂ are insoluble or slightly soluble in water.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is insoluble in water?",
+   "options": [
+    "KCl",
+    "AgCl",
+    "KNO₃",
+    "NaCl"
+   ],
+   "correctIndex": 1,
+   "back": "AgCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is slightly soluble in water?",
+   "options": [
+    "KCl",
+    "NaCl",
+    "Ca(OH)₂",
+    "KNO₃"
+   ],
+   "correctIndex": 2,
+   "back": "Ca(OH)₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hydrated Na⁺ ion in solution is written as:",
+   "options": [
+    "Na₂(g)",
+    "NaCl(s)",
+    "Na(s)",
+    "Na⁺(aq)"
+   ],
+   "correctIndex": 3,
+   "back": "Na⁺(aq)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hydrated Cl⁻ ion in solution is written as:",
+   "options": [
+    "Cl⁻(aq)",
+    "Cl(s)",
+    "Cl₂(g)",
+    "ClO(l)"
+   ],
+   "correctIndex": 0,
+   "back": "Cl⁻(aq)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydration is possible because water is:",
+   "options": [
+    "Ionic",
+    "Nonpolar",
+    "A metal",
+    "Polar"
+   ],
+   "correctIndex": 3,
+   "back": "Polar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In hydration, the water molecules orient:",
+   "options": [
+    "Randomly",
+    "Into the ions",
+    "Away from ions",
+    "Their negative or positive ends towards the ions"
+   ],
+   "correctIndex": 3,
+   "back": "Their negative or positive ends towards the ions",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Soluble ionic compounds in water exist as:",
+   "options": [
+    "Gas molecules",
+    "Intact crystals",
+    "Solid lumps",
+    "Separated, hydrated ions"
+   ],
+   "correctIndex": 3,
+   "back": "Separated, hydrated ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An insoluble compound would appear in solution as:",
+   "options": [
+    "Metal",
+    "Clear solution",
+    "A solid precipitate",
+    "Gas bubbles"
+   ],
+   "correctIndex": 2,
+   "back": "A solid precipitate",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The 1 g per 100 mL criterion is used to define:",
+   "options": [
+    "Soluble ionic compounds",
+    "Acids",
+    "Gases",
+    "Metals"
+   ],
+   "correctIndex": 0,
+   "back": "Soluble ionic compounds",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound with 0.1 g per 100 mL water is:",
+   "options": [
+    "A metal",
+    "Readily soluble",
+    "Insoluble or slightly soluble",
+    "A gas"
+   ],
+   "correctIndex": 2,
+   "back": "Insoluble or slightly soluble",
+   "explanation": "Less than 1 g per 100 mL is not soluble by the definition.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound with 50 g per 100 mL water is:",
+   "options": [
+    "A gas",
+    "Slightly soluble",
+    "Readily soluble",
+    "Insoluble"
+   ],
+   "correctIndex": 2,
+   "back": "Readily soluble",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "AgCl dissolves in water to a large extent.",
+   "back": "False",
+   "explanation": "It is insoluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ca(OH)₂ dissolves more than KCl.",
+   "back": "False",
+   "explanation": "It is only slightly soluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrated ions are surrounded by water molecules.",
+   "back": "True",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solutions of KCl contain separated K⁺ and Cl⁻ ions.",
+   "back": "True",
+   "explanation": "KCl is readily soluble.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ion surrounded by water is ______.",
+   "back": "hydrated",
+   "explanation": "Section 2.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A compound with 0.1 g in 100 mL is ______ soluble.",
+   "back": "not",
+   "explanation": "Section 2.2.2 definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the species present in a KCl solution.",
+   "back": "K⁺(aq) and Cl⁻(aq), hydrated ions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is AgCl a precipitate when it forms in water?",
+   "back": "Because it is insoluble and comes out of solution as a solid.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,590 @@
+{
+ "summary": "A galvanic (voltaic) cell converts chemical energy into electricity through spontaneous redox. Primary cells (non-rechargeable; e.g. the Daniell and zinc-carbon dry cells) and secondary cells (rechargeable; e.g. car batteries) are the two types covered. In the Daniell cell, zinc is oxidised at the anode, copper ions are reduced at the cathode, electrons flow through the external circuit, and a salt bridge completes the circuit.",
+ "keyPoints": [
+  "Galvanic: spontaneous redox → electricity.",
+  "Primary: non-rechargeable; secondary: rechargeable.",
+  "Daniell: Zn anode oxidised, Cu cathode reduced.",
+  "Electrons anode → cathode; salt bridge balances ions."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The batteries we use every day, explained by redox reactions."
+  },
+  {
+   "heading": "Definition and names",
+   "body": "A galvanic or voltaic cell is named after Galvani and Volta. The reactions are spontaneous, so no external power is needed."
+  },
+  {
+   "heading": "Primary cells",
+   "body": "Not rechargeable. Examples: Daniell cell (wet, with ZnSO₄ and CuSO₄ solutions) and zinc-carbon (Leclanché) dry cell (paste electrolyte)."
+  },
+  {
+   "heading": "Secondary cells",
+   "body": "Rechargeable; charging reverses the reactions. Car batteries are examples."
+  },
+  {
+   "heading": "Daniell cell",
+   "body": "Zinc electrode in ZnSO₄ solution (anode, oxidised: Zn → Zn²⁺ + 2e⁻, loses mass); copper electrode in CuSO₄ solution (cathode, reduced: Cu²⁺ + 2e⁻ → Cu, gains mass). Electrons flow from zinc to copper through the wire; a salt bridge links the solutions."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Putting the anode at the cathode. 2. Forgetting that electrons flow anode to cathode in the external circuit. 3. Thinking primary cells can be recharged."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A galvanic cell converts:",
+   "options": [
+    "Heat into light",
+    "Light into heat",
+    "Chemical energy into electrical energy",
+    "Electrical into chemical"
+   ],
+   "correctIndex": 2,
+   "back": "Chemical energy into electrical energy",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A galvanic cell is also called:",
+   "options": [
+    "A thermal cell",
+    "A fuel cell only",
+    "A voltaic cell",
+    "An electrolytic cell"
+   ],
+   "correctIndex": 2,
+   "back": "A voltaic cell",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cell is named after Galvani and:",
+   "options": [
+    "Alessandro Volta",
+    "Ohm",
+    "Newton",
+    "Faraday"
+   ],
+   "correctIndex": 0,
+   "back": "Alessandro Volta",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A spontaneous redox reaction:",
+   "options": [
+    "Needs continuous electricity",
+    "Never happens",
+    "Proceeds on its own without external influence",
+    "Only happens in heat"
+   ],
+   "correctIndex": 2,
+   "back": "Proceeds on its own without external influence",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Galvanic cells are classified into:",
+   "options": [
+    "Hot and cold",
+    "Wet and dry only",
+    "Metal and salt",
+    "Primary cells, secondary cells and fuel cells"
+   ],
+   "correctIndex": 3,
+   "back": "Primary cells, secondary cells and fuel cells",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "This course covers only which types of galvanic cells?",
+   "options": [
+    "Fuel cells",
+    "Primary and secondary cells",
+    "Solar cells",
+    "Electrolytic cells"
+   ],
+   "correctIndex": 1,
+   "back": "Primary and secondary cells",
+   "explanation": "Fuel cells are for grade 11.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Primary cells are:",
+   "options": [
+    "Electrolytic",
+    "Rechargeable",
+    "Not rechargeable",
+    "Fuel cells"
+   ],
+   "correctIndex": 2,
+   "back": "Not rechargeable",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Secondary cells are:",
+   "options": [
+    "Gases",
+    "Not rechargeable",
+    "Rechargeable",
+    "Fuel cells only"
+   ],
+   "correctIndex": 2,
+   "back": "Rechargeable",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Examples of primary cells include:",
+   "options": [
+    "Car battery",
+    "Lead-acid cell",
+    "Daniell cell and zinc-carbon (Leclanché) dry cell",
+    "Lithium-ion cell"
+   ],
+   "correctIndex": 2,
+   "back": "Daniell cell and zinc-carbon (Leclanché) dry cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wet cell has electrolyte in the form of:",
+   "options": [
+    "A solid",
+    "A gas",
+    "A solution",
+    "A paste"
+   ],
+   "correctIndex": 2,
+   "back": "A solution",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dry cell has electrolyte in the form of:",
+   "options": [
+    "A paste",
+    "A metal",
+    "A gas",
+    "A solution"
+   ],
+   "correctIndex": 0,
+   "back": "A paste",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Daniell cell, the anode is:",
+   "options": [
+    "Platinum",
+    "Zinc",
+    "Copper",
+    "Graphite"
+   ],
+   "correctIndex": 1,
+   "back": "Zinc",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Daniell cell, the cathode is:",
+   "options": [
+    "Zinc",
+    "Copper",
+    "Lead",
+    "Silver"
+   ],
+   "correctIndex": 1,
+   "back": "Copper",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Daniell cell, the zinc electrode:",
+   "options": [
+    "Gains mass",
+    "Loses mass as zinc dissolves",
+    "Stays the same",
+    "Becomes gas"
+   ],
+   "correctIndex": 1,
+   "back": "Loses mass as zinc dissolves",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Daniell cell, the copper electrode:",
+   "options": [
+    "Gains mass as copper deposits",
+    "Dissolves",
+    "Loses mass",
+    "Stays the same"
+   ],
+   "correctIndex": 0,
+   "back": "Gains mass as copper deposits",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Each compartment of a galvanic cell is called:",
+   "options": [
+    "A salt bridge",
+    "A gas tank",
+    "A half-cell",
+    "A full cell"
+   ],
+   "correctIndex": 2,
+   "back": "A half-cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reactions in each compartment are called:",
+   "options": [
+    "Neutralisation reactions",
+    "Half-cell reactions",
+    "Precipitation reactions",
+    "Full cell reactions only"
+   ],
+   "correctIndex": 1,
+   "back": "Half-cell reactions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The solutions in a Daniell cell are linked by:",
+   "options": [
+    "A glass window",
+    "A battery",
+    "A metal wire only",
+    "A salt bridge"
+   ],
+   "correctIndex": 3,
+   "back": "A salt bridge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The salt bridge allows:",
+   "options": [
+    "Gas to escape",
+    "Electrons to flow inside the solution",
+    "Heat to flow",
+    "Ions to flow to keep the solutions neutral"
+   ],
+   "correctIndex": 3,
+   "back": "Ions to flow to keep the solutions neutral",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a galvanic cell, electrons flow:",
+   "options": [
+    "From the anode to the cathode through the external circuit",
+    "From cathode to anode",
+    "Through the salt bridge",
+    "Nowhere"
+   ],
+   "correctIndex": 0,
+   "back": "From the anode to the cathode through the external circuit",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation in a galvanic cell takes place at:",
+   "options": [
+    "The gas",
+    "The salt bridge",
+    "The cathode",
+    "The anode"
+   ],
+   "correctIndex": 3,
+   "back": "The anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reduction in a galvanic cell takes place at:",
+   "options": [
+    "The anode",
+    "The cathode",
+    "The wire",
+    "The salt bridge"
+   ],
+   "correctIndex": 1,
+   "back": "The cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dry cells are used in:",
+   "options": [
+    "Hand torches and remote controls",
+    "Ships only",
+    "Factories only",
+    "Power stations only"
+   ],
+   "correctIndex": 0,
+   "back": "Hand torches and remote controls",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Car batteries are:",
+   "options": [
+    "Primary cells",
+    "Secondary cells (rechargeable lead-acid)",
+    "Electrolytic cells",
+    "Fuel cells"
+   ],
+   "correctIndex": 1,
+   "back": "Secondary cells (rechargeable lead-acid)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Watches and cameras use:",
+   "options": [
+    "Galvanic cells (batteries)",
+    "No cells",
+    "Electrolytic cells only",
+    "Fuel cells only"
+   ],
+   "correctIndex": 0,
+   "back": "Galvanic cells (batteries)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy converted in a galvanic cell during use is:",
+   "options": [
+    "Heat to light",
+    "Chemical to electrical",
+    "Sound to heat",
+    "Electrical to chemical"
+   ],
+   "correctIndex": 1,
+   "back": "Chemical to electrical",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chemical energy in a primary cell is:",
+   "options": [
+    "Converted to electricity until reactants are used up",
+    "Converted to heat only",
+    "Stored forever",
+    "Recharged"
+   ],
+   "correctIndex": 0,
+   "back": "Converted to electricity until reactants are used up",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Recharging a secondary cell reverses:",
+   "options": [
+    "Electrode materials only",
+    "The chemical reactions (reactants are regenerated)",
+    "The shape",
+    "The temperature only"
+   ],
+   "correctIndex": 1,
+   "back": "The chemical reactions (reactants are regenerated)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Daniell cell is a primary cell.",
+   "back": "True",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Car batteries are primary cells.",
+   "back": "False",
+   "explanation": "They are secondary (rechargeable).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons flow from zinc to copper in the Daniell cell.",
+   "back": "True",
+   "explanation": "Zinc is the anode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Zinc is the cathode in the Daniell cell.",
+   "back": "False",
+   "explanation": "It is the anode.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The salt bridge keeps solutions electrically neutral.",
+   "back": "True",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a galvanic cell, oxidation occurs at the ______.",
+   "back": "anode",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a galvanic cell, reduction occurs at the ______.",
+   "back": "cathode",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Daniell cell uses ZnSO₄ and ______ solutions.",
+   "back": "CuSO₄",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Dry cells have electrolyte in the form of a ______.",
+   "back": "paste",
+   "explanation": "Section 4.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a galvanic cell?",
+   "back": "An electrochemical cell in which a spontaneous redox reaction converts chemical energy into electrical energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe what happens to the zinc and copper electrodes in the Daniell cell.",
+   "back": "Zinc loses mass (oxidised); copper gains mass (reduced).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a salt bridge needed in a Daniell cell?",
+   "back": "To link the two solutions and let ions move so the charge stays balanced.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Distinguish primary and secondary cells.",
+   "back": "Primary cells cannot be recharged; secondary cells can be recharged.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do galvanic cells run down?",
+   "back": "Their reactants are used up and cannot be recovered in a primary cell.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a primary cell?",
+   "back": "A non-rechargeable galvanic cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a secondary cell?",
+   "back": "A rechargeable galvanic cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where does oxidation happen in a galvanic cell?",
+   "back": "At the anode.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What links the two half-cells?",
+   "back": "A salt bridge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name a wet cell example.",
+   "back": "The Daniell cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a fuel cell (not in this course)?",
+   "options": [
+    "Hydrogen–oxygen fuel cell",
+    "Daniell cell",
+    "Car battery",
+    "Dry cell"
+   ],
+   "correctIndex": 0,
+   "back": "Hydrogen–oxygen fuel cell",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A dry cell is a primary cell.",
+   "back": "True",
+   "explanation": "Leclanché dry cell is primary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a Leclanché cell?",
+   "back": "A zinc-carbon dry cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

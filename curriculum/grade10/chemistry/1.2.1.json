@@ -1,0 +1,570 @@
+{
+ "summary": "Chemical equations are written in four steps: write a word equation, write the symbols and formulas, balance the equation, and add state symbols where needed. Formulas replace names, + is read as \"reacts with\", and the arrow as \"produces\". Ionic compounds usually react in aqueous solution.",
+ "keyPoints": [
+  "Word equation → formulas → balance.",
+  "+ = reacts with; → = produces.",
+  "(s), (l), (g), (aq) state symbols.",
+  "Example equations: CaCO₃ + H₂SO₄ and AgNO₃ + NaCl."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Turning a description of a reaction into a chemical equation. The section gives the steps, the state symbols and two worked examples."
+  },
+  {
+   "heading": "Step 1: word equation",
+   "body": "Write the reaction in words, with the reactants on the left and products on the right. For ammonia: hydrogen + nitrogen → ammonia. Read the \"+\" as \"reacts with\" and the arrow as \"produces\", \"forms\", \"gives\" or \"yields\"."
+  },
+  {
+   "heading": "Step 2: symbols and formulas",
+   "body": "Replace each name with its formula. Hydrogen and nitrogen are diatomic, so H₂ + N₂ → NH₃ (unbalanced)."
+  },
+  {
+   "heading": "Step 3: balance",
+   "body": "Adjust coefficients so the number of each kind of atom matches on both sides: 3H₂ + N₂ → 2NH₃. Balancing is covered in detail in section 1.2.2."
+  },
+  {
+   "heading": "State symbols",
+   "body": "Add (s), (l), (g) or (aq) after each formula. Many ionic compounds dissolve and react in water, so (aq) is common in reactions of salts."
+  },
+  {
+   "heading": "Example 1.1",
+   "body": "Calcium carbonate + sulphuric acid → calcium sulphate + water + carbon dioxide. The balanced form is CaCO₃(s) + H₂SO₄(l) → CaSO₄(s) + H₂O(l) + CO₂(g). It is already balanced."
+  },
+  {
+   "heading": "Example 1.2",
+   "body": "Silver nitrate + sodium chloride → silver chloride + sodium nitrate. The equation is AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). Silver chloride is an insoluble solid and separates from solution."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Skipping the word equation and guessing formulas. 2. Writing a name where a formula is required. 3. Putting coefficients inside a formula. 4. Forgetting state symbols when the question asks for them. 5. Misreading \"+\" as addition of amounts."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The first step when writing a chemical equation is to:",
+   "options": [
+    "Balance the equation",
+    "Write a word equation",
+    "Add state symbols",
+    "Count the atoms"
+   ],
+   "correctIndex": 1,
+   "back": "Write a word equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a word equation, the products are written:",
+   "options": [
+    "On the left of the arrow",
+    "Below the arrow",
+    "Above the arrow",
+    "On the right of the arrow"
+   ],
+   "correctIndex": 3,
+   "back": "On the right of the arrow",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unbalanced equation for hydrogen and nitrogen forming ammonia is:",
+   "options": [
+    "H₂ + N₂ → 2NH₃",
+    "H₂ + N₂ → NH₃",
+    "3H₂ + N₂ → NH₃",
+    "3H₂ + N₂ → 2NH₃"
+   ],
+   "correctIndex": 1,
+   "back": "H₂ + N₂ → NH₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The balanced equation for hydrogen and nitrogen forming ammonia is:",
+   "options": [
+    "H₂ + N₂ → NH₃",
+    "3H₂ + N₂ → NH₃",
+    "3H₂ + N₂ → 2NH₃",
+    "H₂ + N₂ → 2NH₃"
+   ],
+   "correctIndex": 2,
+   "back": "3H₂ + N₂ → 2NH₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.1, the word equation starts with:",
+   "options": [
+    "Carbon dioxide + Water",
+    "Calcium sulphate + Water",
+    "Sulphuric acid + Water",
+    "Calcium carbonate + Sulphuric acid"
+   ],
+   "correctIndex": 3,
+   "back": "Calcium carbonate + Sulphuric acid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct chemical equation for calcium carbonate and sulphuric acid?",
+   "options": [
+    "CaCO₃(s) + H₂SO₄(l) → CaSO₄(s) + H₂O(l) + CO₂(g)",
+    "CaCO₃(l) + H₂SO₄(s) → CaSO₄(l)",
+    "CaCO₃(g) + H₂SO₄(g) → CaSO₄(g)",
+    "CaCO₃ + H₂SO₄ → CaSO₄"
+   ],
+   "correctIndex": 0,
+   "back": "CaCO₃(s) + H₂SO₄(l) → CaSO₄(s) + H₂O(l) + CO₂(g)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.2, the chemical equation for silver nitrate and sodium chloride is:",
+   "options": [
+    "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+    "AgNO₃ + NaCl → AgCl + NaNO₃ (no states)",
+    "AgCl(aq) + NaNO₃(s) → AgNO₃(aq)",
+    "AgNO₃(s) + NaCl(s) → AgCl(l)"
+   ],
+   "correctIndex": 0,
+   "back": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The arrow in a chemical equation can be read as:",
+   "options": [
+    "To form or to yield",
+    "Equals",
+    "Is greater than",
+    "Divided by"
+   ],
+   "correctIndex": 0,
+   "back": "To form or to yield",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The plus sign in a chemical equation is read as:",
+   "options": [
+    "Reacts with",
+    "Equals",
+    "Is greater than",
+    "Minus"
+   ],
+   "correctIndex": 0,
+   "back": "Reacts with",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Chemically reactive substances may be:",
+   "options": [
+    "Only solids",
+    "Only liquids",
+    "Only gases",
+    "Solids, liquids, gases or dissolved in a solvent"
+   ],
+   "correctIndex": 3,
+   "back": "Solids, liquids, gases or dissolved in a solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic compounds commonly react:",
+   "options": [
+    "In aqueous solution, or when dissolved in water",
+    "Only in vacuum",
+    "Only as gases",
+    "Only as dry solids"
+   ],
+   "correctIndex": 0,
+   "back": "In aqueous solution, or when dissolved in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The state symbol (aq) is placed:",
+   "options": [
+    "Before the formula",
+    "Above the arrow",
+    "Below the arrow",
+    "After the formula"
+   ],
+   "correctIndex": 3,
+   "back": "After the formula",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a word equation rather than a chemical equation?",
+   "options": [
+    "Iron + Oxygen → Iron(III) oxide",
+    "Fe + O₂ → Fe₂O₃",
+    "Fe(s) + O₂(g) → Fe₂O₃(s)",
+    "2Fe + 3O₂ → 2Fe₂O₃"
+   ],
+   "correctIndex": 0,
+   "back": "Iron + Oxygen → Iron(III) oxide",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a correct chemical equation with symbols and formulas?",
+   "options": [
+    "MgO is formed",
+    "Mg and O₂ react",
+    "Magnesium + oxygen → magnesium oxide",
+    "Mg + O₂ → MgO (before balancing)"
+   ],
+   "correctIndex": 3,
+   "back": "Mg + O₂ → MgO (before balancing)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An equation is \"unbalanced\" when:",
+   "options": [
+    "It has an arrow",
+    "It has state symbols",
+    "It has formulas",
+    "Atoms of some element are not equal on the two sides"
+   ],
+   "correctIndex": 3,
+   "back": "Atoms of some element are not equal on the two sides",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The steps in writing a chemical equation, in order, are:",
+   "options": [
+    "Word equation, then symbols and formulas, then balance",
+    "Symbols, then state, then balance",
+    "State, then word equation",
+    "Balance, then word equation"
+   ],
+   "correctIndex": 0,
+   "back": "Word equation, then symbols and formulas, then balance",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.1, the state of water is:",
+   "options": [
+    "(aq)",
+    "(l)",
+    "(g)",
+    "(s)"
+   ],
+   "correctIndex": 1,
+   "back": "(l)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.1, the state of carbon dioxide is:",
+   "options": [
+    "(s)",
+    "(l)",
+    "(g)",
+    "(aq)"
+   ],
+   "correctIndex": 2,
+   "back": "(g)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word equation for the reaction between calcium carbonate and sulphuric acid produces three products. The products are:",
+   "options": [
+    "Calcium oxide and nitrogen",
+    "Calcium chloride and oxygen",
+    "Calcium sulphate, water and carbon dioxide",
+    "Sodium sulphate and hydrogen"
+   ],
+   "correctIndex": 2,
+   "back": "Calcium sulphate, water and carbon dioxide",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Writing the word equation first helps because:",
+   "options": [
+    "It removes the need to balance",
+    "It names the substances before you use formulas",
+    "It adds the state symbols automatically",
+    "It gives the answer"
+   ],
+   "correctIndex": 1,
+   "back": "It names the substances before you use formulas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula of ammonia is:",
+   "options": [
+    "N₂H₃",
+    "NH₂",
+    "NH₃",
+    "NH₄"
+   ],
+   "correctIndex": 2,
+   "back": "NH₃",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula of water is:",
+   "options": [
+    "HO",
+    "H₂O",
+    "OH₂",
+    "H₂O₂"
+   ],
+   "correctIndex": 1,
+   "back": "H₂O",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula of carbon dioxide is:",
+   "options": [
+    "CO₃",
+    "C₂O",
+    "CO",
+    "CO₂"
+   ],
+   "correctIndex": 3,
+   "back": "CO₂",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula of calcium sulphate is:",
+   "options": [
+    "CaS",
+    "Ca₂SO₄",
+    "CaSO₃",
+    "CaSO₄"
+   ],
+   "correctIndex": 3,
+   "back": "CaSO₄",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a balanced equation, coefficients are placed:",
+   "options": [
+    "Above the products only",
+    "Below the arrow",
+    "In front of formulas",
+    "Inside formulas"
+   ],
+   "correctIndex": 2,
+   "back": "In front of formulas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The arrow means that reactants are changed into products.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A word equation contains chemical formulas.",
+   "back": "False",
+   "explanation": "It uses names only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A state symbol is written inside the formula.",
+   "back": "False",
+   "explanation": "It is written after the formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation for ammonia is balanced as 3H₂ + N₂ → 2NH₃.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(s) means solid.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(l) means gas.",
+   "back": "False",
+   "explanation": "(g) means gas; (l) means liquid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 1.1 the equation is already balanced after writing.",
+   "back": "True",
+   "explanation": "The text says it is balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Writing the chemical equation requires writing the word equation first.",
+   "back": "True",
+   "explanation": "Step 1 of the method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The first step of writing an equation is to write a ______ equation.",
+   "back": "word",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The state symbol for a dissolved substance is ______.",
+   "back": "(aq)",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The arrow can be read as \"to ______\".",
+   "back": "produce",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The balanced equation for ammonia has ______ H₂ on the left.",
+   "back": "3",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The state symbol for a solid is ______.",
+   "back": "(s)",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The word equation of ammonia is hydrogen + nitrogen → ______.",
+   "back": "ammonia",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the word equation for calcium carbonate reacting with sulphuric acid.",
+   "back": "Calcium carbonate + sulphuric acid → calcium sulphate + water + carbon dioxide.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the balanced equation for hydrogen and nitrogen forming ammonia.",
+   "back": "3H₂ + N₂ → 2NH₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain what the word \"balanced\" means for an equation.",
+   "back": "The same number of atoms of each element appear on both sides.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the state symbols for solid, liquid, gas and aqueous.",
+   "back": "(s), (l), (g), (aq).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is Example 1.2’s equation written with (aq) for some species?",
+   "back": "Because silver nitrate and sodium chloride are dissolved in water (aqueous solutions), while silver chloride forms a solid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a word equation?",
+   "back": "An equation written in words, with names instead of formulas.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does \"+\" mean in an equation?",
+   "back": "Reacts with.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the arrow mean?",
+   "back": "Produces or yields.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does (s) mean?",
+   "back": "Solid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does (g) mean?",
+   "back": "Gas.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic compounds often react in aqueous solution.",
+   "back": "True",
+   "explanation": "Section 1.2.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

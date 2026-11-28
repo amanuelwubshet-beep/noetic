@@ -1,0 +1,696 @@
+{
+ "summary": "Faraday’s first law of electrolysis. The mass deposited or dissolved at an electrode is directly proportional to the quantity of electricity passed: m ∝ Q. Using Q = I × t and the equivalent weight E = M/n: m = E I t / F, or m = M I t / (n F), where F = 96,500 C mol–1. Example 2.3: 2, 2 and 3 moles of charge deposit 1 mol Cl2, 1 mol Mg and 1 mol Al respectively. Example 2.4: a current of 0.452 A for 1.5 h through molten CaCl2 gives Ca metal and Cl2 gas; Q = I × t = 0.452 × 5400 s ≈ 2440 C.",
+ "keyPoints": [
+  "m ∝ Q (mass proportional to charge).",
+  "Q = I × t (coulombs = amperes × seconds).",
+  "E = M / n; m = E I t / F with F = 96,500 C.",
+  "Electrons needed: 2 for Cl2, 2 for Mg2+, 3 for Al3+."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Faraday’s first law of electrolysis. The mass deposited or dissolved at an electrode is directly proportional to the quantity of electricity passed: m ∝ Q. Using Q = I × t and the equivalent weight E = M/n: m = E I t / F, or m = M I t / (n F), where F = 96,500 C mol–1. Example 2.3: 2, 2 and 3 moles of charge deposit 1 mol Cl2, 1 mol Mg and 1 mol Al respectively. Example 2.4: a current of 0.452 A for 1.5 h through molten CaCl2 gives Ca metal and Cl2 gas; Q = I × t = 0.452 × 5400 s ≈ 2440 C."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Faraday’s first law states that the mass deposited at an electrode is:",
+   "options": [
+    "independent of charge",
+    "proportional to temperature",
+    "directly proportional to the quantity of electricity passed",
+    "inversely proportional to charge"
+   ],
+   "correctIndex": 2,
+   "back": "directly proportional to the quantity of electricity passed",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Faraday constant F equals:",
+   "options": [
+    "100 C",
+    "1.0 C",
+    "6.02 × 1023 C",
+    "96,500 coulombs"
+   ],
+   "correctIndex": 3,
+   "back": "96,500 coulombs",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charge Q is calculated as:",
+   "options": [
+    "mass × time",
+    "current × time",
+    "current ÷ time",
+    "voltage × mass"
+   ],
+   "correctIndex": 1,
+   "back": "current × time",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The equivalent weight E is:",
+   "options": [
+    "molecular mass divided by valence (M/n)",
+    "mass times valence",
+    "density times mass",
+    "molar volume"
+   ],
+   "correctIndex": 0,
+   "back": "molecular mass divided by valence (M/n)",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using m = EIt/F, which factor is directly proportional to mass?",
+   "options": [
+    "only F",
+    "current × time",
+    "only time",
+    "only current"
+   ],
+   "correctIndex": 1,
+   "back": "current × time",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Mg2+ reduction, how many moles of electrons are needed per mole of Mg?",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Example 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Al3+ reduction, how many moles of electrons per mole of Al?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Example 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For Cl– oxidation to Cl2, how many moles of electrons per mole of Cl2?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Example 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.4, the current is:",
+   "options": [
+    "4.52 A",
+    "45.2 A",
+    "0.0452 A",
+    "0.452 A"
+   ],
+   "correctIndex": 3,
+   "back": "0.452 A",
+   "explanation": "Example 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.4, the time is:",
+   "options": [
+    "0.15 hours",
+    "15 hours",
+    "1.5 minutes",
+    "1.5 hours"
+   ],
+   "correctIndex": 3,
+   "back": "1.5 hours",
+   "explanation": "Example 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting 1.5 h to seconds gives:",
+   "options": [
+    "540 s",
+    "90 s",
+    "15000 s",
+    "5400 s"
+   ],
+   "correctIndex": 3,
+   "back": "5400 s",
+   "explanation": "Example 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The charge Q in Example 2.4 is:",
+   "options": [
+    "0.452 + 5400 = 5400.452 C",
+    "0.452 × 5400 ≈ 2440 C",
+    "0.452 × 1.5 = 0.678 C",
+    "0.452 ÷ 5400 C"
+   ],
+   "correctIndex": 1,
+   "back": "0.452 × 5400 ≈ 2440 C",
+   "explanation": "Example 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In molten CaCl2 electrolysis, the cathode product is:",
+   "options": [
+    "Ca metal",
+    "Cl2 gas",
+    "H2 gas",
+    "O2 gas"
+   ],
+   "correctIndex": 0,
+   "back": "Ca metal",
+   "explanation": "Example 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In molten CaCl2 electrolysis, the anode product is:",
+   "options": [
+    "H2 gas",
+    "O2 gas",
+    "Cl2 gas",
+    "Ca metal"
+   ],
+   "correctIndex": 2,
+   "back": "Cl2 gas",
+   "explanation": "Example 2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The overall reaction in molten CaCl2 is:",
+   "options": [
+    "Ca2+ + 2Cl– → Ca + Cl2",
+    "CaCl2 → Ca + Cl",
+    "2Ca → CaCl2",
+    "Ca + Cl2 → CaCl2 only"
+   ],
+   "correctIndex": 0,
+   "back": "Ca2+ + 2Cl– → Ca + Cl2",
+   "explanation": "Example 2.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For 1 mole of Na+ to be reduced, the moles of electrons needed are:",
+   "options": [
+    "1 mole (6.02 × 1023 electrons)",
+    "2 moles",
+    "0.5 mole",
+    "3 moles"
+   ],
+   "correctIndex": 0,
+   "back": "1 mole (6.02 × 1023 electrons)",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electrochemical equivalent z is defined as:",
+   "options": [
+    "E / F",
+    "E + F",
+    "F / E",
+    "E × F"
+   ],
+   "correctIndex": 0,
+   "back": "E / F",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "m = zQ is the same as:",
+   "options": [
+    "m = Q/E",
+    "m = F/Q",
+    "m = EQ/F",
+    "m = E + F"
+   ],
+   "correctIndex": 2,
+   "back": "m = EQ/F",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If charge doubles, the mass deposited:",
+   "options": [
+    "halves",
+    "doubles",
+    "becomes zero",
+    "stays the same"
+   ],
+   "correctIndex": 1,
+   "back": "doubles",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If time doubles at constant current, the mass deposited:",
+   "options": [
+    "stays the same",
+    "quadruples",
+    "halves",
+    "doubles"
+   ],
+   "correctIndex": 3,
+   "back": "doubles",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species has valence 3 in Al3+?",
+   "options": [
+    "Ca",
+    "Cl",
+    "Al",
+    "Mg"
+   ],
+   "correctIndex": 2,
+   "back": "Al",
+   "explanation": "Example 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for current?",
+   "options": [
+    "Q",
+    "F",
+    "I",
+    "E"
+   ],
+   "correctIndex": 2,
+   "back": "I",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for time?",
+   "options": [
+    "Q",
+    "F",
+    "t",
+    "T"
+   ],
+   "correctIndex": 2,
+   "back": "t",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for charge?",
+   "options": [
+    "Q",
+    "F",
+    "M",
+    "E"
+   ],
+   "correctIndex": 0,
+   "back": "Q",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for the Faraday constant?",
+   "options": [
+    "M",
+    "I",
+    "Q",
+    "F"
+   ],
+   "correctIndex": 3,
+   "back": "F",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for molar mass?",
+   "options": [
+    "I",
+    "M",
+    "E",
+    "t"
+   ],
+   "correctIndex": 1,
+   "back": "M",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which symbol stands for valence?",
+   "options": [
+    "m",
+    "E",
+    "n",
+    "I"
+   ],
+   "correctIndex": 2,
+   "back": "n",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Units of charge in coulombs can be found from:",
+   "options": [
+    "grams × seconds",
+    "amperes × seconds",
+    "amperes ÷ seconds",
+    "volts × seconds"
+   ],
+   "correctIndex": 1,
+   "back": "amperes × seconds",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "One coulomb equals:",
+   "options": [
+    "one gram-second",
+    "one volt-second",
+    "one ampere-second",
+    "one mole-second"
+   ],
+   "correctIndex": 2,
+   "back": "one ampere-second",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "One mole of electrons is:",
+   "options": [
+    "6.02 × 1019 electrons",
+    "1 electron",
+    "6.02 × 1023 electrons",
+    "96,500 electrons"
+   ],
+   "correctIndex": 2,
+   "back": "6.02 × 1023 electrons",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass deposited depends on:",
+   "options": [
+    "the container shape",
+    "the room temperature only",
+    "quantity of electricity passed",
+    "the colour of the solution"
+   ],
+   "correctIndex": 2,
+   "back": "quantity of electricity passed",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrochemical equivalent”?",
+   "options": [
+    "charge per mole",
+    "mass deposited per coulomb",
+    "volume per coulomb",
+    "mass per mole"
+   ],
+   "correctIndex": 1,
+   "back": "mass deposited per coulomb",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Faraday’s law”?",
+   "options": [
+    "a rate law",
+    "quantitative relation between charge and mass",
+    "a gas law",
+    "a pH rule"
+   ],
+   "correctIndex": 1,
+   "back": "quantitative relation between charge and mass",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrolysis calculation”?",
+   "options": [
+    "find pH",
+    "find colour",
+    "find mass from current and time",
+    "find volume of gas only"
+   ],
+   "correctIndex": 2,
+   "back": "find mass from current and time",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molar mass of Ca”?",
+   "options": [
+    "about 4 g/mol",
+    "about 0.4 g/mol",
+    "about 400 g/mol",
+    "about 40 g/mol"
+   ],
+   "correctIndex": 3,
+   "back": "about 40 g/mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molar mass of Cl2”?",
+   "options": [
+    "about 71 g/mol",
+    "about 710 g/mol",
+    "about 7 g/mol",
+    "about 35 g/mol"
+   ],
+   "correctIndex": 0,
+   "back": "about 71 g/mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equivalent weight of Ca2+”?",
+   "options": [
+    "M × 2",
+    "M/2 ≈ 20",
+    "M",
+    "M/3"
+   ],
+   "correctIndex": 1,
+   "back": "M/2 ≈ 20",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quantitative aspect”?",
+   "options": [
+    "measured amounts in a reaction",
+    "smells",
+    "colour changes only",
+    "taste"
+   ],
+   "correctIndex": 0,
+   "back": "measured amounts in a reaction",
+   "explanation": "Section 2.3.1 title.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron count per mole of ions”?",
+   "options": [
+    "Faraday only",
+    "Avogadro only",
+    "valence times Avogadro number",
+    "molar mass only"
+   ],
+   "correctIndex": 2,
+   "back": "valence times Avogadro number",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mass produced at cathode”?",
+   "options": [
+    "mass of electrode only",
+    "mass of gas only",
+    "mass of metal deposited",
+    "mass of water"
+   ],
+   "correctIndex": 2,
+   "back": "mass of metal deposited",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mass produced at anode”?",
+   "options": [
+    "mass of salt bridge",
+    "mass of cathode",
+    "mass of gas or dissolved metal",
+    "mass of solvent only"
+   ],
+   "correctIndex": 2,
+   "back": "mass of gas or dissolved metal",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ampere”?",
+   "options": [
+    "unit of current",
+    "unit of volume",
+    "unit of mass",
+    "unit of charge"
+   ],
+   "correctIndex": 0,
+   "back": "unit of current",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “second”?",
+   "options": [
+    "unit of current",
+    "unit of mass",
+    "unit of time",
+    "unit of charge"
+   ],
+   "correctIndex": 2,
+   "back": "unit of time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gram”?",
+   "options": [
+    "unit of mass",
+    "unit of time",
+    "unit of charge",
+    "unit of current"
+   ],
+   "correctIndex": 0,
+   "back": "unit of mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron charge”?",
+   "options": [
+    "positive",
+    "neutral",
+    "negative",
+    "variable"
+   ],
+   "correctIndex": 2,
+   "back": "negative",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current doubling”?",
+   "options": [
+    "doubles charge in same time",
+    "zeroes charge",
+    "no change",
+    "halves charge"
+   ],
+   "correctIndex": 0,
+   "back": "doubles charge in same time",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stoichiometry” in electrolysis?",
+   "options": [
+    "pH changes",
+    "temperature changes",
+    "mole ratios of electrons to products",
+    "colour changes"
+   ],
+   "correctIndex": 2,
+   "back": "mole ratios of electrons to products",
+   "explanation": "Example 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Faraday’s first law says mass is inversely proportional to charge.",
+   "back": "False",
+   "explanation": "It is directly proportional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Faraday constant is ______ coulombs.",
+   "back": "96,500",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the charge when 2.0 A flows for 10 minutes.",
+   "back": "Q = I × t = 2.0 × 600 = 1200 C.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

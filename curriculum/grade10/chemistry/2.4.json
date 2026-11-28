@@ -1,0 +1,604 @@
+{
+ "summary": "Concentration is the relative amount of solute in a solution. The main expressions are percent by mass or volume (w/w, v/v, w/v), mole fraction, molarity, molality and normality. Percent expressions are simple ratios; they must state the units used so that others can prepare the solution correctly.",
+ "keyPoints": [
+  "Concentration = relative quantity of solute.",
+  "Percent by mass = solute mass ÷ solution mass × 100%.",
+  "Percent by volume = solute volume ÷ solution volume × 100%.",
+  "Always state the units (w/w, v/v, w/v)."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Solutions are described by how much solute they contain. This section introduces the several ways of stating concentration and the first three (percent expressions) in detail."
+  },
+  {
+   "heading": "Percent by mass (w/w)",
+   "body": "Percent by mass = mass of solute ÷ mass of solution × 100%. The solution mass is solute plus solvent. The result has no units. Example 2.4: 13.5 g glucose in 0.100 kg (100 g) water gives 13.5/113.5 × 100 = 11.9%."
+  },
+  {
+   "heading": "Percent by volume (v/v)",
+   "body": "Volume of solute ÷ volume of solution × 100%. Example 2.5: a rubbing alcohol with 70 mL isopropanol in 100 mL gives 70% (v/v)."
+  },
+  {
+   "heading": "Mass per volume (w/v)",
+   "body": "Mass of solute ÷ volume of solution × 100%. Example 2.6: 0.9 g NaCl in 100 mL gives 0.9% (w/v), the value of isotonic saline. For dilute solutions, 100 mL is taken as 100 g."
+  },
+  {
+   "heading": "Reporting",
+   "body": "Always state which expression is used: w/w, v/v or w/v. Otherwise others cannot prepare the solution properly."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Dividing by the solvent mass instead of the solution mass. 2. Mixing up volume and mass in w/v. 3. Forgetting to convert kg to g (0.100 kg = 100 g). 4. Omitting the units of the percent."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Concentration of a solution is:",
+   "options": [
+    "The colour",
+    "The relative quantity of solute against total solution or solvent",
+    "The temperature",
+    "The solvent volume only"
+   ],
+   "correctIndex": 1,
+   "back": "The relative quantity of solute against total solution or solvent",
+   "explanation": "Section 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ways of expressing concentration include:",
+   "options": [
+    "Colour and smell only",
+    "Temperature only",
+    "Density only",
+    "Percent by mass or volume, mole fraction, molarity, molality and normality"
+   ],
+   "correctIndex": 3,
+   "back": "Percent by mass or volume, mole fraction, molarity, molality and normality",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass percentage of solute is:",
+   "options": [
+    "mass ÷ moles",
+    "(mass of solvent ÷ mass of solute) × 100%",
+    "(mass of solute ÷ mass of solution) × 100%",
+    "mass × volume"
+   ],
+   "correctIndex": 2,
+   "back": "(mass of solute ÷ mass of solution) × 100%",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Percent by mass is:",
+   "options": [
+    "Measured in mol",
+    "Measured in L",
+    "Measured in g",
+    "Unitless"
+   ],
+   "correctIndex": 3,
+   "back": "Unitless",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.4: 13.5 g glucose in 100 g water gives mass percent:",
+   "options": [
+    "88.1%",
+    "11.9%",
+    "100%",
+    "13.5%"
+   ],
+   "correctIndex": 1,
+   "back": "11.9%",
+   "explanation": "13.5/113.5 × 100 = 11.9%.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of solution equals:",
+   "options": [
+    "Mass of solvent only",
+    "Mass of solute only",
+    "Mass of solute plus mass of solvent",
+    "Volume"
+   ],
+   "correctIndex": 2,
+   "back": "Mass of solute plus mass of solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume percent (v/v) is:",
+   "options": [
+    "moles × 100",
+    "(volume of solute ÷ volume of solution) × 100%",
+    "(mass ÷ volume) × 100%",
+    "(volume of solvent ÷ solute) × 100%"
+   ],
+   "correctIndex": 1,
+   "back": "(volume of solute ÷ volume of solution) × 100%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.5: 70 mL isopropanol in 100 mL solution gives %(v/v):",
+   "options": [
+    "100%",
+    "7%",
+    "30%",
+    "70%"
+   ],
+   "correctIndex": 3,
+   "back": "70%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.6: 0.9 g NaCl in 100 mL solution gives % (w/v):",
+   "options": [
+    "9%",
+    "90%",
+    "0.09%",
+    "0.9%"
+   ],
+   "correctIndex": 3,
+   "back": "0.9%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For dilute solutions, 100 mL of solution is approximately:",
+   "options": [
+    "10 g",
+    "100 kg",
+    "1 kg",
+    "100 g (density close to water)"
+   ],
+   "correctIndex": 3,
+   "back": "100 g (density close to water)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When reporting percent solutions, you must indicate:",
+   "options": [
+    "The pH",
+    "The colour",
+    "The units used (w/w, v/v or w/v)",
+    "The temperature only"
+   ],
+   "correctIndex": 2,
+   "back": "The units used (w/w, v/v or w/v)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass percent is a ratio of two:",
+   "options": [
+    "Moles",
+    "Volumes",
+    "Similar quantities, so it has no units",
+    "Different units"
+   ],
+   "correctIndex": 2,
+   "back": "Similar quantities, so it has no units",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution of 5 g salt in 95 g water (mass percent) is:",
+   "options": [
+    "5%",
+    "0.5%",
+    "95%",
+    "100%"
+   ],
+   "correctIndex": 0,
+   "back": "5%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution of 25 g salt in 75 g water (mass percent) is:",
+   "options": [
+    "100%",
+    "25%",
+    "75%",
+    "33%"
+   ],
+   "correctIndex": 1,
+   "back": "25%",
+   "explanation": "25/(25 + 75) × 100 = 25%.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The total mass of a solution of 30 g solute and 70 g solvent is:",
+   "options": [
+    "70 g",
+    "2100 g",
+    "100 g",
+    "30 g"
+   ],
+   "correctIndex": 2,
+   "back": "100 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Percent by volume of a solution with 10 mL solute in 250 mL solution is:",
+   "options": [
+    "40%",
+    "2.5%",
+    "4%",
+    "25%"
+   ],
+   "correctIndex": 2,
+   "back": "4%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass percent of 2 g solute in 50 g solution is:",
+   "options": [
+    "0.4%",
+    "4%",
+    "25%",
+    "2%"
+   ],
+   "correctIndex": 1,
+   "back": "4%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass percent of 0.5 g solute in 200 g solution is:",
+   "options": [
+    "0.5%",
+    "0.25%",
+    "25%",
+    "2.5%"
+   ],
+   "correctIndex": 1,
+   "back": "0.25%",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A rubbing alcohol labelled 70% (v/v) contains:",
+   "options": [
+    "70 mol per L",
+    "70 mL isopropanol per 100 mL solution",
+    "70 g per L",
+    "70 g per 100 g"
+   ],
+   "correctIndex": 1,
+   "back": "70 mL isopropanol per 100 mL solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An isotonic saline solution of 0.9% (w/v) contains:",
+   "options": [
+    "9 g per 100 mL",
+    "0.9 g per L only",
+    "0.09 g per 100 mL",
+    "0.9 g NaCl per 100 mL"
+   ],
+   "correctIndex": 3,
+   "back": "0.9 g NaCl per 100 mL",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Percent by volume is most useful for:",
+   "options": [
+    "Liquid solutes in liquids",
+    "Gases only",
+    "Ionic solids",
+    "Solid solutes only"
+   ],
+   "correctIndex": 0,
+   "back": "Liquid solutes in liquids",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mass percent is always greater than 100%.",
+   "back": "False",
+   "explanation": "It is between 0 and 100%.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percent by mass has units of g/g.",
+   "back": "False",
+   "explanation": "It is unitless.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percent solutions should state the units used.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mass of solution equals the solute plus solvent masses.",
+   "back": "True",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Percent by mass equals mass of solute divided by mass of ______ times 100.",
+   "back": "solution",
+   "explanation": "Section 2.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Example 2.4 gives mass percent ______ %.",
+   "back": "11.9",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rubbing alcohol at 70% (v/v) has 70 mL isopropanol per ______ mL.",
+   "back": "100",
+   "explanation": "Example 2.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define percent by mass.",
+   "back": "Mass of solute divided by mass of solution, times 100%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the %(w/v) of 0.9 g NaCl in 100 mL solution.",
+   "back": "0.9%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption is made when converting 100 mL solution to grams?",
+   "back": "That its density equals that of water, valid for dilute solutions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the solution mass include the solute?",
+   "back": "Because mass percent is the solute mass over the total solution mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the mass percent of 20 g sugar in 80 g water.",
+   "back": "20%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is w/w?",
+   "back": "Weight per weight (mass percent).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is v/v?",
+   "back": "Volume percent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is w/v?",
+   "back": "Mass of solute per volume of solution, as percent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is percent by mass unitless?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the solution mass in Example 2.4?",
+   "back": "113.5 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass percent of 15 g NaCl in 135 g solution is:",
+   "options": [
+    "135%",
+    "15%",
+    "1.5%",
+    "10%"
+   ],
+   "correctIndex": 3,
+   "back": "10%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume percent of 25 mL alcohol in 50 mL solution is:",
+   "options": [
+    "25%",
+    "2%",
+    "75%",
+    "50%"
+   ],
+   "correctIndex": 3,
+   "back": "50%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percent solutions depend on the amount of solvent in grams only.",
+   "back": "False",
+   "explanation": "They depend on solute and solution amounts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 10 mL of 100 mL expressed as percent?",
+   "back": "10%.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which expression of concentration uses moles?",
+   "options": [
+    "Percent by mass",
+    "Percent by volume",
+    "ppm",
+    "Molarity and mole fraction"
+   ],
+   "correctIndex": 3,
+   "back": "Molarity and mole fraction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which expression is unitless?",
+   "options": [
+    "Molarity",
+    "Percent by mass and mole fraction",
+    "Normality",
+    "Molality"
+   ],
+   "correctIndex": 1,
+   "back": "Percent by mass and mole fraction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20% (w/w) solution contains:",
+   "options": [
+    "20 g per L",
+    "20 mol per L",
+    "20 g per 100 mL",
+    "20 g solute per 100 g solution"
+   ],
+   "correctIndex": 3,
+   "back": "20 g solute per 100 g solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5% (v/v) solution contains:",
+   "options": [
+    "5 mol per L",
+    "5 g per 100 mL",
+    "5 mL per 100 g",
+    "5 mL solute per 100 mL solution"
+   ],
+   "correctIndex": 3,
+   "back": "5 mL solute per 100 mL solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3% (w/v) solution contains:",
+   "options": [
+    "3 mol per L",
+    "3 mL per 100 mL",
+    "3 g per 100 g",
+    "3 g solute per 100 mL solution"
+   ],
+   "correctIndex": 3,
+   "back": "3 g solute per 100 mL solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To make 200 g of a 10% (w/w) solution you need:",
+   "options": [
+    "20 g solute and 180 g solvent",
+    "10 g solute and 190 g solvent",
+    "2 g solute",
+    "200 g solute"
+   ],
+   "correctIndex": 0,
+   "back": "20 g solute and 180 g solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To make 500 mL of a 2% (w/v) solution you need:",
+   "options": [
+    "1 g solute",
+    "50 g solute",
+    "10 g solute",
+    "2 g solute"
+   ],
+   "correctIndex": 2,
+   "back": "10 g solute",
+   "explanation": "2 g per 100 mL × 5 = 10 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4% (v/v) solution in 250 mL solution has:",
+   "options": [
+    "25 mL solute",
+    "40 mL solute",
+    "4 mL solute",
+    "10 mL solute"
+   ],
+   "correctIndex": 3,
+   "back": "10 mL solute",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,606 @@
+{
+ "summary": "Inorganic ions and water properties. Water has high cohesion from hydrogen bonds, which gives it high surface tension; this lets raft spiders walk on water (Figure 3.4). Water has a high boiling point (100°C) and freezing point (0°C) compared with compounds of similar molecular weight (Table 3.1), which keeps aquatic ecosystems stable; sweat cools the body by evaporation. Inorganic ions are charged atoms; they occur free or dissolved in the cytoplasm, or bound to organic molecules. They are needed for many functions; the unit covers ions such as hydrogen, sodium, potassium, calcium, phosphate, chloride, iron, copper and iodine, their dietary sources and the effects of deficiency. Activity 3.3 asks how water properties affect transpiration, life on the water surface, temperature changes and water-borne disease.",
+ "keyPoints": [
+  "Water has high surface tension (raft spider).",
+  "Water boils at 100°C and freezes at 0°C.",
+  "Sweat cools the body.",
+  "Inorganic ions are charged atoms needed for life.",
+  "Deficiency of nutrient elements harms the body."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Inorganic ions and water properties. Water has high cohesion from hydrogen bonds, which gives it high surface tension; this lets raft spiders walk on water (Figure 3.4). Water has a high boiling point (100°C) and freezing point (0°C) compared with compounds of similar molecular weight (Table 3.1), which keeps aquatic ecosystems stable; sweat cools the body by evaporation. Inorganic ions are charged atoms; they occur free or dissolved in the cytoplasm, or bound to organic molecules. They are needed for many functions; the unit covers ions such as hydrogen, sodium, potassium, calcium, phosphate, chloride, iron, copper and iodine, their dietary sources and the effects of deficiency. Activity 3.3 asks how water properties affect transpiration, life on the water surface, temperature changes and water-borne disease."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The high surface tension of water comes mainly from:",
+   "options": [
+    "hydrogen bonds and cohesion",
+    "nitrogen gas",
+    "metal ions",
+    "carbon atoms"
+   ],
+   "correctIndex": 0,
+   "back": "hydrogen bonds and cohesion",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Raft spiders can walk on water because of:",
+   "options": [
+    "surface tension",
+    "sound",
+    "light",
+    "magnetism"
+   ],
+   "correctIndex": 0,
+   "back": "surface tension",
+   "explanation": "Figure 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water boils at about:",
+   "options": [
+    "78.4°C",
+    "100°C",
+    "117.9°C",
+    "0°C"
+   ],
+   "correctIndex": 1,
+   "back": "100°C",
+   "explanation": "Table 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Water freezes at:",
+   "options": [
+    "16.6°C",
+    "100°C",
+    "−62°C",
+    "0°C"
+   ],
+   "correctIndex": 3,
+   "back": "0°C",
+   "explanation": "Table 3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Compared with ethanol, water has:",
+   "options": [
+    "a higher boiling point",
+    "no boiling point",
+    "the same boiling point",
+    "a lower boiling point"
+   ],
+   "correctIndex": 0,
+   "back": "a higher boiling point",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogen sulfide boils at:",
+   "options": [
+    "−62°C",
+    "78.4°C",
+    "100°C",
+    "117.9°C"
+   ],
+   "correctIndex": 0,
+   "back": "−62°C",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acetic acid freezes at:",
+   "options": [
+    "−114.6°C",
+    "−84°C",
+    "0°C",
+    "16.6°C"
+   ],
+   "correctIndex": 3,
+   "back": "16.6°C",
+   "explanation": "Table 3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "High boiling and freezing points of water help aquatic ecosystems because:",
+   "options": [
+    "water boils quickly",
+    "fish need boiling water",
+    "temperature changes are less drastic",
+    "lakes disappear"
+   ],
+   "correctIndex": 2,
+   "back": "temperature changes are less drastic",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sweat cools the body because:",
+   "options": [
+    "water evaporation absorbs heat",
+    "water boils off",
+    "salt cools skin",
+    "water freezes on the skin"
+   ],
+   "correctIndex": 0,
+   "back": "water evaporation absorbs heat",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inorganic ions are:",
+   "options": [
+    "neutral molecules",
+    "atoms or groups with an electric charge",
+    "carbon chains",
+    "proteins"
+   ],
+   "correctIndex": 1,
+   "back": "atoms or groups with an electric charge",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inorganic ions exist in living bodies as:",
+   "options": [
+    "free ions in cytoplasm or bound to organic molecules",
+    "gases only",
+    "solids only",
+    "proteins only"
+   ],
+   "correctIndex": 0,
+   "back": "free ions in cytoplasm or bound to organic molecules",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is needed for healthy bones and teeth?",
+   "options": [
+    "chloride",
+    "iodine",
+    "calcium",
+    "copper"
+   ],
+   "correctIndex": 2,
+   "back": "calcium",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Iron ions are needed for:",
+   "options": [
+    "salt taste",
+    "vision only",
+    "bone strength only",
+    "haemoglobin (oxygen transport)"
+   ],
+   "correctIndex": 3,
+   "back": "haemoglobin (oxygen transport)",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Iodine is needed for:",
+   "options": [
+    "thyroid hormone production",
+    "nerve signals only",
+    "blood clotting only",
+    "bone strength"
+   ],
+   "correctIndex": 0,
+   "back": "thyroid hormone production",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium and potassium ions are important for:",
+   "options": [
+    "seed dispersal",
+    "nerve signals and fluid balance",
+    "fertilisation",
+    "photosynthesis"
+   ],
+   "correctIndex": 1,
+   "back": "nerve signals and fluid balance",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cohesion”?",
+   "options": [
+    "attraction between different substances",
+    "repulsion between molecules",
+    "attraction between molecules of the same kind",
+    "separation of molecules"
+   ],
+   "correctIndex": 2,
+   "back": "attraction between molecules of the same kind",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “surface tension”?",
+   "options": [
+    "the temperature of water",
+    "a force that makes the water surface act like a film",
+    "the colour of water",
+    "the weight of water"
+   ],
+   "correctIndex": 1,
+   "back": "a force that makes the water surface act like a film",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “waterborne disease”?",
+   "options": [
+    "a disease of the bones",
+    "a disease caused by sunlight",
+    "a disease spread through contaminated water",
+    "a disease from ionic imbalance only"
+   ],
+   "correctIndex": 2,
+   "back": "a disease spread through contaminated water",
+   "explanation": "Activity 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water molecules form hydrogen bonds.",
+   "back": "True",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water boils at a lower temperature than ethanol.",
+   "back": "False",
+   "explanation": "Water boils at 100°C; ethanol at 78.4°C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inorganic ions are uncharged atoms.",
+   "back": "False",
+   "explanation": "They are charged.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Iodine ions are important for the thyroid.",
+   "back": "True",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water’s surface tension allows raft spiders to walk on water.",
+   "back": "True",
+   "explanation": "Figure 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Water boils at ______°C.",
+   "back": "100",
+   "explanation": "Table 3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Inorganic ions are ______ atoms.",
+   "back": "charged",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Surface tension is caused by water’s high ______.",
+   "back": "cohesion",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why water’s high boiling point matters for aquatic life.",
+   "back": "it prevents rapid boiling that would kill organisms in lakes and oceans.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does sweat cool the body?",
+   "back": "water in sweat evaporates, absorbing heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three inorganic ions and one function of each.",
+   "back": "calcium (bones), iron (haemoglobin), iodine (thyroid) (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is surface tension?",
+   "back": "a force at the water surface due to cohesion between water molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an inorganic ion?",
+   "back": "a charged atom or group needed for life processes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “deficiency”?",
+   "options": [
+    "lack of a nutrient in the body",
+    "excess of nutrients",
+    "healthy balance",
+    "a type of ion"
+   ],
+   "correctIndex": 0,
+   "back": "lack of a nutrient in the body",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dissolved in cytoplasm”?",
+   "options": [
+    "ions in solid bone only",
+    "ions in the air",
+    "ions present in the cell’s liquid",
+    "ions in the root cap only"
+   ],
+   "correctIndex": 2,
+   "back": "ions present in the cell’s liquid",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogen bond”?",
+   "options": [
+    "a strong metal bond",
+    "a sugar bond",
+    "a weak attraction between water molecules",
+    "a DNA bond"
+   ],
+   "correctIndex": 2,
+   "back": "a weak attraction between water molecules",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “high specific heat” in water?",
+   "options": [
+    "water is a gas",
+    "water resists temperature changes",
+    "water heats quickly",
+    "water has no heat"
+   ],
+   "correctIndex": 1,
+   "back": "water resists temperature changes",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transpiration” in water properties?",
+   "options": [
+    "loss of water vapour from leaves, aided by water properties",
+    "production of pollen",
+    "absorption of light",
+    "storage of starch"
+   ],
+   "correctIndex": 0,
+   "back": "loss of water vapour from leaves, aided by water properties",
+   "explanation": "Activity 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chloride ion”?",
+   "options": [
+    "a sugar",
+    "a negatively charged ion important for body fluids",
+    "a positively charged metal",
+    "a protein"
+   ],
+   "correctIndex": 1,
+   "back": "a negatively charged ion important for body fluids",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phosphate ion”?",
+   "options": [
+    "a vitamin",
+    "a fat",
+    "a sugar",
+    "a negatively charged ion in bones and nucleic acids"
+   ],
+   "correctIndex": 3,
+   "back": "a negatively charged ion in bones and nucleic acids",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “copper ion”?",
+   "options": [
+    "a sugar",
+    "a common food",
+    "a fat",
+    "a metal ion needed in small amounts"
+   ],
+   "correctIndex": 3,
+   "back": "a metal ion needed in small amounts",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is needed to make bones and teeth strong?",
+   "options": [
+    "iodine",
+    "calcium",
+    "chloride",
+    "copper"
+   ],
+   "correctIndex": 1,
+   "back": "calcium",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is needed to make haemoglobin?",
+   "options": [
+    "chloride",
+    "iodine",
+    "calcium",
+    "iron"
+   ],
+   "correctIndex": 3,
+   "back": "iron",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is needed for thyroid hormone?",
+   "options": [
+    "sodium",
+    "iron",
+    "copper",
+    "iodine"
+   ],
+   "correctIndex": 3,
+   "back": "iodine",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is important in body fluids and nerves?",
+   "options": [
+    "copper",
+    "iron",
+    "iodine",
+    "sodium"
+   ],
+   "correctIndex": 3,
+   "back": "sodium",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is important for energy transfer and DNA?",
+   "options": [
+    "iodine",
+    "sodium",
+    "phosphate",
+    "iron"
+   ],
+   "correctIndex": 2,
+   "back": "phosphate",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion occurs in stomach acid?",
+   "options": [
+    "copper",
+    "calcium",
+    "iodine",
+    "chloride"
+   ],
+   "correctIndex": 3,
+   "back": "chloride",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is a copper-containing nutrient?",
+   "options": [
+    "phosphate ion",
+    "chloride ion",
+    "copper ion",
+    "sodium ion"
+   ],
+   "correctIndex": 2,
+   "back": "copper ion",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dietary sources of iodine include:",
+   "options": [
+    "white paper",
+    "iodised salt and seafood",
+    "pure oil",
+    "pure sugar"
+   ],
+   "correctIndex": 1,
+   "back": "iodised salt and seafood",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Iron ions are needed for haemoglobin.",
+   "back": "True",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calcium is needed for strong bones.",
+   "back": "True",
+   "explanation": "Section 3.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inorganic ions are always neutral.",
+   "back": "False",
+   "explanation": "They are charged.",
+   "difficulty": "easy"
+  }
+ ]
+}

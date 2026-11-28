@@ -1,0 +1,569 @@
+{
+ "summary": "Two liquids are miscible when they mix to form a solution and immiscible when they do not. Similar polarity favours miscibility: grain alcohol mixes with water, while oil (nonpolar) does not. Hydrogen bonds, dipole interactions and induced-dipole forces help explain the physical differences in examples such as H₂O and H₂S.",
+ "keyPoints": [
+  "Miscible: mix in all proportions (similar polarity).",
+  "Immiscible: separate phases (dissimilar polarity).",
+  "Solvent is the liquid in higher concentration.",
+  "Hydrogen bonds explain H₂O’s high boiling point."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Liquids can dissolve in other liquids too. This section defines miscibility and gives examples, plus the forces that explain the differences."
+  },
+  {
+   "heading": "Miscible and immiscible",
+   "body": "Two liquids are miscible if they mix to form a solution, and immiscible if they do not. Grain alcohol (ethanol) is polar and mixes with water. Oil is nonpolar and does not mix with water."
+  },
+  {
+   "heading": "Solute and solvent",
+   "body": "The liquid in lower concentration is the solute; the one in higher concentration is the solvent."
+  },
+  {
+   "heading": "Examples from the exercise",
+   "body": "Water and grain alcohol: miscible. Water and oil: immiscible. Water and honey: miscible. Water and petrol: immiscible. Gasoline and naphtha: miscible."
+  },
+  {
+   "heading": "Intermolecular forces (Exercise 2.3)",
+   "body": "Water mainly has hydrogen bonds. Induced-dipole forces grow with the size of the atom: Kr > Ar > Ne > He. H₂O is a liquid while H₂S is a gas at room temperature because hydrogen bonding holds water molecules together strongly."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking all liquids are miscible. 2. Confusing the solute and solvent in liquid pairs. 3. Forgetting hydrogen bonding when explaining water’s properties."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Liquids that mix in all proportions are called:",
+   "options": [
+    "Insoluble",
+    "Heterogeneous",
+    "Miscible",
+    "Immiscible"
+   ],
+   "correctIndex": 2,
+   "back": "Miscible",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Liquids that do not mix are called:",
+   "options": [
+    "Soluble",
+    "Homogeneous",
+    "Miscible",
+    "Immiscible"
+   ],
+   "correctIndex": 3,
+   "back": "Immiscible",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Grain alcohol (ethanol) and water are:",
+   "options": [
+    "Insoluble",
+    "Miscible",
+    "Heterogeneous",
+    "Immiscible"
+   ],
+   "correctIndex": 1,
+   "back": "Miscible",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oil and water are immiscible because:",
+   "options": [
+    "Oil is nonpolar and water is polar",
+    "Oil is polar",
+    "Both are ionic",
+    "Water is nonpolar"
+   ],
+   "correctIndex": 0,
+   "back": "Oil is nonpolar and water is polar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water and honey are:",
+   "options": [
+    "Miscible",
+    "Insoluble",
+    "Immiscible",
+    "Heterogeneous"
+   ],
+   "correctIndex": 0,
+   "back": "Miscible",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water and petrol are:",
+   "options": [
+    "Homogeneous",
+    "Soluble",
+    "Immiscible",
+    "Miscible"
+   ],
+   "correctIndex": 2,
+   "back": "Immiscible",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gasoline and naphtha are:",
+   "options": [
+    "Immiscible",
+    "Insoluble",
+    "Miscible (both nonpolar hydrocarbons)",
+    "Polar"
+   ],
+   "correctIndex": 2,
+   "back": "Miscible (both nonpolar hydrocarbons)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a liquid solution, the solvent is:",
+   "options": [
+    "Always water",
+    "The liquid in higher concentration",
+    "Always the gas",
+    "The liquid in lower concentration"
+   ],
+   "correctIndex": 1,
+   "back": "The liquid in higher concentration",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a liquid solution, the solute is:",
+   "options": [
+    "The liquid in higher concentration",
+    "Always water",
+    "Always the solid",
+    "The liquid in lower concentration"
+   ],
+   "correctIndex": 3,
+   "back": "The liquid in lower concentration",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species forms hydrogen bonds with water?",
+   "options": [
+    "Molecules with –OH or N–H groups",
+    "Benzene",
+    "Hexane",
+    "CCl₄"
+   ],
+   "correctIndex": 0,
+   "back": "Molecules with –OH or N–H groups",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water molecules predominantly form which interaction?",
+   "options": [
+    "Ion-dipole only",
+    "Hydrogen bonds",
+    "No interaction",
+    "Van der Waals only"
+   ],
+   "correctIndex": 1,
+   "back": "Hydrogen bonds",
+   "explanation": "Exercise 2.3 question 1 (hydrogen bond).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which has the highest induced-dipole interactions among He, Ne, Ar and Kr?",
+   "options": [
+    "Kr",
+    "Ne",
+    "He",
+    "Ar"
+   ],
+   "correctIndex": 0,
+   "back": "Kr",
+   "explanation": "Larger, more polarisable atoms have stronger induced-dipole forces.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "H₂O is a liquid while H₂S is a gas at room temperature because:",
+   "options": [
+    "H₂O forms hydrogen bonds, which H₂S does not",
+    "H₂O is a gas",
+    "H₂S is ionic",
+    "H₂O is heavier"
+   ],
+   "correctIndex": 0,
+   "back": "H₂O forms hydrogen bonds, which H₂S does not",
+   "explanation": "Exercise 2.3 question 3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair shows the highest hydrogen-bonding interaction?",
+   "options": [
+    "Iodine with iodine",
+    "Hexane with hexane",
+    "CCl₄ with CCl₄",
+    "Water with water"
+   ],
+   "correctIndex": 3,
+   "back": "Water with water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Miscibility depends on:",
+   "options": [
+    "Similar polarity of the liquids",
+    "Temperature only",
+    "Colour only",
+    "Mass only"
+   ],
+   "correctIndex": 0,
+   "back": "Similar polarity of the liquids",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water and grain alcohol are miscible.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oil and water are miscible.",
+   "back": "False",
+   "explanation": "They are immiscible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water and honey are miscible.",
+   "back": "True",
+   "explanation": "Section 2.2.4 classification.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water and petrol are immiscible.",
+   "back": "True",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gasoline and naphtha are miscible.",
+   "back": "True",
+   "explanation": "Section 2.2.4 classification.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two liquids that mix to form a solution are ______.",
+   "back": "miscible",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Liquids that do not mix are ______.",
+   "back": "immiscible",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In liquid solutions, the liquid in higher concentration is the ______.",
+   "back": "solvent",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define miscible and immiscible with examples.",
+   "back": "Miscible: mix in all proportions (water and alcohol). Immiscible: do not mix (oil and water).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is oil immiscible with water?",
+   "back": "Oil is nonpolar and water is polar, so their intermolecular forces are dissimilar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why H₂O is a liquid and H₂S a gas at room temperature.",
+   "back": "Hydrogen bonding between H₂O molecules holds them together strongly; H₂S lacks hydrogen bonds, so its molecules are held weakly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify the pair water and honey.",
+   "back": "Miscible.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which forces exist between HBr and H₂S?",
+   "back": "Dipole-dipole and London dispersion forces, since both are polar molecules.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does miscible mean?",
+   "back": "Able to mix in all proportions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does immiscible mean?",
+   "back": "Unable to mix.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which intermolecular force dominates water?",
+   "back": "Hydrogen bonds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which noble gas has the largest induced-dipole forces in the list?",
+   "back": "Krypton (Kr).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What makes oil and water immiscible?",
+   "back": "Different polarity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair mixes with water (both miscible)?",
+   "options": [
+    "Petrol and water",
+    "Ethanol and honey",
+    "Oil and water",
+    "Hexane and water"
+   ],
+   "correctIndex": 1,
+   "back": "Ethanol and honey",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is immiscible with water?",
+   "options": [
+    "Hexane",
+    "Tej and water",
+    "Honey and water",
+    "Ethanol and water"
+   ],
+   "correctIndex": 0,
+   "back": "Hexane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tej and water are often classed as miscible.",
+   "back": "True",
+   "explanation": "Section 2.2.4 classification.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an example of an immiscible pair?",
+   "back": "Oil and water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is immiscible with water?",
+   "options": [
+    "Ethanol",
+    "Oil",
+    "Honey",
+    "Tej"
+   ],
+   "correctIndex": 1,
+   "back": "Oil",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these mixes with water in all proportions?",
+   "options": [
+    "Ethanol",
+    "Oil",
+    "Petrol",
+    "Hexane"
+   ],
+   "correctIndex": 0,
+   "back": "Ethanol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two liquids of similar polarity are usually:",
+   "options": [
+    "Miscible",
+    "Insoluble",
+    "Immiscible",
+    "Heterogeneous"
+   ],
+   "correctIndex": 0,
+   "back": "Miscible",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two liquids of very different polarity are usually:",
+   "options": [
+    "Immiscible",
+    "Miscible",
+    "Soluble",
+    "Homogeneous"
+   ],
+   "correctIndex": 0,
+   "back": "Immiscible",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanol is a polar covalent molecule with the –OH group. It mixes with water because:",
+   "options": [
+    "Both are nonpolar",
+    "Ethanol is a gas",
+    "Both are ionic",
+    "Both are polar and can hydrogen bond"
+   ],
+   "correctIndex": 3,
+   "back": "Both are polar and can hydrogen bond",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Miscibility of water with honey relates to:",
+   "options": [
+    "Honey being a gas",
+    "Honey’s polar sugar and hydrogen-bonding groups",
+    "Honey being a metal",
+    "Honey being nonpolar"
+   ],
+   "correctIndex": 1,
+   "back": "Honey’s polar sugar and hydrogen-bonding groups",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Induced-dipole forces are stronger for:",
+   "options": [
+    "Larger atoms with more electrons",
+    "Smaller atoms",
+    "Ions only",
+    "Water only"
+   ],
+   "correctIndex": 0,
+   "back": "Larger atoms with more electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogen bonding requires hydrogen bonded to:",
+   "options": [
+    "A small, electronegative atom such as O, N or F",
+    "A metal",
+    "Chlorine only",
+    "Carbon"
+   ],
+   "correctIndex": 0,
+   "back": "A small, electronegative atom such as O, N or F",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has hydrogen bonds with water?",
+   "options": [
+    "Ethanol (–OH group)",
+    "CCl₄",
+    "Hexane",
+    "Benzene"
+   ],
+   "correctIndex": 0,
+   "back": "Ethanol (–OH group)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "All liquids mix with water.",
+   "back": "False",
+   "explanation": "Many do not mix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oil is a polar liquid.",
+   "back": "False",
+   "explanation": "Oil is nonpolar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water and grain alcohol form a solution.",
+   "back": "True",
+   "explanation": "Miscible liquids form solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Liquids that mix in all proportions are called ______.",
+   "back": "miscible",
+   "explanation": "Section 2.2.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

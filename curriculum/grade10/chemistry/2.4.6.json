@@ -1,0 +1,572 @@
+{
+ "summary": "Concentration units are intrinsic ratios, so they can be interconverted with their definitions. A 5% (v/v) solution has 5 mL solute per 100 mL solution; 5 ppm means 5 g per 10⁶ g; 5 ppb means 5 g per 10⁹ g. Converting mole fraction to molality uses a basis of moles and the solvent mass (Example 2.14: 9.8 m).",
+ "keyPoints": [
+  "Intrinsic ratios: any volume gives the same concentration.",
+  "ppm = 10⁻⁶; ppb = 10⁻⁹ (mass ratio).",
+  "Mole fraction → molality via solvent mass.",
+  "Molarity → molality needs density."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Converting between the different concentration units, so any measure can be expressed in another."
+  },
+  {
+   "heading": "Intrinsic units",
+   "body": "A 5% (v/v) ethanol solution has 5 mL ethanol per 100 mL solution however much is taken. 5 ppm glucose is 5 g per 10⁶ g of solution; 5 ppb is 5 g per 10⁹ g."
+  },
+  {
+   "heading": "Volume-based conversions",
+   "body": "For % (v/v) with mL of solute, convert volume to mass using density, then moles using molar mass. Convert mL of solution to litres for molarity."
+  },
+  {
+   "heading": "Example 2.14",
+   "body": "Mole fractions: glucose 0.150, water 0.850. Take 0.15 mol glucose and 0.85 mol water. Water mass = 0.85 × 18 = 15.3 g = 0.0153 kg. Molality = 0.15/0.0153 = 9.8 m."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting density when converting volume to mass. 2. Using 1 kg per L incorrectly for concentrated solutions. 3. Mixing up ppm (mass) and percent (ratio)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Converting 5% (v/v) ethanol gives:",
+   "options": [
+    "5 g per 100 mL",
+    "5 mol per L",
+    "5 g per L",
+    "5 mL ethanol per 100 mL solution"
+   ],
+   "correctIndex": 3,
+   "back": "5 mL ethanol per 100 mL solution",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "5 ppm glucose means:",
+   "options": [
+    "5 g per litre",
+    "5 g glucose per 10⁶ g of solution",
+    "5 mg per litre only",
+    "5 g per 10⁹ g"
+   ],
+   "correctIndex": 1,
+   "back": "5 g glucose per 10⁶ g of solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "5 ppb glucose means:",
+   "options": [
+    "5 g glucose per 10⁹ g of solution",
+    "5 μg per litre",
+    "5 g per kg only",
+    "5 g per 10⁶ g"
+   ],
+   "correctIndex": 0,
+   "back": "5 g glucose per 10⁹ g of solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Concentration units are interconvertible because they are:",
+   "options": [
+    "Random",
+    "Variable with volume",
+    "Measured in grams only",
+    "Intrinsic, so the ratio is the same regardless of volume taken"
+   ],
+   "correctIndex": 3,
+   "back": "Intrinsic, so the ratio is the same regardless of volume taken",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a % (v/v) solution, converting mL of solute to moles requires:",
+   "options": [
+    "Nothing else",
+    "Only the mass",
+    "Only the volume",
+    "Density to convert volume to mass, then molar mass"
+   ],
+   "correctIndex": 3,
+   "back": "Density to convert volume to mass, then molar mass",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.14: mole fractions 0.150 glucose and 0.850 water give molality:",
+   "options": [
+    "0.15 m",
+    "9.8 m",
+    "15 m",
+    "1.5 m"
+   ],
+   "correctIndex": 1,
+   "back": "9.8 m",
+   "explanation": "Use 0.15 mol glucose and 0.85 mol water: 0.85 × 18 g = 15.3 g = 0.0153 kg; 0.15/0.0153 = 9.8 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting mole fraction to molality uses:",
+   "options": [
+    "A chosen basis of moles, then the solvent mass in kg",
+    "Nothing",
+    "Only the density",
+    "Only the volume"
+   ],
+   "correctIndex": 0,
+   "back": "A chosen basis of moles, then the solvent mass in kg",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.14, the mass of 0.85 mol water is:",
+   "options": [
+    "18 g",
+    "1.53 g",
+    "15.3 g",
+    "0.85 g"
+   ],
+   "correctIndex": 2,
+   "back": "15.3 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5% (w/v) solution contains:",
+   "options": [
+    "5 g per 100 g",
+    "5 mol per L",
+    "5 mL per 100 mL",
+    "5 g per 100 mL"
+   ],
+   "correctIndex": 3,
+   "back": "5 g per 100 mL",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 M solution of NaCl in water, approximately, has molality:",
+   "options": [
+    "58.5 m",
+    "About 1 m (dilute aqueous)",
+    "10 m",
+    "0.1 m"
+   ],
+   "correctIndex": 1,
+   "back": "About 1 m (dilute aqueous)",
+   "explanation": "Approximate; molarity and molality are close for dilute solutions.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting ppm to percent: 10 000 ppm equals:",
+   "options": [
+    "1%",
+    "100%",
+    "10%",
+    "0.1%"
+   ],
+   "correctIndex": 0,
+   "back": "1%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting 1% to ppm gives:",
+   "options": [
+    "10 000 ppm",
+    "1 ppm",
+    "100 ppm",
+    "1000 ppm"
+   ],
+   "correctIndex": 0,
+   "back": "10 000 ppm",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2% (w/w) solution in grams per 100 g is:",
+   "options": [
+    "2 g solute per 100 g solution",
+    "2 mol per L",
+    "2 g per 100 mL",
+    "2 g per litre"
+   ],
+   "correctIndex": 0,
+   "back": "2 g solute per 100 g solution",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity to molality needs:",
+   "options": [
+    "Nothing",
+    "Only the molar mass",
+    "Only the colour",
+    "Density of the solution (to convert volume to mass)"
+   ],
+   "correctIndex": 3,
+   "back": "Density of the solution (to convert volume to mass)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.5 M NaCl solution (density 1.0 g/mL, molar mass 58.5): mass of solution per litre is about:",
+   "options": [
+    "58.5 g",
+    "0.5 g",
+    "500 g",
+    "1000 g"
+   ],
+   "correctIndex": 3,
+   "back": "1000 g",
+   "explanation": "Density ≈ 1 g/mL, so 1 L ≈ 1000 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Converting 1 mol/kg of solution to percent: the ratio requires:",
+   "options": [
+    "Only colour",
+    "Molar mass and the masses involved",
+    "Only volume",
+    "Nothing"
+   ],
+   "correctIndex": 1,
+   "back": "Molar mass and the masses involved",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Concentration units can be converted using their definitions.",
+   "back": "True",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The percent (v/v) of a solution is independent of the volume taken.",
+   "back": "True",
+   "explanation": "Intrinsic ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fraction is converted to molality using solvent moles and mass.",
+   "back": "True",
+   "explanation": "Example 2.14.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "5 ppb equals 5 μg per kg of solution.",
+   "back": "True",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "5% (v/v) ethanol means ______ mL of ethanol per 100 mL.",
+   "back": "5",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "5 ppm glucose means 5 g per ______ g of solution.",
+   "back": "10⁶",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molality from mole fraction 0.150 glucose is about ______ m.",
+   "back": "9.8",
+   "explanation": "Example 2.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why percent (v/v) is intrinsic.",
+   "back": "A fixed fraction of solute per solution volume holds for any volume taken, so the ratio stays the same.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 5 ppm glucose to a mass per litre of dilute solution.",
+   "back": "About 5 mg per litre, assuming a density of 1 kg/L.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Outline the steps to convert mole fractions to molality.",
+   "back": "Assume a basis of moles; convert solvent moles to kg using molar mass; divide solute moles by solvent kg.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption makes ppm ≈ mg/L for dilute solutions?",
+   "back": "Density of the solution is close to 1 kg/L (water).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are concentration interconversions simple?",
+   "back": "Because the units are intrinsic ratios, so a definition-based conversion is enough.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 5 ppm?",
+   "back": "5 g per 10⁶ g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 5 ppb?",
+   "back": "5 g per 10⁹ g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molality in Example 2.14?",
+   "back": "9.8 m.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does 5% (v/v) mean?",
+   "back": "5 mL solute per 100 mL solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do you need to convert mL to mol?",
+   "back": "Density and molar mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "5% (v/v) acetic acid in 250 mL contains:",
+   "options": [
+    "50 mL",
+    "2.5 mL",
+    "5 mL",
+    "12.5 mL acetic acid"
+   ],
+   "correctIndex": 3,
+   "back": "12.5 mL acetic acid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 10% (w/v) solution contains 10 g per 100 mL.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How much solute in 250 mL of 5% (v/v)?",
+   "back": "12.5 mL.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "10% (w/v) solution in 500 mL contains:",
+   "options": [
+    "100 g",
+    "50 g solute",
+    "5 g",
+    "10 g"
+   ],
+   "correctIndex": 1,
+   "back": "50 g solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "2% (v/v) solution in 250 mL contains:",
+   "options": [
+    "5 mL solute",
+    "0.5 mL",
+    "50 mL",
+    "2 mL"
+   ],
+   "correctIndex": 0,
+   "back": "5 mL solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "0.9% (w/v) NaCl in 1 L contains:",
+   "options": [
+    "0.09 g",
+    "9 g NaCl",
+    "90 g",
+    "0.9 g"
+   ],
+   "correctIndex": 1,
+   "back": "9 g NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1 ppm equals how many mg per kg?",
+   "options": [
+    "1 mg per kg",
+    "1 g per kg",
+    "1 kg per kg",
+    "1 μg per kg"
+   ],
+   "correctIndex": 0,
+   "back": "1 mg per kg",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "100 ppm equals:",
+   "options": [
+    "0.01%",
+    "1%",
+    "0.1%",
+    "10%"
+   ],
+   "correctIndex": 0,
+   "back": "0.01%",
+   "explanation": "100 ppm = 100 × 10⁻⁶ = 10⁻⁴ = 0.01%.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "0.5% (w/w) equals how many ppm?",
+   "options": [
+    "50 ppm",
+    "500 ppm",
+    "5 ppm",
+    "5000 ppm"
+   ],
+   "correctIndex": 3,
+   "back": "5000 ppm",
+   "explanation": "0.5% = 0.005 = 5000 × 10⁻⁶.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 25% (w/w) solution of 80 g contains:",
+   "options": [
+    "25 g solute",
+    "80 g solute",
+    "20 g solute",
+    "5 g solute"
+   ],
+   "correctIndex": 2,
+   "back": "20 g solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3.5% (w/v) solution in 2 L contains:",
+   "options": [
+    "3.5 g",
+    "70 g solute",
+    "7 g",
+    "35 g"
+   ],
+   "correctIndex": 1,
+   "back": "70 g solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A mole fraction of 0.2 corresponds to mole percent:",
+   "options": [
+    "0.2%",
+    "200%",
+    "20%",
+    "2%"
+   ],
+   "correctIndex": 2,
+   "back": "20%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molality from 2 mol solute in 4 kg solvent is:",
+   "options": [
+    "0.5 m",
+    "4 m",
+    "8 m",
+    "2 m"
+   ],
+   "correctIndex": 0,
+   "back": "0.5 m",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A given percent (v/v) of solution is unchanged by taking a larger volume.",
+   "back": "True",
+   "explanation": "Intrinsic ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ppm conversions are unaffected by solution density in dilute cases.",
+   "back": "True",
+   "explanation": "Approximation with density near 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "100 ppm equals ______ %.",
+   "back": "0.01",
+   "explanation": "Section 2.4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 1% in ppm?",
+   "back": "10 000 ppm.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "summary": "Logic gates and logic circuits. A signal is a time-varying voltage, current or electromagnetic wave carrying information. An analogue signal varies continuously; a digital signal takes discrete values, usually two: low (0, near ground) and high (1, near the supply voltage). Computers turn pictures, music and text into strings of 0s and 1s. Logic gates act on binary inputs: AND gives 1 only when all inputs are 1; OR gives 1 when any input is 1; NOT inverts the input; NAND and NOR are inverted AND and OR; XOR gives 1 when inputs differ. Truth tables list outputs for all input combinations. Positive logic: high = 1.",
+ "keyPoints": [
+  "Analogue: continuous; digital: discrete (0 and 1).",
+  "AND: 1 only if both inputs are 1.",
+  "OR: 1 if at least one input is 1.",
+  "NOT: inverts; NAND/NOR are inverted AND/OR."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Logic gates and logic circuits. A signal is a time-varying voltage, current or electromagnetic wave carrying information. An analogue signal varies continuously; a digital signal takes discrete values, usually two: low (0, near ground) and high (1, near the supply voltage). Computers turn pictures, music and text into strings of 0s and 1s. Logic gates act on binary inputs: AND gives 1 only when all inputs are 1; OR gives 1 when any input is 1; NOT inverts the input; NAND and NOR are inverted AND and OR; XOR gives 1 when inputs differ. Truth tables list outputs for all input combinations. Positive logic: high = 1."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An analogue signal is:",
+   "options": [
+    "continuous and smoothly varying",
+    "always zero",
+    "discrete 0 and 1 values",
+    "a magnet"
+   ],
+   "correctIndex": 0,
+   "back": "continuous and smoothly varying",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A digital signal takes:",
+   "options": [
+    "discrete values, usually 0 or 1",
+    "any continuous value only",
+    "only heat values",
+    "only negative values"
+   ],
+   "correctIndex": 0,
+   "back": "discrete values, usually 0 or 1",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In binary logic, the low voltage level is written as:",
+   "options": [
+    "0",
+    "½",
+    "2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In binary logic, the high voltage level is written as:",
+   "options": [
+    "1",
+    "2",
+    "½",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pictures, music and text can be represented as:",
+   "options": [
+    "magnets",
+    "heat maps",
+    "strings of 0s and 1s",
+    "analogue sine waves only"
+   ],
+   "correctIndex": 2,
+   "back": "strings of 0s and 1s",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An AND gate gives output 1 when:",
+   "options": [
+    "neither input is 1",
+    "either input is 1",
+    "the inputs are different",
+    "both inputs are 1"
+   ],
+   "correctIndex": 3,
+   "back": "both inputs are 1",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An OR gate gives output 1 when:",
+   "options": [
+    "both inputs are 0",
+    "inputs are equal",
+    "both inputs are 1 only",
+    "at least one input is 1"
+   ],
+   "correctIndex": 3,
+   "back": "at least one input is 1",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A NOT gate:",
+   "options": [
+    "inverts its input",
+    "stores inputs",
+    "adds inputs",
+    "copies its input"
+   ],
+   "correctIndex": 0,
+   "back": "inverts its input",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A NAND gate is:",
+   "options": [
+    "an XOR gate",
+    "an AND gate followed by a NOT",
+    "a NOT gate followed by an OR",
+    "an OR gate followed by a NOT"
+   ],
+   "correctIndex": 1,
+   "back": "an AND gate followed by a NOT",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A NOR gate is:",
+   "options": [
+    "an OR gate followed by a NOT",
+    "an AND gate followed by a NOT",
+    "a NOT only",
+    "an XOR gate"
+   ],
+   "correctIndex": 0,
+   "back": "an OR gate followed by a NOT",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An XOR gate gives output 1 when:",
+   "options": [
+    "both inputs are 1",
+    "both inputs are 0",
+    "the inputs are different",
+    "the inputs are equal"
+   ],
+   "correctIndex": 2,
+   "back": "the inputs are different",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "AND gate truth table with inputs (1,1) gives:",
+   "options": [
+    "1",
+    "undefined",
+    "0",
+    "1 only if one input is 0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Truth table for AND.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "AND gate truth table with inputs (1,0) gives:",
+   "options": [
+    "undefined",
+    "2",
+    "1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Truth table for AND.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "OR gate truth table with inputs (0,0) gives:",
+   "options": [
+    "undefined",
+    "1",
+    "0",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Truth table for OR.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "OR gate truth table with inputs (1,0) gives:",
+   "options": [
+    "2",
+    "0",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Truth table for OR.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NOT gate with input 1 gives:",
+   "options": [
+    "1",
+    "2",
+    "undefined",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Truth table for NOT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NAND gate with inputs (1,1) gives:",
+   "options": [
+    "undefined",
+    "2",
+    "1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Truth table for NAND.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "NOR gate with inputs (0,0) gives:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "undefined"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Truth table for NOR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "XOR gate with inputs (1,1) gives:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "undefined"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Truth table for XOR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A truth table for two inputs has how many rows?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "8"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A truth table for three inputs has how many rows?",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Positive logic means:",
+   "options": [
+    "low voltage is logic 1 only",
+    "high voltage is logic 1",
+    "high voltage is logic 0",
+    "logic does not exist"
+   ],
+   "correctIndex": 1,
+   "back": "high voltage is logic 1",
+   "explanation": "Section 5.6 (positive and negative logic).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “binary signal”?",
+   "options": [
+    "signal with two valid values",
+    "signal with infinite values",
+    "signal only in sound",
+    "signal with no values"
+   ],
+   "correctIndex": 0,
+   "back": "signal with two valid values",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ground”?",
+   "options": [
+    "supply voltage",
+    "peak voltage",
+    "high voltage",
+    "reference voltage near zero volts"
+   ],
+   "correctIndex": 3,
+   "back": "reference voltage near zero volts",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “supply voltage level”?",
+   "options": [
+    "voltage near the logic high value",
+    "voltage near 0.5 V",
+    "voltage near zero",
+    "voltage near infinity"
+   ],
+   "correctIndex": 0,
+   "back": "voltage near the logic high value",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “logic gate”?",
+   "options": [
+    "device producing light only",
+    "device amplifying sound only",
+    "circuit performing a logical operation",
+    "device storing charge only"
+   ],
+   "correctIndex": 2,
+   "back": "circuit performing a logical operation",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “truth table”?",
+   "options": [
+    "table listing outputs for all input combinations",
+    "table listing prices",
+    "table listing masses",
+    "table listing distances"
+   ],
+   "correctIndex": 0,
+   "back": "table listing outputs for all input combinations",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “analog switch circuit”?",
+   "options": [
+    "circuit producing heat only",
+    "circuit producing sound only",
+    "circuit using transistors to implement gates",
+    "circuit storing data only"
+   ],
+   "correctIndex": 2,
+   "back": "circuit using transistors to implement gates",
+   "explanation": "Section 5.6 (learning outcome).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compact disc data”?",
+   "options": [
+    "digital data encoded as 0s and 1s",
+    "magnetic tape",
+    "paper prints",
+    "analogue grooves only"
+   ],
+   "correctIndex": 0,
+   "back": "digital data encoded as 0s and 1s",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sinusoidal analogue signal 0 to 5 V”?",
+   "options": [
+    "a steady DC",
+    "a digital pulse train",
+    "a random signal",
+    "a continuous voltage varying in a smooth wave"
+   ],
+   "correctIndex": 3,
+   "back": "a continuous voltage varying in a smooth wave",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mathematics with 0s and 1s”?",
+   "options": [
+    "geometry only",
+    "decimal arithmetic only",
+    "calculus only",
+    "binary arithmetic performed by computers"
+   ],
+   "correctIndex": 3,
+   "back": "binary arithmetic performed by computers",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A digital signal can take any value between 0 and 5 V.",
+   "back": "False",
+   "explanation": "It takes discrete values, typically 0 or 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An AND gate outputs 1 when both inputs are 1.",
+   "back": "True",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A NOT gate outputs the same value as its input.",
+   "back": "False",
+   "explanation": "It inverts the input.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An XOR gate outputs 1 for equal inputs.",
+   "back": "False",
+   "explanation": "It outputs 1 for different inputs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pictures can be stored as strings of 0s and 1s.",
+   "back": "True",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A NOT gate ______ its input.",
+   "back": "inverts",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The high level in binary logic is written as ______.",
+   "back": "1",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An OR gate gives 1 when at least one input is ______.",
+   "back": "1",
+   "explanation": "Section 5.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a digital signal?",
+   "back": "a signal representing data as discrete values, usually 0 or 1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an analogue signal?",
+   "back": "a continuous signal that varies smoothly with time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the truth table output of an AND gate for inputs 1 and 0.",
+   "back": "0",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the truth table output of an OR gate for inputs 0 and 0.",
+   "back": "0",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a binary signal in a computer.",
+   "back": "a 0 or 1 voltage level (or any valid example).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The truth table of a NOT gate has how many rows?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Section 5.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "AND gate with inputs (0,1) outputs:",
+   "options": [
+    "undefined",
+    "2",
+    "0",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Truth table AND.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "OR gate with inputs (0,1) outputs:",
+   "options": [
+    "2",
+    "undefined",
+    "0",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Truth table OR.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NOT gate with input 0 outputs:",
+   "options": [
+    "undefined",
+    "0",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Truth table NOT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "XOR gate with inputs (0,1) outputs:",
+   "options": [
+    "1",
+    "undefined",
+    "2",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Truth table XOR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "NAND gate with inputs (0,1) outputs:",
+   "options": [
+    "1",
+    "undefined",
+    "2",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Truth table NAND.",
+   "difficulty": "medium"
+  }
+ ]
+}

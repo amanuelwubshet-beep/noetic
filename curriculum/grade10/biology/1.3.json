@@ -1,0 +1,593 @@
+{
+ "summary": "Major discoveries that revolutionised biology and biological branches important to other sciences. The book names key applied areas: biotechnology (using living organisms or their products for human welfare, including genetic manipulation), bioinformatics (acquisition, storage and analysis of biological data such as DNA and amino acid sequences), genetic engineering (extracting or synthesising genes and inserting them into organisms), biomedical engineering, environmental management, and forensic science (DNA fingerprints and blood typing in law). Discoveries include Aristotle’s classification (the “Ladder of Life”), Galen’s work on arteries and veins and on the larynx, Louis Pasteur’s germ theory (1860s), Watson and Crick’s double helix (1962, Nobel Prize) and Wilmut and Campbell cloning Dolly the sheep from a single adult cell (1996).",
+ "keyPoints": [
+  "Biotechnology uses living organisms for human welfare.",
+  "Bioinformatics analyses biological data such as DNA sequences.",
+  "Genetic engineering inserts selected genes into organisms.",
+  "Pasteur linked microbes to disease (germ theory).",
+  "Watson and Crick described the DNA double helix (1962).",
+  "Dolly the sheep was cloned by nuclear transfer (1996)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Major discoveries that revolutionised biology and biological branches important to other sciences. The book names key applied areas: biotechnology (using living organisms or their products for human welfare, including genetic manipulation), bioinformatics (acquisition, storage and analysis of biological data such as DNA and amino acid sequences), genetic engineering (extracting or synthesising genes and inserting them into organisms), biomedical engineering, environmental management, and forensic science (DNA fingerprints and blood typing in law). Discoveries include Aristotle’s classification (the “Ladder of Life”), Galen’s work on arteries and veins and on the larynx, Louis Pasteur’s germ theory (1860s), Watson and Crick’s double helix (1962, Nobel Prize) and Wilmut and Campbell cloning Dolly the sheep from a single adult cell (1996)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Biotechnology is the use of living organisms or their products for:",
+   "options": [
+    "only mining",
+    "only weather forecasts",
+    "the welfare of humanity",
+    "only entertainment"
+   ],
+   "correctIndex": 2,
+   "back": "the welfare of humanity",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bioinformatics is concerned with:",
+   "options": [
+    "the design of bridges",
+    "the making of paper",
+    "the study of rocks",
+    "acquisition, storage, analysis and dissemination of biological data"
+   ],
+   "correctIndex": 3,
+   "back": "acquisition, storage, analysis and dissemination of biological data",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Genetic engineering involves:",
+   "options": [
+    "cooking genes",
+    "extracting or synthesising genes and inserting them into another organism",
+    "erasing organisms",
+    "burning genes"
+   ],
+   "correctIndex": 1,
+   "back": "extracting or synthesising genes and inserting them into another organism",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Forensic science applies biology to criminal and civil law through:",
+   "options": [
+    "DNA fingerprints and blood typing",
+    "musical notes",
+    "road signs",
+    "weather maps"
+   ],
+   "correctIndex": 0,
+   "back": "DNA fingerprints and blood typing",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biomedical engineering applies engineering principles to:",
+   "options": [
+    "painting",
+    "cooking",
+    "biology and medicine",
+    "sports"
+   ],
+   "correctIndex": 2,
+   "back": "biology and medicine",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Environmental management deals with:",
+   "options": [
+    "printing books",
+    "selling water",
+    "maintaining the balance of nature",
+    "building cities only"
+   ],
+   "correctIndex": 2,
+   "back": "maintaining the balance of nature",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Aristotle’s classification system was known as the:",
+   "options": [
+    "Ladder of Life",
+    "DNA Helix",
+    "Tree of Knowledge",
+    "Cell Wheel"
+   ],
+   "correctIndex": 0,
+   "back": "Ladder of Life",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Aristotle classified organisms partly by:",
+   "options": [
+    "their age only",
+    "the city they lived in",
+    "their colour only",
+    "their ability to move and their form as herbs, shrubs and trees"
+   ],
+   "correctIndex": 3,
+   "back": "their ability to move and their form as herbs, shrubs and trees",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Galen made important distinctions between:",
+   "options": [
+    "plants and fungi",
+    "veins and arteries",
+    "bones and muscles only",
+    "fish and birds"
+   ],
+   "correctIndex": 1,
+   "back": "veins and arteries",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Galen recognised that the larynx produces:",
+   "options": [
+    "voice",
+    "fat",
+    "blood",
+    "bone"
+   ],
+   "correctIndex": 0,
+   "back": "voice",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Louis Pasteur reported in the 1860s that:",
+   "options": [
+    "diseases cannot be treated",
+    "diseases come from the Sun",
+    "microscopic organisms cause certain diseases",
+    "diseases come from evil spirits only"
+   ],
+   "correctIndex": 2,
+   "back": "microscopic organisms cause certain diseases",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Watson and Crick are famous for discovering:",
+   "options": [
+    "the cell wall",
+    "photosynthesis",
+    "the microscope",
+    "the structure of DNA as a double helix"
+   ],
+   "correctIndex": 3,
+   "back": "the structure of DNA as a double helix",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Watson and Crick’s DNA discovery was made in:",
+   "options": [
+    "1831",
+    "1962",
+    "1996",
+    "1862"
+   ],
+   "correctIndex": 1,
+   "back": "1962",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Watson and Crick won:",
+   "options": [
+    "an Olympic medal",
+    "a football cup",
+    "an Oscar",
+    "the medical Nobel Prize"
+   ],
+   "correctIndex": 3,
+   "back": "the medical Nobel Prize",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dolly the sheep was cloned in:",
+   "options": [
+    "1962",
+    "1862",
+    "1884",
+    "1996"
+   ],
+   "correctIndex": 3,
+   "back": "1996",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dolly was cloned using:",
+   "options": [
+    "two sheep embryos only",
+    "a bacterial culture",
+    "a plant seed",
+    "a single adult sheep cell and nuclear transfer"
+   ],
+   "correctIndex": 3,
+   "back": "a single adult sheep cell and nuclear transfer",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dolly lived for about:",
+   "options": [
+    "six months",
+    "six years",
+    "six days",
+    "sixty years"
+   ],
+   "correctIndex": 1,
+   "back": "six years",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Antonie van Leeuwenhoek is renowned for his contributions to:",
+   "options": [
+    "microscopy",
+    "ecology",
+    "genetic engineering",
+    "cloning"
+   ],
+   "correctIndex": 0,
+   "back": "microscopy",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “major discovery”?",
+   "options": [
+    "a common daily event",
+    "a fact with no impact",
+    "a finding that changed how biology is understood",
+    "a random guess"
+   ],
+   "correctIndex": 2,
+   "back": "a finding that changed how biology is understood",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic engineering”?",
+   "options": [
+    "counting cells",
+    "studying rocks",
+    "measuring rainfall",
+    "changing an organism’s genes deliberately"
+   ],
+   "correctIndex": 3,
+   "back": "changing an organism’s genes deliberately",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bioinformatics”?",
+   "options": [
+    "making glass",
+    "using computers to analyse biology data",
+    "cooking with computers",
+    "building cars"
+   ],
+   "correctIndex": 1,
+   "back": "using computers to analyse biology data",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “double helix”?",
+   "options": [
+    "a bone shape",
+    "the twisted ladder structure of DNA",
+    "a cell membrane",
+    "a plant leaf shape"
+   ],
+   "correctIndex": 1,
+   "back": "the twisted ladder structure of DNA",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cloning”?",
+   "options": [
+    "making a genetically identical copy of an organism",
+    "destroying cells",
+    "growing rocks",
+    "mixing two species"
+   ],
+   "correctIndex": 0,
+   "back": "making a genetically identical copy of an organism",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “germ theory”?",
+   "options": [
+    "the idea that microbes cause disease",
+    "the idea that rocks cause disease",
+    "the idea that colour causes disease",
+    "the idea that weather causes disease"
+   ],
+   "correctIndex": 0,
+   "back": "the idea that microbes cause disease",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biotechnology can improve crops and animals.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics works only with rocks.",
+   "back": "False",
+   "explanation": "It works with biological data such as DNA.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Watson and Crick discovered the structure of DNA.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dolly was cloned from two sheep embryos.",
+   "back": "False",
+   "explanation": "It was cloned from a single adult sheep cell.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pasteur’s germ theory linked microbes to disease.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The DNA structure is a ______ helix.",
+   "back": "double",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Dolly the sheep was cloned in ______.",
+   "back": "1996",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Aristotle’s classification was known as the Ladder of ______.",
+   "back": "Life",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two applied areas of biology that the unit lists.",
+   "back": "biotechnology, bioinformatics, genetic engineering, biomedical engineering, environmental management, forensic science (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How did Pasteur change the understanding of disease?",
+   "back": "he showed that microscopic organisms cause certain diseases (germ theory).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What did Watson and Crick discover?",
+   "back": "the double-helix structure of DNA.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is biotechnology?",
+   "back": "the use of living organisms or their products for human welfare.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is bioinformatics?",
+   "back": "the analysis and storage of biological data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is genetic engineering?",
+   "back": "extracting or synthesising genes and inserting them into organisms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Watson and Crick’s model explains how DNA:",
+   "options": [
+    "stores light",
+    "replicates and passes on hereditary information",
+    "dissolves in water",
+    "turns into protein only"
+   ],
+   "correctIndex": 1,
+   "back": "replicates and passes on hereditary information",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The DNA structure is used in:",
+   "options": [
+    "disease diagnosis, treatment and forensics",
+    "weather forecasting only",
+    "textile weaving",
+    "road building"
+   ],
+   "correctIndex": 0,
+   "back": "disease diagnosis, treatment and forensics",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Wilmut and Campbell cloned Dolly using:",
+   "options": [
+    "grafting only",
+    "fermentation",
+    "nuclear transfer",
+    "pollination"
+   ],
+   "correctIndex": 2,
+   "back": "nuclear transfer",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biomedical engineering aims to improve:",
+   "options": [
+    "road safety",
+    "human health and health care",
+    "paper quality",
+    "weather patterns"
+   ],
+   "correctIndex": 1,
+   "back": "human health and health care",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Environmental management maintains:",
+   "options": [
+    "the price of fuel",
+    "the size of cities",
+    "the balance of nature",
+    "the sale of books"
+   ],
+   "correctIndex": 2,
+   "back": "the balance of nature",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bioinformatics uses computer programs to predict:",
+   "options": [
+    "the weather",
+    "the height of mountains",
+    "the three-dimensional shapes of proteins",
+    "the price of goods"
+   ],
+   "correctIndex": 2,
+   "back": "the three-dimensional shapes of proteins",
+   "explanation": "Section 1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Galen’s medical work covered:",
+   "options": [
+    "only mining",
+    "only astronomy",
+    "anatomy, pathology, physiology and neurology",
+    "only navigation"
+   ],
+   "correctIndex": 2,
+   "back": "anatomy, pathology, physiology and neurology",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Aristotle grouped plants as:",
+   "options": [
+    "herbs, shrubs and trees",
+    "rocks and minerals",
+    "fish, birds and mammals",
+    "bacteria, fungi and viruses"
+   ],
+   "correctIndex": 0,
+   "back": "herbs, shrubs and trees",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dolly cloning is perfect and ready for human application.",
+   "back": "False",
+   "explanation": "Cloning is still not perfect and not ready for humans.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cloning research continued after Dolly.",
+   "back": "True",
+   "explanation": "Section 1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Watson and Crick won the ______ Nobel Prize.",
+   "back": "medical",
+   "explanation": "Section 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two discoveries from 1.3 with their dates or people.",
+   "back": "Pasteur’s germ theory (1860s); Watson and Crick’s DNA structure (1962) (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

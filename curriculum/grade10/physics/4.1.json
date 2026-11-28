@@ -1,0 +1,559 @@
+{
+ "summary": "Electric charge comes in two kinds, positive and negative. Neutral objects have equal numbers of each. The total charge of an isolated system is conserved. Charge is quantized: every charge is an integer multiple of the elementary charge e = 1.60 × 10⁻¹⁹ C, carried by electrons and protons.",
+ "keyPoints": [
+  "Two types of charge: positive and negative.",
+  "Conservation: total charge of an isolated system is constant.",
+  "Quantization: q = ne, with e = 1.60 × 10⁻¹⁹ C.",
+  "Negative charge: excess electrons. Positive charge: deficit of electrons."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Static electricity is charge that stays on objects, and it is the basis of everything in Unit 4. This section introduces the two types of charge, the rule that the total charge never changes, and the fact that charge comes in discrete packets. These three ideas are needed to understand charging, electric fields, Coulomb’s law and current."
+  },
+  {
+   "heading": "Two types of charge",
+   "body": "Nature has two kinds of electric charge, which are called positive and negative. Like charges repel each other and unlike charges attract each other. Electrons carry negative charge and protons carry positive charge, and these are the particles that make up ordinary matter.\n\nA neutral object has equal numbers of positive and negative charges, so the net charge is zero. An object becomes charged when it gains or loses electrons. A body with an excess of electrons is negatively charged. A body with a deficit of electrons (an excess of protons) is positively charged. Note that only electrons move in ordinary charging; protons stay fixed in the nucleus."
+  },
+  {
+   "heading": "Conservation of charge",
+   "body": "The text states that the total charge in an isolated system never changes. An isolated system is one in which no particles cross its boundary. The algebraic sum of positive and negative charges in such a system stays the same at all times.\n\nThis does not mean charge cannot move. Electrons can be transferred from one body to another, so one object gains negative charge while another gains the same amount of positive charge. The total stays the same. Review question 3 asks you to state this law."
+  },
+  {
+   "heading": "Quantization of charge",
+   "body": "The smallest charge that exists is the charge of an electron or a proton, with magnitude e = 1.60 × 10⁻¹⁹ C. Every charge that appears in nature is an integral multiple of e:\n\nq = ne  (Equation 4.1)\n\nwhere n is a positive or negative integer. A charge of 2e or −5e is possible, but 1.5e is not. Charge is said to be quantized because it only comes in discrete amounts."
+  },
+  {
+   "heading": "Worked idea: counting electrons",
+   "body": "Exercise 4.2: a conductor has a positive charge of +3.2 × 10⁻¹⁹ C. The number of missing electrons is n = q/e = (3.2 × 10⁻¹⁹) / (1.60 × 10⁻¹⁹) = 2. The conductor has a deficit of two electrons.\n\nA body with charge −4.8 × 10⁻¹⁹ C has n = −3, so it has an excess of 3 electrons. A body with 10 extra electrons has charge −10 × 1.60 × 10⁻¹⁹ = −1.6 × 10⁻¹⁸ C."
+  },
+  {
+   "heading": "Review questions answered",
+   "body": "1. Positive and negative charges.\n2. A body is negatively charged when it has an excess of electrons.\n3. In an isolated system, the total charge is constant.\n4. Quantization means charge occurs only in integer multiples of e.\n5. Properties: two types of charge; neutral objects have equal positive and negative charge; the total charge of an isolated system is constant; charge is quantized."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking that protons move during ordinary charging. In most cases only electrons move.\n2. Forgetting the sign: an excess of electrons gives a negative charge.\n3. Dividing by e the wrong way round. The number of electrons is n = q/e, taking the sign into account.\n4. Believing a neutral object has no charged particles. It has equal numbers of positive and negative ones.\n5. Assuming charge is conserved only in chemical reactions. The text states it for any isolated system."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "How many types of electric charge exist in nature?",
+   "options": [
+    "Four",
+    "One",
+    "Three",
+    "Two: positive and negative"
+   ],
+   "correctIndex": 3,
+   "back": "Two: positive and negative",
+   "explanation": "Section 4.1 summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A neutral object has:",
+   "options": [
+    "Equal numbers of positive and negative charges",
+    "More protons than electrons",
+    "No charged particles at all",
+    "More electrons than protons"
+   ],
+   "correctIndex": 0,
+   "back": "Equal numbers of positive and negative charges",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The law of conservation of charge says that the total charge of an isolated system:",
+   "options": [
+    "Never changes",
+    "Is always positive",
+    "Changes with temperature",
+    "Doubles over time"
+   ],
+   "correctIndex": 0,
+   "back": "Never changes",
+   "explanation": "Review question 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An isolated system is one in which:",
+   "options": [
+    "Temperature is zero",
+    "Only electrons move",
+    "No particles cross its boundary",
+    "Nothing moves inside it"
+   ],
+   "correctIndex": 2,
+   "back": "No particles cross its boundary",
+   "explanation": "Section 4.1 defines isolated.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The smallest charge that can exist is the charge of:",
+   "options": [
+    "A photon",
+    "A molecule",
+    "A neutron",
+    "An electron or a proton"
+   ],
+   "correctIndex": 3,
+   "back": "An electron or a proton",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of the smallest charge is denoted by:",
+   "options": [
+    "e",
+    "c",
+    "E",
+    "Q"
+   ],
+   "correctIndex": 0,
+   "back": "e",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charge is quantized, meaning it occurs as:",
+   "options": [
+    "Fractions of e only",
+    "Any real number",
+    "Multiples of the mass",
+    "Integral multiples of e"
+   ],
+   "correctIndex": 3,
+   "back": "Integral multiples of e",
+   "explanation": "Equation 4.1: q = ne with n an integer.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 4.1 gives the charge as:",
+   "options": [
+    "q = n/e",
+    "q = e + n",
+    "q = n²e",
+    "q = ne, where n is a positive or negative integer"
+   ],
+   "correctIndex": 3,
+   "back": "q = ne, where n is a positive or negative integer",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The elementary charge e is about:",
+   "options": [
+    "1.60 × 10⁻⁶ C",
+    "1.60 × 10⁻¹⁹ C",
+    "3.0 × 10⁸ C",
+    "9.8 C"
+   ],
+   "correctIndex": 1,
+   "back": "1.60 × 10⁻¹⁹ C",
+   "explanation": "Exercise 4.2 gives e = 1.60 × 10⁻¹⁹ C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A conductor has a positive charge of 3.2 × 10⁻¹⁹ C. The number of electrons it lacks is:",
+   "options": [
+    "20",
+    "1",
+    "3.2",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "n = q/e = 3.2 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 2 electrons in deficit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body with a charge of −4.8 × 10⁻¹⁹ C has an excess of how many electrons?",
+   "options": [
+    "3",
+    "8",
+    "4.8",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "4.8 ÷ 1.60 = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of charges of the same sign:",
+   "options": [
+    "Attract each other",
+    "Have no effect",
+    "Cancel each other",
+    "Repel each other"
+   ],
+   "correctIndex": 3,
+   "back": "Repel each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of charges of opposite sign:",
+   "options": [
+    "Cancel each other",
+    "Have no effect",
+    "Repel each other",
+    "Attract each other"
+   ],
+   "correctIndex": 3,
+   "back": "Attract each other",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle carries a positive charge?",
+   "options": [
+    "Electron",
+    "Photon",
+    "Neutron",
+    "Proton"
+   ],
+   "correctIndex": 3,
+   "back": "Proton",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body is negatively charged when:",
+   "options": [
+    "It has no electrons",
+    "It has an excess of electrons",
+    "It has equal numbers of protons and electrons",
+    "It has an excess of protons"
+   ],
+   "correctIndex": 1,
+   "back": "It has an excess of electrons",
+   "explanation": "Review question 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body is positively charged when:",
+   "options": [
+    "It has no protons",
+    "It is neutral",
+    "It has an excess of electrons",
+    "It has a deficit of electrons"
+   ],
+   "correctIndex": 3,
+   "back": "It has a deficit of electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an isolated system, the algebraic sum of positive and negative charges:",
+   "options": [
+    "Increases steadily",
+    "Decreases to zero",
+    "Depends on temperature",
+    "Remains constant"
+   ],
+   "correctIndex": 3,
+   "back": "Remains constant",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is NOT true of electric charge?",
+   "options": [
+    "It is quantized",
+    "It is continuous in any amount",
+    "It exists in two signs",
+    "It is conserved"
+   ],
+   "correctIndex": 1,
+   "back": "It is continuous in any amount",
+   "explanation": "Charge is quantized, so it is not continuous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two objects are rubbed and then separated. The total charge of the pair:",
+   "options": [
+    "Becomes zero",
+    "Stays the same",
+    "Becomes negative always",
+    "Doubles"
+   ],
+   "correctIndex": 1,
+   "back": "Stays the same",
+   "explanation": "Conservation of charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A charge of +1.6 × 10⁻¹⁹ C corresponds to:",
+   "options": [
+    "One extra electron",
+    "Two extra electrons",
+    "No change",
+    "One missing electron"
+   ],
+   "correctIndex": 3,
+   "back": "One missing electron",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with 10 extra electrons has a charge of:",
+   "options": [
+    "−1.6 × 10⁻¹⁹ C",
+    "−10 C",
+    "−1.6 × 10⁻¹⁸ C",
+    "+1.6 × 10⁻¹⁸ C"
+   ],
+   "correctIndex": 2,
+   "back": "−1.6 × 10⁻¹⁸ C",
+   "explanation": "10 × 1.60 × 10⁻¹⁹ = 1.6 × 10⁻¹⁸ C, negative.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with 5 missing electrons has a charge of:",
+   "options": [
+    "−5 C",
+    "+1.6 × 10⁻¹⁹ C",
+    "+8.0 × 10⁻¹⁹ C",
+    "−8.0 × 10⁻¹⁹ C"
+   ],
+   "correctIndex": 2,
+   "back": "+8.0 × 10⁻¹⁹ C",
+   "explanation": "5 × 1.60 × 10⁻¹⁹ = 8.0 × 10⁻¹⁹ C, positive.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct statement about electric charge in matter?",
+   "options": [
+    "It is only in gases",
+    "It is not related to particles",
+    "It is spread evenly through all matter",
+    "It resides on particles such as electrons and protons"
+   ],
+   "correctIndex": 3,
+   "back": "It resides on particles such as electrons and protons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charge can be created from nothing in an isolated system.",
+   "back": "False",
+   "explanation": "Total charge is conserved.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charge is quantized.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A neutral body has no charged particles.",
+   "back": "False",
+   "explanation": "It has equal positive and negative charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The charge of an electron is +e.",
+   "back": "False",
+   "explanation": "It is −e.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A charge of 2e is allowed.",
+   "back": "True",
+   "explanation": "q = ne with n = 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A charge of 1.5e is allowed.",
+   "back": "False",
+   "explanation": "Only integer multiples of e are allowed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Neutral objects have equal numbers of positive and negative charges.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The total charge in an isolated system changes when charges are moved within it.",
+   "back": "False",
+   "explanation": "Moving charges within the system does not change the total.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The smallest possible charge is that of an electron or a ______.",
+   "back": "proton",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Charge is quantized: q = ______ e.",
+   "back": "n",
+   "explanation": "Equation 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The charge of an electron is approximately ______ C.",
+   "back": "1.60 × 10⁻¹⁹",
+   "explanation": "Exercise 4.2 value of e.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The law of conservation of charge: the total charge of an isolated system is ______.",
+   "back": "constant",
+   "explanation": "Review question 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A body with a deficit of electrons is ______ charged.",
+   "back": "positively",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A body with an excess of electrons is ______ charged.",
+   "back": "negatively",
+   "explanation": "Review question 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The number of electrons in excess or deficit is n = q/______.",
+   "back": "e",
+   "explanation": "Exercise 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The charge of a body with 3 extra electrons is ______ × 10⁻¹⁹ C.",
+   "back": "−4.8",
+   "explanation": "3 × 1.60 × 10⁻¹⁹.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Review question 1: what types of charge exist in nature?",
+   "back": "Positive and negative charges.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Review question 4: what is meant by quantization of charge?",
+   "back": "Charge can only occur in whole-number multiples of e; no fractional amount of the elementary charge exists.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the law of conservation of charge.",
+   "back": "In an isolated system, the algebraic sum of all charges is constant; charge is not created or destroyed, only moved.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate how many electrons a conductor with +3.2 × 10⁻¹⁹ C has lost.",
+   "back": "2 electrons, since n = 3.2 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List three properties of electric charge.",
+   "back": "It has two types, positive and negative; it is conserved; and it is quantized in multiples of e.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the elementary charge?",
+   "back": "e = 1.60 × 10⁻¹⁹ C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is charge quantization?",
+   "back": "Charge occurs only as integer multiples of e.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does conservation of charge say?",
+   "back": "The total charge of an isolated system does not change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is a body negatively charged?",
+   "back": "When it has an excess of electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is a body positively charged?",
+   "back": "When it has a deficit of electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle carries a negative charge?",
+   "options": [
+    "Photon",
+    "Electron",
+    "Proton",
+    "Neutron"
+   ],
+   "correctIndex": 1,
+   "back": "Electron",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

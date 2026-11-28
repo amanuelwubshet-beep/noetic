@@ -1,0 +1,592 @@
+{
+ "summary": "Applications of trigonometric functions. Angles of elevation (looking up) and depression (looking down) are measured from the horizontal. If an object is at height h and horizontal distance d with angle of elevation θ, then tan θ = h/d. Example: a point 10 m from the base of a tower sees its top at 60°, so height = 10 tan 60° = 10√3 m. Example: a point 8 m from a tree sees its top at 30°, so the height is 8 tan 30° = 8/√3 m. Ladder example: a 10 m ladder at 60° to the ground reaches height 10 sin 60° = 5√3 m with base 5 m. Angle of depression equals the angle of elevation from the other point by alternate angles.",
+ "keyPoints": [
+  "Angle of elevation: looking up from horizontal.",
+  "Angle of depression: looking down from horizontal.",
+  "tan θ = height/horizontal distance.",
+  "Use sin, cos or tan based on known sides.",
+  "Angle of depression equals the corresponding angle of elevation."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of trigonometric functions. Angles of elevation (looking up) and depression (looking down) are measured from the horizontal. If an object is at height h and horizontal distance d with angle of elevation θ, then tan θ = h/d. Example: a point 10 m from the base of a tower sees its top at 60°, so height = 10 tan 60° = 10√3 m. Example: a point 8 m from a tree sees its top at 30°, so the height is 8 tan 30° = 8/√3 m. Ladder example: a 10 m ladder at 60° to the ground reaches height 10 sin 60° = 5√3 m with base 5 m. Angle of depression equals the angle of elevation from the other point by alternate angles."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The angle of elevation is measured:",
+   "options": [
+    "from the horizontal downwards",
+    "from the vertical downwards",
+    "from the horizontal upwards to a higher object",
+    "from the vertical upwards"
+   ],
+   "correctIndex": 2,
+   "back": "from the horizontal upwards to a higher object",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle of depression is measured:",
+   "options": [
+    "from the horizontal upwards",
+    "from the vertical upwards",
+    "from the vertical downwards",
+    "from the horizontal downwards to a lower object"
+   ],
+   "correctIndex": 3,
+   "back": "from the horizontal downwards to a lower object",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If an object at height h is seen at angle θ from horizontal distance d, then:",
+   "options": [
+    "tan θ = h/d",
+    "cos θ = h/d",
+    "sin θ = h/d",
+    "tan θ = d/h"
+   ],
+   "correctIndex": 0,
+   "back": "tan θ = h/d",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A point 10 m from a tower sees the top at 60°. The height is:",
+   "options": [
+    "10/√3 m",
+    "20 m",
+    "10√3 m",
+    "10 m"
+   ],
+   "correctIndex": 2,
+   "back": "10√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A point 20 m from a tower sees the top at 30°. The height is:",
+   "options": [
+    "10 m",
+    "20√3 m",
+    "20/√3 m",
+    "20 m"
+   ],
+   "correctIndex": 2,
+   "back": "20/√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 m ladder leans at 60° to the ground. Its height is:",
+   "options": [
+    "10√3 m",
+    "5 m",
+    "10 m",
+    "5√3 m"
+   ],
+   "correctIndex": 3,
+   "back": "5√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 m ladder leans at 60° to the ground. Its base distance is:",
+   "options": [
+    "5 m",
+    "10 m",
+    "10√3 m",
+    "5√3 m"
+   ],
+   "correctIndex": 0,
+   "back": "5 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tree on level ground has an angle of elevation of 30° at 8 m away. The height of the tree is:",
+   "options": [
+    "8√3 m",
+    "4 m",
+    "8/√3 m",
+    "16 m"
+   ],
+   "correctIndex": 2,
+   "back": "8/√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cliff of height 60 m is seen from sea level at angle of depression 30°. The horizontal distance is:",
+   "options": [
+    "60/√3 m",
+    "120 m",
+    "60√3 m",
+    "30 m"
+   ],
+   "correctIndex": 2,
+   "back": "60√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Angle of depression from a cliff top equals the angle of elevation from the sea point because:",
+   "options": [
+    "they are unrelated",
+    "they are supplementary",
+    "they are complementary",
+    "they are alternate angles"
+   ],
+   "correctIndex": 3,
+   "back": "they are alternate angles",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ladder of length L making angle θ with the ground reaches height:",
+   "options": [
+    "L/sin θ",
+    "L sin θ",
+    "L tan θ",
+    "L cos θ"
+   ],
+   "correctIndex": 1,
+   "back": "L sin θ",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ladder of length L making angle θ with the ground has base distance:",
+   "options": [
+    "L/cos θ",
+    "L sin θ",
+    "L tan θ",
+    "L cos θ"
+   ],
+   "correctIndex": 3,
+   "back": "L cos θ",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If tan 60° = √3 and the horizontal distance is 5 m, then height equals:",
+   "options": [
+    "5/√3 m",
+    "5 m",
+    "5√3 m",
+    "10 m"
+   ],
+   "correctIndex": 2,
+   "back": "5√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A kite string of 20 m at 30° above the horizontal has height:",
+   "options": [
+    "10 m",
+    "10√3 m",
+    "20√3 m",
+    "20 m"
+   ],
+   "correctIndex": 0,
+   "back": "10 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A person 15 m from the foot of a building sees the top at 45°. The height is:",
+   "options": [
+    "15√2 m",
+    "30 m",
+    "15√3 m",
+    "15 m"
+   ],
+   "correctIndex": 3,
+   "back": "15 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A person 15 m from the foot of a building sees the top at 60°. The height is:",
+   "options": [
+    "15 m",
+    "15√3 m",
+    "30 m",
+    "15/√3 m"
+   ],
+   "correctIndex": 1,
+   "back": "15√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object 12 m from a point rises at angle of elevation 45°. Its height is:",
+   "options": [
+    "12 m",
+    "6 m",
+    "12√2 m",
+    "24 m"
+   ],
+   "correctIndex": 0,
+   "back": "12 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangular board rises at 30° over 9 m horizontally. Its vertical rise is:",
+   "options": [
+    "9√3 m",
+    "9 m",
+    "9/√3 m",
+    "4.5 m"
+   ],
+   "correctIndex": 2,
+   "back": "9/√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which trig ratio links height and horizontal distance with an angle of elevation?",
+   "options": [
+    "sin",
+    "cos",
+    "tan",
+    "csc"
+   ],
+   "correctIndex": 2,
+   "back": "tan",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which trig ratio links the hypotenuse and the vertical side?",
+   "options": [
+    "cos",
+    "tan",
+    "sin",
+    "sec"
+   ],
+   "correctIndex": 2,
+   "back": "sin",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which trig ratio links the hypotenuse and the horizontal side?",
+   "options": [
+    "csc",
+    "cos",
+    "tan",
+    "sin"
+   ],
+   "correctIndex": 1,
+   "back": "cos",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the line of sight?",
+   "options": [
+    "the line from the observer to the object",
+    "the vertical wall",
+    "the ground surface",
+    "the horizontal line"
+   ],
+   "correctIndex": 0,
+   "back": "the line from the observer to the object",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the horizontal line in an elevation problem?",
+   "options": [
+    "the sloping line of sight",
+    "the level line through the observer",
+    "the hypotenuse",
+    "the vertical wall"
+   ],
+   "correctIndex": 1,
+   "back": "the level line through the observer",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Angles of elevation and depression are measured from the horizontal.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "tan θ = h/d for an angle of elevation.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The height of a ladder is L cos θ.",
+   "back": "False",
+   "explanation": "It is L sin θ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The ladder at 60° of length 10 m has height 5√3 m.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The angle of depression is always larger than 90°.",
+   "back": "False",
+   "explanation": "It is an acute angle measured downward.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An angle of elevation of 60° to a 10 m horizontal distance gives height 10 ______ m.",
+   "back": "√3",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A 10 m ladder at 60° has base distance ______ m.",
+   "back": "5",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "tan 45° times a 12 m horizontal distance gives height ______ m.",
+   "back": "12",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the height when the horizontal distance is 10 m and the angle of elevation is 60°.",
+   "back": "10 tan 60° = 10√3 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the height of a 10 m ladder at 60° to the ground.",
+   "back": "10 sin 60° = 5√3 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A cliff is 60 m high and the angle of depression from its top to a boat is 30°. Find the distance to the boat.",
+   "back": "60/tan 30° = 60√3 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the angle of elevation?",
+   "back": "the angle above the horizontal from the observer to an object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the angle of depression?",
+   "back": "the angle below the horizontal from the observer to an object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20 m rope at 45° to the horizontal reaches a height of:",
+   "options": [
+    "10 m",
+    "20 m",
+    "20√2 m",
+    "10√2 m"
+   ],
+   "correctIndex": 3,
+   "back": "10√2 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20 m rope at 45° to the horizontal spans a horizontal distance of:",
+   "options": [
+    "20 m",
+    "20√2 m",
+    "10 m",
+    "10√2 m"
+   ],
+   "correctIndex": 3,
+   "back": "10√2 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Angle of elevation 60° at 9 m horizontal distance gives height:",
+   "options": [
+    "9√3 m",
+    "3√3 m",
+    "9 m",
+    "9/√3 m"
+   ],
+   "correctIndex": 0,
+   "back": "9√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Angle of depression 45° from a 25 m high point gives horizontal distance:",
+   "options": [
+    "12.5 m",
+    "50 m",
+    "25√2 m",
+    "25 m"
+   ],
+   "correctIndex": 3,
+   "back": "25 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Angle of elevation 30° at 40 m gives height:",
+   "options": [
+    "20 m",
+    "40√3 m",
+    "40 m",
+    "40/√3 m"
+   ],
+   "correctIndex": 3,
+   "back": "40/√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 6 m pole casts a shadow when the sun is at 45° elevation. The shadow length is:",
+   "options": [
+    "3 m",
+    "6 m",
+    "12 m",
+    "6√3 m"
+   ],
+   "correctIndex": 1,
+   "back": "6 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 6 m pole casts a shadow when the sun is at 60° elevation. The shadow length is:",
+   "options": [
+    "6√3 m",
+    "2 m",
+    "3 m",
+    "2√3 m"
+   ],
+   "correctIndex": 3,
+   "back": "2√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 8 m ladder at 30° to the ground has base distance:",
+   "options": [
+    "4 m",
+    "8√3 m",
+    "8 m",
+    "4√3 m"
+   ],
+   "correctIndex": 3,
+   "back": "4√3 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 8 m ladder at 30° to the ground has height:",
+   "options": [
+    "4 m",
+    "2 m",
+    "4√3 m",
+    "8 m"
+   ],
+   "correctIndex": 0,
+   "back": "4 m",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A shadow length equals the height divided by tan of the sun elevation.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Angles of elevation and depression between two points are equal.",
+   "back": "True",
+   "explanation": "Alternate angles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The vertical rise of a ladder equals L × ______ θ.",
+   "back": "sin",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A 9 m horizontal distance at 60° gives height ______ m.",
+   "back": "9√3",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 6 m pole casts a shadow when the sun is at 60°. Find the shadow length.",
+   "back": "6 / tan 60° = 2√3 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

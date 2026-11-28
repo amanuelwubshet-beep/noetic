@@ -1,0 +1,640 @@
+{
+ "summary": "Applications of electromagnetism and safety. Electromagnetism underlies many devices: electric motors, generators, transformers, electric bells, headphones, loudspeakers, relays, MRI machines, electric fans, magnetic locks and most home appliances. Magnetic relays switch circuits ON and OFF magnetically; the reed relay in telephone equipment uses two flat nickel–iron blades. Hard drives record data with magnetism, and graphics tablets use electromagnetic induction: a pen’s tip field induces an emf in wires under the screen. Ampère’s law explains solenoids, straight wires, cylindrical conductors and toroidal solenoids.",
+ "keyPoints": [
+  "Electromagnetism runs motors, generators, transformers, bells, speakers and MRI.",
+  "Magnetic relay: a magnetically operated switch.",
+  "Reed relay uses two nickel–iron blades.",
+  "Graphics tablets use electromagnetic induction in wires under the screen."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of electromagnetism and safety. Electromagnetism underlies many devices: electric motors, generators, transformers, electric bells, headphones, loudspeakers, relays, MRI machines, electric fans, magnetic locks and most home appliances. Magnetic relays switch circuits ON and OFF magnetically; the reed relay in telephone equipment uses two flat nickel–iron blades. Hard drives record data with magnetism, and graphics tablets use electromagnetic induction: a pen’s tip field induces an emf in wires under the screen. Ampère’s law explains solenoids, straight wires, cylindrical conductors and toroidal solenoids."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electromagnetism is the basis of which everyday device?",
+   "options": [
+    "paper plate",
+    "glass cup",
+    "electric bell",
+    "wooden chair"
+   ],
+   "correctIndex": 2,
+   "back": "electric bell",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electromagnets are used in:",
+   "options": [
+    "knives only",
+    "plates only",
+    "headphones and loudspeakers",
+    "forks only"
+   ],
+   "correctIndex": 2,
+   "back": "headphones and loudspeakers",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnetic relay is:",
+   "options": [
+    "a glass lens",
+    "a chemical battery",
+    "a paper clip",
+    "a switch operated magnetically"
+   ],
+   "correctIndex": 3,
+   "back": "a switch operated magnetically",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The reed relay in telephone equipment consists of:",
+   "options": [
+    "two flat nickel–iron blades separated by a gap",
+    "two copper plates touching",
+    "a wooden lever",
+    "a glass tube with mercury only"
+   ],
+   "correctIndex": 0,
+   "back": "two flat nickel–iron blades separated by a gap",
+   "explanation": "Section 4.7, Figure 4.18.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reed relay blades remain apart and unconnected when:",
+   "options": [
+    "a magnetic force is applied",
+    "the current is high",
+    "the blades are heated",
+    "there is no external magnetic force"
+   ],
+   "correctIndex": 3,
+   "back": "there is no external magnetic force",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hard drives record information using:",
+   "options": [
+    "heat only",
+    "light only",
+    "sound only",
+    "magnetism"
+   ],
+   "correctIndex": 3,
+   "back": "magnetism",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Information on modern data is mostly digital, written as:",
+   "options": [
+    "0s and 1s",
+    "random words",
+    "pictures only",
+    "analogue waves"
+   ],
+   "correctIndex": 0,
+   "back": "0s and 1s",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Graphics tablets work by:",
+   "options": [
+    "gravity",
+    "electromagnetic induction between the pen and wires under the screen",
+    "chemical reaction",
+    "heat transfer"
+   ],
+   "correctIndex": 1,
+   "back": "electromagnetic induction between the pen and wires under the screen",
+   "explanation": "Section 4.7, tablet example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pen in a graphics tablet has:",
+   "options": [
+    "a laser",
+    "a battery of high voltage",
+    "a small magnetic field at its tip",
+    "a heater"
+   ],
+   "correctIndex": 2,
+   "back": "a small magnetic field at its tip",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "MRI machines use:",
+   "options": [
+    "strong magnetic fields and electromagnets",
+    "only X-rays",
+    "only sound",
+    "only light"
+   ],
+   "correctIndex": 0,
+   "back": "strong magnetic fields and electromagnets",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric motors, generators and transformers all work on:",
+   "options": [
+    "friction only",
+    "nuclear fusion only",
+    "chemical reactions only",
+    "principles of electromagnetism"
+   ],
+   "correctIndex": 3,
+   "back": "principles of electromagnetism",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ampère’s law is used to analyse:",
+   "options": [
+    "glass windows",
+    "bicycle chains",
+    "solenoids, straight wires and toroidal solenoids",
+    "cooking pans"
+   ],
+   "correctIndex": 2,
+   "back": "solenoids, straight wires and toroidal solenoids",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic locks and electric doorbells use:",
+   "options": [
+    "electromagnets",
+    "batteries only",
+    "springs only",
+    "glass only"
+   ],
+   "correctIndex": 0,
+   "back": "electromagnets",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Over the last 200 years physicists discovered knowledge that:",
+   "options": [
+    "was lost",
+    "often seems useless at first but leads to later applications",
+    "is only theoretical",
+    "has no use ever"
+   ],
+   "correctIndex": 1,
+   "back": "often seems useless at first but leads to later applications",
+   "explanation": "Section 4.7 introduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A relay can be activated into ON and OFF positions by:",
+   "options": [
+    "sound only",
+    "heat only",
+    "a magnetic field",
+    "light only"
+   ],
+   "correctIndex": 2,
+   "back": "a magnetic field",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most electric appliances at home use electromagnetism as:",
+   "options": [
+    "the basic working principle",
+    "decoration",
+    "paint",
+    "fuel"
+   ],
+   "correctIndex": 0,
+   "back": "the basic working principle",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Safety in electromagnetic devices includes:",
+   "options": [
+    "avoiding overheating coils and insulating live wires",
+    "removing insulation",
+    "touching live wires",
+    "short-circuiting batteries"
+   ],
+   "correctIndex": 0,
+   "back": "avoiding overheating coils and insulating live wires",
+   "explanation": "Section 4.7 safety.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solenoid”?",
+   "options": [
+    "wooden rod",
+    "glass tube with air",
+    "coil of wire producing a magnetic field inside",
+    "flat metal disc"
+   ],
+   "correctIndex": 2,
+   "back": "coil of wire producing a magnetic field inside",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “toroidal solenoid”?",
+   "options": [
+    "coil wound around a ring-shaped core",
+    "flat coil only",
+    "point charge",
+    "straight coil only"
+   ],
+   "correctIndex": 0,
+   "back": "coil wound around a ring-shaped core",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “loudspeaker principle”?",
+   "options": [
+    "sound to heat conversion",
+    "magnet and coil interact with current to move a cone",
+    "heat to sound conversion",
+    "light to sound conversion"
+   ],
+   "correctIndex": 1,
+   "back": "magnet and coil interact with current to move a cone",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “headphone operation”?",
+   "options": [
+    "chemical reactions",
+    "electromagnet-driven diaphragm vibrating to produce sound",
+    "magnetic repulsion of water",
+    "light emission"
+   ],
+   "correctIndex": 1,
+   "back": "electromagnet-driven diaphragm vibrating to produce sound",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric bell operation”?",
+   "options": [
+    "hammer heated by light",
+    "bell rung by water",
+    "bell rung by gravity",
+    "electromagnet attracting a hammer that rings a bell"
+   ],
+   "correctIndex": 3,
+   "back": "electromagnet attracting a hammer that rings a bell",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reed relay advantage”?",
+   "options": [
+    "manual only",
+    "slow heavy switching",
+    "fast switching with small magnetic control",
+    "no switching"
+   ],
+   "correctIndex": 2,
+   "back": "fast switching with small magnetic control",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital information”?",
+   "options": [
+    "continuously varying waves only",
+    "music only",
+    "paint only",
+    "information stored as discrete values"
+   ],
+   "correctIndex": 3,
+   "back": "information stored as discrete values",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hard drive read/write”?",
+   "options": [
+    "acoustic recording only",
+    "magnetic recording on spinning disks",
+    "chemical etching only",
+    "optical burning only"
+   ],
+   "correctIndex": 1,
+   "back": "magnetic recording on spinning disks",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cash register signature”?",
+   "options": [
+    "coin counting",
+    "pen-based tablet capture of handwriting",
+    "card reading only",
+    "printing paper"
+   ],
+   "correctIndex": 1,
+   "back": "pen-based tablet capture of handwriting",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnetic application breadth”?",
+   "options": [
+    "from large machines to small electronic parts",
+    "only farms",
+    "only huge machines",
+    "only small parts"
+   ],
+   "correctIndex": 0,
+   "back": "from large machines to small electronic parts",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “industrial machinery”?",
+   "options": [
+    "large-scale machines using electromagnetic principles",
+    "bags",
+    "paper toys",
+    "hand tools"
+   ],
+   "correctIndex": 0,
+   "back": "large-scale machines using electromagnetic principles",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electronic component”?",
+   "options": [
+    "big bridge",
+    "large dam",
+    "small part of a circuit",
+    "ship hull"
+   ],
+   "correctIndex": 2,
+   "back": "small part of a circuit",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic switch safety”?",
+   "options": [
+    "switch that always sparks",
+    "switch that heats",
+    "switch that shocks",
+    "switch that operates without contact sparks"
+   ],
+   "correctIndex": 3,
+   "back": "switch that operates without contact sparks",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ON and OFF positions”?",
+   "options": [
+    "two sizes of a magnet",
+    "two shapes of a coil",
+    "two colours of a light",
+    "the two states of a switch"
+   ],
+   "correctIndex": 3,
+   "back": "the two states of a switch",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “blade shape in relay”?",
+   "options": [
+    "shaped as a loop",
+    "shaped as a sphere",
+    "shaped to stay apart without external force",
+    "shaped to stick together"
+   ],
+   "correctIndex": 2,
+   "back": "shaped to stay apart without external force",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “telephone equipment”?",
+   "options": [
+    "devices for voice communication",
+    "construction devices",
+    "farming devices",
+    "cooking devices"
+   ],
+   "correctIndex": 0,
+   "back": "devices for voice communication",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric fan”?",
+   "options": [
+    "device lighting rooms only",
+    "device heating water",
+    "device cooling by ice",
+    "device using a motor (electromagnetism) to rotate blades"
+   ],
+   "correctIndex": 3,
+   "back": "device using a motor (electromagnetism) to rotate blades",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electromagnets lose their magnetism when the current stops.",
+   "back": "True",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hard drives use light to record data.",
+   "back": "False",
+   "explanation": "They use magnetism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphics tablets use electromagnetic induction.",
+   "back": "True",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most home appliances rely on electromagnetism.",
+   "back": "True",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A magnetic ______ is a switch operated magnetically.",
+   "back": "relay",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The reed relay blades are made of nickel and ______.",
+   "back": "iron",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Modern data is stored as a series of 0s and ______.",
+   "back": "1s",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reed relay?",
+   "back": "a magnetically operated switch with two flat nickel–iron blades.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a solenoid?",
+   "back": "a coil of wire producing a magnetic field when current flows.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two household devices that use electromagnets.",
+   "back": "electric bell, fan, headphones, loudspeaker (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a graphics tablet turn pen movement into a line?",
+   "back": "the pen field induces an emf in wires under the screen, and the changing signal is turned into a drawn line.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric fan works mainly on:",
+   "options": [
+    "a motor using electromagnetism",
+    "chemical batteries",
+    "heating coils",
+    "light emission"
+   ],
+   "correctIndex": 0,
+   "back": "a motor using electromagnetism",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ampère’s law explains the field inside a:",
+   "options": [
+    "paper roll",
+    "plastic bag",
+    "solenoid",
+    "glass beaker"
+   ],
+   "correctIndex": 2,
+   "back": "solenoid",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an application of magnetic induction?",
+   "options": [
+    "light bulb filament",
+    "kettle heating coil",
+    "graphics tablet signature capture",
+    "paper shredder"
+   ],
+   "correctIndex": 2,
+   "back": "graphics tablet signature capture",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an application of electromagnets in medicine?",
+   "options": [
+    "stethoscope",
+    "X-ray film only",
+    "thermometer",
+    "MRI machines"
+   ],
+   "correctIndex": 3,
+   "back": "MRI machines",
+   "explanation": "Section 4.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “applied physics” in everyday life?",
+   "options": [
+    "physics only in theory",
+    "physics only in labs",
+    "physics only in space",
+    "physics used in daily devices"
+   ],
+   "correctIndex": 3,
+   "back": "physics used in daily devices",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "summary": "Revision of prisms and cylinders. For a right prism with base perimeter p, base area BA and altitude h: lateral surface area LSA = ph, total surface area TSA = LSA + 2BA, volume V = BA × h. For a cylinder with radius r and height h: LSA = 2πrh, TSA = 2πrh + 2πr², V = πr²h. Example: a right rectangular prism 2 × 3 × 4 has V = 24, LSA = 40 and TSA = 52. A triangular prism with a right triangle base (legs 3 and 4, hypotenuse 5) and height 10 has BA = 6, V = 60, LSA = 120 and TSA = 132.",
+ "keyPoints": [
+  "Prism: LSA = ph, TSA = LSA + 2BA, V = BA·h.",
+  "Cylinder: LSA = 2πrh, TSA = 2πrh + 2πr², V = πr²h.",
+  "The altitude is the perpendicular height between bases.",
+  "Base perimeter p is used for the lateral area."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Revision of prisms and cylinders. For a right prism with base perimeter p, base area BA and altitude h: lateral surface area LSA = ph, total surface area TSA = LSA + 2BA, volume V = BA × h. For a cylinder with radius r and height h: LSA = 2πrh, TSA = 2πrh + 2πr², V = πr²h. Example: a right rectangular prism 2 × 3 × 4 has V = 24, LSA = 40 and TSA = 52. A triangular prism with a right triangle base (legs 3 and 4, hypotenuse 5) and height 10 has BA = 6, V = 60, LSA = 120 and TSA = 132."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The lateral surface area of a right prism is:",
+   "options": [
+    "ph",
+    "2BA",
+    "BA·h",
+    "p + h"
+   ],
+   "correctIndex": 0,
+   "back": "ph",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The total surface area of a right prism is:",
+   "options": [
+    "2ph",
+    "LSA + BA",
+    "ph + BA",
+    "LSA + 2BA"
+   ],
+   "correctIndex": 3,
+   "back": "LSA + 2BA",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a prism is:",
+   "options": [
+    "BA × h",
+    "p × h",
+    "2BA",
+    "BA + h"
+   ],
+   "correctIndex": 0,
+   "back": "BA × h",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The lateral surface area of a cylinder is:",
+   "options": [
+    "πr²h",
+    "2πr²",
+    "πrh²",
+    "2πrh"
+   ],
+   "correctIndex": 3,
+   "back": "2πrh",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of a cylinder is:",
+   "options": [
+    "πr²",
+    "πr²h",
+    "2πrh",
+    "2πr²h"
+   ],
+   "correctIndex": 1,
+   "back": "πr²h",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The total surface area of a cylinder is:",
+   "options": [
+    "2πr",
+    "2πrh",
+    "2πrh + 2πr²",
+    "πr²h"
+   ],
+   "correctIndex": 2,
+   "back": "2πrh + 2πr²",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A right rectangular prism 2 × 3 × 4 has volume:",
+   "options": [
+    "9",
+    "24",
+    "40",
+    "52"
+   ],
+   "correctIndex": 1,
+   "back": "24",
+   "explanation": "Example in 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A right rectangular prism 2 × 3 × 4 has lateral surface area:",
+   "options": [
+    "20",
+    "40",
+    "52",
+    "24"
+   ],
+   "correctIndex": 1,
+   "back": "40",
+   "explanation": "Example in 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A right rectangular prism 2 × 3 × 4 has total surface area:",
+   "options": [
+    "24",
+    "64",
+    "40",
+    "52"
+   ],
+   "correctIndex": 3,
+   "back": "52",
+   "explanation": "Example in 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A triangular prism with base legs 3 and 4 and height 10 has volume:",
+   "options": [
+    "12",
+    "60",
+    "120",
+    "30"
+   ],
+   "correctIndex": 1,
+   "back": "60",
+   "explanation": "Example in 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The same prism has base perimeter 12, so lateral surface area:",
+   "options": [
+    "60",
+    "132",
+    "12",
+    "120"
+   ],
+   "correctIndex": 3,
+   "back": "120",
+   "explanation": "Example in 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The same prism has total surface area:",
+   "options": [
+    "132",
+    "120",
+    "60",
+    "144"
+   ],
+   "correctIndex": 0,
+   "back": "132",
+   "explanation": "Example in 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 4 and height 10 has lateral surface area:",
+   "options": [
+    "40π",
+    "80π",
+    "160π",
+    "112π"
+   ],
+   "correctIndex": 1,
+   "back": "80π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 4 and height 10 has total surface area:",
+   "options": [
+    "96π",
+    "160π",
+    "80π",
+    "112π"
+   ],
+   "correctIndex": 3,
+   "back": "112π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 4 and height 10 has volume:",
+   "options": [
+    "112π",
+    "40π",
+    "80π",
+    "160π"
+   ],
+   "correctIndex": 3,
+   "back": "160π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of diameter 6 and height 8 has volume:",
+   "options": [
+    "48π",
+    "18π",
+    "36π",
+    "72π"
+   ],
+   "correctIndex": 3,
+   "back": "72π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of diameter 6 and height 8 has lateral surface area:",
+   "options": [
+    "66π",
+    "24π",
+    "72π",
+    "48π"
+   ],
+   "correctIndex": 3,
+   "back": "48π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of diameter 6 and height 8 has total surface area:",
+   "options": [
+    "48π",
+    "54π",
+    "66π",
+    "72π"
+   ],
+   "correctIndex": 2,
+   "back": "66π",
+   "explanation": "Section 6.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The altitude of a prism is:",
+   "options": [
+    "the base side",
+    "the perpendicular distance between the bases",
+    "a slanted edge",
+    "the diagonal"
+   ],
+   "correctIndex": 1,
+   "back": "the perpendicular distance between the bases",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The base area of a cylinder of radius 3 is:",
+   "options": [
+    "6π",
+    "18π",
+    "9π",
+    "3π"
+   ],
+   "correctIndex": 2,
+   "back": "9π",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 3 has volume:",
+   "options": [
+    "18",
+    "36",
+    "9",
+    "27"
+   ],
+   "correctIndex": 3,
+   "back": "27",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 3 has total surface area:",
+   "options": [
+    "18",
+    "27",
+    "54",
+    "36"
+   ],
+   "correctIndex": 2,
+   "back": "54",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangular box 2 × 5 × 4 has total surface area:",
+   "options": [
+    "40",
+    "20",
+    "80",
+    "76"
+   ],
+   "correctIndex": 3,
+   "back": "76",
+   "explanation": "Section 6.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangular box 2 × 5 × 4 has volume:",
+   "options": [
+    "20",
+    "50",
+    "76",
+    "40"
+   ],
+   "correctIndex": 3,
+   "back": "40",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a right prism?",
+   "options": [
+    "a prism whose lateral edges are perpendicular to the bases",
+    "a prism with no bases",
+    "a prism with a slanted top",
+    "a prism with a circular base"
+   ],
+   "correctIndex": 0,
+   "back": "a prism whose lateral edges are perpendicular to the bases",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the lateral surface?",
+   "options": [
+    "the top only",
+    "the faces that join the bases",
+    "the bases",
+    "the altitude"
+   ],
+   "correctIndex": 1,
+   "back": "the faces that join the bases",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the base area?",
+   "options": [
+    "the area of all faces",
+    "the area of one base",
+    "the perimeter",
+    "the lateral area"
+   ],
+   "correctIndex": 1,
+   "back": "the area of one base",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a cylinder radius doubles and height is unchanged, its volume:",
+   "options": [
+    "doubles",
+    "is unchanged",
+    "becomes four times",
+    "halves"
+   ],
+   "correctIndex": 2,
+   "back": "becomes four times",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a cylinder height doubles and radius unchanged, its volume:",
+   "options": [
+    "doubles",
+    "halves",
+    "is unchanged",
+    "quadruples"
+   ],
+   "correctIndex": 0,
+   "back": "doubles",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a prism equals base area times height.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The total surface area of a prism is LSA + BA.",
+   "back": "False",
+   "explanation": "It is LSA + 2BA.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The lateral surface area of a cylinder is πr²h.",
+   "back": "False",
+   "explanation": "It is 2πrh.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a cylinder is πr²h.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The total surface area of a cylinder includes two circular bases.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The volume of a prism is BA × ______.",
+   "back": "h",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The lateral surface area of a prism is p × ______.",
+   "back": "h",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The total surface area of a right prism is LSA + 2 × ______.",
+   "back": "BA",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a cylinder of radius 4 cm and height 10 cm.",
+   "back": "V = π × 16 × 10 = 160π cm³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the TSA of a right rectangular prism 2 × 3 × 4.",
+   "back": "LSA = 2(2 + 3) × 4 = 40; TSA = 40 + 2 × 6 = 52.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the lateral surface area of a cylinder of radius 4 and height 10.",
+   "back": "2π × 4 × 10 = 80π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the lateral surface area of a prism?",
+   "back": "ph, with p the base perimeter and h the altitude.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the volume of a cylinder?",
+   "back": "πr²h.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prism of base area 10 and height 4 has volume:",
+   "options": [
+    "20",
+    "40",
+    "14",
+    "80"
+   ],
+   "correctIndex": 1,
+   "back": "40",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prism of base perimeter 12 and height 5 has lateral area:",
+   "options": [
+    "120",
+    "60",
+    "30",
+    "17"
+   ],
+   "correctIndex": 1,
+   "back": "60",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prism with base area 10 and lateral area 36 has total surface area:",
+   "options": [
+    "40",
+    "56",
+    "36",
+    "76"
+   ],
+   "correctIndex": 1,
+   "back": "56",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 5 and height 2 has volume:",
+   "options": [
+    "10π",
+    "20π",
+    "100π",
+    "50π"
+   ],
+   "correctIndex": 3,
+   "back": "50π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 5 and height 2 has lateral area:",
+   "options": [
+    "10π",
+    "50π",
+    "70π",
+    "20π"
+   ],
+   "correctIndex": 3,
+   "back": "20π",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A prism with a square base of side 2 and height 3 has volume 12.",
+   "back": "True",
+   "explanation": "4 × 3 = 12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A cube of side s has total surface area ______ s².",
+   "back": "6",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total surface area of a cube of side 3.",
+   "back": "6 × 9 = 54.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

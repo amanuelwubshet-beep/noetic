@@ -1,0 +1,599 @@
+{
+ "summary": "Equation of a line. Slope (gradient) m = (y₂ − y₁)/(x₂ − x₁) for x₁ ≠ x₂; horizontal lines have slope 0; vertical lines have undefined slope. Forms: point–slope y − y₁ = m(x − x₁); slope–intercept y = mx + b (b the y-intercept); two-point form (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁); general form ax + by + c = 0. Examples: the slope through (0, −2) and (4, 6) is 2, so y = 2x − 2. The line through (2, 1) with slope 3: y − 1 = 3(x − 2), so y = 3x − 5, or 3x − y − 5 = 0. Example: y − 5 = 0 is the horizontal line y = 5 with slope 0.",
+ "keyPoints": [
+  "Slope m = (y₂ − y₁)/(x₂ − x₁).",
+  "Point–slope: y − y₁ = m(x − x₁).",
+  "Slope–intercept: y = mx + b.",
+  "General form: ax + by + c = 0.",
+  "Horizontal lines have slope 0."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Equation of a line. Slope (gradient) m = (y₂ − y₁)/(x₂ − x₁) for x₁ ≠ x₂; horizontal lines have slope 0; vertical lines have undefined slope. Forms: point–slope y − y₁ = m(x − x₁); slope–intercept y = mx + b (b the y-intercept); two-point form (y − y₁)/(y₂ − y₁) = (x − x₁)/(x₂ − x₁); general form ax + by + c = 0. Examples: the slope through (0, −2) and (4, 6) is 2, so y = 2x − 2. The line through (2, 1) with slope 3: y − 1 = 3(x − 2), so y = 3x − 5, or 3x − y − 5 = 0. Example: y − 5 = 0 is the horizontal line y = 5 with slope 0."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The slope of a line through (x₁, y₁) and (x₂, y₂) is:",
+   "options": [
+    "(y₂ − y₁)/(x₂ − x₁)",
+    "(x₂ − x₁)/(y₂ − y₁)",
+    "x₁ − x₂",
+    "(y₁ + y₂)/2"
+   ],
+   "correctIndex": 0,
+   "back": "(y₂ − y₁)/(x₂ − x₁)",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The slope of a horizontal line is:",
+   "options": [
+    "undefined",
+    "1",
+    "0",
+    "−1"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The slope of a vertical line is:",
+   "options": [
+    "0",
+    "infinity only",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "undefined",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The slope of the line through (0, −2) and (4, 6) is:",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (0, −2) and (4, 6) has equation:",
+   "options": [
+    "y = x − 2",
+    "y = 2x − 2",
+    "y = 2x + 2",
+    "y = −2x − 2"
+   ],
+   "correctIndex": 1,
+   "back": "y = 2x − 2",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (2, 1) with slope 3 has equation:",
+   "options": [
+    "y = 3x − 5",
+    "y = x − 5",
+    "y = 3x + 5",
+    "y = 3x − 1"
+   ],
+   "correctIndex": 0,
+   "back": "y = 3x − 5",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (2, 1) with slope 3, in general form, is:",
+   "options": [
+    "3x + y − 5 = 0",
+    "x − 3y − 5 = 0",
+    "3x − y + 5 = 0",
+    "3x − y − 5 = 0"
+   ],
+   "correctIndex": 3,
+   "back": "3x − y − 5 = 0",
+   "explanation": "Section 7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The point–slope form of a line is:",
+   "options": [
+    "y = mx + b",
+    "ax + by = 0",
+    "y − y₁ = m(x − x₁)",
+    "x = my"
+   ],
+   "correctIndex": 2,
+   "back": "y − y₁ = m(x − x₁)",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The slope–intercept form of a line is:",
+   "options": [
+    "x = c",
+    "ax + by + c = 0",
+    "y = mx + b",
+    "y − y₁ = m(x − x₁)"
+   ],
+   "correctIndex": 2,
+   "back": "y = mx + b",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In y = mx + b, b represents:",
+   "options": [
+    "the slope",
+    "the x-intercept",
+    "the y-intercept",
+    "the vertex"
+   ],
+   "correctIndex": 2,
+   "back": "the y-intercept",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In y = mx + b, m represents:",
+   "options": [
+    "the x-intercept",
+    "the distance",
+    "the y-intercept",
+    "the slope"
+   ],
+   "correctIndex": 3,
+   "back": "the slope",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The general form of a line is:",
+   "options": [
+    "x² + y² = r²",
+    "y − y₁ = m(x − x₁)",
+    "y = mx + b",
+    "ax + by + c = 0"
+   ],
+   "correctIndex": 3,
+   "back": "ax + by + c = 0",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line y − 5 = 0 is:",
+   "options": [
+    "vertical",
+    "horizontal",
+    "diagonal",
+    "undefined"
+   ],
+   "correctIndex": 1,
+   "back": "horizontal",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line y − 5 = 0 has slope:",
+   "options": [
+    "5",
+    "1",
+    "0",
+    "undefined"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line x = 4 has slope:",
+   "options": [
+    "0",
+    "undefined",
+    "4",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "undefined",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (1, 3) and (3, 7) has slope:",
+   "options": [
+    "4",
+    "1/2",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (1, 3) and (3, 7) has equation:",
+   "options": [
+    "y = 3x",
+    "y = x + 2",
+    "y = 2x + 1",
+    "y = 2x − 1"
+   ],
+   "correctIndex": 2,
+   "back": "y = 2x + 1",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line with slope −2 through (0, 4) is:",
+   "options": [
+    "y = 4x − 2",
+    "y = −2x + 4",
+    "y = 2x + 4",
+    "y = −2x − 4"
+   ],
+   "correctIndex": 1,
+   "back": "y = −2x + 4",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The x-intercept of y = 2x − 4 is:",
+   "options": [
+    "2",
+    "−4",
+    "4",
+    "−2"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-intercept of y = 2x − 4 is:",
+   "options": [
+    "−4",
+    "2",
+    "−2",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "−4",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The two-point form uses:",
+   "options": [
+    "one point and the origin",
+    "the coordinates of two points",
+    "the intercepts only",
+    "the slope only"
+   ],
+   "correctIndex": 1,
+   "back": "the coordinates of two points",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (−1, 2) and (3, −2) has slope:",
+   "options": [
+    "−1",
+    "1",
+    "4",
+    "−4"
+   ],
+   "correctIndex": 0,
+   "back": "−1",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (−1, 2) and (3, −2) has y-intercept:",
+   "options": [
+    "2",
+    "1",
+    "−1",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The general form 2x + 3y − 6 = 0 has slope:",
+   "options": [
+    "2/3",
+    "3/2",
+    "−2/3",
+    "−3/2"
+   ],
+   "correctIndex": 2,
+   "back": "−2/3",
+   "explanation": "Section 7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The general form 2x + 3y − 6 = 0 has y-intercept:",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Section 7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The general form 2x + 3y − 6 = 0 has x-intercept:",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "−3"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Section 7.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the slope of a line?",
+   "options": [
+    "the ratio of vertical change to horizontal change",
+    "the horizontal change",
+    "the midpoint",
+    "the length of the line"
+   ],
+   "correctIndex": 0,
+   "back": "the ratio of vertical change to horizontal change",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a steep line?",
+   "options": [
+    "a line with slope 0",
+    "a horizontal line",
+    "a line through the origin only",
+    "a line with a large absolute slope"
+   ],
+   "correctIndex": 3,
+   "back": "a line with a large absolute slope",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the gradient of a hill?",
+   "options": [
+    "the ratio of the vertical rise to horizontal distance",
+    "the height of the hill",
+    "the hill’s colour",
+    "the hill’s length"
+   ],
+   "correctIndex": 0,
+   "back": "the ratio of the vertical rise to horizontal distance",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Horizontal lines have slope 0.",
+   "back": "True",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The slope of a vertical line is 0.",
+   "back": "False",
+   "explanation": "It is undefined.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = mx + b has y-intercept b.",
+   "back": "True",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The line through (2, 1) with slope 3 is y = 3x + 1.",
+   "back": "False",
+   "explanation": "It is y = 3x − 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The general form of a line can be written as ax + by + c = 0.",
+   "back": "True",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The slope of the line through (0, −2) and (4, 6) is ______.",
+   "back": "2",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The line through (2, 1) with slope 3 is y = 3x ______ 5.",
+   "back": "−",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A horizontal line has slope ______.",
+   "back": "0",
+   "explanation": "Section 7.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the equation of the line through (0, −2) and (4, 6).",
+   "back": "y = 2x − 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the general form of y − 1 = 3(x − 2).",
+   "back": "3x − y − 5 = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the slope of 2x + 3y − 6 = 0.",
+   "back": "−2/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the slope–intercept form?",
+   "back": "y = mx + b.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the point–slope form?",
+   "back": "y − y₁ = m(x − x₁).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (1, 2) with slope −1 is:",
+   "options": [
+    "y = x + 1",
+    "y = x + 3",
+    "y = −x − 3",
+    "y = −x + 3"
+   ],
+   "correctIndex": 3,
+   "back": "y = −x + 3",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (0, 5) with slope 3 is:",
+   "options": [
+    "y = 5x + 3",
+    "y = 3x",
+    "y = 3x + 5",
+    "y = 3x − 5"
+   ],
+   "correctIndex": 2,
+   "back": "y = 3x + 5",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (−2, 4) and (2, 0) has slope:",
+   "options": [
+    "−4",
+    "−1",
+    "1",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "−1",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The line through (1, 1) and (3, 5) has equation:",
+   "options": [
+    "y = 4x − 3",
+    "y = 2x + 1",
+    "y = 2x − 1",
+    "y = x"
+   ],
+   "correctIndex": 2,
+   "back": "y = 2x − 1",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The line y = 2x + 3 passes through (0, 3).",
+   "back": "True",
+   "explanation": "Section 7.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The line x = 5 has slope 0.",
+   "back": "False",
+   "explanation": "It is vertical with undefined slope.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The line y = −3x + 7 has y-intercept ______.",
+   "back": "7",
+   "explanation": "Section 7.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the equation of the line with slope 4 through (1, 2).",
+   "back": "y = 4x − 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

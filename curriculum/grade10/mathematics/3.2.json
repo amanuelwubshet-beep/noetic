@@ -1,0 +1,599 @@
+{
+ "summary": "The exponential function and its graph. An exponential function with base a is f(x) = aˣ where a > 0 and a ≠ 1. If a = 1 the function is constant (f = 1), so a ≠ 1 is required. Examples: f(x) = 3ˣ gives f(2) = 9, f(0) = 1 and f(−1) = 1/3. Rewrite with a common base, e.g. 4ˣ = (2²)ˣ = 2²ˣ and (1/9)ˣ = 3⁻²ˣ. The graph of y = 2ˣ passes through (0, 1), (1, 2), (2, 4), (−1, 1/2); it is always positive, has the x-axis (y = 0) as horizontal asymptote and increases for a > 1 (decreases for 0 < a < 1).",
+ "keyPoints": [
+  "f(x) = aˣ with a > 0 and a ≠ 1.",
+  "Exponential graphs pass through (0, 1).",
+  "The x-axis is a horizontal asymptote.",
+  "Output is always positive.",
+  "Increasing if a > 1; decreasing if 0 < a < 1."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The exponential function and its graph. An exponential function with base a is f(x) = aˣ where a > 0 and a ≠ 1. If a = 1 the function is constant (f = 1), so a ≠ 1 is required. Examples: f(x) = 3ˣ gives f(2) = 9, f(0) = 1 and f(−1) = 1/3. Rewrite with a common base, e.g. 4ˣ = (2²)ˣ = 2²ˣ and (1/9)ˣ = 3⁻²ˣ. The graph of y = 2ˣ passes through (0, 1), (1, 2), (2, 4), (−1, 1/2); it is always positive, has the x-axis (y = 0) as horizontal asymptote and increases for a > 1 (decreases for 0 < a < 1)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An exponential function has the form:",
+   "options": [
+    "f(x) = ax + b",
+    "f(x) = aˣ with a > 0 and a ≠ 1",
+    "f(x) = xᵃ",
+    "f(x) = a/x"
+   ],
+   "correctIndex": 1,
+   "back": "f(x) = aˣ with a > 0 and a ≠ 1",
+   "explanation": "Definition 3.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must a ≠ 1 in an exponential function?",
+   "options": [
+    "because the graph is a line",
+    "because 1 is not positive",
+    "because 1ˣ = 1 is constant",
+    "because log 1 is undefined only"
+   ],
+   "correctIndex": 2,
+   "back": "because 1ˣ = 1 is constant",
+   "explanation": "Note in 3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 3ˣ, the value f(2) is:",
+   "options": [
+    "9",
+    "6",
+    "5",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "9",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 3ˣ, the value f(0) is:",
+   "options": [
+    "3",
+    "0",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 3ˣ, the value f(−1) is:",
+   "options": [
+    "3",
+    "−3",
+    "1/3",
+    "−1/3"
+   ],
+   "correctIndex": 2,
+   "back": "1/3",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Writing 4ˣ in base 2 gives:",
+   "options": [
+    "2ˣ",
+    "2²ˣ",
+    "4²ˣ",
+    "2ˣ²"
+   ],
+   "correctIndex": 1,
+   "back": "2²ˣ",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Writing √2 as a power of 2 gives:",
+   "options": [
+    "1/2",
+    "2²",
+    "2",
+    "2^(1/2)"
+   ],
+   "correctIndex": 3,
+   "back": "2^(1/2)",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = 2ˣ passes through:",
+   "options": [
+    "(1, 0)",
+    "(0, 1)",
+    "(0, 0)",
+    "(0, 2)"
+   ],
+   "correctIndex": 1,
+   "back": "(0, 1)",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For y = 2ˣ, the point at x = 3 is:",
+   "options": [
+    "(3, 6)",
+    "(8, 3)",
+    "(3, 9)",
+    "(3, 8)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 8)",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For y = 2ˣ, the value at x = −1 is:",
+   "options": [
+    "−1/2",
+    "1/2",
+    "−2",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "1/2",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The horizontal asymptote of y = aˣ is:",
+   "options": [
+    "x = 1",
+    "y = 1",
+    "the y-axis, x = 0",
+    "the x-axis, y = 0"
+   ],
+   "correctIndex": 3,
+   "back": "the x-axis, y = 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The output of y = aˣ is always:",
+   "options": [
+    "zero",
+    "negative",
+    "positive",
+    "any real number"
+   ],
+   "correctIndex": 2,
+   "back": "positive",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For 0 < a < 1, the graph of y = aˣ is:",
+   "options": [
+    "a vertical line",
+    "decreasing",
+    "constant",
+    "increasing"
+   ],
+   "correctIndex": 1,
+   "back": "decreasing",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a > 1, the graph of y = aˣ is:",
+   "options": [
+    "constant",
+    "decreasing",
+    "a parabola",
+    "increasing"
+   ],
+   "correctIndex": 3,
+   "back": "increasing",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = aˣ is:",
+   "options": [
+    "integers only",
+    "all positive numbers",
+    "all real numbers",
+    "x ≥ 0"
+   ],
+   "correctIndex": 2,
+   "back": "all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = aˣ is:",
+   "options": [
+    "all positive real numbers",
+    "y ≥ 1",
+    "all integers",
+    "all real numbers"
+   ],
+   "correctIndex": 0,
+   "back": "all positive real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = aˣ meets the y-axis at:",
+   "options": [
+    "(0, 1)",
+    "(0, 0)",
+    "(0, a)",
+    "(1, 0)"
+   ],
+   "correctIndex": 0,
+   "back": "(0, 1)",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(1/9)ˣ can be written as:",
+   "options": [
+    "3⁻²ˣ",
+    "9⁻ˣ",
+    "9ˣ",
+    "3²ˣ"
+   ],
+   "correctIndex": 0,
+   "back": "3⁻²ˣ",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Evaluating 2^(−2) gives:",
+   "options": [
+    "1/4",
+    "−4",
+    "4",
+    "−1/4"
+   ],
+   "correctIndex": 0,
+   "back": "1/4",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Evaluating 10^0 gives:",
+   "options": [
+    "1",
+    "undefined",
+    "10",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Section 3.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes exponential growth?",
+   "options": [
+    "output becomes zero",
+    "output increases by a fixed amount each step",
+    "output multiplied by a constant factor over equal steps",
+    "output stays the same"
+   ],
+   "correctIndex": 2,
+   "back": "output multiplied by a constant factor over equal steps",
+   "explanation": "Section 3.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which point lies on y = 2ˣ?",
+   "options": [
+    "(4, 2)",
+    "(2, 2)",
+    "(3, 6)",
+    "(2, 4)"
+   ],
+   "correctIndex": 3,
+   "back": "(2, 4)",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which point lies on y = 3ˣ?",
+   "options": [
+    "(0, 0)",
+    "(1, 1)",
+    "(−1, −3)",
+    "(−1, 1/3)"
+   ],
+   "correctIndex": 3,
+   "back": "(−1, 1/3)",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a horizontal asymptote?",
+   "options": [
+    "a horizontal line the graph approaches but does not reach",
+    "the x-intercept",
+    "the vertex",
+    "a vertical line"
+   ],
+   "correctIndex": 0,
+   "back": "a horizontal line the graph approaches but does not reach",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = (1/2)ˣ, the value at x = 3 is:",
+   "options": [
+    "−1/8",
+    "8",
+    "3/2",
+    "1/8"
+   ],
+   "correctIndex": 3,
+   "back": "1/8",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The exponent in f(x) = aˣ is:",
+   "options": [
+    "the number 1",
+    "the variable x",
+    "the constant a",
+    "a fixed number"
+   ],
+   "correctIndex": 1,
+   "back": "the variable x",
+   "explanation": "Note in 3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The function f(x) = 1ˣ is an exponential function.",
+   "back": "False",
+   "explanation": "It is constant and excluded by a ≠ 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exponential outputs are always positive.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = 2ˣ passes through (0, 0).",
+   "back": "False",
+   "explanation": "It passes through (0, 1).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "For a > 1, y = aˣ is increasing.",
+   "back": "True",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The x-axis is a horizontal asymptote of y = aˣ.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "y = 3ˣ passes through (0, ______).",
+   "back": "1",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The base of f(x) = 5ˣ must be positive and not equal to ______.",
+   "back": "1",
+   "explanation": "Definition 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "f(2) for f(x) = 3ˣ equals ______.",
+   "back": "9",
+   "explanation": "Example in 3.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write 8ˣ in the form 2^(kx).",
+   "back": "8ˣ = (2³)ˣ = 2^(3x), so k = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate f(−1) for f(x) = 3ˣ.",
+   "back": "f(−1) = 3⁻¹ = 1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the base condition for exponential functions?",
+   "back": "a > 0 and a ≠ 1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which point does every y = aˣ pass through?",
+   "back": "(0, 1).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 5ˣ has f(1) =",
+   "options": [
+    "1",
+    "5",
+    "25",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 10ˣ has f(2) =",
+   "options": [
+    "1000",
+    "10",
+    "100",
+    "20"
+   ],
+   "correctIndex": 2,
+   "back": "100",
+   "explanation": "Section 3.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2ˣ, f(−2) =",
+   "options": [
+    "1/4",
+    "−4",
+    "−1/4",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "1/4",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = 4ˣ passes through the point with x = 1 and y =",
+   "options": [
+    "16",
+    "4",
+    "1",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = (1/2)ˣ at x = 0 is:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "1/2"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation is exponential?",
+   "options": [
+    "y = 5x",
+    "y = 5ˣ",
+    "y = x⁵",
+    "y = 5/x"
+   ],
+   "correctIndex": 1,
+   "back": "y = 5ˣ",
+   "explanation": "Definition 3.8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a = 0.5, y = aˣ is:",
+   "options": [
+    "constant",
+    "undefined",
+    "increasing",
+    "decreasing"
+   ],
+   "correctIndex": 3,
+   "back": "decreasing",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = 3ˣ is never equal to 0.",
+   "back": "True",
+   "explanation": "Its outputs are always positive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = (1/3)ˣ is increasing.",
+   "back": "False",
+   "explanation": "It is decreasing since 0 < 1/3 < 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For f(x) = 6ˣ, f(0) = ______.",
+   "back": "1",
+   "explanation": "Section 3.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write 27ˣ in the form 3^(kx).",
+   "back": "27ˣ = (3³)ˣ = 3^(3x), so k = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the output of f(x) = aˣ when x = 0?",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

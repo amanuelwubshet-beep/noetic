@@ -1,0 +1,591 @@
+{
+ "summary": "Data Query Language (DQL): the SELECT command. DQL queries all or a subset of records from one or more tables, with filtering options. A SELECT statement describes the data wanted: what data a table contains, how data from different sources relates, which fields or calculations produce data, criteria for inclusion and whether/how to sort. Clauses: SELECT (required: lists the fields of interest), FROM (required: lists the tables), WHERE (optional: filter criteria), ORDER BY (optional: sorting). SELECT * FROM table_name retrieves all records; the asterisk means all columns. The example SELECT * FROM COURSE returns all course records.",
+ "keyPoints": [
+  "SELECT retrieves records; DQL command.",
+  "Clauses: SELECT and FROM required; WHERE and ORDER BY optional.",
+  "SELECT * FROM table_name returns all columns and rows.",
+  "WHERE filters records; ORDER BY sorts results."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Data Query Language (DQL): the SELECT command. DQL queries all or a subset of records from one or more tables, with filtering options. A SELECT statement describes the data wanted: what data a table contains, how data from different sources relates, which fields or calculations produce data, criteria for inclusion and whether/how to sort. Clauses: SELECT (required: lists the fields of interest), FROM (required: lists the tables), WHERE (optional: filter criteria), ORDER BY (optional: sorting). SELECT * FROM table_name retrieves all records; the asterisk means all columns. The example SELECT * FROM COURSE returns all course records."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "DQL provides which command for querying?",
+   "options": [
+    "INSERT",
+    "CREATE",
+    "SELECT",
+    "UPDATE"
+   ],
+   "correctIndex": 2,
+   "back": "SELECT",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SELECT can retrieve:",
+   "options": [
+    "only table names",
+    "only passwords",
+    "only database names",
+    "all or a subset of records from one or more tables"
+   ],
+   "correctIndex": 3,
+   "back": "all or a subset of records from one or more tables",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SELECT clause:",
+   "options": [
+    "creates tables",
+    "lists the fields that contain data of interest",
+    "sorts pages",
+    "deletes records"
+   ],
+   "correctIndex": 1,
+   "back": "lists the fields that contain data of interest",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The FROM clause:",
+   "options": [
+    "filters records",
+    "formats text",
+    "draws charts",
+    "lists the tables containing the fields"
+   ],
+   "correctIndex": 3,
+   "back": "lists the tables containing the fields",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The WHERE clause:",
+   "options": [
+    "deletes tables",
+    "specifies criteria each record must meet",
+    "creates indexes",
+    "sorts records"
+   ],
+   "correctIndex": 1,
+   "back": "specifies criteria each record must meet",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The ORDER BY clause:",
+   "options": [
+    "hides data",
+    "specifies how to sort the results",
+    "creates tables",
+    "deletes results"
+   ],
+   "correctIndex": 1,
+   "back": "specifies how to sort the results",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which clauses are required in a SELECT statement?",
+   "options": [
+    "WHERE only",
+    "SELECT and FROM",
+    "ORDER BY only",
+    "WHERE and ORDER BY"
+   ],
+   "correctIndex": 1,
+   "back": "SELECT and FROM",
+   "explanation": "Table 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which clauses are optional?",
+   "options": [
+    "WHERE and ORDER BY",
+    "SELECT only",
+    "SELECT and FROM",
+    "FROM only"
+   ],
+   "correctIndex": 0,
+   "back": "WHERE and ORDER BY",
+   "explanation": "Table 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "SELECT * FROM COURSE returns:",
+   "options": [
+    "no records",
+    "only the table name",
+    "all records and all columns of the COURSE table",
+    "only one record"
+   ],
+   "correctIndex": 2,
+   "back": "all records and all columns of the COURSE table",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The asterisk (*) in SELECT means:",
+   "options": [
+    "a comment",
+    "only the first column",
+    "all columns in the table",
+    "no columns"
+   ],
+   "correctIndex": 2,
+   "back": "all columns in the table",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A SELECT statement can describe:",
+   "options": [
+    "only paper",
+    "only font",
+    "how data from different sources is related",
+    "only colour"
+   ],
+   "correctIndex": 2,
+   "back": "how data from different sources is related",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Criteria that data must match are given in:",
+   "options": [
+    "FROM only",
+    "WHERE",
+    "ORDER BY only",
+    "SELECT only"
+   ],
+   "correctIndex": 1,
+   "back": "WHERE",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sorting of results is given in:",
+   "options": [
+    "SELECT only",
+    "ORDER BY",
+    "FROM only",
+    "WHERE only"
+   ],
+   "correctIndex": 1,
+   "back": "ORDER BY",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A SELECT on multiple tables:",
+   "options": [
+    "is possible in a single statement",
+    "requires separate databases",
+    "is impossible",
+    "requires a paper form"
+   ],
+   "correctIndex": 0,
+   "back": "is possible in a single statement",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 3.5 asks whether you have queried Google. This is similar to:",
+   "options": [
+    "sending a parcel",
+    "asking a database a question with SELECT",
+    "drawing a map",
+    "writing a letter"
+   ],
+   "correctIndex": 1,
+   "back": "asking a database a question with SELECT",
+   "explanation": "Brainstorming 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The flexibility of SQL is one reason it has:",
+   "options": [
+    "failed completely",
+    "succeeded as a query language in relational DBMSs",
+    "been removed",
+    "not been used"
+   ],
+   "correctIndex": 1,
+   "back": "succeeded as a query language in relational DBMSs",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “filter”?",
+   "options": [
+    "delete all records",
+    "select records that meet conditions",
+    "create tables",
+    "rename tables"
+   ],
+   "correctIndex": 1,
+   "back": "select records that meet conditions",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “clause”?",
+   "options": [
+    "a record",
+    "a table",
+    "a part of a SQL statement with a specific function",
+    "a column"
+   ],
+   "correctIndex": 2,
+   "back": "a part of a SQL statement with a specific function",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “subset”?",
+   "options": [
+    "part of a set of records",
+    "a table name",
+    "no records",
+    "all records"
+   ],
+   "correctIndex": 0,
+   "back": "part of a set of records",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “result set”?",
+   "options": [
+    "the table design",
+    "the rows returned by a query",
+    "the user list",
+    "the database name"
+   ],
+   "correctIndex": 1,
+   "back": "the rows returned by a query",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “asterisk in SQL”?",
+   "options": [
+    "wildcard meaning all columns",
+    "a comment mark",
+    "an error",
+    "a blank"
+   ],
+   "correctIndex": 0,
+   "back": "wildcard meaning all columns",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “table_name placeholder”?",
+   "options": [
+    "the colour of the table",
+    "the name of the table in the statement",
+    "the name of the user",
+    "the row count"
+   ],
+   "correctIndex": 1,
+   "back": "the name of the table in the statement",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “SQL statement”?",
+   "options": [
+    "a sound",
+    "a complete instruction to the database",
+    "a paragraph of text",
+    "a picture"
+   ],
+   "correctIndex": 1,
+   "back": "a complete instruction to the database",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sort results”?",
+   "options": [
+    "delete records",
+    "duplicate records",
+    "hide records",
+    "arrange records in order"
+   ],
+   "correctIndex": 3,
+   "back": "arrange records in order",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SELECT FROM is a complete statement without a table.",
+   "back": "False",
+   "explanation": "FROM names the table.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "WHERE is required in every SELECT.",
+   "back": "False",
+   "explanation": "WHERE is optional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ORDER BY is optional.",
+   "back": "True",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "SELECT * FROM COURSE selects all records from COURSE.",
+   "back": "True",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The asterisk selects only the first column.",
+   "back": "False",
+   "explanation": "It selects all columns.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DQL can query multiple tables in one statement.",
+   "back": "True",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ______ clause lists the tables containing the fields.",
+   "back": "FROM",
+   "explanation": "Table 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ______ clause specifies filter criteria.",
+   "back": "WHERE",
+   "explanation": "Table 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ______ clause sorts the results.",
+   "back": "ORDER BY",
+   "explanation": "Table 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a statement to select all records from the STUDENT table.",
+   "back": "SELECT * FROM STUDENT;",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which clause would you use to sort by name?",
+   "back": "ORDER BY name.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does SELECT do?",
+   "back": "lists fields of data to retrieve from tables.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the WHERE clause do?",
+   "back": "filters records by criteria.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "SELECT FROM COURSE returns the:",
+   "options": [
+    "staff records",
+    "student records",
+    "course records",
+    "fee records"
+   ],
+   "correctIndex": 2,
+   "back": "course records",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The result of SELECT is shown as:",
+   "options": [
+    "a photo",
+    "a map",
+    "a sound",
+    "a table of selected records"
+   ],
+   "correctIndex": 3,
+   "back": "a table of selected records",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A WHERE clause could limit results to courses in one:",
+   "options": [
+    "department",
+    "colour",
+    "size",
+    "weight"
+   ],
+   "correctIndex": 0,
+   "back": "department",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ORDER BY clause could sort courses by:",
+   "options": [
+    "course name",
+    "credit colour",
+    "paper size",
+    "page number"
+   ],
+   "correctIndex": 0,
+   "back": "course name",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A SELECT statement always requires a WHERE clause.",
+   "back": "False",
+   "explanation": "WHERE is optional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The FROM clause must name at least one table.",
+   "back": "True",
+   "explanation": "Table 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "SELECT * retrieves all ______ in the table.",
+   "back": "columns",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a result set?",
+   "back": "the rows returned by a query.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a query returning only the course name column from COURSE.",
+   "back": "SELECT course_name FROM COURSE;",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “query result”?",
+   "options": [
+    "database design",
+    "user list",
+    "table format only",
+    "records matching the query"
+   ],
+   "correctIndex": 3,
+   "back": "records matching the query",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “selection of fields”?",
+   "options": [
+    "choosing a colour",
+    "choosing a size",
+    "choosing which columns to return",
+    "choosing a font"
+   ],
+   "correctIndex": 2,
+   "back": "choosing which columns to return",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sorting in SQL”?",
+   "options": [
+    "renaming tables",
+    "adding fields",
+    "ordering results with ORDER BY",
+    "deleting results"
+   ],
+   "correctIndex": 2,
+   "back": "ordering results with ORDER BY",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “SELECT-FROM-WHERE pattern”?",
+   "options": [
+    "the design of a logo",
+    "the layout of a web page",
+    "the basic structure of a query",
+    "the basic structure of a spreadsheet"
+   ],
+   "correctIndex": 2,
+   "back": "the basic structure of a query",
+   "explanation": "Section 3.2.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

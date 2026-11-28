@@ -1,0 +1,717 @@
+{
+ "summary": "Oxidation and reduction. Oxidation is loss of electrons (increase in oxidation number); reduction is gain of electrons (decrease in oxidation number). In Mg(s) + 2H+ → Mg2+ + H2(g), Mg is oxidised and H+ is reduced; Cl– ions are spectator ions. Oxidation and reduction always occur together as redox reactions. Activity 2.1 asks learners to identify redox reactions, identify the oxidised, reduced, oxidising and reducing agents in Mg(s) + Zn2+(aq) → Zn(s) + Mg2+(aq), and calculate oxidation numbers of C in C2O4^2–, Cr in K2CrO4 and Cl in HClO4.",
+ "keyPoints": [
+  "Oxidation: loss of electrons, oxidation number increases.",
+  "Reduction: gain of electrons, oxidation number decreases.",
+  "Oxidation and reduction always occur together (redox).",
+  "Spectator ions do not change in a reaction."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Oxidation and reduction. Oxidation is loss of electrons (increase in oxidation number); reduction is gain of electrons (decrease in oxidation number). In Mg(s) + 2H+ → Mg2+ + H2(g), Mg is oxidised and H+ is reduced; Cl– ions are spectator ions. Oxidation and reduction always occur together as redox reactions. Activity 2.1 asks learners to identify redox reactions, identify the oxidised, reduced, oxidising and reducing agents in Mg(s) + Zn2+(aq) → Zn(s) + Mg2+(aq), and calculate oxidation numbers of C in C2O4^2–, Cr in K2CrO4 and Cl in HClO4."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Oxidation is defined in modern terms as:",
+   "options": [
+    "a decrease in oxidation number",
+    "the addition of hydrogen only",
+    "loss of electrons and an increase in oxidation number",
+    "gain of electrons"
+   ],
+   "correctIndex": 2,
+   "back": "loss of electrons and an increase in oxidation number",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reduction is defined as:",
+   "options": [
+    "loss of electrons",
+    "the loss of oxygen only",
+    "an increase in oxidation number",
+    "gain of electrons and a decrease in oxidation number"
+   ],
+   "correctIndex": 3,
+   "back": "gain of electrons and a decrease in oxidation number",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Originally, oxidation was defined as:",
+   "options": [
+    "the loss of mass",
+    "the addition of electrons",
+    "the removal of hydrogen only",
+    "the adding of oxygen to a compound"
+   ],
+   "correctIndex": 3,
+   "back": "the adding of oxygen to a compound",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Originally, reduction was used to describe:",
+   "options": [
+    "the cooling of metal",
+    "the burning of fuel",
+    "the melting of ice",
+    "the production of a metal from an ore"
+   ],
+   "correctIndex": 3,
+   "back": "the production of a metal from an ore",
+   "explanation": "Section 2.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg(s) + 2H+(aq) → Mg2+(aq) + H2(g), which species is oxidised?",
+   "options": [
+    "H+",
+    "Mg2+",
+    "Mg",
+    "H2"
+   ],
+   "correctIndex": 2,
+   "back": "Mg",
+   "explanation": "Section 2.1.1 example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same reaction, which species is reduced?",
+   "options": [
+    "Cl–",
+    "Mg",
+    "H+",
+    "H2 only"
+   ],
+   "correctIndex": 2,
+   "back": "H+",
+   "explanation": "Section 2.1.1 example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cl– ions in the HCl example are:",
+   "options": [
+    "spectator ions",
+    "reduced",
+    "catalysts",
+    "oxidised"
+   ],
+   "correctIndex": 0,
+   "back": "spectator ions",
+   "explanation": "Section 2.1.1 example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation and reduction reactions always:",
+   "options": [
+    "never occur",
+    "occur separately",
+    "occur in pairs",
+    "occur only in gases"
+   ],
+   "correctIndex": 2,
+   "back": "occur in pairs",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why are oxidation and reduction together called redox?",
+   "options": [
+    "because they produce oxygen",
+    "because they need heat",
+    "because they cannot occur independently",
+    "because they form salts"
+   ],
+   "correctIndex": 2,
+   "back": "because they cannot occur independently",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg(s) + Zn2+(aq) → Zn(s) + Mg2+(aq), the reducing agent is:",
+   "options": [
+    "Mg2+",
+    "Mg",
+    "Zn2+",
+    "Zn"
+   ],
+   "correctIndex": 1,
+   "back": "Mg",
+   "explanation": "Activity 2.1, item 2d.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same reaction, the oxidising agent is:",
+   "options": [
+    "Zn",
+    "Mg2+",
+    "Zn2+",
+    "Mg"
+   ],
+   "correctIndex": 2,
+   "back": "Zn2+",
+   "explanation": "Activity 2.1, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of Cl in HClO4 is:",
+   "options": [
+    "+1",
+    "+5",
+    "–1",
+    "+7"
+   ],
+   "correctIndex": 3,
+   "back": "+7",
+   "explanation": "Activity 2.1, item 3c.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of Cr in K2CrO4 is:",
+   "options": [
+    "+4",
+    "+3",
+    "+6",
+    "+2"
+   ],
+   "correctIndex": 2,
+   "back": "+6",
+   "explanation": "Activity 2.1, item 3b.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of C in C2O4^2– is:",
+   "options": [
+    "+3",
+    "–2",
+    "+4",
+    "+2"
+   ],
+   "correctIndex": 0,
+   "back": "+3",
+   "explanation": "Activity 2.1, item 3a.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a redox reaction?",
+   "options": [
+    "AgNO3 + NaCl → AgCl + NaNO3",
+    "HCl + NaOH → NaCl + H2O",
+    "Ca(s) + 2H2O(l) → Ca(OH)2(aq) + H2(g)",
+    "H2SO4 + 2NaOH → Na2SO4 + 2H2O"
+   ],
+   "correctIndex": 2,
+   "back": "Ca(s) + 2H2O(l) → Ca(OH)2(aq) + H2(g)",
+   "explanation": "Activity 2.1, item 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ca + 2H2O → Ca(OH)2 + H2, calcium is:",
+   "options": [
+    "oxidised",
+    "a spectator",
+    "reduced",
+    "unchanged"
+   ],
+   "correctIndex": 0,
+   "back": "oxidised",
+   "explanation": "Activity 2.1, item 1a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The precipitation reaction AgNO3 + NaCl → AgCl + NaNO3 is:",
+   "options": [
+    "a reduction only",
+    "not a redox reaction",
+    "a redox reaction",
+    "a combustion"
+   ],
+   "correctIndex": 1,
+   "back": "not a redox reaction",
+   "explanation": "Activity 2.1, item 1c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An oxidation number increases when an atom:",
+   "options": [
+    "is neutral",
+    "gains electrons",
+    "is a noble gas",
+    "loses electrons"
+   ],
+   "correctIndex": 3,
+   "back": "loses electrons",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An oxidation number decreases when an atom:",
+   "options": [
+    "loses electrons",
+    "gains electrons",
+    "is a metal",
+    "stays neutral"
+   ],
+   "correctIndex": 1,
+   "back": "gains electrons",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An oxidising agent:",
+   "options": [
+    "is reduced in the reaction",
+    "is a spectator ion",
+    "is never involved",
+    "is oxidised"
+   ],
+   "correctIndex": 0,
+   "back": "is reduced in the reaction",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A reducing agent:",
+   "options": [
+    "is a salt",
+    "is a spectator",
+    "is reduced",
+    "is oxidised in the reaction"
+   ],
+   "correctIndex": 3,
+   "back": "is oxidised in the reaction",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of an element in its elemental form is:",
+   "options": [
+    "zero",
+    "+1",
+    "+2",
+    "–1"
+   ],
+   "correctIndex": 0,
+   "back": "zero",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of Mg in Mg2+ is:",
+   "options": [
+    "+2",
+    "+1",
+    "–2",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "+2",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of H in H2 is:",
+   "options": [
+    "–1",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of O in most compounds is:",
+   "options": [
+    "0",
+    "+2",
+    "+1",
+    "–2"
+   ],
+   "correctIndex": 3,
+   "back": "–2",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the reaction Zn + Cu2+ → Zn2+ + Cu, zinc is:",
+   "options": [
+    "an oxidising agent",
+    "a spectator",
+    "oxidised",
+    "reduced"
+   ],
+   "correctIndex": 2,
+   "back": "oxidised",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same reaction, copper ions are:",
+   "options": [
+    "spectators",
+    "reduced",
+    "oxidised",
+    "reducing agents"
+   ],
+   "correctIndex": 1,
+   "back": "reduced",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “redox”?",
+   "options": [
+    "hydrolysis only",
+    "precipitation only",
+    "neutralisation only",
+    "reduction and oxidation together"
+   ],
+   "correctIndex": 3,
+   "back": "reduction and oxidation together",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “spectator ion”?",
+   "options": [
+    "an ion that is reduced",
+    "a neutral molecule",
+    "an ion that does not change in a reaction",
+    "an ion that is oxidised"
+   ],
+   "correctIndex": 2,
+   "back": "an ion that does not change in a reaction",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron transfer”?",
+   "options": [
+    "movement of protons only",
+    "movement of neutrons",
+    "movement of electrons from one species to another",
+    "change in colour only"
+   ],
+   "correctIndex": 2,
+   "back": "movement of electrons from one species to another",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oxidation state”?",
+   "options": [
+    "its colour",
+    "its volume",
+    "the charge an atom would have if bonds were ionic",
+    "its mass"
+   ],
+   "correctIndex": 2,
+   "back": "the charge an atom would have if bonds were ionic",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sulphate”?",
+   "options": [
+    "SO2",
+    "SO4^2–",
+    "SO3",
+    "S2–"
+   ],
+   "correctIndex": 1,
+   "back": "SO4^2–",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chromate”?",
+   "options": [
+    "CrO4^2–",
+    "Cr2O3",
+    "CrO2",
+    "CrO"
+   ],
+   "correctIndex": 0,
+   "back": "CrO4^2–",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “perchlorate”?",
+   "options": [
+    "ClO–",
+    "ClO4–",
+    "ClO2–",
+    "ClO3–"
+   ],
+   "correctIndex": 1,
+   "back": "ClO4–",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metal ore”?",
+   "options": [
+    "a gas",
+    "a pure metal",
+    "a natural rock containing a metal compound",
+    "an alloy"
+   ],
+   "correctIndex": 2,
+   "back": "a natural rock containing a metal compound",
+   "explanation": "Section 2.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “displacement reaction”?",
+   "options": [
+    "a metal displacing another metal from a solution",
+    "a precipitation only",
+    "a hydrolysis",
+    "a neutralisation"
+   ],
+   "correctIndex": 0,
+   "back": "a metal displacing another metal from a solution",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “half-reaction”?",
+   "options": [
+    "the oxidation or reduction part of a redox reaction",
+    "a catalyst",
+    "a neutralisation",
+    "the full reaction only"
+   ],
+   "correctIndex": 0,
+   "back": "the oxidation or reduction part of a redox reaction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron gain”?",
+   "options": [
+    "ionisation only",
+    "oxidation",
+    "neutralisation",
+    "reduction"
+   ],
+   "correctIndex": 3,
+   "back": "reduction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electron loss”?",
+   "options": [
+    "reduction",
+    "precipitation",
+    "neutralisation",
+    "oxidation"
+   ],
+   "correctIndex": 3,
+   "back": "oxidation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oxidising power”?",
+   "options": [
+    "ability to remove electrons",
+    "ability to melt",
+    "ability to dissolve",
+    "ability to give electrons"
+   ],
+   "correctIndex": 0,
+   "back": "ability to remove electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reducing power”?",
+   "options": [
+    "ability to freeze",
+    "ability to accept electrons",
+    "ability to dissolve",
+    "ability to donate electrons"
+   ],
+   "correctIndex": 3,
+   "back": "ability to donate electrons",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “the Mg and H+ example”?",
+   "options": [
+    "neutralisation",
+    "water splitting",
+    "precipitation",
+    "magnesium reacting with acid"
+   ],
+   "correctIndex": 3,
+   "back": "magnesium reacting with acid",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogen gas formed”?",
+   "options": [
+    "H2(g) released from acid",
+    "O2 released",
+    "Cl2 released",
+    "N2 released"
+   ],
+   "correctIndex": 0,
+   "back": "H2(g) released from acid",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “calcium hydroxide”?",
+   "options": [
+    "Ca(OH)2",
+    "CaCO3",
+    "CaCl2",
+    "CaO"
+   ],
+   "correctIndex": 0,
+   "back": "Ca(OH)2",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Ca(OH)2 aqueous”?",
+   "options": [
+    "gaseous calcium",
+    "dissolved calcium hydroxide",
+    "molten calcium",
+    "solid calcium"
+   ],
+   "correctIndex": 1,
+   "back": "dissolved calcium hydroxide",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silver nitrate”?",
+   "options": [
+    "AgNO3",
+    "Ag2O",
+    "AgCl",
+    "Ag2SO4"
+   ],
+   "correctIndex": 0,
+   "back": "AgNO3",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sodium sulphate”?",
+   "options": [
+    "Na2S",
+    "NaSO3",
+    "Na2SO4",
+    "NaHSO4 only"
+   ],
+   "correctIndex": 2,
+   "back": "Na2SO4",
+   "explanation": "Activity 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “redox equation balancing”?",
+   "options": [
+    "adding random coefficients",
+    "changing charges arbitrarily",
+    "deleting species",
+    "ensuring electrons lost equal electrons gained"
+   ],
+   "correctIndex": 3,
+   "back": "ensuring electrons lost equal electrons gained",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrochemistry”?",
+   "options": [
+    "chemistry of sugar",
+    "chemistry of rocks",
+    "chemistry of gases only",
+    "chemistry of electron transfer and current"
+   ],
+   "correctIndex": 3,
+   "back": "chemistry of electron transfer and current",
+   "explanation": "Unit 2 title.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oxidation of iron”?",
+   "options": [
+    "rusting by loss of electrons",
+    "boiling",
+    "freezing",
+    "melting"
+   ],
+   "correctIndex": 0,
+   "back": "rusting by loss of electrons",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

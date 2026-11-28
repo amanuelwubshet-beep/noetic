@@ -1,0 +1,608 @@
+{
+ "summary": "A base produces OH⁻ ions in water (Arrhenius), and soluble bases are alkalis such as NaOH, KOH and Ca(OH)₂. Bases taste bitter, feel slippery, turn litmus blue and neutralise acids. pOH = −log[OH⁻] and pH + pOH = 14 at 25 °C. Bases are prepared from active metals with water, basic oxides with water, or double displacement.",
+ "keyPoints": [
+  "Arrhenius: base releases OH⁻; alkalis are soluble.",
+  "pOH = −log[OH⁻]; pH + pOH = 14 at 25 °C.",
+  "Preparation: metal + water, basic oxide + water, double displacement.",
+  "Precautions: bases can burn skin."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Bases are the chemical partners of acids. This section gives the definition, examples, properties, pOH, and preparation."
+  },
+  {
+   "heading": "Definition and examples",
+   "body": "Bases are oxides or hydroxides of metals. Arrhenius: a base produces hydroxide ions in water; soluble ones are alkalis. NaOH (soap, paper, textiles), KOH (soft soap, fertiliser), Ca(OH)₂ (mortar, bleaching powder, soil acidity)."
+  },
+  {
+   "heading": "Properties",
+   "body": "Bitter taste, slippery feel, turn red litmus blue, neutralise acids to form salt and water."
+  },
+  {
+   "heading": "Strength and concentration",
+   "body": "Strong bases dissociate completely; weak bases only partly (NH₃). Concentrated alkali has much base per volume; dilute has little."
+  },
+  {
+   "heading": "pOH and pH",
+   "body": "pOH = −log[OH⁻]. At 25 °C pH + pOH = 14. Example: pOH 2 gives [OH⁻] = 10⁻² M and pH 12."
+  },
+  {
+   "heading": "Preparation",
+   "body": "Active metals with water give hydroxide and hydrogen; basic oxides with water give hydroxides; double displacement between soluble salts gives an insoluble hydroxide."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking every base is soluble. 2. Forgetting the 14 relationship. 3. Using [H⁺] for a base calculation without converting. 4. Ignoring safety."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "According to Arrhenius, a base is a substance that:",
+   "options": [
+    "Releases H⁺",
+    "Is always solid",
+    "Produces OH⁻ ions in aqueous solution",
+    "Releases Cl⁻"
+   ],
+   "correctIndex": 2,
+   "back": "Produces OH⁻ ions in aqueous solution",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Soluble bases are called:",
+   "options": [
+    "Acids",
+    "Oxides",
+    "Alkalis",
+    "Salts"
+   ],
+   "correctIndex": 2,
+   "back": "Alkalis",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NaOH is:",
+   "options": [
+    "A salt",
+    "A weak acid",
+    "A neutral oxide",
+    "A strong alkali (soluble base)"
+   ],
+   "correctIndex": 3,
+   "back": "A strong alkali (soluble base)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "KOH is used to produce:",
+   "options": [
+    "Paper only",
+    "Soft soap and fertilisers",
+    "Vinegar",
+    "Glass only"
+   ],
+   "correctIndex": 1,
+   "back": "Soft soap and fertilisers",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ca(OH)₂ is used to:",
+   "options": [
+    "Make mortar and bleaching powder and remove soil acidity",
+    "Make vinegar",
+    "Make petrol",
+    "Make sugar"
+   ],
+   "correctIndex": 0,
+   "back": "Make mortar and bleaching powder and remove soil acidity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases are oxides or hydroxides of:",
+   "options": [
+    "Metals",
+    "Noble gases",
+    "Hydrogen only",
+    "Nonmetals"
+   ],
+   "correctIndex": 0,
+   "back": "Metals",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Stomach antacid often contains:",
+   "options": [
+    "A base (e.g., magnesium or calcium hydroxide)",
+    "Hydrochloric acid",
+    "Acetic acid",
+    "Sodium chloride"
+   ],
+   "correctIndex": 0,
+   "back": "A base (e.g., magnesium or calcium hydroxide)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases generally taste:",
+   "options": [
+    "Sour",
+    "Sweet",
+    "Bitter",
+    "Salty only"
+   ],
+   "correctIndex": 2,
+   "back": "Bitter",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases feel:",
+   "options": [
+    "Sticky",
+    "Rough",
+    "Slippery (soapy)",
+    "Sharp"
+   ],
+   "correctIndex": 2,
+   "back": "Slippery (soapy)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases turn red litmus:",
+   "options": [
+    "Red",
+    "Green only",
+    "Colourless",
+    "Blue"
+   ],
+   "correctIndex": 3,
+   "back": "Blue",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases react with acids to give:",
+   "options": [
+    "Oxygen gas",
+    "Carbon dioxide only",
+    "Salt and water",
+    "Hydrogen gas"
+   ],
+   "correctIndex": 2,
+   "back": "Salt and water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strong bases:",
+   "options": [
+    "Ionise very little",
+    "Do not dissolve",
+    "Are gases",
+    "Ionise (dissociate) completely in water"
+   ],
+   "correctIndex": 3,
+   "back": "Ionise (dissociate) completely in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Weak bases:",
+   "options": [
+    "Form acids",
+    "Ionise completely",
+    "Are salts",
+    "Ionise only partially in water"
+   ],
+   "correctIndex": 3,
+   "back": "Ionise only partially in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Concentrated alkali means:",
+   "options": [
+    "A dilute base",
+    "A large amount of base per volume",
+    "An acid",
+    "A weak base"
+   ],
+   "correctIndex": 1,
+   "back": "A large amount of base per volume",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dilute alkali means:",
+   "options": [
+    "A strong base",
+    "A small amount of base per volume",
+    "An acid",
+    "A concentrated base"
+   ],
+   "correctIndex": 1,
+   "back": "A small amount of base per volume",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "pOH is defined as:",
+   "options": [
+    "−log[OH⁻]",
+    "−log[H⁺]",
+    "log[OH⁻]",
+    "1/[OH⁻]"
+   ],
+   "correctIndex": 0,
+   "back": "−log[OH⁻]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At 25 °C, the relationship between pH and pOH is:",
+   "options": [
+    "pH × pOH = 14",
+    "pH − pOH = 14",
+    "pH = pOH",
+    "pH + pOH = 14"
+   ],
+   "correctIndex": 3,
+   "back": "pH + pOH = 14",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pOH = 2 has pH:",
+   "options": [
+    "14",
+    "2",
+    "12",
+    "7"
+   ],
+   "correctIndex": 2,
+   "back": "12",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH 11 has pOH:",
+   "options": [
+    "14",
+    "3",
+    "1",
+    "11"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pOH 4 has [OH⁻] of:",
+   "options": [
+    "4 M",
+    "1 × 10⁻¹⁰ M",
+    "1 × 10⁻⁴ M",
+    "0.4 M"
+   ],
+   "correctIndex": 2,
+   "back": "1 × 10⁻⁴ M",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with [OH⁻] = 1 × 10⁻³ M has pOH:",
+   "options": [
+    "1",
+    "11",
+    "3",
+    "14"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH 12 is:",
+   "options": [
+    "Zero",
+    "Basic",
+    "Acidic",
+    "Neutral"
+   ],
+   "correctIndex": 1,
+   "back": "Basic",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three methods of preparing bases in the text are:",
+   "options": [
+    "Combustion, fermentation and hydrolysis",
+    "Heating, cooling, and filtering",
+    "Electrolysis, titration and distillation",
+    "Active metals with water, basic oxides with water, and double displacement"
+   ],
+   "correctIndex": 3,
+   "back": "Active metals with water, basic oxides with water, and double displacement",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Metal oxide + water gives:",
+   "options": [
+    "A base (metal hydroxide)",
+    "An acid",
+    "A salt",
+    "A gas"
+   ],
+   "correctIndex": 0,
+   "back": "A base (metal hydroxide)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Active metal + water gives:",
+   "options": [
+    "An acid",
+    "A metal oxide only",
+    "A metal hydroxide and hydrogen gas",
+    "A salt only"
+   ],
+   "correctIndex": 2,
+   "back": "A metal hydroxide and hydrogen gas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two laboratory bases mentioned are:",
+   "options": [
+    "NaOH and KOH",
+    "CO₂ and SO₂",
+    "NaCl and KCl",
+    "HCl and HNO₃"
+   ],
+   "correctIndex": 0,
+   "back": "NaOH and KOH",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an Arrhenius base?",
+   "options": [
+    "Ca(OH)₂",
+    "NaCl",
+    "SO₃",
+    "HCl"
+   ],
+   "correctIndex": 0,
+   "back": "Ca(OH)₂",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is a precaution with bases?",
+   "options": [
+    "Bases must be heated",
+    "Avoid contact with skin; bases can burn",
+    "Bases are harmless",
+    "Bases are always gases"
+   ],
+   "correctIndex": 1,
+   "back": "Avoid contact with skin; bases can burn",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which base is weak?",
+   "options": [
+    "Ca(OH)₂ (strong in sense of dissolved)",
+    "KOH",
+    "NaOH",
+    "NH₃ (ammonia) in water"
+   ],
+   "correctIndex": 3,
+   "back": "NH₃ (ammonia) in water",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Soluble bases are called alkalis.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "NaOH is a base.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "pOH + pH = 14 at 25 °C.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bases taste sour.",
+   "back": "False",
+   "explanation": "Bases taste bitter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A solution with pH 11 is basic.",
+   "back": "True",
+   "explanation": "pH above 7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A base produces ______ ions in water.",
+   "back": "OH⁻",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "pOH equals the negative logarithm of the ______ ion concentration.",
+   "back": "hydroxide",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "At 25 °C, pH + pOH equals ______.",
+   "back": "14",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Soluble bases are called ______.",
+   "back": "alkalis",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the Arrhenius definition of a base.",
+   "back": "A substance that produces OH⁻ ions in aqueous solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the pOH of a solution with pH 10.",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the [OH⁻] of a solution with pOH 2?",
+   "back": "1 × 10⁻² M.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two alkalis and one use for each.",
+   "back": "NaOH (soap manufacture) and Ca(OH)₂ (mortar, bleaching powder).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one precaution when working with bases.",
+   "back": "Wear eye protection and gloves; avoid skin contact because strong bases burn.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is pOH?",
+   "back": "−log[OH⁻].",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is pH + pOH at 25 °C?",
+   "back": "14.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is pH 12 basic?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alkali?",
+   "back": "A soluble base.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the taste of bases?",
+   "back": "Bitter.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pOH 13 has pH:",
+   "options": [
+    "13",
+    "1",
+    "7",
+    "14"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with [OH⁻] = 1 × 10⁻⁶ M has pH:",
+   "options": [
+    "14",
+    "1",
+    "8",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "pOH = 6, pH = 8.",
+   "difficulty": "hard"
+  }
+ ]
+}

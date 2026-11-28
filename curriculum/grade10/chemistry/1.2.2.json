@@ -1,0 +1,573 @@
+{
+ "summary": "Balancing applies the law of conservation of mass: atoms are neither created nor destroyed, so the number of atoms of each element must be the same on both sides. Three methods are used: inspection (trial and error), the least common multiple (LCM) method, and the algebraic method. Only coefficients change; subscripts in formulas never do.",
+ "keyPoints": [
+  "Balance by changing coefficients only.",
+  "Inspection: count atoms, start with the most complicated compound.",
+  "LCM method: useful when a common multiple of valencies makes coefficients clear.",
+  "Check all elements again after each change."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Once the formulas are right, the coefficients must be adjusted so that the same atoms appear on both sides. This section gives three methods for doing it."
+  },
+  {
+   "heading": "Why balancing is needed",
+   "body": "Atoms are conserved in chemical reactions (conservation of mass from Grade 9). An unbalanced equation would imply that atoms appear or disappear, which does not happen."
+  },
+  {
+   "heading": "Inspection method",
+   "body": "Follow four steps: 1. write the word equation; 2. write the correct formulas; 3. start with the most complicated compound and tabulate atoms on both sides; 4. adjust coefficients until each element matches. Example 1.3: Fe + H₂O → Fe₃O₄ + H₂. Balance Fe with 3 (3Fe), then O with 4 (4H₂O), then H with 4 (4H₂). The result is 3Fe + 4H₂O → Fe₃O₄ + 4H₂ with 3 Fe, 4 O and 8 H on each side. Inspection works best for simple equations."
+  },
+  {
+   "heading": "LCM method",
+   "body": "Take the least common multiple of the valencies of the atoms, then divide it by each valency to find the coefficients. The text works through aluminium with oxygen: Al + O₂ → Al₂O₃, giving 4Al + 3O₂ → 2Al₂O₃."
+  },
+  {
+   "heading": "Algebraic method",
+   "body": "Give each species an unknown coefficient, write an equation for each element, and solve the resulting set. This works for complicated equations where inspection is slow."
+  },
+  {
+   "heading": "Rules to remember",
+   "body": "Change only coefficients. Never change subscripts, because that changes the substance. After each change, check all elements, not only the one you just changed."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Changing subscripts. 2. Balancing one element and forgetting to check the others. 3. Leaving out the coefficient 1 when it is needed in calculations. 4. Using the wrong number of atoms for a polyatomic group. 5. Using the inspection method on a very complicated equation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The law of conservation of mass says that during a reaction:",
+   "options": [
+    "Atoms are destroyed",
+    "Atoms are created",
+    "Atoms are neither created nor destroyed",
+    "Mass increases"
+   ],
+   "correctIndex": 2,
+   "back": "Atoms are neither created nor destroyed",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To balance an equation means to:",
+   "options": [
+    "Remove the reactants",
+    "Change the formulas",
+    "Make the number of atoms of each element equal on both sides",
+    "Add a catalyst"
+   ],
+   "correctIndex": 2,
+   "back": "Make the number of atoms of each element equal on both sides",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Coefficients are placed:",
+   "options": [
+    "After the state symbols",
+    "Under the arrow",
+    "Inside the formulas",
+    "In front of the formulas"
+   ],
+   "correctIndex": 3,
+   "back": "In front of the formulas",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inspection method is also called:",
+   "options": [
+    "Algebraic method",
+    "LCM method",
+    "Titration",
+    "Trial and error or hit and trial"
+   ],
+   "correctIndex": 3,
+   "back": "Trial and error or hit and trial",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step in the inspection method is to:",
+   "options": [
+    "Write the word equation",
+    "Heat the mixture",
+    "Count electrons",
+    "Add coefficients randomly"
+   ],
+   "correctIndex": 0,
+   "back": "Write the word equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the inspection method, you should start with:",
+   "options": [
+    "The most complicated compound",
+    "The product with oxygen only",
+    "Any hydrogen",
+    "The simplest element"
+   ],
+   "correctIndex": 0,
+   "back": "The most complicated compound",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.3, Fe + H₂O → Fe₃O₄ + H₂ is balanced by putting ______ in front of Fe.",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.3, the balanced equation is:",
+   "options": [
+    "3Fe + H₂O → Fe₃O₄ + H₂",
+    "3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+    "Fe + H₂O → Fe₃O₄ + H₂",
+    "3Fe + 4H₂O → Fe₃O₄ + H₂"
+   ],
+   "correctIndex": 1,
+   "back": "3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced iron-water equation, the number of hydrogen atoms on each side is:",
+   "options": [
+    "6",
+    "8",
+    "2",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "Eight H in 4H₂O on the left and 4H₂ = 8 H on the right.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The inspection method works best for:",
+   "options": [
+    "Simple equations",
+    "Ionic equations only",
+    "Very complicated equations with many elements",
+    "Nuclear equations"
+   ],
+   "correctIndex": 0,
+   "back": "Simple equations",
+   "explanation": "Section note.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The LCM method uses:",
+   "options": [
+    "The density of reactants",
+    "The average atomic mass",
+    "The least common multiple of the total valency",
+    "The molar volume"
+   ],
+   "correctIndex": 2,
+   "back": "The least common multiple of the total valency",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Al + O₂ → Al₂O₃, the aluminium oxide formula is:",
+   "options": [
+    "AlO",
+    "Al₂O₃",
+    "Al₃O₂",
+    "Al₂O"
+   ],
+   "correctIndex": 1,
+   "back": "Al₂O₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The balanced equation for aluminium and oxygen is:",
+   "options": [
+    "2Al + O₂ → Al₂O₃",
+    "Al + O₂ → Al₂O₃",
+    "4Al + O₂ → 2Al₂O₃",
+    "4Al + 3O₂ → 2Al₂O₃"
+   ],
+   "correctIndex": 3,
+   "back": "4Al + 3O₂ → 2Al₂O₃",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced equation 4Al + 3O₂ → 2Al₂O₃, the number of Al atoms on the right is:",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A coefficient of 1 is:",
+   "options": [
+    "Always written",
+    "Required",
+    "Never allowed",
+    "Usually not written"
+   ],
+   "correctIndex": 3,
+   "back": "Usually not written",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An unbalanced equation has:",
+   "options": [
+    "No formulas",
+    "No arrow",
+    "Different numbers of atoms of an element on each side",
+    "Equal numbers on each side"
+   ],
+   "correctIndex": 2,
+   "back": "Different numbers of atoms of an element on each side",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When balancing by inspection, after you balance one element you should:",
+   "options": [
+    "Check all elements again",
+    "Change the formulas",
+    "Stop immediately",
+    "Remove coefficients"
+   ],
+   "correctIndex": 0,
+   "back": "Check all elements again",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The algebraic method uses:",
+   "options": [
+    "Only the periodic table",
+    "Only colours",
+    "Unknown coefficients written as letters and solved as equations",
+    "Only temperature"
+   ],
+   "correctIndex": 2,
+   "back": "Unknown coefficients written as letters and solved as equations",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of atoms in the iron-water unbalanced equation on the reactant side is:",
+   "options": [
+    "7",
+    "15",
+    "4",
+    "9"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "1 Fe + 2 H + 1 O = 4 atoms (Example 1.3 table).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The total number of atoms in the balanced iron-water equation on each side is:",
+   "options": [
+    "9",
+    "15",
+    "12",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "15",
+   "explanation": "Example 1.3 table.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A balanced equation for hydrogen and oxygen forming water is:",
+   "options": [
+    "H₂ + O₂ → 2H₂O",
+    "H₂ + O₂ → H₂O",
+    "2H₂ + O₂ → 2H₂O",
+    "2H₂ + 2O₂ → H₂O"
+   ],
+   "correctIndex": 2,
+   "back": "2H₂ + O₂ → 2H₂O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Balancing an equation changes:",
+   "options": [
+    "The state symbols",
+    "The identity of substances",
+    "Only the coefficients, not the formulas",
+    "The formulas of substances"
+   ],
+   "correctIndex": 2,
+   "back": "Only the coefficients, not the formulas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An equation can be balanced correctly only if:",
+   "options": [
+    "Each element has equal numbers of atoms on both sides",
+    "There is a catalyst",
+    "The products are gases",
+    "The reactants are solids"
+   ],
+   "correctIndex": 0,
+   "back": "Each element has equal numbers of atoms on both sides",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Balancing an equation changes the subscripts in formulas.",
+   "back": "False",
+   "explanation": "Only coefficients are changed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inspection method is also called trial and error.",
+   "back": "True",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The LCM method is the best for very simple equations.",
+   "back": "False",
+   "explanation": "Inspection is best for simple equations.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conservation of mass requires balanced equations.",
+   "back": "True",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In 3Fe + 4H₂O → Fe₃O₄ + 4H₂, there are 8 H atoms on each side.",
+   "back": "True",
+   "explanation": "Example 1.3 check.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The balanced aluminium equation is 4Al + 3O₂ → 2Al₂O₃.",
+   "back": "True",
+   "explanation": "Balanced by LCM example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A coefficient multiplies every atom in the formula it is attached to.",
+   "back": "True",
+   "explanation": "Basic rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "You can balance an equation by adding a new product.",
+   "back": "False",
+   "explanation": "You change coefficients only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To balance an equation means to make the number of atoms of each element ______.",
+   "back": "equal",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inspection method is also called trial and ______.",
+   "back": "error",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In 3Fe + 4H₂O → Fe₃O₄ + 4H₂, the coefficient of H₂O is ______.",
+   "back": "4",
+   "explanation": "Example 1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The balanced equation for aluminium and oxygen has ______ Al on the left.",
+   "back": "4",
+   "explanation": "LCM example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inspection method works best for ______ equations.",
+   "back": "simple",
+   "explanation": "Section note.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Balancing changes the ______ in front of formulas, not the formulas.",
+   "back": "coefficients",
+   "explanation": "Section 1.2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the four steps of the inspection method.",
+   "back": "Write the word equation; write the correct formulas; count atoms and tabulate; adjust coefficients until each element is equal on both sides.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must you start balancing with the most complicated compound?",
+   "back": "Because it fixes more atoms at once, so fewer adjustments are needed later.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Balance Fe + H₂O → Fe₃O₄ + H₂.",
+   "back": "3Fe + 4H₂O → Fe₃O₄ + 4H₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What law justifies balancing?",
+   "back": "The law of conservation of mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When is the inspection method most suitable?",
+   "back": "For simple equations where atoms can be counted and matched quickly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the law of conservation of mass?",
+   "back": "Atoms are neither created nor destroyed in a reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is balancing?",
+   "back": "Adjusting coefficients so atoms are equal on both sides.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the inspection method?",
+   "back": "Trial and error, adjusting coefficients by counting atoms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which part of a formula do you change to balance?",
+   "back": "The coefficient in front.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a coefficient?",
+   "back": "A number placed in front of a formula to balance an equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which balanced equation is correct for hydrogen and oxygen forming water?",
+   "options": [
+    "H₂ + O₂ → H₂O",
+    "2H₂ + O₂ → 2H₂O",
+    "2H₂ + 2O₂ → H₂O",
+    "H₂ + O₂ → 2H₂O"
+   ],
+   "correctIndex": 1,
+   "back": "2H₂ + O₂ → 2H₂O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the balanced iron-water equation, the number of Fe atoms on each side is:",
+   "options": [
+    "4",
+    "9",
+    "1",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The algebraic method solves for:",
+   "options": [
+    "Volumes",
+    "Densities",
+    "Unknown coefficients",
+    "Atomic masses"
+   ],
+   "correctIndex": 2,
+   "back": "Unknown coefficients",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

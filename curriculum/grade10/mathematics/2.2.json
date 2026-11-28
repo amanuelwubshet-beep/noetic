@@ -1,0 +1,612 @@
+{
+ "summary": "Operations on polynomial functions. Polynomials are added, subtracted, multiplied and divided using like-term rules and the commutative, associative and distributive laws. (f + g)(x) = f(x) + g(x) and (f − g)(x) = f(x) − g(x) by combining coefficients of like terms; the sum or difference of polynomials is a polynomial, and its degree is at most the larger of the two degrees. The product (f·g)(x) = f(x)·g(x) has degree equal to the sum of the degrees. Division is handled by the quotient, valid where the denominator is non-zero. Example: (2x⁴ + 5x³ + x² + 9x + 4) + (−3x³ + 5x² − 5x − 9) = 2x⁴ + 2x³ + 6x² + 4x − 5.",
+ "keyPoints": [
+  "Add or subtract like terms.",
+  "The sum of polynomials is a polynomial.",
+  "Degree of a sum ≤ the larger degree.",
+  "Degree of a product = sum of the degrees."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Operations on polynomial functions. Polynomials are added, subtracted, multiplied and divided using like-term rules and the commutative, associative and distributive laws. (f + g)(x) = f(x) + g(x) and (f − g)(x) = f(x) − g(x) by combining coefficients of like terms; the sum or difference of polynomials is a polynomial, and its degree is at most the larger of the two degrees. The product (f·g)(x) = f(x)·g(x) has degree equal to the sum of the degrees. Division is handled by the quotient, valid where the denominator is non-zero. Example: (2x⁴ + 5x³ + x² + 9x + 4) + (−3x³ + 5x² − 5x − 9) = 2x⁴ + 2x³ + 6x² + 4x − 5."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The sum (f + g)(x) of polynomials f and g is defined as:",
+   "options": [
+    "f(g(x))",
+    "f(x) − g(x) only",
+    "f(x) + g(x)",
+    "f(x) · g(x)"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) + g(x)",
+   "explanation": "Definition 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The difference (f − g)(x) is defined as:",
+   "options": [
+    "f(x) · g(x)",
+    "f(x) + g(x)",
+    "g(x) − f(x)",
+    "f(x) − g(x)"
+   ],
+   "correctIndex": 3,
+   "back": "f(x) − g(x)",
+   "explanation": "Definition 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair contains like terms?",
+   "options": [
+    "x⁵ and 2y⁵",
+    "2x and 2x³",
+    "5a² and 6a²",
+    "3x² and 2y²"
+   ],
+   "correctIndex": 2,
+   "back": "5a² and 6a²",
+   "explanation": "Activity 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair contains unlike terms?",
+   "options": [
+    "5x and 6x",
+    "a² and 4a²",
+    "2x and 2x²",
+    "7 and 3"
+   ],
+   "correctIndex": 2,
+   "back": "2x and 2x²",
+   "explanation": "Activity 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(2x⁴ + 5x³ + x² + 9x + 4) + (−3x³ + 5x² − 5x − 9) equals:",
+   "options": [
+    "2x⁴ + 8x³ + 6x² + 4x − 5",
+    "2x⁴ + 2x³ − 4x² + 4x − 5",
+    "2x⁴ + 2x³ + 6x² + 4x − 5",
+    "2x⁴ + 2x³ + 6x² + 14x − 5"
+   ],
+   "correctIndex": 2,
+   "back": "2x⁴ + 2x³ + 6x² + 4x − 5",
+   "explanation": "Example 1 of 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2x² + 3x − 5) + (2x² − 3x + 3) equals:",
+   "options": [
+    "4x² − 2",
+    "4x² + 6x − 2",
+    "2x² − 2",
+    "4x² − 8"
+   ],
+   "correctIndex": 0,
+   "back": "4x² − 2",
+   "explanation": "Example 1 of 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f = x³ + 2x and g = x² − x + 1, f + g equals:",
+   "options": [
+    "x³ + x² + x + 1",
+    "x³ − x² + 3x − 1",
+    "x³ + x² + x − 1",
+    "x³ + x² + 3x + 1"
+   ],
+   "correctIndex": 0,
+   "back": "x³ + x² + x + 1",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f = x³ + 2x and g = x² − x + 1, f − g equals:",
+   "options": [
+    "x³ + x² + 3x − 1",
+    "x³ + x² + x + 1",
+    "x³ − x² + 3x − 1",
+    "x³ − x² + x − 1"
+   ],
+   "correctIndex": 2,
+   "back": "x³ − x² + 3x − 1",
+   "explanation": "Section 2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "(f − g)(x) for f = −2x³ + 5x² + 3x + 2 and g = −2x³ + 4x² + 8x − 7 is:",
+   "options": [
+    "x² + 5x + 9",
+    "−x² − 5x + 9",
+    "x² − 5x + 9",
+    "x² − 5x − 9"
+   ],
+   "correctIndex": 2,
+   "back": "x² − 5x + 9",
+   "explanation": "Example 2 of 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(f − g)(x) for f = 6x⁵ + 5x⁴ + 2x³ − x² + 4x − 3 and g = 5x⁴ + x³ + 4x² − 3x − 3 is:",
+   "options": [
+    "6x⁵ + x³ − 5x² + 7x − 6",
+    "6x⁵ + x³ − 5x² + 7x",
+    "6x⁵ + 10x⁴ + x³ − 5x²",
+    "6x⁵ + x³ − 3x² + 7x"
+   ],
+   "correctIndex": 1,
+   "back": "6x⁵ + x³ − 5x² + 7x",
+   "explanation": "Example 2 of 2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If f = x² + 1 and g = x + 2, then the product f·g is:",
+   "options": [
+    "x² + 2x + 3",
+    "x³ + 2x² + x",
+    "x³ + x² + x + 2",
+    "x³ + 2x² + x + 2"
+   ],
+   "correctIndex": 3,
+   "back": "x³ + 2x² + x + 2",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of the product of a degree 2 and a degree 3 polynomial is:",
+   "options": [
+    "1",
+    "5",
+    "6",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of the sum of a degree 4 and a degree 2 polynomial is:",
+   "options": [
+    "8",
+    "6",
+    "2",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Observation in 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f and g have the same degree, the degree of f + g may be:",
+   "options": [
+    "always higher",
+    "always 1",
+    "lower than or equal to the common degree",
+    "always zero"
+   ],
+   "correctIndex": 2,
+   "back": "lower than or equal to the common degree",
+   "explanation": "Observation in 2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of two polynomial functions is always:",
+   "options": [
+    "a polynomial function",
+    "a constant only",
+    "a rational function",
+    "not defined"
+   ],
+   "correctIndex": 0,
+   "back": "a polynomial function",
+   "explanation": "Observation in 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The product (f·g)(x) of f(x) = x and g(x) = x + 1 is:",
+   "options": [
+    "x² + x",
+    "x + 1",
+    "x²",
+    "2x + 1"
+   ],
+   "correctIndex": 0,
+   "back": "x² + x",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(x + 1)(x − 1) expands to:",
+   "options": [
+    "x − 1",
+    "x² − 1",
+    "x² + 1",
+    "x² − 2x + 1"
+   ],
+   "correctIndex": 1,
+   "back": "x² − 1",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(f · g)(x) for f = x and g = x − 3 is:",
+   "options": [
+    "x² − 3x",
+    "x² + 3x",
+    "x − 3",
+    "x² − 3"
+   ],
+   "correctIndex": 0,
+   "back": "x² − 3x",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The commutative law of addition states that a + b equals:",
+   "options": [
+    "a − b",
+    "ab",
+    "b + a",
+    "a + b + 1"
+   ],
+   "correctIndex": 2,
+   "back": "b + a",
+   "explanation": "Activity 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The distributive law states that a(b + c) equals:",
+   "options": [
+    "a + b + c",
+    "a + bc",
+    "ab + c",
+    "ab + ac"
+   ],
+   "correctIndex": 3,
+   "back": "ab + ac",
+   "explanation": "Activity 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Is a − b equal to b − a in general?",
+   "options": [
+    "No, subtraction is not commutative",
+    "Only when a is zero",
+    "Only when a = b",
+    "Yes, always"
+   ],
+   "correctIndex": 0,
+   "back": "No, subtraction is not commutative",
+   "explanation": "Activity 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression a − (b + c) equals:",
+   "options": [
+    "a − b + c",
+    "a − b − c",
+    "a + b − c",
+    "a − b − c − 1"
+   ],
+   "correctIndex": 1,
+   "back": "a − b − c",
+   "explanation": "Activity 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The expression a − (b − c) equals:",
+   "options": [
+    "a + b + c",
+    "a + b − c",
+    "a − b + c",
+    "a − b − c"
+   ],
+   "correctIndex": 2,
+   "back": "a − b + c",
+   "explanation": "Activity 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Combining like terms in 3x² + 2x² gives:",
+   "options": [
+    "5x⁴",
+    "6x²",
+    "5x",
+    "5x²"
+   ],
+   "correctIndex": 3,
+   "back": "5x²",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2x³ − x and g(x) = 2x³ + 3x, f + g equals:",
+   "options": [
+    "2x³ + 2x",
+    "4x³ − 2x",
+    "4x³ + 2x",
+    "4x⁶ + 2x"
+   ],
+   "correctIndex": 2,
+   "back": "4x³ + 2x",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2x³ − x and g(x) = 2x³ + 3x, f − g equals:",
+   "options": [
+    "−4x³ − 4x",
+    "4x³ − 4x",
+    "4x",
+    "−4x"
+   ],
+   "correctIndex": 3,
+   "back": "−4x",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “like terms”?",
+   "options": [
+    "terms with different exponents",
+    "terms with no variable",
+    "terms of different degree only",
+    "terms with the same variable and exponent"
+   ],
+   "correctIndex": 3,
+   "back": "terms with the same variable and exponent",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unlike terms”?",
+   "options": [
+    "terms with the same exponent",
+    "terms whose variable parts differ",
+    "terms that cancel",
+    "terms with equal coefficients"
+   ],
+   "correctIndex": 1,
+   "back": "terms whose variable parts differ",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of the difference f − g when f and g have the same leading term may be:",
+   "options": [
+    "lower than the common degree",
+    "undefined",
+    "always zero",
+    "higher than both"
+   ],
+   "correctIndex": 0,
+   "back": "lower than the common degree",
+   "explanation": "Observation in 2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The product of two polynomials is a polynomial.",
+   "back": "True",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The difference of two polynomials is a polynomial.",
+   "back": "True",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Subtraction of polynomials is commutative.",
+   "back": "False",
+   "explanation": "a − b is not equal to b − a in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The degree of a product equals the sum of the degrees.",
+   "back": "True",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding x³ and −x³ gives 0 for the x³ term.",
+   "back": "True",
+   "explanation": "Example 2 of 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To add polynomials, combine the coefficients of ______ terms.",
+   "back": "like",
+   "explanation": "Note in 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The degree of f·g equals the ______ of the degrees of f and g.",
+   "back": "sum",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "(f + g)(x) = f(x) + ______.",
+   "back": "g(x)",
+   "explanation": "Definition 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (f + g)(x) for f(x) = 2x⁴ + 5x³ + x² + 9x + 4 and g(x) = −3x³ + 5x² − 5x − 9.",
+   "back": "2x⁴ + 2x³ + 6x² + 4x − 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the degree of (x² + 1)(x + 2).",
+   "back": "degree 3 (2 + 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is (f − g)(x)?",
+   "back": "f(x) − g(x).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rule for the degree of a product?",
+   "back": "degree(f·g) = degree(f) + degree(g).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(3x + 2) + (x² − 4x) equals:",
+   "options": [
+    "x² − 7x + 2",
+    "x² + 7x + 2",
+    "x² − x + 2",
+    "4x² + 2"
+   ],
+   "correctIndex": 2,
+   "back": "x² − x + 2",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(x³ − 2x) − (x³ + 5x) equals:",
+   "options": [
+    "−7x³",
+    "−7x",
+    "2x³ − 7x",
+    "−3x"
+   ],
+   "correctIndex": 1,
+   "back": "−7x",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(x + 3)(x + 2) equals:",
+   "options": [
+    "x² + 5x + 6",
+    "x² + 6x + 5",
+    "x² + 6",
+    "x² + 5x − 6"
+   ],
+   "correctIndex": 0,
+   "back": "x² + 5x + 6",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(2x − 1)(x + 4) equals:",
+   "options": [
+    "2x² + 7x − 4",
+    "2x² + 8x − 4",
+    "2x² − 7x − 4",
+    "2x² + 7x + 4"
+   ],
+   "correctIndex": 0,
+   "back": "2x² + 7x − 4",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of (x² + 3)(x³ − 1) is:",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Section 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The degree of (x⁴ − x) − (x⁴ + 2) is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Section 2.2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum of two degree-3 polynomials can have degree 0.",
+   "back": "True",
+   "explanation": "e.g. (x³ + 1) + (−x³ + 2) = 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "(x + 1)(x + 1) = x² + ______x + 1.",
+   "back": "2",
+   "explanation": "Section 2.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Simplify (2x² + 3x − 5) + (2x² − 3x + 3).",
+   "back": "4x² − 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "summary": "A molecular equation writes reactants and products as formulas with states. An ionic equation separates soluble strong electrolytes into ions, and a net ionic equation keeps only the species that actually change, removing spectator ions. The solubility rules tell which product is a precipitate.",
+ "keyPoints": [
+  "Molecular → ionic → net ionic equation.",
+  "Spectator ions appear unchanged on both sides and cancel.",
+  "Use solubility rules to identify precipitates.",
+  "Charge must balance in net ionic equations."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Describing reactions in solution at the level of ions, so you can see what really happens."
+  },
+  {
+   "heading": "Molecular equation",
+   "body": "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). The (aq) marks dissolved species; (s) marks the precipitate AgCl."
+  },
+  {
+   "heading": "Ionic equation",
+   "body": "Strong electrolytes such as AgNO₃, NaCl and NaNO₃ dissolve completely as ions. AgCl stays a solid. Full ionic equation: Ag⁺ + NO₃⁻ + Na⁺ + Cl⁻ → AgCl(s) + Na⁺ + NO₃⁻."
+  },
+  {
+   "heading": "Spectator ions and net ionic equation",
+   "body": "Na⁺ and NO₃⁻ are spectators: they appear on both sides and are cancelled. Net ionic equation: Ag⁺(aq) + Cl⁻(aq) → AgCl(s)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Writing insoluble compounds as ions. 2. Failing to cancel spectators. 3. Forgetting charge balance. 4. Missing (aq) or (s) states."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A molecular equation shows reactants and products:",
+   "options": [
+    "Only as gases",
+    "Only as ions",
+    "As solids only",
+    "As if they were molecular substances"
+   ],
+   "correctIndex": 3,
+   "back": "As if they were molecular substances",
+   "explanation": "Section 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In AgNO₃ + NaCl → AgCl(s) + NaNO₃(aq), the (s) indicates:",
+   "options": [
+    "AgCl is a liquid",
+    "AgCl is a gas",
+    "AgCl precipitates as a solid",
+    "AgCl dissolves"
+   ],
+   "correctIndex": 2,
+   "back": "AgCl precipitates as a solid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In that reaction, the (aq) for NaNO₃ is used because:",
+   "options": [
+    "It is insoluble",
+    "It is a soluble ionic compound that stays dissolved",
+    "It is a gas",
+    "It is a solid"
+   ],
+   "correctIndex": 1,
+   "back": "It is a soluble ionic compound that stays dissolved",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Spectator ions are:",
+   "options": [
+    "Gases",
+    "Ions that react",
+    "Ions that appear unchanged on both sides",
+    "Ions that are removed by filtration"
+   ],
+   "correctIndex": 2,
+   "back": "Ions that appear unchanged on both sides",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the AgNO₃ + NaCl reaction, the spectator ions are:",
+   "options": [
+    "Na⁺ and Cl⁻",
+    "AgCl and NaNO₃",
+    "Na⁺ and NO₃⁻",
+    "Ag⁺ and Cl⁻"
+   ],
+   "correctIndex": 2,
+   "back": "Na⁺ and NO₃⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The net ionic equation for AgNO₃ + NaCl is:",
+   "options": [
+    "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+    "Ag + Cl → AgCl",
+    "AgNO₃ + NaCl → AgCl",
+    "Na⁺ + NO₃⁻ → NaNO₃"
+   ],
+   "correctIndex": 0,
+   "back": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strong electrolytes in solution:",
+   "options": [
+    "Form gases",
+    "Remain as molecules",
+    "Dissociate completely into ions",
+    "Are insoluble"
+   ],
+   "correctIndex": 2,
+   "back": "Dissociate completely into ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Soluble ionic compounds in ionic equations are written as:",
+   "options": [
+    "Solid crystals",
+    "Molecules",
+    "Gases",
+    "Separated ions with (aq)"
+   ],
+   "correctIndex": 3,
+   "back": "Separated ions with (aq)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "AgCl in an ionic equation is written as:",
+   "options": [
+    "Ag(s) + Cl(s)",
+    "AgCl(s) (it does not dissolve)",
+    "AgCl(aq)",
+    "Ag⁺(aq) + Cl⁻(aq)"
+   ],
+   "correctIndex": 1,
+   "back": "AgCl(s) (it does not dissolve)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Net ionic equations omit:",
+   "options": [
+    "Reactants",
+    "Precipitates",
+    "Spectator ions",
+    "Products"
+   ],
+   "correctIndex": 2,
+   "back": "Spectator ions",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A precipitate is:",
+   "options": [
+    "An insoluble solid formed in solution",
+    "A solvent",
+    "A soluble salt",
+    "A gas bubble"
+   ],
+   "correctIndex": 0,
+   "back": "An insoluble solid formed in solution",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To predict whether a precipitate forms, you use:",
+   "options": [
+    "Melting points",
+    "The solubility rules",
+    "Atomic masses",
+    "Density tables"
+   ],
+   "correctIndex": 1,
+   "back": "The solubility rules",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair forms a precipitate?",
+   "options": [
+    "K⁺ and NO₃⁻",
+    "Na⁺ and SO₄²⁻",
+    "Na⁺ and Cl⁻",
+    "Ba²⁺ and SO₄²⁻ (BaSO₄)"
+   ],
+   "correctIndex": 3,
+   "back": "Ba²⁺ and SO₄²⁻ (BaSO₄)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair does NOT form a precipitate?",
+   "options": [
+    "Ag⁺ and Cl⁻",
+    "Ba²⁺ and SO₄²⁻",
+    "Na⁺ and NO₃⁻",
+    "Pb²⁺ and I⁻"
+   ],
+   "correctIndex": 2,
+   "back": "Na⁺ and NO₃⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair forms a precipitate with Pb²⁺?",
+   "options": [
+    "Na⁺",
+    "K⁺",
+    "I⁻ (PbI₂)",
+    "NO₃⁻"
+   ],
+   "correctIndex": 2,
+   "back": "I⁻ (PbI₂)",
+   "explanation": "PbI₂ is insoluble.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which net ionic equation is correct for Ba²⁺ + SO₄²⁻?",
+   "options": [
+    "SO₄ → SO₄²⁻",
+    "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+    "Ba²⁺ → Ba",
+    "Ba + SO₄ → BaSO₄"
+   ],
+   "correctIndex": 1,
+   "back": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a spectator in Ba(NO₃)₂ + Na₂SO₄?",
+   "options": [
+    "Na⁺ and NO₃⁻",
+    "BaSO₄",
+    "Ba²⁺ and SO₄²⁻",
+    "Na₂SO₄ only"
+   ],
+   "correctIndex": 0,
+   "back": "Na⁺ and NO₃⁻",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Net ionic equation charges must:",
+   "options": [
+    "Be zero always",
+    "Be unbalanced",
+    "Be positive only",
+    "Balance (equal total charge on both sides)"
+   ],
+   "correctIndex": 3,
+   "back": "Balance (equal total charge on both sides)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Ag⁺ + Cl⁻ → AgCl, the total charge on the left is:",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "−1"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "+1 + (−1) = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas formed in a reaction is indicated by:",
+   "options": [
+    "(g)",
+    "(aq)",
+    "(s)",
+    "(l)"
+   ],
+   "correctIndex": 0,
+   "back": "(g)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A net ionic equation includes spectator ions.",
+   "back": "False",
+   "explanation": "It omits them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "AgCl is soluble in water.",
+   "back": "False",
+   "explanation": "It is insoluble and precipitates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strong electrolytes dissociate fully into ions in solution.",
+   "back": "True",
+   "explanation": "Section 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Spectator ions cancel from both sides of an ionic equation.",
+   "back": "True",
+   "explanation": "Section 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ions appearing on both sides unchanged are called ______ ions.",
+   "back": "spectator",
+   "explanation": "Section 2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solid formed from a solution is a ______.",
+   "back": "precipitate",
+   "explanation": "Section 2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The net ionic equation for Ag⁺ + Cl⁻ is Ag⁺ + Cl⁻ → ______.",
+   "back": "AgCl(s)",
+   "explanation": "Section 2.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a molecular equation?",
+   "back": "A chemical equation with reactants and products written as whole formulas, with states in brackets.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an ionic equation?",
+   "back": "An equation written with soluble strong electrolytes as separated ions and insoluble solids as formulas.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the net ionic equation for AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).",
+   "back": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do the solubility rules help write a net ionic equation?",
+   "back": "They tell which products are insoluble (written as solids) and which stay dissolved (written as ions).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are sodium and nitrate spectator ions?",
+   "back": "They appear unchanged on both sides and do not take part in the reaction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a spectator ion?",
+   "back": "An ion not involved in the reaction, unchanged on both sides.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a net ionic equation?",
+   "back": "An equation showing only the species that react.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a precipitate?",
+   "back": "An insoluble solid formed in solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a strong electrolyte?",
+   "back": "A substance that dissociates completely into ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is AgCl(s) written as ions?",
+   "back": "No, it is written as the solid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Net ionic equation for Pb²⁺ + 2I⁻ → PbI₂ is written:",
+   "options": [
+    "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+    "Pb + I₂ → PbI₂",
+    "I⁻ → I",
+    "Pb²⁺ → Pb"
+   ],
+   "correctIndex": 0,
+   "back": "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gases are shown with (g) in net ionic equations.",
+   "back": "True",
+   "explanation": "Section 2.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does (g) mean?",
+   "back": "Gas.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Net ionic equation for Ca²⁺ + CO₃²⁻ → CaCO₃ is written with:",
+   "options": [
+    "CaCO₃(s)",
+    "CaCO₃(aq)",
+    "Ca(s)",
+    "CO₃(g)"
+   ],
+   "correctIndex": 0,
+   "back": "CaCO₃(s)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair stays in solution (no precipitate) with Na₂SO₄ and KCl?",
+   "options": [
+    "Pb²⁺ and I⁻",
+    "Na⁺, K⁺, SO₄²⁻, Cl⁻ (no insoluble product)",
+    "Ba²⁺ and SO₄²⁻",
+    "Ag⁺ and Cl⁻"
+   ],
+   "correctIndex": 1,
+   "back": "Na⁺, K⁺, SO₄²⁻, Cl⁻ (no insoluble product)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ba²⁺ + 2Cl⁻ + 2Na⁺ + SO₄²⁻ → BaSO₄(s) + 2Na⁺ + 2Cl⁻ net ionic is:",
+   "options": [
+    "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+    "Ba + SO₄ → BaSO₄",
+    "2Na⁺ + 2Cl⁻ → 2NaCl",
+    "Ba²⁺ + Cl⁻ → BaCl"
+   ],
+   "correctIndex": 0,
+   "back": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Pb(NO₃)₂ + 2KI → PbI₂(s) + 2KNO₃ net ionic equation is:",
+   "options": [
+    "Pb²⁺ → Pb",
+    "K⁺ + NO₃⁻ → KNO₃",
+    "Pb + I → PbI",
+    "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)"
+   ],
+   "correctIndex": 3,
+   "back": "Pb²⁺(aq) + 2I⁻(aq) → PbI₂(s)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A reaction where no solid forms and only ions remain is:",
+   "options": [
+    "A decomposition",
+    "Always a precipitate",
+    "One with no net ionic change (all spectators)",
+    "A combustion"
+   ],
+   "correctIndex": 2,
+   "back": "One with no net ionic change (all spectators)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Net ionic equations must show:",
+   "options": [
+    "Only solids",
+    "Only the species that change",
+    "All ions including spectators",
+    "Only gases"
+   ],
+   "correctIndex": 1,
+   "back": "Only the species that change",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(aq) after a formula means:",
+   "options": [
+    "Solid",
+    "Gas",
+    "Liquid",
+    "Dissolved in water"
+   ],
+   "correctIndex": 3,
+   "back": "Dissolved in water",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Strong electrolytes include:",
+   "options": [
+    "Oil in water",
+    "Sugar in water",
+    "Soluble salts such as NaCl",
+    "Ethanol in water"
+   ],
+   "correctIndex": 2,
+   "back": "Soluble salts such as NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sugar dissolved in water is:",
+   "options": [
+    "A precipitate",
+    "A non-electrolyte (molecules stay intact)",
+    "A strong electrolyte",
+    "Ionised"
+   ],
+   "correctIndex": 1,
+   "back": "A non-electrolyte (molecules stay intact)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An insoluble salt in an ionic equation is written as:",
+   "options": [
+    "Dissolved molecules",
+    "A solid formula (with (s))",
+    "A gas",
+    "Separated ions"
+   ],
+   "correctIndex": 1,
+   "back": "A solid formula (with (s))",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

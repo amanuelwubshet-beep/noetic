@@ -1,0 +1,577 @@
+{
+ "summary": "Surface area and volume of composed solids. A composed solid is made of several simpler solids. Decompose it into parts, compute each part’s volume and surface area, and then add (or subtract for removed parts). Example: a cone of altitude 9 cut parallel to its base at 7 cm from the vertex gives a frustum of height 2 with base areas 81 and 49; its volume is (2/3)(81 + 49 + 63) = 386/3. Example: a cone of radius 6, height 9 cut at height 6 gives a frustum of height 3 with radii 6 and 4, volume (3π/3)(36 + 24 + 16) = 76π. Example: a cylinder of radius 3 and height 10 with a hemisphere on top has volume 90π + 18π = 108π and total surface area 87π.",
+ "keyPoints": [
+  "Decompose a composed solid into parts.",
+  "Volume of a composed solid is the sum of the part volumes.",
+  "Subtract volumes of removed parts.",
+  "Surface area excludes faces that are joined."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Surface area and volume of composed solids. A composed solid is made of several simpler solids. Decompose it into parts, compute each part’s volume and surface area, and then add (or subtract for removed parts). Example: a cone of altitude 9 cut parallel to its base at 7 cm from the vertex gives a frustum of height 2 with base areas 81 and 49; its volume is (2/3)(81 + 49 + 63) = 386/3. Example: a cone of radius 6, height 9 cut at height 6 gives a frustum of height 3 with radii 6 and 4, volume (3π/3)(36 + 24 + 16) = 76π. Example: a cylinder of radius 3 and height 10 with a hemisphere on top has volume 90π + 18π = 108π and total surface area 87π."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The volume of a composed solid is:",
+   "options": [
+    "the largest part",
+    "the sum of the volumes of its parts",
+    "the smallest part",
+    "the product of the parts"
+   ],
+   "correctIndex": 1,
+   "back": "the sum of the volumes of its parts",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step to find the volume of a composed solid is to:",
+   "options": [
+    "multiply all dimensions",
+    "identify and separate its parts",
+    "ignore the smaller parts",
+    "add the surface areas"
+   ],
+   "correctIndex": 1,
+   "back": "identify and separate its parts",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of altitude 9 cut 7 cm from its vertex gives a frustum of height:",
+   "options": [
+    "7 cm",
+    "16 cm",
+    "2 cm",
+    "9 cm"
+   ],
+   "correctIndex": 2,
+   "back": "2 cm",
+   "explanation": "Example in 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The frustum in the cone example has base areas 81 and 49. Its volume is:",
+   "options": [
+    "130 cm³",
+    "193 cm³",
+    "386/3 cm³",
+    "128 cm³"
+   ],
+   "correctIndex": 2,
+   "back": "386/3 cm³",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone of radius 6, height 9 cut at height 6 from the base gives a frustum of volume:",
+   "options": [
+    "76π",
+    "32π",
+    "108π",
+    "64π"
+   ],
+   "correctIndex": 0,
+   "back": "76π",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 3 and height 10 with a hemisphere on top has volume:",
+   "options": [
+    "108π",
+    "90π",
+    "126π",
+    "18π"
+   ],
+   "correctIndex": 0,
+   "back": "108π",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The same composite solid has total surface area:",
+   "options": [
+    "78π",
+    "96π",
+    "87π",
+    "60π"
+   ],
+   "correctIndex": 2,
+   "back": "87π",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 4 with a cylinder of radius 1 and height 4 removed has volume:",
+   "options": [
+    "64 − 4π",
+    "16π",
+    "64 + 4π",
+    "60"
+   ],
+   "correctIndex": 0,
+   "back": "64 − 4π",
+   "explanation": "Section 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangular box 6 × 4 × 3 with a cube of side 2 removed has volume:",
+   "options": [
+    "70",
+    "72",
+    "56",
+    "64"
+   ],
+   "correctIndex": 3,
+   "back": "64",
+   "explanation": "Section 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A hemisphere of radius r has volume:",
+   "options": [
+    "(1/3)πr³",
+    "πr³",
+    "(4/3)πr³",
+    "(2/3)πr³"
+   ],
+   "correctIndex": 3,
+   "back": "(2/3)πr³",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hemisphere of radius r has curved surface area:",
+   "options": [
+    "2πr",
+    "4πr²",
+    "2πr²",
+    "πr²"
+   ],
+   "correctIndex": 2,
+   "back": "2πr²",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cone on top of a cylinder of the same radius r, height h1 and cone height h2 has volume:",
+   "options": [
+    "πr²(h1 + h2)",
+    "πr²h1 − (1/3)πr²h2",
+    "(1/3)πr²(h1 + h2)",
+    "πr²h1 + (1/3)πr²h2"
+   ],
+   "correctIndex": 3,
+   "back": "πr²h1 + (1/3)πr²h2",
+   "explanation": "Section 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When a shape is cut out of a solid, its volume is:",
+   "options": [
+    "subtracted",
+    "multiplied",
+    "ignored",
+    "added"
+   ],
+   "correctIndex": 0,
+   "back": "subtracted",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When two solids are joined on a face, the surface area:",
+   "options": [
+    "includes both faces",
+    "doubles",
+    "is zero",
+    "excludes the joined faces"
+   ],
+   "correctIndex": 3,
+   "back": "excludes the joined faces",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 2 and height 5 has volume:",
+   "options": [
+    "40π",
+    "10π",
+    "5π",
+    "20π"
+   ],
+   "correctIndex": 3,
+   "back": "20π",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 2 and height 5 has total surface area:",
+   "options": [
+    "20π",
+    "28π",
+    "10π",
+    "40π"
+   ],
+   "correctIndex": 1,
+   "back": "28π",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 3 with a sphere of radius 1 removed has volume:",
+   "options": [
+    "27 − 4π/3",
+    "24",
+    "27 + 4π/3",
+    "27 − 4π"
+   ],
+   "correctIndex": 0,
+   "back": "27 − 4π/3",
+   "explanation": "Section 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A square frustum with bottom side 6, top side 4 and slant height 8 has lateral surface area:",
+   "options": [
+    "80",
+    "320",
+    "160",
+    "40"
+   ],
+   "correctIndex": 2,
+   "back": "160",
+   "explanation": "Example in 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A square frustum with bottom side 6, top side 4 and slant height 8 has base areas:",
+   "options": [
+    "36 and 16",
+    "36 and 4",
+    "12 and 16",
+    "6 and 4"
+   ],
+   "correctIndex": 0,
+   "back": "36 and 16",
+   "explanation": "Example in 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes decomposition?",
+   "options": [
+    "ignoring hidden parts",
+    "joining all parts into one",
+    "breaking a solid into simpler known solids",
+    "measuring only the outside"
+   ],
+   "correctIndex": 2,
+   "back": "breaking a solid into simpler known solids",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a composed solid?",
+   "options": [
+    "a flat shape",
+    "a solid made from several simple solids",
+    "a sphere only",
+    "a solid with one face"
+   ],
+   "correctIndex": 1,
+   "back": "a solid made from several simple solids",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the removed part in a hollowed solid?",
+   "options": [
+    "the part added to the whole",
+    "the base",
+    "the part subtracted from the whole",
+    "the total"
+   ],
+   "correctIndex": 2,
+   "back": "the part subtracted from the whole",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a composite solid has parts of volumes 10 and 15 (joined), its volume is:",
+   "options": [
+    "150",
+    "5",
+    "15",
+    "25"
+   ],
+   "correctIndex": 3,
+   "back": "25",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a composite solid has volume 40 with a 12 cut out, its volume is:",
+   "options": [
+    "52",
+    "12",
+    "28",
+    "40"
+   ],
+   "correctIndex": 2,
+   "back": "28",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a composed solid is the sum of its part volumes when parts do not overlap.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "When a part is removed, its volume is added.",
+   "back": "False",
+   "explanation": "It is subtracted.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Joined faces are counted in the total surface area.",
+   "back": "False",
+   "explanation": "They are not exposed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The hemisphere volume is half the sphere volume.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A cone frustum from a cone of radius 6 height 9 cut at 6 has volume 76π.",
+   "back": "True",
+   "explanation": "Example in 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A hemisphere of radius r has volume (2/3)π r ______.",
+   "back": "³",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The frustum from a cone cut at 6 from the base has height ______.",
+   "back": "3",
+   "explanation": "Example in 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When a solid has a cavity, its volume is found by ______ the cavity.",
+   "back": "subtracting",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a cone of radius 6 and height 9 cut at height 6 from the base (frustum).",
+   "back": "V = (3π/3)(36 + 24 + 16) = 76π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total surface area of a cylinder of radius 3 and height 10 with a hemisphere on top.",
+   "back": "60π + 9π + 18π = 87π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a composed solid made of a 10 cm³ part and a 15 cm³ part.",
+   "back": "25 cm³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a composed solid?",
+   "back": "a solid built from several simpler solids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How do you find the volume of a composed solid?",
+   "back": "add the volumes of its parts (subtract removed parts).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 2 with a unit cube removed from a corner has volume:",
+   "options": [
+    "1",
+    "9",
+    "7",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "7",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cylinder of radius 2 and height 3 with a cone of same base and height on top has volume:",
+   "options": [
+    "8π",
+    "20π",
+    "16π",
+    "12π"
+   ],
+   "correctIndex": 2,
+   "back": "16π",
+   "explanation": "Section 6.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A hemisphere of radius 3 has volume:",
+   "options": [
+    "36π",
+    "18π",
+    "9π",
+    "24π"
+   ],
+   "correctIndex": 1,
+   "back": "18π",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A hemisphere of radius 3 has curved surface area:",
+   "options": [
+    "36π",
+    "18π",
+    "54π",
+    "9π"
+   ],
+   "correctIndex": 1,
+   "back": "18π",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solid of volume 100 has a cavity of volume 35. Its remaining volume is:",
+   "options": [
+    "35",
+    "65",
+    "135",
+    "100"
+   ],
+   "correctIndex": 1,
+   "back": "65",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A composed solid can contain several different solids.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The volume of a hemisphere is (4/3)πr³.",
+   "back": "False",
+   "explanation": "It is (2/3)πr³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The volume of a composed solid is the ______ of its parts.",
+   "back": "sum",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solid of volume 50 with a cone of volume 20 removed has volume ______.",
+   "back": "30",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the volume of a cylinder of volume 12π with a cone of volume 4π on top.",
+   "back": "16π.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the curved surface area of a hemisphere of radius r?",
+   "back": "2πr².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hollowed solid?",
+   "back": "a solid with a cavity whose volume is subtracted.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cube of side 3 with a cube of side 1 removed has volume:",
+   "options": [
+    "24",
+    "28",
+    "26",
+    "27"
+   ],
+   "correctIndex": 2,
+   "back": "26",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "summary": "An electroscope detects electric charge. A gold-leaf electroscope has a metal plate and rod connected to two thin gold leaves inside a glass container. When a charged object is brought near the plate without touching it, induction moves charge in the electroscope and the leaves diverge. Charge can be supplied to an object by rubbing, conduction or induction.",
+ "keyPoints": [
+  "Electroscope: detects charge by diverging leaves.",
+  "Induction: a nearby charge makes the leaves diverge without contact.",
+  "Charging: supplying or removing electrons from an object.",
+  "Discharging: removing charge so the body becomes neutral."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "You now know how bodies can be charged. This section introduces the electroscope, the instrument used to tell whether a body is charged, and to find the type of charge. It also summarises the three methods of charging and links them to the instrument."
+  },
+  {
+   "heading": "The gold-leaf electroscope",
+   "body": "The electroscope is a very sensitive instrument. It consists of a glass container holding a metal rod. Two thin pieces of gold leaf hang from the lower end of the rod, inside the glass. The upper end of the rod has a metal plate (cap) outside the glass. The glass protects the leaves from air currents and keeps moisture away, because moisture would let charge leak away.\n\nWhy gold? Gold is a good conductor and can be beaten into foil so thin that it diverges even for a small charge."
+  },
+  {
+   "heading": "How the electroscope shows charge",
+   "body": "When a charged object, such as a positively charged rod, is brought close to but not touching the metal plate, induction takes place:\n\n1. Electrons in the rod, leaves and plate are attracted towards the plate if the rod is positive.\n2. The plate becomes negative and the leaves, having lost electrons, become positive.\n3. Like charges on the leaves repel, so they diverge.\n\nThe leaves stay apart while the charged rod is near. If the rod is removed, the leaves collapse back together, because the induced charge disappears."
+  },
+  {
+   "heading": "Testing the type of charge",
+   "body": "With a charged electroscope (whose leaves already diverge), bring a rod near the plate:\n- If the leaves diverge further, the rod has the same type of charge as the electroscope (like charges repel).\n- If the leaves collapse, the rod has the opposite type of charge (opposite charges neutralise the electroscope).\n\nThis is the standard way to identify the sign of an unknown charge."
+  },
+  {
+   "heading": "Discharging an electroscope",
+   "body": "Touching the metal plate with a finger or any conductor connected to earth lets the excess charge escape. The leaves collapse immediately. Discharging is removing charge so that a body becomes neutral. This is also how you check that the electroscope is neutral before a test."
+  },
+  {
+   "heading": "Making a simple electroscope (Activity 4.3)",
+   "body": "A simple electroscope can be made from a glass or clear plastic jar, a cork or stopper with a metal wire through it, and two thin strips of aluminium foil hanging from the bottom of the wire. Charge it by rubbing a plastic pen or balloon and touching the top of the wire. The foil leaves diverge. This is a working instrument, though less sensitive than a gold-leaf electroscope."
+  },
+  {
+   "heading": "The three methods of charging",
+   "body": "Review question 1 asks for the three methods, and Section 4.2 described them:\n1. Rubbing (friction): electrons move between two insulators, so the two bodies get opposite charges.\n2. Conduction: a charged body touches a neutral one, and the charge is shared so both bodies have the same sign.\n3. Induction: a charged body is brought near a neutral conductor without touching it; the body is then earthed to lose the opposite charge, or it is separated while still in the field.\n\nThe electroscope is the tool that shows whether charging has occurred."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking the leaves diverge because they are attracted to the rod. They diverge because they have the same charge and repel each other.\n2. Using a rod that is not charged to test the electroscope.\n3. Forgetting that the electroscope must be neutral (or known to be charged) before a test.\n4. Reading the test backwards: diverging further means the same charge; collapsing means the opposite.\n5. Letting moisture or touching the plate leak charge away during the test."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "What is an electroscope used for?",
+   "options": [
+    "Detecting whether a body is charged and the type of charge",
+    "Generating current",
+    "Making magnets",
+    "Measuring mass"
+   ],
+   "correctIndex": 0,
+   "back": "Detecting whether a body is charged and the type of charge",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gold-leaf electroscope consists of:",
+   "options": [
+    "A glass container, a metal rod, and two thin gold leaves on the rod",
+    "Two magnets",
+    "A wooden box with a spring",
+    "A battery and a bulb"
+   ],
+   "correctIndex": 0,
+   "back": "A glass container, a metal rod, and two thin gold leaves on the rod",
+   "explanation": "Figure 4.4 description.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When a positively charged rod is brought near (not touching) the metal plate of a neutral electroscope:",
+   "options": [
+    "The plate melts",
+    "The leaves converge to zero",
+    "The leaves stay at zero",
+    "The leaves diverge because the far side becomes negative and the leaves become positive"
+   ],
+   "correctIndex": 3,
+   "back": "The leaves diverge because the far side becomes negative and the leaves become positive",
+   "explanation": "Induction: electrons are drawn to the plate, leaving the leaves with a positive charge.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the diverging of the leaves a sign of?",
+   "options": [
+    "The electroscope is a conductor only",
+    "The electroscope is charged",
+    "The electroscope is broken",
+    "The electroscope is neutral"
+   ],
+   "correctIndex": 1,
+   "back": "The electroscope is charged",
+   "explanation": "Key concept: detecting presence of charge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What happens to the leaves when the electroscope is discharged?",
+   "options": [
+    "They spread further",
+    "They become magnetic",
+    "They collapse back together",
+    "They melt"
+   ],
+   "correctIndex": 2,
+   "back": "They collapse back together",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electroscope can also be used to:",
+   "options": [
+    "Measure temperature",
+    "Know whether an object is a conductor or an insulator",
+    "Generate light",
+    "Measure mass"
+   ],
+   "correctIndex": 1,
+   "back": "Know whether an object is a conductor or an insulator",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The charge on an electroscope is detected by:",
+   "options": [
+    "Its colour",
+    "Its sound",
+    "The leaves diverging or collapsing",
+    "Its weight"
+   ],
+   "correctIndex": 2,
+   "back": "The leaves diverging or collapsing",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of a gold-leaf electroscope is outside the glass?",
+   "options": [
+    "The gold leaves",
+    "The base",
+    "The metal plate (cap)",
+    "The metal rod inside"
+   ],
+   "correctIndex": 2,
+   "back": "The metal plate (cap)",
+   "explanation": "Section text: metal plate outside.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electroscope, the leaves are made of gold because:",
+   "options": [
+    "Gold is magnetic",
+    "Gold is thin, flexible and conducting",
+    "Gold is cheap",
+    "Gold has no charge"
+   ],
+   "correctIndex": 1,
+   "back": "Gold is thin, flexible and conducting",
+   "explanation": "Thin metal foil that diverges easily.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.3 asks you to:",
+   "options": [
+    "Make a magnet",
+    "Measure the mass of a rod",
+    "Design or construct a simple electroscope from easily available materials",
+    "Build a battery"
+   ],
+   "correctIndex": 2,
+   "back": "Design or construct a simple electroscope from easily available materials",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charging is the process of:",
+   "options": [
+    "Making an object magnetic",
+    "Heating an object",
+    "Supplying or removing electrons from an object",
+    "Creating new protons"
+   ],
+   "correctIndex": 2,
+   "back": "Supplying or removing electrons from an object",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The three methods of charging a body are:",
+   "options": [
+    "Heating, cooling and melting",
+    "Rubbing, conduction and induction",
+    "Burning, freezing and dissolving",
+    "Reflection, refraction and diffraction"
+   ],
+   "correctIndex": 1,
+   "back": "Rubbing, conduction and induction",
+   "explanation": "Review question 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charging by conduction requires:",
+   "options": [
+    "A magnet",
+    "Light",
+    "Contact with a charged body",
+    "Heat"
+   ],
+   "correctIndex": 2,
+   "back": "Contact with a charged body",
+   "explanation": "Review question 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charging by induction requires:",
+   "options": [
+    "A charged body brought near, without contact",
+    "Contact with a battery",
+    "Heating the body",
+    "Rubbing two materials"
+   ],
+   "correctIndex": 0,
+   "back": "A charged body brought near, without contact",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electroscope with leaves diverging is:",
+   "options": [
+    "Charged",
+    "Magnetised",
+    "Melted",
+    "Neutral"
+   ],
+   "correctIndex": 0,
+   "back": "Charged",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a charged body is brought near a charged electroscope and the leaves diverge further, the body probably has:",
+   "options": [
+    "Zero electrons",
+    "The opposite type of charge only",
+    "No charge",
+    "The same type of charge as the electroscope"
+   ],
+   "correctIndex": 3,
+   "back": "The same type of charge as the electroscope",
+   "explanation": "Like charges repel the leaves further, so the test is by the direction of divergence.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the leaves of a charged electroscope collapse when a body is brought near, the body probably has:",
+   "options": [
+    "The opposite type of charge",
+    "A magnetic charge",
+    "The same type of charge",
+    "No charge at all"
+   ],
+   "correctIndex": 0,
+   "back": "The opposite type of charge",
+   "explanation": "Opposite charges neutralise the electroscope charge.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A charged electroscope is touched by a finger. The leaves collapse because:",
+   "options": [
+    "The leaves melt",
+    "Gravity acts",
+    "The leaves become magnetic",
+    "Charge flows to earth through the body"
+   ],
+   "correctIndex": 3,
+   "back": "Charge flows to earth through the body",
+   "explanation": "Earthing discharges the electroscope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A metal rod of an electroscope is best made of:",
+   "options": [
+    "Glass, because it is transparent",
+    "Metal, because metal conducts charge",
+    "Rubber, because it is flexible",
+    "Wood, because it is light"
+   ],
+   "correctIndex": 1,
+   "back": "Metal, because metal conducts charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electroscope can detect:",
+   "options": [
+    "Only sound",
+    "Only heat",
+    "Only large magnetic fields",
+    "Small charges that cannot be felt"
+   ],
+   "correctIndex": 3,
+   "back": "Small charges that cannot be felt",
+   "explanation": "Sensitive instrument.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must the electroscope be kept dry?",
+   "options": [
+    "Water would make it heavier",
+    "It is not necessary",
+    "Water would melt the gold",
+    "Moisture could leak charge away"
+   ],
+   "correctIndex": 3,
+   "back": "Moisture could leak charge away",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A neutral electroscope brought near a charged rod (no contact) shows divergence. This demonstrates:",
+   "options": [
+    "Friction",
+    "Induction",
+    "Conduction",
+    "Discharge only"
+   ],
+   "correctIndex": 1,
+   "back": "Induction",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: how do you know an electroscope is charged?",
+   "options": [
+    "It feels warm",
+    "Its leaves are green",
+    "It makes a sound",
+    "Its leaves diverge"
+   ],
+   "correctIndex": 3,
+   "back": "Its leaves diverge",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electroscope can detect whether an object is charged.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The leaves of a neutral electroscope diverge.",
+   "back": "False",
+   "explanation": "They remain together.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electroscope is a sensitive instrument.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gold leaves are used because they are heavy.",
+   "back": "False",
+   "explanation": "They are thin and flexible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charging by induction requires contact.",
+   "back": "False",
+   "explanation": "It does not require contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Touching a charged electroscope can discharge it.",
+   "back": "True",
+   "explanation": "Earthing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The metal plate of an electroscope is inside the glass container.",
+   "back": "False",
+   "explanation": "It is outside the glass.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electroscope can tell whether a body is a conductor or insulator.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An electroscope is used to detect electric ______.",
+   "back": "charge",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The electroscope’s leaves are made of thin ______ foil.",
+   "back": "gold",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Charging by rubbing, conduction and ______ are the three methods.",
+   "back": "induction",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Leaves that spread apart show that the electroscope is ______.",
+   "back": "charged",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When an electroscope is discharged, its leaves ______ together.",
+   "back": "collapse",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Contact with a charged body by conduction leaves the bodies with the ______ sign.",
+   "back": "same",
+   "explanation": "Section 4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The metal plate of the electroscope is ______ the glass container.",
+   "back": "outside",
+   "explanation": "Section text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A neutral electroscope brought near a charged rod shows induction through its ______.",
+   "back": "leaves",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the function of an electroscope.",
+   "back": "It detects whether a body is charged, the type of charge, and roughly how much charge, by the divergence of its leaves.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to use a charged rod to test an electroscope.",
+   "back": "Bring the rod near the plate without touching: the leaves diverge or collapse depending on whether the charges are alike or opposite.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you know whether an electroscope is charged?",
+   "back": "Its leaves diverge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the electroscope need a conductor for its rod?",
+   "back": "So that charge can flow along the rod to the leaves.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the three methods of charging a body?",
+   "back": "Rubbing (friction), conduction (contact), and induction (no contact).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electroscope?",
+   "back": "A device that detects electric charge by the divergence of its leaves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do the diverging leaves indicate?",
+   "back": "The electroscope is charged.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is charging?",
+   "back": "Supplying electrons to, or removing electrons from, an object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are gold leaves for?",
+   "back": "Thin conducting foil that diverges when charged.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is discharging?",
+   "back": "Removing charge from a body so that it becomes neutral.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is the gold leaf in an electroscope so thin?",
+   "options": [
+    "So that it conducts heat",
+    "So that it is heavy",
+    "So that it diverges for a very small charge",
+    "So that it is cheap"
+   ],
+   "correctIndex": 2,
+   "back": "So that it diverges for a very small charge",
+   "explanation": "A thin, light leaf moves apart for small charges.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "summary": "Uninstalling software. Uninstalling unused or unwanted programs frees hard-drive space and can increase speed. Before uninstalling, know why, especially on devices in organisations, schools, libraries and labs or on friends’ and family devices; consult technicians or owners. Scenario 1 (Windows PC): open Control Panel, click Uninstall a Program (Programs and Features), select the program, click Uninstall/Change, confirm User Account Control with the administrator password or Continue, then follow on-screen instructions. Scenario 2 (mobile devices): uninstall or delete apps; system apps can be disabled.",
+ "keyPoints": [
+  "Uninstalling frees space and can improve speed.",
+  "Consult owners or technicians before uninstalling shared devices.",
+  "Windows: Control Panel > Uninstall a Program.",
+  "Mobile: uninstall or delete apps; system apps may be disabled."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Uninstalling software. Uninstalling unused or unwanted programs frees hard-drive space and can increase speed. Before uninstalling, know why, especially on devices in organisations, schools, libraries and labs or on friends’ and family devices; consult technicians or owners. Scenario 1 (Windows PC): open Control Panel, click Uninstall a Program (Programs and Features), select the program, click Uninstall/Change, confirm User Account Control with the administrator password or Continue, then follow on-screen instructions. Scenario 2 (mobile devices): uninstall or delete apps; system apps can be disabled."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Uninstalling unused programs can:",
+   "options": [
+    "optimise hard-drive space and increase speed",
+    "delete the operating system",
+    "erase the monitor",
+    "slow the computer"
+   ],
+   "correctIndex": 0,
+   "back": "optimise hard-drive space and increase speed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Before uninstalling on shared devices, you should:",
+   "options": [
+    "ignore the owner",
+    "remove everything",
+    "sell the device",
+    "consult technicians or the device owner"
+   ],
+   "correctIndex": 3,
+   "back": "consult technicians or the device owner",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Windows, the first step to uninstall is:",
+   "options": [
+    "open a web browser",
+    "open the Control Panel",
+    "play a game",
+    "restart the mouse"
+   ],
+   "correctIndex": 1,
+   "back": "open the Control Panel",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Windows, Uninstall a Program is found under:",
+   "options": [
+    "Programs",
+    "Sound",
+    "Printers",
+    "Network"
+   ],
+   "correctIndex": 0,
+   "back": "Programs",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Programs and Features window lists:",
+   "options": [
+    "only photos",
+    "only fonts",
+    "all software installed on the PC",
+    "only games"
+   ],
+   "correctIndex": 2,
+   "back": "all software installed on the PC",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After selecting a program, you click:",
+   "options": [
+    "Uninstall/Change on the toolbar",
+    "Save as",
+    "Share",
+    "Print"
+   ],
+   "correctIndex": 0,
+   "back": "Uninstall/Change on the toolbar",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "User Account Control may ask for:",
+   "options": [
+    "a recipe",
+    "a weather code",
+    "the administrator password or Continue",
+    "a photo"
+   ],
+   "correctIndex": 2,
+   "back": "the administrator password or Continue",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The uninstall directions vary from:",
+   "options": [
+    "program to program",
+    "screen to screen",
+    "paper to paper",
+    "device to device only"
+   ],
+   "correctIndex": 0,
+   "back": "program to program",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "On mobile devices you can:",
+   "options": [
+    "uninstall or delete apps you installed",
+    "only print apps",
+    "only read apps",
+    "only share apps"
+   ],
+   "correctIndex": 0,
+   "back": "uninstall or delete apps you installed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "On mobile devices you can also:",
+   "options": [
+    "remove the battery",
+    "disable system apps that came with the phone",
+    "turn off the screen permanently",
+    "delete the operating system fully"
+   ],
+   "correctIndex": 1,
+   "back": "disable system apps that came with the phone",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.2 shows:",
+   "options": [
+    "software uninstall process on Windows",
+    "a farm",
+    "a bridge",
+    "a chess board"
+   ],
+   "correctIndex": 0,
+   "back": "software uninstall process on Windows",
+   "explanation": "Figure 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uninstall”?",
+   "options": [
+    "copy a program",
+    "share a program",
+    "install a program",
+    "remove an installed program"
+   ],
+   "correctIndex": 3,
+   "back": "remove an installed program",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “administrator password”?",
+   "options": [
+    "wifi password",
+    "email password",
+    "gaming nickname",
+    "password allowing system changes"
+   ],
+   "correctIndex": 3,
+   "back": "password allowing system changes",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “system app”?",
+   "options": [
+    "app downloaded from a store",
+    "app from a friend",
+    "app from a camera",
+    "app that came pre-installed"
+   ],
+   "correctIndex": 3,
+   "back": "app that came pre-installed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hard drive space”?",
+   "options": [
+    "keyboard keys",
+    "battery life only",
+    "screen size",
+    "storage capacity on the disk"
+   ],
+   "correctIndex": 3,
+   "back": "storage capacity on the disk",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstalling removes unwanted programs.",
+   "back": "True",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Shared devices should be uninstalled without asking owners.",
+   "back": "False",
+   "explanation": "Consult owners or technicians.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mobile apps can be deleted.",
+   "back": "True",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstall/Change is on the Windows Start menu.",
+   "back": "False",
+   "explanation": "It is in Programs and Features.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstalling can increase computer speed.",
+   "back": "True",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Windows uninstall starts from the ______ Panel.",
+   "back": "Control",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "UAC stands for User ______ Control.",
+   "back": "Account",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "System apps can be ______ on mobile phones.",
+   "back": "disabled",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the first four steps to uninstall a Windows program.",
+   "back": "open Control Panel; click Uninstall a Program; select program; click Uninstall/Change.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why check with the owner before uninstalling a shared device’s software?",
+   "back": "other users may need the software, so uninstalling could cause problems.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Programs and Features?",
+   "back": "the Windows window listing installed software.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does uninstalling free up?",
+   "back": "hard-drive space.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Uninstalling software on a shared computer should be done:",
+   "options": [
+    "by sharing the password",
+    "without telling anyone",
+    "immediately without asking",
+    "after understanding why and with permission"
+   ],
+   "correctIndex": 3,
+   "back": "after understanding why and with permission",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Friends’ and family devices require:",
+   "options": [
+    "no permission",
+    "secret removal",
+    "random removal",
+    "permission before uninstalling software"
+   ],
+   "correctIndex": 3,
+   "back": "permission before uninstalling software",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Uninstalling software in labs helps:",
+   "options": [
+    "block the internet",
+    "delete the monitor",
+    "add malware",
+    "remove software no longer needed"
+   ],
+   "correctIndex": 3,
+   "back": "remove software no longer needed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Uninstall/Change button is on the:",
+   "options": [
+    "toolbar",
+    "keyboard",
+    "mouse wheel",
+    "monitor frame"
+   ],
+   "correctIndex": 0,
+   "back": "toolbar",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Programs and Features window is opened from:",
+   "options": [
+    "the printer",
+    "Control Panel",
+    "the speaker",
+    "the microphone"
+   ],
+   "correctIndex": 1,
+   "back": "Control Panel",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.2 demonstrates the uninstall process on:",
+   "options": [
+    "a camera stand",
+    "a bicycle",
+    "Windows",
+    "a kitchen oven"
+   ],
+   "correctIndex": 2,
+   "back": "Windows",
+   "explanation": "Figure 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstalling software can free disk space.",
+   "back": "True",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mobile apps cannot be uninstalled.",
+   "back": "False",
+   "explanation": "They can be uninstalled or deleted.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Windows, the Control Panel link is ______ a Program.",
+   "back": "Uninstall",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mobile system apps may be ______.",
+   "back": "disabled",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is it important to know the reason for uninstalling?",
+   "back": "to avoid removing software others need.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Uninstall/Change button?",
+   "back": "a button used to remove or change an installed program.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unused software”?",
+   "options": [
+    "programs no longer needed",
+    "programs for sale",
+    "programs in use",
+    "programs being built"
+   ],
+   "correctIndex": 0,
+   "back": "programs no longer needed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “optimise storage”?",
+   "options": [
+    "make storage use efficient",
+    "fill storage",
+    "break storage",
+    "hide storage"
+   ],
+   "correctIndex": 0,
+   "back": "make storage use efficient",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “user account control”?",
+   "options": [
+    "a social media account",
+    "a bank account",
+    "a music account",
+    "security prompt for administrator actions"
+   ],
+   "correctIndex": 3,
+   "back": "security prompt for administrator actions",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “administrator”?",
+   "options": [
+    "a paper",
+    "user with rights to change the system",
+    "a guest with no rights",
+    "a printer"
+   ],
+   "correctIndex": 1,
+   "back": "user with rights to change the system",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interface instructions”?",
+   "options": [
+    "paper letters",
+    "on-screen steps",
+    "sound messages",
+    "hidden codes"
+   ],
+   "correctIndex": 1,
+   "back": "on-screen steps",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uninstall process”?",
+   "options": [
+    "steps to remove a program",
+    "steps to install a program",
+    "steps to draw a picture",
+    "steps to copy a file"
+   ],
+   "correctIndex": 0,
+   "back": "steps to remove a program",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “computer laboratory”?",
+   "options": [
+    "a farm",
+    "a chemistry lab",
+    "a kitchen",
+    "room of shared computers"
+   ],
+   "correctIndex": 3,
+   "back": "room of shared computers",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “library computers”?",
+   "options": [
+    "kitchen tools",
+    "sports tools",
+    "shared computers in a library",
+    "private farm tools"
+   ],
+   "correctIndex": 2,
+   "back": "shared computers in a library",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “different user requirements”?",
+   "options": [
+    "users need only paper",
+    "each user needs different software",
+    "no users need software",
+    "all users need the same"
+   ],
+   "correctIndex": 1,
+   "back": "each user needs different software",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “slow device”?",
+   "options": [
+    "device with reduced speed",
+    "a silent device",
+    "a fast device",
+    "a light device"
+   ],
+   "correctIndex": 0,
+   "back": "device with reduced speed",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uninstall/Change appears after selecting a program.",
+   "back": "True",
+   "explanation": "Section 5.1.2.",
+   "difficulty": "easy"
+  }
+ ]
+}

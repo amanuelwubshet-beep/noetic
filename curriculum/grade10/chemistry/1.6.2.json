@@ -1,0 +1,586 @@
+{
+ "summary": "Mass-mass problems find the mass of one substance from the mass of another, using a balanced equation. Two methods work: a mass-ratio proportion using total molar masses, or a mole-ratio conversion through moles. The pathway is grams → moles → mole ratio → moles → grams.",
+ "keyPoints": [
+  "Balance the equation first.",
+  "Total molar mass = molar mass × coefficient.",
+  "Pathway: grams → moles → ratio → moles → grams.",
+  "Example: 20.4 g Al₂O₃ needs 10.8 g Al."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Chemists often know how much reactant they use and need to know how much product forms, or how much reactant is required. Mass-mass problems answer both questions."
+  },
+  {
+   "heading": "Mass-ratio method (Example 1.26)",
+   "body": "Write 4Al + 3O₂ → 2Al₂O₃. Place 20.4 g over Al₂O₃ and x over Al. Write total molar masses: 4Al = 108 g and 2Al₂O₃ = 204 g. Then x/108 = 20.4/204, so x = 10.8 g."
+  },
+  {
+   "heading": "Mole-ratio method",
+   "body": "Convert the given mass to moles, use the coefficient ratio (4 mol Al per 2 mol Al₂O₃), and convert to grams with the molar mass. Molar masses used: Al 27 g/mol, Al₂O₃ 102 g/mol."
+  },
+  {
+   "heading": "General conversion chain",
+   "body": "Mass A → moles A (÷ molar mass A) → moles B (× mole ratio) → mass B (× molar mass B)."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Forgetting the coefficient when computing total molar mass. 2. Using the molar mass of a different compound. 3. Skipping the balanced equation. 4. Mixing up the direction of the mole ratio."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The two methods for mass-mass problems are:",
+   "options": [
+    "Volume and density",
+    "Mass-ratio and mole-ratio methods",
+    "Distillation and evaporation",
+    "Titration and filtration"
+   ],
+   "correctIndex": 1,
+   "back": "Mass-ratio and mole-ratio methods",
+   "explanation": "Section 1.6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the mass-ratio method, step 3 writes below each formula:",
+   "options": [
+    "Total molar mass (molar mass × coefficient)",
+    "Volume",
+    "Temperature",
+    "Density"
+   ],
+   "correctIndex": 0,
+   "back": "Total molar mass (molar mass × coefficient)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.26, the total molar mass of Al in 4Al is:",
+   "options": [
+    "54 g",
+    "216 g",
+    "108 g",
+    "27 g"
+   ],
+   "correctIndex": 2,
+   "back": "108 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.26, the total molar mass of Al₂O₃ in 2Al₂O₃ is:",
+   "options": [
+    "408 g",
+    "27 g",
+    "204 g",
+    "102 g"
+   ],
+   "correctIndex": 2,
+   "back": "204 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.26, the mass of Al needed for 20.4 g of Al₂O₃ is:",
+   "options": [
+    "108 g",
+    "5.4 g",
+    "10.8 g",
+    "20.4 g"
+   ],
+   "correctIndex": 2,
+   "back": "10.8 g",
+   "explanation": "x/108 = 20.4/204, x = 10.8 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The conversion factor from the coefficients of 4Al and 2Al₂O₃ is:",
+   "options": [
+    "4 mol Al : 2 mol Al₂O₃",
+    "2 : 4",
+    "3 : 2",
+    "1 : 1"
+   ],
+   "correctIndex": 0,
+   "back": "4 mol Al : 2 mol Al₂O₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of Al₂O₃ is:",
+   "options": [
+    "102 g/mol",
+    "54 g/mol",
+    "204 g/mol",
+    "27 g/mol"
+   ],
+   "correctIndex": 0,
+   "back": "102 g/mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of Al is:",
+   "options": [
+    "108 g/mol",
+    "54 g/mol",
+    "102 g/mol",
+    "27 g/mol"
+   ],
+   "correctIndex": 3,
+   "back": "27 g/mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The pathway for mass-mass problems is:",
+   "options": [
+    "Grams → volume → moles",
+    "Volume → grams → moles",
+    "Grams → moles → moles → grams",
+    "Moles → volume → grams"
+   ],
+   "correctIndex": 2,
+   "back": "Grams → moles → moles → grams",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mole-mole conversion in mass problems uses:",
+   "options": [
+    "The density",
+    "The temperature",
+    "The volume ratio",
+    "The mole ratio from coefficients"
+   ],
+   "correctIndex": 3,
+   "back": "The mole ratio from coefficients",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In mass-mass problems, the molar mass of the given substance is used to:",
+   "options": [
+    "Find temperature",
+    "Find density",
+    "Convert moles to volume",
+    "Convert grams to moles"
+   ],
+   "correctIndex": 3,
+   "back": "Convert grams to moles",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a mass-ratio proportion, you set given mass over total molar mass equal to:",
+   "options": [
+    "Given plus unknown",
+    "Unknown over given",
+    "Zero",
+    "Unknown mass over its total molar mass"
+   ],
+   "correctIndex": 3,
+   "back": "Unknown mass over its total molar mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Mg needed for 2Mg + O₂ → 2MgO with 40 g MgO (MgO = 40 g/mol) is:",
+   "options": [
+    "12 g",
+    "24 g",
+    "40 g",
+    "48 g"
+   ],
+   "correctIndex": 1,
+   "back": "24 g",
+   "explanation": "2 × 24 = 48 g Mg for 2 × 40 g MgO; 40 g MgO needs 24 g Mg.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, the mass of H₂O from 4 g of H₂ (H₂ = 2 g/mol, H₂O = 18 g/mol) is:",
+   "options": [
+    "72 g",
+    "4 g",
+    "18 g",
+    "36 g"
+   ],
+   "correctIndex": 3,
+   "back": "36 g",
+   "explanation": "4 g H₂ = 2 mol; 2 mol H₂O = 36 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, the mass of O₂ needed for 4 g of H₂ is:",
+   "options": [
+    "32 g",
+    "64 g",
+    "8 g",
+    "16 g"
+   ],
+   "correctIndex": 0,
+   "back": "32 g",
+   "explanation": "2 mol H₂ needs 1 mol O₂ = 32 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of CaCO₃ needed to make 56 g of CaO (CaCO₃ → CaO + CO₂; CaO = 56 g/mol, CaCO₃ = 100 g/mol) is:",
+   "options": [
+    "50 g",
+    "100 g",
+    "200 g",
+    "56 g"
+   ],
+   "correctIndex": 1,
+   "back": "100 g",
+   "explanation": "1 mol CaCO₃ gives 1 mol CaO, so 100 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of CO₂ from 100 g of CaCO₃ (CO₂ = 44 g/mol) is:",
+   "options": [
+    "88 g",
+    "22 g",
+    "44 g",
+    "100 g"
+   ],
+   "correctIndex": 2,
+   "back": "44 g",
+   "explanation": "1 mol CaCO₃ gives 1 mol CO₂.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A balanced equation is needed for mass-mass problems because:",
+   "options": [
+    "Densities are needed",
+    "Masses are random",
+    "It saves time",
+    "The coefficients give the mole ratio"
+   ],
+   "correctIndex": 3,
+   "back": "The coefficients give the mole ratio",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the mass-ratio method, step 2 places the given mass:",
+   "options": [
+    "On the side",
+    "Nowhere",
+    "Below the formula",
+    "Above the corresponding formula"
+   ],
+   "correctIndex": 3,
+   "back": "Above the corresponding formula",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.26, the final answer is:",
+   "options": [
+    "204 g",
+    "10.8 g of aluminium",
+    "108 g",
+    "20.4 g"
+   ],
+   "correctIndex": 1,
+   "back": "10.8 g of aluminium",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In mass-mass problems, the mole ratio comes from coefficients.",
+   "back": "True",
+   "explanation": "Section 1.6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molar masses are not needed for mass-mass problems.",
+   "back": "False",
+   "explanation": "They are needed to convert between grams and moles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mass-ratio method uses total molar masses below each formula.",
+   "back": "True",
+   "explanation": "Step 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 1.26, the mass of Al is greater than the mass of Al₂O₃.",
+   "back": "False",
+   "explanation": "It is smaller: 10.8 g vs 20.4 g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In the mass-ratio method, the total molar mass is the molar mass multiplied by the ______.",
+   "back": "coefficient",
+   "explanation": "Step 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molar mass of Al₂O₃ is ______ g/mol.",
+   "back": "102",
+   "explanation": "Section 1.6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mass of Al needed for 20.4 g of Al₂O₃ is ______ g.",
+   "back": "10.8",
+   "explanation": "Example 1.26.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mass-mass problems convert grams to moles, then use the ______ ratio.",
+   "back": "mole",
+   "explanation": "Section 1.6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the five steps of the mass-ratio method.",
+   "back": "Write the balanced equation; place given mass and x above formulas; write total molar masses below; set up the proportion; solve for x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve: how many grams of Al are needed to produce 20.4 g of Al₂O₃?",
+   "back": "10.8 g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the pathway for a mass-mass problem?",
+   "back": "Grams of given → moles of given → moles of unknown (ratio) → grams of unknown (molar mass).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the equation be balanced first?",
+   "back": "Because the coefficients provide the mole ratio used to convert between substances.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many grams of CO₂ come from 1 mol of CaCO₃?",
+   "back": "44 g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mass-ratio method?",
+   "back": "A proportion using total molar masses from a balanced equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a conversion factor here?",
+   "back": "The mole ratio from coefficients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molar mass of CaCO₃?",
+   "back": "100 g/mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molar mass of Mg?",
+   "back": "24 g/mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first step in a mass-mass problem?",
+   "back": "Write the balanced chemical equation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of Mg in 2Mg + O₂ → 2MgO for 60 g of MgO (40 g/mol) is:",
+   "options": [
+    "48 g",
+    "24 g",
+    "36 g",
+    "60 g"
+   ],
+   "correctIndex": 2,
+   "back": "36 g",
+   "explanation": "60 g MgO = 1.5 mol needs 1.5 mol Mg = 36 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of NaCl from 2Na + Cl₂ → 2NaCl with 23 g of Na (Na = 23 g/mol) is:",
+   "options": [
+    "117 g",
+    "29.25 g",
+    "23 g",
+    "58.5 g"
+   ],
+   "correctIndex": 3,
+   "back": "58.5 g",
+   "explanation": "1 mol Na gives 1 mol NaCl = 58.5 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of water from 9 g of H₂ in 2H₂ + O₂ → 2H₂O is:",
+   "options": [
+    "81 g",
+    "36 g",
+    "9 g",
+    "18 g"
+   ],
+   "correctIndex": 0,
+   "back": "81 g",
+   "explanation": "9 g H₂ = 4.5 mol; 4.5 mol H₂O = 81 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of oxygen needed for 9 g of H₂ in 2H₂ + O₂ → 2H₂O is:",
+   "options": [
+    "9 g",
+    "36 g",
+    "72 g",
+    "18 g"
+   ],
+   "correctIndex": 2,
+   "back": "72 g",
+   "explanation": "4.5 mol H₂ needs 2.25 mol O₂ = 72 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A mass-mass problem can be solved without a balanced equation.",
+   "back": "False",
+   "explanation": "The coefficients are needed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many grams of Mg are in 1 mol?",
+   "back": "24 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many grams of MgO are in 1 mol?",
+   "back": "40 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Mg + O₂ → 2MgO, the mass of O₂ needed for 48 g of Mg is:",
+   "options": [
+    "64 g",
+    "32 g",
+    "16 g",
+    "8 g"
+   ],
+   "correctIndex": 1,
+   "back": "32 g",
+   "explanation": "48 g Mg = 2 mol; 2 mol Mg needs 1 mol O₂ = 32 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Mg + O₂ → 2MgO, the mass of MgO from 48 g of Mg (MgO = 40 g/mol) is:",
+   "options": [
+    "48 g",
+    "80 g",
+    "24 g",
+    "40 g"
+   ],
+   "correctIndex": 1,
+   "back": "80 g",
+   "explanation": "2 mol Mg gives 2 mol MgO = 80 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, the mass of NH₃ from 28 g of N₂ is:",
+   "options": [
+    "51 g",
+    "34 g",
+    "28 g",
+    "17 g"
+   ],
+   "correctIndex": 1,
+   "back": "34 g",
+   "explanation": "1 mol N₂ gives 2 mol NH₃ = 34 g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2KClO₃ → 2KCl + 3O₂, the mass of KCl from 24.5 g of KClO₃ (122.5 g/mol) is:",
+   "options": [
+    "14.9 g",
+    "7.45 g",
+    "29.8 g",
+    "24.5 g"
+   ],
+   "correctIndex": 0,
+   "back": "14.9 g",
+   "explanation": "24.5 g = 0.2 mol → 0.2 mol KCl = 14.9 g (KCl = 74.5 g/mol).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In H₂ + Cl₂ → 2HCl, the mass of HCl from 2 g of H₂ is:",
+   "options": [
+    "36.5 g",
+    "146 g",
+    "2 g",
+    "73 g"
+   ],
+   "correctIndex": 3,
+   "back": "73 g",
+   "explanation": "2 g H₂ = 1 mol → 2 mol HCl = 73 g.",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "summary": "The eye focuses light on the retina using the cornea and lens. Accommodation changes the lens focal length, so distant objects are seen with a relaxed lens and near objects with a contracted one. A normal eye sees clearly from about 25 cm to infinity. Hypermetropia and myopia are corrected with converging and diverging lenses respectively.",
+ "keyPoints": [
+  "Eye: cornea and lens focus an inverted image on the retina.",
+  "Accommodation: the ciliary muscles change the lens focal length.",
+  "Near point about 25 cm; far point infinity (normal eye).",
+  "Hypermetropia: converging lens. Myopia: diverging lens."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The eye is a natural optical instrument. This section describes how it forms images, how it adjusts to see near and far objects, the limits of normal vision, and how lenses correct common defects. The same ideas explain cameras, microscopes and telescopes later in the section."
+  },
+  {
+   "heading": "Structure of the eye",
+   "body": "Light enters through the cornea, the transparent front layer, and passes through the pupil, the opening whose size is set by the iris. The iris is a dark muscular diaphragm behind the cornea; it widens the pupil in dim light and narrows it in bright light. The eye lens, behind the pupil, focuses the light so that it forms an inverted, real image on the retina.\n\nThe retina is a delicate membrane covered with light-sensitive cells. These cells generate electrical signals that travel along the optic nerve to the brain, which interprets them so that you perceive objects the right way up."
+  },
+  {
+   "heading": "Accommodation",
+   "body": "The eye lens is a fibrous, jelly-like material whose curvature the ciliary muscles can change. Accommodation is this ability to change focal length:\n- Muscles relaxed: the lens is thin, its focal length is long, and distant objects are focused on the retina.\n- Muscles contracted: the lens is thicker, its focal length is short, and near objects are focused.\n\nThe focal length cannot be reduced below a minimum, so there is a limit to how close the eye can focus."
+  },
+  {
+   "heading": "Near point and far point",
+   "body": "The near point is the closest distance at which an object is seen clearly without strain. For a young adult with normal vision it is about 25 cm. Holding a page closer than this blurs the image or strains the eye (Exercise 6.25).\n\nThe far point is the farthest distance at which the eye can see clearly. For a normal eye it is infinity. A normal eye therefore sees clearly everything from about 25 cm to infinity."
+  },
+  {
+   "heading": "Hypermetropia (far-sightedness)",
+   "body": "A person with hypermetropia sees distant objects clearly but nearby objects are blurred. The near point is farther than 25 cm, so reading material must be held far away. The eye focuses light behind the retina for near objects. A converging lens corrects it by adding convergence before the light enters the eye."
+  },
+  {
+   "heading": "Myopia (near-sightedness)",
+   "body": "A person with myopia sees near objects clearly but distant objects are blurred, because light from distant objects focuses in front of the retina. A diverging lens corrects it by spreading the light so that it focuses on the retina."
+  },
+  {
+   "heading": "Optical instruments",
+   "body": "The same principles of lenses and mirrors (Section 6.5) apply to cameras and projectors, which form real images on a sensor or screen, and to magnifying glasses and microscopes, which form enlarged virtual images for the eye. The eye is itself a lens-and-retina system, so these instruments are extensions of the eye’s own optics."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking the image on the retina is upright. It is inverted; the brain corrects it.\n2. Thinking accommodation changes the size of the eye. It changes the lens shape.\n3. Assuming the near point is zero. It is about 25 cm.\n4. Mixing up hypermetropia and myopia.\n5. Forgetting that the retina is where the image must form for clear vision."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The part of the eye that controls the amount of light entering is the:",
+   "options": [
+    "Cornea",
+    "Optic nerve",
+    "Retina",
+    "Pupil, controlled by the iris"
+   ],
+   "correctIndex": 3,
+   "back": "Pupil, controlled by the iris",
+   "explanation": "Section 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The iris is:",
+   "options": [
+    "A light sensor",
+    "A lens",
+    "A nerve",
+    "A dark muscular diaphragm controlling the pupil size"
+   ],
+   "correctIndex": 3,
+   "back": "A dark muscular diaphragm controlling the pupil size",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The eye lens forms an image on the:",
+   "options": [
+    "Retina, which is inverted and real",
+    "Iris",
+    "Optic nerve",
+    "Cornea"
+   ],
+   "correctIndex": 0,
+   "back": "Retina, which is inverted and real",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The retina contains:",
+   "options": [
+    "Bones",
+    "Lenses",
+    "Light-sensitive cells that generate electrical signals",
+    "Muscles"
+   ],
+   "correctIndex": 2,
+   "back": "Light-sensitive cells that generate electrical signals",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Signals from the retina travel to the brain along the:",
+   "options": [
+    "Optic nerve",
+    "Pupil",
+    "Iris",
+    "Ciliary muscle"
+   ],
+   "correctIndex": 0,
+   "back": "Optic nerve",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Accommodation is:",
+   "options": [
+    "The ability to change pupil colour",
+    "The ability to hear",
+    "The ability of the eye lens to change its focal length",
+    "The ability to change colour"
+   ],
+   "correctIndex": 2,
+   "back": "The ability of the eye lens to change its focal length",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When the ciliary muscles relax, the eye lens:",
+   "options": [
+    "Turns yellow",
+    "Becomes thick",
+    "Disappears",
+    "Becomes thin and its focal length increases, for distant objects"
+   ],
+   "correctIndex": 3,
+   "back": "Becomes thin and its focal length increases, for distant objects",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When the ciliary muscles contract for close objects, the lens:",
+   "options": [
+    "Turns blue",
+    "Stays the same",
+    "Becomes thicker and its focal length decreases",
+    "Becomes thin"
+   ],
+   "correctIndex": 2,
+   "back": "Becomes thicker and its focal length decreases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The eye’s focal length cannot be decreased below:",
+   "options": [
+    "A certain minimum limit",
+    "Zero",
+    "The pupil size",
+    "A fixed large value"
+   ],
+   "correctIndex": 0,
+   "back": "A certain minimum limit",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The near point of the eye is the:",
+   "options": [
+    "Farthest distance",
+    "Closest distance at which objects are seen clearly without strain",
+    "Pupil diameter",
+    "Retina length"
+   ],
+   "correctIndex": 1,
+   "back": "Closest distance at which objects are seen clearly without strain",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a young adult with normal vision, the near point is about:",
+   "options": [
+    "2.5 cm",
+    "100 m",
+    "25 cm",
+    "1 m"
+   ],
+   "correctIndex": 2,
+   "back": "25 cm",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The far point of a normal eye is:",
+   "options": [
+    "10 cm",
+    "25 cm",
+    "1 m",
+    "Infinity"
+   ],
+   "correctIndex": 3,
+   "back": "Infinity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A normal eye can see clearly objects between:",
+   "options": [
+    "25 cm and infinity",
+    "1 m and 2 m",
+    "Only at infinity",
+    "0 and 25 cm"
+   ],
+   "correctIndex": 0,
+   "back": "25 cm and infinity",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reading a page held very close to the eye causes:",
+   "options": [
+    "Clear vision",
+    "A blurred image or eye strain",
+    "Colour change",
+    "Nothing"
+   ],
+   "correctIndex": 1,
+   "back": "A blurred image or eye strain",
+   "explanation": "Exercise 6.25.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hypermetropia (far-sightedness) means:",
+   "options": [
+    "Distant objects are seen clearly, nearby objects are not",
+    "Both are clear",
+    "Both are blurred",
+    "Near objects are clear, far objects blurred"
+   ],
+   "correctIndex": 0,
+   "back": "Distant objects are seen clearly, nearby objects are not",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In hypermetropia, the near point is:",
+   "options": [
+    "Closer than 25 cm",
+    "Farther away than the normal 25 cm",
+    "At zero",
+    "At infinity"
+   ],
+   "correctIndex": 1,
+   "back": "Farther away than the normal 25 cm",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hypermetropia is corrected with:",
+   "options": [
+    "A prism",
+    "A converging (convex) lens",
+    "A plane mirror",
+    "A diverging lens"
+   ],
+   "correctIndex": 1,
+   "back": "A converging (convex) lens",
+   "explanation": "Standard optics: converging lens adds convergence.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Myopia (near-sightedness) means:",
+   "options": [
+    "Both are clear",
+    "Both are blurred",
+    "Distant objects are clear",
+    "Near objects are seen clearly, distant objects are blurred"
+   ],
+   "correctIndex": 3,
+   "back": "Near objects are seen clearly, distant objects are blurred",
+   "explanation": "Standard optics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Myopia is corrected with:",
+   "options": [
+    "A diverging (concave) lens",
+    "No lens",
+    "A plane mirror",
+    "A converging lens"
+   ],
+   "correctIndex": 0,
+   "back": "A diverging (concave) lens",
+   "explanation": "Standard optics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The iris is coloured because:",
+   "options": [
+    "It emits light",
+    "It is a mirror",
+    "It is a lens",
+    "It contains pigments"
+   ],
+   "correctIndex": 3,
+   "back": "It contains pigments",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The cornea is:",
+   "options": [
+    "The transparent front layer of the eye that helps focus light",
+    "A nerve",
+    "A light source",
+    "A muscle"
+   ],
+   "correctIndex": 0,
+   "back": "The transparent front layer of the eye that helps focus light",
+   "explanation": "Standard anatomy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pupil gets bigger in dim light because:",
+   "options": [
+    "The retina shrinks",
+    "The iris opens to let more light in",
+    "The lens expands",
+    "The optic nerve dims"
+   ],
+   "correctIndex": 1,
+   "back": "The iris opens to let more light in",
+   "explanation": "Standard physiology.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The eye lens is composed of:",
+   "options": [
+    "Hard glass",
+    "A fibrous, jelly-like material",
+    "Metal",
+    "Wood"
+   ],
+   "correctIndex": 1,
+   "back": "A fibrous, jelly-like material",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure focuses light on the retina together with the lens?",
+   "options": [
+    "The iris",
+    "The ciliary body only",
+    "The cornea",
+    "The optic nerve"
+   ],
+   "correctIndex": 2,
+   "back": "The cornea",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The eye lens forms an inverted real image on the retina.",
+   "back": "True",
+   "explanation": "Section 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Accommodation changes the focal length of the eye lens.",
+   "back": "True",
+   "explanation": "Section 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The near point of a normal eye is about 25 cm.",
+   "back": "True",
+   "explanation": "Section 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A normal eye can focus on objects at infinity.",
+   "back": "True",
+   "explanation": "Far point is infinity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hypermetropia is corrected with a diverging lens.",
+   "back": "False",
+   "explanation": "It is corrected with a converging lens.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Myopia is corrected with a diverging lens.",
+   "back": "True",
+   "explanation": "Standard optics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The iris controls the size of the pupil.",
+   "back": "True",
+   "explanation": "Section 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reading very close to the eyes is comfortable for a normal eye.",
+   "back": "False",
+   "explanation": "It causes strain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The part of the eye that controls the light entering is the ______.",
+   "back": "pupil",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ability of the eye lens to change focal length is called ______.",
+   "back": "accommodation",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The near point of a normal eye is about ______ cm.",
+   "back": "25",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The far point of a normal eye is ______.",
+   "back": "infinity",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Signals from the retina go to the brain along the ______ nerve.",
+   "back": "optic",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The muscles that change the lens curvature are the ______ muscles.",
+   "back": "ciliary",
+   "explanation": "Section 6.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hypermetropia is corrected with a ______ lens.",
+   "back": "converging",
+   "explanation": "Standard optics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "Myopia is corrected with a ______ lens.",
+   "back": "diverging",
+   "explanation": "Standard optics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain accommodation.",
+   "back": "The ciliary muscles change the curvature of the lens: relaxed, the lens is thin with a longer focal length for distant objects; contracted, the lens is thick with a shorter focal length for near objects.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the near point of the eye?",
+   "back": "The closest distance at which an object can be seen clearly without strain, about 25 cm for a young adult.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the path of information from the eye to the brain.",
+   "back": "Light forms an image on the retina; light-sensitive cells produce electrical signals that travel along the optic nerve to the brain, which interprets them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a person with hypermetropia need to hold reading material far away?",
+   "back": "Their near point is farther than 25 cm, so nearby objects cannot be focused clearly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which lens corrects myopia and why?",
+   "back": "A diverging lens, which spreads light so that distant objects focus on the retina.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is accommodation?",
+   "back": "The eye lens changing its focal length.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the near point?",
+   "back": "The closest distance for clear vision, about 25 cm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the far point of a normal eye?",
+   "back": "Infinity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the iris?",
+   "back": "A muscular diaphragm controlling the pupil.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the optic nerve carry?",
+   "back": "Signals from the retina to the brain.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

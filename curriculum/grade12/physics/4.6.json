@@ -1,0 +1,654 @@
+{
+ "summary": "Transformers. A transformer transfers electrical energy between circuits by electromagnetic induction, stepping voltage up or down without changing the frequency. It is a pair of coils (primary and secondary) on a common core. An alternating current in the primary produces a changing flux that induces an emf in the secondary. The voltage ratio depends on the turns: VS/VP = NS/NP. A step-up transformer raises voltage (NS > NP); a step-down lowers it. Primary and secondary are electrically isolated but magnetically linked. In an ideal transformer VP IP = VS IS. Transformers are used in power grids, distribution and household appliances. Exercise 4.5 items 4 and 5 relate to Lenz’s law and induced emf.",
+ "keyPoints": [
+  "Transformers operate by electromagnetic induction and need alternating current.",
+  "VS/VP = NS/NP (voltage ratio equals turns ratio).",
+  "Step-up increases voltage; step-down decreases it.",
+  "Ideal transformer: VP IP = VS IS."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Transformers. A transformer transfers electrical energy between circuits by electromagnetic induction, stepping voltage up or down without changing the frequency. It is a pair of coils (primary and secondary) on a common core. An alternating current in the primary produces a changing flux that induces an emf in the secondary. The voltage ratio depends on the turns: VS/VP = NS/NP. A step-up transformer raises voltage (NS > NP); a step-down lowers it. Primary and secondary are electrically isolated but magnetically linked. In an ideal transformer VP IP = VS IS. Transformers are used in power grids, distribution and household appliances. Exercise 4.5 items 4 and 5 relate to Lenz’s law and induced emf."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A transformer transfers electrical energy between circuits by:",
+   "options": [
+    "electromagnetic induction",
+    "nuclear fusion",
+    "chemical reaction",
+    "friction"
+   ],
+   "correctIndex": 0,
+   "back": "electromagnetic induction",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformer works only with:",
+   "options": [
+    "alternating current",
+    "static charge",
+    "no current",
+    "direct current only"
+   ],
+   "correctIndex": 0,
+   "back": "alternating current",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A step-up transformer:",
+   "options": [
+    "increases the voltage",
+    "stops current",
+    "keeps the voltage constant",
+    "decreases the voltage"
+   ],
+   "correctIndex": 0,
+   "back": "increases the voltage",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A step-down transformer:",
+   "options": [
+    "stops current",
+    "changes frequency only",
+    "decreases the voltage",
+    "increases the voltage"
+   ],
+   "correctIndex": 2,
+   "back": "decreases the voltage",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformer changes voltage without altering:",
+   "options": [
+    "the current",
+    "the frequency",
+    "the coil",
+    "the power"
+   ],
+   "correctIndex": 1,
+   "back": "the frequency",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The primary and secondary coils are:",
+   "options": [
+    "the same coil",
+    "electrically connected through the core",
+    "electrically isolated but magnetically linked through a common core",
+    "unlinked"
+   ],
+   "correctIndex": 2,
+   "back": "electrically isolated but magnetically linked through a common core",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The voltage ratio of a transformer equals:",
+   "options": [
+    "1",
+    "NS × NP",
+    "the turns ratio NS/NP",
+    "NP/NS"
+   ],
+   "correctIndex": 2,
+   "back": "the turns ratio NS/NP",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformer with NP = 100 and NS = 500 turns, primary 10 V, gives secondary voltage:",
+   "options": [
+    "5000 V",
+    "2 V",
+    "50 V",
+    "500 V"
+   ],
+   "correctIndex": 2,
+   "back": "50 V",
+   "explanation": "Section 4.6 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ideal transformer, the product VP IP equals:",
+   "options": [
+    "VS IS",
+    "VS IP only",
+    "VP IS only",
+    "VP/IP"
+   ],
+   "correctIndex": 0,
+   "back": "VS IS",
+   "explanation": "Section 4.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A step-up transformer has more turns on:",
+   "options": [
+    "the core",
+    "neither",
+    "the primary coil",
+    "the secondary coil"
+   ],
+   "correctIndex": 3,
+   "back": "the secondary coil",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transformers are used in:",
+   "options": [
+    "only bicycles",
+    "only furniture",
+    "only paper mills",
+    "power grids, distribution and household appliances"
+   ],
+   "correctIndex": 3,
+   "back": "power grids, distribution and household appliances",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 4.6: a transformer function is:",
+   "options": [
+    "to store water",
+    "to refine oil",
+    "to make sound only",
+    "to change voltage levels between circuits"
+   ],
+   "correctIndex": 3,
+   "back": "to change voltage levels between circuits",
+   "explanation": "Brainstorming 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which household appliances commonly have transformers?",
+   "options": [
+    "bricks",
+    "candles and matches",
+    "chargers and adaptors",
+    "pencils and paper"
+   ],
+   "correctIndex": 2,
+   "back": "chargers and adaptors",
+   "explanation": "Brainstorming 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic flux in the primary coil varies because:",
+   "options": [
+    "alternating current changes direction and magnitude",
+    "the coil is painted",
+    "the coil is cold",
+    "the current is zero"
+   ],
+   "correctIndex": 0,
+   "back": "alternating current changes direction and magnitude",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The core of a transformer is often shaped as:",
+   "options": [
+    "a flat plate only",
+    "a sphere",
+    "a square loop",
+    "a cube only"
+   ],
+   "correctIndex": 2,
+   "back": "a square loop",
+   "explanation": "Section 4.6, Figure 4.14.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 4.5 item 4: in Lenz’s law the induced emf opposes the magnetic flux. This is:",
+   "options": [
+    "undefined",
+    "False",
+    "True",
+    "partly true"
+   ],
+   "correctIndex": 2,
+   "back": "True",
+   "explanation": "Exercise 4.5, item 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alternating current”?",
+   "options": [
+    "current whose direction and magnitude vary periodically",
+    "static charge",
+    "zero current",
+    "steady direct current"
+   ],
+   "correctIndex": 0,
+   "back": "current whose direction and magnitude vary periodically",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “primary winding”?",
+   "options": [
+    "coil connected to the input supply",
+    "coil in the core",
+    "coil with no current",
+    "coil connected to output load"
+   ],
+   "correctIndex": 0,
+   "back": "coil connected to the input supply",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “secondary winding”?",
+   "options": [
+    "coil delivering output voltage",
+    "coil at the core",
+    "coil connected to input supply",
+    "coil with no current"
+   ],
+   "correctIndex": 0,
+   "back": "coil delivering output voltage",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “power grid”?",
+   "options": [
+    "network of pipes",
+    "network distributing electricity",
+    "network of rivers",
+    "network of roads"
+   ],
+   "correctIndex": 1,
+   "back": "network distributing electricity",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrical energy transfer”?",
+   "options": [
+    "storing energy in a battery",
+    "destroying energy",
+    "moving energy from one circuit to another",
+    "creating energy from nothing"
+   ],
+   "correctIndex": 2,
+   "back": "moving energy from one circuit to another",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “frequency”?",
+   "options": [
+    "current level",
+    "number of cycles per second (Hz)",
+    "voltage level",
+    "turns count"
+   ],
+   "correctIndex": 1,
+   "back": "number of cycles per second (Hz)",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “step-up ratio”?",
+   "options": [
+    "NS greater than NP",
+    "NS less than NP",
+    "NS zero",
+    "NS equal to NP"
+   ],
+   "correctIndex": 0,
+   "back": "NS greater than NP",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformer efficiency”?",
+   "options": [
+    "ratio of mass to volume",
+    "ratio of output power to input power",
+    "ratio of colour",
+    "ratio of time to distance"
+   ],
+   "correctIndex": 1,
+   "back": "ratio of output power to input power",
+   "explanation": "Section 4.6 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “core material”?",
+   "options": [
+    "glass core",
+    "wood core",
+    "plastic core",
+    "iron core that carries flux"
+   ],
+   "correctIndex": 3,
+   "back": "iron core that carries flux",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “the 100-turn coil example”?",
+   "options": [
+    "coil with flux change rate 0.04 Wb/s",
+    "coil with 100 A current",
+    "coil with mass 100 kg",
+    "coil with 100 Ω resistance"
+   ],
+   "correctIndex": 0,
+   "back": "coil with flux change rate 0.04 Wb/s",
+   "explanation": "Exercise 4.5 item 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformer working in grid”?",
+   "options": [
+    "keeping voltage constant",
+    "doubling frequency",
+    "removing voltage",
+    "stepping voltage up for transmission and down for homes"
+   ],
+   "correctIndex": 3,
+   "back": "stepping voltage up for transmission and down for homes",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isolation of circuits”?",
+   "options": [
+    "no direct electrical connection",
+    "direct wire connection",
+    "open circuit",
+    "short circuit"
+   ],
+   "correctIndex": 0,
+   "back": "no direct electrical connection",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic linking”?",
+   "options": [
+    "flux in different directions",
+    "flux shared through a common core",
+    "flux isolated",
+    "flux absent"
+   ],
+   "correctIndex": 1,
+   "back": "flux shared through a common core",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current in primary”?",
+   "options": [
+    "steady current from a cell",
+    "alternating supply current",
+    "static charge",
+    "zero current"
+   ],
+   "correctIndex": 1,
+   "back": "alternating supply current",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “voltage ratio example”?",
+   "options": [
+    "10 V to 0 V",
+    "10 V to 50 V step-up with 1:5 turns",
+    "10 V to 2 V",
+    "10 V to 1 V"
+   ],
+   "correctIndex": 1,
+   "back": "10 V to 50 V step-up with 1:5 turns",
+   "explanation": "Section 4.6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformer energy loss”?",
+   "options": [
+    "heat and flux leakage losses",
+    "magnetic monopole loss",
+    "no losses ever",
+    "energy creation"
+   ],
+   "correctIndex": 0,
+   "back": "heat and flux leakage losses",
+   "explanation": "Section 4.6 (general).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrical isolation”?",
+   "options": [
+    "short-circuiting",
+    "sharing a circuit",
+    "protection by separating circuits",
+    "grounding both"
+   ],
+   "correctIndex": 2,
+   "back": "protection by separating circuits",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transformers work with direct current only.",
+   "back": "False",
+   "explanation": "They work with alternating current.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A transformer changes the frequency of the supply.",
+   "back": "False",
+   "explanation": "It does not change frequency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The primary and secondary coils are magnetically linked.",
+   "back": "True",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a step-up transformer NS is ______ than NP.",
+   "back": "greater",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ideal transformer relation: VP IP = VS ______.",
+   "back": "IS",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a step-down transformer do?",
+   "back": "decreases the voltage.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alternating current?",
+   "back": "a current whose magnitude and direction vary continuously at a frequency.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a transformer need alternating current?",
+   "back": "A changing flux is needed to induce an emf in the secondary coil.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A transformer has 200 primary turns and 1000 secondary turns. Is it step-up or step-down?",
+   "back": "step-up (NS > NP).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformer has NP = 200, NS = 50 and primary voltage 240 V. The secondary voltage is:",
+   "options": [
+    "60 V",
+    "12 V",
+    "960 V",
+    "240 V"
+   ],
+   "correctIndex": 0,
+   "back": "60 V",
+   "explanation": "Section 4.6 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the same transformer, a primary current of 1 A gives secondary current (ideal):",
+   "options": [
+    "240 A",
+    "4 A",
+    "0.25 A",
+    "1 A"
+   ],
+   "correctIndex": 1,
+   "back": "4 A",
+   "explanation": "Section 4.6 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformer core shape”?",
+   "options": [
+    "air gap only",
+    "closed loop of iron",
+    "wire coil alone",
+    "open rod of plastic"
+   ],
+   "correctIndex": 1,
+   "back": "closed loop of iron",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “voltage step-up use”?",
+   "options": [
+    "heating a toaster directly",
+    "charging a phone directly",
+    "long-distance power transmission",
+    "lighting a bulb directly"
+   ],
+   "correctIndex": 2,
+   "back": "long-distance power transmission",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “voltage step-down use”?",
+   "options": [
+    "reversing current",
+    "sending high voltage to homes",
+    "supplying safe voltage to homes",
+    "sending zero voltage"
+   ],
+   "correctIndex": 2,
+   "back": "supplying safe voltage to homes",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “primary coil current”?",
+   "options": [
+    "alternating current from supply",
+    "direct current only",
+    "zero current",
+    "static current"
+   ],
+   "correctIndex": 0,
+   "back": "alternating current from supply",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “secondary coil induced emf”?",
+   "options": [
+    "emf from friction",
+    "emf from battery",
+    "emf from light",
+    "emf induced by changing flux from primary"
+   ],
+   "correctIndex": 3,
+   "back": "emf induced by changing flux from primary",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformer power ideal”?",
+   "options": [
+    "input zero",
+    "output exceeds input",
+    "output zero",
+    "input power equals output power"
+   ],
+   "correctIndex": 3,
+   "back": "input power equals output power",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  }
+ ]
+}

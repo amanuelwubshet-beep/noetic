@@ -1,0 +1,620 @@
+{
+ "summary": "Radian measure of angles. An angle is in standard position when its vertex is at the origin and its initial side lies on the positive x-axis. Degrees: one degree is 1/360 of a full turn; one degree is 60 minutes and one minute is 60 seconds. Radians: 2π radians = 360°, so π radians = 180°. To convert degrees to radians multiply by π/180; to convert radians to degrees multiply by 180/π. Co-terminal angles differ by a multiple of 360°: 200° = 180° + 20°; 1125° = 3 × 360° + 45°; −900° = 2 × (−360°) + (−180°). Quadrantal angles are 0°, 90°, 180° and 270°.",
+ "keyPoints": [
+  "Standard position: vertex at origin, initial side on positive x-axis.",
+  "π radians = 180°.",
+  "Degree to radian: multiply by π/180.",
+  "Co-terminal angles differ by multiples of 360°.",
+  "Quadrantal angles lie on the axes."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Radian measure of angles. An angle is in standard position when its vertex is at the origin and its initial side lies on the positive x-axis. Degrees: one degree is 1/360 of a full turn; one degree is 60 minutes and one minute is 60 seconds. Radians: 2π radians = 360°, so π radians = 180°. To convert degrees to radians multiply by π/180; to convert radians to degrees multiply by 180/π. Co-terminal angles differ by a multiple of 360°: 200° = 180° + 20°; 1125° = 3 × 360° + 45°; −900° = 2 × (−360°) + (−180°). Quadrantal angles are 0°, 90°, 180° and 270°."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An angle in standard position has its vertex at:",
+   "options": [
+    "the x-axis at 1",
+    "(1, 1)",
+    "the point (0, 1)",
+    "the origin"
+   ],
+   "correctIndex": 3,
+   "back": "the origin",
+   "explanation": "Definition in 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle in standard position has its initial side on:",
+   "options": [
+    "the negative y-axis",
+    "the positive x-axis",
+    "the positive y-axis",
+    "the line y = x"
+   ],
+   "correctIndex": 1,
+   "back": "the positive x-axis",
+   "explanation": "Definition in 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One degree is divided into:",
+   "options": [
+    "10 minutes",
+    "360 minutes",
+    "100 minutes",
+    "60 minutes"
+   ],
+   "correctIndex": 3,
+   "back": "60 minutes",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One minute is divided into:",
+   "options": [
+    "100 seconds",
+    "60 seconds",
+    "10 seconds",
+    "360 seconds"
+   ],
+   "correctIndex": 1,
+   "back": "60 seconds",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radians and degrees satisfy: 2π radians equals:",
+   "options": [
+    "90°",
+    "720°",
+    "360°",
+    "180°"
+   ],
+   "correctIndex": 2,
+   "back": "360°",
+   "explanation": "Note 4 in 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "π radians equals:",
+   "options": [
+    "360°",
+    "45°",
+    "90°",
+    "180°"
+   ],
+   "correctIndex": 3,
+   "back": "180°",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To convert degrees to radians you multiply by:",
+   "options": [
+    "π/360",
+    "180/π",
+    "π/180",
+    "360/π"
+   ],
+   "correctIndex": 2,
+   "back": "π/180",
+   "explanation": "Note 5 in 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To convert radians to degrees you multiply by:",
+   "options": [
+    "π/360",
+    "π/180",
+    "360/π",
+    "180/π"
+   ],
+   "correctIndex": 3,
+   "back": "180/π",
+   "explanation": "Note 6 in 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "90° in radians is:",
+   "options": [
+    "π/2",
+    "π/4",
+    "2π",
+    "π/3"
+   ],
+   "correctIndex": 0,
+   "back": "π/2",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "60° in radians is:",
+   "options": [
+    "π/2",
+    "π/3",
+    "π/6",
+    "π/4"
+   ],
+   "correctIndex": 1,
+   "back": "π/3",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "30° in radians is:",
+   "options": [
+    "π/4",
+    "π/3",
+    "π/2",
+    "π/6"
+   ],
+   "correctIndex": 3,
+   "back": "π/6",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "45° in radians is:",
+   "options": [
+    "π/4",
+    "π/2",
+    "π/6",
+    "π/3"
+   ],
+   "correctIndex": 0,
+   "back": "π/4",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "π/3 radians in degrees is:",
+   "options": [
+    "30°",
+    "120°",
+    "60°",
+    "45°"
+   ],
+   "correctIndex": 2,
+   "back": "60°",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "3π/2 radians in degrees is:",
+   "options": [
+    "180°",
+    "360°",
+    "90°",
+    "270°"
+   ],
+   "correctIndex": 3,
+   "back": "270°",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "180° in radians is:",
+   "options": [
+    "π",
+    "π/3",
+    "2π",
+    "π/2"
+   ],
+   "correctIndex": 0,
+   "back": "π",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "360° in radians is:",
+   "options": [
+    "4π",
+    "2π",
+    "π/2",
+    "π"
+   ],
+   "correctIndex": 1,
+   "back": "2π",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which angle is co-terminal with 45°?",
+   "options": [
+    "225°",
+    "135°",
+    "415°",
+    "405°"
+   ],
+   "correctIndex": 3,
+   "back": "405°",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which angle is co-terminal with 0°?",
+   "options": [
+    "360°",
+    "270°",
+    "180°",
+    "90°"
+   ],
+   "correctIndex": 0,
+   "back": "360°",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1125° written as multiple of 360° plus remainder is:",
+   "options": [
+    "4 × 360° − 315°",
+    "1125 × 360°",
+    "3 × 360° + 45°",
+    "2 × 360° + 405°"
+   ],
+   "correctIndex": 2,
+   "back": "3 × 360° + 45°",
+   "explanation": "Example 2 of 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "−900° written as 2 × (−360°) + remainder gives remainder:",
+   "options": [
+    "−180°",
+    "−720°",
+    "180°",
+    "−90°"
+   ],
+   "correctIndex": 0,
+   "back": "−180°",
+   "explanation": "Example 2 of 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Quadrantal angles include:",
+   "options": [
+    "45°",
+    "90°",
+    "60°",
+    "30°"
+   ],
+   "correctIndex": 1,
+   "back": "90°",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which angle is a quadrantal angle?",
+   "options": [
+    "270°",
+    "135°",
+    "315°",
+    "30°"
+   ],
+   "correctIndex": 0,
+   "back": "270°",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 120° lies in quadrant:",
+   "options": [
+    "II",
+    "IV",
+    "I",
+    "III"
+   ],
+   "correctIndex": 0,
+   "back": "II",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 225° lies in quadrant:",
+   "options": [
+    "IV",
+    "II",
+    "III",
+    "I"
+   ],
+   "correctIndex": 2,
+   "back": "III",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 315° lies in quadrant:",
+   "options": [
+    "IV",
+    "II",
+    "III",
+    "I"
+   ],
+   "correctIndex": 0,
+   "back": "IV",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 100° lies in quadrant:",
+   "options": [
+    "II",
+    "IV",
+    "III",
+    "I"
+   ],
+   "correctIndex": 0,
+   "back": "II",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 10° in radians is closest to:",
+   "options": [
+    "0.0175",
+    "5.73",
+    "0.175",
+    "1.75"
+   ],
+   "correctIndex": 2,
+   "back": "0.175",
+   "explanation": "Section 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An angle of 1 radian in degrees is about:",
+   "options": [
+    "180°",
+    "1°",
+    "0.0175°",
+    "57.3°"
+   ],
+   "correctIndex": 3,
+   "back": "57.3°",
+   "explanation": "Section 4.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A degree is one part of:",
+   "options": [
+    "360 parts of a full turn",
+    "180 parts of a full turn",
+    "90 parts of a full turn",
+    "100 parts of a full turn"
+   ],
+   "correctIndex": 0,
+   "back": "360 parts of a full turn",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a radian?",
+   "options": [
+    "a unit of length",
+    "the angle subtended by an arc equal to the radius",
+    "the angle of a square",
+    "the angle of a triangle"
+   ],
+   "correctIndex": 1,
+   "back": "the angle subtended by an arc equal to the radius",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a co-terminal angle?",
+   "options": [
+    "an angle equal to 90°",
+    "an angle with the same terminal side",
+    "an angle with opposite sign",
+    "an angle with the same size only"
+   ],
+   "correctIndex": 1,
+   "back": "an angle with the same terminal side",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the initial side of an angle?",
+   "options": [
+    "the bisector",
+    "the vertex",
+    "the starting ray of the angle",
+    "the ending ray"
+   ],
+   "correctIndex": 2,
+   "back": "the starting ray of the angle",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the terminal side of an angle?",
+   "options": [
+    "the axis",
+    "the origin",
+    "the ending ray after rotation",
+    "the starting ray"
+   ],
+   "correctIndex": 2,
+   "back": "the ending ray after rotation",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "π radians equals 180°.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "2π radians equals 180°.",
+   "back": "False",
+   "explanation": "2π radians equals 360°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Co-terminal angles differ by a multiple of 360°.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One minute is 1/60 of a degree.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The angle 90° is a quadrantal angle.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To convert degrees to radians, multiply by π/______.",
+   "back": "180",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "270° in radians is ______ π/2.",
+   "back": "3",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An angle of 60° in radians is π/______.",
+   "back": "3",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 150° to radians.",
+   "back": "5π/6 (150 × π/180).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 5π/4 radians to degrees.",
+   "back": "225°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find an angle co-terminal with −90° between 0° and 360°.",
+   "back": "270°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is standard position?",
+   "back": "vertex at the origin and initial side on the positive x-axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many radians is 360°?",
+   "back": "2π.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Convert 120° to radians:",
+   "options": [
+    "2π/3",
+    "3π/2",
+    "π/6",
+    "π/3"
+   ],
+   "correctIndex": 0,
+   "back": "2π/3",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Convert π/6 radians to degrees:",
+   "options": [
+    "60°",
+    "90°",
+    "45°",
+    "30°"
+   ],
+   "correctIndex": 3,
+   "back": "30°",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Convert 2π/3 radians to degrees:",
+   "options": [
+    "240°",
+    "120°",
+    "60°",
+    "90°"
+   ],
+   "correctIndex": 1,
+   "back": "120°",
+   "explanation": "Section 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A quadrantal angle lies on a coordinate axis.",
+   "back": "True",
+   "explanation": "Section 4.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

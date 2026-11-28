@@ -1,0 +1,591 @@
+{
+ "summary": "Network troubleshooting. A network connects two or more computers to share resources such as printers and scanners, exchange files and enable communication; connections can use cables, phone lines, radio waves, satellites or infrared laser beams. Network troubleshooting is the collection of techniques and procedures used to locate, analyse and fix issues in a network and improve performance. Faults may be technical, physical or other; they must be detected, minimised and resolved quickly. Brainstorming 5.4 asks what causes Internet network disconnection.",
+ "keyPoints": [
+  "A network connects computers to share resources and communicate.",
+  "Network troubleshooting locates, analyses and fixes network issues.",
+  "Faults must be detected then resolved quickly.",
+  "Brainstorming 5.4: causes of Internet disconnection."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Network troubleshooting. A network connects two or more computers to share resources such as printers and scanners, exchange files and enable communication; connections can use cables, phone lines, radio waves, satellites or infrared laser beams. Network troubleshooting is the collection of techniques and procedures used to locate, analyse and fix issues in a network and improve performance. Faults may be technical, physical or other; they must be detected, minimised and resolved quickly. Brainstorming 5.4 asks what causes Internet network disconnection."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A network is:",
+   "options": [
+    "a single printer",
+    "two or more computers connected to share resources",
+    "one computer alone",
+    "a monitor"
+   ],
+   "correctIndex": 1,
+   "back": "two or more computers connected to share resources",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Networks can be connected by:",
+   "options": [
+    "cables, phone lines, radio waves, satellites or infrared",
+    "paper only",
+    "sound only",
+    "heat only"
+   ],
+   "correctIndex": 0,
+   "back": "cables, phone lines, radio waves, satellites or infrared",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Network troubleshooting is:",
+   "options": [
+    "painting cables",
+    "techniques to locate, analyse and fix network issues",
+    "buying new computers",
+    "deleting networks"
+   ],
+   "correctIndex": 1,
+   "back": "techniques to locate, analyse and fix network issues",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Network engineers use:",
+   "options": [
+    "random guessing",
+    "a logical procedure to fix issues",
+    "paper maps",
+    "ignoring problems"
+   ],
+   "correctIndex": 1,
+   "back": "a logical procedure to fix issues",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Network faults can be caused by:",
+   "options": [
+    "only screen sizes",
+    "technical, physical or other faults",
+    "only font styles",
+    "only colour choices"
+   ],
+   "correctIndex": 1,
+   "back": "technical, physical or other faults",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Uninterrupted running requires:",
+   "options": [
+    "resolving issues as soon as possible",
+    "hiding issues",
+    "delaying issues",
+    "ignoring issues"
+   ],
+   "correctIndex": 0,
+   "back": "resolving issues as soon as possible",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The process of detecting, minimising and resolving network faults is:",
+   "options": [
+    "network troubleshooting",
+    "network painting",
+    "network printing",
+    "network sharing"
+   ],
+   "correctIndex": 0,
+   "back": "network troubleshooting",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 5.4 asks about:",
+   "options": [
+    "possible causes of Internet network disconnection",
+    "shape of a cable",
+    "size of a monitor",
+    "colour of a router"
+   ],
+   "correctIndex": 0,
+   "back": "possible causes of Internet network disconnection",
+   "explanation": "Brainstorming 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Common network hardware includes:",
+   "options": [
+    "fonts and icons",
+    "routers, switches and cables",
+    "paint and brushes",
+    "songs and films"
+   ],
+   "correctIndex": 1,
+   "back": "routers, switches and cables",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Network troubleshooting checks should be:",
+   "options": [
+    "ignored for small networks",
+    "adapted to the network and OS",
+    "used only once",
+    "identical for every setup"
+   ],
+   "correctIndex": 1,
+   "back": "adapted to the network and OS",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network”?",
+   "options": [
+    "a font",
+    "a single device",
+    "connected computers sharing resources",
+    "a paper file"
+   ],
+   "correctIndex": 2,
+   "back": "connected computers sharing resources",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resource sharing”?",
+   "options": [
+    "using printers and scanners across a network",
+    "breaking devices",
+    "selling devices",
+    "hiding devices"
+   ],
+   "correctIndex": 0,
+   "back": "using printers and scanners across a network",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “communication link”?",
+   "options": [
+    "a connection that carries data between hosts",
+    "a sound link",
+    "a colour link",
+    "a paper link"
+   ],
+   "correctIndex": 0,
+   "back": "a connection that carries data between hosts",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “infrared”?",
+   "options": [
+    "a wireless technology using light beams",
+    "a paper type",
+    "a font",
+    "a cable type"
+   ],
+   "correctIndex": 0,
+   "back": "a wireless technology using light beams",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “satellite link”?",
+   "options": [
+    "a paper connection",
+    "a connection via satellite signals",
+    "a cable under the ground",
+    "a printed link"
+   ],
+   "correctIndex": 1,
+   "back": "a connection via satellite signals",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fault”?",
+   "options": [
+    "a planned upgrade",
+    "a colour choice",
+    "a defect that stops normal operation",
+    "a new feature"
+   ],
+   "correctIndex": 2,
+   "back": "a defect that stops normal operation",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “performance enhancement”?",
+   "options": [
+    "removing a network",
+    "making a network slower",
+    "making a network work better",
+    "hiding a network"
+   ],
+   "correctIndex": 2,
+   "back": "making a network work better",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network troubleshooting locates and fixes network issues.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A network can connect via radio waves.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Faults should be ignored for uninterrupted running.",
+   "back": "False",
+   "explanation": "They should be resolved quickly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Troubleshooting procedures are the same for all networks.",
+   "back": "False",
+   "explanation": "Hardware, configurations and OS vary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network troubleshooting can improve network performance.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A network connects computers to share ______.",
+   "back": "resources",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Network faults must be detected and then ______.",
+   "back": "resolved",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Network engineers use a logical ______.",
+   "back": "procedure",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define network troubleshooting.",
+   "back": "the collection of techniques and procedures to locate, analyse and fix network issues.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two ways a network can be connected.",
+   "back": "cables, phone lines, radio waves, satellites, infrared (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a network?",
+   "back": "two or more computers connected to share resources or communicate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is network troubleshooting?",
+   "back": "locating, analysing and fixing network issues.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Network connections can be made by:",
+   "options": [
+    "radio waves",
+    "sound",
+    "paper",
+    "heat"
+   ],
+   "correctIndex": 0,
+   "back": "radio waves",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two or more computers connected together form a:",
+   "options": [
+    "monitor",
+    "keyboard",
+    "printer",
+    "network"
+   ],
+   "correctIndex": 3,
+   "back": "network",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Printers and scanners can be:",
+   "options": [
+    "only used alone",
+    "never used",
+    "only painted",
+    "shared on a network"
+   ],
+   "correctIndex": 3,
+   "back": "shared on a network",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exchanging files over a network is:",
+   "options": [
+    "a printer fault",
+    "a font fault",
+    "a shared resource use",
+    "a screen fault"
+   ],
+   "correctIndex": 2,
+   "back": "a shared resource use",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronic communication is enabled by:",
+   "options": [
+    "paper cups",
+    "networks",
+    "chairs",
+    "tables"
+   ],
+   "correctIndex": 1,
+   "back": "networks",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Network troubleshooting aims to:",
+   "options": [
+    "reduce performance",
+    "remove networks",
+    "enhance network performance",
+    "hide faults"
+   ],
+   "correctIndex": 2,
+   "back": "enhance network performance",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Faults in a network can be:",
+   "options": [
+    "technical or physical",
+    "only colour based",
+    "only sound based",
+    "only paper based"
+   ],
+   "correctIndex": 0,
+   "back": "technical or physical",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Detecting the cause of a problem comes:",
+   "options": [
+    "at random",
+    "after fixing it",
+    "before fixing it",
+    "never"
+   ],
+   "correctIndex": 2,
+   "back": "before fixing it",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Day-to-day network activities can reveal:",
+   "options": [
+    "screen sizes",
+    "font choices",
+    "paint colours",
+    "faults to resolve"
+   ],
+   "correctIndex": 3,
+   "back": "faults to resolve",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “day-to-day activities”?",
+   "options": [
+    "random noise",
+    "paint jobs",
+    "regular network tasks",
+    "once-off events only"
+   ],
+   "correctIndex": 2,
+   "back": "regular network tasks",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network hardware variety”?",
+   "options": [
+    "different devices used in networks",
+    "one identical device",
+    "painted devices",
+    "paper devices"
+   ],
+   "correctIndex": 0,
+   "back": "different devices used in networks",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “operating system variety”?",
+   "options": [
+    "one identical OS",
+    "no OS",
+    "paper OS",
+    "different OS types across networks"
+   ],
+   "correctIndex": 3,
+   "back": "different OS types across networks",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network configuration”?",
+   "options": [
+    "how it is sold",
+    "how it is painted",
+    "how a network is set up",
+    "how it is named in a book"
+   ],
+   "correctIndex": 2,
+   "back": "how a network is set up",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resolve”?",
+   "options": [
+    "fix a problem",
+    "create a problem",
+    "ignore a problem",
+    "hide a problem"
+   ],
+   "correctIndex": 0,
+   "back": "fix a problem",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “minimise faults”?",
+   "options": [
+    "hide faults",
+    "sell faults",
+    "increase faults",
+    "reduce how often faults occur"
+   ],
+   "correctIndex": 3,
+   "back": "reduce how often faults occur",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Networks can share printers.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network troubleshooting is only for large companies.",
+   "back": "False",
+   "explanation": "It applies to any network.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Faults should be detected before they are fixed.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infrared laser beams can connect networks.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network engineers use a random method.",
+   "back": "False",
+   "explanation": "They use a logical procedure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Network performance can be enhanced by troubleshooting.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  }
+ ]
+}

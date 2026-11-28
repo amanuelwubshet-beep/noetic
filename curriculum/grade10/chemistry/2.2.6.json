@@ -1,0 +1,601 @@
+{
+ "summary": "Dissolution has three steps: separating the solute particles (endothermic), separating the solvent particles (endothermic) and mixing them to form the solution (exothermic, the solvation or hydration energy). The sum of these enthalpy changes is the heat of solution, ΔH_soln, which is positive (endothermic, the flask cools, as NH₄Cl) or negative (exothermic, the flask warms, as NaOH). Heat is calculated from q = m·Cg·ΔT and molar heat from ΔH = q/n.",
+ "keyPoints": [
+  "Three steps: solute, solvent, mixing.",
+  "Step 3 (mixing) exothermic; steps 1–2 endothermic.",
+  "ΔH_soln positive = endothermic; negative = exothermic.",
+  "q = m·Cg·ΔT; ΔH = q/n (kJ/mol)."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Why dissolving causes heating or cooling and how to measure it."
+  },
+  {
+   "heading": "Three-step model",
+   "body": "Solute–solute separation and solvent–solvent separation absorb energy. Mixing (solvation or hydration) releases energy. The net enthalpy of solution ΔH_soln decides whether the flask warms or cools."
+  },
+  {
+   "heading": "Solvation and hydration",
+   "body": "Solvation is the attraction of solute and solvent molecules; hydration is solvation by water. Both energies are released in mixing."
+  },
+  {
+   "heading": "Calculating heat",
+   "body": "q = m × Cg × ΔT, with Cg ≈ 4.184 J/g·°C for dilute solutions. Molar heat of solution ΔH_soln = q/moles of solute, in kJ/mol under standard conditions (298.15 K, 1 atm)."
+  },
+  {
+   "heading": "Example 2.1 (Na₂CO₃)",
+   "body": "5.19 g Na₂CO₃ dissolved in 75.0 g water raised the temperature by 3.8 °C. Solution mass 80.19 g; moles 0.0489; q ≈ 1164 J released; ΔH_soln ≈ −23.8 kJ/mol, exothermic. Note: the text writes NaCO₃; the correct formula is Na₂CO₃."
+  },
+  {
+   "heading": "Ideal solutions",
+   "body": "ΔH_soln = 0 when intermolecular forces are similar, e.g. methanol–ethanol and pentane–hexane mixtures, and gases such as helium and argon."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Mixing up the sign of ΔT (ΔT = Tf − Ti). 2. Forgetting the three steps. 3. Confusing solvation with dissolution."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Heat of solution (enthalpy of solution) is:",
+   "options": [
+    "The mass of a solution",
+    "The heat released or absorbed when a solute dissolves",
+    "The colour change",
+    "The density of water"
+   ],
+   "correctIndex": 1,
+   "back": "The heat released or absorbed when a solute dissolves",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solvation energy is:",
+   "options": [
+    "The energy of light",
+    "The energy released when solute particles are surrounded by solvent",
+    "The energy of sound",
+    "The energy needed to melt a solid"
+   ],
+   "correctIndex": 1,
+   "back": "The energy released when solute particles are surrounded by solvent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydration energy is:",
+   "options": [
+    "Energy of electrons",
+    "Solvation in water (energy released when ions are surrounded by water)",
+    "Energy to freeze water",
+    "Energy of gas"
+   ],
+   "correctIndex": 1,
+   "back": "Solvation in water (energy released when ions are surrounded by water)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When NH₄Cl dissolves in water, the flask becomes:",
+   "options": [
+    "Cold (endothermic)",
+    "Hot",
+    "Explosive",
+    "Unchanged"
+   ],
+   "correctIndex": 0,
+   "back": "Cold (endothermic)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When NaOH dissolves in water, the flask becomes:",
+   "options": [
+    "Hot (exothermic)",
+    "Unchanged",
+    "Cold",
+    "Frozen"
+   ],
+   "correctIndex": 0,
+   "back": "Hot (exothermic)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The solution process has how many steps in the text?",
+   "options": [
+    "Four",
+    "Two",
+    "Five",
+    "Three"
+   ],
+   "correctIndex": 3,
+   "back": "Three",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Step 1 of dissolution (solute–solute separation) is:",
+   "options": [
+    "Endothermic",
+    "Explosive",
+    "Neutral",
+    "Exothermic"
+   ],
+   "correctIndex": 0,
+   "back": "Endothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Step 2 (solvent–solvent separation) is:",
+   "options": [
+    "Explosive",
+    "Exothermic",
+    "Neutral",
+    "Endothermic"
+   ],
+   "correctIndex": 3,
+   "back": "Endothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Step 3 (mixing of solute and solvent) is:",
+   "options": [
+    "Exothermic",
+    "Endothermic",
+    "Explosive",
+    "Neutral"
+   ],
+   "correctIndex": 0,
+   "back": "Exothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A dissolution is exothermic when:",
+   "options": [
+    "Energy needed exceeds energy released",
+    "Only solid melts",
+    "No energy is involved",
+    "Energy released in mixing exceeds the energy needed to break forces"
+   ],
+   "correctIndex": 3,
+   "back": "Energy released in mixing exceeds the energy needed to break forces",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A dissolution is endothermic when:",
+   "options": [
+    "Energy released in mixing is less than the energy needed to break forces",
+    "The solvent boils",
+    "No energy is involved",
+    "Energy released exceeds energy needed"
+   ],
+   "correctIndex": 0,
+   "back": "Energy released in mixing is less than the energy needed to break forces",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The heat equation used is:",
+   "options": [
+    "q = ΔT / m",
+    "q = Cg × m × 2",
+    "q = m / Cg",
+    "q = m × Cg × ΔT"
+   ],
+   "correctIndex": 3,
+   "back": "q = m × Cg × ΔT",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In q = mCgΔT, Cg for dilute solutions is assumed to be:",
+   "options": [
+    "0 J/g·°C",
+    "0.5 J/g·°C",
+    "4.184 J/g·°C (water)",
+    "100 J/g·°C"
+   ],
+   "correctIndex": 2,
+   "back": "4.184 J/g·°C (water)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of heat of solution is:",
+   "options": [
+    "Joule or kJ",
+    "Kelvin",
+    "Litre",
+    "Mole"
+   ],
+   "correctIndex": 0,
+   "back": "Joule or kJ",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molar heat of solution is calculated as:",
+   "options": [
+    "ΔH = q / moles of solute",
+    "q + moles",
+    "q × moles",
+    "moles / q"
+   ],
+   "correctIndex": 0,
+   "back": "ΔH = q / moles of solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The standard conditions for molar enthalpy changes are:",
+   "options": [
+    "373 K and 0.5 atm",
+    "273 K and 2 atm",
+    "0 K and 10 atm",
+    "298.15 K and 1 atm"
+   ],
+   "correctIndex": 3,
+   "back": "298.15 K and 1 atm",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ideal solutions have ΔH_soln equal to:",
+   "options": [
+    "Infinite",
+    "Zero",
+    "Positive",
+    "Negative"
+   ],
+   "correctIndex": 1,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Methanol and ethanol form ideal solutions because they are:",
+   "options": [
+    "Metals",
+    "Ionic",
+    "Structurally similar",
+    "Gases"
+   ],
+   "correctIndex": 2,
+   "back": "Structurally similar",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixtures of pentane and hexane are:",
+   "options": [
+    "Ionic solutions",
+    "Acids",
+    "Ideal solutions",
+    "Metal alloys"
+   ],
+   "correctIndex": 2,
+   "back": "Ideal solutions",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "ΔH_soln for ionic solids in water equals:",
+   "options": [
+    "ΔH_lat − ΔH_hydr",
+    "ΔH_lat only",
+    "ΔH_lat + ΔH_hydr",
+    "ΔH_hydr only"
+   ],
+   "correctIndex": 2,
+   "back": "ΔH_lat + ΔH_hydr",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dissolving NH₄Cl usually makes the flask cold.",
+   "back": "True",
+   "explanation": "Endothermic dissolution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dissolving NaOH usually makes the flask hot.",
+   "back": "True",
+   "explanation": "Exothermic dissolution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Step 3 (mixing) of dissolution is endothermic.",
+   "back": "False",
+   "explanation": "It is exothermic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat of solution can be positive or negative.",
+   "back": "True",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Solvation in water is called ______.",
+   "back": "hydration",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The energy of the mixing step is called ______ energy.",
+   "back": "solvation",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why NaOH makes the flask hot.",
+   "back": "Energy released in the mixing (solvation) step is larger than the energy needed to break the solute and solvent forces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why NH₄Cl makes the flask cold.",
+   "back": "The energy needed to break the solute and solvent forces is larger than the energy released in mixing.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an ideal solution?",
+   "back": "A solution where ΔH_soln = 0 because solute–solute, solvent–solvent and solute–solvent interactions are similar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the formula relating heat of solution to lattice and hydration energies.",
+   "back": "ΔH_soln = ΔH_lat + ΔH_hydr.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ΔH_soln?",
+   "back": "Heat of solution (enthalpy of solution).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Cg for dilute solutions?",
+   "back": "4.184 J/g·°C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the standard temperature for molar enthalpy?",
+   "back": "298.15 K.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is hydration energy?",
+   "back": "Energy released when ions are surrounded by water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does q represent?",
+   "back": "Heat energy in joules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.1, the mass of the solution is:",
+   "options": [
+    "75.0 g",
+    "5.19 g",
+    "80.19 g",
+    "85.19 g"
+   ],
+   "correctIndex": 2,
+   "back": "80.19 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.1, moles of Na₂CO₃ dissolved are:",
+   "options": [
+    "0.5 mol",
+    "5.19 mol",
+    "0.0001 mol",
+    "≈ 0.0489 mol"
+   ],
+   "correctIndex": 3,
+   "back": "≈ 0.0489 mol",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.1, the heat magnitude is about:",
+   "options": [
+    "1164 J",
+    "11640 J",
+    "4.19 J",
+    "116 J"
+   ],
+   "correctIndex": 0,
+   "back": "1164 J",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 2.1, the molar heat of solution is about:",
+   "options": [
+    "−23.8 kJ/mol (exothermic)",
+    "−2.38 kJ/mol",
+    "+23.8 kJ/mol",
+    "+238 kJ/mol"
+   ],
+   "correctIndex": 0,
+   "back": "−23.8 kJ/mol (exothermic)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 2.1 the dissolution is exothermic.",
+   "back": "True",
+   "explanation": "The water warmed by 3.8 °C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Why is the molar heat of solution in kJ/mol?",
+   "back": "To state energy per mole of solute.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lattice energy is:",
+   "options": [
+    "Energy released by water",
+    "Energy of sound",
+    "Energy of light",
+    "Energy needed to separate an ionic solid into gaseous ions"
+   ],
+   "correctIndex": 3,
+   "back": "Energy needed to separate an ionic solid into gaseous ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the solution of an ionic solid, ΔH_lat is:",
+   "options": [
+    "Positive (energy to break the lattice)",
+    "Infinite",
+    "Negative",
+    "Zero"
+   ],
+   "correctIndex": 0,
+   "back": "Positive (energy to break the lattice)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In ionic dissolution, ΔH_hydr is usually:",
+   "options": [
+    "Infinite",
+    "Negative (energy released)",
+    "Zero",
+    "Positive"
+   ],
+   "correctIndex": 1,
+   "back": "Negative (energy released)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which dissolution is the common example of an endothermic solid dissolving?",
+   "options": [
+    "Mg in acid",
+    "NaOH in water",
+    "Concentrated H₂SO₄ in water",
+    "NH₄NO₃ in water"
+   ],
+   "correctIndex": 3,
+   "back": "NH₄NO₃ in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which dissolution is a common exothermic example?",
+   "options": [
+    "Ice melting",
+    "Salt in sugar",
+    "NH₄Cl in water",
+    "NaOH in water"
+   ],
+   "correctIndex": 3,
+   "back": "NaOH in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cold pack for injuries is based on:",
+   "options": [
+    "Exothermic dissolution",
+    "Neutralisation",
+    "Combustion",
+    "Endothermic dissolution of a salt"
+   ],
+   "correctIndex": 3,
+   "back": "Endothermic dissolution of a salt",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sign of ΔH_soln determines whether the solution warms or cools.",
+   "back": "True",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "ΔH_soln is always zero for ionic solids.",
+   "back": "False",
+   "explanation": "It depends on lattice and hydration energies.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "ΔH_soln equals ΔH_lat plus ______.",
+   "back": "ΔH_hydr",
+   "explanation": "Section 2.2.6.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "summary": "Fog computing. Fog computing extends the cloud by placing fog nodes closer to data sources, with higher processing and storage capability than typical end devices. Cloud computing relies on available bandwidth and becomes congested with billions of users; fog nodes process data locally at the edge, deciding what data to push to the cloud. Fog computing is closer to small end users, reaches more consumers, and offers better mobility. It improves quality of service, reduces latency and enhances user experience, supports Internet of Things devices such as vehicles, appliances and sensor-enabled clothing, and suits real-time big-data operations such as video surveillance.",
+ "keyPoints": [
+  "Fog computing extends cloud with nodes near data sources.",
+  "Reduces congestion and latency; processes data at the edge.",
+  "Improves quality of service and user experience.",
+  "Supports IoT and real-time big-data applications."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Fog computing. Fog computing extends the cloud by placing fog nodes closer to data sources, with higher processing and storage capability than typical end devices. Cloud computing relies on available bandwidth and becomes congested with billions of users; fog nodes process data locally at the edge, deciding what data to push to the cloud. Fog computing is closer to small end users, reaches more consumers, and offers better mobility. It improves quality of service, reduces latency and enhances user experience, supports Internet of Things devices such as vehicles, appliances and sensor-enabled clothing, and suits real-time big-data operations such as video surveillance."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Fog computing is best described as:",
+   "options": [
+    "an extension of the cloud",
+    "a printing process",
+    "a type of paper",
+    "a replacement for electricity"
+   ],
+   "correctIndex": 0,
+   "back": "an extension of the cloud",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog nodes are located:",
+   "options": [
+    "in paper archives",
+    "in space only",
+    "far from all devices",
+    "closer to the data source"
+   ],
+   "correctIndex": 3,
+   "back": "closer to the data source",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog nodes have:",
+   "options": [
+    "only paper storage",
+    "higher processing and storage capability than typical end devices",
+    "less power than a calculator",
+    "no processing"
+   ],
+   "correctIndex": 1,
+   "back": "higher processing and storage capability than typical end devices",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cloud computing becomes congested because:",
+   "options": [
+    "data is paper",
+    "billions of users send and receive data through it",
+    "bandwidth is unlimited",
+    "no one uses it"
+   ],
+   "correctIndex": 1,
+   "back": "billions of users send and receive data through it",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing analyses data:",
+   "options": [
+    "only in one city",
+    "only on paper",
+    "locally at the edge",
+    "only in space"
+   ],
+   "correctIndex": 2,
+   "back": "locally at the edge",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing processes data quicker because:",
+   "options": [
+    "it uses paper",
+    "it is slower",
+    "it avoids sending every request to central cloud processing",
+    "it uses no data"
+   ],
+   "correctIndex": 2,
+   "back": "it avoids sending every request to central cloud processing",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing is distinguished from cloud by:",
+   "options": [
+    "closer proximity to small end users",
+    "being further from users",
+    "having no users",
+    "being paper-based"
+   ],
+   "correctIndex": 0,
+   "back": "closer proximity to small end users",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing improves:",
+   "options": [
+    "delays and errors",
+    "quality of service and user experience",
+    "higher latency",
+    "loss of data"
+   ],
+   "correctIndex": 1,
+   "back": "quality of service and user experience",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing reduces:",
+   "options": [
+    "devices only",
+    "bandwidth only",
+    "latency",
+    "users only"
+   ],
+   "correctIndex": 2,
+   "back": "latency",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing supports Internet of Things devices such as:",
+   "options": [
+    "bricks and cement",
+    "vehicles, home appliances and sensor-embedded clothes",
+    "paper and glue",
+    "bread and milk"
+   ],
+   "correctIndex": 1,
+   "back": "vehicles, home appliances and sensor-embedded clothes",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An example of fog computing application is:",
+   "options": [
+    "printing letters",
+    "farming seeds",
+    "cooking food",
+    "video surveillance"
+   ],
+   "correctIndex": 3,
+   "back": "video surveillance",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing permits devices to connect:",
+   "options": [
+    "only by post",
+    "directly with their destination",
+    "only through the network backbone",
+    "only by radio waves"
+   ],
+   "correctIndex": 1,
+   "back": "directly with their destination",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 2.3 asks for differences and similarities between cloud and fog. A difference is:",
+   "options": [
+    "fog uses no nodes",
+    "fog is the same as cloud",
+    "fog nodes are nearer the data source",
+    "fog has no processing"
+   ],
+   "correctIndex": 2,
+   "back": "fog nodes are nearer the data source",
+   "explanation": "Brainstorming 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing can support:",
+   "options": [
+    "only a few nodes",
+    "no devices",
+    "only one device",
+    "billions of nodes in dynamic environments"
+   ],
+   "correctIndex": 3,
+   "back": "billions of nodes in dynamic environments",
+   "explanation": "Section 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “latency”?",
+   "options": [
+    "size of data",
+    "speed of data",
+    "colour of data",
+    "delay in data transfer"
+   ],
+   "correctIndex": 3,
+   "back": "delay in data transfer",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “edge computing”?",
+   "options": [
+    "processing in faraway data centres only",
+    "printing in paper",
+    "selling data",
+    "processing near where data is produced"
+   ],
+   "correctIndex": 3,
+   "back": "processing near where data is produced",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bandwidth”?",
+   "options": [
+    "capacity of a network connection",
+    "colour of a cable",
+    "weight of a cable",
+    "length of a cable"
+   ],
+   "correctIndex": 0,
+   "back": "capacity of a network connection",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “congestion”?",
+   "options": [
+    "no data",
+    "clear flow",
+    "empty network",
+    "crowding that slows a network"
+   ],
+   "correctIndex": 3,
+   "back": "crowding that slows a network",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mobility” in fog?",
+   "options": [
+    "devices can move while connected",
+    "devices must stay still",
+    "devices cannot connect",
+    "devices are paper"
+   ],
+   "correctIndex": 0,
+   "back": "devices can move while connected",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “real-time analytics”?",
+   "options": [
+    "analysis years later",
+    "analysis never",
+    "analysis on paper",
+    "analysis at the time data is created"
+   ],
+   "correctIndex": 3,
+   "back": "analysis at the time data is created",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “network backbone”?",
+   "options": [
+    "a chair back",
+    "main high-capacity network infrastructure",
+    "a fish bone",
+    "a book spine"
+   ],
+   "correctIndex": 1,
+   "back": "main high-capacity network infrastructure",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quality of service”?",
+   "options": [
+    "colour of logo",
+    "level of performance experienced by users",
+    "size of screen",
+    "cost of paper"
+   ],
+   "correctIndex": 1,
+   "back": "level of performance experienced by users",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog computing is an extension of cloud computing.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog computing sends all data to central clouds only.",
+   "back": "False",
+   "explanation": "It processes data near the source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog nodes have higher processing capability than typical end devices.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog computing increases latency.",
+   "back": "False",
+   "explanation": "It reduces latency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog supports IoT devices.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Video surveillance is an example of fog use.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Fog computing processes data at the ______.",
+   "back": "edge",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Fog nodes are located closer to the data ______.",
+   "back": "source",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cloud computing may become ______ with billions of users.",
+   "back": "congested",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one advantage of fog over cloud for real-time tasks?",
+   "back": "fog reduces latency by processing data near the source.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain what a fog node does.",
+   "back": "it processes data locally and decides what data to push to the cloud.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fog node?",
+   "back": "a node near the data source with higher processing and storage capability.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is latency?",
+   "back": "the delay in transferring data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing reduces the load on:",
+   "options": [
+    "the paper supply",
+    "the building power only",
+    "the cloud and network backbone",
+    "the printer"
+   ],
+   "correctIndex": 2,
+   "back": "the cloud and network backbone",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog nodes decide what data should be pushed to:",
+   "options": [
+    "the cloud",
+    "the printer",
+    "the paper bin",
+    "the sun"
+   ],
+   "correctIndex": 0,
+   "back": "the cloud",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing allows devices to handle connections:",
+   "options": [
+    "in any way they see fit",
+    "only by paper",
+    "only by radio",
+    "only centrally"
+   ],
+   "correctIndex": 0,
+   "back": "in any way they see fit",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fog computing supports vehicles and home appliances because they:",
+   "options": [
+    "are not connected",
+    "are embedded with sensors",
+    "are invisible",
+    "are made of paper"
+   ],
+   "correctIndex": 1,
+   "back": "are embedded with sensors",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Real-time big data operations benefit from fog because it:",
+   "options": [
+    "only supports ten nodes",
+    "supports no nodes",
+    "supports paper",
+    "supports billions of nodes in dynamic environments"
+   ],
+   "correctIndex": 3,
+   "back": "supports billions of nodes in dynamic environments",
+   "explanation": "Section 2.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog computing sends everything to distant data centres.",
+   "back": "False",
+   "explanation": "Fog processes near the source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog computing offers better mobility than cloud computing.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Fog computing improves ______ of service.",
+   "back": "quality",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fog computing?",
+   "back": "an extension of cloud computing with nodes near the data source.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one similarity between cloud and fog computing.",
+   "back": "both store and process data for users and devices.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is latency reduced in fog computing?",
+   "back": "because data is processed close to where it is produced.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “video surveillance with fog”?",
+   "options": [
+    "sending all video to a far data centre only",
+    "local analysis of video near the camera",
+    "deleting video",
+    "printing video"
+   ],
+   "correctIndex": 1,
+   "back": "local analysis of video near the camera",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “user experience”?",
+   "options": [
+    "how satisfied users are with a service",
+    "the colour of a screen",
+    "the price of paper",
+    "the weight of a device"
+   ],
+   "correctIndex": 0,
+   "back": "how satisfied users are with a service",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fog node capability”?",
+   "options": [
+    "food capacity",
+    "paper capacity",
+    "processing and storage power near the source",
+    "paint capacity"
+   ],
+   "correctIndex": 2,
+   "back": "processing and storage power near the source",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fog nodes are far from end devices.",
+   "back": "False",
+   "explanation": "They are closer to data sources.",
+   "difficulty": "easy"
+  }
+ ]
+}

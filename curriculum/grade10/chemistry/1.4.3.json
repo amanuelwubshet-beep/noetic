@@ -1,0 +1,583 @@
+{
+ "summary": "In any redox reaction, the oxidised and reduced species are found by comparing oxidation numbers before and after. The reducing agent is the species oxidised and the oxidising agent the species reduced. Every reduction is accompanied by an oxidation, and both must be present.",
+ "keyPoints": [
+  "Compare oxidation numbers on both sides to find the change.",
+  "Oxidised species: number rises; reduced species: number falls.",
+  "Reducing agent = oxidised species; oxidising agent = reduced species.",
+  "Electrons lost by one species must be gained by another."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "A redox reaction is analysed by tracking oxidation numbers. This section gives the method and worked examples."
+  },
+  {
+   "heading": "Method",
+   "body": "1. Assign oxidation numbers to every atom on both sides. 2. Note which atoms increase (oxidised) and which decrease (reduced). 3. Identify the reducing agent (contains the oxidised species) and the oxidising agent (contains the reduced species)."
+  },
+  {
+   "heading": "Example 1.14: iron and oxygen",
+   "body": "2Fe + 3O₂ → 2Fe₂O₃. Iron goes from 0 to +3 (oxidised), so iron is the reducing agent. Oxygen goes from 0 to −2 (reduced), so oxygen is the oxidising agent."
+  },
+  {
+   "heading": "Example 1.14: magnesium and acid",
+   "body": "Mg + 2HCl → MgCl₂ + H₂. Magnesium goes from 0 to +2, so it is the reducing agent. Hydrogen goes from +1 to 0 in HCl, so HCl is the oxidising agent."
+  },
+  {
+   "heading": "Why both must be present",
+   "body": "Electrons lost by a reducing agent are gained by an oxidising agent. Neither can act alone, so every redox reaction contains both."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Naming the agent that is changed rather than the agent that causes the change. 2. Mixing up which species gains electrons. 3. Forgetting that an element in its free state has zero oxidation number."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In every redox reaction, the number of electrons lost equals:",
+   "options": [
+    "The number of electrons gained",
+    "Twice the number gained",
+    "One",
+    "Zero"
+   ],
+   "correctIndex": 0,
+   "back": "The number of electrons gained",
+   "explanation": "Section 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The most easily reduced elements are located:",
+   "options": [
+    "In the middle only",
+    "Nowhere",
+    "At the right of the periodic table (non-metals)",
+    "At the left of the table"
+   ],
+   "correctIndex": 2,
+   "back": "At the right of the periodic table (non-metals)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Fe + 3O₂ → 2Fe₂O₃, the oxidation number of Fe in Fe₂O₃ is:",
+   "options": [
+    "−3",
+    "+3",
+    "+2",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "+3",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg + 2HCl → MgCl₂ + H₂, the oxidation number of Mg in MgCl₂ is:",
+   "options": [
+    "+1",
+    "0",
+    "+2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "+2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg + 2HCl, the oxidation number of H in HCl is:",
+   "options": [
+    "−1",
+    "+1",
+    "0",
+    "+2"
+   ],
+   "correctIndex": 1,
+   "back": "+1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Mg + 2HCl, H in H₂ has an oxidation number of:",
+   "options": [
+    "+2",
+    "0",
+    "−1",
+    "+1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In PbS + 4H₂O₂ → PbSO₄ + 4H₂O, the oxidising agent is:",
+   "options": [
+    "PbSO₄",
+    "H₂O",
+    "PbS",
+    "H₂O₂ (oxygen is reduced)"
+   ],
+   "correctIndex": 3,
+   "back": "H₂O₂ (oxygen is reduced)",
+   "explanation": "Exercise 1.6 question 3d.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In PbS + 4H₂O₂ → PbSO₄ + 4H₂O, the reducing agent is:",
+   "options": [
+    "H₂O",
+    "PbSO₄",
+    "H₂O₂",
+    "PbS (sulphur is oxidised)"
+   ],
+   "correctIndex": 3,
+   "back": "PbS (sulphur is oxidised)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 8Fe + S₈ → 8FeS, iron is:",
+   "options": [
+    "Oxidised (0 to +2)",
+    "Unchanged",
+    "A catalyst",
+    "Reduced"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidised (0 to +2)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Fe₂O₃ + 3CO → 2Fe + 3CO₂, iron is:",
+   "options": [
+    "Oxidised",
+    "Unchanged",
+    "Reduced (+3 to 0)",
+    "A solvent"
+   ],
+   "correctIndex": 2,
+   "back": "Reduced (+3 to 0)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the reaction of Fe₂O₃ with CO, the balancing uses:",
+   "options": [
+    "Oxidation-number changes of Fe and C",
+    "Molar masses only",
+    "Densities",
+    "Temperatures"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidation-number changes of Fe and C",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The reducing agent is the reactant that is oxidised.",
+   "back": "True",
+   "explanation": "Section 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Mg + 2HCl, Mg is reduced.",
+   "back": "False",
+   "explanation": "Mg is oxidised.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a balanced redox equation, the total oxidation increase equals the total decrease.",
+   "back": "True",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In 2Fe + 3O₂ → 2Fe₂O₃, the oxidising agent is ______.",
+   "back": "oxygen",
+   "explanation": "Example 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Mg + 2HCl → MgCl₂ + H₂, the reducing agent is ______.",
+   "back": "magnesium",
+   "explanation": "Example 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The oxidation of Fe in 2Fe + 3O₂ → 2Fe₂O₃ is from 0 to ______.",
+   "back": "+3",
+   "explanation": "Example 1.14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Fe₂O₃ + 3CO, carbon changes from +2 to ______.",
+   "back": "+4",
+   "explanation": "Section 1.4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify the oxidising and reducing agents in Mg + 2HCl → MgCl₂ + H₂.",
+   "back": "Mg is the reducing agent (0 to +2); HCl is the oxidising agent (H⁺ reduced from +1 to 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "In ZnO + C → Zn + CO, which species is reduced and which is oxidised?",
+   "back": "Zn is reduced (+2 to 0); carbon is oxidised (0 to +2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why every reduction must be accompanied by oxidation.",
+   "back": "Electrons gained by one species must come from another, so oxidation and reduction occur together.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Balance Fe₂O₃ + CO → Fe + CO₂ by the oxidation-number method.",
+   "back": "Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the steps of the oxidation-number-change method?",
+   "back": "Assign oxidation numbers, identify oxidised and reduced atoms, connect them and write the change, multiply to equalise total gain and loss, then check other elements.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the oxidation-number-change method?",
+   "back": "A method for balancing redox equations by matching the total increase and total decrease in oxidation number.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the change in oxidation number of Fe in Fe₂O₃ → Fe?",
+   "back": "3 (from +3 to 0).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the change in oxidation number of C in CO → CO₂?",
+   "back": "2 (from +2 to +4).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What multiplies the oxidation increase and decrease?",
+   "back": "Their least common multiple divided by each change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which step comes after assigning oxidation numbers?",
+   "back": "Identify the atoms that are oxidised and reduced.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Mg + O₂ → 2MgO, magnesium is:",
+   "options": [
+    "Unchanged",
+    "Reduced",
+    "The oxidising agent",
+    "Oxidised (0 to +2)"
+   ],
+   "correctIndex": 3,
+   "back": "Oxidised (0 to +2)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Mg + O₂ → 2MgO, oxygen is:",
+   "options": [
+    "The reducing agent",
+    "Reduced (0 to −2)",
+    "Oxidised",
+    "Unchanged"
+   ],
+   "correctIndex": 1,
+   "back": "Reduced (0 to −2)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Mg + O₂ → 2MgO, the reducing agent is:",
+   "options": [
+    "Oxygen",
+    "Magnesium",
+    "Neither",
+    "MgO"
+   ],
+   "correctIndex": 1,
+   "back": "Magnesium",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, hydrogen is:",
+   "options": [
+    "Oxidised (0 to +1)",
+    "The oxidising agent",
+    "Reduced",
+    "Unchanged"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidised (0 to +1)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, the oxidising agent is:",
+   "options": [
+    "Hydrogen",
+    "Water",
+    "Oxygen",
+    "Neither"
+   ],
+   "correctIndex": 2,
+   "back": "Oxygen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cl₂ + 2KI → 2KCl + I₂, the oxidising agent is:",
+   "options": [
+    "Iodine",
+    "Potassium",
+    "Iodide ion",
+    "Chlorine (0 to −1)"
+   ],
+   "correctIndex": 3,
+   "back": "Chlorine (0 to −1)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cl₂ + 2KI → 2KCl + I₂, the reducing agent is:",
+   "options": [
+    "Potassium",
+    "KCl",
+    "Iodide ion (−1 to 0)",
+    "Chlorine"
+   ],
+   "correctIndex": 2,
+   "back": "Iodide ion (−1 to 0)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In Zn + 2HCl → ZnCl₂ + H₂, zinc is:",
+   "options": [
+    "Reduced",
+    "Unchanged",
+    "Oxidised (0 to +2)",
+    "A solvent"
+   ],
+   "correctIndex": 2,
+   "back": "Oxidised (0 to +2)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Zn + 2HCl → ZnCl₂ + H₂, hydrogen (in HCl) is:",
+   "options": [
+    "Neutral",
+    "Oxidised",
+    "Reduced (+1 to 0)",
+    "Unchanged"
+   ],
+   "correctIndex": 2,
+   "back": "Reduced (+1 to 0)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance that is oxidised has its oxidation number:",
+   "options": [
+    "Zero",
+    "Unchanged",
+    "Decreased",
+    "Increased"
+   ],
+   "correctIndex": 3,
+   "back": "Increased",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance that is reduced has its oxidation number:",
+   "options": [
+    "Decreased",
+    "Unchanged",
+    "Increased",
+    "Negative"
+   ],
+   "correctIndex": 0,
+   "back": "Decreased",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a redox reaction, the number of electrons lost equals:",
+   "options": [
+    "Zero",
+    "Half the number gained",
+    "Twice the number gained",
+    "The number of electrons gained"
+   ],
+   "correctIndex": 3,
+   "back": "The number of electrons gained",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about redox is correct?",
+   "options": [
+    "Oxidation and reduction occur together",
+    "Oxidation happens alone",
+    "Reduction happens alone",
+    "Neither occurs"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidation and reduction occur together",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In S + O₂ → SO₂, sulphur is:",
+   "options": [
+    "Oxidised (0 to +4)",
+    "The oxidising agent",
+    "Unchanged",
+    "Reduced"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidised (0 to +4)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In S + O₂ → SO₂, oxygen is:",
+   "options": [
+    "The reducing agent",
+    "Unchanged",
+    "Reduced (0 to −2)",
+    "Oxidised"
+   ],
+   "correctIndex": 2,
+   "back": "Reduced (0 to −2)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 4Al + 3O₂ → 2Al₂O₃, aluminium is:",
+   "options": [
+    "Unchanged",
+    "Oxidised (0 to +3)",
+    "The oxidising agent",
+    "Reduced"
+   ],
+   "correctIndex": 1,
+   "back": "Oxidised (0 to +3)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 4Al + 3O₂ → 2Al₂O₃, the oxidising agent is:",
+   "options": [
+    "Neither",
+    "Aluminium",
+    "Al₂O₃",
+    "Oxygen"
+   ],
+   "correctIndex": 3,
+   "back": "Oxygen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The reducing agent is oxidised.",
+   "back": "True",
+   "explanation": "Section 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The oxidising agent is oxidised.",
+   "back": "False",
+   "explanation": "It is reduced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In 2Mg + O₂ → 2MgO, the magnesium is the reducing agent.",
+   "back": "True",
+   "explanation": "It is oxidised.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Redox reactions require both oxidation and reduction.",
+   "back": "True",
+   "explanation": "Section 1.4.3 discussion question.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is the oxidising agent.",
+   "back": "False",
+   "explanation": "Zinc is the reducing agent.",
+   "difficulty": "easy"
+  }
+ ]
+}

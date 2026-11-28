@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Noetic
+Comment=Turn PDF textbooks into flashcards and questions
+Exec=noetic %U
+Icon=noetic
+Terminal=false
+Categories=Education;Study;
+Keywords=flashcards;study;pdf;textbook;quiz;education;
+StartupNotify=true
+StartupWMClass=noetic

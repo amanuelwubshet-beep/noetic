@@ -1,0 +1,675 @@
+{
+ "summary": "Physics and defence technology. Defence forces (Air Force, Army, Navy, Space Force) depend on physics: laser guidance, satellite technology, optics, sensing, atomic and nuclear physics, hydrodynamics, sound propagation in water and turbulent flows. Radar (RAdio Detection And Ranging) detects and tracks targets by sending an electromagnetic signal and examining the echo; the range is R = ct/2, where t is the round-trip time and c the speed of light. Radar uses one antenna for both transmitting and receiving. Missiles are rocket- or jet-propelled weapons; cruise missiles are jet-propelled throughout their flight, while ballistic missiles are rocket-powered only at first and then follow an arc under gravity and air resistance. Infrared detection supports night vision.",
+ "keyPoints": [
+  "Radar range: R = ct/2 (round trip time t, speed of light c).",
+  "Radar uses one antenna for transmitting and receiving.",
+  "Cruise missiles are jet-propelled throughout; ballistic missiles are rocket-powered only initially.",
+  "Infrared detection supports night vision."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Physics and defence technology. Defence forces (Air Force, Army, Navy, Space Force) depend on physics: laser guidance, satellite technology, optics, sensing, atomic and nuclear physics, hydrodynamics, sound propagation in water and turbulent flows. Radar (RAdio Detection And Ranging) detects and tracks targets by sending an electromagnetic signal and examining the echo; the range is R = ct/2, where t is the round-trip time and c the speed of light. Radar uses one antenna for both transmitting and receiving. Missiles are rocket- or jet-propelled weapons; cruise missiles are jet-propelled throughout their flight, while ballistic missiles are rocket-powered only at first and then follow an arc under gravity and air resistance. Infrared detection supports night vision."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "RADAR is an acronym for:",
+   "options": [
+    "Radio Acoustic Detection And Recording",
+    "Rapid Automatic Defence And Reconnaissance",
+    "RAdio Detection And Ranging",
+    "Range And Direction Arrangement Radio"
+   ],
+   "correctIndex": 2,
+   "back": "RAdio Detection And Ranging",
+   "explanation": "Section 1.4, radar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radar detects objects by:",
+   "options": [
+    "radiating an electromagnetic signal and examining the echo",
+    "emitting heat only",
+    "emitting gravity waves",
+    "emitting sound only"
+   ],
+   "correctIndex": 0,
+   "back": "radiating an electromagnetic signal and examining the echo",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of a radar target is calculated as R =",
+   "options": [
+    "c/t",
+    "ct/2",
+    "2ct",
+    "ct"
+   ],
+   "correctIndex": 1,
+   "back": "ct/2",
+   "explanation": "Section 1.4, radar range formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In R = ct/2, t represents:",
+   "options": [
+    "the time of the day",
+    "the round-trip time of the signal",
+    "the time of the target",
+    "the one-way time only"
+   ],
+   "correctIndex": 1,
+   "back": "the round-trip time of the signal",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In R = ct/2, c represents:",
+   "options": [
+    "the speed of a car",
+    "the speed of sound",
+    "the speed of light",
+    "the speed of a missile"
+   ],
+   "correctIndex": 2,
+   "back": "the speed of light",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A radar echo returns in 2 × 10–4 s. The range is (c = 3 × 10^8 m/s):",
+   "options": [
+    "1.5 × 10^4 m",
+    "3 × 10^4 m (30 km)",
+    "6 × 10^4 m",
+    "3 × 10^8 m"
+   ],
+   "correctIndex": 1,
+   "back": "3 × 10^4 m (30 km)",
+   "explanation": "Section 1.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A radar uses the same antenna for:",
+   "options": [
+    "neither",
+    "only receiving",
+    "only transmitting",
+    "both transmitting and receiving signals"
+   ],
+   "correctIndex": 3,
+   "back": "both transmitting and receiving signals",
+   "explanation": "Section 1.4, basic principles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The radar receiver displays:",
+   "options": [
+    "only the speed of sound",
+    "the reflected signal on a radar display",
+    "only the transmitter’s power",
+    "only the weather"
+   ],
+   "correctIndex": 1,
+   "back": "the reflected signal on a radar display",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radar is mostly used for:",
+   "options": [
+    "cooking",
+    "printing",
+    "military purposes such as detecting targets",
+    "decorating"
+   ],
+   "correctIndex": 2,
+   "back": "military purposes such as detecting targets",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Civilian uses of radar include:",
+   "options": [
+    "only cooking",
+    "air traffic control and weather observation",
+    "only space tourism",
+    "only mining gold"
+   ],
+   "correctIndex": 1,
+   "back": "air traffic control and weather observation",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A missile is:",
+   "options": [
+    "a fishing net",
+    "a balloon",
+    "a rocket- or jet-propelled weapon delivering explosives with accuracy",
+    "a bicycle"
+   ],
+   "correctIndex": 2,
+   "back": "a rocket- or jet-propelled weapon delivering explosives with accuracy",
+   "explanation": "Section 1.4, missiles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Jets get the oxygen needed to burn fuel from:",
+   "options": [
+    "the air",
+    "the water",
+    "the ground",
+    "their own tanks only"
+   ],
+   "correctIndex": 0,
+   "back": "the air",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rockets carry:",
+   "options": [
+    "only water",
+    "no oxygen",
+    "their own oxygen",
+    "only fuel"
+   ],
+   "correctIndex": 2,
+   "back": "their own oxygen",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cruise missiles are:",
+   "options": [
+    "unpowered",
+    "rocket-powered only at launch",
+    "powered by gravity only",
+    "jet-propelled throughout their flights"
+   ],
+   "correctIndex": 3,
+   "back": "jet-propelled throughout their flights",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ballistic missiles after the initial rocket phase move under:",
+   "options": [
+    "no forces",
+    "gravity and air resistance on an arc trajectory",
+    "magnetic forces only",
+    "their own engines only"
+   ],
+   "correctIndex": 1,
+   "back": "gravity and air resistance on an arc trajectory",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Navy demands knowledge of:",
+   "options": [
+    "tyre design",
+    "sound propagation through water and deep-ocean currents",
+    "farming",
+    "candle making"
+   ],
+   "correctIndex": 1,
+   "back": "sound propagation through water and deep-ocean currents",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Army demands:",
+   "options": [
+    "night and all-weather vision and techniques for avoiding detection",
+    "ocean currents",
+    "weather forecasts only",
+    "aircraft wings only"
+   ],
+   "correctIndex": 0,
+   "back": "night and all-weather vision and techniques for avoiding detection",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Air Force physics includes:",
+   "options": [
+    "soil science",
+    "turbulent fluid flows and navigation",
+    "sand dunes",
+    "coral reefs"
+   ],
+   "correctIndex": 1,
+   "back": "turbulent fluid flows and navigation",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Advanced optical physics is important in:",
+   "options": [
+    "textile printing",
+    "gardening",
+    "oil cooking",
+    "satellite surveillance and manned or unmanned aircraft"
+   ],
+   "correctIndex": 3,
+   "back": "satellite surveillance and manned or unmanned aircraft",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infrared detection is used for:",
+   "options": [
+    "making bread",
+    "washing clothes",
+    "night vision",
+    "painting walls"
+   ],
+   "correctIndex": 2,
+   "back": "night vision",
+   "explanation": "Section 1.4 learning objective.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Laser guidance and satellite technology belong to:",
+   "options": [
+    "physics knowledge used in defence",
+    "only biology",
+    "only geography",
+    "only sport"
+   ],
+   "correctIndex": 0,
+   "back": "physics knowledge used in defence",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acronym”?",
+   "options": [
+    "a word formed from initial letters",
+    "a force",
+    "a type of wave",
+    "a unit of length"
+   ],
+   "correctIndex": 0,
+   "back": "a word formed from initial letters",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “echo”?",
+   "options": [
+    "a light that does not reflect",
+    "a current in a wire",
+    "a sound made by the transmitter only",
+    "reflected wave returning to the source"
+   ],
+   "correctIndex": 3,
+   "back": "reflected wave returning to the source",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “target”?",
+   "options": [
+    "the operator",
+    "object detected by radar",
+    "the radar antenna",
+    "the radar display"
+   ],
+   "correctIndex": 1,
+   "back": "object detected by radar",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “surveillance”?",
+   "options": [
+    "cooking food",
+    "painting",
+    "building roads",
+    "observation to watch a region"
+   ],
+   "correctIndex": 3,
+   "back": "observation to watch a region",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trajectory”?",
+   "options": [
+    "colour of an object",
+    "sound of an object",
+    "mass of an object",
+    "path followed by a moving object"
+   ],
+   "correctIndex": 3,
+   "back": "path followed by a moving object",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “arc trajectory”?",
+   "options": [
+    "a circular orbit only",
+    "curved path under gravity",
+    "a straight vertical path only",
+    "no path"
+   ],
+   "correctIndex": 1,
+   "back": "curved path under gravity",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “jet propulsion”?",
+   "options": [
+    "propulsion by wheels",
+    "propulsion by sails",
+    "propulsion by oars",
+    "propulsion by expelling air or gas from behind"
+   ],
+   "correctIndex": 3,
+   "back": "propulsion by expelling air or gas from behind",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rocket propulsion”?",
+   "options": [
+    "propulsion carrying its own oxidiser",
+    "propulsion using water",
+    "propulsion using air",
+    "propulsion using wind"
+   ],
+   "correctIndex": 0,
+   "back": "propulsion carrying its own oxidiser",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “air resistance”?",
+   "options": [
+    "drag from air opposing motion",
+    "an electric force",
+    "a force that increases speed",
+    "a magnetic force"
+   ],
+   "correctIndex": 0,
+   "back": "drag from air opposing motion",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “speed of light” c?",
+   "options": [
+    "about 30 m/s",
+    "about 3 × 10^5 m/s",
+    "about 340 m/s",
+    "about 3 × 10^8 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "about 3 × 10^8 m/s",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “two-way distance”?",
+   "options": [
+    "R only",
+    "2R for radar",
+    "R squared",
+    "R/2"
+   ],
+   "correctIndex": 1,
+   "back": "2R for radar",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “range”?",
+   "options": [
+    "distance from radar to target",
+    "size of the target",
+    "colour of the target",
+    "speed of the target"
+   ],
+   "correctIndex": 0,
+   "back": "distance from radar to target",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “receiver”?",
+   "options": [
+    "part of radar that receives echoes",
+    "the antenna cover",
+    "the power supply",
+    "the transmitter"
+   ],
+   "correctIndex": 0,
+   "back": "part of radar that receives echoes",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transmitter”?",
+   "options": [
+    "the battery",
+    "part of radar that sends the signal",
+    "the receiver",
+    "the display"
+   ],
+   "correctIndex": 1,
+   "back": "part of radar that sends the signal",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electromagnetic signal”?",
+   "options": [
+    "a sound wave",
+    "a seismic wave",
+    "radio or microwave signal used by radar",
+    "a water wave"
+   ],
+   "correctIndex": 2,
+   "back": "radio or microwave signal used by radar",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “air defence system”?",
+   "options": [
+    "a bank",
+    "military system protecting against aircraft and missiles",
+    "a farm",
+    "a school"
+   ],
+   "correctIndex": 1,
+   "back": "military system protecting against aircraft and missiles",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “guiding weapons”?",
+   "options": [
+    "cleaning floors",
+    "cooking meals",
+    "directing missiles to targets",
+    "building roads"
+   ],
+   "correctIndex": 2,
+   "back": "directing missiles to targets",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrodynamics”?",
+   "options": [
+    "study of solids only",
+    "study of heat only",
+    "physics of moving fluids",
+    "study of electricity only"
+   ],
+   "correctIndex": 2,
+   "back": "physics of moving fluids",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pattern recognition”?",
+   "options": [
+    "painting",
+    "random guessing",
+    "identifying regular patterns in data",
+    "singing"
+   ],
+   "correctIndex": 2,
+   "back": "identifying regular patterns in data",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “space-based surveillance”?",
+   "options": [
+    "observation from satellites",
+    "observation from trains",
+    "observation from homes",
+    "observation from ships only"
+   ],
+   "correctIndex": 0,
+   "back": "observation from satellites",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stealth”?",
+   "options": [
+    "drawing attention",
+    "making noise",
+    "avoiding detection",
+    "shining light"
+   ],
+   "correctIndex": 2,
+   "back": "avoiding detection",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “night vision”?",
+   "options": [
+    "seeing in darkness using infrared",
+    "seeing with fire only",
+    "seeing with sunlight",
+    "seeing with mirrors"
+   ],
+   "correctIndex": 0,
+   "back": "seeing in darkness using infrared",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radar uses the speed of sound to compute range.",
+   "back": "False",
+   "explanation": "It uses the speed of light.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ballistic missiles are jet-propelled throughout flight.",
+   "back": "False",
+   "explanation": "Cruise missiles are.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radar can be used for weather observation.",
+   "back": "True",
+   "explanation": "Section 1.4 civilian uses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "RADAR stands for RAdio Detection And ______.",
+   "back": "Ranging",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Derive R = ct/2 in one sentence.",
+   "back": "The signal travels 2R in time t at speed c, so 2R = ct and R = ct/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cruise missile?",
+   "back": "a missile that is jet-propelled throughout its flight.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A radar echo returns after 1.0 × 10–4 s. The target range is (c = 3 × 10^8 m/s):",
+   "options": [
+    "1.5 × 10^8 m",
+    "3 × 10^8 m",
+    "3 × 10^4 m",
+    "1.5 × 10^4 m"
+   ],
+   "correctIndex": 3,
+   "back": "1.5 × 10^4 m",
+   "explanation": "Section 1.4 (calculation).",
+   "difficulty": "hard"
+  }
+ ]
+}

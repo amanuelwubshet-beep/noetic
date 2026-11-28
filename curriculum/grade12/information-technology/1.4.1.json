@@ -1,0 +1,598 @@
+{
+ "summary": "Components of digital collaboration: people, collaborative tools and processes. People are at the heart of collaboration; workflows and practices keep them in touch, especially remotely (work schedules, COVID-19 restrictions), and avoid duplicated work. Tools vary in features, prices, usage policies and ease of use; the choice and how well people use it determine effectiveness. Tool types: communication tools (messaging, video chat with screen sharing, e.g. Microsoft Teams, Skype, Google Meet, Zoom, Slack), documentation and file-sharing tools (versioning, comments, access control, e.g. Google Drive, Google Docs, Dropbox, SharePoint) and project management tools (task management, e.g. Trello).",
+ "keyPoints": [
+  "People are the heart of collaboration.",
+  "Tools: communication, file-sharing and project management.",
+  "Tool effectiveness depends on fit and how people use it.",
+  "Examples: Teams, Zoom, Google Drive, Trello."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Components of digital collaboration: people, collaborative tools and processes. People are at the heart of collaboration; workflows and practices keep them in touch, especially remotely (work schedules, COVID-19 restrictions), and avoid duplicated work. Tools vary in features, prices, usage policies and ease of use; the choice and how well people use it determine effectiveness. Tool types: communication tools (messaging, video chat with screen sharing, e.g. Microsoft Teams, Skype, Google Meet, Zoom, Slack), documentation and file-sharing tools (versioning, comments, access control, e.g. Google Drive, Google Docs, Dropbox, SharePoint) and project management tools (task management, e.g. Trello)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The main component of digital collaboration is:",
+   "options": [
+    "the weather",
+    "the colour of screens",
+    "people",
+    "the price of paper"
+   ],
+   "correctIndex": 2,
+   "back": "people",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Workflows and practices help people:",
+   "options": [
+    "avoid meetings",
+    "stay in touch, especially when working remotely",
+    "hide from teams",
+    "work in silence"
+   ],
+   "correctIndex": 1,
+   "back": "stay in touch, especially when working remotely",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Proper communication helps to remove:",
+   "options": [
+    "all deadlines",
+    "all tools",
+    "all teams",
+    "unnecessary work and duplication of effort"
+   ],
+   "correctIndex": 3,
+   "back": "unnecessary work and duplication of effort",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The effectiveness of collaboration depends on:",
+   "options": [
+    "the chosen technology and how employees use it",
+    "the price only",
+    "the room colour",
+    "the weather"
+   ],
+   "correctIndex": 0,
+   "back": "the chosen technology and how employees use it",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tools should be selected considering:",
+   "options": [
+    "brand name only",
+    "features, prices, usage policies and ease of use",
+    "colour only",
+    "size only"
+   ],
+   "correctIndex": 1,
+   "back": "features, prices, usage policies and ease of use",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Communication tools include:",
+   "options": [
+    "sewing machines",
+    "lawn mowers",
+    "cooking pans",
+    "integrated messaging and video chats with screen sharing"
+   ],
+   "correctIndex": 3,
+   "back": "integrated messaging and video chats with screen sharing",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Microsoft Teams, Zoom and Google Meet are examples of:",
+   "options": [
+    "coding languages",
+    "file-sharing tools",
+    "project management tools",
+    "communication tools"
+   ],
+   "correctIndex": 3,
+   "back": "communication tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Documentation and file-sharing tools include features such as:",
+   "options": [
+    "engine tuning",
+    "paint mixing",
+    "cooking recipes",
+    "track changes, versioning and access control"
+   ],
+   "correctIndex": 3,
+   "back": "track changes, versioning and access control",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Google Drive and Dropbox are examples of:",
+   "options": [
+    "project planners only",
+    "communication tools only",
+    "games",
+    "file-sharing tools"
+   ],
+   "correctIndex": 3,
+   "back": "file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Trello is an example of a:",
+   "options": [
+    "file-sharing tool",
+    "video tool",
+    "compiler",
+    "project management tool"
+   ],
+   "correctIndex": 3,
+   "back": "project management tool",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Project management tools have at their core:",
+   "options": [
+    "photo editing",
+    "music mixing",
+    "map drawing",
+    "project and task management capabilities"
+   ],
+   "correctIndex": 3,
+   "back": "project and task management capabilities",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Comments and notes attached to files belong to:",
+   "options": [
+    "documentation and file-sharing tools",
+    "communication tools only",
+    "project tools only",
+    "hardware"
+   ],
+   "correctIndex": 0,
+   "back": "documentation and file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Editing permissions are a feature of:",
+   "options": [
+    "ovens",
+    "cars",
+    "lamps",
+    "file-sharing tools"
+   ],
+   "correctIndex": 3,
+   "back": "file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conference calling is a feature of:",
+   "options": [
+    "spreadsheet tools only",
+    "drawing tools only",
+    "backup tools only",
+    "communication tools"
+   ],
+   "correctIndex": 3,
+   "back": "communication tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 1.20 illustrates:",
+   "options": [
+    "cooking methods",
+    "collaboration through digital technologies",
+    "road maps",
+    "farm tools"
+   ],
+   "correctIndex": 1,
+   "back": "collaboration through digital technologies",
+   "explanation": "Figure 1.20.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Slack and Skype are examples of:",
+   "options": [
+    "cooking tools",
+    "paper tools",
+    "communication tools",
+    "farm tools"
+   ],
+   "correctIndex": 2,
+   "back": "communication tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Microsoft SharePoint is an example of:",
+   "options": [
+    "video editing tools",
+    "weather tools",
+    "gaming tools",
+    "documentation and file-sharing tools"
+   ],
+   "correctIndex": 3,
+   "back": "documentation and file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "MediaFire and Google Docs are listed as:",
+   "options": [
+    "documentation and file-sharing tools",
+    "browsers",
+    "project planners only",
+    "communication apps only"
+   ],
+   "correctIndex": 0,
+   "back": "documentation and file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collaborative tool”?",
+   "options": [
+    "a hand tool for farming",
+    "software that supports teamwork",
+    "a cooking utensil",
+    "a camera lens"
+   ],
+   "correctIndex": 1,
+   "back": "software that supports teamwork",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote working”?",
+   "options": [
+    "working in the office only",
+    "working in silence",
+    "working on paper only",
+    "working from a location away from the office"
+   ],
+   "correctIndex": 3,
+   "back": "working from a location away from the office",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “workflow”?",
+   "options": [
+    "sequence of steps in a process",
+    "a random action",
+    "a single action",
+    "a broken machine"
+   ],
+   "correctIndex": 0,
+   "back": "sequence of steps in a process",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “duplication of effort”?",
+   "options": [
+    "shared work",
+    "repeated work by different people",
+    "no work",
+    "unique work"
+   ],
+   "correctIndex": 1,
+   "back": "repeated work by different people",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “access control”?",
+   "options": [
+    "permission rules about who can view or edit",
+    "free access to all",
+    "secret keys",
+    "no permissions"
+   ],
+   "correctIndex": 0,
+   "back": "permission rules about who can view or edit",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “versioning”?",
+   "options": [
+    "printing all versions",
+    "deleting all versions",
+    "hiding versions",
+    "keeping track of different versions of a file"
+   ],
+   "correctIndex": 3,
+   "back": "keeping track of different versions of a file",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “screen sharing”?",
+   "options": [
+    "showing one’s screen to others in a call",
+    "turning off screens",
+    "breaking screens",
+    "hiding the screen"
+   ],
+   "correctIndex": 0,
+   "back": "showing one’s screen to others in a call",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “usage policy”?",
+   "options": [
+    "rules for how a tool should be used",
+    "weather report",
+    "price list",
+    "colour guide"
+   ],
+   "correctIndex": 0,
+   "back": "rules for how a tool should be used",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "People are at the heart of digital collaboration.",
+   "back": "True",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every collaboration tool is a good fit for every organisation.",
+   "back": "False",
+   "explanation": "Not every solution fits all needs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Project management tools have task management at their core.",
+   "back": "True",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Communication tools are used only for storing files.",
+   "back": "False",
+   "explanation": "They provide messaging and calls.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Version tracking is a feature of file-sharing tools.",
+   "back": "True",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Remote work makes collaboration unnecessary.",
+   "back": "False",
+   "explanation": "It makes collaboration more important.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Communication tools include video chats with ______ sharing.",
+   "back": "screen",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Google ______ is a file-sharing tool.",
+   "back": "Drive",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Trello is a ______ management tool.",
+   "back": "project",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one communication tool and one file-sharing tool.",
+   "back": "Zoom or Teams (communication); Google Drive or Dropbox (file sharing).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the choice of tool matter for collaboration?",
+   "back": "features, cost and ease of use decide how well people can collaborate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are communication tools?",
+   "back": "tools for messaging, calls and video meetings.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are file-sharing tools?",
+   "back": "tools that store, share and edit documents with access control.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Google Docs is an example of:",
+   "options": [
+    "a mining tool",
+    "a documentation tool",
+    "a road tool",
+    "a cooking tool"
+   ],
+   "correctIndex": 1,
+   "back": "a documentation tool",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Google Meet is an example of:",
+   "options": [
+    "a timer",
+    "a filing cabinet",
+    "a communication tool",
+    "a calculator"
+   ],
+   "correctIndex": 2,
+   "back": "a communication tool",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Zoom supports:",
+   "options": [
+    "only paper printing",
+    "only email on paper",
+    "only storage",
+    "video conferencing"
+   ],
+   "correctIndex": 3,
+   "back": "video conferencing",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Webex is an example of:",
+   "options": [
+    "a communication tool",
+    "a backup disk",
+    "a file cabinet",
+    "a project plan"
+   ],
+   "correctIndex": 0,
+   "back": "a communication tool",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Slack is listed as:",
+   "options": [
+    "a spreadsheet",
+    "a file archive",
+    "a farm tool",
+    "a communication tool"
+   ],
+   "correctIndex": 3,
+   "back": "a communication tool",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Trello is useful for:",
+   "options": [
+    "managing tasks and project boards",
+    "building walls",
+    "painting cars",
+    "cooking food"
+   ],
+   "correctIndex": 0,
+   "back": "managing tasks and project boards",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Folder sharing is a feature of:",
+   "options": [
+    "project tools only",
+    "hardware",
+    "documentation and file-sharing tools",
+    "communication tools only"
+   ],
+   "correctIndex": 2,
+   "back": "documentation and file-sharing tools",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Google Drive is a file-sharing tool.",
+   "back": "True",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Zoom is a project management tool.",
+   "back": "False",
+   "explanation": "Zoom is a communication tool.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Microsoft Teams is a ______ tool.",
+   "back": "communication",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is versioning?",
+   "back": "keeping track of different versions of a document.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

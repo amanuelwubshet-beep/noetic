@@ -1,0 +1,591 @@
+{
+ "summary": "Applications of big data. Big data creates value across sectors. Healthcare: analysts use it for prevention, intervention and management, improving patient experience, efficiency and quality and reducing costs; sources include medical and hospital records, exam findings and testing machines; AI fitness devices, telemedicine and remote monitoring. Education: programmes can be tailored to learners’ grades and attention spans; blended learning combines online and offline study; institutions use data to evaluate applications and select students, improving evidence-based decision-making.",
+ "keyPoints": [
+  "Healthcare: prevention, intervention and management.",
+  "Healthcare sources: records, exam findings, testing machines.",
+  "Education: tailored plans and blended learning.",
+  "Institutions use data to evaluate applicants."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Applications of big data. Big data creates value across sectors. Healthcare: analysts use it for prevention, intervention and management, improving patient experience, efficiency and quality and reducing costs; sources include medical and hospital records, exam findings and testing machines; AI fitness devices, telemedicine and remote monitoring. Education: programmes can be tailored to learners’ grades and attention spans; blended learning combines online and offline study; institutions use data to evaluate applications and select students, improving evidence-based decision-making."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Big data in healthcare is used for:",
+   "options": [
+    "prevention, intervention and management of health",
+    "ship design",
+    "farm irrigation only",
+    "choosing paint colours"
+   ],
+   "correctIndex": 0,
+   "back": "prevention, intervention and management of health",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Healthcare big data can reduce:",
+   "options": [
+    "patient care",
+    "equipment",
+    "records",
+    "healthcare costs"
+   ],
+   "correctIndex": 3,
+   "back": "healthcare costs",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Patient medical and hospital records are:",
+   "options": [
+    "big data sources in healthcare",
+    "sports scores",
+    "road maps",
+    "cooking recipes"
+   ],
+   "correctIndex": 0,
+   "back": "big data sources in healthcare",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Telemedicine and remote monitoring are helped by:",
+   "options": [
+    "paper maps only",
+    "hand saws",
+    "big data and AI",
+    "steam engines"
+   ],
+   "correctIndex": 2,
+   "back": "big data and AI",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Big data in education can provide:",
+   "options": [
+    "only holidays",
+    "a balanced learning plan for students",
+    "no learning plans",
+    "random homework"
+   ],
+   "correctIndex": 1,
+   "back": "a balanced learning plan for students",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Educators can tailor programmes based on:",
+   "options": [
+    "height of students",
+    "grades and attention spans",
+    "colour of hair",
+    "shoe sizes"
+   ],
+   "correctIndex": 1,
+   "back": "grades and attention spans",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blended learning combines:",
+   "options": [
+    "only paint",
+    "only music",
+    "offline and online learning",
+    "only sports"
+   ],
+   "correctIndex": 2,
+   "back": "offline and online learning",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Institutions use big data to:",
+   "options": [
+    "ignore applicants",
+    "choose random students",
+    "evaluate applications and determine good fit",
+    "refuse everyone"
+   ],
+   "correctIndex": 2,
+   "back": "evaluate applications and determine good fit",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Big data can help shorten:",
+   "options": [
+    "the school year",
+    "the selection process",
+    "the learning time",
+    "the holidays"
+   ],
+   "correctIndex": 1,
+   "back": "the selection process",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Big data in education can improve:",
+   "options": [
+    "building paint",
+    "noise levels",
+    "student experience and academic programming",
+    "bus fares"
+   ],
+   "correctIndex": 2,
+   "back": "student experience and academic programming",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.5 illustrates:",
+   "options": [
+    "health application of big data",
+    "farming application",
+    "cooking application",
+    "transport application"
+   ],
+   "correctIndex": 0,
+   "back": "health application of big data",
+   "explanation": "Figure 2.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.6 illustrates:",
+   "options": [
+    "health application",
+    "education application of big data",
+    "bank application",
+    "sport application"
+   ],
+   "correctIndex": 1,
+   "back": "education application of big data",
+   "explanation": "Figure 2.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "AI-powered fitness devices use:",
+   "options": [
+    "only ropes",
+    "big data to improve lives",
+    "only candles",
+    "only paper"
+   ],
+   "correctIndex": 1,
+   "back": "big data to improve lives",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Big data improves patient experience and:",
+   "options": [
+    "noise only",
+    "care efficiency and quality",
+    "waiting time only",
+    "paper use only"
+   ],
+   "correctIndex": 1,
+   "back": "care efficiency and quality",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The text lists sectors where big data generates value. Two named are:",
+   "options": [
+    "healthcare and education",
+    "mining and drilling",
+    "cooking and sports",
+    "farming and fishing"
+   ],
+   "correctIndex": 0,
+   "back": "healthcare and education",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Evidence-based decision-making means:",
+   "options": [
+    "decisions by habit",
+    "decisions by chance",
+    "decisions based on data evidence",
+    "decisions by rumour"
+   ],
+   "correctIndex": 2,
+   "back": "decisions based on data evidence",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strategic reaction to shifting:",
+   "options": [
+    "ocean tides",
+    "star positions",
+    "weather patterns",
+    "needs in education is improved by data"
+   ],
+   "correctIndex": 3,
+   "back": "needs in education is improved by data",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “blended learning”?",
+   "options": [
+    "mix of online and classroom learning",
+    "only classroom learning",
+    "only online learning",
+    "no learning"
+   ],
+   "correctIndex": 0,
+   "back": "mix of online and classroom learning",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “telemedicine”?",
+   "options": [
+    "medical care delivered at a distance",
+    "fitness only",
+    "surgery only in person",
+    "no medicine"
+   ],
+   "correctIndex": 0,
+   "back": "medical care delivered at a distance",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “remote monitoring”?",
+   "options": [
+    "counting birds",
+    "watching clouds",
+    "looking at the sea",
+    "tracking health from a distance"
+   ],
+   "correctIndex": 3,
+   "back": "tracking health from a distance",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “healthcare analytics”?",
+   "options": [
+    "building roads",
+    "cooking food",
+    "painting walls",
+    "using data to inform health decisions"
+   ],
+   "correctIndex": 3,
+   "back": "using data to inform health decisions",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “attention span”?",
+   "options": [
+    "height",
+    "age only",
+    "weight",
+    "how long a learner can focus"
+   ],
+   "correctIndex": 3,
+   "back": "how long a learner can focus",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “applicant evaluation”?",
+   "options": [
+    "assessing candidates for a place",
+    "shipping applicants",
+    "painting applicants",
+    "cooking applicants"
+   ],
+   "correctIndex": 0,
+   "back": "assessing candidates for a place",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “care efficiency”?",
+   "options": [
+    "no care",
+    "slow care only",
+    "getting the best care with least waste",
+    "wasteful care"
+   ],
+   "correctIndex": 2,
+   "back": "getting the best care with least waste",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “imaging data from machines”?",
+   "options": [
+    "data from healthcare testing machines",
+    "data from kitchens only",
+    "data from farms only",
+    "data from cars only"
+   ],
+   "correctIndex": 0,
+   "back": "data from healthcare testing machines",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “medical exam findings”?",
+   "options": [
+    "paper prizes",
+    "sports awards",
+    "results from medical tests",
+    "cooking results"
+   ],
+   "correctIndex": 2,
+   "back": "results from medical tests",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data can reduce healthcare costs.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data has no use in education.",
+   "back": "False",
+   "explanation": "It can tailor learning and evaluate applicants.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Telemedicine is helped by big data.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Blended learning combines offline and online study.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data slows down selection in institutions.",
+   "back": "False",
+   "explanation": "It helps shorten selection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Patient records are a source of healthcare big data.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "AI fitness devices are unrelated to big data.",
+   "back": "False",
+   "explanation": "Section 2.1.3 links them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data helps institutions make evidence-based decisions.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In healthcare, big data helps with prevention, intervention and ______.",
+   "back": "management",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Blended learning combines online and ______ learning.",
+   "back": "offline",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Educators can tailor programmes for learners based on their ______.",
+   "back": "grades",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Big data helps shorten the institutional ______ process.",
+   "back": "selection",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two healthcare big data sources.",
+   "back": "patient records, medical exam findings, testing machines (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can big data improve education?",
+   "back": "tailor learning plans, support blended learning and evaluate applicants.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is blended learning?",
+   "back": "a combination of online and offline learning.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is telemedicine?",
+   "back": "medical care delivered remotely using technology.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Healthcare analysts use big data to inform:",
+   "options": [
+    "fashion choices",
+    "mining operations",
+    "shipping routes",
+    "health prevention, intervention and management"
+   ],
+   "correctIndex": 3,
+   "back": "health prevention, intervention and management",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Health data from hospitals and clinics helps to:",
+   "options": [
+    "improve quality of care",
+    "increase costs only",
+    "reduce quality",
+    "increase waiting time"
+   ],
+   "correctIndex": 0,
+   "back": "improve quality of care",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Telemedicine allows:",
+   "options": [
+    "doctors to stop work",
+    "patients to sleep",
+    "doctors to see patients at a distance",
+    "patients to avoid doctors"
+   ],
+   "correctIndex": 2,
+   "back": "doctors to see patients at a distance",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Education tailored by data uses:",
+   "options": [
+    "shop prices only",
+    "weather data only",
+    "transport schedules only",
+    "grades and attention spans"
+   ],
+   "correctIndex": 3,
+   "back": "grades and attention spans",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Institutions use data to determine:",
+   "options": [
+    "who is rich",
+    "who is old",
+    "who is a good fit for the institution",
+    "who is tall"
+   ],
+   "correctIndex": 2,
+   "back": "who is a good fit for the institution",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Student experience can be improved by:",
+   "options": [
+    "big data analysis of learning",
+    "random homework",
+    "no classes",
+    "no feedback"
+   ],
+   "correctIndex": 0,
+   "back": "big data analysis of learning",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Medical exam findings are a source of healthcare big data.",
+   "back": "True",
+   "explanation": "Section 2.1.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Blended learning means learning only online.",
+   "back": "False",
+   "explanation": "It combines offline and online learning.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "summary": "A straight wire carrying a current produces a magnetic field in concentric circles around it, lying in planes perpendicular to the wire. Its direction follows the right-hand rule, and its strength falls as the perpendicular distance from the wire increases. The field is measured in tesla, and it is proportional to the current.",
+ "keyPoints": [
+  "Field around a straight wire: concentric circles, perpendicular to the wire.",
+  "Right-hand rule gives the direction.",
+  "Strength decreases with distance from the wire.",
+  "Unit: tesla (T); 1 G = 10⁻⁴ T."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Electricity and magnetism are linked: a current produces a magnetic field. This section describes the field around the simplest case, a long straight wire, gives its units and typical strengths, and shows how to find its direction. It is the basis of electromagnets and motors."
+  },
+  {
+   "heading": "Magnetic field of a current",
+   "body": "When a current flows through a conductor, a magnetic field surrounds it. For a long straight wire, the field lines are circles that encircle the wire, lying in planes perpendicular to it. Sprinkling iron filings on a card placed across the wire shows these circular rings (Activity 5.2)."
+  },
+  {
+   "heading": "Right-hand rule",
+   "body": "To find the direction of the circles, use the right-hand rule. Wrap your right hand around the wire with the thumb pointing in the direction of the conventional current. The fingers curl in the direction of the magnetic field. Reversing the current reverses the direction of the field."
+  },
+  {
+   "heading": "How strength depends on distance",
+   "body": "The magnitude of the field depends on the current I and the perpendicular distance d from the wire. For a long straight wire it is:\n\nB = μ₀ I / (2π d)\n\nwhere μ₀ = 4π × 10⁻⁷ T·m/A. The field is directly proportional to the current and inversely proportional to the distance from the wire. Two consequences: doubling the current doubles the field, and doubling the distance halves it. The distance must be measured perpendicular to the wire."
+  },
+  {
+   "heading": "Worked values",
+   "body": "A 2 A current at 0.5 m: B = (4π × 10⁻⁷)(2) / (2π × 0.5) = 8 × 10⁻⁷ T.\nA 5 A current at 0.1 m: B = (4π × 10⁻⁷)(5) / (2π × 0.1) = 1 × 10⁻⁵ T.\n\nBoth values are small, which is why the fields of ordinary wires are usually weaker than the field of a magnet."
+  },
+  {
+   "heading": "Units and typical sizes",
+   "body": "The SI unit of magnetic field strength is the tesla (T), after the inventor Nikola Tesla. The gauss (G) is a smaller unit, with 1 G = 10⁻⁴ T. The strongest permanent magnets have fields near 2 T. Superconducting electromagnets can reach 10 T or more. The Earth’s field at its surface is only about 5 × 10⁻⁵ T, or 0.5 G.\n\nMagnetic field is a vector quantity: it has a magnitude and a direction."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Measuring distance along the wire instead of perpendicular to it.\n2. Using the left hand instead of the right for the right-hand rule.\n3. Thinking the field is a set of straight lines. For a straight wire it is circular.\n4. Forgetting the factor 2π in the field formula.\n5. Confusing tesla with gauss when reading a table."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A current-carrying straight wire produces a magnetic field that:",
+   "options": [
+    "Is zero",
+    "Forms concentric circles around the wire",
+    "Forms straight lines to the poles",
+    "Points along the wire"
+   ],
+   "correctIndex": 1,
+   "back": "Forms concentric circles around the wire",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field around a current-carrying wire lies:",
+   "options": [
+    "In a plane perpendicular to the wire",
+    "Parallel to the wire",
+    "Inside the wire only",
+    "At 45° always"
+   ],
+   "correctIndex": 0,
+   "back": "In a plane perpendicular to the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reversing the current direction:",
+   "options": [
+    "Removes the field",
+    "Reverses the direction of the magnetic field",
+    "Doubles the field",
+    "Has no effect"
+   ],
+   "correctIndex": 1,
+   "back": "Reverses the direction of the magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the field around a wire is found by:",
+   "options": [
+    "A voltmeter",
+    "The right-hand rule",
+    "The left-hand rule only",
+    "A compass only"
+   ],
+   "correctIndex": 1,
+   "back": "The right-hand rule",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the right-hand rule, the thumb points:",
+   "options": [
+    "Along the field",
+    "In the direction of the current",
+    "Away from the wire",
+    "Opposite to the current"
+   ],
+   "correctIndex": 1,
+   "back": "In the direction of the current",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the right-hand rule, the curled fingers give:",
+   "options": [
+    "The direction of the force on the wire",
+    "The voltage",
+    "The direction of the magnetic field",
+    "The direction of the current"
+   ],
+   "correctIndex": 2,
+   "back": "The direction of the magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strength of the field around a long wire:",
+   "options": [
+    "Increases with distance",
+    "Is constant everywhere",
+    "Decreases as the distance from the wire increases",
+    "Is zero"
+   ],
+   "correctIndex": 2,
+   "back": "Decreases as the distance from the wire increases",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strength of the field depends on:",
+   "options": [
+    "The length of the wire only",
+    "The colour of the wire",
+    "The current and the perpendicular distance from the wire",
+    "The temperature of the room only"
+   ],
+   "correctIndex": 2,
+   "back": "The current and the perpendicular distance from the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of magnetic field strength is:",
+   "options": [
+    "Tesla (T)",
+    "Ohm",
+    "Gauss only",
+    "Ampere"
+   ],
+   "correctIndex": 0,
+   "back": "Tesla (T)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Another smaller unit for magnetic field is:",
+   "options": [
+    "Volt",
+    "Ohm",
+    "Gauss (G), with 1 G = 10⁻⁴ T",
+    "Tesla per metre"
+   ],
+   "correctIndex": 2,
+   "back": "Gauss (G), with 1 G = 10⁻⁴ T",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strongest permanent magnets have fields near:",
+   "options": [
+    "2 kT",
+    "2 μT",
+    "2 T",
+    "2 mT"
+   ],
+   "correctIndex": 2,
+   "back": "2 T",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field at the surface is about:",
+   "options": [
+    "5 × 10⁻⁹ T",
+    "5 × 10⁻⁵ T or 0.5 G",
+    "5 T",
+    "5 × 10⁻² T"
+   ],
+   "correctIndex": 1,
+   "back": "5 × 10⁻⁵ T or 0.5 G",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Superconducting electromagnets can reach:",
+   "options": [
+    "About 10 T or more",
+    "0.1 mT",
+    "1 kT",
+    "1 nT"
+   ],
+   "correctIndex": 0,
+   "back": "About 10 T or more",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 5.2 asks you to sketch the field of a long straight wire. The pattern is:",
+   "options": [
+    "No field",
+    "Straight lines along the wire",
+    "Spirals to the wire",
+    "Concentric circles around the wire"
+   ],
+   "correctIndex": 3,
+   "back": "Concentric circles around the wire",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Iron filings sprinkled on a board normal to a wire show:",
+   "options": [
+    "Dots at the centre only",
+    "Straight lines",
+    "Circular field lines around the wire",
+    "No pattern"
+   ],
+   "correctIndex": 2,
+   "back": "Circular field lines around the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The field of a current-carrying wire is an example of:",
+   "options": [
+    "A gravitational field",
+    "A magnetic field produced by moving charges",
+    "An electric field from static charges",
+    "A thermal field"
+   ],
+   "correctIndex": 1,
+   "back": "A magnetic field produced by moving charges",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field of a long straight wire is inversely proportional to:",
+   "options": [
+    "The length of the wire",
+    "The perpendicular distance from the wire",
+    "The mass of the wire",
+    "The colour of the wire"
+   ],
+   "correctIndex": 1,
+   "back": "The perpendicular distance from the wire",
+   "explanation": "B ∝ I/d.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field is directly proportional to:",
+   "options": [
+    "The square of distance only",
+    "The distance",
+    "The resistance only",
+    "The current"
+   ],
+   "correctIndex": 3,
+   "back": "The current",
+   "explanation": "B ∝ I/d.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnetic field of a long straight wire carrying 2 A at 0.5 m is (using B = μ₀I/2πd, μ₀ = 4π × 10⁻⁷):",
+   "options": [
+    "8 × 10⁻⁷ T",
+    "4 × 10⁻⁷ T",
+    "8 × 10⁻⁶ T",
+    "2 × 10⁻⁷ T"
+   ],
+   "correctIndex": 0,
+   "back": "8 × 10⁻⁷ T",
+   "explanation": "B = 4π×10⁻⁷ × 2 / (2π × 0.5) = 8 × 10⁻⁷ T.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The field at 0.1 m from a 5 A wire (using μ₀ = 4π × 10⁻⁷) is:",
+   "options": [
+    "1 × 10⁻⁵ T",
+    "5 × 10⁻⁶ T",
+    "1 × 10⁻³ T",
+    "1 × 10⁻⁷ T"
+   ],
+   "correctIndex": 0,
+   "back": "1 × 10⁻⁵ T",
+   "explanation": "B = 4π×10⁻⁷ × 5 / (2π × 0.1) = 1 × 10⁻⁵ T.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The field near a wire is strongest:",
+   "options": [
+    "Nowhere",
+    "Far away",
+    "Only on the axis",
+    "Close to the wire"
+   ],
+   "correctIndex": 3,
+   "back": "Close to the wire",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the magnetic field relative to the wire is:",
+   "options": [
+    "Parallel to the wire",
+    "Along the current",
+    "Random",
+    "Perpendicular to the wire"
+   ],
+   "correctIndex": 3,
+   "back": "Perpendicular to the wire",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a characteristic of the magnetic field around a current-carrying wire?",
+   "options": [
+    "It goes into the wire",
+    "It is only at the ends",
+    "It encircles the conductor",
+    "It is an electric field"
+   ],
+   "correctIndex": 2,
+   "back": "It encircles the conductor",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The field around a straight current-carrying wire forms concentric circles.",
+   "back": "True",
+   "explanation": "Section 5.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reversing the current reverses the field direction.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The field gets stronger farther from the wire.",
+   "back": "False",
+   "explanation": "It weakens with distance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Tesla is the SI unit of magnetic field strength.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Earth’s field at its surface is about 0.5 G.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The right-hand rule gives the direction of the field around a wire.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic field is a scalar quantity.",
+   "back": "False",
+   "explanation": "It is a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance in the field formula is measured along the wire.",
+   "back": "False",
+   "explanation": "It is measured perpendicular to the wire.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of magnetic field strength is the ______.",
+   "back": "Tesla",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "One gauss is ______ tesla.",
+   "back": "10⁻⁴",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The field around a straight current-carrying wire forms ______ circles.",
+   "back": "concentric",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The direction of the field is found with the ______ rule.",
+   "back": "right-hand",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The field strength decreases as the distance from the wire ______.",
+   "back": "increases",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Earth’s field at the surface is about ______ tesla.",
+   "back": "5 × 10⁻⁵",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The field is ______ to the current in a straight wire’s circular field lines.",
+   "back": "perpendicular",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic field is a ______ quantity.",
+   "back": "vector",
+   "explanation": "Section 5.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the right-hand rule for a current-carrying wire.",
+   "back": "Wrap the fingers of your right hand around the wire with the thumb in the direction of the current; the fingers curl in the direction of the magnetic field.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how the field of a long straight wire depends on distance.",
+   "back": "It is strongest near the wire and weakens as the perpendicular distance from the wire increases.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the field if the current in the wire is reversed?",
+   "back": "The field direction reverses.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why iron filings form circles around a wire.",
+   "back": "Filings align with the circular field lines, which encircle the wire perpendicular to it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare the Earth’s surface field with that of a strong permanent magnet.",
+   "back": "The Earth’s field is about 5 × 10⁻⁵ T, much smaller than the about 2 T of the strongest permanent magnets.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What shape is the field of a straight current-carrying wire?",
+   "back": "Concentric circles perpendicular to the wire.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the SI unit of B?",
+   "back": "The tesla (T).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 1 gauss in tesla?",
+   "back": "10⁻⁴ T.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the right-hand rule for a wire?",
+   "back": "Thumb along the current; fingers curl in the direction of B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How does the field of a straight wire vary with distance?",
+   "back": "It decreases as the distance increases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A magnetic field of a straight wire is strongest close to the wire.",
+   "back": "True",
+   "explanation": "B decreases with distance.",
+   "difficulty": "easy"
+  }
+ ]
+}

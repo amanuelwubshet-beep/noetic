@@ -1,0 +1,571 @@
+{
+ "summary": "An electric field surrounds every charge. It is represented by field lines that start on positive charges, end on negative charges, never cross, and are perpendicular to the charged surface. The field strength is E = F/q (force per unit positive charge), and for a point charge E = kq/r².",
+ "keyPoints": [
+  "E = F/q (force per unit positive test charge).",
+  "E = kq/r² for a point charge, in N/C.",
+  "Field lines: start on +, end on −, never cross, perpendicular to surfaces.",
+  "Like charges: lines bend apart. Unlike charges: lines bend together."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Charges act on each other at a distance. The electric field is the way physics describes that action: every charge creates a field in the space around it, and any other charge placed in the field feels a force. This section defines the field, shows how to draw it with field lines, and gives its strength."
+  },
+  {
+   "heading": "The idea of an electric field",
+   "body": "A charge changes the space around it, so that any other charge placed there is pushed or pulled. The region in which this happens is the electric field of the charge. The field is a property of space; the force is what a charge feels when it is placed in the field."
+  },
+  {
+   "heading": "Field lines and their properties",
+   "body": "Field lines are a way of drawing the field. The text lists five properties:\n1. Field lines never intersect or cross. If they did, the field would have two directions at one point, which cannot happen.\n2. Field lines are perpendicular to the surface of a charged conductor.\n3. The number of field lines is proportional to the magnitude of the charge: more charge, more lines.\n4. Field lines originate at a positive charge and terminate at a negative charge.\n5. Between unlike charges, the lines bend together and join (Figure 4.8b). Between like charges, they bend apart and repel (Figure 4.8a).\n\nTo read the field: follow a line in the direction it points; the direction gives the direction of the force on a positive test charge at that point. Where lines are close together, the field is strong."
+  },
+  {
+   "heading": "Electric field strength",
+   "body": "The strength of the electric field at a point is the force per unit positive charge placed there:\n\nE = F/q  or  F = Eq  (Equation 4.4)\n\nE is a vector: its magnitude is F/q, and its direction is the direction of the force on a positive test charge. The SI unit is newton per coulomb, N/C.\n\nThe test charge q must be small, so that its own field does not change the field being measured."
+  },
+  {
+   "heading": "Field of a point charge",
+   "body": "Combining E = F/q with Coulomb’s law gives the field of a point charge q at distance r:\n\nE = kq / r²\n\nThe field is radial: for a positive charge it points outward, and for a negative charge inward. It is inversely proportional to the square of the distance, so doubling the distance quarters the field."
+  },
+  {
+   "heading": "Worked example: field of a 2.00 nC charge",
+   "body": "A point charge of 2.00 nC creates a field. At 5.00 mm, E = (9 × 10⁹)(2.00 × 10⁻⁹) / (5.00 × 10⁻³)² = 18 / (2.5 × 10⁻⁵) ≈ 7.2 × 10⁵ N/C. The field is the same at any point 5.00 mm from the charge, and it points away from q because q is positive."
+  },
+  {
+   "heading": "Review question 2: force on a charge in a field",
+   "body": "A 3.50 μC positive charge is placed in a 250 N/C field pointing due East. Force F = qE = (3.50 × 10⁻⁶)(250) = 8.75 × 10⁻⁴ N. Because the charge is positive, the force points due East, along the field."
+  },
+  {
+   "heading": "Review question 3: field of a 5.00 mC charge",
+   "body": "The field 2.00 m from a point charge of 5.00 mC is E = kq/r² = (9 × 10⁹)(5.00 × 10⁻³) / (2.00)² = 1.125 × 10⁷ N/C."
+  },
+  {
+   "heading": "Field lines of a single charge and pairs",
+   "body": "A single positive charge has straight radial field lines spreading outward. Two like charges repel, and their field lines bend apart between them. Two unlike charges attract, and their field lines bend together, forming a continuous path from positive to negative. Diagrams of these patterns are the basis of the field maps used in Figure 4.8."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking field lines are paths that charges actually follow. They show direction of the force on a positive charge.\n2. Forgetting that E is per unit positive charge: a negative test charge feels a force opposite to E.\n3. Forgetting the square in E = kq/r².\n4. Confusing units: E is in N/C.\n5. Drawing field lines that cross."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An electric field line is:",
+   "options": [
+    "A line showing the direction of the force on a positive test charge",
+    "A line of sound",
+    "A line of heat",
+    "A line of mass"
+   ],
+   "correctIndex": 0,
+   "back": "A line showing the direction of the force on a positive test charge",
+   "explanation": "Review question 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines never:",
+   "options": [
+    "Start on a positive charge",
+    "Intersect or cross each other",
+    "Bend",
+    "End on a negative charge"
+   ],
+   "correctIndex": 1,
+   "back": "Intersect or cross each other",
+   "explanation": "Section 4.6 properties.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines are perpendicular to:",
+   "options": [
+    "Nothing",
+    "The mass of the charge",
+    "The surface of the charge",
+    "The axis of the charge"
+   ],
+   "correctIndex": 2,
+   "back": "The surface of the charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The density of field lines is:",
+   "options": [
+    "Proportional to the magnitude of the charge",
+    "Inversely proportional to the charge",
+    "Equal to the distance",
+    "Unrelated to the charge"
+   ],
+   "correctIndex": 0,
+   "back": "Proportional to the magnitude of the charge",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines originate at:",
+   "options": [
+    "A negative charge",
+    "Infinity only",
+    "A positive charge",
+    "The centre of the Earth"
+   ],
+   "correctIndex": 2,
+   "back": "A positive charge",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines terminate at:",
+   "options": [
+    "A positive charge",
+    "The surface of a magnet",
+    "Infinity only",
+    "A negative charge"
+   ],
+   "correctIndex": 3,
+   "back": "A negative charge",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines between like charges:",
+   "options": [
+    "Vanish",
+    "Bend together",
+    "Bend apart",
+    "Cross"
+   ],
+   "correctIndex": 2,
+   "back": "Bend apart",
+   "explanation": "Figure 4.8(a).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines between unlike charges:",
+   "options": [
+    "Bend apart",
+    "Bend together",
+    "Stop",
+    "Cross"
+   ],
+   "correctIndex": 1,
+   "back": "Bend together",
+   "explanation": "Figure 4.8(b).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric field strength E is defined as:",
+   "options": [
+    "Force per unit positive charge",
+    "Mass per unit charge",
+    "Energy per unit mass",
+    "Charge per unit force"
+   ],
+   "correctIndex": 0,
+   "back": "Force per unit positive charge",
+   "explanation": "Equation 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 4.4 is:",
+   "options": [
+    "E = Fq",
+    "E = F + q",
+    "E = q/F",
+    "E = F/q, or F = Eq"
+   ],
+   "correctIndex": 3,
+   "back": "E = F/q, or F = Eq",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of the electric field E is:",
+   "options": [
+    "The direction of the force on a positive charge",
+    "Always downward",
+    "Opposite to the force on a positive charge",
+    "Always upward"
+   ],
+   "correctIndex": 0,
+   "back": "The direction of the force on a positive charge",
+   "explanation": "Key concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of electric field strength is:",
+   "options": [
+    "N·C",
+    "C/N",
+    "J/C²",
+    "N/C"
+   ],
+   "correctIndex": 3,
+   "back": "N/C",
+   "explanation": "Force per unit charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A positive test charge is one that:",
+   "options": [
+    "Is negative",
+    "Is very large",
+    "Is so small that it does not disturb the field",
+    "Is moving fast"
+   ],
+   "correctIndex": 2,
+   "back": "Is so small that it does not disturb the field",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines point:",
+   "options": [
+    "Radially outward from a positive charge",
+    "Radially inward to a positive charge",
+    "Along the charge",
+    "Upward only"
+   ],
+   "correctIndex": 0,
+   "back": "Radially outward from a positive charge",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 2: a 3.50 μC charge placed in a 250 N/C field pointing due East experiences a force of:",
+   "options": [
+    "250 N West",
+    "3.50 N East",
+    "8.75 × 10⁻⁴ N due West",
+    "8.75 × 10⁻⁴ N due East"
+   ],
+   "correctIndex": 3,
+   "back": "8.75 × 10⁻⁴ N due East",
+   "explanation": "F = qE = 3.50 × 10⁻⁶ × 250 = 8.75 × 10⁻⁴ N. The charge is positive, so the force is in the field direction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Review question 3: the field 2.00 m from a point charge of 5.00 mC is:",
+   "options": [
+    "5.00 × 10⁻³ N/C",
+    "2.25 × 10⁷ N/C",
+    "1.125 × 10⁵ N/C",
+    "1.125 × 10⁷ N/C"
+   ],
+   "correctIndex": 3,
+   "back": "1.125 × 10⁷ N/C",
+   "explanation": "E = kq/r² = 9 × 10⁹ × 5 × 10⁻³ / 4 = 1.125 × 10⁷ N/C.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 4.2 (text): a 2.00 nC charge, field at 5.00 mm, gives E about:",
+   "options": [
+    "7.2 × 10³ N/C",
+    "7.2 × 10⁷ N/C",
+    "7.2 × 10⁵ N/C",
+    "2.0 N/C"
+   ],
+   "correctIndex": 2,
+   "back": "7.2 × 10⁵ N/C",
+   "explanation": "E = 9 × 10⁹ × 2 × 10⁻⁹ / (5 × 10⁻³)² = 18 / 2.5 × 10⁻⁵ = 7.2 × 10⁵ N/C.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric field strength at a distance r from a point charge q is:",
+   "options": [
+    "E = k/r²",
+    "E = kq/r",
+    "E = kq/r²",
+    "E = kqr"
+   ],
+   "correctIndex": 2,
+   "back": "E = kq/r²",
+   "explanation": "Coulomb’s law divided by test charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the distance from a point charge doubles, the field strength:",
+   "options": [
+    "Stays the same",
+    "Doubles",
+    "Halves",
+    "Falls to one quarter"
+   ],
+   "correctIndex": 3,
+   "back": "Falls to one quarter",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The field strength is positive when it points:",
+   "options": [
+    "Towards the charge",
+    "Away from the charge that creates it",
+    "Downward",
+    "Upward"
+   ],
+   "correctIndex": 1,
+   "back": "Away from the charge that creates it",
+   "explanation": "Example text: E is positive, pointing away from positive q.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A test charge used to measure a field should be:",
+   "options": [
+    "Magnetic",
+    "Small so as not to disturb the field",
+    "Negative only",
+    "Large"
+   ],
+   "correctIndex": 1,
+   "back": "Small so as not to disturb the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Where is the field strongest?",
+   "options": [
+    "Far from the charge",
+    "Between two neutral bodies",
+    "Close to the charge, where the lines are densest",
+    "Nowhere"
+   ],
+   "correctIndex": 2,
+   "back": "Close to the charge, where the lines are densest",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The field lines of a single positive charge are:",
+   "options": [
+    "Straight and radially outward",
+    "Absent",
+    "Spirals",
+    "Circles around the charge"
+   ],
+   "correctIndex": 0,
+   "back": "Straight and radially outward",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two like charges placed near each other:",
+   "options": [
+    "Have field lines that meet",
+    "Have no field",
+    "Have field lines that bend apart between them",
+    "Attract each other"
+   ],
+   "correctIndex": 2,
+   "back": "Have field lines that bend apart between them",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field lines can cross.",
+   "back": "False",
+   "explanation": "They never cross.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Field lines start on positive charges.",
+   "back": "True",
+   "explanation": "Section 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric field strength is force per unit charge.",
+   "back": "True",
+   "explanation": "Equation 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The field lines between unlike charges bend together.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The direction of E is the direction of the force on a negative charge.",
+   "back": "False",
+   "explanation": "It is the direction of the force on a positive charge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric field from a point charge decreases with distance.",
+   "back": "True",
+   "explanation": "Inverse square law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A test charge must be large to measure a field.",
+   "back": "False",
+   "explanation": "It must be small.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Field lines are perpendicular to the surface of a charged conductor.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric field lines start on ______ charges.",
+   "back": "positive",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric field lines end on ______ charges.",
+   "back": "negative",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Field strength E equals force per unit ______ charge.",
+   "back": "positive",
+   "explanation": "Equation 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of electric field strength is ______.",
+   "back": "N/C",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Field lines never ______ each other.",
+   "back": "cross",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a point charge, E = kq/r² with k ≈ 9 × 10⁹ N·m²/C² and the unit of E is ______.",
+   "back": "N/C",
+   "explanation": "Section 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The force on a 3.50 μC charge in a 250 N/C field is ______ × 10⁻⁴ N.",
+   "back": "8.75",
+   "explanation": "Review question 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The field 2.00 m from a 5.00 mC point charge is ______ × 10⁷ N/C.",
+   "back": "1.125",
+   "explanation": "Review question 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an electric field line?",
+   "back": "A line showing the direction a positive test charge would move in the field; its direction gives the direction of E.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the field lines of two like charges.",
+   "back": "They are directed outward from both and bend apart between them, never crossing.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a test charge must be small.",
+   "back": "So that its own field does not significantly change the field being measured.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does the field strength change as you move away from a point charge?",
+   "back": "It falls off as the square of the distance: E ∝ 1/r².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the force on a 3.50 μC positive charge in a 250 N/C field pointing East?",
+   "back": "8.75 × 10⁻⁴ N, pointing East.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electric field strength?",
+   "back": "Force per unit positive charge, E = F/q.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the direction of E?",
+   "back": "The direction of the force on a positive charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where do electric field lines start?",
+   "back": "On positive charges.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where do electric field lines end?",
+   "back": "On negative charges.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Can two field lines cross each other?",
+   "back": "No, they never cross.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

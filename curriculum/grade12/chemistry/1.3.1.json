@@ -1,0 +1,681 @@
+{
+ "summary": "The common-ion effect. The common-ion effect is the shift of an ionic equilibrium when a solution is given an ion that takes part in the equilibrium. For acetic acid, CH3COOH + H2O ⇌ CH3COO– + H3O+, adding HCl (a strong acid supplying H3O+) shifts the equilibrium to the left (Le Châtelier’s principle), reducing acetic acid ionisation. Activity 1.7 recalls the Haber process and the effects of changing concentration, pressure, temperature and catalysts on equilibrium.",
+ "keyPoints": [
+  "Common-ion effect: shift of an ionic equilibrium by adding an ion already present.",
+  "Adding HCl to acetic acid shifts the equilibrium to the left.",
+  "Le Châtelier’s principle predicts the direction of shift."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "The common-ion effect. The common-ion effect is the shift of an ionic equilibrium when a solution is given an ion that takes part in the equilibrium. For acetic acid, CH3COOH + H2O ⇌ CH3COO– + H3O+, adding HCl (a strong acid supplying H3O+) shifts the equilibrium to the left (Le Châtelier’s principle), reducing acetic acid ionisation. Activity 1.7 recalls the Haber process and the effects of changing concentration, pressure, temperature and catalysts on equilibrium."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The common-ion effect is:",
+   "options": [
+    "a change in colour",
+    "an increase in volume",
+    "the shift of an ionic equilibrium caused by adding an ion already in the equilibrium",
+    "a change in pressure only"
+   ],
+   "correctIndex": 2,
+   "back": "the shift of an ionic equilibrium caused by adding an ion already in the equilibrium",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding HCl to acetic acid solution shifts the equilibrium:",
+   "options": [
+    "not at all",
+    "to the right",
+    "to both sides",
+    "to the left"
+   ],
+   "correctIndex": 3,
+   "back": "to the left",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding HCl provides which common ion?",
+   "options": [
+    "CH3COO–",
+    "OH–",
+    "Na+",
+    "H3O+"
+   ],
+   "correctIndex": 3,
+   "back": "H3O+",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ionisation of acetic acid is written as:",
+   "options": [
+    "CH3COOH → CH3 + COOH",
+    "CH3COOH(aq) + H2O(l) ⇌ CH3COO–(aq) + H3O+(aq)",
+    "CH3COOH + OH– → Na",
+    "CH3COOH ⇌ C + H2"
+   ],
+   "correctIndex": 1,
+   "back": "CH3COOH(aq) + H2O(l) ⇌ CH3COO–(aq) + H3O+(aq)",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The principle used to predict the shift is:",
+   "options": [
+    "Hess’s law",
+    "Boyle’s law",
+    "Avogadro’s law",
+    "Le Châtelier’s principle"
+   ],
+   "correctIndex": 3,
+   "back": "Le Châtelier’s principle",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more ammonia to the Haber equilibrium shifts it:",
+   "options": [
+    "to the right",
+    "to both sides equally",
+    "to the left (more reactants)",
+    "not at all"
+   ],
+   "correctIndex": 2,
+   "back": "to the left (more reactants)",
+   "explanation": "Activity 1.7, item 2a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Removing ammonia from the Haber equilibrium shifts it:",
+   "options": [
+    "to both sides",
+    "to the right",
+    "not at all",
+    "to the left"
+   ],
+   "correctIndex": 1,
+   "back": "to the right",
+   "explanation": "Activity 1.7, item 2b.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding a catalyst (finely divided iron) to the Haber process:",
+   "options": [
+    "stops the reaction",
+    "speeds the approach to equilibrium without shifting it",
+    "shifts it to the right",
+    "shifts it to the left"
+   ],
+   "correctIndex": 1,
+   "back": "speeds the approach to equilibrium without shifting it",
+   "explanation": "Activity 1.7, item 2g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Decreasing pressure in the Haber equilibrium shifts it:",
+   "options": [
+    "not at all",
+    "to both sides",
+    "towards fewer gas molecules",
+    "towards the side with more gas molecules"
+   ],
+   "correctIndex": 3,
+   "back": "towards the side with more gas molecules",
+   "explanation": "Activity 1.7, item 2f.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The Haber process produces:",
+   "options": [
+    "sodium hydroxide",
+    "ammonia",
+    "sulphuric acid",
+    "ethanol"
+   ],
+   "correctIndex": 1,
+   "back": "ammonia",
+   "explanation": "Activity 1.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The common-ion effect reduces the ionisation of a weak acid because:",
+   "options": [
+    "it increases pressure",
+    "the common ion pushes the equilibrium back toward the undissociated form",
+    "it destroys the acid",
+    "it adds a catalyst"
+   ],
+   "correctIndex": 1,
+   "back": "the common ion pushes the equilibrium back toward the undissociated form",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species is common to both HCl and acetic acid solutions in this example?",
+   "options": [
+    "H3O+ (or H+)",
+    "CH3COO–",
+    "Cl2",
+    "Na+"
+   ],
+   "correctIndex": 0,
+   "back": "H3O+ (or H+)",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A common-ion effect requires that the added ion:",
+   "options": [
+    "is a metal",
+    "is a gas",
+    "is absent from the equilibrium",
+    "is already present in the equilibrium mixture"
+   ],
+   "correctIndex": 3,
+   "back": "is already present in the equilibrium mixture",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding sodium acetate to acetic acid solution would shift the equilibrium:",
+   "options": [
+    "to the right",
+    "to the left (adds acetate ion)",
+    "to both sides equally",
+    "not at all"
+   ],
+   "correctIndex": 1,
+   "back": "to the left (adds acetate ion)",
+   "explanation": "Section 1.3.1 (extension).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Le Châtelier’s principle states that a system at equilibrium:",
+   "options": [
+    "shifts to increase its temperature",
+    "always shifts to the right",
+    "shifts to oppose a change",
+    "never changes"
+   ],
+   "correctIndex": 2,
+   "back": "shifts to oppose a change",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing temperature for an endothermic reaction shifts equilibrium:",
+   "options": [
+    "to the products (right)",
+    "not at all",
+    "to the reactants (left)",
+    "to both sides"
+   ],
+   "correctIndex": 0,
+   "back": "to the products (right)",
+   "explanation": "Activity 1.7, item 2e (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 1.7 asks learners to write:",
+   "options": [
+    "a map",
+    "a chemical equation for ammonia production by the Haber process",
+    "a recipe",
+    "a poem"
+   ],
+   "correctIndex": 1,
+   "back": "a chemical equation for ammonia production by the Haber process",
+   "explanation": "Activity 1.7, item 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Ionic equilibrium” involves:",
+   "options": [
+    "ions in equilibrium with molecules",
+    "only gases",
+    "only solids",
+    "only metals"
+   ],
+   "correctIndex": 0,
+   "back": "ions in equilibrium with molecules",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Undissociated acid” means:",
+   "options": [
+    "acid molecules that have not ionised",
+    "ionised acid",
+    "salt",
+    "base"
+   ],
+   "correctIndex": 0,
+   "back": "acid molecules that have not ionised",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Equilibrium mixture” means:",
+   "options": [
+    "a pure solid",
+    "an empty tube",
+    "a reaction that has stopped",
+    "a mixture where forward and reverse rates are equal"
+   ],
+   "correctIndex": 3,
+   "back": "a mixture where forward and reverse rates are equal",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “shift”?",
+   "options": [
+    "a change of phase",
+    "a change in colour",
+    "a change in the position of equilibrium",
+    "a change in mass"
+   ],
+   "correctIndex": 2,
+   "back": "a change in the position of equilibrium",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “buffer solution”?",
+   "options": [
+    "a strong acid",
+    "a pure solvent",
+    "a solution resisting pH change",
+    "a gas"
+   ],
+   "correctIndex": 2,
+   "back": "a solution resisting pH change",
+   "explanation": "Section 1.3.1 (title).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “strong acid” in the example?",
+   "options": [
+    "ammonia",
+    "water",
+    "HCl",
+    "acetic acid"
+   ],
+   "correctIndex": 2,
+   "back": "HCl",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “weak acid” in the example?",
+   "options": [
+    "acetic acid",
+    "HNO3",
+    "HCl",
+    "H2SO4"
+   ],
+   "correctIndex": 0,
+   "back": "acetic acid",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acetate ion”?",
+   "options": [
+    "CH3COO–",
+    "CH3COOH",
+    "CH3+",
+    "CH3OH"
+   ],
+   "correctIndex": 0,
+   "back": "CH3COO–",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydronium” in the example?",
+   "options": [
+    "CH3COO–",
+    "H3O+",
+    "OH–",
+    "Cl–"
+   ],
+   "correctIndex": 1,
+   "back": "H3O+",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “catalyst”?",
+   "options": [
+    "a reactant",
+    "a solvent",
+    "a product",
+    "a substance that speeds a reaction without being used up"
+   ],
+   "correctIndex": 3,
+   "back": "a substance that speeds a reaction without being used up",
+   "explanation": "Activity 1.7, item 2g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure effect”?",
+   "options": [
+    "changes pH only",
+    "changes equilibrium position for gases",
+    "changes colour",
+    "changes mass"
+   ],
+   "correctIndex": 1,
+   "back": "changes equilibrium position for gases",
+   "explanation": "Activity 1.7, item 2f.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temperature effect”?",
+   "options": [
+    "changes volume only",
+    "changes equilibrium constant with heat",
+    "changes mass only",
+    "changes colour only"
+   ],
+   "correctIndex": 1,
+   "back": "changes equilibrium constant with heat",
+   "explanation": "Activity 1.7, item 2e.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “concentration effect”?",
+   "options": [
+    "changes mass only",
+    "adding or removing species shifts equilibrium",
+    "no effect",
+    "changes temperature"
+   ],
+   "correctIndex": 1,
+   "back": "adding or removing species shifts equilibrium",
+   "explanation": "Activity 1.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Haber process” ingredients?",
+   "options": [
+    "nitrogen and hydrogen gases",
+    "iron and sulphur",
+    "carbon and oxygen",
+    "sodium and chlorine"
+   ],
+   "correctIndex": 0,
+   "back": "nitrogen and hydrogen gases",
+   "explanation": "Activity 1.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reversible reaction”?",
+   "options": [
+    "a reaction that proceeds in both directions",
+    "a reaction that does not start",
+    "a reaction of solids only",
+    "a one-way reaction"
+   ],
+   "correctIndex": 0,
+   "back": "a reaction that proceeds in both directions",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “forward reaction”?",
+   "options": [
+    "no reaction",
+    "reactants to products",
+    "products to reactants",
+    "solid to gas only"
+   ],
+   "correctIndex": 1,
+   "back": "reactants to products",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reverse reaction”?",
+   "options": [
+    "no reaction",
+    "products to reactants",
+    "reactants to products",
+    "solid to liquid only"
+   ],
+   "correctIndex": 1,
+   "back": "products to reactants",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium constant change”?",
+   "options": [
+    "changes with pressure only",
+    "changes with volume only",
+    "changes only with temperature",
+    "changes with every addition"
+   ],
+   "correctIndex": 2,
+   "back": "changes only with temperature",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “HCl (aq)”?",
+   "options": [
+    "a strong acid in water",
+    "a salt",
+    "a weak acid",
+    "a base"
+   ],
+   "correctIndex": 0,
+   "back": "a strong acid in water",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation of a weak acid”?",
+   "options": [
+    "no ionisation",
+    "instant ionisation",
+    "complete ionisation",
+    "partial ionisation"
+   ],
+   "correctIndex": 3,
+   "back": "partial ionisation",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “suppression of ionisation”?",
+   "options": [
+    "the common-ion effect",
+    "the Kw expression",
+    "the Haber process",
+    "the Arrhenius theory"
+   ],
+   "correctIndex": 0,
+   "back": "the common-ion effect",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acidic buffer”?",
+   "options": [
+    "weak acid with its salt",
+    "pure water",
+    "strong base alone",
+    "strong acid alone"
+   ],
+   "correctIndex": 0,
+   "back": "weak acid with its salt",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “a common ion”?",
+   "options": [
+    "an ion shared by two solutes",
+    "an electron",
+    "a neutral molecule",
+    "an ion unique to one solute"
+   ],
+   "correctIndex": 0,
+   "back": "an ion shared by two solutes",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The common-ion effect reduces ionisation of a weak acid.",
+   "back": "True",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding HCl shifts the acetic acid equilibrium to the right.",
+   "back": "False",
+   "explanation": "It shifts to the left.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Adding a common ion shifts an ionic equilibrium by the common-ion ______.",
+   "back": "effect",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the common-ion effect?",
+   "back": "the shift of an equilibrium when an ion already in it is added.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the effect of adding HCl to a solution of acetic acid.",
+   "back": "The equilibrium shifts to the left, so less acetic acid ionises.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more hydrogen gas to the Haber equilibrium shifts it:",
+   "options": [
+    "not at all",
+    "to both sides equally",
+    "to the left",
+    "to the right (consumes H2)"
+   ],
+   "correctIndex": 3,
+   "back": "to the right (consumes H2)",
+   "explanation": "Activity 1.7, item 2c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Decreasing the concentration of both H2 and N2 in the Haber equilibrium shifts it:",
+   "options": [
+    "not at all",
+    "to the left",
+    "to the right",
+    "to both sides"
+   ],
+   "correctIndex": 1,
+   "back": "to the left",
+   "explanation": "Activity 1.7, item 2d.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Haber equilibrium is written as:",
+   "options": [
+    "NH3 + H2O → NH4OH",
+    "N2 + H2 → NH3 only",
+    "N2 + 3H2 ⇌ 2NH3",
+    "2NH3 → N2 + 3H2 only"
+   ],
+   "correctIndex": 2,
+   "back": "N2 + 3H2 ⇌ 2NH3",
+   "explanation": "Activity 1.7, item 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which ion is not in the acetic acid equilibrium?",
+   "options": [
+    "CH3COOH",
+    "Na+",
+    "H3O+",
+    "CH3COO–"
+   ],
+   "correctIndex": 1,
+   "back": "Na+",
+   "explanation": "Section 1.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a common ion for the acetic acid equilibrium?",
+   "options": [
+    "Br– from HBr",
+    "CH3COO– from sodium acetate",
+    "Na+ from NaCl",
+    "Cl– from HCl"
+   ],
+   "correctIndex": 1,
+   "back": "CH3COO– from sodium acetate",
+   "explanation": "Section 1.3.1 (extension).",
+   "difficulty": "hard"
+  }
+ ]
+}

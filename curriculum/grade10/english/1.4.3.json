@@ -1,0 +1,632 @@
+{
+ "summary": "Relative pronouns join a clause to a noun: who (people, subject), whom (people, object), whose (possession), which (things), that (people or things, defining), where (place) and when (time). Defining clauses are not separated by commas; non-defining clauses are.",
+ "keyPoints": [
+  "who/whom for people; which for things; that for either in defining clauses.",
+  "whose shows possession.",
+  "where for places; when for times."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Relative pronouns join a clause to a noun: who (people, subject), whom (people, object), whose (possession), which (things), that (people or things, defining), where (place) and when (time). Defining clauses are not separated by commas; non-defining clauses are."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Choose the relative pronoun: The man ______ lives next door is a doctor.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "correctIndex": 1,
+   "back": "who",
+   "explanation": "Unit 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The book ______ you lent me is great.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "when"
+   ],
+   "correctIndex": 0,
+   "back": "which",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The woman ______ son I met is a teacher.",
+   "options": [
+    "which",
+    "where",
+    "who",
+    "whose"
+   ],
+   "correctIndex": 3,
+   "back": "whose",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: This is the town ______ I was born.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "when"
+   ],
+   "correctIndex": 2,
+   "back": "where",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: I remember the day ______ we met.",
+   "options": [
+    "who",
+    "whose",
+    "when",
+    "where"
+   ],
+   "correctIndex": 2,
+   "back": "when",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The friend ______ I called did not answer.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whom"
+   ],
+   "correctIndex": 3,
+   "back": "whom",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Who” is used for:",
+   "options": [
+    "People as subject",
+    "Things",
+    "Times",
+    "Places"
+   ],
+   "correctIndex": 0,
+   "back": "People as subject",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Which” is used for:",
+   "options": [
+    "Things",
+    "People",
+    "Possession only",
+    "Time only"
+   ],
+   "correctIndex": 0,
+   "back": "Things",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Whose” shows:",
+   "options": [
+    "Time",
+    "Quantity",
+    "Place",
+    "Possession"
+   ],
+   "correctIndex": 3,
+   "back": "Possession",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Where” refers to:",
+   "options": [
+    "Time",
+    "People",
+    "Places",
+    "Things only"
+   ],
+   "correctIndex": 2,
+   "back": "Places",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“When” refers to:",
+   "options": [
+    "Places",
+    "Time",
+    "Things",
+    "People"
+   ],
+   "correctIndex": 1,
+   "back": "Time",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which relative pronoun is used with a comma in non-defining clauses?",
+   "options": [
+    "that",
+    "who only",
+    "which",
+    "whom only"
+   ],
+   "correctIndex": 2,
+   "back": "which",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence is correct?",
+   "options": [
+    "The house that I bought is big.",
+    "The house where I bought is big.",
+    "The house who I bought is big.",
+    "The house whose I bought is big."
+   ],
+   "correctIndex": 0,
+   "back": "The house that I bought is big.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence is correct about a non-defining clause?",
+   "options": [
+    "My father, which is a farmer, is tall.",
+    "My father, whose is a farmer, is tall.",
+    "My father, where is a farmer, is tall.",
+    "My father, who is a farmer, is tall."
+   ],
+   "correctIndex": 3,
+   "back": "My father, who is a farmer, is tall.",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The students ______ passed the exam were happy.",
+   "options": [
+    "where",
+    "when",
+    "which",
+    "who"
+   ],
+   "correctIndex": 3,
+   "back": "who",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: That is the school ______ I studied.",
+   "options": [
+    "which",
+    "whose",
+    "who",
+    "where"
+   ],
+   "correctIndex": 3,
+   "back": "where",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: I know a girl ______ father is a pilot.",
+   "options": [
+    "which",
+    "whom",
+    "who",
+    "whose"
+   ],
+   "correctIndex": 3,
+   "back": "whose",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The car ______ broke down was old.",
+   "options": [
+    "whose",
+    "where",
+    "who",
+    "which"
+   ],
+   "correctIndex": 3,
+   "back": "which",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The day ______ I got married was sunny.",
+   "options": [
+    "when",
+    "who",
+    "where",
+    "which"
+   ],
+   "correctIndex": 0,
+   "back": "when",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Whose” is used for possession.",
+   "back": "True",
+   "explanation": "Unit 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Who” can be used for things.",
+   "back": "False",
+   "explanation": "It is used for people.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Non-defining clauses use commas.",
+   "back": "True",
+   "explanation": "Unit 1.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Where” is used for time.",
+   "back": "False",
+   "explanation": "It is used for places.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The girl ______ won the race is my cousin.",
+   "back": "who",
+   "explanation": "Unit 1.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "This is the hospital ______ my sister works.",
+   "back": "where",
+   "explanation": "Unit 1.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Combine: “The man is my uncle. He lives in Gondar.”",
+   "back": "The man who lives in Gondar is my uncle.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Combine: “The book is on the table. I bought it yesterday.”",
+   "back": "The book which I bought yesterday is on the table.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a relative clause?",
+   "back": "A clause that describes a noun.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a defining clause?",
+   "back": "A clause that identifies the noun.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a relative pronoun?",
+   "options": [
+    "Joins a clause to a noun",
+    "Ends a sentence",
+    "Shows a question",
+    "Joins two verbs"
+   ],
+   "correctIndex": 0,
+   "back": "Joins a clause to a noun",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a non-defining clause?",
+   "options": [
+    "A command",
+    "Essential information",
+    "Extra information that can be removed",
+    "A question"
+   ],
+   "correctIndex": 2,
+   "back": "Extra information that can be removed",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “that” in defining clauses?",
+   "options": [
+    "Can replace who or which",
+    "Only for time",
+    "Only for place",
+    "Only for money"
+   ],
+   "correctIndex": 0,
+   "back": "Can replace who or which",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence has a defining relative clause?",
+   "options": [
+    "Addis Ababa, which is big, is busy.",
+    "My brother, who is ten, plays football.",
+    "My mother, whose hair is long, smiles.",
+    "The student who studies hard passes."
+   ],
+   "correctIndex": 3,
+   "back": "The student who studies hard passes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sentence has a non-defining clause?",
+   "options": [
+    "The book that I read was good.",
+    "My sister, who lives in Hawassa, is a nurse.",
+    "The girl who is tall is my friend.",
+    "The house where I live is old."
+   ],
+   "correctIndex": 1,
+   "back": "My sister, who lives in Hawassa, is a nurse.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: Abebe, ______ is a doctor, lives here.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "when"
+   ],
+   "correctIndex": 0,
+   "back": "who",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: Lake Tana, ______ is large, is in Bahir Dar.",
+   "options": [
+    "who",
+    "whose",
+    "where",
+    "which"
+   ],
+   "correctIndex": 3,
+   "back": "which",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The village ______ I grew up is small.",
+   "options": [
+    "where",
+    "whose",
+    "which",
+    "who"
+   ],
+   "correctIndex": 0,
+   "back": "where",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The period ______ I stayed in Hawassa was fun.",
+   "options": [
+    "where",
+    "when",
+    "who",
+    "whose"
+   ],
+   "correctIndex": 1,
+   "back": "when",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The man ______ car was stolen called the police.",
+   "options": [
+    "whose",
+    "who",
+    "whom",
+    "which"
+   ],
+   "correctIndex": 0,
+   "back": "whose",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The people ______ I met were kind.",
+   "options": [
+    "where",
+    "who",
+    "whom",
+    "which"
+   ],
+   "correctIndex": 2,
+   "back": "whom",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: Anything ______ is useful should be kept.",
+   "options": [
+    "that",
+    "when",
+    "who",
+    "where"
+   ],
+   "correctIndex": 0,
+   "back": "that",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: This is the reason ______ I came.",
+   "options": [
+    "who",
+    "why",
+    "where",
+    "whose"
+   ],
+   "correctIndex": 1,
+   "back": "why",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: Do you know the boy ______ won?",
+   "options": [
+    "which",
+    "when",
+    "who",
+    "where"
+   ],
+   "correctIndex": 2,
+   "back": "who",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The shop ______ we bought shoes is closed.",
+   "options": [
+    "who",
+    "where",
+    "whose",
+    "which"
+   ],
+   "correctIndex": 1,
+   "back": "where",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The day ______ he arrived was Monday.",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "when"
+   ],
+   "correctIndex": 3,
+   "back": "when",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between who and which.",
+   "back": "Who refers to people; which refers to things.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does “whose” show?",
+   "back": "Possession.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The nurse ______ helped me was kind.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "correctIndex": 0,
+   "back": "who",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The town ______ I visited was historic.",
+   "options": [
+    "when",
+    "whose",
+    "who",
+    "which"
+   ],
+   "correctIndex": 3,
+   "back": "which",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose: The woman ______ brother is a pilot is my aunt.",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "whose"
+   ],
+   "correctIndex": 3,
+   "back": "whose",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

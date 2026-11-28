@@ -1,0 +1,556 @@
+{
+ "summary": "The Earth behaves like a huge bar magnet, with its field originating in the molten outer core. A compass needle is a small magnet free to turn, so it aligns with the local field. Its North-seeking end points toward the Earth’s magnetic South pole, near the geographic North. Many animals use the field to navigate.",
+ "keyPoints": [
+  "Earth’s field = geomagnetic field, from the outer core.",
+  "Compass needle aligns with the field.",
+  "Its North end points to Earth’s magnetic South pole.",
+  "Animals like pigeons and turtles navigate using it."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Compasses have guided sailors and walkers for centuries, and the reason they work is that the whole Earth is a magnet. This section describes the Earth’s magnetic field, how a compass uses it, and why the field matters for living things."
+  },
+  {
+   "heading": "The Earth as a magnet (Exercise 5.6)",
+   "body": "Earth has a huge magnetic field, extending from its interior into space. The field is thought to originate deep in the outer core, where molten iron moves and generates it. The field is called the geomagnetic field. In effect the Earth behaves like a bar magnet: its field has a similar shape, with field lines running between the two magnetic poles."
+  },
+  {
+   "heading": "Which pole is which",
+   "body": "The compass needle’s North-seeking end points towards the Earth’s magnetic pole in the north. Because unlike poles attract, that Earth pole must be a magnetic South pole. So the Earth’s field is like a bar magnet with its South pole near the geographic North and its North pole near the geographic South. The labelling of poles is a convention, and the key fact is that the needle’s North end is attracted to the Earth’s northern magnetic region."
+  },
+  {
+   "heading": "How a compass works (Exercise 5.7)",
+   "body": "A compass is an instrument for finding the direction of a magnetic field. It has a small metal needle that is itself magnetized and is free to turn in any direction. In a magnetic field, the needle lines up with the field. Compasses are mainly used in navigation: once you know where North is, you can find any other direction. Figure 5.5 shows a typical compass."
+  },
+  {
+   "heading": "Animals and the magnetic field",
+   "body": "Some animals sense the Earth’s magnetic field and use it to orient themselves and find their way. The section lists pigeons, bees, monarch butterflies, sea turtles and fish. The ability is a natural compass, and it helps migration over long distances."
+  },
+  {
+   "heading": "Why the field matters for life",
+   "body": "The field helps guide navigation for many animals, and it also shields the Earth’s surface from much of the charged particle radiation from the Sun, which would otherwise be harmful. Without it, life on Earth would be more exposed. (The shielding point is general physics beyond the textbook excerpt.)"
+  },
+  {
+   "heading": "Practical cautions",
+   "body": "A compass can be misled by nearby magnetic objects such as steel frames, iron tools or electrical currents, because these produce their own fields that add to or distort the Earth’s. Keep a compass away from these when using it to find direction."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking the compass points to the geographic North. It points to the Earth’s magnetic South pole, which is near the geographic North.\n2. Thinking the Earth’s field is produced by its surface rocks. It originates in the outer core.\n3. Thinking only metal detects magnetism. The compass needle works because it is magnetized.\n4. Forgetting that nearby steel can distort a compass reading."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field is also called:",
+   "options": [
+    "The electric field",
+    "The gravitational field",
+    "The thermal field",
+    "The geomagnetic field"
+   ],
+   "correctIndex": 3,
+   "back": "The geomagnetic field",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The origin of the Earth’s magnetic field is thought to be in:",
+   "options": [
+    "The outer core, from moving molten iron",
+    "The oceans",
+    "The crust only",
+    "The atmosphere"
+   ],
+   "correctIndex": 0,
+   "back": "The outer core, from moving molten iron",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass is an instrument used to:",
+   "options": [
+    "Measure temperature",
+    "Find the direction of a magnetic field",
+    "Measure mass",
+    "Generate electricity"
+   ],
+   "correctIndex": 1,
+   "back": "Find the direction of a magnetic field",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass needle works because:",
+   "options": [
+    "It is made of glass",
+    "It is a small magnetized needle free to turn",
+    "It is heavy",
+    "It is electric"
+   ],
+   "correctIndex": 1,
+   "back": "It is a small magnetized needle free to turn",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Compasses are mainly used in:",
+   "options": [
+    "Medicine only",
+    "Sewing",
+    "Cooking",
+    "Navigation"
+   ],
+   "correctIndex": 3,
+   "back": "Navigation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field is similar to that of:",
+   "options": [
+    "A lamp",
+    "A coil with no core",
+    "A bar magnet",
+    "A battery"
+   ],
+   "correctIndex": 2,
+   "back": "A bar magnet",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The compass needle’s North-seeking end points toward:",
+   "options": [
+    "The Moon",
+    "The geographic South",
+    "The Sun",
+    "The Earth’s magnetic South pole, which lies near the geographic North"
+   ],
+   "correctIndex": 3,
+   "back": "The Earth’s magnetic South pole, which lies near the geographic North",
+   "explanation": "The Earth’s magnetic South pole is near the geographic North.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field, seen as a bar magnet, has its South pole near:",
+   "options": [
+    "The equator",
+    "The geographic South",
+    "The Moon",
+    "The Earth’s geographic North"
+   ],
+   "correctIndex": 3,
+   "back": "The Earth’s geographic North",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which animals can detect magnetic fields for navigation?",
+   "options": [
+    "Only snakes",
+    "Pigeons, bees, monarch butterflies, sea turtles and fish",
+    "Only cats",
+    "Only dogs"
+   ],
+   "correctIndex": 1,
+   "back": "Pigeons, bees, monarch butterflies, sea turtles and fish",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is the Earth’s magnetic field important for life?",
+   "options": [
+    "It heats the oceans",
+    "It creates rain",
+    "It makes the sky blue",
+    "It helps animals navigate and shields the surface from charged particles"
+   ],
+   "correctIndex": 3,
+   "back": "It helps animals navigate and shields the surface from charged particles",
+   "explanation": "Section text; shielding is a standard fact.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field extends:",
+   "options": [
+    "Only at the poles",
+    "Only through the atmosphere",
+    "Only through the crust",
+    "From the interior out into space"
+   ],
+   "correctIndex": 3,
+   "back": "From the interior out into space",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass in a steel building may give a wrong reading because:",
+   "options": [
+    "Steel is hot",
+    "Steel is heavy",
+    "Steel is transparent",
+    "Steel and other magnetic objects distort the local field"
+   ],
+   "correctIndex": 3,
+   "back": "Steel and other magnetic objects distort the local field",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about compasses is correct?",
+   "options": [
+    "A compass always points to the equator",
+    "A compass points at the Sun",
+    "A compass measures mass",
+    "A compass aligns with the local magnetic field"
+   ],
+   "correctIndex": 3,
+   "back": "A compass aligns with the local magnetic field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Once North is known, you can:",
+   "options": [
+    "Measure the temperature",
+    "Find the mass",
+    "Find any other direction",
+    "Find the time"
+   ],
+   "correctIndex": 2,
+   "back": "Find any other direction",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Earth’s magnetic field causes:",
+   "options": [
+    "A battery to charge",
+    "Snow to fall",
+    "A compass needle to rotate and align",
+    "A bulb to glow"
+   ],
+   "correctIndex": 2,
+   "back": "A compass needle to rotate and align",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Earth’s magnetic field is best described as:",
+   "options": [
+    "A heat source",
+    "An electric battery",
+    "A vacuum",
+    "A huge natural magnet"
+   ],
+   "correctIndex": 3,
+   "back": "A huge natural magnet",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the evidence for Earth’s magnetic field?",
+   "options": [
+    "Earth is round",
+    "A compass needle rotates and aligns with it",
+    "Earth has rain",
+    "Earth is heavy"
+   ],
+   "correctIndex": 1,
+   "back": "A compass needle rotates and aligns with it",
+   "explanation": "Section 5.3 review question 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 5.6 asks whether the Earth has a magnet. The best answer is:",
+   "options": [
+    "No, it is not magnetic",
+    "Yes, the Earth behaves like a huge magnet",
+    "Only oceans are magnetic",
+    "Only the Moon has a magnet"
+   ],
+   "correctIndex": 1,
+   "back": "Yes, the Earth behaves like a huge magnet",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compass needle in a field that is strong and aligned with it will:",
+   "options": [
+    "Spin forever",
+    "Line up quickly along the field",
+    "Change colour",
+    "Melt"
+   ],
+   "correctIndex": 1,
+   "back": "Line up quickly along the field",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is NOT a use of compasses?",
+   "options": [
+    "Navigation",
+    "Surveying",
+    "Hiking",
+    "Generating electricity"
+   ],
+   "correctIndex": 3,
+   "back": "Generating electricity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnetic field is the region where:",
+   "options": [
+    "Magnetic force acts",
+    "Light travels",
+    "Gravity acts only",
+    "Heat flows"
+   ],
+   "correctIndex": 0,
+   "back": "Magnetic force acts",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Earth has a magnetic field.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A compass needle is a small magnet that can turn freely.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Earth’s magnetic South pole lies near the geographic North.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some animals detect magnetic fields.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compasses are used for measuring temperature.",
+   "back": "False",
+   "explanation": "They find direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Earth’s magnetic field is produced in its outer core.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The compass needle’s North end points to the magnetic North of the Earth.",
+   "back": "False",
+   "explanation": "It points to the Earth’s magnetic South pole.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Earth’s magnetic field is similar to a bar magnet.",
+   "back": "True",
+   "explanation": "Section text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Earth’s magnetic field is also called the ______ field.",
+   "back": "geomagnetic",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A compass finds ______ in a magnetic field.",
+   "back": "direction",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The compass needle points toward the Earth’s magnetic ______ pole.",
+   "back": "South",
+   "explanation": "Section 5.3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Earth’s magnetic field is thought to originate in the outer ______.",
+   "back": "core",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Animals such as pigeons and sea turtles use magnetic fields to ______.",
+   "back": "navigate",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A compass is mainly used in ______.",
+   "back": "navigation",
+   "explanation": "Section 5.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the Earth’s magnetic field.",
+   "back": "A large magnetic field, similar to a bar magnet’s, that extends from the Earth’s interior into space and makes compass needles align.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Where is the origin of the Earth’s magnetic field thought to be?",
+   "back": "Deep within the Earth, in the outer core, from the movement of molten iron.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a compass point north?",
+   "back": "Its needle is a magnet that aligns with the Earth’s field; its North-seeking end points toward the Earth’s magnetic South pole.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three animals that use magnetic fields to navigate.",
+   "back": "Pigeons, bees, monarch butterflies, sea turtles or fish (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a compass need to be kept away from steel objects?",
+   "back": "Because steel and other magnetic objects distort the local field and make the needle point wrongly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a compass?",
+   "back": "An instrument with a free magnetized needle that aligns with a magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the geomagnetic field?",
+   "back": "The Earth’s magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Where is the Earth’s magnetic field thought to originate?",
+   "back": "In the outer core.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which magnetic pole does the compass North point toward?",
+   "back": "The Earth’s magnetic South pole.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do compasses indicate?",
+   "back": "Direction in a magnetic field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the Earth’s magnetic field makes a compass align?",
+   "options": [
+    "Its gravity",
+    "Its heat",
+    "Its magnetic field",
+    "Its wind"
+   ],
+   "correctIndex": 2,
+   "back": "Its magnetic field",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pigeons are thought to navigate using:",
+   "options": [
+    "The Earth’s magnetic field",
+    "Only smell",
+    "Only the Sun",
+    "Only sound"
+   ],
+   "correctIndex": 0,
+   "back": "The Earth’s magnetic field",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A compass needle is itself magnetized.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pigeons are among the animals that detect magnetic fields.",
+   "back": "True",
+   "explanation": "Section 5.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does the compass needle do in a magnetic field?",
+   "back": "It lines up with the field.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

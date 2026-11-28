@@ -1,0 +1,560 @@
+{
+ "summary": "The eye has rods for dim-light vision and three types of cones for colour, most sensitive to red, green and blue. Red, green and blue are the primary colours of light: mixing them in different amounts produces all other colours, and equal amounts give white. Red and green make yellow, red and blue make magenta, and green and blue make cyan.",
+ "keyPoints": [
+  "Primary colours of light: red, green, blue.",
+  "Equal red, green and blue light gives white.",
+  "Rods: dim light. Cones: colour.",
+  "Red + green = yellow; red + blue = magenta; green + blue = cyan."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "You see colour because of how the eye’s receptors respond to light. This section explains the photoreceptors in the retina, the primary colours of light, and how mixing lights produces other colours. The next section (6.9) looks at the opposite process, subtracting colours with filters."
+  },
+  {
+   "heading": "Photoreceptors: rods and cones",
+   "body": "The retina contains two main kinds of light-sensing cells. Rods work well in dim light but do not detect colour. Cones are responsible for colour vision and work best in brighter light. Each light receptor sends a message to the brain, which combines the messages into the sensation of colour."
+  },
+  {
+   "heading": "Wavelength and colour",
+   "body": "Different wavelengths are perceived as different colours: light of about 400 nm is seen as violet and about 700 nm as red, with the other colours in between. Most light is a mixture of wavelengths, not a single one."
+  },
+  {
+   "heading": "Three kinds of cone",
+   "body": "Humans see colour because there are three types of cone, most sensitive to red, green and blue light. The brain compares the relative strengths of the three signals to name the colour. Any colour that stimulates the three types in a particular ratio is seen as that colour."
+  },
+  {
+   "heading": "Primary colours of light",
+   "body": "Red, green and blue are the primary colours of light, because they are the fundamental colours of human vision. By adding different amounts of these three lights, every other colour in the visible spectrum can be produced. Adding equal amounts of red, green and blue gives white, which is why these are also called the primary additive colours."
+  },
+  {
+   "heading": "Secondary colours (addition)",
+   "body": "Adding two primaries gives a secondary colour:\n- Red + green = yellow.\n- Red + blue = magenta.\n- Green + blue = cyan.\n\nThe three secondary colours are the primaries of a subtractive system, which Section 6.9 studies."
+  },
+  {
+   "heading": "Applications",
+   "body": "Colour addition is used in colour television, computer monitors, stage lighting and digital projectors. Each pixel or light source gives a mixture of red, green and blue, and the eye combines them into the desired colour."
+  },
+  {
+   "heading": "Review question answers",
+   "body": "1. The primary colours are red, green and blue.\n2. The photoreceptors are rods and cones; cones detect colour."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking rods detect colour. Cones do.\n2. Thinking yellow is a primary colour of light. In light, the primaries are red, green and blue.\n3. Thinking white light is a colour rather than a mixture.\n4. Confusing additive mixing (light) with mixing paints.\n5. Thinking a single wavelength is typical of everyday light."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The three primary colours of light are:",
+   "options": [
+    "Cyan, magenta and yellow",
+    "Red, orange and green",
+    "Red, yellow and blue",
+    "Red, green and blue"
+   ],
+   "correctIndex": 3,
+   "back": "Red, green and blue",
+   "explanation": "Section 6.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding equal amounts of red, green and blue light produces:",
+   "options": [
+    "Magenta",
+    "Black",
+    "Yellow",
+    "White light"
+   ],
+   "correctIndex": 3,
+   "back": "White light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Red and green light added together give:",
+   "options": [
+    "Cyan",
+    "Yellow",
+    "Magenta",
+    "White"
+   ],
+   "correctIndex": 1,
+   "back": "Yellow",
+   "explanation": "Additive secondary colour.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Red and blue light added together give:",
+   "options": [
+    "Green",
+    "Yellow",
+    "Magenta",
+    "Cyan"
+   ],
+   "correctIndex": 2,
+   "back": "Magenta",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Green and blue light added together give:",
+   "options": [
+    "Magenta",
+    "Cyan",
+    "Red",
+    "Yellow"
+   ],
+   "correctIndex": 1,
+   "back": "Cyan",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which light is seen as violet?",
+   "options": [
+    "Light of about 550 nm only",
+    "Light of about 400 nm",
+    "Infrared",
+    "Light of about 700 nm"
+   ],
+   "correctIndex": 1,
+   "back": "Light of about 400 nm",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Light of about 700 nm is seen as:",
+   "options": [
+    "Violet",
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "correctIndex": 3,
+   "back": "Red",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The retina contains two types of photoreceptors:",
+   "options": [
+    "Rods and cones",
+    "Cornea and retina",
+    "Cones and lenses",
+    "Rods and iris"
+   ],
+   "correctIndex": 0,
+   "back": "Rods and cones",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which photoreceptors are sensitive to colour?",
+   "options": [
+    "Rods",
+    "Cones",
+    "Optic nerve fibres",
+    "Iris cells"
+   ],
+   "correctIndex": 1,
+   "back": "Cones",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "There are three sets of cones, most sensitive to:",
+   "options": [
+    "Red, green and blue",
+    "Cyan, magenta and grey",
+    "Violet, orange and brown",
+    "Yellow, black and white"
+   ],
+   "correctIndex": 0,
+   "back": "Red, green and blue",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A light with a single wavelength is:",
+   "options": [
+    "Not typical; most light is a mixture",
+    "Impossible",
+    "The usual kind of light",
+    "Only found in lasers"
+   ],
+   "correctIndex": 0,
+   "back": "Not typical; most light is a mixture",
+   "explanation": "Section 6.7 text.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Red, green and blue are called primary because:",
+   "options": [
+    "They are the heaviest colours",
+    "They are the first colours seen",
+    "They are fundamental to human vision",
+    "They are the brightest"
+   ],
+   "correctIndex": 2,
+   "back": "They are fundamental to human vision",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "All other colours of the visible spectrum can be produced by:",
+   "options": [
+    "Only red",
+    "Only black",
+    "Only yellow",
+    "Combinations of red, green and blue"
+   ],
+   "correctIndex": 3,
+   "back": "Combinations of red, green and blue",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The primary colours of light are also called:",
+   "options": [
+    "Primary additive colours",
+    "Subtractive colours",
+    "Filters",
+    "Pigments"
+   ],
+   "correctIndex": 0,
+   "back": "Primary additive colours",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A digital projector works using:",
+   "options": [
+    "No colour system",
+    "Sound",
+    "A subtractive system only",
+    "An additive colour system"
+   ],
+   "correctIndex": 3,
+   "back": "An additive colour system",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixing all three primary lights at full intensity gives:",
+   "options": [
+    "Black",
+    "Grey only",
+    "Brown",
+    "White"
+   ],
+   "correctIndex": 3,
+   "back": "White",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The colour white in light is:",
+   "options": [
+    "A pigment",
+    "A separate colour",
+    "The absence of light",
+    "The combination of all the primary colours"
+   ],
+   "correctIndex": 3,
+   "back": "The combination of all the primary colours",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object appears red when it:",
+   "options": [
+    "Reflects mainly red light",
+    "Emits green light",
+    "Emits blue light",
+    "Absorbs red light only"
+   ],
+   "correctIndex": 0,
+   "back": "Reflects mainly red light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cones in the eye are used mainly for:",
+   "options": [
+    "Focusing",
+    "Night vision",
+    "Colour vision in bright light",
+    "Blinking"
+   ],
+   "correctIndex": 2,
+   "back": "Colour vision in bright light",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rods are used mainly for:",
+   "options": [
+    "Colour vision in bright light",
+    "Hearing",
+    "Vision in dim light, without colour",
+    "Focusing"
+   ],
+   "correctIndex": 2,
+   "back": "Vision in dim light, without colour",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The brain interprets signals from the cones to:",
+   "options": [
+    "Smell odours",
+    "Name and perceive colours",
+    "Hear sounds",
+    "Feel temperature"
+   ],
+   "correctIndex": 1,
+   "back": "Name and perceive colours",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Red, green and blue are the primary colours of light.",
+   "back": "True",
+   "explanation": "Section 6.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal amounts of red, green and blue light produce white.",
+   "back": "True",
+   "explanation": "Section 6.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rods are the main cells for colour vision.",
+   "back": "False",
+   "explanation": "Cones are for colour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cones are sensitive to red, green and blue light.",
+   "back": "True",
+   "explanation": "Three sets of cones.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Red and green light added make yellow.",
+   "back": "True",
+   "explanation": "Additive mixing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Red and blue light added make cyan.",
+   "back": "False",
+   "explanation": "They make magenta.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Light at 700 nm is seen as violet.",
+   "back": "False",
+   "explanation": "It is seen as red.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A single wavelength of light is typical in everyday life.",
+   "back": "False",
+   "explanation": "Most light is a mixture.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The three primary colours of light are red, green and ______.",
+   "back": "blue",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Equal amounts of red, green and blue light make ______ light.",
+   "back": "white",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The photoreceptors that detect colour are the ______.",
+   "back": "cones",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The light-sensing cells for dim light are the ______.",
+   "back": "rods",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Red and green light together make ______.",
+   "back": "yellow",
+   "explanation": "Additive mixing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Red and blue light together make ______.",
+   "back": "magenta",
+   "explanation": "Additive mixing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Green and blue light together make ______.",
+   "back": "cyan",
+   "explanation": "Additive mixing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Light of about 400 nm is seen as ______.",
+   "back": "violet",
+   "explanation": "Section 6.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the three primary colours of light.",
+   "back": "Red, green and blue.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the two types of photoreceptors in the retina and say which detect colour.",
+   "back": "Rods and cones; cones detect colour.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What colours are produced by mixing red and green light, and red and blue light?",
+   "back": "Red and green make yellow; red and blue make magenta.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two applications of colour addition.",
+   "back": "Colour television, computer monitors, stage lighting or digital projectors (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we see white when all three primary colours are present in equal amounts?",
+   "back": "The cones are stimulated equally by red, green and blue, which the brain interprets as white.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the primary additive colours?",
+   "back": "Red, green and blue.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do rods do?",
+   "back": "They detect dim light without colour.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do cones do?",
+   "back": "They detect colour.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is red + blue?",
+   "back": "Magenta.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What colour is red plus green light?",
+   "back": "Yellow.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Red light combined with blue light is seen as:",
+   "options": [
+    "Cyan",
+    "Green",
+    "Magenta",
+    "Yellow"
+   ],
+   "correctIndex": 2,
+   "back": "Magenta",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixing red and green light in equal parts gives:",
+   "options": [
+    "Blue light",
+    "Black",
+    "Cyan light",
+    "Yellow light"
+   ],
+   "correctIndex": 3,
+   "back": "Yellow light",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cones are sensitive to colour.",
+   "back": "True",
+   "explanation": "Section 6.7.",
+   "difficulty": "easy"
+  }
+ ]
+}

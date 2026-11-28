@@ -1,0 +1,562 @@
+{
+ "summary": "An electrochemical cell combines electrodes, an electrolyte and circuitry to use or generate electricity through a redox reaction. Electrodes are conductors that transfer electrons; active electrodes take part in the reaction (zinc, magnesium), while inert ones only transfer electrons (platinum, graphite). Galvanic cells produce electricity from spontaneous redox; electrolytic cells use electricity to drive non-spontaneous redox.",
+ "keyPoints": [
+  "Electrochemical cell = electrodes + electrolyte + circuit.",
+  "Active electrodes react; inert electrodes do not.",
+  "Galvanic: electricity from spontaneous redox.",
+  "Electrolytic: electricity drives reaction."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "The apparatus of electrochemistry. Living cells also perform redox reactions, which this section compares."
+  },
+  {
+   "heading": "Structure",
+   "body": "Two or more electrodes dipped into an electrolyte, with circuitry to control and measure current and potential. Electrodes are metal or graphite strips."
+  },
+  {
+   "heading": "Active and inert electrodes",
+   "body": "Active electrodes (zinc, magnesium) are consumed or change in the reaction. Inert electrodes (platinum, graphite) only carry electrons."
+  },
+  {
+   "heading": "Types",
+   "body": "Galvanic (voltaic) cells generate electricity from spontaneous reactions. Electrolytic cells need an external supply."
+  },
+  {
+   "heading": "Biology link",
+   "body": "Respiration (glucose breakdown) is exothermic; protein formation is endothermic. Photosynthesis is an anabolic process in plant cells."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking inert electrodes react. 2. Thinking electrodes are insulators. 3. Confusing the two cell types."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An electrochemical cell is a system that:",
+   "options": [
+    "Is a gas",
+    "Only stores sound",
+    "Uses a redox reaction to produce or use electricity",
+    "Only heats water"
+   ],
+   "correctIndex": 2,
+   "back": "Uses a redox reaction to produce or use electricity",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrochemical cell has:",
+   "options": [
+    "One gas",
+    "No electrodes",
+    "A vacuum",
+    "Two or more electrodes in an electrolyte"
+   ],
+   "correctIndex": 3,
+   "back": "Two or more electrodes in an electrolyte",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrodes are:",
+   "options": [
+    "Insulators",
+    "Liquids",
+    "Gases",
+    "Strips of metal or graphite that allow electrons to enter or leave"
+   ],
+   "correctIndex": 3,
+   "back": "Strips of metal or graphite that allow electrons to enter or leave",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Active electrodes:",
+   "options": [
+    "Take part directly in the reaction (e.g., zinc, magnesium)",
+    "Never react",
+    "Are gases",
+    "Are inert"
+   ],
+   "correctIndex": 0,
+   "back": "Take part directly in the reaction (e.g., zinc, magnesium)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inert electrodes:",
+   "options": [
+    "React fully",
+    "Do not take part in the reaction; they only transfer electrons (e.g., platinum, graphite)",
+    "Dissolve",
+    "Are liquids"
+   ],
+   "correctIndex": 1,
+   "back": "Do not take part in the reaction; they only transfer electrons (e.g., platinum, graphite)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrochemical cells are divided into:",
+   "options": [
+    "Acid and base",
+    "Galvanic (voltaic) and electrolytic cells",
+    "Solid and liquid",
+    "Metal and non-metal"
+   ],
+   "correctIndex": 1,
+   "back": "Galvanic (voltaic) and electrolytic cells",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Catabolic reactions such as glucose breakdown are:",
+   "options": [
+    "Endothermic",
+    "Neutral",
+    "Exothermic",
+    "Electrical"
+   ],
+   "correctIndex": 2,
+   "back": "Exothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Anabolic reactions such as joining amino acids are:",
+   "options": [
+    "Endothermic",
+    "Electrical",
+    "Exothermic",
+    "Neutral"
+   ],
+   "correctIndex": 0,
+   "back": "Endothermic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrochemical cells in daily life include:",
+   "options": [
+    "Only glass",
+    "Only paper",
+    "Car batteries and dry cells",
+    "Only sand"
+   ],
+   "correctIndex": 2,
+   "back": "Car batteries and dry cells",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electronic circuitry in a cell is used for:",
+   "options": [
+    "Storing gas",
+    "Heating water",
+    "Painting",
+    "Controlling and measuring current and potential"
+   ],
+   "correctIndex": 3,
+   "back": "Controlling and measuring current and potential",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrolyte in a cell must:",
+   "options": [
+    "Be a metal",
+    "Be a gas",
+    "Be an insulator",
+    "Conduct electricity through ions"
+   ],
+   "correctIndex": 3,
+   "back": "Conduct electricity through ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electrochemical cell involves a redox reaction.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inert electrodes take part in the reaction.",
+   "back": "False",
+   "explanation": "They only transfer electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Zinc is an active electrode.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Platinum is an inert electrode.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrodes that do not take part in the reaction are ______.",
+   "back": "inert",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrochemical cells are divided into galvanic and ______ cells.",
+   "back": "electrolytic",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrodes allow ______ to enter or leave the electrolyte.",
+   "back": "electrons",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define an electrochemical cell.",
+   "back": "A system incorporating a redox reaction to produce or use electrical energy, with electrodes, an electrolyte and circuitry.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between active and inert electrodes?",
+   "back": "Active electrodes take part in the reaction; inert electrodes only transfer electrons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example each of active and inert electrodes.",
+   "back": "Active: zinc or magnesium; inert: platinum or graphite.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are car batteries electrochemical cells?",
+   "back": "They use redox reactions to convert stored chemical energy into electrical energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the two main types of electrochemical cell.",
+   "back": "Galvanic (voltaic) cells and electrolytic cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electrode?",
+   "back": "A metal or graphite strip allowing electron transfer.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electrolyte?",
+   "back": "A medium conducting electricity by ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an active electrode?",
+   "back": "An electrode that takes part in the reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an inert electrode?",
+   "back": "An electrode that only transfers electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are galvanic cells?",
+   "back": "Cells that generate electricity from spontaneous redox.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which electrode is platinum?",
+   "options": [
+    "Liquid",
+    "Inert",
+    "Active",
+    "Gas"
+   ],
+   "correctIndex": 1,
+   "back": "Inert",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which electrode is zinc?",
+   "options": [
+    "Gas",
+    "Inert",
+    "Active",
+    "Liquid"
+   ],
+   "correctIndex": 2,
+   "back": "Active",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is needed for an electrode?",
+   "options": [
+    "Insulating",
+    "Conducting",
+    "Liquid only",
+    "Gaseous"
+   ],
+   "correctIndex": 1,
+   "back": "Conducting",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reaction occurs in respiration?",
+   "options": [
+    "Joining amino acids",
+    "Making glucose",
+    "Melting ice",
+    "Glucose breakdown releasing energy"
+   ],
+   "correctIndex": 3,
+   "back": "Glucose breakdown releasing energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Photosynthesis is an anabolic reaction.",
+   "back": "True",
+   "explanation": "Building up molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an anabolic reaction?",
+   "back": "Building up larger molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an electrochemical cell, the electrode where oxidation occurs is the:",
+   "options": [
+    "Salt bridge",
+    "Anode",
+    "Cathode",
+    "Electrolyte"
+   ],
+   "correctIndex": 1,
+   "back": "Anode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electrode where reduction occurs is the:",
+   "options": [
+    "Wire",
+    "Salt bridge",
+    "Anode",
+    "Cathode"
+   ],
+   "correctIndex": 3,
+   "back": "Cathode",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Graphite as an electrode is:",
+   "options": [
+    "Soluble",
+    "Active",
+    "Gaseous",
+    "Inert"
+   ],
+   "correctIndex": 3,
+   "back": "Inert",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnesium as an electrode is:",
+   "options": [
+    "Gaseous",
+    "Inert",
+    "Insulating",
+    "Active"
+   ],
+   "correctIndex": 3,
+   "back": "Active",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electrode made of zinc in ZnSO₄ is:",
+   "options": [
+    "A half-cell component",
+    "A full cell alone",
+    "A gas",
+    "A salt bridge"
+   ],
+   "correctIndex": 0,
+   "back": "A half-cell component",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrolyte in an electrochemical cell conducts by:",
+   "options": [
+    "Moving electrons only",
+    "Moving ions",
+    "Light",
+    "Moving protons only"
+   ],
+   "correctIndex": 1,
+   "back": "Moving ions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A cell operating normally produces:",
+   "options": [
+    "Only heat",
+    "Electrical energy from redox",
+    "Nothing",
+    "Only sound"
+   ],
+   "correctIndex": 1,
+   "back": "Electrical energy from redox",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electronic circuitry measures:",
+   "options": [
+    "Temperature only",
+    "Current and potential",
+    "Colour",
+    "Mass and volume only"
+   ],
+   "correctIndex": 1,
+   "back": "Current and potential",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is not part of an electrochemical cell?",
+   "options": [
+    "Circuit",
+    "Electrodes",
+    "A gas burner",
+    "Electrolyte"
+   ],
+   "correctIndex": 2,
+   "back": "A gas burner",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An example of a cell in the body is:",
+   "options": [
+    "A battery in the stomach",
+    "Nerve cells using electrochemical gradients (general concept)",
+    "A metal wire",
+    "A volcano"
+   ],
+   "correctIndex": 1,
+   "back": "Nerve cells using electrochemical gradients (general concept)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrodes must conduct electricity.",
+   "back": "True",
+   "explanation": "Metal or graphite strips.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electrolyte can be a solution.",
+   "back": "True",
+   "explanation": "Section 4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Platinum electrodes take part in the cell reaction.",
+   "back": "False",
+   "explanation": "They are inert.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrodes are strips of ______ or graphite.",
+   "back": "metal",
+   "explanation": "Section 4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of the electrolyte in a cell.",
+   "back": "It conducts electricity through ions between the electrodes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the function of the circuit in a cell?",
+   "back": "Controlling and measuring current and potential.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

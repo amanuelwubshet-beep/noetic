@@ -1,0 +1,696 @@
+{
+ "summary": "Acids are substances that release hydrogen ions (H⁺, or H₃O⁺) in aqueous solution, as defined by Arrhenius. They are classified by how many ionisable hydrogens they have (monoprotic, diprotic, polyprotic), by composition (binary and ternary), and by strength (strong or weak). pH = −log[H⁺] measures acidity; a lower pH means a higher hydrogen ion concentration.",
+ "keyPoints": [
+  "Arrhenius: releases H⁺ or H₃O⁺.",
+  "Monoprotic / diprotic / polyprotic: count ionisable H.",
+  "Strong ionise completely; weak only partly.",
+  "pH = −log[H⁺]; below 7 acidic, 7 neutral, above 7 basic."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Acids are the familiar sour compounds. This section gives the definition, classifies acids, and introduces pH and the properties and preparation of acids."
+  },
+  {
+   "heading": "Arrhenius definition",
+   "body": "Acids release H⁺ (or H₃O⁺) in water: HA → H⁺ + A⁻. Examples: HCl, HNO₃, H₂SO₄, H₃PO₄, HBr, HI, HF. The concept is limited; broader acid-base definitions come in grade 12."
+  },
+  {
+   "heading": "Ionisable hydrogen",
+   "body": "Monoprotic acids release one H⁺ (HCl, HNO₃). Diprotic release two (H₂SO₄, H₂S, H₂CO₃). Polyprotic release more than one. Propionic acid has six hydrogens but only the –COOH hydrogen ionises, so it is monoprotic."
+  },
+  {
+   "heading": "Binary and ternary",
+   "body": "Binary acids have two elements (HCl); ternary acids have three, including oxygen (H₂SO₄, HNO₃)."
+  },
+  {
+   "heading": "Strength and concentration",
+   "body": "Strong acids ionise completely; weak acids only partly (CH₃COOH). Concentrated means much acid per volume; dilute means little. These are different ideas."
+  },
+  {
+   "heading": "pH",
+   "body": "pH = −log[H⁺]. Example: [H⁺] = 10⁻⁴ M gives pH 4. pH 7 is neutral, below 7 acidic, above 7 basic. Universal indicator and pH meters measure pH."
+  },
+  {
+   "heading": "Properties and preparation",
+   "body": "Acids turn blue litmus red, react with reactive metals to give hydrogen, and with carbonates to give CO₂. They can be prepared by direct combination, by acidic oxides reacting with water, or by displacement from non-volatile acids. Always add acid to water slowly."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Calling a strong acid concentrated automatically. 2. Counting all hydrogens as ionisable. 3. Using pH as [H⁺] instead of −log[H⁺]. 4. Forgetting that lower pH means more acidic."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "According to Arrhenius, an acid is a substance that:",
+   "options": [
+    "Releases H⁺ (or H₃O⁺) in aqueous solution",
+    "Is always a gas",
+    "Releases OH⁻ in water",
+    "Accepts protons only"
+   ],
+   "correctIndex": 0,
+   "back": "Releases H⁺ (or H₃O⁺) in aqueous solution",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Arrhenius acids must contain:",
+   "options": [
+    "Carbon atoms",
+    "Ionisable hydrogen",
+    "Oxygen only",
+    "Metal atoms"
+   ],
+   "correctIndex": 1,
+   "back": "Ionisable hydrogen",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an Arrhenius acid?",
+   "options": [
+    "NaOH",
+    "CaO",
+    "HCl",
+    "NaCl"
+   ],
+   "correctIndex": 2,
+   "back": "HCl",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is NOT an Arrhenius acid example from the text?",
+   "options": [
+    "HNO₃",
+    "H₂SO₄",
+    "NaOH",
+    "H₃PO₄"
+   ],
+   "correctIndex": 2,
+   "back": "NaOH",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sour taste of acids comes from:",
+   "options": [
+    "Chloride ions only",
+    "Hydrogen ions in solution",
+    "Oxygen gas",
+    "Sodium ions"
+   ],
+   "correctIndex": 1,
+   "back": "Hydrogen ions in solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The word acid comes from Latin:",
+   "options": [
+    "Salus",
+    "Basis",
+    "Acidus, meaning sour",
+    "Oxidus"
+   ],
+   "correctIndex": 2,
+   "back": "Acidus, meaning sour",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Acetic acid is the acid in:",
+   "options": [
+    "Soda",
+    "Vinegar",
+    "Lemons",
+    "Gastric juice"
+   ],
+   "correctIndex": 1,
+   "back": "Vinegar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Citric acid is found in:",
+   "options": [
+    "Vinegar",
+    "Soap",
+    "Lemons and citrus fruits",
+    "Batteries"
+   ],
+   "correctIndex": 2,
+   "back": "Lemons and citrus fruits",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrochloric acid is found in:",
+   "options": [
+    "Gastric juice (stomach)",
+    "Lemons",
+    "Vinegar",
+    "Soap"
+   ],
+   "correctIndex": 0,
+   "back": "Gastric juice (stomach)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Phosphoric acid gives flavour to:",
+   "options": [
+    "Bread only",
+    "Soap",
+    "Carbonated beverages",
+    "Salt"
+   ],
+   "correctIndex": 2,
+   "back": "Carbonated beverages",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Monoprotic acids have:",
+   "options": [
+    "No ionisable hydrogen",
+    "Two ionisable hydrogens",
+    "One ionisable hydrogen per molecule",
+    "Three ionisable hydrogens"
+   ],
+   "correctIndex": 2,
+   "back": "One ionisable hydrogen per molecule",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Diprotic acids have:",
+   "options": [
+    "Two ionisable hydrogens per molecule",
+    "One",
+    "Zero",
+    "Three"
+   ],
+   "correctIndex": 0,
+   "back": "Two ionisable hydrogens per molecule",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Polyprotic acids have:",
+   "options": [
+    "Exactly one",
+    "More than one ionisable hydrogen",
+    "No hydrogen",
+    "Only metal atoms"
+   ],
+   "correctIndex": 1,
+   "back": "More than one ionisable hydrogen",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "HCl is a:",
+   "options": [
+    "Triprotic acid",
+    "Base",
+    "Diprotic acid",
+    "Monoprotic acid"
+   ],
+   "correctIndex": 3,
+   "back": "Monoprotic acid",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "H₂SO₄ is a:",
+   "options": [
+    "Salt",
+    "Diprotic acid",
+    "Triprotic acid",
+    "Monoprotic acid"
+   ],
+   "correctIndex": 1,
+   "back": "Diprotic acid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "H₂CO₃ is a:",
+   "options": [
+    "Monoprotic acid",
+    "Diprotic acid",
+    "Oxide",
+    "Base"
+   ],
+   "correctIndex": 1,
+   "back": "Diprotic acid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Propionic acid, CH₃CH₂COOH, is classed as monoprotic because:",
+   "options": [
+    "Only the –COOH hydrogen is ionisable",
+    "It is a gas",
+    "It is a salt",
+    "It has six hydrogens"
+   ],
+   "correctIndex": 0,
+   "back": "Only the –COOH hydrogen is ionisable",
+   "explanation": "Activity 3.8 reasoning.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Acetic acid, CH₃COOH, has how many ionisable hydrogens?",
+   "options": [
+    "Four",
+    "Two",
+    "Three",
+    "One"
+   ],
+   "correctIndex": 3,
+   "back": "One",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Binary acids contain:",
+   "options": [
+    "Only oxygen",
+    "Two elements (e.g., HCl)",
+    "Four elements",
+    "Three elements"
+   ],
+   "correctIndex": 1,
+   "back": "Two elements (e.g., HCl)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ternary acids contain:",
+   "options": [
+    "Three elements, including oxygen (e.g., H₂SO₄)",
+    "One element",
+    "Only carbon",
+    "Two elements"
+   ],
+   "correctIndex": 0,
+   "back": "Three elements, including oxygen (e.g., H₂SO₄)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HNO₃ is classified as:",
+   "options": [
+    "A base",
+    "A diprotic acid",
+    "A binary acid",
+    "A ternary monoprotic acid"
+   ],
+   "correctIndex": 3,
+   "back": "A ternary monoprotic acid",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Strong acids:",
+   "options": [
+    "Ionise very little",
+    "Are gases only",
+    "Ionise completely in water",
+    "Do not ionise"
+   ],
+   "correctIndex": 2,
+   "back": "Ionise completely in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Weak acids:",
+   "options": [
+    "Ionise only partly in water",
+    "Do not ionise at all",
+    "Are always solids",
+    "Ionise completely"
+   ],
+   "correctIndex": 0,
+   "back": "Ionise only partly in water",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Concentrated acid means:",
+   "options": [
+    "A basic solution",
+    "A dilute acid",
+    "A large amount of acid per volume of solution",
+    "A weak acid"
+   ],
+   "correctIndex": 2,
+   "back": "A large amount of acid per volume of solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dilute acid means:",
+   "options": [
+    "A strong acid",
+    "A base",
+    "A small amount of acid per volume of solution",
+    "A concentrated acid"
+   ],
+   "correctIndex": 2,
+   "back": "A small amount of acid per volume of solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Strong and concentrated are:",
+   "options": [
+    "The same thing",
+    "Opposite",
+    "Always linked",
+    "Different concepts (strength is about ionisation, concentration is about amount)"
+   ],
+   "correctIndex": 3,
+   "back": "Different concepts (strength is about ionisation, concentration is about amount)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "pH is defined as:",
+   "options": [
+    "[H⁺] × 10",
+    "−log[H⁺]",
+    "1/[H⁺]",
+    "log[H⁺]"
+   ],
+   "correctIndex": 1,
+   "back": "−log[H⁺]",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH 3 has [H⁺] of:",
+   "options": [
+    "0.3 M",
+    "1 × 10⁻¹¹ M",
+    "1 × 10⁻³ M",
+    "3 M"
+   ],
+   "correctIndex": 2,
+   "back": "1 × 10⁻³ M",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with [H⁺] = 1 × 10⁻⁵ M has pH:",
+   "options": [
+    "9",
+    "5",
+    "−5",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH 7 is:",
+   "options": [
+    "Acidic",
+    "Basic",
+    "Neutral",
+    "Strongly acidic"
+   ],
+   "correctIndex": 2,
+   "back": "Neutral",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH below 7 is:",
+   "options": [
+    "Neutral",
+    "Alkaline",
+    "Acidic",
+    "Basic"
+   ],
+   "correctIndex": 2,
+   "back": "Acidic",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with pH above 7 is:",
+   "options": [
+    "Acidic",
+    "Neutral",
+    "Basic",
+    "Zero"
+   ],
+   "correctIndex": 2,
+   "back": "Basic",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lower pH means:",
+   "options": [
+    "Higher hydrogen ion concentration",
+    "Lower hydrogen ion concentration",
+    "More base",
+    "Lower acidity"
+   ],
+   "correctIndex": 0,
+   "back": "Higher hydrogen ion concentration",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A universal indicator is used to:",
+   "options": [
+    "Measure density",
+    "Measure temperature",
+    "Measure mass",
+    "Estimate pH by colour"
+   ],
+   "correctIndex": 3,
+   "back": "Estimate pH by colour",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pH meter measures:",
+   "options": [
+    "Mass",
+    "The pH of a solution electronically",
+    "Temperature only",
+    "Volume"
+   ],
+   "correctIndex": 1,
+   "back": "The pH of a solution electronically",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is typical of acids?",
+   "options": [
+    "Slippery feel",
+    "Sour taste and reaction with metals to release hydrogen",
+    "Bitter taste only",
+    "Solid at room temperature"
+   ],
+   "correctIndex": 1,
+   "back": "Sour taste and reaction with metals to release hydrogen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acids react with reactive metals to give:",
+   "options": [
+    "Water only",
+    "Oxygen gas",
+    "Nitrogen",
+    "Hydrogen gas and a salt"
+   ],
+   "correctIndex": 3,
+   "back": "Hydrogen gas and a salt",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acids react with carbonates to give:",
+   "options": [
+    "Nitrogen",
+    "Hydrogen only",
+    "A salt, water and carbon dioxide",
+    "Oxygen"
+   ],
+   "correctIndex": 2,
+   "back": "A salt, water and carbon dioxide",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acids turn blue litmus:",
+   "options": [
+    "Red",
+    "Colourless",
+    "Green",
+    "Blue"
+   ],
+   "correctIndex": 0,
+   "back": "Red",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A common laboratory precaution with acids is:",
+   "options": [
+    "Add water to concentrated acid",
+    "Add acid to water slowly, not water to acid",
+    "Touch with bare hands",
+    "Heat acids in closed containers"
+   ],
+   "correctIndex": 1,
+   "back": "Add acid to water slowly, not water to acid",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acids can be prepared by:",
+   "options": [
+    "Direct combination of elements, reaction of acidic oxides with water, or displacement from non-volatile acids",
+    "Mixing two bases",
+    "Heating salts only",
+    "Freezing"
+   ],
+   "correctIndex": 0,
+   "back": "Direct combination of elements, reaction of acidic oxides with water, or displacement from non-volatile acids",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volatile acids such as HCl are formed from:",
+   "options": [
+    "Nothing",
+    "Non-volatile acids (e.g., H₂SO₄) reacting with chlorides",
+    "Bases",
+    "Oxides only"
+   ],
+   "correctIndex": 1,
+   "back": "Non-volatile acids (e.g., H₂SO₄) reacting with chlorides",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Uses of the three common laboratory acids include:",
+   "options": [
+    "Cooking only",
+    "Titration and reactions (HCl, H₂SO₄, HNO₃)",
+    "Fertilising only",
+    "Making glass only"
+   ],
+   "correctIndex": 1,
+   "back": "Titration and reactions (HCl, H₂SO₄, HNO₃)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "All acids have ionisable hydrogens.",
+   "back": "True",
+   "explanation": "Arrhenius definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A pH of 2 is more acidic than pH 5.",
+   "back": "True",
+   "explanation": "Lower pH, higher [H⁺].",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "H₂SO₄ is a diprotic acid.",
+   "back": "True",
+   "explanation": "Section 3.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strong acids are always concentrated.",
+   "back": "False",
+   "explanation": "Strength and concentration are different.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acids turn blue litmus red.",
+   "back": "True",
+   "explanation": "Section 3.3 properties.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Arrhenius acids release ______ ions in aqueous solution.",
+   "back": "hydrogen",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A pH of 7 is ______.",
+   "back": "neutral",
+   "explanation": "Section 3.3.",
+   "difficulty": "medium"
+  }
+ ]
+}

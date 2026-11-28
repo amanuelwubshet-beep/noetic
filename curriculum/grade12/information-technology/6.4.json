@@ -1,0 +1,556 @@
+{
+ "summary": "Testing and debugging programs. After writing code, you save and run it to check that the expected output appears. A bug is an unexpected problem; some bugs cannot be found just by reading the code. Python IDLE provides a debugger that gives control over program execution: choose Debug → Debugger to enable debug mode, then step through the code line by line, inspect values and find the cause of errors. Brainstorming 6.6 asks why we need to test a program.",
+ "keyPoints": [
+  "Testing: run the code and check the output.",
+  "A bug is an unexpected problem.",
+  "IDLE debugger: Debug → Debugger.",
+  "Debugging gives control over execution."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Testing and debugging programs. After writing code, you save and run it to check that the expected output appears. A bug is an unexpected problem; some bugs cannot be found just by reading the code. Python IDLE provides a debugger that gives control over program execution: choose Debug → Debugger to enable debug mode, then step through the code line by line, inspect values and find the cause of errors. Brainstorming 6.6 asks why we need to test a program."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Testing a program means:",
+   "options": [
+    "hiding it",
+    "printing it",
+    "deleting it",
+    "running it to check the output is correct"
+   ],
+   "correctIndex": 3,
+   "back": "running it to check the output is correct",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bug is:",
+   "options": [
+    "a planned feature",
+    "a comment",
+    "an unexpected problem in a program",
+    "a font"
+   ],
+   "correctIndex": 2,
+   "back": "an unexpected problem in a program",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Some bugs are:",
+   "options": [
+    "always obvious",
+    "impossible to catch just by reading the program",
+    "found on paper",
+    "not in programs"
+   ],
+   "correctIndex": 1,
+   "back": "impossible to catch just by reading the program",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Python IDLE provides:",
+   "options": [
+    "only a printer",
+    "basic tools to debug programs",
+    "only a camera",
+    "only a music player"
+   ],
+   "correctIndex": 1,
+   "back": "basic tools to debug programs",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To enable the debugger in IDLE, select:",
+   "options": [
+    "View → Zoom",
+    "File → Print",
+    "Edit → Paste",
+    "Debug → Debugger"
+   ],
+   "correctIndex": 3,
+   "back": "Debug → Debugger",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Debugging means:",
+   "options": [
+    "printing the file",
+    "giving up on the program",
+    "having complete control over program execution",
+    "deleting the file"
+   ],
+   "correctIndex": 2,
+   "back": "having complete control over program execution",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.6 asks:",
+   "options": [
+    "how to paint a room",
+    "why we need to test a program",
+    "how to fix a car",
+    "how to cook food"
+   ],
+   "correctIndex": 1,
+   "back": "why we need to test a program",
+   "explanation": "Brainstorming 6.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A program fails to run correctly because of:",
+   "options": [
+    "a bug",
+    "perfect syntax",
+    "correct output",
+    "good design"
+   ],
+   "correctIndex": 0,
+   "back": "a bug",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “debugger”?",
+   "options": [
+    "a font manager",
+    "a printer driver",
+    "a picture editor",
+    "a tool that steps through code to find errors"
+   ],
+   "correctIndex": 3,
+   "back": "a tool that steps through code to find errors",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “expected output”?",
+   "options": [
+    "a blank screen",
+    "random noise",
+    "the result a correct program should give",
+    "an error message only"
+   ],
+   "correctIndex": 2,
+   "back": "the result a correct program should give",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “test run”?",
+   "options": [
+    "buying a program",
+    "running a program to check its behaviour",
+    "deleting a program",
+    "hiding a program"
+   ],
+   "correctIndex": 1,
+   "back": "running a program to check its behaviour",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “step through”?",
+   "options": [
+    "delete code",
+    "run code one line at a time",
+    "run code all at once",
+    "print code"
+   ],
+   "correctIndex": 1,
+   "back": "run code one line at a time",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bug hunting”?",
+   "options": [
+    "printing bugs",
+    "making bugs on purpose",
+    "searching for the cause of an error",
+    "hiding bugs"
+   ],
+   "correctIndex": 2,
+   "back": "searching for the cause of an error",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “debug mode”?",
+   "options": [
+    "a print mode",
+    "a painting mode",
+    "a mode for controlled execution and inspection",
+    "a sleep mode"
+   ],
+   "correctIndex": 2,
+   "back": "a mode for controlled execution and inspection",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “error”?",
+   "options": [
+    "a planned feature",
+    "a comment",
+    "a correct result",
+    "a problem that stops or changes correct behaviour"
+   ],
+   "correctIndex": 3,
+   "back": "a problem that stops or changes correct behaviour",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quality assurance”?",
+   "options": [
+    "selling software",
+    "printing software",
+    "painting software",
+    "checking software works as intended"
+   ],
+   "correctIndex": 3,
+   "back": "checking software works as intended",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tricky bug”?",
+   "options": [
+    "a bug that is obvious",
+    "a planned feature",
+    "a comment",
+    "a bug that is hard to find"
+   ],
+   "correctIndex": 3,
+   "back": "a bug that is hard to find",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Testing helps show whether the output is as expected.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All bugs can be found just by reading code.",
+   "back": "False",
+   "explanation": "Some bugs need debugging tools.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "IDLE provides basic debugging tools.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A bug is a planned feature.",
+   "back": "False",
+   "explanation": "It is an unexpected problem.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Debugging gives you control over execution.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Debug → Debugger is a menu option in IDLE.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A bug is an unexpected ______ in a program.",
+   "back": "problem",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Python IDLE’s debugger is turned on from the ______ menu.",
+   "back": "Debug",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Debugging means having complete control over program ______.",
+   "back": "execution",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must programs be tested?",
+   "back": "to find whether the output is correct and to locate bugs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the IDLE debugger let you do?",
+   "back": "step through code and inspect execution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason a bug may be hard to find.",
+   "back": "it is not visible just by reading the program (any valid reason).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bug?",
+   "back": "an unexpected problem in a program.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is debugging?",
+   "back": "finding and fixing problems by controlling execution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is testing?",
+   "back": "running a program and checking its output.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of testing?",
+   "options": [
+    "cleaning a desk",
+    "running a program to check its output",
+    "painting a wall",
+    "writing a poem"
+   ],
+   "correctIndex": 1,
+   "back": "running a program to check its output",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool helps find errors step by step?",
+   "options": [
+    "printer",
+    "debugger",
+    "speaker",
+    "keyboard"
+   ],
+   "correctIndex": 1,
+   "back": "debugger",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IDLE debug menu option is:",
+   "options": [
+    "Edit → Undo",
+    "File → Save",
+    "View → Full screen",
+    "Debug → Debugger"
+   ],
+   "correctIndex": 3,
+   "back": "Debug → Debugger",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a bug that is not visible by reading?",
+   "options": [
+    "an obvious typo",
+    "a comment",
+    "a tricky bug",
+    "a font error"
+   ],
+   "correctIndex": 2,
+   "back": "a tricky bug",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A correct program produces:",
+   "options": [
+    "errors always",
+    "no output",
+    "random results",
+    "the expected output"
+   ],
+   "correctIndex": 3,
+   "back": "the expected output",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “run and check”?",
+   "options": [
+    "test",
+    "print",
+    "delete",
+    "hide"
+   ],
+   "correctIndex": 0,
+   "back": "test",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Debugging is about:",
+   "options": [
+    "controlling program execution",
+    "painting the screen",
+    "printing pages",
+    "storing photos"
+   ],
+   "correctIndex": 0,
+   "back": "controlling program execution",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unexpected output”?",
+   "options": [
+    "a comment",
+    "output not matching what was expected",
+    "output as planned",
+    "no output at all by design"
+   ],
+   "correctIndex": 1,
+   "back": "output not matching what was expected",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program failure”?",
+   "options": [
+    "a planned success",
+    "a new feature",
+    "the program not running correctly",
+    "a font change"
+   ],
+   "correctIndex": 2,
+   "back": "the program not running correctly",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “error detection”?",
+   "options": [
+    "printing mistakes",
+    "adding mistakes",
+    "hiding mistakes",
+    "finding mistakes in code"
+   ],
+   "correctIndex": 3,
+   "back": "finding mistakes in code",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Testing is pointless for finding bugs.",
+   "back": "False",
+   "explanation": "Testing reveals bugs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Debugging tools can help find tricky bugs.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A bug is always a planned feature.",
+   "back": "False",
+   "explanation": "A bug is unexpected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Running code helps check the expected output.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Python IDLE has no debugging tools.",
+   "back": "False",
+   "explanation": "It provides basic tools.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Debug mode allows control over execution.",
+   "back": "True",
+   "explanation": "Section 6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is an unexpected problem in a program.",
+   "back": "bug",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Testing checks whether the output is ______.",
+   "back": "expected",
+   "explanation": "Section 6.4.",
+   "difficulty": "medium"
+  }
+ ]
+}

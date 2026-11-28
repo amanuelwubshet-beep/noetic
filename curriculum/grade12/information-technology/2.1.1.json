@@ -1,0 +1,584 @@
+{
+ "summary": "Characteristics of big data: the 5 Vs. Volume: huge amounts generated daily from social media, business processes, machines and networks. Velocity: the speed at which data is created in real time. Variety: structured, unstructured and semi-structured data, from spreadsheets and databases to emails, PDFs, photos, videos, audio and social posts. Veracity: the reliability of data, requiring methods to filter large unstructured data. Value: the useful, reliable and trustworthy data that yields insight. Additional characteristics may emerge as research continues.",
+ "keyPoints": [
+  "Five Vs: Volume, Velocity, Variety, Veracity, Value.",
+  "Volume: huge amounts of data.",
+  "Velocity: speed of real-time creation.",
+  "Variety: structured, unstructured and semi-structured forms."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Characteristics of big data: the 5 Vs. Volume: huge amounts generated daily from social media, business processes, machines and networks. Velocity: the speed at which data is created in real time. Variety: structured, unstructured and semi-structured data, from spreadsheets and databases to emails, PDFs, photos, videos, audio and social posts. Veracity: the reliability of data, requiring methods to filter large unstructured data. Value: the useful, reliable and trustworthy data that yields insight. Additional characteristics may emerge as research continues."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Big data is characterised by how many Vs?",
+   "options": [
+    "six only",
+    "five",
+    "four",
+    "three"
+   ],
+   "correctIndex": 1,
+   "back": "five",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The five Vs are:",
+   "options": [
+    "Vertical, Vast, Vector, Vote and Verse",
+    "Vitamin, Virus, Vaccine, Vapour and Vent",
+    "Volume, Variety, Velocity, Veracity and Value",
+    "Vision, Voice, Video, Visit and Vote"
+   ],
+   "correctIndex": 2,
+   "back": "Volume, Variety, Velocity, Veracity and Value",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume refers to:",
+   "options": [
+    "the number of colours",
+    "the speed of the internet",
+    "huge volumes of data generated daily",
+    "the number of people"
+   ],
+   "correctIndex": 2,
+   "back": "huge volumes of data generated daily",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Velocity refers to:",
+   "options": [
+    "the size of a file",
+    "the colour of data",
+    "the speed at which data is created in real time",
+    "the weight of a server"
+   ],
+   "correctIndex": 2,
+   "back": "the speed at which data is created in real time",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Variety refers to:",
+   "options": [
+    "the speed of printing",
+    "the number of computers",
+    "the price of data",
+    "structured, unstructured and semi-structured forms of data"
+   ],
+   "correctIndex": 3,
+   "back": "structured, unstructured and semi-structured forms of data",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Veracity means:",
+   "options": [
+    "the speed of transfer",
+    "the degree of reliability the data has",
+    "the colour of the screen",
+    "the number of records"
+   ],
+   "correctIndex": 1,
+   "back": "the degree of reliability the data has",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Value refers to:",
+   "options": [
+    "the price of hardware",
+    "the useful, reliable and trustworthy data that gives insight",
+    "the number of users",
+    "the size of the room"
+   ],
+   "correctIndex": 1,
+   "back": "the useful, reliable and trustworthy data that gives insight",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the past, data could only be collected from:",
+   "options": [
+    "audio and PDFs",
+    "emails and videos",
+    "social posts and photos",
+    "spreadsheets and databases"
+   ],
+   "correctIndex": 3,
+   "back": "spreadsheets and databases",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Today data comes in forms such as:",
+   "options": [
+    "only spoken words",
+    "only numbers in tables",
+    "emails, PDFs, photos, videos and social posts",
+    "only paper files"
+   ],
+   "correctIndex": 2,
+   "back": "emails, PDFs, photos, videos and social posts",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which V is about filtering huge unstructured data?",
+   "options": [
+    "Volume",
+    "Veracity",
+    "Velocity",
+    "Value"
+   ],
+   "correctIndex": 1,
+   "back": "Veracity",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which V is about real-time creation speed?",
+   "options": [
+    "Veracity",
+    "Volume",
+    "Variety",
+    "Velocity"
+   ],
+   "correctIndex": 3,
+   "back": "Velocity",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which V is about the number of data units?",
+   "options": [
+    "Volume",
+    "Veracity",
+    "Velocity",
+    "Value"
+   ],
+   "correctIndex": 0,
+   "back": "Volume",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which V is about different data types?",
+   "options": [
+    "Volume",
+    "Variety",
+    "Value",
+    "Velocity"
+   ],
+   "correctIndex": 1,
+   "back": "Variety",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which V is about insight that adds business value?",
+   "options": [
+    "Veracity",
+    "Volume",
+    "Value",
+    "Velocity"
+   ],
+   "correctIndex": 2,
+   "back": "Value",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.3 shows:",
+   "options": [
+    "a chart of rainfall",
+    "the 5 V’s characteristics of big data",
+    "a map of Ethiopia",
+    "a graph of cars"
+   ],
+   "correctIndex": 1,
+   "back": "the 5 V’s characteristics of big data",
+   "explanation": "Figure 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.4 shows:",
+   "options": [
+    "volume of rain",
+    "variety in big data",
+    "speed of trains",
+    "colour of plants"
+   ],
+   "correctIndex": 1,
+   "back": "variety in big data",
+   "explanation": "Figure 2.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Structured data is:",
+   "options": [
+    "organised data such as in databases",
+    "unlabelled audio",
+    "random photos",
+    "loose text"
+   ],
+   "correctIndex": 0,
+   "back": "organised data such as in databases",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unstructured data includes:",
+   "options": [
+    "numbers in columns",
+    "emails, videos and social posts",
+    "rows in a table only",
+    "fixed-width records only"
+   ],
+   "correctIndex": 1,
+   "back": "emails, videos and social posts",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Semi-structured data is:",
+   "options": [
+    "fully analogue",
+    "fully random",
+    "data with some organisation but not fixed tables",
+    "fully fixed"
+   ],
+   "correctIndex": 2,
+   "back": "data with some organisation but not fixed tables",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “real-time”?",
+   "options": [
+    "never",
+    "as events occur",
+    "years later",
+    "months later"
+   ],
+   "correctIndex": 1,
+   "back": "as events occur",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reliability of data”?",
+   "options": [
+    "colour of data",
+    "trustworthiness of information",
+    "price of data",
+    "length of data"
+   ],
+   "correctIndex": 1,
+   "back": "trustworthiness of information",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “insight”?",
+   "options": [
+    "lost file",
+    "useful understanding from data",
+    "random noise",
+    "blank screen"
+   ],
+   "correctIndex": 1,
+   "back": "useful understanding from data",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data analytics”?",
+   "options": [
+    "deleting data",
+    "analysing big data to find patterns",
+    "hiding data",
+    "printing data"
+   ],
+   "correctIndex": 1,
+   "back": "analysing big data to find patterns",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “machine data”?",
+   "options": [
+    "data from handwriting",
+    "data from speeches",
+    "data produced by machines and networks",
+    "data from paintings"
+   ],
+   "correctIndex": 2,
+   "back": "data produced by machines and networks",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “human interaction data”?",
+   "options": [
+    "data from rocks",
+    "data produced by people using systems",
+    "data from rivers",
+    "data from clouds"
+   ],
+   "correctIndex": 1,
+   "back": "data produced by people using systems",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “characteristics are subject to additional features”?",
+   "options": [
+    "the 5 Vs are wrong",
+    "the 5 Vs may expand as research grows",
+    "the 5 Vs are fixed forever",
+    "the 5 Vs are only for schools"
+   ],
+   "correctIndex": 1,
+   "back": "the 5 Vs may expand as research grows",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity is about how fast data is created.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volume is about data colour.",
+   "back": "False",
+   "explanation": "Volume is the amount of data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Variety includes photos and videos.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Value means storing all data regardless of quality.",
+   "back": "False",
+   "explanation": "Value needs reliable, trustworthy data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Veracity concerns reliability.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data characteristics are fixed and cannot change.",
+   "back": "False",
+   "explanation": "They may be extended by research.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Social media data adds to volume.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity and Volume are the same characteristic.",
+   "back": "False",
+   "explanation": "They are different characteristics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The five Vs include Volume, Variety, Velocity, Veracity and ______.",
+   "back": "Value",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Veracity is about the degree of ______ of data.",
+   "back": "reliability",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Velocity refers to the speed at which data is created in ______ time.",
+   "back": "real",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Variety includes structured and ______ data.",
+   "back": "unstructured",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between volume and velocity.",
+   "back": "volume is the amount of data; velocity is how fast it is created.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is veracity important in big data?",
+   "back": "unreliable data can lead to poor decisions, so filtering is needed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are the 5 Vs?",
+   "back": "Volume, Variety, Velocity, Veracity, Value.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is variety in big data?",
+   "back": "the different forms of data: structured, unstructured and semi-structured.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The veracity of data affects:",
+   "options": [
+    "its trustworthiness for decisions",
+    "its file name",
+    "its font",
+    "its colour"
+   ],
+   "correctIndex": 0,
+   "back": "its trustworthiness for decisions",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Velocity matters because:",
+   "options": [
+    "data is always stored on paper",
+    "data must often be processed in real time",
+    "data is never urgent",
+    "data can wait forever"
+   ],
+   "correctIndex": 1,
+   "back": "data must often be processed in real time",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume matters because:",
+   "options": [
+    "volume is irrelevant",
+    "paper needs no storage",
+    "small files need no storage",
+    "large amounts require scalable storage and processing"
+   ],
+   "correctIndex": 3,
+   "back": "large amounts require scalable storage and processing",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Variety matters because:",
+   "options": [
+    "data arrives in many forms needing different handling",
+    "all data is paper",
+    "all data is identical",
+    "all data is numbers"
+   ],
+   "correctIndex": 0,
+   "back": "data arrives in many forms needing different handling",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Value matters because:",
+   "options": [
+    "all data is valuable equally",
+    "only useful data gives business insight",
+    "value is irrelevant",
+    "value means price only"
+   ],
+   "correctIndex": 1,
+   "back": "only useful data gives business insight",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unstructured data includes emails and photos.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Real-time creation speed is measured by Velocity.",
+   "back": "True",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Data from social media platforms adds to the ______ of big data.",
+   "back": "volume",
+   "explanation": "Section 2.1.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

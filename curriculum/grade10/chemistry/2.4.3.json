@@ -1,0 +1,586 @@
+{
+ "summary": "Molarity is the number of moles of solute per litre of solution, M = mol/L. It is the most useful concentration for stoichiometry in solutions. Its drawbacks are that volume depends on temperature and volumes are not strictly additive when solutions mix.",
+ "keyPoints": [
+  "M = moles of solute ÷ litres of solution.",
+  "Moles = mass ÷ molar mass.",
+  "Temperature changes volume and therefore molarity.",
+  "Use molarity for stoichiometric work in solution."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Molarity is the workhorse concentration for reactions in solution, because moles connect directly to the balanced equation."
+  },
+  {
+   "heading": "Definition",
+   "body": "Molarity = moles of solute ÷ litres of solution. Units mol/L, written M. To find moles from a given mass, divide by molar mass."
+  },
+  {
+   "heading": "Example 2.9",
+   "body": "16.0 g CH₃OH (32 g/mol) = 0.50 mol. In 0.200 L: 0.50/0.200 = 2.5 M."
+  },
+  {
+   "heading": "Drawbacks",
+   "body": "Liquids expand on heating, so a litre of hot solution contains fewer moles than a litre of cold solution. Also, volumes do not add exactly: 500 mL of one solution with 500 mL of another may not give 1000 mL."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using mL instead of L. 2. Using the mass of solvent instead of solution volume. 3. Forgetting to divide by molar mass when converting mass to moles."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Molarity is:",
+   "options": [
+    "Moles per kg of solvent",
+    "Percent by mass",
+    "Moles of solute per litre of solution",
+    "Grams per litre"
+   ],
+   "correctIndex": 2,
+   "back": "Moles of solute per litre of solution",
+   "explanation": "Section 2.4.3, Eq 2.11.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of molarity is:",
+   "options": [
+    "%",
+    "mol/L (M)",
+    "g/L",
+    "kg/m³"
+   ],
+   "correctIndex": 1,
+   "back": "mol/L (M)",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity uses which volume?",
+   "options": [
+    "Volume of solvent",
+    "Volume of solute only",
+    "Mass of solvent",
+    "Volume of solution"
+   ],
+   "correctIndex": 3,
+   "back": "Volume of solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.9: 16.0 g CH₃OH (32 g/mol) in 200 mL has molarity:",
+   "options": [
+    "2.5 M",
+    "0.08 M",
+    "8 M",
+    "0.5 M"
+   ],
+   "correctIndex": 0,
+   "back": "2.5 M",
+   "explanation": "0.5 mol ÷ 0.20 L = 2.5 M.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of solute from mass is:",
+   "options": [
+    "Mass ÷ molar mass",
+    "Molar mass − mass",
+    "Volume × mass",
+    "Mass × molar mass"
+   ],
+   "correctIndex": 0,
+   "back": "Mass ÷ molar mass",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 M solution contains:",
+   "options": [
+    "1 mol of solute per litre of solution",
+    "1 mol per mL",
+    "1 mol per kg of solvent",
+    "1 g per litre"
+   ],
+   "correctIndex": 0,
+   "back": "1 mol of solute per litre of solution",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity changes with temperature because:",
+   "options": [
+    "Solute colour changes",
+    "Mass changes",
+    "Moles change",
+    "The solution volume changes as it expands"
+   ],
+   "correctIndex": 3,
+   "back": "The solution volume changes as it expands",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volumes may not be additive because:",
+   "options": [
+    "Temperature is constant",
+    "Solutes are gases",
+    "Volumes always add exactly",
+    "Solute-solvent interactions change the final volume"
+   ],
+   "correctIndex": 3,
+   "back": "Solute-solvent interactions change the final volume",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Making 1 L of 1 M NaCl requires:",
+   "options": [
+    "1 g in 1 L",
+    "1 kg in 1 L",
+    "58.5 g in 1 L of water",
+    "58.5 g NaCl dissolved and diluted to 1 L"
+   ],
+   "correctIndex": 3,
+   "back": "58.5 g NaCl dissolved and diluted to 1 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 0.5 mol in 250 mL is:",
+   "options": [
+    "4 M",
+    "0.5 M",
+    "2 M",
+    "0.125 M"
+   ],
+   "correctIndex": 2,
+   "back": "2 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 0.10 mol in 500 mL is:",
+   "options": [
+    "1 M",
+    "0.1 M",
+    "0.2 M",
+    "0.05 M"
+   ],
+   "correctIndex": 2,
+   "back": "0.2 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 36 g glucose (180 g/mol) in 1 L is:",
+   "options": [
+    "0.2 M",
+    "0.036 M",
+    "36 M",
+    "2 M"
+   ],
+   "correctIndex": 0,
+   "back": "0.2 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of moles in 2 L of 0.5 M solution is:",
+   "options": [
+    "2 mol",
+    "0.5 mol",
+    "0.25 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume needed for 0.1 mol at 0.2 M is:",
+   "options": [
+    "2 L",
+    "0.02 L",
+    "0.2 L",
+    "0.5 L"
+   ],
+   "correctIndex": 3,
+   "back": "0.5 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume needed for 2 mol at 4 M is:",
+   "options": [
+    "0.25 L",
+    "8 L",
+    "0.5 L",
+    "2 L"
+   ],
+   "correctIndex": 2,
+   "back": "0.5 L",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of a 1 M solution diluted to twice its volume is:",
+   "options": [
+    "1 M",
+    "0.5 M",
+    "2 M",
+    "0.25 M"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity is most useful for:",
+   "options": [
+    "Measuring solid density",
+    "Stoichiometric calculations in solution",
+    "Measuring melting point",
+    "Measuring gas pressure"
+   ],
+   "correctIndex": 1,
+   "back": "Stoichiometric calculations in solution",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molarity uses moles per litre of solution.",
+   "back": "True",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molarity can change with temperature.",
+   "back": "True",
+   "explanation": "Expansion changes the volume.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molarity is measured per kilogram of solvent.",
+   "back": "False",
+   "explanation": "That is molality.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Volumes of solutions are always additive.",
+   "back": "False",
+   "explanation": "They may not be.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Molarity is moles of solute per ______ of solution.",
+   "back": "litre",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molarity in Example 2.9 is ______ M.",
+   "back": "2.5",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The unit of molarity is ______.",
+   "back": "mol/L",
+   "explanation": "Section 2.4.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define molarity and give its unit.",
+   "back": "Molarity is moles of solute per litre of solution; unit mol/L or M.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the molarity of 16 g CH₃OH in 200 mL.",
+   "back": "2.5 M.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What two drawbacks does molarity have?",
+   "back": "Temperature effects on volume, and non-additivity of volumes on mixing.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many grams of NaCl are needed for 1 L of 1 M solution?",
+   "back": "58.5 g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the moles in 500 mL of 0.4 M solution.",
+   "back": "0.2 mol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is molarity?",
+   "back": "mol of solute per litre of solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the unit of molarity?",
+   "back": "M (mol/L).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Does molarity depend on temperature?",
+   "back": "Yes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molarity for 0.5 mol in 250 mL?",
+   "back": "2 M.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 1 M?",
+   "back": "1 mol per litre.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 4 g NaOH (40 g/mol) in 100 mL is:",
+   "options": [
+    "0.4 M",
+    "1 M",
+    "0.1 M",
+    "10 M"
+   ],
+   "correctIndex": 1,
+   "back": "1 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 0.1 mol H₂SO₄ in 0.2 L is:",
+   "options": [
+    "0.1 M",
+    "0.5 M",
+    "0.05 M",
+    "2 M"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "1 M HCl has 1 mol HCl per litre.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 4 g NaOH in moles?",
+   "back": "0.1 mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 0.25 mol KCl in 500 mL is:",
+   "options": [
+    "0.125 M",
+    "0.5 M",
+    "0.25 M",
+    "1 M"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of NaCl needed for 0.5 L of 2 M solution (58.5 g/mol) is:",
+   "options": [
+    "117 g",
+    "58.5 g",
+    "29.25 g",
+    "234 g"
+   ],
+   "correctIndex": 1,
+   "back": "58.5 g",
+   "explanation": "0.5 × 2 = 1 mol × 58.5 g = 58.5 g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of H₂SO₄ (98 g/mol) for 250 mL of 0.2 M solution is:",
+   "options": [
+    "0.2 g",
+    "98 g",
+    "4.9 g",
+    "49 g"
+   ],
+   "correctIndex": 2,
+   "back": "4.9 g",
+   "explanation": "0.05 mol × 98 = 4.9 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity after dissolving 0.3 mol in 600 mL is:",
+   "options": [
+    "0.3 M",
+    "0.18 M",
+    "1.8 M",
+    "0.5 M"
+   ],
+   "correctIndex": 3,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 M solution has how many moles in 250 mL?",
+   "options": [
+    "0.25 mol",
+    "0.5 mol",
+    "1 mol",
+    "2 mol"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dilution: adding water to 100 mL of 1 M solution to make 200 mL gives:",
+   "options": [
+    "0.5 M",
+    "2 M",
+    "1 M",
+    "0.1 M"
+   ],
+   "correctIndex": 0,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of solute unchanged by dilution because:",
+   "options": [
+    "Solvent is removed",
+    "Solute is destroyed",
+    "Only solvent is added",
+    "Volume is zero"
+   ],
+   "correctIndex": 2,
+   "back": "Only solvent is added",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with 0.2 mol per 400 mL has molarity:",
+   "options": [
+    "2 M",
+    "0.5 M",
+    "0.08 M",
+    "0.2 M"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 40 g NaOH in 2 L is:",
+   "options": [
+    "0.5 M",
+    "0.25 M",
+    "1 M",
+    "2 M"
+   ],
+   "correctIndex": 0,
+   "back": "0.5 M",
+   "explanation": "40/40 = 1 mol, /2 L = 0.5 M.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molarity of 17 g NH₃ (17 g/mol) in 500 mL is:",
+   "options": [
+    "0.5 M",
+    "1 M",
+    "4 M",
+    "2 M"
+   ],
+   "correctIndex": 3,
+   "back": "2 M",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diluting a solution reduces its molarity but not the moles of solute.",
+   "back": "True",
+   "explanation": "Dilution principle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molarity is the same as molality for any solution.",
+   "back": "False",
+   "explanation": "They differ except in dilute aqueous cases.",
+   "difficulty": "easy"
+  }
+ ]
+}

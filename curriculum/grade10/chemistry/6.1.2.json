@@ -1,0 +1,597 @@
+{
+ "summary": "Organic molecules are drawn with several representations because Lewis structures become cumbersome for large compounds. A complete structural formula shows each bond as a dash (single, double or triple). A condensed structural formula omits some dashes; repeated units are put in parentheses. A bond-line (skeletal) formula implies carbon and hydrogen atoms. Polygon formulas are used for rings.",
+ "keyPoints": [
+  "Complete structural: every bond as a dash.",
+  "Condensed: omit dashes; repeat units in brackets.",
+  "Bond-line: carbons and H implied.",
+  "Each carbon forms four covalent bonds."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Ways to draw organic molecules clearly and compactly."
+  },
+  {
+   "heading": "Lewis structures",
+   "body": "Shared electron pairs shown as dots or lines. Methane (CH₄) has 4 + 4 = 8 electrons in its Lewis structure."
+  },
+  {
+   "heading": "Complete structural formula",
+   "body": "Each covalent bond is a dash: single (—), double (=), triple (≡). Lone pairs on O or halogens may be shown."
+  },
+  {
+   "heading": "Condensed structural formula",
+   "body": "Omit some or all dashes: hexane C₆H₁₄ is CH₃CH₂CH₂CH₂CH₂CH₃, condensed further to CH₃(CH₂)₄CH₃."
+  },
+  {
+   "heading": "Bond-line structure",
+   "body": "Carbon and hydrogen atoms are implied at corners and line ends. Each carbon has four bonds."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Drawing hydrogens in bond-line notation unnecessarily. 2. Forgetting that each carbon makes four bonds. 3. Confusing condensed and complete structural formulas."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Lewis structures show:",
+   "options": [
+    "Only atomic masses",
+    "Only colours",
+    "Only volumes",
+    "Shared electron pairs as dots or lines"
+   ],
+   "correctIndex": 3,
+   "back": "Shared electron pairs as dots or lines",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon has how many valence electrons?",
+   "options": [
+    "Six",
+    "Two",
+    "Four",
+    "One"
+   ],
+   "correctIndex": 2,
+   "back": "Four",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A single dash in a structural formula represents:",
+   "options": [
+    "A single bond",
+    "A double bond",
+    "An ionic bond",
+    "A triple bond"
+   ],
+   "correctIndex": 0,
+   "back": "A single bond",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A double dash represents:",
+   "options": [
+    "A double bond",
+    "A lone pair",
+    "A single bond",
+    "An ion"
+   ],
+   "correctIndex": 0,
+   "back": "A double bond",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A triple dash represents:",
+   "options": [
+    "A salt",
+    "A double bond",
+    "A single bond",
+    "A triple bond"
+   ],
+   "correctIndex": 3,
+   "back": "A triple bond",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Lewis structure of methane uses how many electrons?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane’s molecular formula is:",
+   "options": [
+    "CH₄",
+    "CH₃",
+    "C₄H₈",
+    "C₂H₆"
+   ],
+   "correctIndex": 0,
+   "back": "CH₄",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hexane has the molecular formula:",
+   "options": [
+    "C₆H₆",
+    "C₆H₁₄",
+    "C₆H₁₂",
+    "C₆H₁₆"
+   ],
+   "correctIndex": 1,
+   "back": "C₆H₁₄",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A condensed structural formula:",
+   "options": [
+    "Adds extra atoms",
+    "Omits some or all dashes representing bonds",
+    "Shows atomic masses",
+    "Uses only ions"
+   ],
+   "correctIndex": 1,
+   "back": "Omits some or all dashes representing bonds",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CH₃(CH₂)₄CH₃ is a condensed formula for:",
+   "options": [
+    "Butane",
+    "Ethene",
+    "Propane",
+    "Hexane"
+   ],
+   "correctIndex": 3,
+   "back": "Hexane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In a bond-line representation, carbon and hydrogen atoms are:",
+   "options": [
+    "Not shown (implied)",
+    "Always labelled",
+    "Replaced by metals",
+    "Shown as circles"
+   ],
+   "correctIndex": 0,
+   "back": "Not shown (implied)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In bond-line notation, each line end or corner represents:",
+   "options": [
+    "A lone pair",
+    "A carbon atom (with H’s implied)",
+    "An oxygen atom",
+    "A metal atom"
+   ],
+   "correctIndex": 1,
+   "back": "A carbon atom (with H’s implied)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Why are condensed formulas used for large molecules?",
+   "options": [
+    "They show ions",
+    "They are less accurate",
+    "They contain metals",
+    "Lewis structures become hard to draw"
+   ],
+   "correctIndex": 3,
+   "back": "Lewis structures become hard to draw",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lone pairs on heteroatoms such as oxygen:",
+   "options": [
+    "Must always be shown",
+    "Cannot exist",
+    "Are ions",
+    "May or may not be shown"
+   ],
+   "correctIndex": 3,
+   "back": "May or may not be shown",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Four covalent bonds per carbon atom implies that carbon:",
+   "options": [
+    "Is trivalent always",
+    "Is monovalent",
+    "Is tetravalent",
+    "Is divalent"
+   ],
+   "correctIndex": 2,
+   "back": "Is tetravalent",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lewis structures become hard to draw for large molecules.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In bond-line notation, carbon atoms are shown explicitly.",
+   "back": "False",
+   "explanation": "Carbon and hydrogen are implied.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A double dash represents a triple bond.",
+   "back": "False",
+   "explanation": "It is a double bond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Methane has ______ hydrogen atoms.",
+   "back": "four",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hexane is C₆H₁₄, a ______ hydrocarbon.",
+   "back": "saturated",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the complete structural formula of methane.",
+   "back": "Carbon bonded to four hydrogens, each shown by a single dash.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a condensed structural formula?",
+   "back": "An abbreviated structure omitting some or all of the dashes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you show a repeating unit in condensed form?",
+   "back": "Put identical units in parentheses with a subscript (e.g., CH₃(CH₂)₄CH₃).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a bond-line structure leave out?",
+   "back": "Carbon and hydrogen atoms (they are implied).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a single dash?",
+   "back": "A single bond.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molecular formula of hexane?",
+   "back": "C₆H₁₄.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bond-line structure?",
+   "back": "A skeletal drawing where carbons and hydrogens are implied.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a complete structural formula?",
+   "back": "A formula showing every bond with dashes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How many bonds does carbon form?",
+   "back": "Four.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a polygon representation used for rings?",
+   "options": [
+    "Lewis dot",
+    "Atomic model",
+    "Ion picture",
+    "Polygon formula"
+   ],
+   "correctIndex": 3,
+   "back": "Polygon formula",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the Lewis formula of CH₄?",
+   "options": [
+    "Carbon with one lone pair",
+    "Carbon with two bonds",
+    "Carbon with four shared pairs to H",
+    "Carbon with ions"
+   ],
+   "correctIndex": 2,
+   "back": "Carbon with four shared pairs to H",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbon can form double bonds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polygon formula?",
+   "back": "A ring drawn as a polygon with bonds as sides.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethane has the structure:",
+   "options": [
+    "CH≡CH",
+    "CH₄",
+    "CH₃–CH₃",
+    "CH₂=CH₂"
+   ],
+   "correctIndex": 2,
+   "back": "CH₃–CH₃",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethene (ethylene) has the structure:",
+   "options": [
+    "CH≡CH",
+    "CH₄",
+    "CH₂=CH₂",
+    "CH₃–CH₃"
+   ],
+   "correctIndex": 2,
+   "back": "CH₂=CH₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethyne (acetylene) has the structure:",
+   "options": [
+    "CH≡CH",
+    "CH₂=CH₂",
+    "CH₄",
+    "CH₃–CH₃"
+   ],
+   "correctIndex": 0,
+   "back": "CH≡CH",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a complete structural formula, a C=C is drawn as:",
+   "options": [
+    "One dash",
+    "No dash",
+    "Three dashes",
+    "Two dashes between carbons"
+   ],
+   "correctIndex": 3,
+   "back": "Two dashes between carbons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a complete structural formula, a C≡C is drawn as:",
+   "options": [
+    "Three dashes between carbons",
+    "One dash",
+    "A dot",
+    "Two dashes"
+   ],
+   "correctIndex": 0,
+   "back": "Three dashes between carbons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Propane condensed formula is:",
+   "options": [
+    "C₃H₆",
+    "CH₃CH₂CH₃",
+    "C₂H₆O",
+    "CH₄"
+   ],
+   "correctIndex": 1,
+   "back": "CH₃CH₂CH₃",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Butane has how many carbon atoms?",
+   "options": [
+    "Four",
+    "Three",
+    "Six",
+    "Two"
+   ],
+   "correctIndex": 0,
+   "back": "Four",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Condensed formula of 2-methylpropane is:",
+   "options": [
+    "C₆H₁₄",
+    "(CH₃)₃CH",
+    "C₂H₆",
+    "CH₄"
+   ],
+   "correctIndex": 1,
+   "back": "(CH₃)₃CH",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A bond-line structure is also called a:",
+   "options": [
+    "Mass spectrum",
+    "Empirical formula only",
+    "Skeletal formula",
+    "Ionic formula"
+   ],
+   "correctIndex": 2,
+   "back": "Skeletal formula",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrogen atoms attached to carbon in bond-line notation are:",
+   "options": [
+    "Implied, not drawn",
+    "Shown as dots",
+    "Always drawn",
+    "Replaced by X"
+   ],
+   "correctIndex": 0,
+   "back": "Implied, not drawn",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lewis structures show lone pairs as:",
+   "options": [
+    "Lines between atoms",
+    "Circles",
+    "Pairs of dots on atoms",
+    "Arrows"
+   ],
+   "correctIndex": 2,
+   "back": "Pairs of dots on atoms",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of bonds in a molecule of ethane is:",
+   "options": [
+    "Four",
+    "Five",
+    "Seven (six C–H and one C–C)",
+    "Twelve"
+   ],
+   "correctIndex": 2,
+   "back": "Seven (six C–H and one C–C)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A structural formula of methane shows:",
+   "options": [
+    "No bonds",
+    "One triple bond",
+    "Two double bonds",
+    "Four single bonds from carbon"
+   ],
+   "correctIndex": 3,
+   "back": "Four single bonds from carbon",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methane has four C–H bonds.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The polygon formula is used for cyclic compounds.",
+   "back": "True",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ethene has a ______ bond between carbons.",
+   "back": "double",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ethyne has a ______ bond between carbons.",
+   "back": "triple",
+   "explanation": "Section 6.1.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

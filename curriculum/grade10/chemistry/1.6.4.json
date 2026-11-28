@@ -1,0 +1,607 @@
+{
+ "summary": "Mass-volume problems link the mass of one substance with the volume of a gas at STP. The same steps as mass-mass problems apply, with 22.4 L per mole replacing molar mass for the gas. Example 1.31: magnesium reacting with sulphuric acid to produce 5.6 L of hydrogen needs 6 g of magnesium.",
+ "keyPoints": [
+  "Mass ↔ volume at STP via moles.",
+  "22.4 L of gas = 1 mol.",
+  "Mg + H₂SO₄ → MgSO₄ + H₂: 24 g Mg gives 22.4 L H₂.",
+  "Use the balanced equation first."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Many reactions involve a solid or liquid on one side and a gas on the other. Mass-volume problems combine both measures."
+  },
+  {
+   "heading": "Method",
+   "body": "Write the balanced equation. Place the given mass and x above the formulas, then place the molar mass (times coefficient) under the solid and the molar volume at STP (22.4 L times coefficient) under the gas. Set up the proportion."
+  },
+  {
+   "heading": "Example 1.31",
+   "body": "Mg + H₂SO₄ → MgSO₄ + H₂. Under Mg write 24 g; under H₂ write 22.4 L. With x g of Mg and 5.6 L of H₂: x/24 = 5.6/22.4, so x = 6 g."
+  },
+  {
+   "heading": "Exercise examples",
+   "body": "Benzene combustion (2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O), iron oxidation (4Fe + 3O₂ → 2Fe₂O₃), calcium carbide and water (CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂), and pyrite roasting (4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂) all follow the same method."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using 22.4 L with a solid. 2. Forgetting the coefficient when computing molar mass or molar volume. 3. Using cm³ without converting to litres. 4. Mixing up which side the mass and volume go on."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In a mass-volume problem, the:",
+   "options": [
+    "Colour of two gases",
+    "Mass of one substance is linked to the volume of another (gas)",
+    "Density of two solids",
+    "Volume of two liquids"
+   ],
+   "correctIndex": 1,
+   "back": "Mass of one substance is linked to the volume of another (gas)",
+   "explanation": "Section 1.6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Example 1.31, Mg + H₂SO₄ → MgSO₄ + H₂: 5.6 L of H₂ at STP needs how many grams of Mg?",
+   "options": [
+    "12 g",
+    "6 g",
+    "5.6 g",
+    "24 g"
+   ],
+   "correctIndex": 1,
+   "back": "6 g",
+   "explanation": "5.6 L H₂ = 0.25 mol; Mg 0.25 mol = 6 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar mass of Mg used in Example 1.31 is:",
+   "options": [
+    "27 g/mol",
+    "40 g/mol",
+    "12 g/mol",
+    "24 g/mol"
+   ],
+   "correctIndex": 3,
+   "back": "24 g/mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of H₂ at STP from 6 g of Mg (Mg + H₂SO₄) is:",
+   "options": [
+    "5.6 L",
+    "11.2 L",
+    "2.4 L",
+    "22.4 L"
+   ],
+   "correctIndex": 0,
+   "back": "5.6 L",
+   "explanation": "6 g = 0.25 mol → 0.25 × 22.4 = 5.6 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The steps in mass-volume problems match mass-mass steps except:",
+   "options": [
+    "No balanced equation is needed",
+    "Density replaces molar mass",
+    "Masses are on one side of the equality and volumes on the other",
+    "Only volumes are used"
+   ],
+   "correctIndex": 2,
+   "back": "Masses are on one side of the equality and volumes on the other",
+   "explanation": "Section 1.6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Benzene C₆H₆ burns: 2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O. For 156 g benzene (78 g/mol = 2 mol), O₂ needed at STP is:",
+   "options": [
+    "22.4 L",
+    "336 L",
+    "84 L",
+    "168 L"
+   ],
+   "correctIndex": 1,
+   "back": "336 L",
+   "explanation": "2 mol C₆H₆ needs 15 mol O₂ = 15 × 22.4 = 336 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Iron oxidation: 4Fe + 3O₂ → 2Fe₂O₃. Iron oxidised by 89.6 L of O₂ at STP has mass:",
+   "options": [
+    "448 g",
+    "About 299 g",
+    "224 g",
+    "112 g"
+   ],
+   "correctIndex": 1,
+   "back": "About 299 g",
+   "explanation": "89.6 L = 4 mol O₂; 4 mol O₂ uses 16/3 ≈ 5.33 mol Fe = 5.33 × 56 ≈ 299 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Calcium carbide: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. For 100 cm³ acetylene at STP, the mass of CaC₂ (64 g/mol) is about:",
+   "options": [
+    "2.9 g",
+    "0.64 g",
+    "0.29 g",
+    "0.064 g"
+   ],
+   "correctIndex": 2,
+   "back": "0.29 g",
+   "explanation": "0.1 L = 0.00446 mol × 64 = 0.285 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Pyrite roast: 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂. The volume of SO₂ at STP from 12.5 g FeS₂ (120 g/mol) is about:",
+   "options": [
+    "1.2 L",
+    "4.66 L",
+    "2.33 L",
+    "0.25 L"
+   ],
+   "correctIndex": 1,
+   "back": "4.66 L",
+   "explanation": "12.5 g = 0.104 mol FeS₂; 8 SO₂ per 4 FeS₂ gives 2 mol SO₂ per FeS₂, so 0.208 mol × 22.4 L ≈ 4.66 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "In mass-volume problems, the molar volume of 22.4 L at STP is used.",
+   "back": "True",
+   "explanation": "Section 1.6.4 example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Example 1.31, the mass of Mg is 24 g per 22.4 L of H₂.",
+   "back": "True",
+   "explanation": "Molar mass and molar volume.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The molar volume of hydrogen at STP is ______ L per mole.",
+   "back": "22.4",
+   "explanation": "Section 1.6.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mass of Mg needed for 5.6 L of H₂ at STP is ______ g.",
+   "back": "6",
+   "explanation": "Example 1.31.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve Example 1.31: how many grams of Mg produce 5.6 L of H₂ at STP?",
+   "back": "6 g of Mg.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the first step in a mass-volume problem?",
+   "back": "Write the balanced equation and place the given quantity and x above the formulas.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 5.6 L at STP into moles.",
+   "back": "0.25 mol (5.6 ÷ 22.4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molar volume at STP?",
+   "back": "22.4 L.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 24 g per mole?",
+   "back": "The molar mass of Mg.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mass of 0.25 mol of Mg?",
+   "back": "6 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a mass-volume problem?",
+   "back": "A problem linking the mass of one substance with the gas volume of another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The volume of H₂ at STP from 2.4 g of Mg is:",
+   "options": [
+    "5.6 L",
+    "22.4 L",
+    "2.24 L",
+    "11.2 L"
+   ],
+   "correctIndex": 2,
+   "back": "2.24 L",
+   "explanation": "2.4 g = 0.1 mol × 22.4 = 2.24 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of Mg needed for 22.4 L of H₂ at STP is:",
+   "options": [
+    "6 g",
+    "48 g",
+    "12 g",
+    "24 g"
+   ],
+   "correctIndex": 3,
+   "back": "24 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of Mg for 11.2 L of H₂ is:",
+   "options": [
+    "3 g",
+    "24 g",
+    "12 g",
+    "6 g"
+   ],
+   "correctIndex": 2,
+   "back": "12 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas volumes at STP are always measured in litres or cm³ in these problems.",
+   "back": "True",
+   "explanation": "Section 1.6.4 and 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mass of Mg for 11.2 L of H₂?",
+   "back": "12 g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Zn needed to produce 2.24 L of H₂ at STP with Zn + 2HCl → ZnCl₂ + H₂ (Zn = 65 g/mol) is:",
+   "options": [
+    "65 g",
+    "13 g",
+    "6.5 g",
+    "2.24 g"
+   ],
+   "correctIndex": 2,
+   "back": "6.5 g",
+   "explanation": "2.24 L = 0.1 mol H₂ → 0.1 mol Zn = 6.5 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of H₂ at STP from 6.5 g of Zn (65 g/mol) is:",
+   "options": [
+    "2.24 L",
+    "22.4 L",
+    "4.48 L",
+    "1.12 L"
+   ],
+   "correctIndex": 0,
+   "back": "2.24 L",
+   "explanation": "0.1 mol × 22.4 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Al needed for 33.6 L of H₂ at STP in 2Al + 6HCl → 2AlCl₃ + 3H₂ (Al = 27 g/mol) is:",
+   "options": [
+    "36 g",
+    "9 g",
+    "27 g",
+    "18 g"
+   ],
+   "correctIndex": 2,
+   "back": "27 g",
+   "explanation": "33.6 L = 1.5 mol H₂; 2 mol Al give 3 mol H₂, so 1 mol Al = 27 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of O₂ at STP needed to burn 12 g of C (C = 12 g/mol) to CO₂ is:",
+   "options": [
+    "22.4 L",
+    "11.2 L",
+    "12 L",
+    "44.8 L"
+   ],
+   "correctIndex": 0,
+   "back": "22.4 L",
+   "explanation": "1 mol C needs 1 mol O₂ = 22.4 L.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of CO₂ at STP from 24 g of C (C + O₂ → CO₂) is:",
+   "options": [
+    "22.4 L",
+    "24 L",
+    "44.8 L",
+    "11.2 L"
+   ],
+   "correctIndex": 2,
+   "back": "44.8 L",
+   "explanation": "2 mol C gives 2 mol CO₂ = 44.8 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of CaCO₃ that gives 22.4 L of CO₂ at STP (CaCO₃ → CaO + CO₂, 100 g/mol) is:",
+   "options": [
+    "44 g",
+    "100 g",
+    "200 g",
+    "50 g"
+   ],
+   "correctIndex": 1,
+   "back": "100 g",
+   "explanation": "1 mol CO₂ requires 1 mol CaCO₃ = 100 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of CaCO₃ that gives 11.2 L of CO₂ at STP is:",
+   "options": [
+    "100 g",
+    "22 g",
+    "50 g",
+    "25 g"
+   ],
+   "correctIndex": 2,
+   "back": "50 g",
+   "explanation": "0.5 mol CO₂ requires 0.5 mol CaCO₃ = 50 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of NH₃ from 22.4 L of N₂ at STP in N₂ + 3H₂ → 2NH₃ is:",
+   "options": [
+    "34 g",
+    "68 g",
+    "28 g",
+    "17 g"
+   ],
+   "correctIndex": 0,
+   "back": "34 g",
+   "explanation": "1 mol N₂ gives 2 mol NH₃ = 34 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of H₂ at STP needed to produce 34 g of NH₃ is:",
+   "options": [
+    "67.2 L",
+    "22.4 L",
+    "134.4 L",
+    "33.6 L"
+   ],
+   "correctIndex": 0,
+   "back": "67.2 L",
+   "explanation": "2 mol NH₃ needs 3 mol H₂ = 67.2 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2NaOH + CO₂ → Na₂CO₃ + H₂O (NaOH = 40 g/mol), the mass of NaOH needed to react with 5.6 L of CO₂ at STP is:",
+   "options": [
+    "20 g",
+    "40 g",
+    "10 g",
+    "80 g"
+   ],
+   "correctIndex": 0,
+   "back": "20 g",
+   "explanation": "5.6 L CO₂ = 0.25 mol; 0.5 mol NaOH = 20 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of CO₂ at STP from 20 g of NaOH in 2NaOH + CO₂ → Na₂CO₃ + H₂O is:",
+   "options": [
+    "2.8 L",
+    "5.6 L",
+    "11.2 L",
+    "22.4 L"
+   ],
+   "correctIndex": 1,
+   "back": "5.6 L",
+   "explanation": "20 g NaOH = 0.5 mol → 0.25 mol CO₂ = 5.6 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of KClO₃ to produce 6.72 L of O₂ at STP (2KClO₃ → 2KCl + 3O₂, 122.5 g/mol) is:",
+   "options": [
+    "24.5 g",
+    "8.17 g",
+    "12.25 g",
+    "36.75 g"
+   ],
+   "correctIndex": 2,
+   "back": "12.25 g",
+   "explanation": "6.72 L = 0.3 mol O₂ → KClO₃ = 0.2 mol = 24.5 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of O₂ at STP from 24.5 g of KClO₃ is:",
+   "options": [
+    "22.4 L",
+    "11.2 L",
+    "6.72 L",
+    "3.36 L"
+   ],
+   "correctIndex": 2,
+   "back": "6.72 L",
+   "explanation": "0.2 mol KClO₃ → 0.3 mol O₂ = 6.72 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of water from 11.2 L of H₂ at STP in 2H₂ + O₂ → 2H₂O is:",
+   "options": [
+    "4.5 g",
+    "18 g",
+    "9 g",
+    "36 g"
+   ],
+   "correctIndex": 2,
+   "back": "9 g",
+   "explanation": "0.5 mol H₂ → 0.5 mol H₂O = 9 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of O₂ at STP to burn 4 g of H₂ in 2H₂ + O₂ → 2H₂O is:",
+   "options": [
+    "44.8 L",
+    "22.4 L",
+    "2.24 L",
+    "11.2 L"
+   ],
+   "correctIndex": 1,
+   "back": "22.4 L",
+   "explanation": "2 mol H₂ needs 1 mol O₂ = 22.4 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Fe₂O₃ from 2.24 L of O₂ at STP in 4Fe + 3O₂ → 2Fe₂O₃ (Fe₂O₃ = 160 g/mol) is:",
+   "options": [
+    "6.4 g",
+    "10.7 g",
+    "16 g",
+    "3.2 g"
+   ],
+   "correctIndex": 1,
+   "back": "10.7 g",
+   "explanation": "2.24 L O₂ = 0.1 mol; 3 mol O₂ give 2 mol Fe₂O₃, so 0.0667 mol Fe₂O₃ × 160 g/mol ≈ 10.7 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of SO₂ at STP from 32 g of S (S = 32 g/mol) in S + O₂ → SO₂ is:",
+   "options": [
+    "44.8 L",
+    "64 L",
+    "11.2 L",
+    "22.4 L"
+   ],
+   "correctIndex": 3,
+   "back": "22.4 L",
+   "explanation": "1 mol S → 1 mol SO₂.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of S needed to produce 44.8 L of SO₂ at STP is:",
+   "options": [
+    "32 g",
+    "128 g",
+    "64 g",
+    "16 g"
+   ],
+   "correctIndex": 2,
+   "back": "64 g",
+   "explanation": "2 mol SO₂ needs 2 mol S = 64 g.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume of H₂ at STP from 0.5 mol of Mg with excess HCl is:",
+   "options": [
+    "11.2 L",
+    "5.6 L",
+    "44.8 L",
+    "22.4 L"
+   ],
+   "correctIndex": 0,
+   "back": "11.2 L",
+   "explanation": "0.5 mol Mg → 0.5 mol H₂ = 11.2 L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass of Mg for 1 mol of H₂ at STP is:",
+   "options": [
+    "2 g",
+    "48 g",
+    "24 g",
+    "12 g"
+   ],
+   "correctIndex": 2,
+   "back": "24 g",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mass-volume problems convert between grams and litres via moles.",
+   "back": "True",
+   "explanation": "Section 1.6.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "At STP, 6 g of Mg gives 5.6 L of H₂ with H₂SO₄.",
+   "back": "True",
+   "explanation": "Example 1.31.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas volumes at STP can be converted to moles by dividing by 22.4 L.",
+   "back": "True",
+   "explanation": "Section 1.6.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "At STP, 2.24 L of H₂ is ______ mol.",
+   "back": "0.1",
+   "explanation": "2.24 ÷ 22.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mass of 0.5 mol of Zn is ______ g.",
+   "back": "32.5",
+   "explanation": "0.5 × 65.",
+   "difficulty": "medium"
+  }
+ ]
+}

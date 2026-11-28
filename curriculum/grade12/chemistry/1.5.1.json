@@ -1,0 +1,654 @@
+{
+ "summary": "Acid–base indicators. Indicators are weak organic acids (HIn) or weak organic bases (In–) whose colour depends on the pH of the solution. The ionisation equilibrium HIn + H2O ⇌ H3O+ + In– shifts according to Le Châtelier’s principle: in an acidic medium (high [H3O+]) the equilibrium shifts left and the colour of the non-ionised form HIn predominates; in a basic medium (low [H3O+]) it shifts right and the colour of the conjugate base In– is seen. A small amount of indicator does not significantly change the pH of the solution.",
+ "keyPoints": [
+  "Indicators are weak organic acids (HIn) or weak bases (In–).",
+  "Colour depends on the solution pH.",
+  "Acidic medium: HIn colour predominates (equilibrium shifts left).",
+  "Basic medium: In– colour predominates (equilibrium shifts right)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Acid–base indicators. Indicators are weak organic acids (HIn) or weak organic bases (In–) whose colour depends on the pH of the solution. The ionisation equilibrium HIn + H2O ⇌ H3O+ + In– shifts according to Le Châtelier’s principle: in an acidic medium (high [H3O+]) the equilibrium shifts left and the colour of the non-ionised form HIn predominates; in a basic medium (low [H3O+]) it shifts right and the colour of the conjugate base In– is seen. A small amount of indicator does not significantly change the pH of the solution."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Acid–base indicators are:",
+   "options": [
+    "weak organic acids or weak organic bases",
+    "strong inorganic acids",
+    "pure metals",
+    "noble gases"
+   ],
+   "correctIndex": 0,
+   "back": "weak organic acids or weak organic bases",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The colour of an indicator depends on:",
+   "options": [
+    "the time of day",
+    "the volume of the container",
+    "the pH of the solution",
+    "the size of the sample"
+   ],
+   "correctIndex": 2,
+   "back": "the pH of the solution",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an acidic medium, the indicator’s predominant colour is that of:",
+   "options": [
+    "a salt",
+    "the non-ionised form HIn",
+    "the conjugate base In–",
+    "a metal"
+   ],
+   "correctIndex": 1,
+   "back": "the non-ionised form HIn",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a basic medium, the indicator’s colour is that of:",
+   "options": [
+    "a neutral salt",
+    "the non-ionised form HIn",
+    "the conjugate base In–",
+    "a gas"
+   ],
+   "correctIndex": 2,
+   "back": "the conjugate base In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an acidic medium, the indicator equilibrium shifts:",
+   "options": [
+    "to both sides",
+    "to the left",
+    "to the right",
+    "not at all"
+   ],
+   "correctIndex": 1,
+   "back": "to the left",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a basic medium, the indicator equilibrium shifts:",
+   "options": [
+    "to the right",
+    "to the left",
+    "to both sides",
+    "not at all"
+   ],
+   "correctIndex": 0,
+   "back": "to the right",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The indicator equilibrium is written as:",
+   "options": [
+    "HIn + OH– → In",
+    "HIn → H + In",
+    "In– + H2 → HIn",
+    "HIn + H2O ⇌ H3O+ + In–"
+   ],
+   "correctIndex": 3,
+   "back": "HIn + H2O ⇌ H3O+ + In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding a small amount of indicator to a solution:",
+   "options": [
+    "makes it strongly acidic",
+    "freezes it",
+    "does not significantly affect its pH",
+    "makes it strongly basic"
+   ],
+   "correctIndex": 2,
+   "back": "does not significantly affect its pH",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The indicator colour changes because of:",
+   "options": [
+    "a reaction with the container",
+    "the shift in its ionisation equilibrium",
+    "a change in its molecular mass",
+    "evaporation"
+   ],
+   "correctIndex": 1,
+   "back": "the shift in its ionisation equilibrium",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An indicator behaves as:",
+   "options": [
+    "an element",
+    "a strong salt",
+    "a catalyst",
+    "a weak acid or weak base in its equilibrium"
+   ],
+   "correctIndex": 3,
+   "back": "a weak acid or weak base in its equilibrium",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Prevailing [H3O+]” means:",
+   "options": [
+    "the mass of the solute",
+    "the hydronium concentration present in the solution",
+    "the temperature",
+    "the colour of the container"
+   ],
+   "correctIndex": 1,
+   "back": "the hydronium concentration present in the solution",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The conjugate base of an indicator HIn is:",
+   "options": [
+    "HIn",
+    "H3O+",
+    "OH–",
+    "In–"
+   ],
+   "correctIndex": 3,
+   "back": "In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “colour of acid form”?",
+   "options": [
+    "the colour of salt",
+    "the colour of HIn",
+    "the colour of water",
+    "the colour of In–"
+   ],
+   "correctIndex": 1,
+   "back": "the colour of HIn",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “colour of base form”?",
+   "options": [
+    "the colour of HIn",
+    "the colour of metal",
+    "the colour of In–",
+    "the colour of gas"
+   ],
+   "correctIndex": 2,
+   "back": "the colour of In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Le Châtelier’s principle is used in this section to explain:",
+   "options": [
+    "the pH of pure water only",
+    "the Haber process only",
+    "the Arrhenius theory only",
+    "indicator colour changes"
+   ],
+   "correctIndex": 3,
+   "back": "indicator colour changes",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A basic solution has:",
+   "options": [
+    "high [H3O+]",
+    "equal [H3O+] and [OH–] only",
+    "low [H3O+] relative to [OH–]",
+    "no ions"
+   ],
+   "correctIndex": 2,
+   "back": "low [H3O+] relative to [OH–]",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An acidic solution has:",
+   "options": [
+    "no H3O+",
+    "high [H3O+]",
+    "equal OH– and H3O+ only",
+    "low [H3O+]"
+   ],
+   "correctIndex": 1,
+   "back": "high [H3O+]",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “indicator”?",
+   "options": [
+    "a fuel",
+    "a gas",
+    "a catalyst",
+    "a substance showing pH by colour change"
+   ],
+   "correctIndex": 3,
+   "back": "a substance showing pH by colour change",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “litmus”?",
+   "options": [
+    "a metal",
+    "a salt",
+    "an indicator that changes colour with pH",
+    "a gas"
+   ],
+   "correctIndex": 2,
+   "back": "an indicator that changes colour with pH",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phenolphthalein”?",
+   "options": [
+    "a gas",
+    "a metal",
+    "an indicator that is colourless in acid",
+    "a solvent"
+   ],
+   "correctIndex": 2,
+   "back": "an indicator that is colourless in acid",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “methyl orange”?",
+   "options": [
+    "a gas",
+    "an indicator changing colour around pH 3–4",
+    "a metal",
+    "a strong acid"
+   ],
+   "correctIndex": 1,
+   "back": "an indicator changing colour around pH 3–4",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pH”?",
+   "options": [
+    "a measure of acidity",
+    "a measure of colour",
+    "a measure of mass",
+    "a measure of volume"
+   ],
+   "correctIndex": 0,
+   "back": "a measure of acidity",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acidic medium”?",
+   "options": [
+    "solution with high OH–",
+    "pure solvent",
+    "salt solution",
+    "solution with high H3O+"
+   ],
+   "correctIndex": 3,
+   "back": "solution with high H3O+",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “basic medium”?",
+   "options": [
+    "solution with high H3O+",
+    "pure acid",
+    "solution with high OH–",
+    "gas"
+   ],
+   "correctIndex": 2,
+   "back": "solution with high OH–",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “HIn”?",
+   "options": [
+    "the solvent",
+    "the acid salt",
+    "the non-ionised indicator",
+    "the ionised indicator"
+   ],
+   "correctIndex": 2,
+   "back": "the non-ionised indicator",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “In–”?",
+   "options": [
+    "the ionised conjugate base",
+    "a metal",
+    "the solvent",
+    "the un-ionised acid"
+   ],
+   "correctIndex": 0,
+   "back": "the ionised conjugate base",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “a weak organic acid”?",
+   "options": [
+    "a metal",
+    "a noble gas",
+    "a strong mineral acid",
+    "incompletely ionising organic acid"
+   ],
+   "correctIndex": 3,
+   "back": "incompletely ionising organic acid",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “colour change”?",
+   "options": [
+    "a change in temperature",
+    "a change of mass",
+    "a change in volume",
+    "a visible change in a substance"
+   ],
+   "correctIndex": 3,
+   "back": "a visible change in a substance",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium shift to the right”?",
+   "options": [
+    "more reactants formed",
+    "solid formed",
+    "more products formed",
+    "no change"
+   ],
+   "correctIndex": 2,
+   "back": "more products formed",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium shift to the left”?",
+   "options": [
+    "more reactants formed",
+    "no change",
+    "solid formed",
+    "more products formed"
+   ],
+   "correctIndex": 0,
+   "back": "more reactants formed",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “indicator in titration”?",
+   "options": [
+    "used to show the endpoint",
+    "used to make a salt",
+    "used to produce gas",
+    "used to heat"
+   ],
+   "correctIndex": 0,
+   "back": "used to show the endpoint",
+   "explanation": "Section 1.5.1 (title).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “endpoint”?",
+   "options": [
+    "the mass of solution",
+    "the addition of gas",
+    "the start of heating",
+    "the point where the indicator colour changes"
+   ],
+   "correctIndex": 3,
+   "back": "the point where the indicator colour changes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dissociation of indicator”?",
+   "options": [
+    "the splitting of HIn into H+ and In–",
+    "the freezing of solution",
+    "the mixing of two solids",
+    "the evaporation of solvent"
+   ],
+   "correctIndex": 0,
+   "back": "the splitting of HIn into H+ and In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pH change effect”?",
+   "options": [
+    "changes the indicator size",
+    "changes the indicator mass",
+    "shifts indicator equilibrium",
+    "changes the indicator volume"
+   ],
+   "correctIndex": 2,
+   "back": "shifts indicator equilibrium",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “blue colour”?",
+   "options": [
+    "the colour of water",
+    "the colour of In– in the example",
+    "the colour of acid",
+    "the colour of HIn"
+   ],
+   "correctIndex": 1,
+   "back": "the colour of In– in the example",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Le Châtelier”?",
+   "options": [
+    "a gas law",
+    "a rate law",
+    "a colour law",
+    "principle predicting equilibrium shifts"
+   ],
+   "correctIndex": 3,
+   "back": "principle predicting equilibrium shifts",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “a neutral solution”?",
+   "options": [
+    "[H3O+] equals [OH–]",
+    "no ions",
+    "[OH–] greater than [H3O+]",
+    "[H3O+] greater than [OH–]"
+   ],
+   "correctIndex": 0,
+   "back": "[H3O+] equals [OH–]",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acid–base indicators are weak acids or weak bases.",
+   "back": "True",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a basic medium the equilibrium shifts to the left.",
+   "back": "False",
+   "explanation": "It shifts to the right.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The colour of an indicator depends on pH.",
+   "back": "True",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding an indicator changes the pH of a solution greatly.",
+   "back": "False",
+   "explanation": "A small amount does not affect pH much.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In an acidic medium the indicator is in its ______ (non-ionised) form.",
+   "back": "HIn",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a basic medium the indicator is in its ______ (ionised) form.",
+   "back": "In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an acid–base indicator?",
+   "back": "a weak organic acid or base whose colour depends on pH.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What happens to an indicator equilibrium in an acidic medium?",
+   "back": "it shifts left, favouring HIn.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why an indicator changes colour when pH changes.",
+   "back": "Changing [H3O+] shifts its ionisation equilibrium, so the ratio of HIn to In– changes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equilibrium shift happens when [H3O+] increases?",
+   "options": [
+    "both sides",
+    "to the right",
+    "to the left",
+    "no shift"
+   ],
+   "correctIndex": 2,
+   "back": "to the left",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equilibrium shift happens when [H3O+] decreases?",
+   "options": [
+    "no shift",
+    "to the left",
+    "both sides",
+    "to the right"
+   ],
+   "correctIndex": 3,
+   "back": "to the right",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The indicator in its non-ionised form in acid is HIn; its conjugate base is:",
+   "options": [
+    "H2O",
+    "In–",
+    "OH–",
+    "H3O+"
+   ],
+   "correctIndex": 1,
+   "back": "In–",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with predominant HIn colour is:",
+   "options": [
+    "acidic",
+    "salty",
+    "neutral only",
+    "basic"
+   ],
+   "correctIndex": 0,
+   "back": "acidic",
+   "explanation": "Section 1.5.1.",
+   "difficulty": "medium"
+  }
+ ]
+}

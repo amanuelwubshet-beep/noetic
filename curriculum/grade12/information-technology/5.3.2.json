@@ -1,0 +1,570 @@
+{
+ "summary": "Disk Cleanup. Disk Cleanup deletes unused and unwanted files to free disk space, including garbage and old Internet files. Such files can be removed manually or by a scheduled Disk Cleanup program. It should be performed weekly. Access by typing Disk Cleanup in the Windows search box.",
+ "keyPoints": [
+  "Disk Cleanup removes unused and unwanted files.",
+  "Frees disk space.",
+  "Covers garbage and old Internet files.",
+  "Perform weekly, manually or on a schedule."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Disk Cleanup. Disk Cleanup deletes unused and unwanted files to free disk space, including garbage and old Internet files. Such files can be removed manually or by a scheduled Disk Cleanup program. It should be performed weekly. Access by typing Disk Cleanup in the Windows search box."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup deletes:",
+   "options": [
+    "the user accounts only",
+    "the operating system",
+    "all photos always",
+    "unused and unwanted files"
+   ],
+   "correctIndex": 3,
+   "back": "unused and unwanted files",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup helps by:",
+   "options": [
+    "freeing disk space",
+    "filling disk space",
+    "hiding disk space",
+    "breaking disk space"
+   ],
+   "correctIndex": 0,
+   "back": "freeing disk space",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup also deletes:",
+   "options": [
+    "all programs",
+    "the keyboard driver",
+    "the BIOS",
+    "garbage and old Internet files"
+   ],
+   "correctIndex": 3,
+   "back": "garbage and old Internet files",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup should be performed:",
+   "options": [
+    "once in ten years",
+    "only at Christmas",
+    "never",
+    "weekly"
+   ],
+   "correctIndex": 3,
+   "back": "weekly",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Unneeded files can be removed:",
+   "options": [
+    "manually or by a scheduled Disk Cleanup program",
+    "never",
+    "only by printing",
+    "only by burning"
+   ],
+   "correctIndex": 0,
+   "back": "manually or by a scheduled Disk Cleanup program",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To access Disk Cleanup, type in the search box:",
+   "options": [
+    "Calculator",
+    "Printer Setup",
+    "Paint",
+    "Disk Cleanup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk Cleanup",
+   "explanation": "Section 5.3.2 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.9 shows:",
+   "options": [
+    "Paint",
+    "Calculator",
+    "Notepad",
+    "Disk Cleanup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk Cleanup",
+   "explanation": "Figure 5.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup is performed weekly.",
+   "back": "True",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup deletes the operating system.",
+   "back": "False",
+   "explanation": "It deletes unused and unwanted files.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Disk Cleanup frees ______ space.",
+   "back": "disk",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Disk Cleanup?",
+   "back": "a tool that deletes unused and unwanted files to free space.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two types of files Disk Cleanup removes.",
+   "back": "unused files, garbage files, old Internet files (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “garbage files”?",
+   "options": [
+    "photos",
+    "important documents",
+    "system files",
+    "temporary or unneeded files"
+   ],
+   "correctIndex": 3,
+   "back": "temporary or unneeded files",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scheduling”?",
+   "options": [
+    "setting a task to run at a time",
+    "deleting tasks",
+    "hiding tasks",
+    "printing tasks"
+   ],
+   "correctIndex": 0,
+   "back": "setting a task to run at a time",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unused file”?",
+   "options": [
+    "file in daily use",
+    "file under repair",
+    "file not needed any more",
+    "file in an active program"
+   ],
+   "correctIndex": 2,
+   "back": "file not needed any more",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “weekly maintenance”?",
+   "options": [
+    "regular upkeep every week",
+    "done only on holidays",
+    "done once a decade",
+    "never done"
+   ],
+   "correctIndex": 0,
+   "back": "regular upkeep every week",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Scheduling Disk Cleanup is possible.",
+   "back": "True",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup removes all photos always.",
+   "back": "False",
+   "explanation": "It removes unused and unwanted files.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Old ______ files are removed by Disk Cleanup.",
+   "back": "Internet",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does an unused file still reside on the disk?",
+   "back": "files remain until they are manually or automatically removed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an unused file?",
+   "back": "a file no longer needed by the user.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “free disk space”?",
+   "options": [
+    "space hidden",
+    "space with no use",
+    "space available for new data",
+    "space occupied by old files"
+   ],
+   "correctIndex": 2,
+   "back": "space available for new data",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Internet cache”?",
+   "options": [
+    "a printer tray",
+    "a cable",
+    "stored web data from browsing",
+    "a monitor frame"
+   ],
+   "correctIndex": 2,
+   "back": "stored web data from browsing",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cleanup routine”?",
+   "options": [
+    "hiding clutter",
+    "ignoring clutter",
+    "regular removal of clutter",
+    "adding clutter"
+   ],
+   "correctIndex": 2,
+   "back": "regular removal of clutter",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disk maintenance”?",
+   "options": [
+    "freezing the disk",
+    "burning the disk",
+    "painting the disk",
+    "care of the storage device"
+   ],
+   "correctIndex": 3,
+   "back": "care of the storage device",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup helps free:",
+   "options": [
+    "keyboard space",
+    "desk space",
+    "screen space",
+    "disk space"
+   ],
+   "correctIndex": 3,
+   "back": "disk space",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unused and unwanted files:",
+   "options": [
+    "vanish automatically",
+    "move to the printer",
+    "become programs",
+    "still occupy the disk until removed"
+   ],
+   "correctIndex": 3,
+   "back": "still occupy the disk until removed",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup can be:",
+   "options": [
+    "never run",
+    "only run on paper",
+    "only run by printing",
+    "scheduled to run automatically"
+   ],
+   "correctIndex": 3,
+   "back": "scheduled to run automatically",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Disk Cleanup removes garbage files, which are:",
+   "options": [
+    "important photos",
+    "system drivers",
+    "unneeded temporary files",
+    "user passwords"
+   ],
+   "correctIndex": 2,
+   "back": "unneeded temporary files",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 5.9 is about:",
+   "options": [
+    "Windows Update",
+    "System Restore",
+    "Disk Cleanup",
+    "Disk Defragmenter"
+   ],
+   "correctIndex": 2,
+   "back": "Disk Cleanup",
+   "explanation": "Figure 5.9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "To open Disk Cleanup, type in the search box:",
+   "options": [
+    "Calculator",
+    "Printers",
+    "Paint",
+    "Disk Cleanup"
+   ],
+   "correctIndex": 3,
+   "back": "Disk Cleanup",
+   "explanation": "Section 5.3.2 notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup removes unused files.",
+   "back": "True",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup should be performed monthly only.",
+   "back": "False",
+   "explanation": "It should be performed weekly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Garbage files are removed by Disk Cleanup.",
+   "back": "True",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disk Cleanup removes the operating system.",
+   "back": "False",
+   "explanation": "It removes unused and unwanted files.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Disk Cleanup should be performed ______.",
+   "back": "weekly",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Disk Cleanup removes old ______ files.",
+   "back": "Internet",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Disk Cleanup frees disk ______.",
+   "back": "space",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can unused files be removed?",
+   "back": "manually or by a scheduled Disk Cleanup program.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should Disk Cleanup be run regularly?",
+   "back": "to keep the disk free of clutter and improve performance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are garbage files?",
+   "back": "unneeded temporary files occupying disk space.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is scheduling Disk Cleanup?",
+   "back": "setting it to run automatically at chosen times.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “old Internet files”?",
+   "options": [
+    "system drivers",
+    "active programs",
+    "stored web data no longer needed",
+    "current email"
+   ],
+   "correctIndex": 2,
+   "back": "stored web data no longer needed",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unwanted file”?",
+   "options": [
+    "file the user no longer needs",
+    "required system file",
+    "file in daily use",
+    "active document"
+   ],
+   "correctIndex": 0,
+   "back": "file the user no longer needs",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disk clutter”?",
+   "options": [
+    "unneeded files on a disk",
+    "restore points",
+    "organised folders",
+    "system settings"
+   ],
+   "correctIndex": 0,
+   "back": "unneeded files on a disk",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “manual cleaning”?",
+   "options": [
+    "automatic scanning",
+    "automatic restarting",
+    "automatic updating",
+    "removing files by hand"
+   ],
+   "correctIndex": 3,
+   "back": "removing files by hand",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “storage capacity”?",
+   "options": [
+    "shape of the disk",
+    "weight of the disk",
+    "amount of data a disk can hold",
+    "colour of the disk"
+   ],
+   "correctIndex": 2,
+   "back": "amount of data a disk can hold",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “weekly routine”?",
+   "options": [
+    "task done only in emergencies",
+    "task done once",
+    "task never done",
+    "task repeated every week"
+   ],
+   "correctIndex": 3,
+   "back": "task repeated every week",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cleanup program”?",
+   "options": [
+    "software that prints files",
+    "software that removes unneeded files",
+    "software that paints files",
+    "software that hides files"
+   ],
+   "correctIndex": 1,
+   "back": "software that removes unneeded files",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temporary files”?",
+   "options": [
+    "permanent system files",
+    "user passwords",
+    "files kept for a short time",
+    "driver files"
+   ],
+   "correctIndex": 2,
+   "back": "files kept for a short time",
+   "explanation": "Section 5.3.2.",
+   "difficulty": "medium"
+  }
+ ]
+}

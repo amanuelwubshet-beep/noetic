@@ -1,0 +1,591 @@
+{
+ "summary": "Program flow controls in Python. Program flow control is the order in which code executes. Python flow is regulated by three constructs: sequential (statements run in the order given), branching (conditionals choose between alternatives) and loops (code repeats). Grade 11 covered sequential statements such as declaring variables, printing output and reading input; this unit focuses on conditional and loop flow controls. Activity 6.1 asks learners to discuss the three constructs and connect them with real-world problems.",
+ "keyPoints": [
+  "Three constructs: sequential, branching, loop.",
+  "Sequential: statements run in order.",
+  "Branching: conditionals choose a path.",
+  "Loops: code repeats."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Program flow controls in Python. Program flow control is the order in which code executes. Python flow is regulated by three constructs: sequential (statements run in the order given), branching (conditionals choose between alternatives) and loops (code repeats). Grade 11 covered sequential statements such as declaring variables, printing output and reading input; this unit focuses on conditional and loop flow controls. Activity 6.1 asks learners to discuss the three constructs and connect them with real-world problems."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Program flow control is:",
+   "options": [
+    "the size of the file",
+    "the speed of the printer",
+    "the order in which code executes",
+    "the colour of the screen"
+   ],
+   "correctIndex": 2,
+   "back": "the order in which code executes",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The three constructs that regulate flow in Python are:",
+   "options": [
+    "sequential, branching and loop",
+    "input, output and storage",
+    "variable, constant and list",
+    "screen, mouse and keyboard"
+   ],
+   "correctIndex": 0,
+   "back": "sequential, branching and loop",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sequential flow is:",
+   "options": [
+    "execution skipping all lines",
+    "a simple list of statements run in the order given",
+    "random execution",
+    "execution in reverse"
+   ],
+   "correctIndex": 1,
+   "back": "a simple list of statements run in the order given",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Declaring variables and printing output in Python are:",
+   "options": [
+    "sequential statements",
+    "comments only",
+    "loops only",
+    "branches only"
+   ],
+   "correctIndex": 0,
+   "back": "sequential statements",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "This unit focuses on:",
+   "options": [
+    "conditional and loop flow controls",
+    "sequential statements only",
+    "file management only",
+    "graphics only"
+   ],
+   "correctIndex": 0,
+   "back": "conditional and loop flow controls",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Branching is implemented by:",
+   "options": [
+    "comments",
+    "conditional statements",
+    "for loops only",
+    "print only"
+   ],
+   "correctIndex": 1,
+   "back": "conditional statements",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Loops are implemented by:",
+   "options": [
+    "deleting code",
+    "skipping code",
+    "repeating code blocks",
+    "commenting code"
+   ],
+   "correctIndex": 2,
+   "back": "repeating code blocks",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “construct”?",
+   "options": [
+    "a display colour",
+    "a building block of program logic",
+    "a printer",
+    "a hardware part"
+   ],
+   "correctIndex": 1,
+   "back": "a building block of program logic",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program logic”?",
+   "options": [
+    "the reasoning that controls what the program does",
+    "the paper design",
+    "the screen size",
+    "the keyboard layout"
+   ],
+   "correctIndex": 0,
+   "back": "the reasoning that controls what the program does",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “statement”?",
+   "options": [
+    "a comment",
+    "a picture",
+    "an instruction the interpreter executes",
+    "a font"
+   ],
+   "correctIndex": 2,
+   "back": "an instruction the interpreter executes",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 6.1 asks: in what order do instructions execute?",
+   "options": [
+    "from bottom to top always",
+    "from top to bottom unless flow control changes it",
+    "only from the middle",
+    "randomly"
+   ],
+   "correctIndex": 1,
+   "back": "from top to bottom unless flow control changes it",
+   "explanation": "Brainstorming 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A real-world example of branching is:",
+   "options": [
+    "repeating forever with no purpose",
+    "always doing the same step",
+    "printing a list only",
+    "choosing an action depending on a condition"
+   ],
+   "correctIndex": 3,
+   "back": "choosing an action depending on a condition",
+   "explanation": "Activity 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A real-world example of a loop is:",
+   "options": [
+    "repeating a status check for each student",
+    "choosing at random",
+    "never doing anything",
+    "doing a task once only"
+   ],
+   "correctIndex": 0,
+   "back": "repeating a status check for each student",
+   "explanation": "Activity 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “control flow”?",
+   "options": [
+    "a screen setting",
+    "the order in which statements are executed",
+    "a hardware switch",
+    "a cable type"
+   ],
+   "correctIndex": 1,
+   "back": "the order in which statements are executed",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “execution”?",
+   "options": [
+    "deleting the code",
+    "hiding the code",
+    "printing the code",
+    "running the code"
+   ],
+   "correctIndex": 3,
+   "back": "running the code",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “condition”?",
+   "options": [
+    "a colour name",
+    "a number of pages",
+    "a test that is true or false",
+    "a file size"
+   ],
+   "correctIndex": 2,
+   "back": "a test that is true or false",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “iteration”?",
+   "options": [
+    "hiding a block",
+    "deleting a block",
+    "printing a block",
+    "repeating a block of statements"
+   ],
+   "correctIndex": 3,
+   "back": "repeating a block of statements",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “branch”?",
+   "options": [
+    "a network switch",
+    "one path of execution chosen by a condition",
+    "a printer tray",
+    "a tree part only"
+   ],
+   "correctIndex": 1,
+   "back": "one path of execution chosen by a condition",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interpreter”?",
+   "options": [
+    "a printer driver",
+    "a program that executes Python statements",
+    "a monitor cable",
+    "a game"
+   ],
+   "correctIndex": 1,
+   "back": "a program that executes Python statements",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “real-world problem”?",
+   "options": [
+    "an empty file",
+    "a fictional colour",
+    "a blank page",
+    "a situation solved with a program"
+   ],
+   "correctIndex": 3,
+   "back": "a situation solved with a program",
+   "explanation": "Activity 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sequential statements run in the order given.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Branching is one of the three constructs.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loops are used to repeat code.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Declaring variables is a loop construct.",
+   "back": "False",
+   "explanation": "It is a sequential statement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "This unit focuses on sequential statements only.",
+   "back": "False",
+   "explanation": "It focuses on conditionals and loops.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A program always runs each line exactly once.",
+   "back": "False",
+   "explanation": "Loops and branches change this.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Flow control decides which code runs.",
+   "back": "True",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Real-world problems can use all three constructs.",
+   "back": "True",
+   "explanation": "Activity 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The three constructs are sequential, branching and ______.",
+   "back": "loop",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Program flow control is the order in which code ______.",
+   "back": "executes",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Conditionals are a form of ______ flow control.",
+   "back": "branching",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Repeated code is handled by ______.",
+   "back": "loops",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three constructs regulating Python flow.",
+   "back": "sequential, branching, loop.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a real-world example that needs branching.",
+   "back": "choosing an action based on an input (any valid example).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are loops useful?",
+   "back": "they automate repeated tasks.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sequential construct?",
+   "back": "statements executed in the order given.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a branching construct?",
+   "back": "code that chooses a path based on a condition.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a loop construct?",
+   "back": "code that repeats a block of statements.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sequential flow” in a shopping list?",
+   "options": [
+    "items handled only once in total",
+    "items handled never",
+    "items handled one after another",
+    "items handled at random"
+   ],
+   "correctIndex": 2,
+   "back": "items handled one after another",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT one of the three constructs?",
+   "options": [
+    "sequential",
+    "branching",
+    "printing",
+    "loop"
+   ],
+   "correctIndex": 2,
+   "back": "printing",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Grade 11 sequential statements include:",
+   "options": [
+    "reading input from the keyboard",
+    "only branching",
+    "only loops",
+    "only comments"
+   ],
+   "correctIndex": 0,
+   "back": "reading input from the keyboard",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The three constructs together allow:",
+   "options": [
+    "only one line of code",
+    "most programs to be built",
+    "only pictures",
+    "no programs to run"
+   ],
+   "correctIndex": 1,
+   "back": "most programs to be built",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “control structure” in Python?",
+   "options": [
+    "a statement that governs flow",
+    "a font style",
+    "a printer part",
+    "a picture frame"
+   ],
+   "correctIndex": 0,
+   "back": "a statement that governs flow",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “program design”?",
+   "options": [
+    "planning how instructions are arranged",
+    "choosing screen sizes",
+    "choosing paint colours",
+    "choosing fonts"
+   ],
+   "correctIndex": 0,
+   "back": "planning how instructions are arranged",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decision”?",
+   "options": [
+    "screen choice",
+    "random guess",
+    "choice made from a condition",
+    "paper cut"
+   ],
+   "correctIndex": 2,
+   "back": "choice made from a condition",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “repetition”?",
+   "options": [
+    "doing the same action several times",
+    "doing a new action each line",
+    "deleting code",
+    "doing nothing"
+   ],
+   "correctIndex": 0,
+   "back": "doing the same action several times",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sequence of steps”?",
+   "options": [
+    "ordered list of actions",
+    "a random set",
+    "an empty set",
+    "a hidden set"
+   ],
+   "correctIndex": 0,
+   "back": "ordered list of actions",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “flow chart”?",
+   "options": [
+    "a map of a town",
+    "a table of prices",
+    "a photo of a room",
+    "a diagram showing program flow"
+   ],
+   "correctIndex": 3,
+   "back": "a diagram showing program flow",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “terminating a loop”?",
+   "options": [
+    "stopping repetition when a condition is met",
+    "saving the loop",
+    "starting a new program",
+    "printing the loop"
+   ],
+   "correctIndex": 0,
+   "back": "stopping repetition when a condition is met",
+   "explanation": "Section 6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which construct repeats statements?",
+   "options": [
+    "comment",
+    "sequential",
+    "branching",
+    "loop"
+   ],
+   "correctIndex": 3,
+   "back": "loop",
+   "explanation": "Section 6.1.",
+   "difficulty": "easy"
+  }
+ ]
+}

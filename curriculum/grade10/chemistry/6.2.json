@@ -1,0 +1,558 @@
+{
+ "summary": "Hydrocarbons contain only carbon and hydrogen. Alkanes (CₙH₂ₙ₊₂) are saturated hydrocarbons with only single bonds. They form a homologous series in which each member differs by a CH₂ unit and shows similar chemistry and trends in physical properties. Hydrocarbons are aliphatic (fat-like, including alkanes, alkenes and alkynes) or aromatic (low H:C ratio, e.g. benzene, C₆H₆, H:C = 1).",
+ "keyPoints": [
+  "Hydrocarbons: only C and H.",
+  "Alkanes: saturated, CₙH₂ₙ₊₂.",
+  "Homologous series: constant CH₂ difference.",
+  "Aromatic: low H:C ratio (benzene)."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Introduction to hydrocarbons and the alkane family."
+  },
+  {
+   "heading": "Classification",
+   "body": "Aliphatic hydrocarbons are fat-like (alkanes, alkenes, alkynes and derivatives). Aromatic hydrocarbons have a low hydrogen-to-carbon ratio (benzene C₆H₆ has ratio 1)."
+  },
+  {
+   "heading": "Saturated and unsaturated",
+   "body": "Alkanes contain only single bonds and the maximum number of hydrogens (each carbon forms four bonds). Alkenes and alkynes contain multiple bonds and are unsaturated."
+  },
+  {
+   "heading": "Homologous series",
+   "body": "Each alkane differs from the next by one –CH₂– unit. Members have a general formula, show trends in physical properties and similar reactivity. The first members are methane, ethane, propane, butane, pentane, hexane and so on."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking alkanes contain double bonds. 2. Calling benzene an alkane. 3. Forgetting that the general formula gives the molecular formula for any member."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A hydrocarbon contains:",
+   "options": [
+    "Only metals",
+    "Hydrogen and nitrogen only",
+    "Only carbon and hydrogen",
+    "Carbon and oxygen"
+   ],
+   "correctIndex": 2,
+   "back": "Only carbon and hydrogen",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A saturated hydrocarbon contains:",
+   "options": [
+    "Only ions",
+    "Only single bonds",
+    "At least one double bond",
+    "At least one triple bond"
+   ],
+   "correctIndex": 1,
+   "back": "Only single bonds",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The general formula of alkanes is:",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙHₙ",
+    "CₙH₂ₙ₋₂"
+   ],
+   "correctIndex": 0,
+   "back": "CₙH₂ₙ₊₂",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes are also called:",
+   "options": [
+    "Alcohols",
+    "Olefins",
+    "Aromatics",
+    "Paraffins"
+   ],
+   "correctIndex": 3,
+   "back": "Paraffins",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Aliphatic hydrocarbons are described as:",
+   "options": [
+    "Ring-shaped only",
+    "Metallic",
+    "Ionic",
+    "Fat-like"
+   ],
+   "correctIndex": 3,
+   "back": "Fat-like",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Benzene is classed as:",
+   "options": [
+    "An alkane",
+    "An alkyne",
+    "An aromatic hydrocarbon",
+    "An alkene"
+   ],
+   "correctIndex": 2,
+   "back": "An aromatic hydrocarbon",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The H:C ratio of benzene is:",
+   "options": [
+    "4",
+    "0.5",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane has how many single bonds?",
+   "options": [
+    "Three",
+    "Two",
+    "Six",
+    "Four"
+   ],
+   "correctIndex": 3,
+   "back": "Four",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular formula of propane is:",
+   "options": [
+    "C₃H₁₀",
+    "C₃H₆",
+    "C₂H₆",
+    "C₃H₈"
+   ],
+   "correctIndex": 3,
+   "back": "C₃H₈",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular formula of octane is:",
+   "options": [
+    "C₈H₁₈",
+    "C₈H₁₆",
+    "C₆H₁₄",
+    "C₈H₁₀"
+   ],
+   "correctIndex": 0,
+   "back": "C₈H₁₈",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A homologous series is:",
+   "options": [
+    "A set of ions",
+    "A random group",
+    "A series where each member differs by a CH₂ unit",
+    "A set of metals"
+   ],
+   "correctIndex": 2,
+   "back": "A series where each member differs by a CH₂ unit",
+   "explanation": "Section 6.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkane members differ from each other by:",
+   "options": [
+    "A –OH group",
+    "A C=C bond",
+    "A –CH₂– group",
+    "A metal ion"
+   ],
+   "correctIndex": 2,
+   "back": "A –CH₂– group",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The alkane with 10 carbons is:",
+   "options": [
+    "Heptane",
+    "Nonane",
+    "Decane",
+    "Octane"
+   ],
+   "correctIndex": 2,
+   "back": "Decane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes are saturated.",
+   "back": "True",
+   "explanation": "Single bonds only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkenes are saturated.",
+   "back": "False",
+   "explanation": "They contain a double bond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Benzene is an aliphatic hydrocarbon.",
+   "back": "False",
+   "explanation": "It is aromatic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alkanes have the general formula ______.",
+   "back": "CₙH₂ₙ₊₂",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hydrocarbons contain only carbon and ______.",
+   "back": "hydrogen",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define saturated hydrocarbon.",
+   "back": "A hydrocarbon containing only single bonds, so it holds the maximum number of hydrogens.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define homologous series.",
+   "back": "A series of compounds in which each member differs from the next by a constant unit (CH₂).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the molecular formula of pentane.",
+   "back": "C₅H₁₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a paraffin?",
+   "back": "An alkane (little affinity).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an aromatic hydrocarbon?",
+   "back": "A hydrocarbon with a low H:C ratio, such as benzene.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the H:C ratio of benzene?",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a homologue?",
+   "back": "A member of a homologous series.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molecular formula of hexane?",
+   "back": "C₆H₁₄.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a saturated compound?",
+   "options": [
+    "Ethane",
+    "Benzene",
+    "Ethene",
+    "Ethyne"
+   ],
+   "correctIndex": 0,
+   "back": "Ethane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hydrocarbon is unsaturated?",
+   "options": [
+    "Methane",
+    "Propane",
+    "Butane",
+    "Ethyne"
+   ],
+   "correctIndex": 3,
+   "back": "Ethyne",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Compounds with multiple bonds include:",
+   "options": [
+    "Ketones only",
+    "Alcohols only",
+    "Alkenes and alkynes",
+    "Alkanes only"
+   ],
+   "correctIndex": 2,
+   "back": "Alkenes and alkynes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The name “homologous” means:",
+   "options": [
+    "Similar in structure with a constant difference",
+    "Random",
+    "Opposite",
+    "Ionic"
+   ],
+   "correctIndex": 0,
+   "back": "Similar in structure with a constant difference",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane has 7 carbon atoms?",
+   "options": [
+    "Octane",
+    "Nonane",
+    "Hexane",
+    "Heptane"
+   ],
+   "correctIndex": 3,
+   "back": "Heptane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane has 9 carbon atoms?",
+   "options": [
+    "Decane",
+    "Nonane",
+    "Octane",
+    "Heptane"
+   ],
+   "correctIndex": 1,
+   "back": "Nonane",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a homologue of propane?",
+   "options": [
+    "Benzene",
+    "Ethanol",
+    "Ethene",
+    "Butane"
+   ],
+   "correctIndex": 3,
+   "back": "Butane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each alkane differs from the next by a CH₂ unit.",
+   "back": "True",
+   "explanation": "Section 6.2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methane is an aromatic hydrocarbon.",
+   "back": "False",
+   "explanation": "It is an aliphatic alkane.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The molecular formula of ethane is C₂H₆.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Butane has the molecular formula C₄H₁₀ and pentane has ______.",
+   "back": "C₅H₁₂",
+   "explanation": "Section 6.2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are alkanes called aliphatic?",
+   "back": "They are fat-like hydrocarbons in the aliphatic class.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare saturated and unsaturated hydrocarbons in one sentence.",
+   "back": "Saturated hydrocarbons have only single bonds; unsaturated ones have at least one double or triple bond.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alicyclic hydrocarbon?",
+   "back": "A ring-shaped aliphatic hydrocarbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molecular formula of octane?",
+   "back": "C₈H₁₈.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a homologous series?",
+   "back": "Series with a constant CH₂ difference.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a saturated hydrocarbon?",
+   "back": "One with only single bonds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the general formula of alkenes?",
+   "back": "CₙH₂ₙ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alkane is commonly used as a fuel gas?",
+   "options": [
+    "Benzene",
+    "Ethanol",
+    "Methane",
+    "Ethene"
+   ],
+   "correctIndex": 2,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alkanes contain how many functional groups?",
+   "options": [
+    "Three",
+    "One",
+    "Two",
+    "None"
+   ],
+   "correctIndex": 3,
+   "back": "None",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The major component of natural gas is:",
+   "options": [
+    "Propane",
+    "Methane",
+    "Hexane",
+    "Octane"
+   ],
+   "correctIndex": 1,
+   "back": "Methane",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Petroleum is mainly a mixture of:",
+   "options": [
+    "Gases only",
+    "Hydrocarbons rich in alkanes",
+    "Salts",
+    "Metals"
+   ],
+   "correctIndex": 1,
+   "back": "Hydrocarbons rich in alkanes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an unsaturated hydrocarbon?",
+   "options": [
+    "Pentane",
+    "Propene",
+    "Propane",
+    "Hexane"
+   ],
+   "correctIndex": 1,
+   "back": "Propene",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alkanes have a functional group.",
+   "back": "False",
+   "explanation": "They have none.",
+   "difficulty": "easy"
+  }
+ ]
+}

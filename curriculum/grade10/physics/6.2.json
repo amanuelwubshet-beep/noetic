@@ -1,0 +1,567 @@
+{
+ "summary": "The electromagnetic spectrum runs from radio waves (lowest energy, longest wavelength) through microwaves, infrared, visible light, ultraviolet, X-rays to gamma rays (highest energy, shortest wavelength). Each region has characteristic uses and hazards: microwaves heat food, UV sterilizes and causes sunburn, X-rays and gamma rays are penetrating and damage cells.",
+ "keyPoints": [
+  "Spectrum order: radio, microwave, infrared, visible, UV, X-ray, gamma.",
+  "Higher frequency means higher energy and shorter wavelength.",
+  "Each region has uses and hazards.",
+  "Ozone layer absorbs most UV from the Sun."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Radio waves, microwaves, light and X-rays are all the same kind of wave, differing only in frequency and wavelength. This section surveys the full range, gives typical sources and uses for each, and points out the hazards. The spectrum connects communication, medicine, cooking and astronomy."
+  },
+  {
+   "heading": "The spectrum in order",
+   "body": "From the lowest frequency (longest wavelength) to the highest (shortest wavelength):\nradio waves → microwaves → infrared → visible light → ultraviolet → X-rays → gamma rays.\n\nGamma rays have the highest energy and are the most penetrating, while radio waves have the lowest energy and are the least penetrating. Energy rises with frequency, which is why the short-wavelength end is the most dangerous."
+  },
+  {
+   "heading": "Radio waves",
+   "body": "Radio waves are produced by transmitters, and also by stars, sparks and lightning (which is why a radio crackles in a thunderstorm). They range from about 500 kHz to about 1000 MHz in frequency, with wavelengths from about 1 m to thousands of metres. Uses include police radio, military aircraft communication and television. Large doses are believed to be harmful, and the text mentions possible links with cancer and leukaemia."
+  },
+  {
+   "heading": "Microwaves",
+   "body": "Microwaves are extremely high-frequency radio waves, with wavelengths of a few centimetres. A mobile phone makes microwaves with a transmitter chip and an antenna; a microwave oven uses a magnetron. Microwaves make water and fat molecules vibrate, which heats food.\n\nUses: mobile phones, traffic speed cameras, radar for aircraft, ships and weather forecasting. Hazards: prolonged exposure can cause cataracts (clouding of the eye lens), and holding a phone near the head exposes the brain to microwaves, so keep calls short. Workers on aircraft carrier decks wear suits that reflect the powerful radar microwaves."
+  },
+  {
+   "heading": "Infrared",
+   "body": "Infrared waves are emitted by warm bodies and are felt as heat. They are used in remote controls and thermal imaging. Most of the Sun’s energy reaching Earth, together with visible light, is in the infrared and visible range (about 92%)."
+  },
+  {
+   "heading": "Visible light",
+   "body": "Visible light is the narrow band that the eye detects, from red (longest wavelength) to violet (shortest). Figure 6.3 shows the visible spectrum. Visible light is the part of the spectrum we use to see."
+  },
+  {
+   "heading": "Ultraviolet",
+   "body": "Ultraviolet rays have wavelengths from about 400 nm down to 0.6 nm. They are produced by special lamps and by very hot bodies, and the Sun is a major source. Most UV from the Sun is absorbed by the ozone layer at about 40 to 50 km altitude.\n\nUses: sun tanning, detecting forged bank notes, hardening dental fillings, the glow of clothes in discos, invisible security markings, sterilizing hospital equipment and food, and helping the body produce vitamin D to treat deficiency. Excess UV causes sunburn and skin damage."
+  },
+  {
+   "heading": "X-rays and gamma rays",
+   "body": "X-rays and gamma rays are the most energetic, shortest-wavelength parts of the spectrum. Gamma rays are emitted by radioactive substances and are used in medicine to image and treat, in industry to trace materials in pipes (with tracer substances), and to sterilize food (irradiated food keeps fresh longer) and medical equipment. They damage cells, which is why they can be used to kill cancer cells but also why they can cause cancer when cells are damaged."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking that a higher wavelength means a higher energy. It is the opposite: higher frequency gives higher energy.\n2. Confusing microwaves (radio waves) with microwave radiation from a heater, which is different.\n3. Thinking UV is harmless because it is invisible.\n4. Forgetting that gamma rays are both useful and dangerous.\n5. Assuming the spectrum changes speed in vacuum: all EM waves travel at the same speed."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which EM wave has the lowest frequency?",
+   "options": [
+    "X-rays",
+    "Visible light",
+    "Radio waves",
+    "Gamma rays"
+   ],
+   "correctIndex": 2,
+   "back": "Radio waves",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which EM wave has the highest energy?",
+   "options": [
+    "Gamma rays",
+    "Microwaves",
+    "Infrared",
+    "Radio waves"
+   ],
+   "correctIndex": 0,
+   "back": "Gamma rays",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which EM wave is the most penetrating?",
+   "options": [
+    "Radio waves",
+    "Gamma rays",
+    "Visible light",
+    "Infrared"
+   ],
+   "correctIndex": 1,
+   "back": "Gamma rays",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The EM spectrum includes:",
+   "options": [
+    "Radio, microwaves, infrared, visible, ultraviolet, X-rays and gamma rays",
+    "Only visible light",
+    "Only radio",
+    "Only sound"
+   ],
+   "correctIndex": 0,
+   "back": "Radio, microwaves, infrared, visible, ultraviolet, X-rays and gamma rays",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radio waves range in frequency from about:",
+   "options": [
+    "1 Hz to 10 Hz",
+    "10¹⁵ Hz to 10¹⁶ Hz",
+    "1 GHz to 1000 GHz",
+    "500 kHz to about 1000 MHz"
+   ],
+   "correctIndex": 3,
+   "back": "500 kHz to about 1000 MHz",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Radio waves have wavelengths of about:",
+   "options": [
+    "1 m to thousands of metres",
+    "1 mm only",
+    "1 μm only",
+    "1 nm only"
+   ],
+   "correctIndex": 0,
+   "back": "1 m to thousands of metres",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radio waves are used mainly for:",
+   "options": [
+    "Sterilization",
+    "Communications, including police radio and TV",
+    "Cooking food",
+    "Seeing objects"
+   ],
+   "correctIndex": 1,
+   "back": "Communications, including police radio and TV",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Microwaves are:",
+   "options": [
+    "Extremely high-frequency radio waves",
+    "Gamma rays",
+    "Visible light",
+    "Ultraviolet"
+   ],
+   "correctIndex": 0,
+   "back": "Extremely high-frequency radio waves",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A microwave oven produces microwaves with a:",
+   "options": [
+    "Magnetron",
+    "Lens",
+    "Prism",
+    "Battery"
+   ],
+   "correctIndex": 0,
+   "back": "Magnetron",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Microwaves cook food because they make water and fat molecules:",
+   "options": [
+    "Glow",
+    "Melt the glass",
+    "Freeze",
+    "Vibrate and heat up"
+   ],
+   "correctIndex": 3,
+   "back": "Vibrate and heat up",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Microwaves are used by:",
+   "options": [
+    "Only bakeries",
+    "Only glass factories",
+    "Mobile phones, traffic speed cameras and radar",
+    "Only fish farms"
+   ],
+   "correctIndex": 2,
+   "back": "Mobile phones, traffic speed cameras and radar",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Prolonged exposure to microwaves is known to cause:",
+   "options": [
+    "Hair loss",
+    "Sneezing",
+    "Cataracts",
+    "Toothache"
+   ],
+   "correctIndex": 2,
+   "back": "Cataracts",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infrared waves are emitted by:",
+   "options": [
+    "Only lamps",
+    "Warm bodies such as the human body",
+    "Only stars",
+    "Only lightning"
+   ],
+   "correctIndex": 1,
+   "back": "Warm bodies such as the human body",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Infrared waves are used in:",
+   "options": [
+    "Cooking food only",
+    "Radio broadcasting only",
+    "Remote controls and thermal imaging",
+    "Sterilizing surgical tools only"
+   ],
+   "correctIndex": 2,
+   "back": "Remote controls and thermal imaging",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ultraviolet waves have wavelengths from about:",
+   "options": [
+    "1 m to 1000 m",
+    "1 mm to 1 cm",
+    "1 μm to 10 μm",
+    "400 nm down to 0.6 nm"
+   ],
+   "correctIndex": 3,
+   "back": "400 nm down to 0.6 nm",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Most UV from the Sun is absorbed by:",
+   "options": [
+    "Clouds only",
+    "The ocean",
+    "The ozone layer",
+    "The soil"
+   ],
+   "correctIndex": 2,
+   "back": "The ozone layer",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ozone layer is at an altitude of about:",
+   "options": [
+    "40 to 50 km",
+    "1 to 2 km",
+    "400 km",
+    "4000 km"
+   ],
+   "correctIndex": 0,
+   "back": "40 to 50 km",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "UV rays can be used to detect:",
+   "options": [
+    "Sound waves",
+    "Forged bank notes",
+    "Magnetism",
+    "Heat only"
+   ],
+   "correctIndex": 1,
+   "back": "Forged bank notes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "UV light helps the body produce:",
+   "options": [
+    "Vitamin C",
+    "Iron",
+    "Vitamin D",
+    "Calcium only"
+   ],
+   "correctIndex": 2,
+   "back": "Vitamin D",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "X-rays have wavelengths:",
+   "options": [
+    "Equal to visible light",
+    "Shorter than UV and higher in energy",
+    "Zero",
+    "Longer than radio waves"
+   ],
+   "correctIndex": 1,
+   "back": "Shorter than UV and higher in energy",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Gamma rays cause:",
+   "options": [
+    "Cell damage and can cause cancer",
+    "Only sunburn",
+    "Only warmth",
+    "Only sound"
+   ],
+   "correctIndex": 0,
+   "back": "Cell damage and can cause cancer",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gamma rays are used to:",
+   "options": [
+    "Make sound",
+    "Cook pasta",
+    "Power radios",
+    "Sterilize food and medical equipment"
+   ],
+   "correctIndex": 3,
+   "back": "Sterilize food and medical equipment",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radioactive tracer substances are used in industry to:",
+   "options": [
+    "Measure sound",
+    "Detect where materials flow in pipes",
+    "Heat the pipes",
+    "Cool the machines"
+   ],
+   "correctIndex": 1,
+   "back": "Detect where materials flow in pipes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A key concept of the EM spectrum is that the types differ in:",
+   "options": [
+    "Frequency and wavelength",
+    "Colour only",
+    "Mass",
+    "Speed in vacuum"
+   ],
+   "correctIndex": 0,
+   "back": "Frequency and wavelength",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gamma rays have the highest energy in the spectrum.",
+   "back": "True",
+   "explanation": "Section 6.2 key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radio waves have the lowest energy in the spectrum.",
+   "back": "True",
+   "explanation": "Section 6.2 key concept.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microwaves are high-frequency radio waves.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ultraviolet rays are absorbed by the ozone layer.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Large doses of radio waves are believed to be harmless.",
+   "back": "False",
+   "explanation": "The text says large doses may cause disorders.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infrared waves are emitted by warm bodies.",
+   "back": "True",
+   "explanation": "Section 6.2 text.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "X-rays have lower energy than radio waves.",
+   "back": "False",
+   "explanation": "They have higher energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "UV is used to sterilize surgical equipment.",
+   "back": "True",
+   "explanation": "Section 6.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The EM spectrum includes radio, microwaves, infrared, visible, ultraviolet, ______ and gamma rays.",
+   "back": "X-rays",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The most penetrating EM wave is the ______ ray.",
+   "back": "gamma",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Microwave ovens use a ______ to produce microwaves.",
+   "back": "magnetron",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ultraviolet rays are absorbed in the ______ layer.",
+   "back": "ozone",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ultraviolet light helps the body produce ______.",
+   "back": "vitamin D",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gamma rays are used to ______ food.",
+   "back": "sterilize",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Radio waves have frequencies from about 500 kHz to about ______ MHz.",
+   "back": "1000",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Microwaves cause water and fat molecules to ______ and heat up.",
+   "back": "vibrate",
+   "explanation": "Section 6.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Order the EM spectrum from lowest to highest frequency.",
+   "back": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are microwaves used to cook food?",
+   "back": "They make water and fat molecules vibrate, which heats the food.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the ozone layer matter for UV?",
+   "back": "It absorbs most of the UV from the Sun, protecting the surface.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two uses of UV light.",
+   "back": "Detecting forged notes, sterilizing equipment, or producing vitamin D (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What precaution does the text give about microwaves and eyes?",
+   "back": "Avoid pressing your face against the microwave oven door, because prolonged exposure can cause cataracts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name the highest-energy EM wave.",
+   "back": "Gamma rays.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Name the lowest-energy EM wave.",
+   "back": "Radio waves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are microwaves?",
+   "back": "Extremely high-frequency radio waves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What absorbs most UV from the Sun?",
+   "back": "The ozone layer.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What do gamma rays do to food?",
+   "back": "Sterilize it so it keeps longer.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

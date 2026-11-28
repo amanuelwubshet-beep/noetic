@@ -1,0 +1,543 @@
+{
+ "summary": "Motion is described from a reference frame. Position is the location relative to a reference point. Distance is the length of the path (a scalar); displacement is the straight-line change in position from start to end, with direction (a vector): Δs = s − s₀.",
+ "keyPoints": [
+  "Distance is a scalar: the length of the path.",
+  "Displacement is a vector: the change in position, with direction.",
+  "Δs = s − s₀ (Equation 2.1).",
+  "Position is measured relative to a reference point.",
+  "A round trip gives zero displacement but a non-zero distance."
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Distance is the total length of the path taken between two positions. Which kind of quantity is it?",
+   "options": [
+    "A vector",
+    "A null vector",
+    "A unit vector",
+    "A scalar"
+   ],
+   "correctIndex": 3,
+   "back": "A scalar",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Displacement is the difference between the initial and final position vectors. Which kind of quantity is it?",
+   "options": [
+    "A vector",
+    "A unit scalar",
+    "A coefficient",
+    "A scalar"
+   ],
+   "correctIndex": 0,
+   "back": "A vector",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 2.1, what does the dashed line represent?",
+   "options": [
+    "The displacement",
+    "The acceleration",
+    "The distance travelled along the path",
+    "The velocity"
+   ],
+   "correctIndex": 2,
+   "back": "The distance travelled along the path",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equation 2.1 defines displacement as:",
+   "options": [
+    "Δs = s − s₀",
+    "Δs = s × s₀",
+    "Δs = s + s₀",
+    "Δs = s₀ − s"
+   ],
+   "correctIndex": 0,
+   "back": "Δs = s − s₀",
+   "explanation": "s₀ is the initial position and s is the final position.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Δs = s − s₀, what does s₀ stand for?",
+   "options": [
+    "The initial position",
+    "The final position",
+    "The speed",
+    "The time taken"
+   ],
+   "correctIndex": 0,
+   "back": "The initial position",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Δs = s − s₀, what does s stand for?",
+   "options": [
+    "The final position",
+    "The average speed",
+    "The mass",
+    "The initial position"
+   ],
+   "correctIndex": 0,
+   "back": "The final position",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object goes 10 m east and then 10 m west, returning to its start. What is its displacement?",
+   "options": [
+    "Zero",
+    "20 m west",
+    "10 m east",
+    "20 m east"
+   ],
+   "correctIndex": 0,
+   "back": "Zero",
+   "explanation": "Displacement depends only on the start and end positions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The same journey gives 20 m of distance. What is the displacement in the example above?",
+   "options": [
+    "Zero",
+    "40 m",
+    "10 m",
+    "20 m"
+   ],
+   "correctIndex": 0,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of statements is correct?",
+   "options": [
+    "Both are scalars",
+    "Distance is a scalar and displacement is a vector",
+    "Both are vectors",
+    "Distance is a vector and displacement is a scalar"
+   ],
+   "correctIndex": 1,
+   "back": "Distance is a scalar and displacement is a vector",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object starts at the origin and reaches a point 5 m east of it. What is its displacement?",
+   "options": [
+    "0 m",
+    "5 m",
+    "10 m west",
+    "5 m east"
+   ],
+   "correctIndex": 3,
+   "back": "5 m east",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Position is defined as:",
+   "options": [
+    "The time of the motion",
+    "The location of an object relative to a reference point",
+    "The speed of the object",
+    "The length of the path"
+   ],
+   "correctIndex": 1,
+   "back": "The location of an object relative to a reference point",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why must a reference frame be chosen before describing position?",
+   "options": [
+    "Position is measured relative to the reference point",
+    "Position is always zero without one",
+    "Distance needs no reference",
+    "Speed depends on the frame only"
+   ],
+   "correctIndex": 0,
+   "back": "Position is measured relative to the reference point",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 2.1 asks you to draw a scale map of your home and school area in order to:",
+   "options": [
+    "Find the speed of light",
+    "Measure your mass",
+    "Find displacement and estimate distance",
+    "Count buildings"
+   ],
+   "correctIndex": 2,
+   "back": "Find displacement and estimate distance",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 2.2 asks you to walk between opposite corners of a classroom along its sides. What do you compare?",
+   "options": [
+    "Temperature and time",
+    "Speed and colour",
+    "Distance covered and magnitude of displacement",
+    "Mass and volume"
+   ],
+   "correctIndex": 2,
+   "back": "Distance covered and magnitude of displacement",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is always greater than or equal to the magnitude of the displacement?",
+   "options": [
+    "The initial position",
+    "The distance travelled",
+    "The displacement",
+    "The reference point"
+   ],
+   "correctIndex": 1,
+   "back": "The distance travelled",
+   "explanation": "The path length is at least the straight-line distance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If an object returns to its starting point, the distance travelled is:",
+   "options": [
+    "Zero",
+    "Negative",
+    "Greater than zero",
+    "Equal to the displacement"
+   ],
+   "correctIndex": 2,
+   "back": "Greater than zero",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 2.2 asks for the difference between distance and displacement. Which statement is best?",
+   "options": [
+    "Distance is a vector; displacement is a scalar",
+    "They are the same thing",
+    "Displacement is always larger than distance",
+    "Distance is the path length; displacement is the straight-line change in position"
+   ],
+   "correctIndex": 3,
+   "back": "Distance is the path length; displacement is the straight-line change in position",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body travels 15 m from A to B, then 20 m at right angles to AB. What is the total distance?",
+   "options": [
+    "25 m",
+    "35 m",
+    "300 m",
+    "5 m"
+   ],
+   "correctIndex": 1,
+   "back": "35 m",
+   "explanation": "Review question 3: 15 + 20 = 35 m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For the path in the previous question, the displacement is:",
+   "options": [
+    "15 m",
+    "25 m",
+    "20 m",
+    "35 m"
+   ],
+   "correctIndex": 1,
+   "back": "25 m",
+   "explanation": "Review question 3: √(15² + 20²) = 25 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which SI unit is used for displacement?",
+   "options": [
+    "The second",
+    "The metre",
+    "The kilogram",
+    "The kelvin"
+   ],
+   "correctIndex": 1,
+   "back": "The metre",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement is a scalar quantity.",
+   "back": "False",
+   "explanation": "Displacement has magnitude and direction, so it is a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance is a scalar quantity.",
+   "back": "True",
+   "explanation": "Distance has magnitude only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement is the shortest straight-line distance between two positions.",
+   "back": "True",
+   "explanation": "Given in the section.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object can have a non-zero distance and zero displacement.",
+   "back": "True",
+   "explanation": "For example, a round trip.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement depends on the path taken.",
+   "back": "False",
+   "explanation": "It depends only on the initial and final positions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Δs = s − s₀, the value of Δs can be negative.",
+   "back": "True",
+   "explanation": "If the final position is behind the initial position, Δs is negative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Position is measured relative to a chosen reference point.",
+   "back": "True",
+   "explanation": "Section summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance can be negative.",
+   "back": "False",
+   "explanation": "Distance is a length, so it is never negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these describes a reference frame?",
+   "options": [
+    "A unit of time",
+    "A chosen point or system from which position is measured",
+    "The speed of an object",
+    "The length of a path"
+   ],
+   "correctIndex": 1,
+   "back": "A chosen point or system from which position is measured",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define a reference frame.",
+   "back": "The chosen point or system from which position and motion are described.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The distance travelled is always equal to the displacement.",
+   "back": "False",
+   "explanation": "Distance is the path length, so it is usually greater than or equal to the displacement magnitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Distance is a ______ quantity.",
+   "back": "scalar",
+   "explanation": "It has magnitude only.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Displacement is a ______ quantity.",
+   "back": "vector",
+   "explanation": "It has magnitude and direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Displacement is the ______ distance between two positions.",
+   "back": "shortest",
+   "explanation": "Straight-line distance with direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Δs = s − s₀, the symbol s₀ is the ______ position.",
+   "back": "initial",
+   "explanation": "Initial position.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Position is the location of an object compared to a ______ point.",
+   "back": "reference",
+   "explanation": "Section summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Displacement equals the difference between the ______ and initial positions.",
+   "back": "final",
+   "explanation": "Definition in the section.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a round trip, the displacement is ______.",
+   "back": "zero",
+   "explanation": "The final position equals the starting position.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The distance covered along the path is the length of the ______ travelled.",
+   "back": "path",
+   "explanation": "Distance is the total path length.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between position and displacement.",
+   "back": "Position is the location of an object relative to a reference point; displacement is the change in position from the initial to the final position.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the displacement of an object that moves 10 m east and then returns to its start?",
+   "back": "Zero, since the initial and final positions are the same.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A body moves 15 m east then 20 m north. What is its total distance travelled?",
+   "back": "35 m, found by adding the lengths of the two parts of the path.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A body moves 15 m east then 20 m north. What is its displacement magnitude?",
+   "back": "25 m, from √(15² + 20²).",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is distance a scalar and displacement a vector?",
+   "back": "Distance depends only on the length of the path, while displacement also depends on the direction from start to end.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is distance?",
+   "back": "The total length of the path taken between two positions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is displacement?",
+   "back": "The shortest straight-line distance between two positions, with direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Δs in Equation 2.1?",
+   "back": "The displacement, equal to s − s₀.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is position?",
+   "back": "The location of an object compared to a reference point.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Is distance a scalar or vector?",
+   "back": "A scalar.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the SI unit of displacement?",
+   "back": "The metre (m).",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Before studying how fast things move, we need to describe where they are. This section defines position, distance and displacement, explains why they differ, and shows how to calculate displacement from the initial and final positions. These definitions are used in every later section of Unit 2."
+  },
+  {
+   "heading": "Reference frame and position",
+   "body": "Motion is always described relative to something. This \"something\" is a reference frame: a chosen point, object or coordinate system. A passenger is at rest relative to the seat next to them but moving relative to the road.\n\nPosition is the location of an object compared with a chosen reference point. On a straight line, you pick an origin O and a positive direction, then describe each position by a signed number: +5 m is 5 m on the positive side, −5 m is 5 m on the other side."
+  },
+  {
+   "heading": "Distance: a scalar",
+   "body": "Distance is the total length of the path actually travelled from the initial position to the final position. It depends on the route. Walking around a block gives a larger distance than walking straight across it, even though both end at the same place.\n\nBecause distance is a length, it is always zero or positive and has no direction."
+  },
+  {
+   "heading": "Displacement: a vector",
+   "body": "Displacement is the difference between the final position and the initial position. It is the shortest straight-line distance between the two positions, and it points from the start to the end.\n\nFor motion along a line, displacement is written:\n\nΔs = s − s₀  (Equation 2.1)\n\nwhere s₀ is the initial position and s is the final position. Δs can be positive or negative depending on the direction of the change. Displacement depends only on the start and end points, not on the route."
+  },
+  {
+   "heading": "Distance and displacement compared",
+   "body": "Figure 2.1 shows the two quantities: the dashed line is the distance along the path, and the straight arrow from start to end is the displacement. The displacement is never longer than the distance, and they are equal only when the object moves in a straight line without turning back.\n\nExample: an object goes 10 m East and then 10 m West. Its distance is 20 m. Its displacement is zero, because it ends where it started.\n\nReview question 3 gives a path with two legs at right angles: 15 m, then 20 m at right angles. The total distance is 35 m. The displacement is √(15² + 20²) = 25 m, which is less than 35 m, as expected."
+  },
+  {
+   "heading": "Activity 2.1 and Activity 2.2",
+   "body": "Activity 2.1 asks you to draw a scale map of your home and school area. Measure the straight-line distance on the map, convert it to real length using the scale, and compare with the length of the route you actually walk. The two lengths differ, which is the difference between displacement and distance.\n\nActivity 2.2 has you walk along two sides of a classroom from one corner to the opposite corner. You walk the length of the two sides (distance) but the displacement is the diagonal."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Treating distance as a vector. Distance has no direction.\n2. Writing Δs = s₀ − s. The order matters: final minus initial.\n3. Thinking displacement is the same as distance for any motion. It is only equal along a straight line in one direction.\n4. Saying an object that returns to the start has a non-zero displacement."
+  },
+  {
+   "heading": "Why it matters",
+   "body": "Displacement is the starting point for velocity (change in displacement over time, Section 2.2) and for acceleration (change in velocity, Section 2.3). Without a clear idea of position and displacement, the later equations of motion cannot be applied correctly."
+  }
+ ]
+}

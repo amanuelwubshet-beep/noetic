@@ -1,0 +1,591 @@
+{
+ "summary": "Relation between exponential and logarithmic functions. y = 2ˣ and y = log₂ x are inverses: they swap domain and range, and their graphs are reflections in the line y = x. For y = aˣ with a > 1: domain is all real numbers and range is positive reals; for y = log_a x: domain is x > 0 and range is all real numbers. The x-axis is the horizontal asymptote of y = aˣ; the y-axis is the vertical asymptote of y = log_a x. Values from the table: (0, 1) on y = 2ˣ corresponds to (1, 0) on y = log₂ x; (3, 8) corresponds to (8, 3).",
+ "keyPoints": [
+  "y = aˣ and y = log_a x are inverses.",
+  "Domain and range are swapped.",
+  "Graphs reflect in y = x.",
+  "x-axis is the asymptote of aˣ; y-axis is the asymptote of log_a x."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Relation between exponential and logarithmic functions. y = 2ˣ and y = log₂ x are inverses: they swap domain and range, and their graphs are reflections in the line y = x. For y = aˣ with a > 1: domain is all real numbers and range is positive reals; for y = log_a x: domain is x > 0 and range is all real numbers. The x-axis is the horizontal asymptote of y = aˣ; the y-axis is the vertical asymptote of y = log_a x. Values from the table: (0, 1) on y = 2ˣ corresponds to (1, 0) on y = log₂ x; (3, 8) corresponds to (8, 3)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The functions y = aˣ and y = log_a x (a > 1) are:",
+   "options": [
+    "the same function",
+    "unrelated",
+    "inverses of each other",
+    "both linear"
+   ],
+   "correctIndex": 2,
+   "back": "inverses of each other",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = aˣ is:",
+   "options": [
+    "x > 0",
+    "the domain of log_a x",
+    "the range of y = log_a x",
+    "all integers"
+   ],
+   "correctIndex": 2,
+   "back": "the range of y = log_a x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = aˣ is:",
+   "options": [
+    "the domain of y = log_a x",
+    "integers",
+    "the range of log_a x",
+    "all real numbers"
+   ],
+   "correctIndex": 0,
+   "back": "the domain of y = log_a x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = log₂ x is the reflection of y = 2ˣ in:",
+   "options": [
+    "the x-axis",
+    "the line y = x",
+    "y = 2",
+    "the y-axis"
+   ],
+   "correctIndex": 1,
+   "back": "the line y = x",
+   "explanation": "Figure 3.19.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (0, 1) on y = 2ˣ corresponds to which point on y = log₂ x?",
+   "options": [
+    "(1, 0)",
+    "(1, 1)",
+    "(0, 1)",
+    "(0, 0)"
+   ],
+   "correctIndex": 0,
+   "back": "(1, 0)",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The point (3, 8) on y = 2ˣ corresponds to:",
+   "options": [
+    "(8, 8)",
+    "(3, 3)",
+    "(8, 3)",
+    "(3, 8)"
+   ],
+   "correctIndex": 2,
+   "back": "(8, 3)",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = log₂ x is:",
+   "options": [
+    "x ≥ 0",
+    "all real numbers",
+    "x < 0",
+    "x > 0"
+   ],
+   "correctIndex": 3,
+   "back": "x > 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = log₂ x is:",
+   "options": [
+    "y ≥ 0",
+    "y ≤ 0",
+    "all real numbers",
+    "positive numbers"
+   ],
+   "correctIndex": 2,
+   "back": "all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The x-axis is the horizontal asymptote of:",
+   "options": [
+    "y = aˣ",
+    "y = log_a x",
+    "y = x",
+    "y = a"
+   ],
+   "correctIndex": 0,
+   "back": "y = aˣ",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-axis is the vertical asymptote of:",
+   "options": [
+    "y = 1",
+    "y = log_a x",
+    "y = aˣ",
+    "y = x"
+   ],
+   "correctIndex": 1,
+   "back": "y = log_a x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = 3ˣ is:",
+   "options": [
+    "g(x) = x/3",
+    "g(x) = log x only",
+    "g(x) = 3x",
+    "g(x) = log₃ x"
+   ],
+   "correctIndex": 3,
+   "back": "g(x) = log₃ x",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Composing f(x) = 2ˣ and g(x) = log₂ x gives:",
+   "options": [
+    "f(x) = x",
+    "g(f(x)) = x",
+    "f(g(x)) = 0",
+    "g(f(x)) = 2"
+   ],
+   "correctIndex": 1,
+   "back": "g(f(x)) = x",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a reflection in y = x?",
+   "options": [
+    "doubling each value",
+    "changing the sign of y",
+    "shifting right by 1",
+    "swapping x and y coordinates"
+   ],
+   "correctIndex": 3,
+   "back": "swapping x and y coordinates",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a > 1, y = log_a x is:",
+   "options": [
+    "a parabola",
+    "constant",
+    "increasing",
+    "decreasing"
+   ],
+   "correctIndex": 2,
+   "back": "increasing",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a > 1, y = aˣ is:",
+   "options": [
+    "constant",
+    "decreasing",
+    "not defined",
+    "increasing"
+   ],
+   "correctIndex": 3,
+   "back": "increasing",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a property of y = aˣ?",
+   "options": [
+    "its domain is all real numbers",
+    "the x-axis is an asymptote",
+    "its graph passes through (0, 1)",
+    "its range includes negative numbers"
+   ],
+   "correctIndex": 3,
+   "back": "its range includes negative numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a property of y = log_a x?",
+   "options": [
+    "it is the inverse of aˣ",
+    "its domain is all real numbers",
+    "its range is all real numbers",
+    "the y-axis is an asymptote"
+   ],
+   "correctIndex": 1,
+   "back": "its domain is all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = 2ˣ and y = log₂ x are inverses.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The domain of y = 2ˣ is all positive numbers.",
+   "back": "False",
+   "explanation": "The domain is all real numbers.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of y = log_a x is a reflection of y = aˣ in y = x.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The range of log_a x is all positive numbers.",
+   "back": "False",
+   "explanation": "The range is all real numbers.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The x-axis is a horizontal asymptote of y = aˣ.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The domain of y = aˣ is the ______ of y = log_a x.",
+   "back": "range",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The line of reflection between y = aˣ and y = log_a x is y = ______.",
+   "back": "x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The domain of log_a x is x ______ 0.",
+   "back": ">",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the domain and range of y = 2ˣ.",
+   "back": "domain all real numbers; range all positive real numbers.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the domain and range of y = log₂ x.",
+   "back": "domain x > 0; range all real numbers.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What reflects y = aˣ to give y = log_a x?",
+   "back": "the line y = x.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Which axis is the asymptote of y = aˣ?",
+   "back": "the x-axis (y = 0).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = 3ˣ is:",
+   "options": [
+    "x ≥ 0",
+    "integers",
+    "x > 0",
+    "all real numbers"
+   ],
+   "correctIndex": 3,
+   "back": "all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = 3ˣ is:",
+   "options": [
+    "y ≥ 1",
+    "integers",
+    "all real numbers",
+    "all positive real numbers"
+   ],
+   "correctIndex": 3,
+   "back": "all positive real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = log₃ x is:",
+   "options": [
+    "x > 0",
+    "x < 0",
+    "x ≥ 0",
+    "all real numbers"
+   ],
+   "correctIndex": 0,
+   "back": "x > 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = log₃ x is:",
+   "options": [
+    "all real numbers",
+    "y ≥ 0",
+    "y ≤ 0",
+    "y > 0"
+   ],
+   "correctIndex": 0,
+   "back": "all real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of g(x) = 4ˣ is:",
+   "options": [
+    "4x",
+    "x/4",
+    "log x only",
+    "log₄ x"
+   ],
+   "correctIndex": 3,
+   "back": "log₄ x",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of h(x) = log₁₀ x is:",
+   "options": [
+    "x/10",
+    "10x",
+    "10ˣ",
+    "log x"
+   ],
+   "correctIndex": 2,
+   "back": "10ˣ",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Does y = log₂ x have a horizontal asymptote?",
+   "options": [
+    "yes, x = 0",
+    "yes, y = 0",
+    "no",
+    "yes, y = 1"
+   ],
+   "correctIndex": 2,
+   "back": "no",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A point on y = log₃ x is (9, 2). The corresponding point on y = 3ˣ is:",
+   "options": [
+    "(9, 2)",
+    "(9, 3)",
+    "(2, 9)",
+    "(2, 3)"
+   ],
+   "correctIndex": 2,
+   "back": "(2, 9)",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mirror line for y = aˣ and y = log_a x is:",
+   "options": [
+    "y = x",
+    "y = 0",
+    "y = a",
+    "x = 0"
+   ],
+   "correctIndex": 0,
+   "back": "y = x",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An asymptote of y = log₁₀ x is:",
+   "options": [
+    "x = 1",
+    "x = 0",
+    "y = 1",
+    "y = 0"
+   ],
+   "correctIndex": 1,
+   "back": "x = 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An asymptote of y = 10ˣ is:",
+   "options": [
+    "y = 0",
+    "x = 0",
+    "x = 10",
+    "y = 10"
+   ],
+   "correctIndex": 0,
+   "back": "y = 0",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of y = log_a x passes through:",
+   "options": [
+    "(a, 0)",
+    "(0, 1)",
+    "(1, 0)",
+    "(0, a)"
+   ],
+   "correctIndex": 2,
+   "back": "(1, 0)",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of y = log₂ (x + 4) is:",
+   "options": [
+    "all real numbers",
+    "x > −4",
+    "x > 4",
+    "x ≥ −4"
+   ],
+   "correctIndex": 1,
+   "back": "x > −4",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = 2ˣ + 3 is:",
+   "options": [
+    "y ≥ 3",
+    "all real numbers",
+    "y > 0",
+    "y > 3"
+   ],
+   "correctIndex": 3,
+   "back": "y > 3",
+   "explanation": "Section 3.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The range of y = log_a x is all real numbers for a > 0, a ≠ 1.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The domain of y = 2ˣ + 3 is all real numbers.",
+   "back": "True",
+   "explanation": "Section 3.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "y = log₂ x is increasing.",
+   "back": "True",
+   "explanation": "Because the base 2 is greater than 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inverse of y = 5ˣ is y = log₅ ______.",
+   "back": "x",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the domain of y = log₂(x − 3).",
+   "back": "x > 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of y = 0.5ˣ is:",
+   "options": [
+    "integers",
+    "all positive real numbers",
+    "y ≥ 1",
+    "all real numbers"
+   ],
+   "correctIndex": 1,
+   "back": "all positive real numbers",
+   "explanation": "Section 3.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of y = log_a x passes through (1, 0).",
+   "back": "True",
+   "explanation": "log_a 1 = 0.",
+   "difficulty": "easy"
+  }
+ ]
+}

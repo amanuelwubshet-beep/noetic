@@ -1,0 +1,572 @@
+{
+ "summary": "A balanced equation gives mole ratios from its coefficients, and the same ratios apply to molecules, moles and masses. For N₂ + 3H₂ → 2NH₃, one mole of N₂ with three moles of H₂ gives two moles of NH₃, which is 28.0 g + 6.0 g → 34.0 g. Stoichiometric problems use these ratios to convert between amounts.",
+ "keyPoints": [
+  "Coefficients = mole ratios.",
+  "Molecular, molar and mass interpretations of one equation.",
+  "Mass-mass and mole-mole problems use the same ratio.",
+  "Steps: balance, convert, use ratio, convert back."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Once an equation is balanced, its coefficients tell you how much of each substance is needed or made. This section shows how to read those ratios and use them."
+  },
+  {
+   "heading": "Three interpretations",
+   "body": "For N₂ + 3H₂ → 2NH₃: molecules, 1 N₂ + 3 H₂ → 2 NH₃; moles, 1 mol N₂ + 3 mol H₂ → 2 mol NH₃; mass, 28.0 g N₂ + 3 × 2.0 g H₂ → 2 × 17.0 g NH₃ (mass check: 28 + 6 = 34 g)."
+  },
+  {
+   "heading": "Mole ratio method",
+   "body": "Convert the given quantity to moles, use the coefficient ratio, and convert the answer to grams or litres as asked. Example: 6 mol H₂ gives 6 × (2/3) = 4 mol NH₃."
+  },
+  {
+   "heading": "Problem types",
+   "body": "Mass-mass and mole-mole problems use the same equation; volume-volume problems apply to gases at the same temperature and pressure; mass-volume problems combine a mass with a gas volume."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using the wrong ratio direction. 2. Using masses directly from coefficients without molar masses. 3. Forgetting to convert between grams and moles. 4. Using an unbalanced equation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The coefficients in a balanced equation give:",
+   "options": [
+    "Mole ratios of reactants and products",
+    "Volume ratios only",
+    "Mass ratios only",
+    "Colour ratios"
+   ],
+   "correctIndex": 0,
+   "back": "Mole ratios of reactants and products",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, the mole ratio of H₂ to NH₃ is:",
+   "options": [
+    "2 : 3",
+    "1 : 2",
+    "3 : 2",
+    "3 : 1"
+   ],
+   "correctIndex": 2,
+   "back": "3 : 2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, the mole ratio of N₂ to NH₃ is:",
+   "options": [
+    "3 : 2",
+    "2 : 1",
+    "1 : 3",
+    "1 : 2"
+   ],
+   "correctIndex": 3,
+   "back": "1 : 2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "1 mol of N₂ reacts with how many moles of H₂?",
+   "options": [
+    "2 mol",
+    "6 mol",
+    "3 mol",
+    "1 mol"
+   ],
+   "correctIndex": 2,
+   "back": "3 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "3 mol of H₂ with 1 mol of N₂ produces how many moles of NH₃?",
+   "options": [
+    "1 mol",
+    "3 mol",
+    "6 mol",
+    "2 mol"
+   ],
+   "correctIndex": 3,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of N₂ used in the ammonia equation (1 mol) is:",
+   "options": [
+    "34.0 g",
+    "2.0 g",
+    "14.0 g",
+    "28.0 g"
+   ],
+   "correctIndex": 3,
+   "back": "28.0 g",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of NH₃ produced from 1 mol of N₂ is:",
+   "options": [
+    "34.0 g",
+    "6.0 g",
+    "17.0 g",
+    "28.0 g"
+   ],
+   "correctIndex": 0,
+   "back": "34.0 g",
+   "explanation": "2 mol NH₃ = 2 × 17 g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass of H₂ needed for 1 mol of N₂ is about:",
+   "options": [
+    "28.0 g",
+    "2.0 g",
+    "3.0 g",
+    "6.0 g"
+   ],
+   "correctIndex": 3,
+   "back": "6.0 g",
+   "explanation": "3 mol × 2.0 g/mol.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In N₂ + 3H₂ → 2NH₃, 3 molecules of H₂ react with:",
+   "options": [
+    "0 molecules",
+    "3 molecules of N₂",
+    "1 molecule of N₂",
+    "2 molecules of N₂"
+   ],
+   "correctIndex": 2,
+   "back": "1 molecule of N₂",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The molecular interpretation of 1 N₂ + 3 H₂ → 2 NH₃ gives:",
+   "options": [
+    "1 molecule of NH₃",
+    "6 molecules of NH₃",
+    "2 molecules of NH₃",
+    "3 molecules of NH₃"
+   ],
+   "correctIndex": 2,
+   "back": "2 molecules of NH₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar interpretation of the same equation is:",
+   "options": [
+    "1 mol N₂ + 3 mol H₂ → 2 mol NH₃",
+    "1 mol NH₃ → 1 mol N₂",
+    "3 mol N₂ → 2 mol H₂",
+    "1 mol N₂ + 3 g H₂ → 2 g NH₃"
+   ],
+   "correctIndex": 0,
+   "back": "1 mol N₂ + 3 mol H₂ → 2 mol NH₃",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass-mass problems are also called:",
+   "options": [
+    "Volume-volume only",
+    "Charge problems",
+    "Density problems",
+    "Mole-mole problems in this section"
+   ],
+   "correctIndex": 3,
+   "back": "Mole-mole problems in this section",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume-volume problems apply to:",
+   "options": [
+    "Solids only",
+    "Gaseous reactants and products at the same conditions",
+    "Solutions only",
+    "Liquids only"
+   ],
+   "correctIndex": 1,
+   "back": "Gaseous reactants and products at the same conditions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass-volume problems link:",
+   "options": [
+    "The mass of one substance to the volume of another gas",
+    "Two temperatures",
+    "Two densities",
+    "Two colours"
+   ],
+   "correctIndex": 0,
+   "back": "The mass of one substance to the volume of another gas",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The molar interpretation of 2H₂ + O₂ → 2H₂O gives:",
+   "options": [
+    "4 mol H₂ → 2 mol O₂",
+    "2 mol H₂ + 2 mol O₂ → 1 mol H₂O",
+    "2 mol H₂ + 1 mol O₂ → 2 mol H₂O",
+    "1 mol H₂ + 1 mol O₂ → 2 mol H₂O"
+   ],
+   "correctIndex": 2,
+   "back": "2 mol H₂ + 1 mol O₂ → 2 mol H₂O",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the mole ratio 3:2 for H₂ to NH₃, 6 mol of H₂ gives how many moles of NH₃?",
+   "options": [
+    "9 mol",
+    "6 mol",
+    "2 mol",
+    "4 mol"
+   ],
+   "correctIndex": 3,
+   "back": "4 mol",
+   "explanation": "6 × 2/3 = 4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the mole ratio 1:2 for N₂ to NH₃, 0.5 mol of N₂ gives how many moles of NH₃?",
+   "options": [
+    "0.5 mol",
+    "2 mol",
+    "0.25 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To find the mass of product from a mole ratio, you convert moles to mass using:",
+   "options": [
+    "Avogadro’s number",
+    "Density",
+    "Molar mass",
+    "Volume"
+   ],
+   "correctIndex": 2,
+   "back": "Molar mass",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The steps of a stoichiometric problem are:",
+   "options": [
+    "Measure, guess, and report",
+    "Count, add, and stop",
+    "Heat, cool, and weigh",
+    "Balance, convert given to moles, use ratio, convert to requested unit"
+   ],
+   "correctIndex": 3,
+   "back": "Balance, convert given to moles, use ratio, convert to requested unit",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A mole ratio is:",
+   "options": [
+    "The ratio of coefficients in a balanced equation",
+    "The ratio of volumes always",
+    "A random ratio",
+    "The ratio of masses"
+   ],
+   "correctIndex": 0,
+   "back": "The ratio of coefficients in a balanced equation",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mole ratio is taken from the coefficients of a balanced equation.",
+   "back": "True",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A balanced equation can give the mass of ammonia from 28 g of N₂ and 6 g of H₂.",
+   "back": "True",
+   "explanation": "Section 1.6.1 example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The molecular interpretation counts molecules, not moles.",
+   "back": "True",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the ammonia equation, 1 mol of N₂ produces 3 mol NH₃.",
+   "back": "False",
+   "explanation": "It produces 2 mol NH₃.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mass-mass and mole-mole problems can use the same balanced equation.",
+   "back": "True",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In N₂ + 3H₂ → 2NH₃, the mole ratio of H₂ to NH₃ is ______ : ______.",
+   "back": "3:2",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mass of NH₃ from 1 mol of N₂ is ______ g.",
+   "back": "34.0",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The mole ratio of N₂ to H₂ is ______.",
+   "back": "1:3",
+   "explanation": "Coefficients.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stoichiometric calculations classify into mass-mass, volume-volume and ______ problems.",
+   "back": "mass-volume",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the molecular, molar and mass interpretations of N₂ + 3H₂ → 2NH₃.",
+   "back": "Molecules: 1 N₂ + 3 H₂ → 2 NH₃; moles: 1 mol N₂ + 3 mol H₂ → 2 mol NH₃; mass: 28.0 g N₂ + 6.0 g H₂ → 34.0 g NH₃.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the 6 g of H₂ in the ammonia example called three moles?",
+   "back": "Because 3 mol of H₂ is 6.0 g (3 × 2.0 g/mol).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the mole ratio of H₂ to NH₃?",
+   "back": "3 : 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why coefficients give mole ratios.",
+   "back": "Each coefficient counts how many moles of that substance take part in the reaction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the moles of NH₃ from 9 mol of H₂.",
+   "back": "6 mol (9 × 2/3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a mole ratio?",
+   "back": "The ratio of coefficients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a mass-mass problem?",
+   "back": "A problem converting mass of one substance to mass of another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a volume-volume problem?",
+   "back": "A problem with gases at the same conditions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mole interpretation?",
+   "back": "Coefficients read as moles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molecular interpretation?",
+   "back": "Coefficients read as molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, 4 mol of H₂ react with how many mol of O₂?",
+   "options": [
+    "1 mol",
+    "8 mol",
+    "2 mol",
+    "4 mol"
+   ],
+   "correctIndex": 2,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2H₂ + O₂ → 2H₂O, 4 mol of H₂ produce how many mol of H₂O?",
+   "options": [
+    "8 mol",
+    "1 mol",
+    "2 mol",
+    "4 mol"
+   ],
+   "correctIndex": 3,
+   "back": "4 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In 2H₂ + O₂ → 2H₂O, the H₂ to H₂O ratio is 1 : 1.",
+   "back": "True",
+   "explanation": "Both coefficients are 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the H₂ to O₂ mole ratio in 2H₂ + O₂?",
+   "back": "2 : 1.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Na + Cl₂ → 2NaCl, 2 mol of Na react with how many mol of Cl₂?",
+   "options": [
+    "4 mol",
+    "2 mol",
+    "1 mol",
+    "0.5 mol"
+   ],
+   "correctIndex": 2,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In 2Na + Cl₂ → 2NaCl, 4 mol of Na form how many mol of NaCl?",
+   "options": [
+    "8 mol",
+    "2 mol",
+    "1 mol",
+    "4 mol"
+   ],
+   "correctIndex": 3,
+   "back": "4 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In CH₄ + 2O₂ → CO₂ + 2H₂O, 1 mol of CH₄ needs how many mol of O₂?",
+   "options": [
+    "0.5 mol",
+    "2 mol",
+    "4 mol",
+    "1 mol"
+   ],
+   "correctIndex": 1,
+   "back": "2 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In CH₄ + 2O₂ → CO₂ + 2H₂O, 3 mol of CH₄ form how many mol of H₂O?",
+   "options": [
+    "2 mol",
+    "6 mol",
+    "1 mol",
+    "3 mol"
+   ],
+   "correctIndex": 1,
+   "back": "6 mol",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mole ratio of CO₂ to O₂ in CH₄ + 2O₂ → CO₂ + 2H₂O is:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 2",
+    "2 : 1"
+   ],
+   "correctIndex": 1,
+   "back": "1 : 2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole ratios come from coefficients in a balanced equation.",
+   "back": "True",
+   "explanation": "Section 1.6.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the coefficient ratio of CO₂ to H₂O in CH₄ + 2O₂ → CO₂ + 2H₂O?",
+   "back": "1 : 2.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

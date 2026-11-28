@@ -1,0 +1,569 @@
+{
+ "summary": "Mole fraction of a component is its moles divided by the total moles in the solution. Mole fractions sum to 1 across all components, and mole percent is mole fraction × 100%. Example 2.8 finds the mole fraction of iodine in CCl₄ as about 0.044.",
+ "keyPoints": [
+  "X_A = moles of A ÷ total moles.",
+  "Sum of mole fractions = 1.",
+  "Mole percent = mole fraction × 100%.",
+  "Convert mass → moles before forming the fraction."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Mole fraction measures composition by particle numbers. It is used in many physical-chemistry calculations."
+  },
+  {
+   "heading": "Definition",
+   "body": "X_A = moles of A ÷ total moles of solution (solute plus solvent). X_solute + X_solvent = 1 for a two-component solution."
+  },
+  {
+   "heading": "Mole percent",
+   "body": "Mole % = moles of solute ÷ (moles of solute + moles of solvent) × 100%, which is the mole fraction as a percentage."
+  },
+  {
+   "heading": "Example 2.8",
+   "body": "I₂: 30 g ÷ 254 g/mol = 0.12 mol. CCl₄: 400 g ÷ 154 g/mol = 2.6 mol. X(I₂) = 0.12 ÷ (0.12 + 2.6) = 0.044; X(CCl₄) = 1 − 0.044 = 0.96."
+  },
+  {
+   "heading": "Exercises",
+   "body": "Rubbing alcohol with 142 g isopropanol (60 g/mol) and 58.0 g water (18 g/mol): mole fractions about 0.42 (alcohol) and 0.58 (water). A solution of 1 mol A, 1 mol B and 2 mol C: X(C) = 0.5."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Using masses instead of moles. 2. Forgetting to include all components in the total. 3. Forgetting the sum of fractions equals 1."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Mole fraction of a component A is:",
+   "options": [
+    "Mass of A ÷ total mass",
+    "Volume of A ÷ total volume",
+    "Moles of A × total moles",
+    "Moles of A ÷ total moles of solution"
+   ],
+   "correctIndex": 3,
+   "back": "Moles of A ÷ total moles of solution",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of mole fractions in a binary solution is:",
+   "options": [
+    "2",
+    "0",
+    "100",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If mole fraction of solute is 0.25, the solvent mole fraction is:",
+   "options": [
+    "1.25",
+    "0.50",
+    "0.75",
+    "0.25"
+   ],
+   "correctIndex": 2,
+   "back": "0.75",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole percent is:",
+   "options": [
+    "Mass fraction × 100%",
+    "Mole fraction × 100%",
+    "Moles × 100",
+    "Volume fraction × 100%"
+   ],
+   "correctIndex": 1,
+   "back": "Mole fraction × 100%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.8: moles of I₂ from 30 g (254 g/mol):",
+   "options": [
+    "0.12 mol",
+    "7.6 mol",
+    "0.04 mol",
+    "0.30 mol"
+   ],
+   "correctIndex": 0,
+   "back": "0.12 mol",
+   "explanation": "30/254 ≈ 0.12.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.8: moles of CCl₄ from 400 g (154 g/mol):",
+   "options": [
+    "0.26 mol",
+    "62 mol",
+    "4 mol",
+    "2.6 mol"
+   ],
+   "correctIndex": 3,
+   "back": "2.6 mol",
+   "explanation": "400/154 ≈ 2.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.8: mole fraction of I₂ is:",
+   "options": [
+    "0.044",
+    "0.5",
+    "0.12",
+    "0.96"
+   ],
+   "correctIndex": 0,
+   "back": "0.044",
+   "explanation": "0.12/(0.12 + 2.6) ≈ 0.044.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Example 2.8: mole fraction of CCl₄ is:",
+   "options": [
+    "0.12",
+    "0.044",
+    "0.5",
+    "0.96"
+   ],
+   "correctIndex": 3,
+   "back": "0.96",
+   "explanation": "1 − 0.044 ≈ 0.96.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rubbing alcohol sample has 142 g isopropanol (60 g/mol) and 58 g water (18 g/mol). Mole fraction of alcohol is about:",
+   "options": [
+    "0.42",
+    "0.24",
+    "0.58",
+    "0.76"
+   ],
+   "correctIndex": 0,
+   "back": "0.42",
+   "explanation": "2.37 mol alcohol; 3.22 mol water; 2.37/5.59 ≈ 0.42.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same sample, the mole fraction of water is about:",
+   "options": [
+    "0.24",
+    "0.58",
+    "0.42",
+    "0.76"
+   ],
+   "correctIndex": 1,
+   "back": "0.58",
+   "explanation": "3.22/5.59 ≈ 0.58.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a solution of A, B and C with 1, 1 and 2 moles, the mole fraction of C is:",
+   "options": [
+    "0.5",
+    "1",
+    "0.33",
+    "0.25"
+   ],
+   "correctIndex": 0,
+   "back": "0.5",
+   "explanation": "2/4 = 0.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction is:",
+   "options": [
+    "Dimensionless",
+    "Measured in mol",
+    "Measured in L",
+    "Measured in g"
+   ],
+   "correctIndex": 0,
+   "back": "Dimensionless",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction depends on:",
+   "options": [
+    "Amounts in moles, not masses",
+    "Only colour",
+    "Only volumes",
+    "Only masses"
+   ],
+   "correctIndex": 0,
+   "back": "Amounts in moles, not masses",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fraction of solute plus solvent equals 1.",
+   "back": "True",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fraction uses masses rather than moles.",
+   "back": "False",
+   "explanation": "It uses moles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole percent is mole fraction times 100%.",
+   "back": "True",
+   "explanation": "Equation 2.10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mole fraction of solvent equals 1 minus the mole fraction of ______.",
+   "back": "solute",
+   "explanation": "Section 2.4.2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Example 2.8, the mole fraction of I₂ is ______.",
+   "back": "0.044",
+   "explanation": "Worked example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define mole fraction.",
+   "back": "Moles of a component divided by total moles of solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the mole fraction of 10 mol solute in 90 mol solvent.",
+   "back": "0.10 (10/100).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are mole fractions useful?",
+   "back": "They express composition in terms of particle numbers, which matter for properties like vapour pressure.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the solvent mole fraction when the solute mole fraction is 0.3.",
+   "back": "0.7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you find moles from mass in Example 2.8?",
+   "back": "Divide the mass by the molar mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mole fraction?",
+   "back": "Moles of component ÷ total moles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mole percent?",
+   "back": "Mole fraction × 100%.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "Do mole fractions sum to 1?",
+   "back": "Yes, for a two-component solution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of solute in 1 mol NaCl dissolved in 9 mol water is:",
+   "options": [
+    "0.01",
+    "0.9",
+    "1",
+    "0.1"
+   ],
+   "correctIndex": 3,
+   "back": "0.1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole percent of solute in the previous question is:",
+   "options": [
+    "90%",
+    "100%",
+    "1%",
+    "10%"
+   ],
+   "correctIndex": 3,
+   "back": "10%",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fraction is always less than or equal to 1.",
+   "back": "True",
+   "explanation": "Part of total moles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 2/4 as a mole fraction?",
+   "back": "0.5.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of water in a solution with 2 mol water and 8 mol ethanol is:",
+   "options": [
+    "0.1",
+    "0.8",
+    "0.2",
+    "0.5"
+   ],
+   "correctIndex": 2,
+   "back": "0.2",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of ethanol in that solution is:",
+   "options": [
+    "0.2",
+    "0.8",
+    "0.5",
+    "0.1"
+   ],
+   "correctIndex": 1,
+   "back": "0.8",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of NaCl in a solution with 1 mol NaCl and 9 mol water is:",
+   "options": [
+    "0.1",
+    "0.9",
+    "1",
+    "0.01"
+   ],
+   "correctIndex": 0,
+   "back": "0.1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Moles of solute from 58.5 g NaCl (58.5 g/mol) is:",
+   "options": [
+    "2 mol",
+    "0.5 mol",
+    "58.5 mol",
+    "1 mol"
+   ],
+   "correctIndex": 3,
+   "back": "1 mol",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of a solvent in a pure liquid is:",
+   "options": [
+    "0",
+    "100",
+    "1",
+    "0.5"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction changes with:",
+   "options": [
+    "Amounts of components in moles",
+    "Sound",
+    "Colour only",
+    "Container shape"
+   ],
+   "correctIndex": 0,
+   "back": "Amounts of components in moles",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution with mole fractions 0.6 and 0.4 has total:",
+   "options": [
+    "0.6",
+    "0.4",
+    "1",
+    "100"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of solute if 5 mol solute and 15 mol solvent:",
+   "options": [
+    "0.75",
+    "0.25",
+    "0.05",
+    "0.33"
+   ],
+   "correctIndex": 1,
+   "back": "0.25",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fraction does not depend on mass.",
+   "back": "True",
+   "explanation": "It uses moles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole percent can exceed 100%.",
+   "back": "False",
+   "explanation": "It is at most 100%.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mole percent equals mole fraction times ______.",
+   "back": "100",
+   "explanation": "Equation 2.10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the mole fraction of solute if 0.5 mol solute is in 1.5 mol total solution.",
+   "back": "0.33.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must mole fraction calculations use moles, not grams?",
+   "back": "Because mole fraction is a ratio of particle numbers, and grams do not give equal numbers of particles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mole fraction of solvent if solute is 0.4?",
+   "back": "0.6.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution has 3 mol A and 1 mol B. Mole fraction of A is:",
+   "options": [
+    "0.25",
+    "0.33",
+    "3",
+    "0.75"
+   ],
+   "correctIndex": 3,
+   "back": "0.75",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution has 3 mol A and 1 mol B. Mole percent of B is:",
+   "options": [
+    "1%",
+    "25%",
+    "75%",
+    "33%"
+   ],
+   "correctIndex": 1,
+   "back": "25%",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mole fraction of B in the solution with 3 mol A and 1 mol B is:",
+   "options": [
+    "0.25",
+    "1.0",
+    "0.33",
+    "0.75"
+   ],
+   "correctIndex": 0,
+   "back": "0.25",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mole fractions of all components add to 1.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is 3/(3+1)?",
+   "back": "0.75.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mole percent of 0.25 mole fraction?",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

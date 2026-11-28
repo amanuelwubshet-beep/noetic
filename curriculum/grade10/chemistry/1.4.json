@@ -1,0 +1,587 @@
+{
+ "summary": "Oxidation and reduction (redox) reactions involve transfer of electrons: oxidation is the loss of electrons and reduction is the gain. They always occur together. In terms of oxidation number, oxidation is an increase and reduction a decrease. Rusting, burning, respiration and digestion are all redox processes.",
+ "keyPoints": [
+  "Oxidation: loss of electrons, oxidation number increases.",
+  "Reduction: gain of electrons, oxidation number decreases.",
+  "Redox reactions happen together.",
+  "Oxidising agent is reduced; reducing agent is oxidised."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Many familiar processes, such as rusting, burning, respiration and digestion, involve the same underlying change: electrons moving between atoms. This section defines oxidation and reduction, and introduces the oxidation number that tracks them."
+  },
+  {
+   "heading": "Electron definition",
+   "body": "Oxidation is the loss of one or more electrons by an atom. Reduction is the gain of one or more electrons. Since electrons cannot be lost without being gained somewhere, the two always occur together. Such a reaction is a redox reaction."
+  },
+  {
+   "heading": "Example: zinc and copper sulphate",
+   "body": "Zinc metal added to copper(II) sulphate solution reduces Cu²⁺ by donating two electrons to it. Zinc loses two electrons and is oxidised to Zn²⁺. Copper(II) gains two electrons and is reduced to copper metal: Zn + Cu²⁺ → Zn²⁺ + Cu."
+  },
+  {
+   "heading": "Definition with oxidation number",
+   "body": "Oxidation is an increase in the oxidation number, and reduction is a decrease. In Cu + 2Ag⁺ → Cu²⁺ + 2Ag, copper rises from 0 to +2 (oxidised) and silver falls from +1 to 0 (reduced)."
+  },
+  {
+   "heading": "Everyday redox processes",
+   "body": "Rusting of iron (oxidation of iron by oxygen), burning of fuels, respiration and digestion of food are redox processes. Most metals and nonmetals are extracted from their ores by reduction or oxidation."
+  },
+  {
+   "heading": "The towel and the dish",
+   "body": "The discussion question compares drying a wet dish with a towel: the towel gains water, so it is the drying agent, while the dish loses water. The same logic applies to oxidising and reducing agents: each takes or gives electrons."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking oxidation means adding oxygen only. It is any electron loss. 2. Forgetting that reduction and oxidation go together. 3. Mixing up the oxidising agent (it is reduced) and the reducing agent (it is oxidised). 4. Thinking reduction means shrinking. 5. Forgetting that the process can involve metals without oxygen."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Oxidation is defined as:",
+   "options": [
+    "Gain of protons",
+    "Gain of electrons",
+    "Loss of neutrons",
+    "Loss of one or more electrons by an atom"
+   ],
+   "correctIndex": 3,
+   "back": "Loss of one or more electrons by an atom",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reduction is defined as:",
+   "options": [
+    "Loss of electrons",
+    "Gain of neutrons",
+    "Loss of protons",
+    "Gain of one or more electrons"
+   ],
+   "correctIndex": 3,
+   "back": "Gain of one or more electrons",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A redox reaction is one in which:",
+   "options": [
+    "Electrons are transferred from one atom to another",
+    "Only heat is produced",
+    "Neutrons are transferred",
+    "Only gases are formed"
+   ],
+   "correctIndex": 0,
+   "back": "Electrons are transferred from one atom to another",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation and reduction occur:",
+   "options": [
+    "At different times",
+    "Only in water",
+    "Never together",
+    "Simultaneously"
+   ],
+   "correctIndex": 3,
+   "back": "Simultaneously",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Zn + CuSO₄ → ZnSO₄ + Cu, zinc is:",
+   "options": [
+    "Reduced",
+    "Oxidised",
+    "A catalyst",
+    "Unchanged"
+   ],
+   "correctIndex": 1,
+   "back": "Oxidised",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Zn + CuSO₄ → ZnSO₄ + Cu, copper is:",
+   "options": [
+    "Reduced",
+    "Unchanged",
+    "Oxidised",
+    "A solvent"
+   ],
+   "correctIndex": 0,
+   "back": "Reduced",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In terms of oxidation number, oxidation is:",
+   "options": [
+    "No change",
+    "A decrease in oxidation number",
+    "Loss of mass",
+    "An increase in oxidation number"
+   ],
+   "correctIndex": 3,
+   "back": "An increase in oxidation number",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In terms of oxidation number, reduction is:",
+   "options": [
+    "Gain of mass",
+    "No change",
+    "A decrease in oxidation number",
+    "An increase"
+   ],
+   "correctIndex": 2,
+   "back": "A decrease in oxidation number",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cu + 2Ag⁺ → Cu²⁺ + 2Ag, copper’s oxidation number changes from:",
+   "options": [
+    "0 to +2, so copper is oxidised",
+    "+1 to 0",
+    "+2 to 0, so copper is reduced",
+    "0 to −2"
+   ],
+   "correctIndex": 0,
+   "back": "0 to +2, so copper is oxidised",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In the same reaction, silver’s oxidation number changes from:",
+   "options": [
+    "0 to −1",
+    "+2 to 0",
+    "+1 to 0, so silver is reduced",
+    "0 to +1, so silver is oxidised"
+   ],
+   "correctIndex": 2,
+   "back": "+1 to 0, so silver is reduced",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidising agent is the substance that:",
+   "options": [
+    "Loses electrons",
+    "Is a solvent",
+    "Is reduced (gains electrons)",
+    "Is oxidised"
+   ],
+   "correctIndex": 2,
+   "back": "Is reduced (gains electrons)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reducing agent is the substance that:",
+   "options": [
+    "Is oxidised (loses electrons)",
+    "Is a solvent",
+    "Gains electrons",
+    "Is a product"
+   ],
+   "correctIndex": 0,
+   "back": "Is oxidised (loses electrons)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an everyday redox process?",
+   "options": [
+    "Rusting of iron",
+    "Melting ice",
+    "Boiling water",
+    "Dissolving salt in water"
+   ],
+   "correctIndex": 0,
+   "back": "Rusting of iron",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which processes are classed as redox?",
+   "options": [
+    "Only melting",
+    "Rusting, burning, respiration and digestion",
+    "Only dissolving",
+    "Only evaporation"
+   ],
+   "correctIndex": 1,
+   "back": "Rusting, burning, respiration and digestion",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most metals and nonmetals are extracted from ores by:",
+   "options": [
+    "Filtering only",
+    "Distillation only",
+    "Oxidation or reduction processes",
+    "Melting only"
+   ],
+   "correctIndex": 2,
+   "back": "Oxidation or reduction processes",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the towel and wet dish discussion, the towel is termed:",
+   "options": [
+    "A reducing agent for electrons",
+    "An oxidising agent for electrons",
+    "A drying agent (it gains water)",
+    "A catalyst"
+   ],
+   "correctIndex": 2,
+   "back": "A drying agent (it gains water)",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An oxidation number is:",
+   "options": [
+    "The number of protons",
+    "The number of neutrons",
+    "The atomic mass",
+    "The number of electrons an atom appears to have gained or lost in a compound"
+   ],
+   "correctIndex": 3,
+   "back": "The number of electrons an atom appears to have gained or lost in a compound",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidation number of an element in its free (uncombined) form is:",
+   "options": [
+    "−1",
+    "Undefined",
+    "Zero",
+    "+1"
+   ],
+   "correctIndex": 2,
+   "back": "Zero",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation numbers can be:",
+   "options": [
+    "Only positive integers",
+    "Only negative integers",
+    "Only decimals below 1",
+    "Integers, zero or fractions"
+   ],
+   "correctIndex": 3,
+   "back": "Integers, zero or fractions",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation is a gain of electrons.",
+   "back": "False",
+   "explanation": "Oxidation is a loss of electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation and reduction always happen together.",
+   "back": "True",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Redox reactions involve transfer of electrons.",
+   "back": "True",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rusting of iron is a redox reaction.",
+   "back": "True",
+   "explanation": "Section 1.4 examples.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The oxidising agent is oxidised in a reaction.",
+   "back": "False",
+   "explanation": "It is reduced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In Zn + Cu²⁺ → Zn²⁺ + Cu, zinc donates two electrons.",
+   "back": "True",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Oxidation is the loss of electrons; reduction is the ______ of electrons.",
+   "back": "gain",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A redox reaction is one in which electrons are ______ from one atom to another.",
+   "back": "transferred",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Zn + Cu²⁺ → Zn²⁺ + Cu, copper ion is ______.",
+   "back": "reduced",
+   "explanation": "Section 1.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The oxidation number of an uncombined element is ______.",
+   "back": "zero",
+   "explanation": "Section 1.4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define oxidation and reduction in terms of electron transfer.",
+   "back": "Oxidation is loss of electrons; reduction is gain of electrons; they occur together.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define oxidation and reduction in terms of oxidation number.",
+   "back": "Oxidation is an increase in oxidation number; reduction is a decrease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Identify the oxidised and reduced species in Zn + CuSO₄ → ZnSO₄ + Cu.",
+   "back": "Zinc is oxidised (0 to +2); copper(II) is reduced (+2 to 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are rusting, burning and respiration called redox reactions?",
+   "back": "Each involves electrons transferred between atoms, so oxidation and reduction occur together.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define an oxidising agent.",
+   "back": "A substance that accepts electrons, so it is reduced while causing another substance to be oxidised.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a redox reaction, the substance that gains electrons is:",
+   "options": [
+    "A catalyst",
+    "Neutral",
+    "Reduced",
+    "Oxidised"
+   ],
+   "correctIndex": 2,
+   "back": "Reduced",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Burning a fuel is a redox reaction.",
+   "back": "True",
+   "explanation": "Section 1.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is oxidation?",
+   "back": "Loss of electrons (increase in oxidation number).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is reduction?",
+   "back": "Gain of electrons (decrease in oxidation number).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a redox reaction?",
+   "back": "A reaction in which electrons are transferred.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In Zn + 2Ag⁺ → Zn²⁺ + 2Ag, zinc is:",
+   "options": [
+    "Oxidised",
+    "A catalyst",
+    "Neutral",
+    "Reduced"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidised",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In that reaction, silver ion is:",
+   "options": [
+    "Oxidised",
+    "Unchanged",
+    "Reduced",
+    "A solvent"
+   ],
+   "correctIndex": 2,
+   "back": "Reduced",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electrons flow from the species that is:",
+   "options": [
+    "Neutral",
+    "Reduced to the species oxidised",
+    "Oxidised to the species that is reduced",
+    "Unchanged"
+   ],
+   "correctIndex": 2,
+   "back": "Oxidised to the species that is reduced",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance that gains electrons is said to be:",
+   "options": [
+    "Inert",
+    "Hydrated",
+    "Oxidised",
+    "Reduced"
+   ],
+   "correctIndex": 3,
+   "back": "Reduced",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A substance that loses electrons is said to be:",
+   "options": [
+    "Reduced",
+    "Hydrated",
+    "Oxidised",
+    "Inert"
+   ],
+   "correctIndex": 2,
+   "back": "Oxidised",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Corrosion of metals is an example of:",
+   "options": [
+    "Oxidation",
+    "Neutralisation",
+    "Reduction only",
+    "Evaporation"
+   ],
+   "correctIndex": 0,
+   "back": "Oxidation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The reducing agent in Zn + CuSO₄ is:",
+   "options": [
+    "Water",
+    "Zinc",
+    "Sulphate",
+    "Copper"
+   ],
+   "correctIndex": 1,
+   "back": "Zinc",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The oxidising agent in Zn + CuSO₄ is:",
+   "options": [
+    "Copper(II) ion",
+    "Sulphate ion",
+    "Zinc",
+    "Water"
+   ],
+   "correctIndex": 0,
+   "back": "Copper(II) ion",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reduction and oxidation can happen in separate reactions.",
+   "back": "False",
+   "explanation": "They always occur together in a redox reaction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A reducing agent is oxidised in the reaction.",
+   "back": "True",
+   "explanation": "It donates electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidation can be the gain of oxygen.",
+   "back": "True",
+   "explanation": "Gaining oxygen is a loss of electrons from the other atom in common cases.",
+   "difficulty": "hard"
+  }
+ ]
+}

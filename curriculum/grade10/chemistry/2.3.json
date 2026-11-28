@@ -1,0 +1,566 @@
+{
+ "summary": "Solubility is an equilibrium process. Dissolution and recrystallisation balance in a saturated solution with undissolved solid, so the dissolved amount stays constant. Solutions can be unsaturated, saturated or supersaturated (metastable, with extra solute that crystallises when seeded). Experiments show these states using sodium sulphate and sodium thiosulphate.",
+ "keyPoints": [
+  "Equilibrium: dissolution = recrystallisation.",
+  "Saturated: maximum solute with excess solid present.",
+  "Supersaturated: metastable, crystallises when seeded and releases heat.",
+  "Solubility is the maximum amount at a given temperature."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Solubility is not a simple fixed amount: it is the balance between a solid and its dissolved ions. This section explains equilibrium and the three kinds of solution."
+  },
+  {
+   "heading": "Dissolution and recrystallisation",
+   "body": "Ions leave the crystal and become hydrated in solution (dissolution). Some dissolved ions collide with the solid and recrystallise. When these rates are equal, the amount dissolved is constant: the solution is in equilibrium."
+  },
+  {
+   "heading": "Saturated solution",
+   "body": "Contains the maximum solute at a given temperature, with undissolved solute present. Filtering it and adding more solute does not dissolve the added solute."
+  },
+  {
+   "heading": "Unsaturated solution",
+   "body": "Has not reached its maximum; more solute will still dissolve."
+  },
+  {
+   "heading": "Supersaturated solution",
+   "body": "Contains more solute than a saturated solution at that temperature. It is prepared by dissolving at high temperature and cooling carefully. Sodium acetate solutions can stay supersaturated (metastable); adding a seed crystal causes rapid crystallisation, releasing heat. Hand warmers use this principle."
+  },
+  {
+   "heading": "Experiment 2.2",
+   "body": "Adding Na₂S₂O₃ to 100 mL water in steps shows the change from unsaturated to saturated (undissolved solid remains, around 70 g). Heating and cooling carefully can show supersaturation."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking a saturated solution has no dissolving at all. Dissolution continues at the same rate as crystallisation. 2. Calling supersaturated solutions stable. 3. Forgetting that solubility depends on temperature."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Solution equilibrium is the state where:",
+   "options": [
+    "Solute is gas",
+    "Dissolution and recrystallisation occur at equal rates",
+    "Solvent evaporates",
+    "Dissolution stops"
+   ],
+   "correctIndex": 1,
+   "back": "Dissolution and recrystallisation occur at equal rates",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When salt is added to water until no more dissolves, the solution is:",
+   "options": [
+    "Gaseous",
+    "Saturated, at equilibrium with undissolved solid",
+    "Supersaturated",
+    "Unsaturated"
+   ],
+   "correctIndex": 1,
+   "back": "Saturated, at equilibrium with undissolved solid",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Recrystallisation is:",
+   "options": [
+    "Dissolved solute returning to the solid state",
+    "Evaporation of solvent",
+    "Melting of the solid",
+    "Dissolution of the solid"
+   ],
+   "correctIndex": 0,
+   "back": "Dissolved solute returning to the solid state",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At equilibrium, the total amount of dissolved solute:",
+   "options": [
+    "Keeps decreasing",
+    "Remains unchanged",
+    "Becomes zero",
+    "Keeps increasing"
+   ],
+   "correctIndex": 1,
+   "back": "Remains unchanged",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 2.12, the saturated solution forms when:",
+   "options": [
+    "The solvent boils",
+    "No solid is added",
+    "Excess solid is added and dissolution and crystallisation balance",
+    "The solute melts"
+   ],
+   "correctIndex": 2,
+   "back": "Excess solid is added and dissolution and crystallisation balance",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A saturated solution contains:",
+   "options": [
+    "Only a trace",
+    "Excess gas",
+    "The maximum solute at a given temperature in presence of undissolved solute",
+    "No solute"
+   ],
+   "correctIndex": 2,
+   "back": "The maximum solute at a given temperature in presence of undissolved solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An unsaturated solution:",
+   "options": [
+    "Is supersaturated",
+    "Cannot dissolve more solute",
+    "Contains undissolved solid",
+    "Can dissolve more solute"
+   ],
+   "correctIndex": 3,
+   "back": "Can dissolve more solute",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A supersaturated solution contains:",
+   "options": [
+    "No solvent",
+    "Less solute than saturated",
+    "Only gas",
+    "More solute than the saturated limit at that temperature"
+   ],
+   "correctIndex": 3,
+   "back": "More solute than the saturated limit at that temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Supersaturated solutions are usually formed by:",
+   "options": [
+    "Increased temperature (then cooling carefully)",
+    "Freezing",
+    "Filtering",
+    "Adding a catalyst"
+   ],
+   "correctIndex": 0,
+   "back": "Increased temperature (then cooling carefully)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A supersaturated solution of sodium acetate is:",
+   "options": [
+    "Metastable and can crystallise when seeded",
+    "Stable forever",
+    "Insoluble",
+    "Gaseous"
+   ],
+   "correctIndex": 0,
+   "back": "Metastable and can crystallise when seeded",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding a seed crystal to a supersaturated solution causes:",
+   "options": [
+    "No change",
+    "Rapid crystallisation of the extra solute",
+    "Gas formation",
+    "Dissolution of crystals"
+   ],
+   "correctIndex": 1,
+   "back": "Rapid crystallisation of the extra solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Crystallisation of a supersaturated solution releases:",
+   "options": [
+    "Gas",
+    "Heat, which warms the solution",
+    "Cooling",
+    "Light"
+   ],
+   "correctIndex": 1,
+   "back": "Heat, which warms the solution",
+   "explanation": "Basis of hand warmers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A saturated solution can be described by the analogy:",
+   "options": [
+    "Being empty",
+    "Feeling full after eating",
+    "Being noisy",
+    "Being cold"
+   ],
+   "correctIndex": 1,
+   "back": "Feeling full after eating",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Filtering a saturated solution and adding more solute:",
+   "options": [
+    "It melts",
+    "It dissolves completely",
+    "The solute does not dissolve",
+    "It evaporates"
+   ],
+   "correctIndex": 2,
+   "back": "The solute does not dissolve",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Experiment 2.2 uses which compound to show supersaturation?",
+   "options": [
+    "Calcium carbonate",
+    "Sodium chloride",
+    "Sodium thiosulphate (Na₂S₂O₃)",
+    "Potassium iodide"
+   ],
+   "correctIndex": 2,
+   "back": "Sodium thiosulphate (Na₂S₂O₃)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Experiment 2.2, adding about 70 g of Na₂S₂O₃ to 100 mL water results in:",
+   "options": [
+    "A gas",
+    "A metal",
+    "Undissolved solute (saturation)",
+    "Complete dissolution"
+   ],
+   "correctIndex": 2,
+   "back": "Undissolved solute (saturation)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solution equilibrium involves opposing processes at equal rates.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A saturated solution has no undissolved solid.",
+   "back": "False",
+   "explanation": "It has undissolved solid present.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Supersaturated solutions are stable at all times.",
+   "back": "False",
+   "explanation": "They are metastable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crystallisation of supersaturated solutions releases heat.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ions in solution remain hydrated.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "When solution equilibrium is reached, dissolution and ______ occur at the same rate.",
+   "back": "recrystallisation",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solution holding more solute than the saturated limit is ______.",
+   "back": "supersaturated",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A solution that can still dissolve more solute is ______.",
+   "back": "unsaturated",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how a saturated solution of NaCl forms.",
+   "back": "Salt is added until some remains undissolved; dissolution and recrystallisation then reach equal rates, establishing equilibrium.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a supersaturated solution described as metastable?",
+   "back": "It holds extra solute that can crystallise only when disturbed, such as by a seed crystal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why cooling a hot supersaturated solution is needed.",
+   "back": "The solution must be prepared at high temperature to dissolve extra solute, then cooled without disturbance to stay supersaturated.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the equilibrium nature of a saturated solution?",
+   "back": "Dissolution and crystallisation continue at equal rates, so the amount dissolved stays constant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens during crystallisation of a supersaturated solution?",
+   "back": "Extra solute crystallises, releasing heat and leaving a saturated solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a saturated solution?",
+   "back": "One in equilibrium with undissolved solute.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an unsaturated solution?",
+   "back": "One that can dissolve more solute.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a supersaturated solution?",
+   "back": "More solute than the saturated limit, metastable.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What triggers crystallisation of supersaturated solution?",
+   "back": "A seed crystal or disturbance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does equilibrium mean for solutions?",
+   "back": "Equal rates of dissolution and crystallisation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes equilibrium in a saturated solution?",
+   "options": [
+    "No exchange at all",
+    "Constant amount of dissolved solute with ongoing exchange",
+    "Ever-increasing solute",
+    "Gas evolution"
+   ],
+   "correctIndex": 1,
+   "back": "Constant amount of dissolved solute with ongoing exchange",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a saturated solution is heated, usually:",
+   "options": [
+    "It turns to gas",
+    "Nothing changes",
+    "Less solute can dissolve",
+    "More solute can dissolve"
+   ],
+   "correctIndex": 3,
+   "back": "More solute can dissolve",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A supersaturated solution contains excess dissolved solute.",
+   "back": "True",
+   "explanation": "Section 2.3.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a meta-stable state?",
+   "back": "A state where extra solute is dissolved but not yet crystallised.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In equilibrium, the rate of dissolution is:",
+   "options": [
+    "Greater than recrystallisation always",
+    "Zero",
+    "Equal to the rate of recrystallisation",
+    "Less than recrystallisation always"
+   ],
+   "correctIndex": 2,
+   "back": "Equal to the rate of recrystallisation",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A saturated solution in contact with undissolved solute is:",
+   "options": [
+    "Unstable",
+    "At equilibrium",
+    "Supersaturated",
+    "Gaseous"
+   ],
+   "correctIndex": 1,
+   "back": "At equilibrium",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more solute to a saturated solution (with solid present):",
+   "options": [
+    "Does not dissolve the added solute",
+    "Increases temperature",
+    "Melts the solid",
+    "Dissolves it all"
+   ],
+   "correctIndex": 0,
+   "back": "Does not dissolve the added solute",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ions in a saturated NaCl solution are:",
+   "options": [
+    "Hydrated and in equilibrium with solid NaCl",
+    "Solid",
+    "Gaseous",
+    "Atoms only"
+   ],
+   "correctIndex": 0,
+   "back": "Hydrated and in equilibrium with solid NaCl",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equilibrium in solutions is described as:",
+   "options": [
+    "Static",
+    "Dynamic",
+    "Frozen",
+    "Inert"
+   ],
+   "correctIndex": 1,
+   "back": "Dynamic",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Figure 2.12(d), the solution is:",
+   "options": [
+    "At dynamic equilibrium and saturated",
+    "Supersaturated",
+    "Unsaturated",
+    "Empty"
+   ],
+   "correctIndex": 0,
+   "back": "At dynamic equilibrium and saturated",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution at equilibrium has a fixed:",
+   "options": [
+    "Smell",
+    "Amount of dissolved solute at that temperature",
+    "Sound",
+    "Colour"
+   ],
+   "correctIndex": 1,
+   "back": "Amount of dissolved solute at that temperature",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In equilibrium, the solute continuously dissolves and recrystallises.",
+   "back": "True",
+   "explanation": "Section 2.3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A saturated solution has no dissolved solute.",
+   "back": "False",
+   "explanation": "It has the maximum dissolved solute.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Dissolution and recrystallisation are opposing processes that balance at ______.",
+   "back": "equilibrium",
+   "explanation": "Section 2.3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the dynamic nature of a saturated solution.",
+   "back": "Ions dissolve from the solid and recrystallise at the same rate, so the amount dissolved remains constant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is dynamic equilibrium?",
+   "back": "Opposing processes continuing at equal rates.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

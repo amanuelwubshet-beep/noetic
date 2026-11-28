@@ -1,0 +1,559 @@
+{
+ "summary": "An electric circuit is a closed path for charge to flow through. A simple circuit has a source of energy such as a battery, components such as bulbs and resistors, and a switch to open or close it, all joined by connecting leads. Circuits are drawn with standard symbols (Table 4.1). Voltmeters are connected across components and ammeters in series with them.",
+ "keyPoints": [
+  "Circuit: closed path with a source, components, switch and leads.",
+  "Open circuit: no current. Closed circuit: current flows.",
+  "Symbols: battery, bulb, switch, resistor, voltmeter, ammeter, lead.",
+  "Voltmeter in parallel; ammeter in series."
+ ],
+ "details": [
+  {
+   "heading": "What this section is about",
+   "body": "Electric current flows only in a complete path. This section defines an electric circuit, shows the components you will meet in every later circuit problem, and explains how to draw them with symbols. Knowing the symbols is essential for reading circuit diagrams in exams."
+  },
+  {
+   "heading": "What a circuit is",
+   "body": "An electric circuit is a closed path along which electric charge can flow. It needs three things: a source of energy to push the charge (a battery), a complete conducting path (connecting leads), and components that use the energy (bulbs, resistors, and so on). A switch controls whether the path is complete.\n\nActivity 4.6 asks you to discuss the difference between open and closed circuits. In an open circuit there is a break, so charge cannot flow and nothing works. In a closed circuit the path is complete and current flows."
+  },
+  {
+   "heading": "Components and their symbols (Table 4.1)",
+   "body": "Bulb (lamp): glows when charge moves through it; the light is produced by the heated filament.\nBattery: provides the energy that makes charge move, by converting chemical energy into electrical potential energy.\nSwitch: allows the circuit to be opened (no current) or closed (current flows).\nResistor: resists the flow of charge and controls the current.\nVoltmeter: measures potential difference (voltage) between two points.\nAmmeter: measures the current in the circuit.\nConnecting lead: a conductor, usually copper wire, that joins the other elements.\n\nWhen drawing a circuit, use the standard symbol for each element. This makes the diagram readable to anyone."
+  },
+  {
+   "heading": "How an open circuit affects the lamp (Exercise 4.11)",
+   "body": "If the circuit is broken anywhere, the lamp goes out. The break stops the flow of charge, so the potential difference from the battery cannot make current pass through the lamp. The lamp does not need to be at the break: any break in the complete loop stops the current in the whole circuit."
+  },
+  {
+   "heading": "Voltmeters and ammeters",
+   "body": "The two measuring instruments are connected differently:\n- A voltmeter measures the potential difference across a component, so it is connected in parallel with the component.\n- An ammeter measures the current through a component, so it is connected in series with it, so that all the current passes through it.\n\nDo not connect an ammeter across a battery or directly across a source: it would carry a very large current and could be damaged."
+  },
+  {
+   "heading": "Why the circuit must be closed",
+   "body": "Charge does not flow out of an open end. A battery pushes charge round a complete loop, and the current is the same at every point in a simple series loop. This is why the switch is placed in the circuit: opening it breaks the loop and stops the current everywhere."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "1. Thinking the current is used up by the lamp. The current is the same everywhere in a simple series loop; the lamp converts energy.\n2. Connecting an ammeter in parallel, or a voltmeter in series.\n3. Forgetting the switch in a circuit diagram.\n4. Confusing the symbol for a battery with that for a cell.\n5. Thinking a break far from the lamp does not matter: any break stops the whole circuit."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An electric circuit is:",
+   "options": [
+    "A heater only",
+    "A magnet",
+    "A closed path through which charge can flow",
+    "An open box with no wires"
+   ],
+   "correctIndex": 2,
+   "back": "A closed path through which charge can flow",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An open circuit has:",
+   "options": [
+    "No resistance",
+    "No battery",
+    "A break in the path so that current cannot flow",
+    "No break and steady current"
+   ],
+   "correctIndex": 2,
+   "back": "A break in the path so that current cannot flow",
+   "explanation": "Activity 4.6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A closed circuit has:",
+   "options": [
+    "A complete path so that current flows",
+    "No battery",
+    "No conductor",
+    "A break"
+   ],
+   "correctIndex": 0,
+   "back": "A complete path so that current flows",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery in a circuit provides:",
+   "options": [
+    "Magnetism only",
+    "Light only",
+    "Energy for charge to move",
+    "Mass"
+   ],
+   "correctIndex": 2,
+   "back": "Energy for charge to move",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bulb in a circuit:",
+   "options": [
+    "Stores charge",
+    "Stops current",
+    "Measures voltage",
+    "Glows when charge moves through it"
+   ],
+   "correctIndex": 3,
+   "back": "Glows when charge moves through it",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A switch in a circuit:",
+   "options": [
+    "Stores energy",
+    "Measures current",
+    "Changes voltage",
+    "Allows the circuit to be opened or closed"
+   ],
+   "correctIndex": 3,
+   "back": "Allows the circuit to be opened or closed",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A resistor in a circuit:",
+   "options": [
+    "Produces light only",
+    "Adds charge",
+    "Resists the flow of charge",
+    "Measures voltage"
+   ],
+   "correctIndex": 2,
+   "back": "Resists the flow of charge",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A voltmeter measures:",
+   "options": [
+    "Current",
+    "Charge",
+    "Resistance",
+    "Potential difference"
+   ],
+   "correctIndex": 3,
+   "back": "Potential difference",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An ammeter measures:",
+   "options": [
+    "Resistance",
+    "Current in a circuit",
+    "Voltage",
+    "Charge"
+   ],
+   "correctIndex": 1,
+   "back": "Current in a circuit",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A connecting lead:",
+   "options": [
+    "Measures voltage",
+    "Stores charge",
+    "Connects circuit elements together",
+    "Resists current"
+   ],
+   "correctIndex": 2,
+   "back": "Connects circuit elements together",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the circuit is broken somewhere (Exercise 4.11), the lamp:",
+   "options": [
+    "Gets hotter but stays on",
+    "Gets brighter",
+    "Goes out because the current stops",
+    "Becomes a battery"
+   ],
+   "correctIndex": 2,
+   "back": "Goes out because the current stops",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a circuit diagram, a battery is drawn as:",
+   "options": [
+    "A zigzag",
+    "A square",
+    "A circle with a cross",
+    "Its standard symbol (long and short lines)"
+   ],
+   "correctIndex": 3,
+   "back": "Its standard symbol (long and short lines)",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A resistor is drawn in a circuit diagram as:",
+   "options": [
+    "A cross only",
+    "A dot",
+    "A circle",
+    "A zigzag line or box"
+   ],
+   "correctIndex": 3,
+   "back": "A zigzag line or box",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A voltmeter is connected:",
+   "options": [
+    "In a loop with no component",
+    "In series",
+    "Across the battery only",
+    "In parallel across the component"
+   ],
+   "correctIndex": 3,
+   "back": "In parallel across the component",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An ammeter is connected:",
+   "options": [
+    "In series with the component",
+    "In parallel across the component",
+    "Not connected",
+    "Across the battery"
+   ],
+   "correctIndex": 0,
+   "back": "In series with the component",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is essential in every circuit?",
+   "options": [
+    "A source of energy such as a battery",
+    "A voltmeter",
+    "A resistor",
+    "A switch only"
+   ],
+   "correctIndex": 0,
+   "back": "A source of energy such as a battery",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A switch that is open:",
+   "options": [
+    "Completes the circuit",
+    "Stores energy",
+    "Adds voltage",
+    "Breaks the circuit so no current flows"
+   ],
+   "correctIndex": 3,
+   "back": "Breaks the circuit so no current flows",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A circuit diagram uses:",
+   "options": [
+    "Colours only",
+    "Symbols for each component",
+    "Words only",
+    "Pictures of the components"
+   ],
+   "correctIndex": 1,
+   "back": "Symbols for each component",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the simplest complete circuit?",
+   "options": [
+    "A bulb alone",
+    "A battery alone",
+    "A switch alone",
+    "A battery, a bulb and connecting leads in a loop"
+   ],
+   "correctIndex": 3,
+   "back": "A battery, a bulb and connecting leads in a loop",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do we use symbols in circuit diagrams?",
+   "options": [
+    "To represent components clearly and consistently",
+    "To make diagrams colourful",
+    "Because symbols are required by law",
+    "To hide the components"
+   ],
+   "correctIndex": 0,
+   "back": "To represent components clearly and consistently",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an open circuit, the bulb:",
+   "options": [
+    "Explodes",
+    "Glows brightly",
+    "Does not glow",
+    "Glows dimly"
+   ],
+   "correctIndex": 2,
+   "back": "Does not glow",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy of a battery is:",
+   "options": [
+    "Stored mass",
+    "Stored chemical energy converted to electrical energy",
+    "Stored light only",
+    "Stored sound"
+   ],
+   "correctIndex": 1,
+   "back": "Stored chemical energy converted to electrical energy",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The component that controls whether current flows is:",
+   "options": [
+    "The switch",
+    "The ammeter",
+    "The voltmeter",
+    "The connecting lead"
+   ],
+   "correctIndex": 0,
+   "back": "The switch",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Activity 4.6 asks for the difference between open and closed circuits. The main difference is:",
+   "options": [
+    "Their size",
+    "Their mass",
+    "Their colour",
+    "Whether there is a complete path for current"
+   ],
+   "correctIndex": 3,
+   "back": "Whether there is a complete path for current",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A closed circuit allows current to flow.",
+   "back": "True",
+   "explanation": "Section 4.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A broken circuit allows current to flow.",
+   "back": "False",
+   "explanation": "It stops the current.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A battery provides energy for charge to move.",
+   "back": "True",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A voltmeter measures current.",
+   "back": "False",
+   "explanation": "It measures potential difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An ammeter is connected in series.",
+   "back": "True",
+   "explanation": "Measures the current in that branch.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A resistor resists the flow of charge.",
+   "back": "True",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A switch can open or close a circuit.",
+   "back": "True",
+   "explanation": "Table 4.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A connecting lead is not needed in a circuit.",
+   "back": "False",
+   "explanation": "It connects components together.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ provides the energy for charge to move in a circuit.",
+   "back": "battery",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ measures potential difference.",
+   "back": "voltmeter",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ______ measures the current.",
+   "back": "ammeter",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is used to open or close a circuit.",
+   "back": "switch",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ resists the flow of charge.",
+   "back": "resistor",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A bulb glows when ______ moves through it.",
+   "back": "charge",
+   "explanation": "Table 4.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A circuit with a break in it is called ______.",
+   "back": "open",
+   "explanation": "Activity 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A circuit with a complete path is called ______.",
+   "back": "closed",
+   "explanation": "Activity 4.6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an electric circuit?",
+   "back": "A closed path through which charge flows from a source of energy, through components, and back to the source.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a voltmeter measure and how is it connected?",
+   "back": "Potential difference; it is connected in parallel across the component.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does an ammeter measure and how is it connected?",
+   "back": "Current; it is connected in series with the component.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a lamp go out if the circuit is broken?",
+   "back": "Because there is no complete path for charge to flow, so the current stops.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the main components in Table 4.1 and their functions.",
+   "back": "Bulb (glows), battery (energy), switch (opens/closes), resistor (resists), voltmeter (voltage), ammeter (current), connecting lead (connects).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "Define a circuit in one line.",
+   "back": "A closed path for charge to flow.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a battery do?",
+   "back": "Provides energy for charge to move.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a switch do?",
+   "back": "Opens or closes a circuit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a resistor do?",
+   "back": "Resists the flow of charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a closed circuit have?",
+   "back": "A complete path for current to flow.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

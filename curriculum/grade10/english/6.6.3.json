@@ -1,0 +1,717 @@
+{
+ "summary": "Spelling rules: i before e except after c (niece, belief, but conceit, receive); keep silent e when adding -able (manage → manageable); remove silent e before -y (shine → shiny); plurals with -ies after a consonant + y (baby → babies) but -s after a vowel + y (day → days). Activity 6.19 asks learners to choose the correct spelling: mischiefs, seized, receipt, received, sufficient, weight, foreign, sovereignty, species, neighbours.",
+ "keyPoints": [
+  "i before e except after c (believe, receive).",
+  "Keep silent e before -able (manageable).",
+  "Plurals: consonant + y → -ies; vowel + y → -s.",
+  "Choose the correct spelling from options (Activity 6.19)."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Spelling rules: i before e except after c (niece, belief, but conceit, receive); keep silent e when adding -able (manage → manageable); remove silent e before -y (shine → shiny); plurals with -ies after a consonant + y (baby → babies) but -s after a vowel + y (day → days). Activity 6.19 asks learners to choose the correct spelling: mischiefs, seized, receipt, received, sufficient, weight, foreign, sovereignty, species, neighbours."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which spelling follows the i-before-e rule?",
+   "options": [
+    "beleif",
+    "believe-er",
+    "belive",
+    "belief"
+   ],
+   "correctIndex": 3,
+   "back": "belief",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which spelling is an exception after c?",
+   "options": [
+    "recive",
+    "receive",
+    "recieve",
+    "receeve"
+   ],
+   "correctIndex": 1,
+   "back": "receive",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Manage” + -able gives:",
+   "options": [
+    "manageeble",
+    "manageble",
+    "manageable",
+    "managable"
+   ],
+   "correctIndex": 2,
+   "back": "manageable",
+   "explanation": "Section 6.6.3, rule 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Shine” + -y gives:",
+   "options": [
+    "shiney",
+    "shinee",
+    "shiny",
+    "shinny"
+   ],
+   "correctIndex": 2,
+   "back": "shiny",
+   "explanation": "Section 6.6.3, rule 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The plural of “baby” is:",
+   "options": [
+    "babys",
+    "babies",
+    "babie",
+    "babyes"
+   ],
+   "correctIndex": 1,
+   "back": "babies",
+   "explanation": "Section 6.6.3, rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The plural of “day” is:",
+   "options": [
+    "daies",
+    "dayies",
+    "dayes",
+    "days"
+   ],
+   "correctIndex": 3,
+   "back": "days",
+   "explanation": "Section 6.6.3, rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The plural of “story” is:",
+   "options": [
+    "storys",
+    "storie",
+    "stories",
+    "storyes"
+   ],
+   "correctIndex": 2,
+   "back": "stories",
+   "explanation": "Section 6.6.3, rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “Ato Teklay has been caught doing lots of ____.”",
+   "options": [
+    "mischieves",
+    "mischeifs",
+    "mischefs",
+    "mischiefs"
+   ],
+   "correctIndex": 3,
+   "back": "mischiefs",
+   "explanation": "Activity 6.19, item 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “Tiruwork ____ the man furiously.”",
+   "options": [
+    "seazed",
+    "siezed",
+    "seized",
+    "seised"
+   ],
+   "correctIndex": 2,
+   "back": "seized",
+   "explanation": "Activity 6.19, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “asking for a ____ after buying any item.”",
+   "options": [
+    "recipt",
+    "reciept",
+    "receit",
+    "receipt"
+   ],
+   "correctIndex": 3,
+   "back": "receipt",
+   "explanation": "Activity 6.19, item 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “Have you ever ____ any message?”",
+   "options": [
+    "receeved",
+    "recived",
+    "recieved",
+    "received"
+   ],
+   "correctIndex": 3,
+   "back": "received",
+   "explanation": "Activity 6.19, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “I am always self-____.”",
+   "options": [
+    "sufficient",
+    "sifficeint",
+    "suficient",
+    "sufficeint"
+   ],
+   "correctIndex": 0,
+   "back": "sufficient",
+   "explanation": "Activity 6.19, item 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “check your ____.”",
+   "options": [
+    "wait",
+    "weight",
+    "wieght",
+    "weigth"
+   ],
+   "correctIndex": 1,
+   "back": "weight",
+   "explanation": "Activity 6.19, item 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “less interest for ____ products.”",
+   "options": [
+    "forein",
+    "foreign",
+    "foriegn",
+    "foreing"
+   ],
+   "correctIndex": 1,
+   "back": "foreign",
+   "explanation": "Activity 6.19, item 7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “trespass upon our ____.”",
+   "options": [
+    "sovereignity",
+    "soverniegnty",
+    "soverneignty",
+    "sovereignty"
+   ],
+   "correctIndex": 3,
+   "back": "sovereignty",
+   "explanation": "Activity 6.19, item 8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “main ____ of lion.”",
+   "options": [
+    "speceis",
+    "speceies",
+    "species",
+    "speces"
+   ],
+   "correctIndex": 2,
+   "back": "species",
+   "explanation": "Activity 6.19, item 9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choose the correct spelling: “____ have important roles.”",
+   "options": [
+    "Neighbours",
+    "Neigbours",
+    "Niebours",
+    "Neighbors"
+   ],
+   "correctIndex": 0,
+   "back": "Neighbours",
+   "explanation": "Activity 6.19, item 10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct plural of “key”?",
+   "options": [
+    "keys",
+    "kies",
+    "keyies",
+    "keys-y"
+   ],
+   "correctIndex": 0,
+   "back": "keys",
+   "explanation": "Section 6.6.3, rule 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct plural of “lorry”?",
+   "options": [
+    "lorryes",
+    "lorrie",
+    "lorries",
+    "lorrys"
+   ],
+   "correctIndex": 2,
+   "back": "lorries",
+   "explanation": "Section 6.6.3, rule 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word keeps the silent e before -able?",
+   "options": [
+    "encourgeable",
+    "encourageble",
+    "encouragable",
+    "encourageable"
+   ],
+   "correctIndex": 3,
+   "back": "encourageable",
+   "explanation": "Section 6.6.3, rule 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct form of “dice” + -y?",
+   "options": [
+    "dicey",
+    "dicie",
+    "diceyy",
+    "dicy"
+   ],
+   "correctIndex": 0,
+   "back": "dicey",
+   "explanation": "Section 6.6.3, rule 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the plural of “ice”?",
+   "options": [
+    "ice-s",
+    "icies",
+    "ices",
+    "iceis"
+   ],
+   "correctIndex": 2,
+   "back": "ices",
+   "explanation": "Section 6.6.3, rule 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is spelled correctly? #1",
+   "options": [
+    "cashere",
+    "casheir",
+    "cashier",
+    "cashiar"
+   ],
+   "correctIndex": 2,
+   "back": "cashier",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is spelled correctly? #2",
+   "options": [
+    "heigth",
+    "height",
+    "heihgt",
+    "hieght"
+   ],
+   "correctIndex": 1,
+   "back": "height",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is spelled correctly? #3",
+   "options": [
+    "lesure",
+    "leisure",
+    "liesure",
+    "leisur"
+   ],
+   "correctIndex": 1,
+   "back": "leisure",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is spelled correctly? #4",
+   "options": [
+    "nieghbor",
+    "neighbour (UK spelling only)",
+    "neighbor (US spelling)",
+    "neighbr"
+   ],
+   "correctIndex": 2,
+   "back": "neighbor (US spelling)",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is spelled correctly? #5",
+   "options": [
+    "wiegh",
+    "weigh",
+    "wieght",
+    "weighh"
+   ],
+   "correctIndex": 1,
+   "back": "weigh",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word follows the rule “i before e except after c”?",
+   "options": [
+    "ceiling",
+    "ceilling",
+    "cieling",
+    "ceilng"
+   ],
+   "correctIndex": 0,
+   "back": "ceiling",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word is an exception to i-before-e?",
+   "options": [
+    "achieve",
+    "piece",
+    "believe",
+    "weigh"
+   ],
+   "correctIndex": 3,
+   "back": "weigh",
+   "explanation": "Section 6.6.3, rule 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silent e”?",
+   "options": [
+    "an e at the start",
+    "an e at the end of a word that is not pronounced",
+    "a loud e",
+    "a double e"
+   ],
+   "correctIndex": 1,
+   "back": "an e at the end of a word that is not pronounced",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “suffix”?",
+   "options": [
+    "a word part added at the start",
+    "a root",
+    "a word part added at the end",
+    "a vowel"
+   ],
+   "correctIndex": 2,
+   "back": "a word part added at the end",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “prefix”?",
+   "options": [
+    "a word part added at the start",
+    "a root",
+    "a word part added at the end",
+    "a consonant"
+   ],
+   "correctIndex": 0,
+   "back": "a word part added at the start",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plural”?",
+   "options": [
+    "more than one",
+    "none",
+    "a title",
+    "one only"
+   ],
+   "correctIndex": 0,
+   "back": "more than one",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “consonant”?",
+   "options": [
+    "a silence",
+    "a vowel",
+    "a letter other than a, e, i, o, u",
+    "a number"
+   ],
+   "correctIndex": 2,
+   "back": "a letter other than a, e, i, o, u",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vowel”?",
+   "options": [
+    "b, c, d",
+    "x, y, z only",
+    "a, e, i, o or u",
+    "p, q, r"
+   ],
+   "correctIndex": 2,
+   "back": "a, e, i, o or u",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “spelling check”?",
+   "options": [
+    "looking up the correct form",
+    "guessing",
+    "erasing",
+    "skipping"
+   ],
+   "correctIndex": 0,
+   "back": "looking up the correct form",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dictionary”?",
+   "options": [
+    "a book of word meanings and spellings",
+    "a recipe",
+    "a novel",
+    "a map"
+   ],
+   "correctIndex": 0,
+   "back": "a book of word meanings and spellings",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “misspelling”?",
+   "options": [
+    "correct spelling",
+    "a title",
+    "incorrect spelling",
+    "a plural"
+   ],
+   "correctIndex": 2,
+   "back": "incorrect spelling",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “proofread”?",
+   "options": [
+    "burn it",
+    "delete it",
+    "check written work for errors",
+    "copy it"
+   ],
+   "correctIndex": 2,
+   "back": "check written work for errors",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “homophone”?",
+   "options": [
+    "words that sound the same but differ in spelling",
+    "words that are long",
+    "words with the same spelling",
+    "words with no sound"
+   ],
+   "correctIndex": 0,
+   "back": "words that sound the same but differ in spelling",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sovereignty”?",
+   "options": [
+    "a fruit",
+    "supreme power of a state",
+    "a song",
+    "a tool"
+   ],
+   "correctIndex": 1,
+   "back": "supreme power of a state",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “receipt”?",
+   "options": [
+    "a written proof of payment",
+    "a bird",
+    "a plant",
+    "a gift"
+   ],
+   "correctIndex": 0,
+   "back": "a written proof of payment",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sufficient”?",
+   "options": [
+    "enough",
+    "none",
+    "too little",
+    "too much"
+   ],
+   "correctIndex": 0,
+   "back": "enough",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “species”?",
+   "options": [
+    "a planet",
+    "a tool",
+    "a group of living things that breed together",
+    "a type of food"
+   ],
+   "correctIndex": 2,
+   "back": "a group of living things that breed together",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genuine citizen”?",
+   "options": [
+    "a true and honest citizen",
+    "a robot",
+    "a fake person",
+    "a visitor"
+   ],
+   "correctIndex": 0,
+   "back": "a true and honest citizen",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tolerance”?",
+   "options": [
+    "acceptance of others",
+    "hatred",
+    "anger",
+    "refusal"
+   ],
+   "correctIndex": 0,
+   "back": "acceptance of others",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trespass”?",
+   "options": [
+    "welcome",
+    "greet",
+    "invite",
+    "enter land without permission"
+   ],
+   "correctIndex": 3,
+   "back": "enter land without permission",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “furiously”?",
+   "options": [
+    "angrily",
+    "sadly",
+    "calmly",
+    "happily"
+   ],
+   "correctIndex": 0,
+   "back": "angrily",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mutual life”?",
+   "options": [
+    "life shared by people",
+    "hidden life",
+    "secret life",
+    "solitary life"
+   ],
+   "correctIndex": 0,
+   "back": "life shared by people",
+   "explanation": "",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word is correct?",
+   "options": [
+    "soverignty",
+    "sovreignty",
+    "sovereignty",
+    "sovereignity"
+   ],
+   "correctIndex": 2,
+   "back": "sovereignty",
+   "explanation": "Activity 6.19, item 8.",
+   "difficulty": "hard"
+  }
+ ]
+}

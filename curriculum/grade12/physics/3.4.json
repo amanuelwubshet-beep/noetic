@@ -1,0 +1,654 @@
+{
+ "summary": "Fluid flow. Flow is caused by pressure differences: fluid moves from high to low pressure (wind results from air moving from high to low pressure). Steady (laminar) flow: each particle follows a smooth streamline; laminar flow occurs at low velocity and in small pipes. Turbulent flow occurs above a critical speed, is irregular and occurs in larger pipes. Viscosity is internal friction between fluid layers that converts kinetic energy into internal energy. Flow rate Q = A v. Equation of continuity: A1 v1 = A2 v2 (constant flow rate along a pipe). Exercise 3.8 (crown) and Exercise 3.9 (floating block) are also in this section.",
+ "keyPoints": [
+  "Flow from high to low pressure regions.",
+  "Laminar (steady) flow: smooth streamlines, low speed, small pipes.",
+  "Turbulent flow: irregular, above a critical speed, larger pipes.",
+  "Continuity: A1 v1 = A2 v2; flow rate Q = A v."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Fluid flow. Flow is caused by pressure differences: fluid moves from high to low pressure (wind results from air moving from high to low pressure). Steady (laminar) flow: each particle follows a smooth streamline; laminar flow occurs at low velocity and in small pipes. Turbulent flow occurs above a critical speed, is irregular and occurs in larger pipes. Viscosity is internal friction between fluid layers that converts kinetic energy into internal energy. Flow rate Q = A v. Equation of continuity: A1 v1 = A2 v2 (constant flow rate along a pipe). Exercise 3.8 (crown) and Exercise 3.9 (floating block) are also in this section."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Fluid flow is caused by:",
+   "options": [
+    "differences in pressure",
+    "differences in mass only",
+    "magnets",
+    "differences in colour"
+   ],
+   "correctIndex": 0,
+   "back": "differences in pressure",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Wind is caused by air moving from:",
+   "options": [
+    "areas of equal pressure only",
+    "nowhere",
+    "high pressure to low pressure regions",
+    "low to high pressure"
+   ],
+   "correctIndex": 2,
+   "back": "high pressure to low pressure regions",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Steady (laminar) flow means:",
+   "options": [
+    "each particle follows a smooth path and paths never cross",
+    "particles stop",
+    "particles spin only",
+    "particles move randomly"
+   ],
+   "correctIndex": 0,
+   "back": "each particle follows a smooth path and paths never cross",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Laminar flow occurs when fluid has:",
+   "options": [
+    "no velocity",
+    "random velocity",
+    "low velocity and flows in small diameter pipes",
+    "very high velocity in large pipes"
+   ],
+   "correctIndex": 2,
+   "back": "low velocity and flows in small diameter pipes",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Turbulent flow occurs when:",
+   "options": [
+    "the pipe is closed",
+    "the fluid is solid",
+    "the velocity is above a critical speed",
+    "the velocity is zero"
+   ],
+   "correctIndex": 2,
+   "back": "the velocity is above a critical speed",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Turbulent flow is characterised by:",
+   "options": [
+    "fixed positions",
+    "straight parallel streamlines only",
+    "small whirlpool-like regions and irregular motion",
+    "no motion"
+   ],
+   "correctIndex": 2,
+   "back": "small whirlpool-like regions and irregular motion",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Viscosity is:",
+   "options": [
+    "gravitational attraction",
+    "internal friction between adjacent fluid layers",
+    "electric resistance",
+    "magnetic force"
+   ],
+   "correctIndex": 1,
+   "back": "internal friction between adjacent fluid layers",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Viscosity converts part of the fluid kinetic energy into:",
+   "options": [
+    "electric energy",
+    "internal energy",
+    "light energy",
+    "nuclear energy"
+   ],
+   "correctIndex": 1,
+   "back": "internal energy",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A streamline is:",
+   "options": [
+    "a circle",
+    "a straight pipe",
+    "a random path",
+    "the path taken by a fluid particle in steady flow"
+   ],
+   "correctIndex": 3,
+   "back": "the path taken by a fluid particle in steady flow",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The velocity of a fluid particle is always:",
+   "options": [
+    "tangent to the streamline",
+    "random",
+    "zero",
+    "perpendicular to the streamline"
+   ],
+   "correctIndex": 0,
+   "back": "tangent to the streamline",
+   "explanation": "Section 3.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Flow rate is the:",
+   "options": [
+    "energy per time",
+    "pressure per area",
+    "mass per unit volume",
+    "volume of fluid passing a point per unit time (Q = A v)"
+   ],
+   "correctIndex": 3,
+   "back": "volume of fluid passing a point per unit time (Q = A v)",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equation of continuity states that:",
+   "options": [
+    "A1 v1 = A2 v2",
+    "v1 = v2 always",
+    "A1/v1 = A2/v2 only",
+    "A1 + v1 = A2 + v2"
+   ],
+   "correctIndex": 0,
+   "back": "A1 v1 = A2 v2",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a pipe narrowing from area A1 to A2 (A2 < A1), the speed:",
+   "options": [
+    "decreases",
+    "stays the same",
+    "increases",
+    "becomes zero"
+   ],
+   "correctIndex": 2,
+   "back": "increases",
+   "explanation": "Section 3.4 (continuity).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pipe of cross-section 0.02 m2 carries water at 2 m/s. The flow rate is:",
+   "options": [
+    "0.4 m3/s",
+    "0.01 m3/s",
+    "0.04 m3/s",
+    "0.002 m3/s"
+   ],
+   "correctIndex": 2,
+   "back": "0.04 m3/s",
+   "explanation": "Section 3.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The same pipe narrows to 0.01 m2. Its new speed is:",
+   "options": [
+    "4 m/s",
+    "2 m/s",
+    "8 m/s",
+    "1 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "4 m/s",
+   "explanation": "Section 3.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Blood flow and aircraft lift are discussed as:",
+   "options": [
+    "farming only",
+    "sports only",
+    "cooking only",
+    "brainstorming questions on fluid flow"
+   ],
+   "correctIndex": 3,
+   "back": "brainstorming questions on fluid flow",
+   "explanation": "Brainstorming 3.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 3.8 finds the crown is:",
+   "options": [
+    "made of plastic",
+    "pure gold",
+    "not pure gold",
+    "made of iron only"
+   ],
+   "correctIndex": 2,
+   "back": "not pure gold",
+   "explanation": "Exercise 3.8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exercise 3.9 floating block with 75% submerged has density:",
+   "options": [
+    "1000 kg/m3",
+    "1250 kg/m3",
+    "250 kg/m3",
+    "750 kg/m3"
+   ],
+   "correctIndex": 3,
+   "back": "750 kg/m3",
+   "explanation": "Exercise 3.9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “steady flow”?",
+   "options": [
+    "flow that is random",
+    "flow that is turbulent",
+    "flow where velocity at a point does not change with time",
+    "flow that changes every second"
+   ],
+   "correctIndex": 2,
+   "back": "flow where velocity at a point does not change with time",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “critical speed”?",
+   "options": [
+    "speed above which flow becomes turbulent",
+    "speed of sound",
+    "speed of light",
+    "speed of rest"
+   ],
+   "correctIndex": 0,
+   "back": "speed above which flow becomes turbulent",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “internal friction”?",
+   "options": [
+    "static electricity",
+    "viscosity",
+    "magnetic attraction",
+    "gravity"
+   ],
+   "correctIndex": 1,
+   "back": "viscosity",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “whirlpool regions”?",
+   "options": [
+    "straight streamlines",
+    "stationary layers",
+    "solid bodies",
+    "swirling turbulent eddies"
+   ],
+   "correctIndex": 3,
+   "back": "swirling turbulent eddies",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “larger diameter pipes”?",
+   "options": [
+    "pipes that stop flow",
+    "pipes where turbulence is more likely at high speed",
+    "pipes that never allow flow",
+    "pipes that freeze flow"
+   ],
+   "correctIndex": 1,
+   "back": "pipes where turbulence is more likely at high speed",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure-driven flow”?",
+   "options": [
+    "flow due to pressure differences",
+    "flow due to sound",
+    "flow due to colour",
+    "flow due to light"
+   ],
+   "correctIndex": 0,
+   "back": "flow due to pressure differences",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atmospheric wind”?",
+   "options": [
+    "air flow from high to low pressure",
+    "rain",
+    "sand dunes",
+    "water from high ground"
+   ],
+   "correctIndex": 0,
+   "back": "air flow from high to low pressure",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cross-sectional area”?",
+   "options": [
+    "volume of a pipe",
+    "length of a pipe",
+    "mass of a pipe",
+    "area perpendicular to flow"
+   ],
+   "correctIndex": 3,
+   "back": "area perpendicular to flow",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “continuity”?",
+   "options": [
+    "conservation of colour",
+    "conservation of mass in steady flow",
+    "conservation of charge",
+    "conservation of energy only"
+   ],
+   "correctIndex": 1,
+   "back": "conservation of mass in steady flow",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mass flow rate”?",
+   "options": [
+    "volume per unit mass",
+    "mass per unit time passing a point",
+    "force per area",
+    "energy per time"
+   ],
+   "correctIndex": 1,
+   "back": "mass per unit time passing a point",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “velocity of fluid in narrow pipe”?",
+   "options": [
+    "unchanged",
+    "zero",
+    "higher than in wide pipe for same flow",
+    "lower than in wide pipe"
+   ],
+   "correctIndex": 2,
+   "back": "higher than in wide pipe for same flow",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heart pumping blood”?",
+   "options": [
+    "creates sound",
+    "stops blood flow",
+    "maintains blood flow in circulatory system",
+    "creates light"
+   ],
+   "correctIndex": 2,
+   "back": "maintains blood flow in circulatory system",
+   "explanation": "Brainstorming 3.7.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “aircraft lift”?",
+   "options": [
+    "electric force",
+    "weight of aircraft",
+    "magnetic force",
+    "pressure difference from airflow over wings"
+   ],
+   "correctIndex": 3,
+   "back": "pressure difference from airflow over wings",
+   "explanation": "Brainstorming 3.7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “laminar layer”?",
+   "options": [
+    "random turbulent layer",
+    "smooth layer of flowing fluid",
+    "gas bubble",
+    "solid layer"
+   ],
+   "correctIndex": 1,
+   "back": "smooth layer of flowing fluid",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fluid particle path”?",
+   "options": [
+    "streamline in steady flow",
+    "random walk",
+    "parabola only",
+    "circular orbit"
+   ],
+   "correctIndex": 0,
+   "back": "streamline in steady flow",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “energy loss in viscous flow”?",
+   "options": [
+    "potential energy loss",
+    "no energy loss",
+    "kinetic energy turned into electricity",
+    "kinetic energy turned into heat"
+   ],
+   "correctIndex": 3,
+   "back": "kinetic energy turned into heat",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “flow regime”?",
+   "options": [
+    "type of mass",
+    "type of colour",
+    "type of flow such as laminar or turbulent",
+    "type of energy"
+   ],
+   "correctIndex": 2,
+   "back": "type of flow such as laminar or turbulent",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “volumetric flow”?",
+   "options": [
+    "mass per unit volume",
+    "energy per unit mass",
+    "force per unit area",
+    "volume passing per unit time"
+   ],
+   "correctIndex": 3,
+   "back": "volume passing per unit time",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pressure drop in a constriction”?",
+   "options": [
+    "pressure becomes infinite",
+    "pressure falls where speed increases",
+    "pressure rises where speed increases",
+    "no pressure change"
+   ],
+   "correctIndex": 1,
+   "back": "pressure falls where speed increases",
+   "explanation": "Section 3.4 (continuity link).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pipe narrowing”?",
+   "options": [
+    "removal of pipe",
+    "reduction of cross-sectional area",
+    "zero area",
+    "increase of area"
+   ],
+   "correctIndex": 1,
+   "back": "reduction of cross-sectional area",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Laminar flow occurs at high velocity.",
+   "back": "False",
+   "explanation": "It occurs at low velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Turbulent flow occurs in narrow pipes at low speed.",
+   "back": "False",
+   "explanation": "It occurs above a critical speed in larger pipes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viscosity converts kinetic energy into internal energy.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Flow rate Q = A v.",
+   "back": "True",
+   "explanation": "Section 3.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The equation of continuity states A1 v1 = A2 ______.",
+   "back": "v2",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Fluid flows from regions of high to ______ pressure.",
+   "back": "low",
+   "explanation": "Section 3.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is viscosity?",
+   "back": "internal friction between adjacent layers of a fluid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a streamline?",
+   "back": "path followed by a fluid particle in steady flow.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a narrow section of pipe has faster flow.",
+   "back": "Continuity: A1 v1 = A2 v2 so smaller area means larger speed for the same flow rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pipe of area 0.05 m2 carries water at 1 m/s. Its flow rate is:",
+   "options": [
+    "1 m3/s",
+    "0.005 m3/s",
+    "0.05 m3/s",
+    "0.5 m3/s"
+   ],
+   "correctIndex": 2,
+   "back": "0.05 m3/s",
+   "explanation": "Section 3.4 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water flows at 3 m/s through a pipe of area 0.01 m2. The flow rate is:",
+   "options": [
+    "0.3 m3/s",
+    "3 m3/s",
+    "0.03 m3/s",
+    "0.003 m3/s"
+   ],
+   "correctIndex": 2,
+   "back": "0.03 m3/s",
+   "explanation": "Section 3.4 (calculation).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pipe of area 0.04 m2 at 2 m/s narrows to 0.02 m2. The new speed is:",
+   "options": [
+    "4 m/s",
+    "1 m/s",
+    "8 m/s",
+    "2 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "4 m/s",
+   "explanation": "Section 3.4 (continuity calculation).",
+   "difficulty": "hard"
+  }
+ ]
+}

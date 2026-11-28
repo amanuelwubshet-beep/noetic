@@ -1,0 +1,598 @@
+{
+ "summary": "Introduction to Big Data. Big data refers to data sources so massive and complex that typical processing software or database tools cannot handle them. The explosion of data since the digital age comes from computers, the internet and sensors that convert the physical world into digital data. Sources include point-of-sale systems, IoT devices, marketing firms, social media posts, smartphone location data and surveys. Collecting useful data starts by identifying sources, then building a pipeline to storage and analysis to create value for organisations.",
+ "keyPoints": [
+  "Big data: data too massive and complex for typical tools.",
+  "Sources: transactions, IoT, social media, smartphones, surveys.",
+  "Data collection begins by identifying useful sources.",
+  "Data is converted into business value through pipelines."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Introduction to Big Data. Big data refers to data sources so massive and complex that typical processing software or database tools cannot handle them. The explosion of data since the digital age comes from computers, the internet and sensors that convert the physical world into digital data. Sources include point-of-sale systems, IoT devices, marketing firms, social media posts, smartphone location data and surveys. Collecting useful data starts by identifying sources, then building a pipeline to storage and analysis to create value for organisations."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Big data refers to:",
+   "options": [
+    "paper books in a library",
+    "data sources so massive and complex that typical tools struggle to process them",
+    "small handwritten notes",
+    "a single spreadsheet"
+   ],
+   "correctIndex": 1,
+   "back": "data sources so massive and complex that typical tools struggle to process them",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The explosion of data has been driven by:",
+   "options": [
+    "only telegraphs",
+    "only printing presses",
+    "only radio",
+    "computers, the internet and sensors capturing the physical world"
+   ],
+   "correctIndex": 3,
+   "back": "computers, the internet and sensors capturing the physical world",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An example of a business data source is:",
+   "options": [
+    "a sewing kit",
+    "point-of-sale software",
+    "a garden hose",
+    "a school bell"
+   ],
+   "correctIndex": 1,
+   "back": "point-of-sale software",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "IoT ecosystems are a source of:",
+   "options": [
+    "handwritten letters",
+    "endpoint device data",
+    "museum tickets",
+    "paper maps"
+   ],
+   "correctIndex": 1,
+   "back": "endpoint device data",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Smartphone location data is a:",
+   "options": [
+    "type of paper",
+    "source of big data",
+    "type of battery",
+    "type of cable"
+   ],
+   "correctIndex": 1,
+   "back": "source of big data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Surveys that ask customers for information are:",
+   "options": [
+    "a source of big data",
+    "illegal",
+    "never useful",
+    "only for sports"
+   ],
+   "correctIndex": 0,
+   "back": "a source of big data",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first step of big data collection is:",
+   "options": [
+    "identifying useful data sources",
+    "printing everything",
+    "ignoring sources",
+    "deleting all data"
+   ],
+   "correctIndex": 0,
+   "back": "identifying useful data sources",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "After identifying sources, an organisation must:",
+   "options": [
+    "build a pipeline from sources to storage",
+    "give data to strangers",
+    "throw data away",
+    "hide data"
+   ],
+   "correctIndex": 0,
+   "back": "build a pipeline from sources to storage",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Figure 2.2 is titled:",
+   "options": [
+    "types of cars",
+    "rules of football",
+    "big data source to storage",
+    "weather in Ethiopia"
+   ],
+   "correctIndex": 2,
+   "back": "big data source to storage",
+   "explanation": "Figure 2.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 2.1 asks what big data is and how it differs from data. The difference is mainly:",
+   "options": [
+    "scale, speed and complexity",
+    "language",
+    "colour",
+    "shape"
+   ],
+   "correctIndex": 0,
+   "back": "scale, speed and complexity",
+   "explanation": "Brainstorming 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Social media posts are a source of:",
+   "options": [
+    "hammers",
+    "weather instruments",
+    "big data",
+    "trains"
+   ],
+   "correctIndex": 2,
+   "back": "big data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Marketing firms are a source of:",
+   "options": [
+    "bread baking",
+    "cloud seeding",
+    "gardening",
+    "big data"
+   ],
+   "correctIndex": 3,
+   "back": "big data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data pipeline”?",
+   "options": [
+    "process moving data from source to storage and analysis",
+    "a water pipe",
+    "a gas pipe",
+    "a sewer"
+   ],
+   "correctIndex": 0,
+   "back": "process moving data from source to storage and analysis",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exponential explosion”?",
+   "options": [
+    "no growth",
+    "slow decline",
+    "stable amount",
+    "very rapid growth in amount"
+   ],
+   "correctIndex": 3,
+   "back": "very rapid growth in amount",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digital age”?",
+   "options": [
+    "stone age",
+    "period when data is produced digitally",
+    "bronze age",
+    "iron age"
+   ],
+   "correctIndex": 1,
+   "back": "period when data is produced digitally",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “physical world converted to digital”?",
+   "options": [
+    "stone carvings",
+    "sensors turning real events into data",
+    "paintings",
+    "handwritten letters"
+   ],
+   "correctIndex": 1,
+   "back": "sensors turning real events into data",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “typical database tools”?",
+   "options": [
+    "common tools for storing and querying ordinary data",
+    "ovens",
+    "bulldozers",
+    "hammers"
+   ],
+   "correctIndex": 0,
+   "back": "common tools for storing and querying ordinary data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “point-of-sale”?",
+   "options": [
+    "a map point",
+    "place where sales transactions are recorded",
+    "a sports field",
+    "a paint shop"
+   ],
+   "correctIndex": 1,
+   "back": "place where sales transactions are recorded",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “endpoint device”?",
+   "options": [
+    "cloud storage only",
+    "central server only",
+    "device at the edge of a network",
+    "printer tray"
+   ],
+   "correctIndex": 2,
+   "back": "device at the edge of a network",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “customer prospects”?",
+   "options": [
+    "former staff",
+    "potential future customers",
+    "old suppliers",
+    "competitors"
+   ],
+   "correctIndex": 1,
+   "back": "potential future customers",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data can be handled by any ordinary spreadsheet.",
+   "back": "False",
+   "explanation": "It is too massive for typical tools.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data comes from many sources, including social media.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surveys are not a source of big data.",
+   "back": "False",
+   "explanation": "They are listed as a source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The digital age increased the amount of generated data.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data collection starts after storage.",
+   "back": "False",
+   "explanation": "It starts by identifying useful sources.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Big data is generated from IoT ______ and social media.",
+   "back": "devices",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The amount of data is growing exponentially since the dawn of the ______ age.",
+   "back": "digital",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A pipeline moves data from sources to ______.",
+   "back": "storage",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name three sources of big data.",
+   "back": "point-of-sale, IoT devices, social media, smartphones, surveys (any three).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is big data hard to process with typical tools?",
+   "back": "because its size and complexity exceed ordinary software and database capacity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is big data?",
+   "back": "data sets too massive and complex for typical processing tools.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a data pipeline?",
+   "back": "a process moving data from sources to storage and analysis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes big data sources in Ethiopia’s context?",
+   "options": [
+    "banks, airlines and telecoms",
+    "only schools",
+    "only farms",
+    "only parks"
+   ],
+   "correctIndex": 0,
+   "back": "banks, airlines and telecoms",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which data source comes from people answering questions?",
+   "options": [
+    "turbines",
+    "satellites",
+    "engines",
+    "surveys"
+   ],
+   "correctIndex": 3,
+   "back": "surveys",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Marketing firms can be a source of:",
+   "options": [
+    "harbour records",
+    "big data",
+    "mining data",
+    "weather stations"
+   ],
+   "correctIndex": 1,
+   "back": "big data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Smartphone data can include:",
+   "options": [
+    "loose coins",
+    "location data",
+    "paper maps only",
+    "a handwritten diary"
+   ],
+   "correctIndex": 1,
+   "back": "location data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Social media posts are useful for big data because they are:",
+   "options": [
+    "silent records",
+    "tiny personal notes",
+    "large volumes of user content",
+    "blank pages"
+   ],
+   "correctIndex": 2,
+   "back": "large volumes of user content",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A big data pipeline ends at:",
+   "options": [
+    "the dustbin",
+    "the window",
+    "storage and analysis",
+    "the printer"
+   ],
+   "correctIndex": 2,
+   "back": "storage and analysis",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Data becomes big data when it is:",
+   "options": [
+    "too massive or complex for typical tools",
+    "small and simple",
+    "handwritten",
+    "printed on paper"
+   ],
+   "correctIndex": 0,
+   "back": "too massive or complex for typical tools",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conversion of physical events into digital data is done by:",
+   "options": [
+    "candles",
+    "hand-written ledgers",
+    "paper forms only",
+    "sensors and digital devices"
+   ],
+   "correctIndex": 3,
+   "back": "sensors and digital devices",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The rise of computers and internet has led to:",
+   "options": [
+    "less data",
+    "no data",
+    "exponential growth of data",
+    "stable paper data"
+   ],
+   "correctIndex": 2,
+   "back": "exponential growth of data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Organisations must identify which data is:",
+   "options": [
+    "useless only",
+    "all data at random",
+    "secret only",
+    "useful for their goals"
+   ],
+   "correctIndex": 3,
+   "back": "useful for their goals",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “endpoint devices in IoT”?",
+   "options": [
+    "printing machines",
+    "sensors and devices sending data",
+    "storage racks",
+    "cash drawers"
+   ],
+   "correctIndex": 1,
+   "back": "sensors and devices sending data",
+   "explanation": "Section 2.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “point-of-sale data”?",
+   "options": [
+    "sports data",
+    "weather data",
+    "road data",
+    "sales transaction data"
+   ],
+   "correctIndex": 3,
+   "back": "sales transaction data",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data concept”?",
+   "options": [
+    "short messages",
+    "tiny files",
+    "small notebooks",
+    "data collections too large for ordinary tools"
+   ],
+   "correctIndex": 3,
+   "back": "data collections too large for ordinary tools",
+   "explanation": "Figure 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data can be processed by any ordinary database tool.",
+   "back": "False",
+   "explanation": "It exceeds typical database capacity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Point-of-sale software is a source of big data.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The digital age has slowed the growth of data.",
+   "back": "False",
+   "explanation": "It has increased data growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Identifying sources is the start of big data collection.",
+   "back": "True",
+   "explanation": "Section 2.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Big data sources include only banks.",
+   "back": "False",
+   "explanation": "They include many sources.",
+   "difficulty": "easy"
+  }
+ ]
+}

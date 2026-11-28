@@ -1,0 +1,640 @@
+{
+ "summary": "Electromagnetic induction. Electricity and magnetism are linked: Oersted and Ampère showed that currents produce magnetic fields, and in 1831 Michael Faraday showed that a changing magnetic field induces an electromotive force (emf) and hence a current in a closed circuit. This led to the dynamo (generator). Faraday and Henry’s experiments underpin generators and transformers. Magnetic flux Φ = B A cos θ (weber, Wb) measures the magnetic field passing through an area. Activity 4.2 uses a coil and galvanometer to observe the pointer as a magnet moves toward, stops in, and moves away from the coil.",
+ "keyPoints": [
+  "Electromagnetic induction: a changing magnetic field induces an emf.",
+  "Faraday (1831) and Henry; leads to generators and transformers.",
+  "Magnetic flux Φ = B A cos θ (Wb).",
+  "Induced current occurs only when flux changes."
+ ],
+ "details": [
+  {
+   "heading": "Overview",
+   "body": "Electromagnetic induction. Electricity and magnetism are linked: Oersted and Ampère showed that currents produce magnetic fields, and in 1831 Michael Faraday showed that a changing magnetic field induces an electromotive force (emf) and hence a current in a closed circuit. This led to the dynamo (generator). Faraday and Henry’s experiments underpin generators and transformers. Magnetic flux Φ = B A cos θ (weber, Wb) measures the magnetic field passing through an area. Activity 4.2 uses a coil and galvanometer to observe the pointer as a magnet moves toward, stops in, and moves away from the coil."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electromagnetic induction is:",
+   "options": [
+    "production of an induced emf by a changing magnetic field",
+    "production of a magnetic field by a steady current only",
+    "production of sound by vibration",
+    "production of heat by friction"
+   ],
+   "correctIndex": 0,
+   "back": "production of an induced emf by a changing magnetic field",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Michael Faraday discovered electromagnetic induction in:",
+   "options": [
+    "1831",
+    "1800",
+    "1687",
+    "1905"
+   ],
+   "correctIndex": 0,
+   "back": "1831",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oersted and Ampère showed that:",
+   "options": [
+    "magnets always produce electricity",
+    "magnets produce no fields",
+    "electricity cannot be magnetic",
+    "moving electric charges produce magnetic fields"
+   ],
+   "correctIndex": 3,
+   "back": "moving electric charges produce magnetic fields",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A variable magnetic field can produce:",
+   "options": [
+    "only light",
+    "an electromotive force (emf)",
+    "only heat",
+    "nothing"
+   ],
+   "correctIndex": 1,
+   "back": "an electromotive force (emf)",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The emf in a closed circuit drives:",
+   "options": [
+    "a gravity wave",
+    "a magnetic monopole",
+    "an induced current",
+    "a static charge only"
+   ],
+   "correctIndex": 2,
+   "back": "an induced current",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Faraday’s discovery led to the invention of:",
+   "options": [
+    "the telephone",
+    "the radio",
+    "the microwave oven",
+    "the dynamo (generator)"
+   ],
+   "correctIndex": 3,
+   "back": "the dynamo (generator)",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnetic flux is defined as:",
+   "options": [
+    "Φ = A/B",
+    "Φ = B/A",
+    "Φ = B A cos θ",
+    "Φ = B + A"
+   ],
+   "correctIndex": 2,
+   "back": "Φ = B A cos θ",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of magnetic flux is:",
+   "options": [
+    "henry only",
+    "weber (Wb)",
+    "ohm",
+    "tesla only"
+   ],
+   "correctIndex": 1,
+   "back": "weber (Wb)",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A coil of area 0.02 m2 in a field of 0.5 T perpendicular to the plane has flux:",
+   "options": [
+    "0.01 Wb",
+    "0.5 Wb",
+    "0.1 Wb",
+    "0.001 Wb"
+   ],
+   "correctIndex": 0,
+   "back": "0.01 Wb",
+   "explanation": "Section 4.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Flux is maximum when the field is:",
+   "options": [
+    "perpendicular to the area (cos θ = 1)",
+    "at 45°",
+    "zero",
+    "parallel to the area (cos θ = 1)"
+   ],
+   "correctIndex": 0,
+   "back": "perpendicular to the area (cos θ = 1)",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Flux is zero when the field is:",
+   "options": [
+    "at 0°",
+    "perpendicular to the area",
+    "parallel to the area (θ = 90°)",
+    "strong"
+   ],
+   "correctIndex": 2,
+   "back": "parallel to the area (θ = 90°)",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Activity 4.2, the galvanometer pointer deflects when:",
+   "options": [
+    "the magnet is held still",
+    "the battery is removed",
+    "the magnet moves relative to the coil",
+    "the coil is removed from the circuit"
+   ],
+   "correctIndex": 2,
+   "back": "the magnet moves relative to the coil",
+   "explanation": "Activity 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When the magnet is held stationary inside the coil, the galvanometer shows:",
+   "options": [
+    "a steady large current",
+    "a reversed current",
+    "no induced current",
+    "an emf of infinity"
+   ],
+   "correctIndex": 2,
+   "back": "no induced current",
+   "explanation": "Activity 4.2, item 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electromagnetic induction can only occur when:",
+   "options": [
+    "the magnet is at rest",
+    "the magnetic flux through the coil changes",
+    "there is no coil",
+    "the flux is constant"
+   ],
+   "correctIndex": 1,
+   "back": "the magnetic flux through the coil changes",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Generators and transformers are based on:",
+   "options": [
+    "nuclear fission only",
+    "thermal expansion only",
+    "electromagnetic induction",
+    "electrostatic attraction only"
+   ],
+   "correctIndex": 2,
+   "back": "electromagnetic induction",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“Electromotive force” is:",
+   "options": [
+    "a flux value",
+    "the voltage that drives current in a circuit",
+    "a force between magnets",
+    "a magnetic field"
+   ],
+   "correctIndex": 1,
+   "back": "the voltage that drives current in a circuit",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Dynamo” is:",
+   "options": [
+    "a generator producing electricity by induction",
+    "a motor only",
+    "a battery",
+    "a heater"
+   ],
+   "correctIndex": 0,
+   "back": "a generator producing electricity by induction",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brainstorming 4.4 asks whether a magnet and coil can produce electricity. The answer is:",
+   "options": [
+    "only if the coil is iron",
+    "yes, when the magnet moves relative to the coil",
+    "no, never",
+    "only if the magnet is hot"
+   ],
+   "correctIndex": 1,
+   "back": "yes, when the magnet moves relative to the coil",
+   "explanation": "Brainstorming 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closed circuit”?",
+   "options": [
+    "a complete loop allowing current",
+    "an insulator",
+    "a broken wire",
+    "an open gap"
+   ],
+   "correctIndex": 0,
+   "back": "a complete loop allowing current",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “flux linkage”?",
+   "options": [
+    "flux outside the coil",
+    "flux in a vacuum",
+    "flux passing through all turns of a coil",
+    "flux of heat"
+   ],
+   "correctIndex": 2,
+   "back": "flux passing through all turns of a coil",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “galvanometer”?",
+   "options": [
+    "instrument measuring temperature",
+    "instrument detecting small currents",
+    "instrument measuring mass",
+    "instrument measuring length"
+   ],
+   "correctIndex": 1,
+   "back": "instrument detecting small currents",
+   "explanation": "Activity 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Henry’s contribution”?",
+   "options": [
+    "discovered the electron",
+    "discovered penicillin",
+    "discovered X-rays",
+    "experiments on induction alongside Faraday"
+   ],
+   "correctIndex": 3,
+   "back": "experiments on induction alongside Faraday",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induction in coils”?",
+   "options": [
+    "heat produced in coils",
+    "emf produced in coils by flux change",
+    "light produced in coils",
+    "sound produced in coils"
+   ],
+   "correctIndex": 1,
+   "back": "emf produced in coils by flux change",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “changing magnetic field”?",
+   "options": [
+    "zero field",
+    "constant field",
+    "field without poles",
+    "field strength or direction varying with time"
+   ],
+   "correctIndex": 3,
+   "back": "field strength or direction varying with time",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pioneering experiments”?",
+   "options": [
+    "experiments that failed",
+    "experiments in cooking",
+    "early experiments that open a new field",
+    "experiments in sport"
+   ],
+   "correctIndex": 2,
+   "back": "early experiments that open a new field",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “modern electricity supply”?",
+   "options": [
+    "generators and transformers based on induction",
+    "solar panels only",
+    "batteries only",
+    "fuel cells only"
+   ],
+   "correctIndex": 0,
+   "back": "generators and transformers based on induction",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “area vector”?",
+   "options": [
+    "vector perpendicular to the surface",
+    "vector of time",
+    "vector along the surface",
+    "vector of mass"
+   ],
+   "correctIndex": 0,
+   "back": "vector perpendicular to the surface",
+   "explanation": "Section 4.4 (general).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cos θ factor”?",
+   "options": [
+    "component of charge",
+    "component of mass",
+    "component of field perpendicular to area",
+    "component of time"
+   ],
+   "correctIndex": 2,
+   "back": "component of field perpendicular to area",
+   "explanation": "Section 4.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “flux change rate”?",
+   "options": [
+    "Δt/ΔΦ",
+    "ΔΦ/Δt",
+    "ΔΦ + Δt",
+    "ΔΦ × Δt"
+   ],
+   "correctIndex": 1,
+   "back": "ΔΦ/Δt",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induced current direction”?",
+   "options": [
+    "fixed always clockwise",
+    "determined by Lenz’s law",
+    "determined by colour",
+    "random"
+   ],
+   "correctIndex": 1,
+   "back": "determined by Lenz’s law",
+   "explanation": "Section 4.5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induction practical utility”?",
+   "options": [
+    "decorating only",
+    "generation and transmission of electricity",
+    "cooking food only",
+    "painting only"
+   ],
+   "correctIndex": 1,
+   "back": "generation and transmission of electricity",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “world without electricity”?",
+   "options": [
+    "a world lacking lights, trains and computers",
+    "a world with generators",
+    "a world with radios",
+    "a world with transformers"
+   ],
+   "correctIndex": 0,
+   "back": "a world lacking lights, trains and computers",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electricity and magnetism unity”?",
+   "options": [
+    "they cancel out",
+    "they are unrelated",
+    "they are the same thing",
+    "they are interrelated"
+   ],
+   "correctIndex": 3,
+   "back": "they are interrelated",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electricity and magnetism are unrelated, according to Faraday.",
+   "back": "False",
+   "explanation": "Faraday showed they are linked.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Moving magnets can produce electric currents.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A stationary magnet and coil always produce a current.",
+   "back": "False",
+   "explanation": "Induction requires changing flux.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Faraday invented the dynamo.",
+   "back": "True",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetic flux is measured in tesla.",
+   "back": "False",
+   "explanation": "It is measured in weber.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Faraday discovered electromagnetic induction in ______.",
+   "back": "1831",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Magnetic flux Φ = B A cos ______.",
+   "back": "θ",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An induced current requires a changing magnetic ______.",
+   "back": "flux",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a stationary magnet in a coil gives no current.",
+   "back": "No change in flux occurs, so no emf is induced.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electromagnetic induction?",
+   "back": "production of an emf by a changing magnetic flux.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is magnetic flux?",
+   "back": "the product of magnetic field and area, Φ = B A cos θ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A magnet is moved faster through a coil. The induced emf:",
+   "options": [
+    "stays zero",
+    "decreases",
+    "increases",
+    "reverses permanently"
+   ],
+   "correctIndex": 2,
+   "back": "increases",
+   "explanation": "Section 4.4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Moving a magnet in and out of a coil produces:",
+   "options": [
+    "an alternating induced emf",
+    "no emf",
+    "a steady direct emf",
+    "a magnetic monopole"
+   ],
+   "correctIndex": 0,
+   "back": "an alternating induced emf",
+   "explanation": "Activity 4.2, item 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Flux through a loop of area 0.05 m2 in a 0.2 T field (perpendicular) is:",
+   "options": [
+    "0.25 Wb",
+    "0.1 Wb",
+    "0.01 Wb",
+    "0.001 Wb"
+   ],
+   "correctIndex": 2,
+   "back": "0.01 Wb",
+   "explanation": "Section 4.4 (calculation).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is measured by a galvanometer in Activity 4.2?",
+   "options": [
+    "induced current",
+    "mass",
+    "magnetic flux density only",
+    "temperature"
+   ],
+   "correctIndex": 0,
+   "back": "induced current",
+   "explanation": "Activity 4.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Induction was used by Faraday and Henry to develop:",
+   "options": [
+    "microscopes",
+    "thermometers",
+    "telescopes",
+    "generators and transformers"
+   ],
+   "correctIndex": 3,
+   "back": "generators and transformers",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The pioneering experiments led to the development of:",
+   "options": [
+    "rock churches",
+    "modern generators and transformers",
+    "ancient pyramids",
+    "steam engines only"
+   ],
+   "correctIndex": 1,
+   "back": "modern generators and transformers",
+   "explanation": "Section 4.4.",
+   "difficulty": "medium"
+  }
+ ]
+}
