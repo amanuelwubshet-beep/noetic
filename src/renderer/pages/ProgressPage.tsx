@@ -8,10 +8,10 @@ import {
   TrendingUp,
 } from 'lucide-react'
 
-import { Stat } from '../components/Progress'
+import { ProgressRing, SemiCircleStat, Stat } from '../components/Progress'
 import { EmptyState, Banner } from '../components/Banner'
 import { mastery } from '@shared/sm2'
-import type { Card, Deck, ReviewState } from '@shared/types'
+import type { ActivityStat, Card, Deck, ReviewState } from '@shared/types'
 
 const TYPE_LABEL: Record<Card['type'], string> = {
   flashcard: 'Flashcards',
@@ -37,9 +37,12 @@ function clampPct(n: number): number {
 export function ProgressPage({
   decks,
   progress,
+  activityStat = 'semicircle',
 }: {
   decks: Deck[]
   progress: Record<string, ReviewState>
+  /** How to draw the study-activity stat. Defaults to semi-circle. */
+  activityStat?: ActivityStat
 }) {
   const [reviews, setReviews] = useState<Awaited<ReturnType<typeof window.amex.getReviews>>>([])
   const [range, setRange] = useState<7 | 30 | 90>(30)
@@ -141,7 +144,11 @@ export function ProgressPage({
     )
   }
 
-  const maxDay = Math.max(1, ...Array.from(daily.values()))
+  /* ------------------------------ activity ------------------------------ */
+
+  const activeDays = daily.size
+  const totalInRange = Array.from(daily.values()).reduce((s, n) => s + n, 0)
+  const consistency = clampPct((activeDays / Math.max(1, range)) * 100)
 
   return (
     <div className="mx-auto max-w-6xl px-8 py-8">
@@ -206,8 +213,21 @@ export function ProgressPage({
             <div className="py-10 text-center text-sm text-ink-muted dark:text-ink-dark-muted">
               No reviews in the last {range} days.
             </div>
+          ) : activityStat === 'graph' ? (
+            <ActivityChart
+              daily={daily}
+              range={range}
+              maxDay={Math.max(1, ...Array.from(daily.values()))}
+            />
           ) : (
-            <ActivityChart daily={daily} range={range} maxDay={maxDay} />
+            <div className="flex justify-center py-2">
+              <SemiCircleStat
+                label="Consistency"
+                value={`${consistency}%`}
+                pct={consistency / 100}
+                hint={`${totalInRange} review${totalInRange === 1 ? '' : 's'} · ${activeDays} active day${activeDays === 1 ? '' : 's'} in ${range}d`}
+              />
+            </div>
           )}
         </section>
 
@@ -215,12 +235,14 @@ export function ProgressPage({
           <h2 className="mb-4 text-sm font-semibold text-ink dark:text-ink-dark">
             Cards due now
           </h2>
-          <div className="mb-4">
-            <div className="text-4xl font-semibold tabular-nums text-ink dark:text-ink-dark">
-              {totals.due}
-            </div>
+          <div className="mb-4 flex items-center gap-4">
+            <ProgressRing value={totals.due / Math.max(1, totals.total)} size={72} stroke={7}>
+              <span className="text-lg font-semibold tabular-nums text-ink dark:text-ink-dark">
+                {totals.due}
+              </span>
+            </ProgressRing>
             <div className="text-xs text-ink-muted dark:text-ink-dark-muted">
-              of {totals.total} cards
+              due of {totals.total} card{totals.total === 1 ? '' : 's'}
             </div>
           </div>
           <div className="space-y-2">
@@ -253,20 +275,17 @@ export function ProgressPage({
                 ? deck.cards.reduce((s, c) => s + mastery(c), 0) / deck.cards.length
                 : 0
             return (
-              <div key={deck.id}>
-                <div className="mb-1 flex items-center justify-between text-sm">
-                  <span className="truncate font-medium text-ink dark:text-ink-dark">{deck.title}</span>
-                  <span className="shrink-0 tabular-nums text-ink-muted dark:text-ink-dark-muted">
-                    {Math.round(avg * 100)}% · {deck.cards.length} cards
+              <div key={deck.id} className="flex items-center gap-3">
+                <ProgressRing value={avg} size={48} stroke={5}>
+                  <span className="text-[10px] font-semibold tabular-nums text-ink dark:text-ink-dark">
+                    {Math.round(avg * 100)}%
                   </span>
-                </div>
-                <div className="h-2 overflow-hidden rounded-full bg-surface dark:bg-surface-dark-raised">
-                  <motion.div
-                    initial={{ width: 0 }}
-                    animate={{ width: `${avg * 100}%` }}
-                    transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                    className="h-full rounded-full bg-brand-500"
-                  />
+                </ProgressRing>
+                <div className="min-w-0 flex-1">
+                  <div className="truncate text-sm font-medium text-ink dark:text-ink-dark">{deck.title}</div>
+                  <div className="text-xs text-ink-muted dark:text-ink-dark-muted">
+                    {deck.cards.length} card{deck.cards.length === 1 ? '' : 's'}
+                  </div>
                 </div>
               </div>
             )
@@ -284,20 +303,26 @@ export function ProgressPage({
             {byType.map(({ type, count, correct, reviews: n }) => {
               const acc = n > 0 ? clampPct((correct / n) * 100) : null
               return (
-                <div key={type} className="rounded-xl bg-surface p-4 dark:bg-surface-dark-raised">
-                  <div className="flex items-center gap-2">
-                    <span className={`h-2.5 w-2.5 rounded-full ${TYPE_COLOR[type]}`} />
-                    <span className="text-sm font-medium text-ink dark:text-ink-dark">
-                      {TYPE_LABEL[type]}
+                <div key={type} className="flex items-center gap-4 rounded-xl bg-surface p-4 dark:bg-surface-dark-raised">
+                  <ProgressRing value={(acc ?? 0) / 100} size={56} stroke={5}>
+                    <span className="text-[11px] font-semibold tabular-nums text-ink dark:text-ink-dark">
+                      {acc === null ? '–' : `${acc}%`}
                     </span>
-                    <span className="ml-auto text-sm font-semibold tabular-nums text-ink dark:text-ink-dark">
-                      {count}
-                    </span>
-                  </div>
-                  <div className="mt-2 text-xs text-ink-muted dark:text-ink-dark-muted">
-                    {acc === null
-                      ? 'Not studied yet'
-                      : `${clampPct(acc)}% correct over ${n} review${n === 1 ? '' : 's'}`}
+                  </ProgressRing>
+                  <div className="min-w-0">
+                    <div className="flex items-center gap-2">
+                      <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${TYPE_COLOR[type]}`} />
+                      <span className="text-sm font-medium text-ink dark:text-ink-dark">
+                        {TYPE_LABEL[type]}
+                      </span>
+                    </div>
+                    <div className="mt-1 text-xs text-ink-muted dark:text-ink-dark-muted">
+                      {count} card{count === 1 ? '' : 's'}
+                      {' · '}
+                      {acc === null
+                        ? 'Not studied yet'
+                        : `${acc}% correct over ${n} review${n === 1 ? '' : 's'}`}
+                    </div>
                   </div>
                 </div>
               )
@@ -313,6 +338,7 @@ export function ProgressPage({
     </div>
   )
 }
+
 
 function ActivityChart({
   daily,

@@ -84,6 +84,68 @@ export function ProgressRing({
   )
 }
 
+/**
+ * Half-circle (semi-circle) stat: a 180° gauge arc with a value inside.
+ * `pct` is the filled portion, 0..1; `value` is what reads inside the arc.
+ */
+export function SemiCircleStat({
+  label,
+  value,
+  pct,
+  hint,
+  size = 220,
+  stroke = 16,
+}: {
+  label: string
+  value: ReactNode
+  /** 0..1 filled portion of the half-circle. */
+  pct: number
+  hint?: string
+  size?: number
+  stroke?: number
+}) {
+  const clamped = Math.max(0, Math.min(1, pct))
+  const r = (size - stroke) / 2
+  const cx = size / 2
+  const cy = size / 2
+  const height = size / 2 + stroke
+  // Upper half-circle, left point -> right point.
+  const arc = `M ${cx - r} ${cy} A ${r} ${r} 0 0 1 ${cx + r} ${cy}`
+  const half = Math.PI * r
+
+  return (
+    <div className="flex flex-col items-center" style={{ width: size }}>
+      <div className="relative" style={{ width: size, height }}>
+        <svg width={size} height={height} viewBox={`0 0 ${size} ${height}`} role="img" aria-label={`${label}: ${Math.round(clamped * 100)}%`}>
+          <path
+            d={arc}
+            fill="none"
+            strokeWidth={stroke}
+            strokeLinecap="round"
+            className="stroke-surface-raised dark:stroke-surface-dark-raised"
+          />
+          <path
+            d={arc}
+            fill="none"
+            strokeWidth={stroke}
+            strokeLinecap="round"
+            strokeDasharray={half}
+            strokeDashoffset={half * (1 - clamped)}
+            className="stroke-brand-500 transition-[stroke-dashoffset] duration-700"
+          />
+        </svg>
+        <div className="absolute inset-x-0 bottom-1 flex justify-center">
+          <div className="text-2xl font-semibold tabular-nums text-ink dark:text-ink-dark">{value}</div>
+        </div>
+      </div>
+      <div className="mt-1 text-[11px] font-medium uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
+        {label}
+      </div>
+      {hint && <div className="mt-0.5 text-center text-xs text-ink-muted dark:text-ink-dark-muted">{hint}</div>}
+    </div>
+  )
+}
+
 export function Stat({
   label,
   value,

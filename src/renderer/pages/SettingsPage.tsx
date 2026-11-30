@@ -22,7 +22,7 @@ import { Button } from '../components/Button'
 import { Banner } from '../components/Banner'
 import { cn } from '../lib/cn'
 import { PRESETS, presetById, type ProviderPreset } from '@shared/presets'
-import type { AppSettings, ProviderConfig, ProviderSpeed } from '@shared/types'
+import type { ActivityStat, AppSettings, ProviderConfig, ProviderSpeed } from '@shared/types'
 import { PhoneSync } from '../components/PhoneSync'
 import { DeveloperCredit } from '../components/DeveloperCredit'
 
@@ -649,6 +649,26 @@ export function SettingsPage({
               </button>
             )
           })}
+        <h3 className="mt-6 text-sm font-semibold text-ink dark:text-ink-dark">Study activity stat</h3>
+        <p className="mt-1 text-xs text-ink-muted dark:text-ink-dark-muted">
+          How the study-activity stat on the Progress page is drawn.
+        </p>
+        <Select
+          className="mt-3 max-w-sm"
+          ariaLabel="Study activity stat"
+          value={draft.activityStat ?? 'semicircle'}
+          onChange={(value) => {
+            const next = { ...draft, activityStat: value as ActivityStat }
+            setDraft(next)
+            setSaved(false)
+            void window.amex.saveSettings(next).then(onSaved).then(() => setSaved(true))
+          }}
+          options={[
+            { value: 'semicircle', label: 'Semi-circle', hint: 'Half-circle gauge' },
+            { value: 'graph', label: 'Graph', hint: 'Daily bar chart' },
+          ]}
+        />
+
         <h3 className="mt-6 text-sm font-semibold text-ink dark:text-ink-dark">Read-aloud voice</h3>
         <Select
           className="mt-3 max-w-sm"

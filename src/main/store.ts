@@ -54,6 +54,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'light',
   style: 'clay',
   voicePack: 'us-female',
+  activityStat: 'semicircle',
   cardsPerChunk: 8,
   chunkSize: 6000,
 }

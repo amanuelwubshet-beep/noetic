@@ -117,6 +117,9 @@ export type VoicePack = 'us-female' | 'us-male' | 'uk-female' | 'uk-male' | 'cal
 
 export type UiStyle = 'clay' | 'glass' | 'neumorphic' | 'minimal' | 'brutal'
 
+/** How the study-activity stat on the Progress page is drawn. */
+export type ActivityStat = 'semicircle' | 'graph'
+
 export interface AppSettings {
   /** Primary provider. */
   provider: ProviderConfig
@@ -132,6 +135,8 @@ export interface AppSettings {
   backgroundColor?: string
   /** Read-aloud voice pack. Missing means 'us-female'. */
   voicePack?: VoicePack
+  /** Study-activity stat style on Progress. Missing means 'semicircle'. */
+  activityStat?: ActivityStat
   /** Cards to generate per chunk of textbook text. */
   cardsPerChunk: number
   /** Target characters per chunk sent to the model. */

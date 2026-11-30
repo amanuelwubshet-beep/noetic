@@ -396,7 +396,13 @@ export default function App() {
               />
             )}
 
-            {route === 'progress' && <ProgressPage decks={decks} progress={progress} />}
+            {route === 'progress' && (
+              <ProgressPage
+                decks={decks}
+                progress={progress}
+                activityStat={settings.activityStat ?? 'semicircle'}
+              />
+            )}
 
             {route === 'notes' && (
               <NotesPage key={focus?.key ?? 0} initialNoteId={focus?.noteId} />
