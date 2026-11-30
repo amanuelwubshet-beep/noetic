@@ -1,0 +1,507 @@
+{
+ "summary": "Solutions of linear systems are classified via row echelon form: unique (pivot in every variable column), infinitely many (free variables), or none (row 0 = nonzero). Parametric solutions express dependent variables in terms of free parameters.",
+ "keyPoints": [
+  "Rank equals pivots.",
+  "Free variables give parametric solutions.",
+  "Inconsistent when rank of A < rank of [A|b]."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A system is solved by row reduction to reduced row echelon form. The number of leading ones compared with the number of variables determines whether the solution is unique, infinite or absent."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Row reduce the augmented matrix to reduced row echelon form. 2. Write each leading variable in terms of free variables. 3. State the solution set, using parameters for free variables."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For x + 2y − z = 1 and y + z = 2, set z = t. Then y = 2 − t and x = 1 − 2(2 − t) + t = 3t − 3. The solution set is (3t − 3, 2 − t, t) for any real t."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A system whose echelon form has a pivot in each variable column has:",
+   "options": [
+    "zero rank",
+    "infinite solutions",
+    "no solution",
+    "a unique solution"
+   ],
+   "correctIndex": 3,
+   "back": "a unique solution",
+   "explanation": "Unique.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A row [0 0 | 5] in echelon form means:",
+   "options": [
+    "unique solution",
+    "(0,0)",
+    "no solution",
+    "infinite solutions"
+   ],
+   "correctIndex": 2,
+   "back": "no solution",
+   "explanation": "0=5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A free variable occurs when:",
+   "options": [
+    "a column has no pivot",
+    "row is zero",
+    "a column has a pivot",
+    "equation is 1=1"
+   ],
+   "correctIndex": 0,
+   "back": "a column has no pivot",
+   "explanation": "No pivot.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x + y = 2 (one equation, two unknowns), the solution set is:",
+   "options": [
+    "a point",
+    "a line",
+    "empty",
+    "the plane only"
+   ],
+   "correctIndex": 1,
+   "back": "a line",
+   "explanation": "Infinite.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rank of the coefficient matrix less than number of variables suggests infinite solutions if consistent.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A system with more unknowns than equations can have a unique solution.",
+   "back": "False",
+   "explanation": "Usually infinite or none.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Variables without pivots are called ______ variables.",
+   "back": "free",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the parametric solution of x + y = 2.",
+   "back": "x = t, y = 2 − t.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the solution of x − y + z = 1 with y and z free.",
+   "back": "x = 1 + y − z, y, z any reals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a parametric solution?",
+   "back": "solution expressed with parameters.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If rank(A) = 3 for a 3-variable system, the solution is:",
+   "options": [
+    "always infinite",
+    "zero only",
+    "always none",
+    "unique if consistent"
+   ],
+   "correctIndex": 3,
+   "back": "unique if consistent",
+   "explanation": "Full rank.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Consistency means the rank of A equals rank of augmented matrix.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Determine the solution set of 2x + 4y = 6 and x + 2y = 3.",
+   "back": "infinitely many: x = 3 − 2y.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the solution of 0x + 0y = 0?",
+   "options": [
+    "no solution",
+    "all (x,y)",
+    "(1,1) only",
+    "(0,0) only"
+   ],
+   "correctIndex": 1,
+   "back": "all (x,y)",
+   "explanation": "Trivial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parametric solutions can describe lines or planes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a parametric solution for a 3-variable plane.",
+   "back": "x = a, y = b, z = a+b (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pivot column indicates:",
+   "options": [
+    "a zero row",
+    "an inconsistency",
+    "a free variable",
+    "a basic variable"
+   ],
+   "correctIndex": 3,
+   "back": "a basic variable",
+   "explanation": "Basic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each pivot corresponds to a leading variable.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify the system x + y = 1, 2x + 2y = 3.",
+   "back": "inconsistent (no solution).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A consistent system with rank 2 in 3 unknowns has how many free variables?",
+   "options": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "3−2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rank determines the number of free variables.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the rank of a zero matrix?",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If an echelon matrix has a row [0 0 0 | 0], that row is:",
+   "options": [
+    "a pivot",
+    "redundant",
+    "a constant",
+    "contradictory"
+   ],
+   "correctIndex": 1,
+   "back": "redundant",
+   "explanation": "Redundant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Redundant rows can be removed.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is rank of a matrix?",
+   "back": "number of nonzero rows in echelon form.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2x = 4 and x = 2: the solution is:",
+   "options": [
+    "no solution",
+    "infinite",
+    "x = 4",
+    "x = 2"
+   ],
+   "correctIndex": 3,
+   "back": "x = 2",
+   "explanation": "Consistent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A consistent 2×2 system with two pivots has unique solution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a system with more pivots than equations is impossible.",
+   "back": "each pivot uses a different row.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a 2×3 echelon matrix has two pivots and consistent, the solution has how many free variables?",
+   "options": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "3 − 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An echelon form with last row [0 0 | 0] means:",
+   "options": [
+    "a redundant equation",
+    "an inconsistency",
+    "a zero matrix only",
+    "a unique solution"
+   ],
+   "correctIndex": 0,
+   "back": "a redundant equation",
+   "explanation": "Redundant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For rank 2 in 3 unknowns, the general solution is:",
+   "options": [
+    "a point",
+    "empty",
+    "a line",
+    "a plane"
+   ],
+   "correctIndex": 2,
+   "back": "a line",
+   "explanation": "One free parameter.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For rank 3 in 3 unknowns, a consistent system has:",
+   "options": [
+    "no solution",
+    "two free variables",
+    "unique solution",
+    "infinite solutions"
+   ],
+   "correctIndex": 2,
+   "back": "unique solution",
+   "explanation": "Full rank.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pivot columns correspond to basic variables.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A free variable can take any real value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the solution set of x − 2y = 4 in parametric form.",
+   "back": "x = 4 + 2t, y = t.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the solution if the echelon matrix ends with [0 1 | 3] and a pivot at position 1,1 with [1 0 | 2]?",
+   "back": "x = 2, y = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a basic variable?",
+   "back": "a variable corresponding to a pivot.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A consistent 3×3 system with rank 2 has solution set:",
+   "options": [
+    "a plane",
+    "a line",
+    "a point",
+    "none"
+   ],
+   "correctIndex": 1,
+   "back": "a line",
+   "explanation": "One free variable.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rank is the number of nonzero rows in row echelon form.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the rank of [[1,2,3],[2,4,6],[1,1,1]] (state briefly).",
+   "back": "2 (second row is twice first).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an inconsistent echelon row?",
+   "options": [
+    "[0 0 | 4]",
+    "[0 1 | 0]",
+    "[0 0 | 0]",
+    "[1 0 | 4]"
+   ],
+   "correctIndex": 0,
+   "back": "[0 0 | 4]",
+   "explanation": "0 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inconsistent systems have no solutions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to determine the number of free variables.",
+   "back": "number of variables minus rank.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A unique solution requires:",
+   "options": [
+    "rank zero",
+    "infinitely many rows",
+    "free variables",
+    "rank equal to number of variables and consistency"
+   ],
+   "correctIndex": 3,
+   "back": "rank equal to number of variables and consistency",
+   "explanation": "Unique.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parametric form can represent all solutions of a dependent system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Parametrise solutions of x + y + z = 0.",
+   "back": "x = −s − t, y = s, z = t (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “general solution”?",
+   "options": [
+    "inconsistent statement",
+    "one particular solution",
+    "zero solution",
+    "expression covering all solutions with parameters"
+   ],
+   "correctIndex": 3,
+   "back": "expression covering all solutions with parameters",
+   "explanation": "General solution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A particular solution is one specific solution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the particular solution x=1 from the general x = 1 + t, y = t with t=0.",
+   "back": "(1, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For x + y = 0 and x + y = 1, the rank of the coefficient matrix is:",
+   "options": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Coefficients rank 1.",
+   "difficulty": "medium"
+  }
+ ]
+}

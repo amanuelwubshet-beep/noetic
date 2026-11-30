@@ -1,0 +1,557 @@
+{
+ "summary": "Enzyme kinetics describes reaction rates. The Michaelis–Menten equation v = Vmax[S]/(Km + [S]) relates rate to substrate concentration. Km is the substrate concentration at half Vmax and indicates affinity.",
+ "keyPoints": [
+  "v = Vmax[S]/(Km + [S]).",
+  "Km: substrate concentration at half Vmax.",
+  "Low Km means high affinity.",
+  "Lineweaver–Burk plots linearise the data."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.8 introduces enzyme kinetics: the Michaelis–Menten equation, Vmax, Km and the effects of inhibitors on these parameters."
+  },
+  {
+   "heading": "Equation",
+   "body": "v = Vmax[S]/(Km + [S]). At [S] = Km, v = Vmax/2. Low Km indicates high affinity."
+  },
+  {
+   "heading": "Inhibitors",
+   "body": "Competitive inhibitors raise apparent Km with Vmax unchanged; non-competitive inhibitors lower Vmax with Km unchanged."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The Michaelis–Menten equation relates:",
+   "options": [
+    "temperature to pH",
+    "mass to volume",
+    "colour to light",
+    "reaction rate to substrate concentration"
+   ],
+   "correctIndex": 3,
+   "back": "reaction rate to substrate concentration",
+   "explanation": "MM.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Km is the substrate concentration at:",
+   "options": [
+    "full Vmax",
+    "zero rate",
+    "zero substrate",
+    "half Vmax"
+   ],
+   "correctIndex": 3,
+   "back": "half Vmax",
+   "explanation": "Km.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A low Km indicates:",
+   "options": [
+    "high temperature",
+    "high affinity for substrate",
+    "no binding",
+    "low affinity"
+   ],
+   "correctIndex": 1,
+   "back": "high affinity for substrate",
+   "explanation": "Affinity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vmax depends on:",
+   "options": [
+    "light intensity only",
+    "enzyme concentration",
+    "volume of container",
+    "colour of solution"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme concentration",
+   "explanation": "Vmax.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At very high [S], the rate approaches:",
+   "options": [
+    "infinity",
+    "zero",
+    "Km",
+    "Vmax"
+   ],
+   "correctIndex": 3,
+   "back": "Vmax",
+   "explanation": "Saturation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Lineweaver–Burk plot plots:",
+   "options": [
+    "mass against volume",
+    "v against [S]",
+    "1/v against 1/[S]",
+    "pH against time"
+   ],
+   "correctIndex": 2,
+   "back": "1/v against 1/[S]",
+   "explanation": "LB.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A competitive inhibitor changes:",
+   "options": [
+    "Vmax but not Km",
+    "apparent Km but not Vmax",
+    "neither",
+    "colour only"
+   ],
+   "correctIndex": 1,
+   "back": "apparent Km but not Vmax",
+   "explanation": "Competitive.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A non-competitive inhibitor changes:",
+   "options": [
+    "Vmax but not Km",
+    "pH only",
+    "Km but not Vmax",
+    "neither"
+   ],
+   "correctIndex": 0,
+   "back": "Vmax but not Km",
+   "explanation": "Non-competitive.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Michaelis constant is a property of the enzyme-substrate pair.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Km increases when affinity increases.",
+   "back": "False",
+   "explanation": "Km decreases with higher affinity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum rate of an enzyme reaction is ______.",
+   "back": "Vmax",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Michaelis constant is written ______.",
+   "back": "Km",
+   "explanation": "Symbol.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the rate with Vmax = 100, Km = 2, [S] = 2.",
+   "back": "50 (v = 100×2/(2+2)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a high Km mean?",
+   "back": "the enzyme needs high substrate concentration to reach half Vmax.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Vmax?",
+   "back": "maximum rate when enzyme is saturated.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Km?",
+   "back": "substrate concentration giving half Vmax.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “saturation curve”?",
+   "options": [
+    "random dots",
+    "graph of rate rising then plateauing",
+    "straight line",
+    "decreasing line"
+   ],
+   "correctIndex": 1,
+   "back": "graph of rate rising then plateauing",
+   "explanation": "Curve.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme kinetics uses rate measurements.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “turnover number kcat”?",
+   "options": [
+    "molecules of DNA",
+    "molecules converted per enzyme per second at saturation",
+    "degrees of temperature",
+    "pH units"
+   ],
+   "correctIndex": 1,
+   "back": "molecules converted per enzyme per second at saturation",
+   "explanation": "kcat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is kcat/Km a measure of?",
+   "back": "catalytic efficiency of an enzyme.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “first-order region”?",
+   "options": [
+    "rate independent of [S]",
+    "rate infinite",
+    "rate proportional to substrate at low [S]",
+    "rate zero"
+   ],
+   "correctIndex": 2,
+   "back": "rate proportional to substrate at low [S]",
+   "explanation": "First order.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "At low substrate, rate is roughly proportional to substrate concentration.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “zero-order region”?",
+   "options": [
+    "rate doubles with [S]",
+    "rate falls with [S]",
+    "rate independent of [S] at high [S]",
+    "rate equals zero"
+   ],
+   "correctIndex": 2,
+   "back": "rate independent of [S] at high [S]",
+   "explanation": "Zero order.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is Km used to compare enzymes?",
+   "back": "it shows substrate affinity independent of enzyme amount.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme efficiency”?",
+   "options": [
+    "kcat/Km ratio",
+    "pH",
+    "mass",
+    "volume"
+   ],
+   "correctIndex": 0,
+   "back": "kcat/Km ratio",
+   "explanation": "Efficiency.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes in the body often work at substrate concentrations below Km.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “allosteric enzyme kinetics”?",
+   "options": [
+    "sigmoidal rate curves",
+    "random curves",
+    "zero rates",
+    "straight-line curves only"
+   ],
+   "correctIndex": 0,
+   "back": "sigmoidal rate curves",
+   "explanation": "Sigmoid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which enzyme kinetics shape indicates cooperativity?",
+   "back": "sigmoidal curve.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cooperativity?",
+   "back": "binding at one site affects binding at others.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mixed inhibition”?",
+   "options": [
+    "affects pH only",
+    "affects neither",
+    "affects colour",
+    "affects both Km and Vmax"
+   ],
+   "correctIndex": 3,
+   "back": "affects both Km and Vmax",
+   "explanation": "Mixed.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inhibitors can alter the shape of velocity versus substrate curves.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “initial velocity measurement”?",
+   "options": [
+    "measuring pH only",
+    "measuring final mass",
+    "measuring the initial rate",
+    "measuring colour"
+   ],
+   "correctIndex": 2,
+   "back": "measuring the initial rate",
+   "explanation": "Initial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is initial velocity measured?",
+   "back": "so that substrate depletion does not change the rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “substrate depletion”?",
+   "options": [
+    "enzyme destroyed",
+    "substrate used up over time",
+    "product removed",
+    "substrate added"
+   ],
+   "correctIndex": 1,
+   "back": "substrate used up over time",
+   "explanation": "Depletion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme kinetics helps design drugs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “drug binding constant”?",
+   "options": [
+    "measure of mass",
+    "measure of colour",
+    "measure of how tightly a drug binds",
+    "measure of time"
+   ],
+   "correctIndex": 2,
+   "back": "measure of how tightly a drug binds",
+   "explanation": "Binding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of enzyme kinetics in medicine.",
+   "back": "designing enzyme inhibitor drugs (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Michaelis–Menten plot, Vmax is the:",
+   "options": [
+    "horizontal asymptote",
+    "y-intercept at zero",
+    "x-intercept",
+    "slope"
+   ],
+   "correctIndex": 0,
+   "back": "horizontal asymptote",
+   "explanation": "Asymptote.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If [S] = 10 Km, the rate is about:",
+   "options": [
+    "0.5 Vmax",
+    "0.91 Vmax",
+    "0.1 Vmax",
+    "Vmax exactly"
+   ],
+   "correctIndex": 1,
+   "back": "0.91 Vmax",
+   "explanation": "10/11.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If [S] = Km/10, the rate is about:",
+   "options": [
+    "0.09 Vmax",
+    "0.5 Vmax",
+    "0.9 Vmax",
+    "Vmax"
+   ],
+   "correctIndex": 0,
+   "back": "0.09 Vmax",
+   "explanation": "(1/10)/(1+1/10).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme efficiency at low substrate”?",
+   "options": [
+    "determined by colour",
+    "determined by pH only",
+    "determined by mass",
+    "determined by kcat/Km"
+   ],
+   "correctIndex": 3,
+   "back": "determined by kcat/Km",
+   "explanation": "Efficiency.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vmax changes with enzyme concentration.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Km is affected by competitive inhibitors.",
+   "back": "True",
+   "explanation": "Apparent Km increases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the effect of a competitive inhibitor on Vmax?",
+   "back": "Vmax remains the same at saturating substrate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a Lineweaver–Burk plot?",
+   "back": "a double-reciprocal plot for enzyme kinetics.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “substrate affinity”?",
+   "options": [
+    "mass",
+    "size of substrate",
+    "strength of binding between enzyme and substrate",
+    "colour"
+   ],
+   "correctIndex": 2,
+   "back": "strength of binding between enzyme and substrate",
+   "explanation": "Affinity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “kinetic parameter”?",
+   "options": [
+    "temperature reading",
+    "mass reading",
+    "constant describing enzyme behaviour",
+    "pressure reading"
+   ],
+   "correctIndex": 2,
+   "back": "constant describing enzyme behaviour",
+   "explanation": "Parameter.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes with high kcat are fast at saturation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Vmax/2”?",
+   "options": [
+    "half the maximum rate",
+    "unlimited rate",
+    "double the rate",
+    "zero rate"
+   ],
+   "correctIndex": 0,
+   "back": "half the maximum rate",
+   "explanation": "Half.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Km in mM”?",
+   "options": [
+    "substrate concentration unit",
+    "time unit",
+    "pressure unit",
+    "mass unit"
+   ],
+   "correctIndex": 0,
+   "back": "substrate concentration unit",
+   "explanation": "Concentration.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "summary": "An inverse function f⁻¹ reverses the action of f: if f(a) = b then f⁻¹(b) = a. A function has an inverse iff it is one-to-one. Algebraically, solve y = f(x) for x and swap x and y.",
+ "keyPoints": [
+  "f⁻¹(f(x)) = x and f(f⁻¹(x)) = x.",
+  "A one-to-one function has an inverse.",
+  "Graph of f⁻¹ is reflection of f in y = x."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A function has an inverse function only when it is one-to-one. The inverse f⁻¹ reverses the action of f: f⁻¹(f(x)) = x and f(f⁻¹(x)) = x. The graph of f⁻¹ is the reflection of the graph of f in the line y = x, and the domain and range swap."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Confirm the function is one-to-one (horizontal line test or a monotonic argument). 2. Replace f(x) by y. 3. Swap x and y. 4. Solve for y. 5. Write f⁻¹(x). 6. State the domain of f⁻¹, which equals the range of f."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Find the inverse of f(x) = (x + 1)/(x − 2), x ≠ 2. Write y = (x + 1)/(x − 2), swap to x = (y + 1)/(y − 2), multiply out: x(y − 2) = y + 1, so xy − 2x = y + 1, giving y(x − 1) = 2x + 1, so f⁻¹(x) = (2x + 1)/(x − 1), x ≠ 1."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = 2x + 3 is:",
+   "options": [
+    "(x + 3)/2",
+    "x/2 + 3",
+    "(x − 3)/2",
+    "2x − 3"
+   ],
+   "correctIndex": 2,
+   "back": "(x − 3)/2",
+   "explanation": "Solve.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A function has an inverse if and only if it is:",
+   "options": [
+    "periodic",
+    "even",
+    "one-to-one",
+    "constant"
+   ],
+   "correctIndex": 2,
+   "back": "one-to-one",
+   "explanation": "Inverse condition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(4) = 9, then f⁻¹(9) equals:",
+   "options": [
+    "9",
+    "13",
+    "5",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Inverse reverses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = x³ is:",
+   "options": [
+    "x³",
+    "1/x³",
+    "∛x",
+    "−x³"
+   ],
+   "correctIndex": 2,
+   "back": "∛x",
+   "explanation": "Cube root.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(f⁻¹(x)) = x for x in the range of f.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = x² has an inverse on all of ℝ.",
+   "back": "False",
+   "explanation": "It is not one-to-one on ℝ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The notation for the inverse of f is f with superscript ______.",
+   "back": "−1",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹ for f(x) = 5x − 1.",
+   "back": "f⁻¹(x) = (x + 1)/5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Show that f(x) = 2x and g(x) = x/2 are inverses.",
+   "back": "f(g(x)) = 2(x/2) = x and g(f(x)) = (2x)/2 = x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an inverse function?",
+   "back": "a function that reverses another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f⁻¹ is the reflection of the graph of f in:",
+   "options": [
+    "x-axis",
+    "y = x",
+    "origin only",
+    "y-axis"
+   ],
+   "correctIndex": 1,
+   "back": "y = x",
+   "explanation": "Reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The domain of f⁻¹ equals the range of f.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = (x − 1)/3 is:",
+   "options": [
+    "3x + 1",
+    "x/3 − 1",
+    "(3x − 1)",
+    "(x + 1)/3"
+   ],
+   "correctIndex": 0,
+   "back": "3x + 1",
+   "explanation": "Solve.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹(x) for f(x) = √(x + 2), x ≥ −2.",
+   "back": "f⁻¹(x) = x² − 2, x ≥ 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a restriction for an inverse?",
+   "back": "choose a domain where the function is one-to-one.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = 1/x is:",
+   "options": [
+    "1/x",
+    "−x",
+    "x",
+    "x²"
+   ],
+   "correctIndex": 0,
+   "back": "1/x",
+   "explanation": "Self-inverse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The identity function is its own inverse.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹ for f(x) = x² on x ≥ 0.",
+   "back": "f⁻¹(x) = √x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If (2,7) lies on f, the point on f⁻¹ is:",
+   "options": [
+    "(−2, 7)",
+    "(2, 7)",
+    "(7, 2)",
+    "(7, −2)"
+   ],
+   "correctIndex": 2,
+   "back": "(7, 2)",
+   "explanation": "Swap.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverse functions can be found graphically by reflection.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why f(x) = |x| has no inverse on all of ℝ.",
+   "back": "it is not one-to-one (f(−1)=f(1)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bijection”?",
+   "options": [
+    "constant only",
+    "linear only",
+    "even only",
+    "one-to-one and onto"
+   ],
+   "correctIndex": 3,
+   "back": "one-to-one and onto",
+   "explanation": "Bijection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bijections always have inverses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the composition f∘f⁻¹?",
+   "back": "the identity function.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹ for f(x) = (2x + 1)/3.",
+   "back": "f⁻¹(x) = (3x − 1)/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation solves for the inverse of y = 4x − 8?",
+   "options": [
+    "x = (y − 8)/4",
+    "x = 4y − 8",
+    "x = (y + 8)/4",
+    "x = y/4 − 8"
+   ],
+   "correctIndex": 2,
+   "back": "x = (y + 8)/4",
+   "explanation": "Solve for x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = 3x is:",
+   "options": [
+    "1/(3x)",
+    "x/3",
+    "3x",
+    "−3x"
+   ],
+   "correctIndex": 1,
+   "back": "x/3",
+   "explanation": "Solve.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = x + 7 is:",
+   "options": [
+    "x + 7",
+    "1/(x+7)",
+    "x − 7",
+    "7 − x"
+   ],
+   "correctIndex": 2,
+   "back": "x − 7",
+   "explanation": "Solve.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = (x + 2)/5 is:",
+   "options": [
+    "x/5 − 2",
+    "5x − 2",
+    "(x − 2)/5",
+    "(5x + 2)"
+   ],
+   "correctIndex": 1,
+   "back": "5x − 2",
+   "explanation": "Solve.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x) = x² + 1 on x ≥ 0 is:",
+   "options": [
+    "x − 1",
+    "√(x − 1)",
+    "√(x + 1)",
+    "x² − 1"
+   ],
+   "correctIndex": 1,
+   "back": "√(x − 1)",
+   "explanation": "Restricted domain.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = 2x − 3 is one-to-one.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = x² has an inverse on ℝ.",
+   "back": "False",
+   "explanation": "Not one-to-one on ℝ.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "f⁻¹(f(a)) = ______.",
+   "back": "a",
+   "explanation": "Property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹ for f(x) = (x − 4)/2.",
+   "back": "f⁻¹(x) = 2x + 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f(3) = 10, what is f⁻¹(10)?",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does f⁻¹ undo?",
+   "back": "the action of f.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x⁵, then f⁻¹(x) is:",
+   "options": [
+    "x⁵",
+    "5x",
+    "1/x⁵",
+    "⁵√x"
+   ],
+   "correctIndex": 3,
+   "back": "⁵√x",
+   "explanation": "Fifth root.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of a bijective function exists.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f⁻¹ for f(x) = −2x + 6.",
+   "back": "f⁻¹(x) = (6 − x)/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is inverse to each other?",
+   "options": [
+    "f(x)=x and g(x)=2x",
+    "f(x)=2x+1 and g(x)=2x−1",
+    "f(x)=2x+1 and g(x)=(x−1)/2",
+    "f(x)=x² and g(x)=x²"
+   ],
+   "correctIndex": 2,
+   "back": "f(x)=2x+1 and g(x)=(x−1)/2",
+   "explanation": "Solve f.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f⁻¹(x) = 1/f(x) in general.",
+   "back": "False",
+   "explanation": "Not in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to check that g is the inverse of f.",
+   "back": "verify f(g(x)) = x and g(f(x)) = x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f⁻¹ passes through (5, 1) if f passes through:",
+   "options": [
+    "(−1, 5)",
+    "(5, 1)",
+    "(5, −1)",
+    "(1, 5)"
+   ],
+   "correctIndex": 3,
+   "back": "(1, 5)",
+   "explanation": "Swap.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A horizontal line test is used to check invertibility.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Does f(x)=x³−1 have an inverse on ℝ?",
+   "back": "yes; it is one-to-one.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a horizontal line test?",
+   "back": "check if horizontal lines cut graph at most once.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of f(x)=2^x is:",
+   "options": [
+    "log₂(2x)",
+    "log₂x",
+    "2x",
+    "x²"
+   ],
+   "correctIndex": 1,
+   "back": "log₂x",
+   "explanation": "Logarithm.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of an exponential is a logarithm.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inverse of y = log₃(x) in terms of exponentials.",
+   "back": "x = 3^y.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f⁻¹(4) = 2 then:",
+   "options": [
+    "f(2) = 4",
+    "f(2) = 2",
+    "f(4) = 2",
+    "f(4) = 4"
+   ],
+   "correctIndex": 0,
+   "back": "f(2) = 4",
+   "explanation": "Inverse property.",
+   "difficulty": "easy"
+  }
+ ]
+}

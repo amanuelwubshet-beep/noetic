@@ -1,0 +1,515 @@
+{
+ "summary": "Cellular respiration: glucose is oxidised to release energy stored in ATP. Stages: glycolysis (cytoplasm), Krebs cycle (mitochondrial matrix), oxidative phosphorylation (inner membrane). Overall: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy.",
+ "keyPoints": [
+  "Glycolysis produces 2 ATP net and 2 pyruvate.",
+  "Krebs cycle yields NADH, FADH₂ and CO₂.",
+  "Oxidative phosphorylation makes most ATP.",
+  "Fermentation regenerates NAD⁺ anaerobically."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Cellular respiration oxidises glucose to release energy as ATP. Glycolysis in the cytoplasm gives 2 ATP and pyruvate. The Krebs cycle in the matrix releases CO₂ and makes NADH and FADH₂. Oxidative phosphorylation on the inner membrane makes most ATP. Overall: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Name the stage and its location. 2. State the inputs and outputs. 3. Count ATP. 4. Explain fermentation when oxygen is absent: NAD⁺ is regenerated, giving lactate or ethanol with only 2 ATP."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Muscle cells during intense exercise produce lactate by fermentation when oxygen supply is too low, regenerating NAD⁺ so glycolysis can continue."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Cellular respiration mainly occurs in:",
+   "options": [
+    "ribosomes",
+    "nucleus",
+    "mitochondria",
+    "chloroplasts"
+   ],
+   "correctIndex": 2,
+   "back": "mitochondria",
+   "explanation": "Mitochondria.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Glycolysis takes place in the:",
+   "options": [
+    "thylakoid",
+    "nucleus",
+    "mitochondrial matrix",
+    "cytoplasm"
+   ],
+   "correctIndex": 3,
+   "back": "cytoplasm",
+   "explanation": "Cytoplasm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The net ATP yield of glycolysis is:",
+   "options": [
+    "0",
+    "4",
+    "36",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Net.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The final electron acceptor in aerobic respiration is:",
+   "options": [
+    "pyruvate",
+    "CO₂",
+    "oxygen",
+    "water only"
+   ],
+   "correctIndex": 2,
+   "back": "oxygen",
+   "explanation": "O₂.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fermentation produces:",
+   "options": [
+    "O₂ only",
+    "CO₂ only",
+    "lactate or ethanol",
+    "glucose"
+   ],
+   "correctIndex": 2,
+   "back": "lactate or ethanol",
+   "explanation": "Anaerobic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Krebs cycle releases CO₂.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most ATP is made during oxidative phosphorylation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inner membrane of mitochondria where ATP synthase works is called the ______.",
+   "back": "cristae",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the overall equation of aerobic respiration.",
+   "back": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is pyruvate?",
+   "back": "the three-carbon product of glycolysis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is oxidative phosphorylation?",
+   "back": "ATP production driven by electron transport and chemiosmosis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "NADH is produced in:",
+   "options": [
+    "Calvin cycle",
+    "light reactions only",
+    "fermentation only",
+    "glycolysis and Krebs cycle"
+   ],
+   "correctIndex": 3,
+   "back": "glycolysis and Krebs cycle",
+   "explanation": "NADH.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "ATP synthase uses a proton gradient.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why oxygen is needed in aerobic respiration.",
+   "back": "it accepts electrons at the end of the chain forming water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactic acid fermentation occurs in:",
+   "options": [
+    "bacteria only",
+    "muscles during intense exercise",
+    "sea water",
+    "leaves only"
+   ],
+   "correctIndex": 1,
+   "back": "muscles during intense exercise",
+   "explanation": "Lactate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Yeast performs alcoholic fermentation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the product of alcoholic fermentation.",
+   "back": "ethanol and CO₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is the main substrate for respiration?",
+   "options": [
+    "glucose",
+    "ATP",
+    "NADP⁺",
+    "O₂"
+   ],
+   "correctIndex": 0,
+   "back": "glucose",
+   "explanation": "Substrate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Respiration releases energy as heat as well as ATP.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason cells need a constant ATP supply.",
+   "back": "to drive active transport and movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Krebs cycle occurs in:",
+   "options": [
+    "nucleus",
+    "cytoplasm only",
+    "thylakoids",
+    "mitochondrial matrix"
+   ],
+   "correctIndex": 3,
+   "back": "mitochondrial matrix",
+   "explanation": "Matrix.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glycolysis does not require oxygen.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of NAD⁺?",
+   "back": "accepts electrons during oxidation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is the energy carrier formed by Krebs cycle?",
+   "options": [
+    "chlorophyll",
+    "O₂",
+    "glucose",
+    "GTP or ATP (valid)"
+   ],
+   "correctIndex": 3,
+   "back": "GTP or ATP (valid)",
+   "explanation": "Energy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Respiration in plants occurs day and night.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe chemiosmosis in one sentence.",
+   "back": "protons flow back through ATP synthase, making ATP.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a respiratory quotient?",
+   "options": [
+    "O₂ over CO₂",
+    "CO₂ produced over O₂ consumed",
+    "glucose over ATP",
+    "ATP over glucose"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂ produced over O₂ consumed",
+   "explanation": "RQ.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Anaerobic respiration yields less ATP than aerobic.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the enzyme that makes ATP in mitochondria.",
+   "back": "ATP synthase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which stage produces the most ATP per glucose?",
+   "options": [
+    "fermentation",
+    "oxidative phosphorylation",
+    "photolysis",
+    "glycolysis"
+   ],
+   "correctIndex": 1,
+   "back": "oxidative phosphorylation",
+   "explanation": "Most.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Respiration stores energy from glucose in ATP.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define cellular respiration.",
+   "back": "controlled oxidation of glucose to release energy as ATP.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which glycolysis product is converted to acetyl CoA before the Krebs cycle?",
+   "options": [
+    "pyruvate",
+    "ATP",
+    "glucose",
+    "O₂"
+   ],
+   "correctIndex": 0,
+   "back": "pyruvate",
+   "explanation": "Pyruvate to acetyl CoA.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme converts pyruvate to acetyl CoA?",
+   "options": [
+    "pepsin",
+    "amylase",
+    "lipase",
+    "pyruvate dehydrogenase"
+   ],
+   "correctIndex": 3,
+   "back": "pyruvate dehydrogenase",
+   "explanation": "PDH.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is the electron acceptor in lactic acid fermentation?",
+   "options": [
+    "ethanol",
+    "pyruvate",
+    "CO₂",
+    "oxygen"
+   ],
+   "correctIndex": 1,
+   "back": "pyruvate",
+   "explanation": "Regeneration.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gas is released during the Krebs cycle?",
+   "options": [
+    "O₂",
+    "CO₂",
+    "H₂",
+    "N₂"
+   ],
+   "correctIndex": 1,
+   "back": "CO₂",
+   "explanation": "Krebs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electron transport chain is in the inner mitochondrial membrane.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Respiration is only aerobic in animals.",
+   "back": "False",
+   "explanation": "Many organisms respire anaerobically.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of oxygen at the end of the electron transport chain.",
+   "back": "accepts electrons and combines with H⁺ to form water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason cells need NAD⁺ regeneration.",
+   "back": "to keep glycolysis running in the absence of oxygen.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the main energy-producing stage of aerobic respiration?",
+   "options": [
+    "oxidative phosphorylation",
+    "glycolysis",
+    "Calvin cycle",
+    "fermentation"
+   ],
+   "correctIndex": 0,
+   "back": "oxidative phosphorylation",
+   "explanation": "Stage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glycolysis produces some ATP without oxygen.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the process by which ATP is produced using a proton gradient.",
+   "back": "chemiosmosis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a facultative anaerobe?",
+   "options": [
+    "photosynthetic",
+    "strict anaerobe",
+    "can switch between aerobic and anaerobic respiration",
+    "strict aerobe"
+   ],
+   "correctIndex": 2,
+   "back": "can switch between aerobic and anaerobic respiration",
+   "explanation": "Facultative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Yeast can perform respiration with or without oxygen.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the net ATP from complete aerobic respiration of one glucose (approx.)?",
+   "back": "about 30–32 ATP (varies).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule carries electrons from Krebs cycle to the ETC?",
+   "options": [
+    "chlorophyll",
+    "O₂",
+    "NADH and FADH₂",
+    "ATP"
+   ],
+   "correctIndex": 2,
+   "back": "NADH and FADH₂",
+   "explanation": "Carriers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mitochondria are the site of most ATP production in eukaryotes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why fermentation is less efficient than respiration.",
+   "back": "it yields only 2 ATP per glucose.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the Krebs cycle input?",
+   "options": [
+    "CO₂",
+    "O₂",
+    "ATP",
+    "acetyl CoA"
+   ],
+   "correctIndex": 3,
+   "back": "acetyl CoA",
+   "explanation": "Input.",
+   "difficulty": "medium"
+  }
+ ]
+}

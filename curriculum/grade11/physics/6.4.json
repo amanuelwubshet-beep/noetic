@@ -1,0 +1,566 @@
+{
+ "summary": "Electric current I = Q/t (ampere). Ohm’s law V = IR. Resistance R = ρL/A. Current density J = I/A. Drift velocity is the average velocity of charge carriers. Resistances in series add; in parallel their reciprocals add.",
+ "keyPoints": [
+  "I = Q/t; 1 A = 1 C/s.",
+  "V = IR (Ohm’s law).",
+  "R = ρL/A; conductivity σ = 1/ρ.",
+  "Series: R = R1 + R2; parallel: 1/R = 1/R1 + 1/R2.",
+  "Electrons drift opposite to conventional current."
+ ],
+ "details": [
+  {
+   "heading": "Electric current",
+   "body": "Electric current is the rate of flow of charge, I = Q/t. Its unit is the ampere (A), where 1 A = 1 C/s. Conventional current flows from positive to negative terminal, while electrons move the opposite way."
+  },
+  {
+   "heading": "Resistance and Ohm’s law",
+   "body": "Resistance R measures how much a conductor opposes current. Ohm’s law states that V = IR for many conductors at constant temperature. The unit of resistance is the ohm (Ω). Resistance depends on material, length L, cross-sectional area A and temperature: R = ρL/A, where ρ is resistivity."
+  },
+  {
+   "heading": "Power in circuits",
+   "body": "Electrical power is P = VI = I²R = V²/R. The unit is the watt. Electrical energy is E = Pt, often expressed in kilowatt-hours (kWh), where 1 kWh = 3.6 × 10⁶ J."
+  },
+  {
+   "heading": "Worked example: a heater",
+   "body": "A heater is connected to 230 V and carries 8 A. The power is P = VI = 230 × 8 = 1840 W. Over 2 hours, the energy used is E = 1.84 kW × 2 h = 3.68 kWh."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse resistance with resistivity. Resistivity is a property of the material; resistance also depends on the shape of the object. Another mistake is to use Ohm’s law for non-ohmic devices such as diodes, whose resistance changes with voltage."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electric current is defined as:",
+   "options": [
+    "charge times time",
+    "charge per unit time",
+    "force per unit time",
+    "energy per unit charge"
+   ],
+   "correctIndex": 1,
+   "back": "charge per unit time",
+   "explanation": "I = Q/t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of current is:",
+   "options": [
+    "ohm",
+    "coulomb per second only",
+    "volt",
+    "ampere"
+   ],
+   "correctIndex": 3,
+   "back": "ampere",
+   "explanation": "A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ohm’s law states:",
+   "options": [
+    "V = IR",
+    "I = V R",
+    "V = R/I",
+    "V = I/R"
+   ],
+   "correctIndex": 0,
+   "back": "V = IR",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 6 Ω resistor carries 2 A. The voltage across it is:",
+   "options": [
+    "3 V",
+    "8 V",
+    "12 V",
+    "0.33 V"
+   ],
+   "correctIndex": 2,
+   "back": "12 V",
+   "explanation": "V = IR.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistance of a wire is proportional to:",
+   "options": [
+    "area",
+    "mass",
+    "length",
+    "1/length"
+   ],
+   "correctIndex": 2,
+   "back": "length",
+   "explanation": "R = ρL/A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistance is inversely proportional to:",
+   "options": [
+    "voltage",
+    "current",
+    "cross-sectional area",
+    "length"
+   ],
+   "correctIndex": 2,
+   "back": "cross-sectional area",
+   "explanation": "R = ρL/A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistors in series:",
+   "options": [
+    "have zero current",
+    "have the same voltage",
+    "have the same current",
+    "have infinite resistance"
+   ],
+   "correctIndex": 2,
+   "back": "have the same current",
+   "explanation": "Series.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resistors in parallel:",
+   "options": [
+    "have the same voltage across them",
+    "add resistances",
+    "cancel",
+    "have the same current"
+   ],
+   "correctIndex": 0,
+   "back": "have the same voltage across them",
+   "explanation": "Parallel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 4 Ω resistors in parallel give:",
+   "options": [
+    "2 Ω",
+    "0.5 Ω",
+    "8 Ω",
+    "4 Ω"
+   ],
+   "correctIndex": 0,
+   "back": "2 Ω",
+   "explanation": "1/R = 1/4 + 1/4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 4 Ω resistors in series give:",
+   "options": [
+    "4 Ω",
+    "16 Ω",
+    "2 Ω",
+    "8 Ω"
+   ],
+   "correctIndex": 3,
+   "back": "8 Ω",
+   "explanation": "Series sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conventional current flows from positive to negative terminal.",
+   "back": "True",
+   "explanation": "Convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons drift in the direction of conventional current.",
+   "back": "False",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Current density is current per unit area.",
+   "back": "True",
+   "explanation": "J = I/A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Current equals charge divided by ______.",
+   "back": "time",
+   "explanation": "I = Q/t.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Resistance R = ρL/A, where ρ is the ______.",
+   "back": "resistivity",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Conductivity is the reciprocal of ______.",
+   "back": "resistivity",
+   "explanation": "σ = 1/ρ.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 12 V battery drives 3 A through a lamp. Find its resistance.",
+   "back": "4 Ω.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total resistance of 2 Ω, 3 Ω, 6 Ω in series.",
+   "back": "11 Ω.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the equivalent of 6 Ω and 3 Ω in parallel.",
+   "back": "2 Ω.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is current?",
+   "back": "rate of flow of charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is resistance?",
+   "back": "opposition to current flow, V/I.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is drift velocity?",
+   "back": "average velocity of charge carriers in a conductor.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “short circuit”?",
+   "options": [
+    "a path of very low resistance",
+    "a battery with no charge",
+    "an open gap",
+    "a high resistance path"
+   ],
+   "correctIndex": 0,
+   "back": "a path of very low resistance",
+   "explanation": "Very low R.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity depends on temperature for most metals?",
+   "options": [
+    "charge",
+    "resistance",
+    "length only",
+    "mass"
+   ],
+   "correctIndex": 1,
+   "back": "resistance",
+   "explanation": "Resistance rises with temperature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bulbs in series have lower brightness than in parallel with same voltage.",
+   "back": "True",
+   "explanation": "Shared voltage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Current through a 10 Ω resistor at 20 V is:",
+   "options": [
+    "200 A",
+    "10 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "correctIndex": 3,
+   "back": "2 A",
+   "explanation": "I = V/R.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Power dissipated in a 5 Ω resistor carrying 2 A is:",
+   "options": [
+    "2.5 W",
+    "10 W",
+    "20 W",
+    "40 W"
+   ],
+   "correctIndex": 2,
+   "back": "20 W",
+   "explanation": "P = I²R.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why parallel bulbs stay bright if one fails.",
+   "back": "each branch has the full voltage, so others keep working.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct unit for resistivity?",
+   "options": [
+    "Ω/m",
+    "Ω·m²",
+    "Ω·m",
+    "A·m"
+   ],
+   "correctIndex": 2,
+   "back": "Ω·m",
+   "explanation": "ρ = RA/L.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Superconductors have zero resistance under certain conditions.",
+   "back": "True",
+   "explanation": "Below critical temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ohmic conductor”?",
+   "options": [
+    "resistance varies with voltage",
+    "resistance constant over voltage",
+    "no current",
+    "zero voltage"
+   ],
+   "correctIndex": 1,
+   "back": "resistance constant over voltage",
+   "explanation": "Linear V–I.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 3 Ω resistors in series with a 6 V source: current is:",
+   "options": [
+    "2 A",
+    "6 A",
+    "1 A",
+    "0.5 A"
+   ],
+   "correctIndex": 2,
+   "back": "1 A",
+   "explanation": "6/6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the drift velocity order in typical wires?",
+   "options": [
+    "1000 m/s",
+    "speed of light",
+    "very small (mm/s)",
+    "infinite"
+   ],
+   "correctIndex": 2,
+   "back": "very small (mm/s)",
+   "explanation": "Slow drift.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the copper wire heat up when current flows?",
+   "back": "electrons collide with ions, transferring energy as heat (Joule heating).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resistance of a wire doubles if its length doubles at constant area.",
+   "back": "True",
+   "explanation": "Proportional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric circuit”?",
+   "options": [
+    "open path only",
+    "a gas tank",
+    "closed path for current",
+    "a magnet"
+   ],
+   "correctIndex": 2,
+   "back": "closed path for current",
+   "explanation": "Closed path.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fuse protects a circuit by:",
+   "options": [
+    "melting when current is too high",
+    "increasing current",
+    "adding voltage",
+    "cooling the wire"
+   ],
+   "correctIndex": 0,
+   "back": "melting when current is too high",
+   "explanation": "Protection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a conductor?",
+   "back": "a material allowing charge to flow easily.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insulators have very high resistance.",
+   "back": "True",
+   "explanation": "Poor conductors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resistivity”?",
+   "options": [
+    "speed of current",
+    "property of material resisting current",
+    "mass of wire",
+    "length of wire"
+   ],
+   "correctIndex": 1,
+   "back": "property of material resisting current",
+   "explanation": "ρ.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 60 W bulb at 120 V draws current:",
+   "options": [
+    "7200 A",
+    "2 A",
+    "60 A",
+    "0.5 A"
+   ],
+   "correctIndex": 3,
+   "back": "0.5 A",
+   "explanation": "I = P/V.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the power of a 240 V appliance drawing 5 A.",
+   "back": "1200 W.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 2 Ω resistors in parallel give:",
+   "options": [
+    "2 Ω",
+    "4 Ω",
+    "1 Ω",
+    "0.5 Ω"
+   ],
+   "correctIndex": 2,
+   "back": "1 Ω",
+   "explanation": "1/R = 1/2 + 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ammeter is connected in:",
+   "options": [
+    "parallel with the component",
+    "open",
+    "across the battery only",
+    "series with the component"
+   ],
+   "correctIndex": 3,
+   "back": "series with the component",
+   "explanation": "Measures current.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A voltmeter is connected in:",
+   "options": [
+    "parallel with the component",
+    "open circuit",
+    "series",
+    "loop only"
+   ],
+   "correctIndex": 0,
+   "back": "parallel with the component",
+   "explanation": "Measures voltage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Current flows through a 4 Ω resistor with 8 V. Power is:",
+   "options": [
+    "32 W",
+    "16 W",
+    "64 W",
+    "2 W"
+   ],
+   "correctIndex": 1,
+   "back": "16 W",
+   "explanation": "V²/R = 64/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ammeters have very low resistance.",
+   "back": "True",
+   "explanation": "So they do not change the current.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A voltmeter has very high resistance.",
+   "back": "True",
+   "explanation": "So it draws little current.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric power equals voltage times ______.",
+   "back": "current",
+   "explanation": "P = VI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State two factors on which resistance depends.",
+   "back": "length and cross-sectional area (and material, temperature).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "summary": "The binomial theorem: (a+b)ⁿ = Σₖ C(n,k) aⁿ⁻ᵏ bᵏ. The general term is C(n,k) aⁿ⁻ᵏ bᵏ. Pascal’s triangle gives binomial coefficients.",
+ "keyPoints": [
+  "(a+b)ⁿ = Σ C(n,k) aⁿ⁻ᵏ bᵏ.",
+  "Coefficients from Pascal’s triangle.",
+  "Term of index k: T(k+1) = C(n,k) aⁿ⁻ᵏ bᵏ."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The binomial theorem gives (a + b)ⁿ = Σ C(n, k) aⁿ⁻ᵏ bᵏ, summed over k = 0 to n. The general term is C(n, k) aⁿ⁻ᵏ bᵏ. Pascal’s triangle lists the coefficients."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify a, b and n. 2. Write the general term for the power needed. 3. Substitute k for the term you want. 4. Simplify the coefficient and the powers."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The term with x² in (1 + x)⁵ has k = 2: C(5, 2) x² = 10x²."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "(a+b)² equals:",
+   "options": [
+    "a² + ab + b²",
+    "a² + b²",
+    "2a + 2b",
+    "a² + 2ab + b²"
+   ],
+   "correctIndex": 3,
+   "back": "a² + 2ab + b²",
+   "explanation": "Expansion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The coefficient of x² in (x+1)³ is:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "C(3,2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of terms in (a+b)⁵ is:",
+   "options": [
+    "6",
+    "25",
+    "5",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "n+1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The middle term of (a+b)⁴ is the term with k equal to:",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Middle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The constant term in (x+1/x)² is:",
+   "options": [
+    "0",
+    "1",
+    "x²",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "2 from 2·x·1/x.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pascal’s triangle row 4 is 1,4,6,4,1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum of coefficients of (a+b)ⁿ equals 2ⁿ when a=b=1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "C(n,0) equals ______.",
+   "back": "1",
+   "explanation": "Binomial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (a+1)³.",
+   "back": "a³ + 3a² + 3a + 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 4th term of (x+2)⁵ (k=3).",
+   "back": "C(5,3) x²·2³ = 80x².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Pascal’s triangle?",
+   "back": "table of binomial coefficients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Coefficient of a³b² in (a+b)⁵ is:",
+   "options": [
+    "15",
+    "20",
+    "10",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "C(5,2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "(a+b)ⁿ has n+1 terms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (x−1)².",
+   "back": "x² − 2x + 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the general term of (a+b)ⁿ?",
+   "options": [
+    "n a b",
+    "C(n,k) aⁿ⁻ᵏ bᵏ",
+    "a b",
+    "C(n,k) aᵏ bⁿ⁻ᵏ only"
+   ],
+   "correctIndex": 1,
+   "back": "C(n,k) aⁿ⁻ᵏ bᵏ",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Binomial coefficients are symmetric.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the coefficient of x³ in (1+x)⁶.",
+   "back": "20.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(1+1)⁴ equals:",
+   "options": [
+    "12",
+    "16",
+    "4",
+    "8"
+   ],
+   "correctIndex": 1,
+   "back": "16",
+   "explanation": "2⁴.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Binomial theorem applies to negative integer exponents only.",
+   "back": "False",
+   "explanation": "It applies to nonnegative integers (infinite series otherwise).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 3rd term of (a+b)⁴.",
+   "back": "6a²b².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which row of Pascal’s triangle has sum 32?",
+   "options": [
+    "row 5",
+    "row 3",
+    "row 6",
+    "row 4"
+   ],
+   "correctIndex": 0,
+   "back": "row 5",
+   "explanation": "2⁵=32.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,k) counts combinations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (2+x)³.",
+   "back": "8 + 12x + 6x² + x³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(x+y)³ coefficient of xy² is:",
+   "options": [
+    "6",
+    "3",
+    "2",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "C(3,1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2a+b)² equals:",
+   "options": [
+    "4a² + 4ab + b²",
+    "4a + b",
+    "4a² + b²",
+    "2a² + b²"
+   ],
+   "correctIndex": 0,
+   "back": "4a² + 4ab + b²",
+   "explanation": "Square.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(1+x)⁴ coefficient of x² is:",
+   "options": [
+    "1",
+    "8",
+    "6",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "6",
+   "explanation": "C(4,2).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(x−2)³ constant term is:",
+   "options": [
+    "6",
+    "−6",
+    "−8",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "−8",
+   "explanation": "(−2)³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The binomial expansion of (a−b)ⁿ alternates signs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(a+b)⁰ = 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (x+3)².",
+   "back": "x² + 6x + 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the coefficient of x⁴ in (1+x)⁸.",
+   "back": "70.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the binomial coefficient C(n,k)?",
+   "back": "the number of ways to choose k from n.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of coefficients of (2+3x)⁴ at x=1 equals:",
+   "options": [
+    "625",
+    "81",
+    "256",
+    "16"
+   ],
+   "correctIndex": 0,
+   "back": "625",
+   "explanation": "5⁴.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pascal’s triangle row 6 sums to 64.",
+   "back": "True",
+   "explanation": "2⁶.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (1−x)³.",
+   "back": "1 − 3x + 3x² − x³.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Middle term index for (a+b)⁶ is:",
+   "options": [
+    "k = 2",
+    "k = 1",
+    "k = 6",
+    "k = 3 (4th term)"
+   ],
+   "correctIndex": 3,
+   "back": "k = 3 (4th term)",
+   "explanation": "Middle term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Binomial theorem gives terms in decreasing powers of a.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 5th term of (a+b)⁶.",
+   "back": "C(6,4)a²b⁴ = 15a²b⁴.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Coefficient of a² in (a+1)² is:",
+   "options": [
+    "0",
+    "4",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "a² term.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(1+x)ⁿ coefficient of xⁿ is 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use the binomial theorem to find 101² (write as (100+1)²).",
+   "back": "10201.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which row of Pascal’s triangle includes 35?",
+   "options": [
+    "row 4",
+    "row 5",
+    "row 7",
+    "row 6"
+   ],
+   "correctIndex": 2,
+   "back": "row 7",
+   "explanation": "C(7,3)=35.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,k) = C(n−1,k−1) + C(n−1,k).",
+   "back": "True",
+   "explanation": "Pascal rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute (1.1)² using binomial expansion (1+0.1)².",
+   "back": "1.21.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which expression gives the k-th binomial term (k from 0)?",
+   "options": [
+    "C(n,k)ab",
+    "aᵏbⁿ⁻ᵏ",
+    "C(n,k)aⁿ⁻ᵏbᵏ",
+    "n·a·b"
+   ],
+   "correctIndex": 2,
+   "back": "C(n,k)aⁿ⁻ᵏbᵏ",
+   "explanation": "Term formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pascal’s triangle is symmetric.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the constant term of (x+1/x)⁴.",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(a+b)ⁿ has how many terms?",
+   "options": [
+    "n−1",
+    "2n",
+    "n",
+    "n+1"
+   ],
+   "correctIndex": 3,
+   "back": "n+1",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Binomial coefficients are integers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expand (x+2)⁴.",
+   "back": "x⁴ + 8x³ + 24x² + 32x + 16.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

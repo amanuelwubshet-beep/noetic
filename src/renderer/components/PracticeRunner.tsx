@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Select } from './Select'
 import type { Card, Deck } from '@shared/types'
 
 interface Verdict {
@@ -80,19 +81,16 @@ export function PracticeRunner() {
 
   return (
     <div className="card-surface space-y-4 p-5">
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="flex flex-wrap items-center gap-2">
         <div className="text-sm font-semibold text-ink dark:text-ink-dark">Type your answers</div>
-        <select
+        <Select
+          className="ml-auto w-60 max-w-full"
+          ariaLabel="Deck"
+          size="sm"
           value={deckId}
-          onChange={(e) => pick(e.target.value)}
-          className="ml-auto max-w-full rounded-lg bg-surface px-2 py-1 text-sm dark:bg-surface-dark"
-        >
-          {decks.map((d) => (
-            <option key={d.id} value={d.id}>
-              {d.title} ({d.cards.length})
-            </option>
-          ))}
-        </select>
+          onChange={(v) => pick(v)}
+          options={decks.map((d) => ({ value: d.id, label: `${d.title} (${d.cards.length})` }))}
+        />
       </div>
 
       {card && (
@@ -116,7 +114,7 @@ export function PracticeRunner() {
                 onChange={(e) => setAnswer(e.target.value)}
                 rows={3}
                 placeholder="Write your answer…"
-                className="w-full resize-none rounded-xl bg-surface p-3 text-sm outline-none dark:bg-surface-dark"
+                className="w-full resize-none rounded-xl bg-surface p-4 text-sm outline-none dark:bg-surface-dark"
               />
               <div className="flex justify-end">
                 <button
@@ -132,13 +130,13 @@ export function PracticeRunner() {
           )}
 
           {verdict && (
-            <div className="space-y-3">
+            <div className="space-y-2">
               <div className={`text-sm font-semibold ${verdict.correct ? 'text-emerald-600' : 'text-danger'}`}>
                 {verdict.correct ? 'Correct' : 'Not quite'}
               </div>
               {verdict.feedback && <p className="text-sm text-ink-muted dark:text-ink-dark-muted">{verdict.feedback}</p>}
               {!verdict.correct && (
-                <div className="space-y-2 rounded-xl bg-surface p-3 text-sm dark:bg-surface-dark">
+                <div className="space-y-2 rounded-xl bg-surface p-4 text-sm dark:bg-surface-dark">
                   <div>
                     <span className="font-semibold">Correct answer: </span>
                     {card.back}

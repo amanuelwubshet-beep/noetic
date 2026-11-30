@@ -1,0 +1,550 @@
+{
+ "summary": "Factors affecting rate: concentration (higher concentration increases collisions), temperature (higher temperature increases kinetic energy and fraction of effective collisions), surface area (more exposed surface), catalysts (lower activation energy), and pressure for gases. Collision theory and activation energy explain these.",
+ "keyPoints": [
+  "Collision theory: effective collisions need enough energy (Ea) and correct orientation.",
+  "Temperature rise increases the fraction of molecules with energy ≥ Ea.",
+  "Catalysts provide an alternative path with lower Ea.",
+  "Surface area increases rate for solids."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.3 explains the factors that change reaction rate: concentration, temperature, surface area, pressure and catalysts, through collision theory and activation energy."
+  },
+  {
+   "heading": "Collision theory",
+   "body": "Reactions occur when particles collide with enough energy (≥ Ea) and in the correct orientation. Raising temperature or concentration increases effective collisions."
+  },
+  {
+   "heading": "Catalysts",
+   "body": "Catalysts lower the activation energy by offering another pathway and are regenerated at the end of the reaction."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Increasing concentration generally:",
+   "options": [
+    "increases the reaction rate",
+    "stops the reaction",
+    "decreases the rate",
+    "has no effect"
+   ],
+   "correctIndex": 0,
+   "back": "increases the reaction rate",
+   "explanation": "Collisions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing temperature generally:",
+   "options": [
+    "increases the reaction rate",
+    "decreases the rate",
+    "has no effect",
+    "stops reactions"
+   ],
+   "correctIndex": 0,
+   "back": "increases the reaction rate",
+   "explanation": "Energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A catalyst increases rate by:",
+   "options": [
+    "consuming reactants",
+    "changing products",
+    "raising the activation energy",
+    "lowering the activation energy"
+   ],
+   "correctIndex": 3,
+   "back": "lowering the activation energy",
+   "explanation": "Catalyst.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Activation energy is:",
+   "options": [
+    "heat of combustion",
+    "energy released",
+    "bond energy only",
+    "minimum energy needed for a reaction to occur"
+   ],
+   "correctIndex": 3,
+   "back": "minimum energy needed for a reaction to occur",
+   "explanation": "Ea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Powdered solids react faster than lumps because:",
+   "options": [
+    "surface area is larger",
+    "mass is larger",
+    "temperature is higher",
+    "pressure is higher"
+   ],
+   "correctIndex": 0,
+   "back": "surface area is larger",
+   "explanation": "Surface.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A catalyst is:",
+   "options": [
+    "consumed completely",
+    "unchanged at the end of the reaction",
+    "a product",
+    "a reactant only"
+   ],
+   "correctIndex": 1,
+   "back": "unchanged at the end of the reaction",
+   "explanation": "Catalyst.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Collision theory requires:",
+   "options": [
+    "a catalyst",
+    "high pressure only",
+    "sufficient energy and correct orientation",
+    "random collisions only"
+   ],
+   "correctIndex": 2,
+   "back": "sufficient energy and correct orientation",
+   "explanation": "Collision theory.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing pressure of a gas reaction usually:",
+   "options": [
+    "has no effect ever",
+    "decreases rate",
+    "increases concentration and rate",
+    "stops reaction"
+   ],
+   "correctIndex": 2,
+   "back": "increases concentration and rate",
+   "explanation": "Gas pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An enzyme is a:",
+   "options": [
+    "product",
+    "solvent",
+    "reactant only",
+    "biological catalyst"
+   ],
+   "correctIndex": 3,
+   "back": "biological catalyst",
+   "explanation": "Enzyme.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rate increases with temperature because:",
+   "options": [
+    "volume decreases",
+    "concentration rises",
+    "molecules become larger",
+    "more molecules have energy above Ea"
+   ],
+   "correctIndex": 3,
+   "back": "more molecules have energy above Ea",
+   "explanation": "Maxwell–Boltzmann.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Catalysts change the equilibrium position.",
+   "back": "False",
+   "explanation": "They speed up both directions equally.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rise of 10 °C roughly doubles the rate for many reactions.",
+   "back": "True",
+   "explanation": "Rule of thumb.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surface area affects rate only for gases.",
+   "back": "False",
+   "explanation": "It affects solids too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ speeds up reactions without being consumed.",
+   "back": "catalyst",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The minimum energy needed for reaction is the ______ energy.",
+   "back": "activation",
+   "explanation": "Ea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Finer powders have larger ______ area.",
+   "back": "surface",
+   "explanation": "Physical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a catalyst does not change ΔH.",
+   "back": "it changes the pathway only, not the energy difference between reactants and products.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does heating speed up cooking?",
+   "back": "more molecules reach the activation energy with more effective collisions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a catalyst used in industry.",
+   "back": "iron in the Haber process or platinum in catalytic converters (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a catalyst?",
+   "back": "a substance that speeds up a reaction without being consumed.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an inhibitor?",
+   "back": "a substance that slows down a reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an effective collision?",
+   "back": "a collision with enough energy and correct orientation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Maxwell–Boltzmann distribution”?",
+   "options": [
+    "distribution of molecular energies at a temperature",
+    "distribution of charges",
+    "distribution of colours",
+    "distribution of masses"
+   ],
+   "correctIndex": 0,
+   "back": "distribution of molecular energies at a temperature",
+   "explanation": "MB.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rate-determining step”?",
+   "options": [
+    "first step only",
+    "fastest step",
+    "last step only",
+    "slowest step controlling overall rate"
+   ],
+   "correctIndex": 3,
+   "back": "slowest step controlling overall rate",
+   "explanation": "RDS.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heterogeneous catalysis”?",
+   "options": [
+    "no catalyst",
+    "catalyst in same phase",
+    "catalyst in a different phase from reactants",
+    "catalyst in solid only"
+   ],
+   "correctIndex": 2,
+   "back": "catalyst in a different phase from reactants",
+   "explanation": "Heterogeneous.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Homogeneous catalysts are in the same phase as reactants.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor does NOT directly change the rate in a solution reaction?",
+   "options": [
+    "total volume without concentration change",
+    "temperature",
+    "concentration",
+    "catalyst"
+   ],
+   "correctIndex": 0,
+   "back": "total volume without concentration change",
+   "explanation": "Dilution changes concentration though.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does stirring increase the rate of dissolving?",
+   "back": "it brings fresh solvent to the surface and increases collisions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “endothermic reaction”?",
+   "options": [
+    "reaction that releases heat",
+    "reaction with no heat",
+    "reaction at zero kelvin",
+    "reaction that absorbs heat"
+   ],
+   "correctIndex": 3,
+   "back": "reaction that absorbs heat",
+   "explanation": "Endothermic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an exothermic reaction?",
+   "back": "a reaction that releases heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases rate by increasing collision frequency?",
+   "options": [
+    "lower temperature",
+    "catalyst removal",
+    "larger particle size",
+    "higher concentration"
+   ],
+   "correctIndex": 3,
+   "back": "higher concentration",
+   "explanation": "Collisions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A catalyst does not affect the yield of an equilibrium.",
+   "back": "True",
+   "explanation": "It changes speed only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the effect of decreasing particle size on rate.",
+   "back": "increases surface area and rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme inhibition”?",
+   "options": [
+    "destroying water",
+    "melting enzymes",
+    "speeding an enzyme",
+    "slowing an enzyme’s activity"
+   ],
+   "correctIndex": 3,
+   "back": "slowing an enzyme’s activity",
+   "explanation": "Inhibition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rate can depend on light for photochemical reactions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “frequency factor”?",
+   "options": [
+    "collision frequency with correct orientation",
+    "volume of gas",
+    "mass of molecules",
+    "temperature only"
+   ],
+   "correctIndex": 0,
+   "back": "collision frequency with correct orientation",
+   "explanation": "Arrhenius A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Arrhenius equation used for?",
+   "back": "relating rate constant to temperature and activation energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the concentration doubles the rate for all reactions.",
+   "back": "False",
+   "explanation": "Only for first-order dependence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “catalytic converter”?",
+   "options": [
+    "device that cools engines",
+    "device that burns fuel",
+    "device using catalysts to reduce exhaust pollutants",
+    "device that stores energy"
+   ],
+   "correctIndex": 2,
+   "back": "device using catalysts to reduce exhaust pollutants",
+   "explanation": "Converter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a factor that affects the rate of gas-phase reactions besides temperature.",
+   "back": "pressure or concentration (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a heterogeneous catalyst?",
+   "options": [
+    "acid in solution",
+    "H⁺ in water",
+    "iron in the Haber process",
+    "enzyme in solution"
+   ],
+   "correctIndex": 2,
+   "back": "iron in the Haber process",
+   "explanation": "Different phase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lowering activation energy by catalyst increases the:",
+   "options": [
+    "pressure",
+    "fraction of molecules with enough energy",
+    "temperature",
+    "volume"
+   ],
+   "correctIndex": 1,
+   "back": "fraction of molecules with enough energy",
+   "explanation": "Ea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor increases surface area of a solid reactant?",
+   "options": [
+    "cooling it",
+    "dissolving it only",
+    "grinding it into powder",
+    "heating it"
+   ],
+   "correctIndex": 2,
+   "back": "grinding it into powder",
+   "explanation": "Surface.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing temperature increases:",
+   "options": [
+    "volume of gas only",
+    "mass of molecules",
+    "kinetic energy of molecules",
+    "number of molecules"
+   ],
+   "correctIndex": 2,
+   "back": "kinetic energy of molecules",
+   "explanation": "KE.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a homogeneous catalyst?",
+   "options": [
+    "acid in the hydrolysis of esters",
+    "platinum in catalytic converter",
+    "nickel in hydrogenation",
+    "iron in Haber process"
+   ],
+   "correctIndex": 0,
+   "back": "acid in the hydrolysis of esters",
+   "explanation": "Same phase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A catalyst does not change the:",
+   "options": [
+    "equilibrium constant",
+    "activation energy",
+    "reaction mechanism",
+    "rate of reaction"
+   ],
+   "correctIndex": 0,
+   "back": "equilibrium constant",
+   "explanation": "K unchanged.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are very specific catalysts.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling temperature from 300 K to 600 K doubles collision frequency only.",
+   "back": "False",
+   "explanation": "Energy distribution changes too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two factors that increase the frequency of effective collisions.",
+   "back": "higher concentration and higher temperature (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An effective collision requires correct ______.",
+   "back": "orientation",
+   "explanation": "Collision theory.",
+   "difficulty": "medium"
+  }
+ ]
+}

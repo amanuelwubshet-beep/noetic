@@ -1,0 +1,560 @@
+{
+ "summary": "Biology and technology affect society and the natural world: they improve health and food but can also cause pollution, loss of biodiversity and ethical dilemmas. Responsible use balances benefit and risk.",
+ "keyPoints": [
+  "Positive impacts: medicine, food, disease control.",
+  "Negative impacts: pollution, resource depletion, biodiversity loss.",
+  "Technology can cause waste and climate effects.",
+  "Responsible decisions require evidence and ethics."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.3 examines impacts of biology and technology: benefits in medicine and food, and harms such as pollution, habitat loss, eutrophication and bioaccumulation."
+  },
+  {
+   "heading": "Balancing benefits and risks",
+   "body": "Responsible technology uses evidence, monitors environmental effects, applies safety standards and considers long-term consequences."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A positive impact of biology on society is:",
+   "options": [
+    "increased pollution",
+    "improved medicine",
+    "higher toxicity",
+    "habitat loss"
+   ],
+   "correctIndex": 1,
+   "back": "improved medicine",
+   "explanation": "Benefit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A negative impact of industrial technology is:",
+   "options": [
+    "clean water",
+    "air pollution",
+    "biodiversity increase",
+    "health gains"
+   ],
+   "correctIndex": 1,
+   "back": "air pollution",
+   "explanation": "Pollution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Antibiotics have reduced deaths from:",
+   "options": [
+    "injuries only",
+    "heat only",
+    "viral colds only",
+    "bacterial infections"
+   ],
+   "correctIndex": 3,
+   "back": "bacterial infections",
+   "explanation": "Benefit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pesticides can harm:",
+   "options": [
+    "only pests",
+    "non-target organisms",
+    "only soil",
+    "only plants"
+   ],
+   "correctIndex": 1,
+   "back": "non-target organisms",
+   "explanation": "Side effect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Deforestation for farming reduces:",
+   "options": [
+    "noise",
+    "biodiversity",
+    "water pollution only",
+    "soil salinity only"
+   ],
+   "correctIndex": 1,
+   "back": "biodiversity",
+   "explanation": "Habitat loss.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Plastic pollution harms:",
+   "options": [
+    "marine life",
+    "buildings only",
+    "only roads",
+    "clouds"
+   ],
+   "correctIndex": 0,
+   "back": "marine life",
+   "explanation": "Ocean.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Genetically modified crops may affect:",
+   "options": [
+    "colour only",
+    "gravity",
+    "ecological balance if not managed",
+    "sound only"
+   ],
+   "correctIndex": 2,
+   "back": "ecological balance if not managed",
+   "explanation": "Risk.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which technology reduces emissions?",
+   "options": [
+    "open dumping",
+    "oil spill cleanup only",
+    "renewable energy",
+    "coal burning"
+   ],
+   "correctIndex": 2,
+   "back": "renewable energy",
+   "explanation": "Clean energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Technology can have both positive and negative impacts.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biology is unaffected by human activity.",
+   "back": "False",
+   "explanation": "Human activity changes ecosystems.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Loss of habitat reduces ______.",
+   "back": "biodiversity",
+   "explanation": "Concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Excess fertiliser can cause water ______.",
+   "back": "eutrophication",
+   "explanation": "Process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one benefit and one harm of antibiotics.",
+   "back": "benefit: treat infection; harm: resistance and gut disruption (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how industry affects biodiversity.",
+   "back": "pollution and habitat destruction reduce species populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is biodiversity?",
+   "back": "variety of life at all levels.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is eutrophication?",
+   "back": "nutrient overload causing algae blooms and oxygen loss.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antibiotic resistance”?",
+   "options": [
+    "bacteria forming gold",
+    "bacteria cooking",
+    "bacteria surviving antibiotics",
+    "bacteria becoming bigger"
+   ],
+   "correctIndex": 2,
+   "back": "bacteria surviving antibiotics",
+   "explanation": "Resistance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of bioaccumulation?",
+   "options": [
+    "rock in a mountain",
+    "water in a river",
+    "DDT in top predators",
+    "air in a room"
+   ],
+   "correctIndex": 2,
+   "back": "DDT in top predators",
+   "explanation": "Biomagnification.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Recycling reduces some environmental impacts.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “environmental impact”?",
+   "options": [
+    "effects of activities on the environment",
+    "effects on the moon",
+    "effects on the sun",
+    "effects on the economy only"
+   ],
+   "correctIndex": 0,
+   "back": "effects of activities on the environment",
+   "explanation": "Impact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can technology help reduce pollution?",
+   "back": "through cleaner fuels, filters and waste treatment (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sustainable development”?",
+   "options": [
+    "growth without limits",
+    "rapid exploitation",
+    "pollution for profit",
+    "development meeting needs without harming future generations"
+   ],
+   "correctIndex": 3,
+   "back": "development meeting needs without harming future generations",
+   "explanation": "SD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biological control can reduce chemical pesticide use.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “invasive species”?",
+   "options": [
+    "extinct species",
+    "non-native species causing harm",
+    "native species",
+    "domestic pets"
+   ],
+   "correctIndex": 1,
+   "back": "non-native species causing harm",
+   "explanation": "Invasive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an invasive species.",
+   "back": "water hyacinth or Nile perch in lakes (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Global warming is linked to fossil fuel burning.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “greenhouse gas”?",
+   "options": [
+    "gas that makes sound",
+    "gas that cools Earth",
+    "gas trapping heat in the atmosphere",
+    "gas used in lamps"
+   ],
+   "correctIndex": 2,
+   "back": "gas trapping heat in the atmosphere",
+   "explanation": "GHG.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a greenhouse gas?",
+   "back": "a gas like CO₂ that traps heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “waste management”?",
+   "options": [
+    "safe handling and disposal of waste",
+    "making more waste",
+    "burning all waste",
+    "ignoring waste"
+   ],
+   "correctIndex": 0,
+   "back": "safe handling and disposal of waste",
+   "explanation": "Waste.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is water quality important for health?",
+   "back": "contaminated water spreads disease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Technology can monitor environmental change.",
+   "back": "True",
+   "explanation": "Remote sensing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ethical dilemma”?",
+   "options": [
+    "a clear rule",
+    "a simple test",
+    "a choice where good options conflict",
+    "a technical error"
+   ],
+   "correctIndex": 2,
+   "back": "a choice where good options conflict",
+   "explanation": "Dilemma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “risk assessment”?",
+   "options": [
+    "hiding harm",
+    "evaluating possible harms",
+    "ignoring harms",
+    "rewarding harm"
+   ],
+   "correctIndex": 1,
+   "back": "evaluating possible harms",
+   "explanation": "Risk.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one step to reduce plastic pollution.",
+   "back": "use reusable bags or recycle plastic (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a positive effect of vaccination?",
+   "options": [
+    "increases deforestation",
+    "raises sea level",
+    "causes pollution",
+    "prevents disease spread"
+   ],
+   "correctIndex": 3,
+   "back": "prevents disease spread",
+   "explanation": "Vaccine.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a negative effect of over-fishing?",
+   "options": [
+    "cleaner water",
+    "increase in fish numbers",
+    "new species formation only",
+    "decline of fish populations"
+   ],
+   "correctIndex": 3,
+   "back": "decline of fish populations",
+   "explanation": "Overfishing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an effect of acid rain on lakes?",
+   "options": [
+    "more algae only",
+    "fish death",
+    "clearer water",
+    "increase in fish"
+   ],
+   "correctIndex": 1,
+   "back": "fish death",
+   "explanation": "Acid rain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which technology helps monitor air quality?",
+   "options": [
+    "candles",
+    "paper books",
+    "hand tools only",
+    "sensors and satellites"
+   ],
+   "correctIndex": 3,
+   "back": "sensors and satellites",
+   "explanation": "Monitoring.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a benefit of crop biotechnology?",
+   "options": [
+    "more pests",
+    "higher yields",
+    "lower yields",
+    "more soil erosion"
+   ],
+   "correctIndex": 1,
+   "back": "higher yields",
+   "explanation": "Yield.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pollutant causes global warming?",
+   "options": [
+    "oxygen",
+    "carbon dioxide",
+    "helium",
+    "nitrogen only"
+   ],
+   "correctIndex": 1,
+   "back": "carbon dioxide",
+   "explanation": "Greenhouse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a result of ozone depletion?",
+   "options": [
+    "more UV reaching Earth",
+    "cooler seas",
+    "less UV reaching Earth",
+    "more clouds"
+   ],
+   "correctIndex": 0,
+   "back": "more UV reaching Earth",
+   "explanation": "UV.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pollution control”?",
+   "options": [
+    "adding pollutants",
+    "ignoring waste",
+    "methods to reduce contamination",
+    "burning waste in the open"
+   ],
+   "correctIndex": 2,
+   "back": "methods to reduce contamination",
+   "explanation": "Control.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biodiversity loss”?",
+   "options": [
+    "decline in variety of species",
+    "no change",
+    "new habitats",
+    "increase in species"
+   ],
+   "correctIndex": 0,
+   "back": "decline in variety of species",
+   "explanation": "Loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a human activity that threatens wetlands?",
+   "options": [
+    "draining for farming",
+    "keeping them clean only",
+    "planting trees only",
+    "protecting them"
+   ],
+   "correctIndex": 0,
+   "back": "draining for farming",
+   "explanation": "Wetlands.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Technology has no role in reducing disease.",
+   "back": "False",
+   "explanation": "Vaccines and diagnostics reduce disease.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Recycled paper saves trees.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pollution can travel far from its source.",
+   "back": "True",
+   "explanation": "Air and water carry it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to reduce pollution from factories.",
+   "back": "filters, cleaner technologies, or waste treatment (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is biodiversity important for humans?",
+   "back": "ecosystem services such as food, medicine and clean water depend on it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ecosystem service?",
+   "back": "a benefit people obtain from ecosystems.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

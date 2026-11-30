@@ -1,0 +1,536 @@
+{
+ "summary": "Sex determination in humans: females are XX, males XY; the Y chromosome carries SRY which triggers male development. Some species use ZW (birds) or haplodiploidy (bees).",
+ "keyPoints": [
+  "Humans: XX female, XY male.",
+  "SRY gene on Y triggers testis development.",
+  "Birds: ZW female, ZZ male.",
+  "Bees: haplodiploid (males haploid)."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.6 explains sex determination in humans (XX and XY with the SRY gene), in birds (ZW), in bees (haplodiploidy), and sex-linked inheritance."
+  },
+  {
+   "heading": "Human chromosomes",
+   "body": "Females are XX; males are XY. The father determines the sex of offspring because he can give either an X or a Y."
+  },
+  {
+   "heading": "Other systems",
+   "body": "Birds use ZW; bees use haplodiploidy; some reptiles use temperature-dependent sex determination."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Human females have:",
+   "options": [
+    "XX chromosomes",
+    "XO only",
+    "XY chromosomes",
+    "YY chromosomes"
+   ],
+   "correctIndex": 0,
+   "back": "XX chromosomes",
+   "explanation": "XX.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Human males have:",
+   "options": [
+    "XX chromosomes",
+    "YY chromosomes",
+    "XY chromosomes",
+    "XX and Y"
+   ],
+   "correctIndex": 2,
+   "back": "XY chromosomes",
+   "explanation": "XY.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The gene that triggers male development is:",
+   "options": [
+    "HBB",
+    "SRY",
+    "TP53",
+    "BRCA1"
+   ],
+   "correctIndex": 1,
+   "back": "SRY",
+   "explanation": "SRY.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Birds use which sex system?",
+   "options": [
+    "ZW (female ZW, male ZZ)",
+    "XX only",
+    "XY",
+    "haplodiploid"
+   ],
+   "correctIndex": 0,
+   "back": "ZW (female ZW, male ZZ)",
+   "explanation": "ZW.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In honeybees, males are:",
+   "options": [
+    "triploid",
+    "tetraploid",
+    "diploid",
+    "haploid"
+   ],
+   "correctIndex": 3,
+   "back": "haploid",
+   "explanation": "Haplodiploid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Sex-linked genes are usually on:",
+   "options": [
+    "chromosome 21",
+    "mitochondria",
+    "chloroplasts",
+    "the X chromosome"
+   ],
+   "correctIndex": 3,
+   "back": "the X chromosome",
+   "explanation": "X-linked.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Turner syndrome is:",
+   "options": [
+    "XYY",
+    "XXY",
+    "XXX",
+    "XO"
+   ],
+   "correctIndex": 3,
+   "back": "XO",
+   "explanation": "XO.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Klinefelter syndrome is:",
+   "options": [
+    "XO",
+    "XXX",
+    "XXY",
+    "XX"
+   ],
+   "correctIndex": 2,
+   "back": "XXY",
+   "explanation": "XXY.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sex is determined at fertilisation in humans.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Y chromosome is larger than the X chromosome.",
+   "back": "False",
+   "explanation": "The X is larger.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Human sex is determined by the ______ chromosome from the father.",
+   "back": "Y",
+   "explanation": "Sex.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Males in many birds are ______.",
+   "back": "ZZ",
+   "explanation": "Sex.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the father determine the sex of human offspring?",
+   "back": "the father gives either an X or a Y sperm; the mother always gives X.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an environmental sex determination.",
+   "back": "temperature in some reptile species (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sex chromosome?",
+   "back": "chromosome that determines sex.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an autosome?",
+   "back": "non-sex chromosome.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex-linked trait”?",
+   "options": [
+    "trait from chloroplasts",
+    "trait from membranes",
+    "trait from mitochondria",
+    "trait controlled by a gene on a sex chromosome"
+   ],
+   "correctIndex": 3,
+   "back": "trait controlled by a gene on a sex chromosome",
+   "explanation": "Sex-linked.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Haemophilia is an X-linked recessive disorder.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “colour blindness” inheritance?",
+   "options": [
+    "Y-linked",
+    "mitochondrial",
+    "X-linked recessive",
+    "autosomal dominant"
+   ],
+   "correctIndex": 2,
+   "back": "X-linked recessive",
+   "explanation": "Colour blindness.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are X-linked recessive disorders more common in males?",
+   "back": "males have one X, so one recessive allele shows.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Y-linked trait”?",
+   "options": [
+    "trait on autosome",
+    "trait on X only",
+    "trait carried only on Y chromosome",
+    "trait on mitochondria"
+   ],
+   "correctIndex": 2,
+   "back": "trait carried only on Y chromosome",
+   "explanation": "Y-linked.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Y-linked traits pass from father to son.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex ratio”?",
+   "options": [
+    "colour of hair",
+    "size of cells",
+    "number of genes",
+    "proportion of males to females"
+   ],
+   "correctIndex": 3,
+   "back": "proportion of males to females",
+   "explanation": "Sex ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most human sex ratios at birth are close to 1:1.",
+   "back": "True",
+   "explanation": "Roughly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hermaphrodite”?",
+   "options": [
+    "organism without sex",
+    "organism with both male and female organs",
+    "organism with one sex only",
+    "haploid organism only"
+   ],
+   "correctIndex": 1,
+   "back": "organism with both male and female organs",
+   "explanation": "Hermaphrodite.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one animal that is hermaphroditic.",
+   "back": "earthworm or snail (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is parthenogenesis in bees?",
+   "back": "drones develop from unfertilised eggs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chromosome X inactivation”?",
+   "options": [
+    "losing Y in males",
+    "doubling X",
+    "silencing of one X in females",
+    "losing X in males"
+   ],
+   "correctIndex": 2,
+   "back": "silencing of one X in females",
+   "explanation": "Lyonisation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "X inactivation occurs in females.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a Barr body?",
+   "back": "an inactive X chromosome seen in female cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex determination by temperature”?",
+   "options": [
+    "sex depends on light",
+    "sex depends on ageing",
+    "sex depends on incubation temperature",
+    "sex depends on diet"
+   ],
+   "correctIndex": 2,
+   "back": "sex depends on incubation temperature",
+   "explanation": "ESD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some turtles have temperature-dependent sex determination.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “XYY syndrome”?",
+   "options": [
+    "males with missing Y",
+    "males with an extra Y",
+    "females with extra X",
+    "females with missing X"
+   ],
+   "correctIndex": 1,
+   "back": "males with an extra Y",
+   "explanation": "XYY.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is sex determination important to population biology?",
+   "back": "sex ratios affect reproductive rates and population growth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex chromosome abnormality”?",
+   "options": [
+    "change in height only",
+    "change in the number of sex chromosomes",
+    "change in eye colour",
+    "change in skin colour"
+   ],
+   "correctIndex": 1,
+   "back": "change in the number of sex chromosomes",
+   "explanation": "Abnormality.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sex chromosome abnormalities can affect development.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gynandromorph”?",
+   "options": [
+    "normal female",
+    "normal male",
+    "organism with mixed male and female tissues",
+    "haploid male"
+   ],
+   "correctIndex": 2,
+   "back": "organism with mixed male and female tissues",
+   "explanation": "Gynandromorph.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sex reversal occurs in some fish species.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sex reversal?",
+   "back": "change of sex during life.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pattern identifies a human female karyotype?",
+   "options": [
+    "47,XXY",
+    "46,XX",
+    "46,XY",
+    "45,X only"
+   ],
+   "correctIndex": 1,
+   "back": "46,XX",
+   "explanation": "Karyotype.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pattern identifies a typical human male karyotype?",
+   "options": [
+    "46,XX",
+    "47,XYY only",
+    "46,XY",
+    "45,X"
+   ],
+   "correctIndex": 2,
+   "back": "46,XY",
+   "explanation": "Karyotype.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the Barr body count in a normal female?",
+   "options": [
+    "zero",
+    "two",
+    "three",
+    "one"
+   ],
+   "correctIndex": 3,
+   "back": "one",
+   "explanation": "One inactive X.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gene is responsible for Duchenne muscular dystrophy?",
+   "options": [
+    "HBB",
+    "SRY",
+    "dystrophin gene (X-linked)",
+    "BRCA1"
+   ],
+   "correctIndex": 2,
+   "back": "dystrophin gene (X-linked)",
+   "explanation": "X-linked.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Haemophilia A is X-linked recessive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Daughters of affected fathers are carriers for X-linked recessive traits.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An X-linked recessive trait is more common in ______.",
+   "back": "males",
+   "explanation": "Sex.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What fraction of sons of a carrier mother are affected for X-linked recessive disorder?",
+   "back": "one half.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a carrier?",
+   "back": "heterozygous individual who does not show the recessive phenotype.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex chromosome count”?",
+   "options": [
+    "number of autosomes",
+    "number of cells",
+    "number of X and Y chromosomes",
+    "number of genes"
+   ],
+   "correctIndex": 2,
+   "back": "number of X and Y chromosomes",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Female mammals have one active X chromosome in most cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

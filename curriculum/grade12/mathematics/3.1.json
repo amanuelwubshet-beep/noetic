@@ -1,0 +1,500 @@
+{
+ "summary": "Measures of absolute dispersion describe spread of data in its own units: range, mean absolute deviation, variance and standard deviation. Variance σ² = Σ(x−x̄)²/n; standard deviation σ = √σ².",
+ "keyPoints": [
+  "Range = max − min.",
+  "MAD = Σ|x−x̄|/n.",
+  "σ² = Σ(x−x̄)²/n (population); σ = √σ²."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Dispersion measures spread. The range is max − min. The mean absolute deviation is the average of |x − x̄|. The variance σ² = Σ(x − x̄)²/n and the standard deviation σ = √σ² are in the same units as the data."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Compute the mean x̄. 2. Find each deviation x − x̄. 3. Square the deviations and average them for variance. 4. Take the square root for standard deviation."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For 2, 4, 6: mean 4, deviations −2, 0, 2, squares 4, 0, 4, variance 8/3 ≈ 2.67, standard deviation ≈ 1.63."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Range of 2, 5, 9, 12 is:",
+   "options": [
+    "12",
+    "7",
+    "5",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "12−2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mean of 2, 4, 6 is:",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "12/3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Variance of 2, 4, 6 (population) is:",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "8/3"
+   ],
+   "correctIndex": 3,
+   "back": "8/3",
+   "explanation": "Deviations −2,0,2: squares 4+0+4=8, /3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Standard deviation of 1,1,1 is:",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "−1"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "No spread.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure is in squared units?",
+   "options": [
+    "mean absolute deviation",
+    "range",
+    "standard deviation",
+    "variance"
+   ],
+   "correctIndex": 3,
+   "back": "variance",
+   "explanation": "σ².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Standard deviation is always non-negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a constant to all data changes the standard deviation.",
+   "back": "False",
+   "explanation": "It does not change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The standard deviation is the square ______ of the variance.",
+   "back": "root",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of 7, 3, 15, 8.",
+   "back": "12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean absolute deviation of 1, 2, 3.",
+   "back": "2/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a large standard deviation mean?",
+   "back": "data are more spread out.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure ignores all but two values?",
+   "options": [
+    "variance",
+    "range",
+    "standard deviation",
+    "MAD"
+   ],
+   "correctIndex": 1,
+   "back": "range",
+   "explanation": "Only max and min.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Variance is the average of squared deviations from the mean.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the variance of 4, 6, 8.",
+   "back": "8/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Standard deviation of 2, 4, 6, 8 (population) is approximately:",
+   "options": [
+    "4",
+    "1.5",
+    "2.24",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "2.24",
+   "explanation": "√5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling every value doubles the standard deviation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean of 10, 12, 14.",
+   "back": "12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sample variance divides by:",
+   "options": [
+    "n + 1",
+    "n − 1",
+    "2",
+    "n"
+   ],
+   "correctIndex": 1,
+   "back": "n − 1",
+   "explanation": "Bessel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Range uses all data values.",
+   "back": "False",
+   "explanation": "Only two values are used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find σ for 3, 3, 3, 3.",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Deviations from the mean always sum to:",
+   "options": [
+    "1",
+    "variance",
+    "0",
+    "n"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Mean property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mean absolute deviation uses absolute values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of −2, 0, 5.",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an absolute measure of dispersion?",
+   "back": "a measure in the same units as the data.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the variance of 0, 2, 4 (population)?",
+   "options": [
+    "8/3",
+    "2",
+    "4",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "8/3",
+   "explanation": "Mean 2, deviations 4+0+4=8 /3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two data sets can have the same mean but different spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean absolute deviation of 2, 4, 6.",
+   "back": "4/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A set has n = 5 values with variance 9; standard deviation is:",
+   "options": [
+    "81",
+    "9",
+    "3",
+    "√5"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "√9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Standard deviation can be zero only if all values are equal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why we square deviations when computing variance.",
+   "back": "to remove negative signs and penalise large deviations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure is most affected by outliers?",
+   "options": [
+    "interquartile range",
+    "range",
+    "mode",
+    "median"
+   ],
+   "correctIndex": 1,
+   "back": "range",
+   "explanation": "Range.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Outliers strongly influence the standard deviation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find σ² for data 1, 3.",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Coefficient of variation is:",
+   "options": [
+    "σ²/mean",
+    "range/mean",
+    "σ/mean",
+    "mean/σ"
+   ],
+   "correctIndex": 2,
+   "back": "σ/mean",
+   "explanation": "Relative measure.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The coefficient of variation is a relative measure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given σ=4, mean=20, find CV as percentage.",
+   "back": "20%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which formula gives the sample standard deviation?",
+   "options": [
+    "√(Σ(x−x̄)²/(n−1))",
+    "range/2",
+    "Σ(x−x̄)/n",
+    "√(Σ(x−x̄)²/n)"
+   ],
+   "correctIndex": 0,
+   "back": "√(Σ(x−x̄)²/(n−1))",
+   "explanation": "Sample.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample variance is an unbiased estimator.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of 100, 150, 120.",
+   "back": "50.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is deviation from the mean?",
+   "back": "x − x̄ for a data value x.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure of dispersion is in original units?",
+   "options": [
+    "standard deviation",
+    "σ²",
+    "sum of squares",
+    "variance"
+   ],
+   "correctIndex": 0,
+   "back": "standard deviation",
+   "explanation": "σ in units.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Data with all values equal has zero variance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find variance of 2, 2, 8, 8.",
+   "back": "9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Range of 10, 10, 10, 10 is:",
+   "options": [
+    "1",
+    "0",
+    "10",
+    "40"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "No spread.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mean absolute deviation of 5, 5, 5 is:",
+   "options": [
+    "15",
+    "1",
+    "0",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Variance of 0, 0, 6 (population) is:",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "8",
+   "explanation": "Mean 2; squares 4+4+16=24/3=8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Variance can be negative.",
+   "back": "False",
+   "explanation": "Sum of squares is non-negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The range is never negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the variance of 1, 2, 3, 4, 5.",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the standard deviation of 2, 2, 6, 6.",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

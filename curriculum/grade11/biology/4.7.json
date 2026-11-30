@@ -1,0 +1,543 @@
+{
+ "summary": "Non-Mendelian inheritance includes incomplete dominance (blended phenotype), codominance (both alleles expressed, e.g. AB blood), multiple alleles (ABO blood group), Rh factor, sex-linked inheritance and environmental effects on phenotype.",
+ "keyPoints": [
+  "Incomplete dominance: heterozygote intermediate.",
+  "Codominance: both alleles expressed.",
+  "ABO: IA, IB, i alleles.",
+  "Rh factor: presence of D antigen; Rh incompatibility can harm a foetus."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.7 covers non-Mendelian inheritance: incomplete dominance, codominance, multiple alleles (ABO), the Rh factor, sex-linked inheritance and environmental effects."
+  },
+  {
+   "heading": "Blood groups",
+   "body": "ABO: IA and IB are codominant; i is recessive. Type AB is codominant; type O is ii. Rh-negative mothers need anti-D to prevent sensitisation."
+  },
+  {
+   "heading": "Environment",
+   "body": "Some traits, such as Himalayan rabbit coat colour, depend on temperature-sensitive enzyme activity."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In incomplete dominance, the heterozygote shows:",
+   "options": [
+    "only dominant",
+    "only recessive",
+    "an intermediate phenotype",
+    "no phenotype"
+   ],
+   "correctIndex": 2,
+   "back": "an intermediate phenotype",
+   "explanation": "Incomplete.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In codominance, the heterozygote shows:",
+   "options": [
+    "only one allele",
+    "a blend",
+    "no expression",
+    "both alleles expressed"
+   ],
+   "correctIndex": 3,
+   "back": "both alleles expressed",
+   "explanation": "Codominance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ABO blood group system has how many common alleles?",
+   "options": [
+    "four",
+    "two",
+    "three (IA, IB, i)",
+    "six"
+   ],
+   "correctIndex": 2,
+   "back": "three (IA, IB, i)",
+   "explanation": "ABO.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blood type AB shows:",
+   "options": [
+    "X-linked",
+    "incomplete dominance",
+    "codominance",
+    "complete dominance"
+   ],
+   "correctIndex": 2,
+   "back": "codominance",
+   "explanation": "AB.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blood type O is:",
+   "options": [
+    "IAIB",
+    "recessive ii",
+    "IBIB",
+    "IAIA"
+   ],
+   "correctIndex": 1,
+   "back": "recessive ii",
+   "explanation": "O.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rh-positive individuals have:",
+   "options": [
+    "the A antigen only",
+    "the D antigen",
+    "the O antigen",
+    "no antigen"
+   ],
+   "correctIndex": 1,
+   "back": "the D antigen",
+   "explanation": "Rh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rh incompatibility can harm:",
+   "options": [
+    "the father",
+    "a second Rh-positive foetus",
+    "the mother’s liver only",
+    "a bacterium"
+   ],
+   "correctIndex": 1,
+   "back": "a second Rh-positive foetus",
+   "explanation": "HDN.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which trait is an example of incomplete dominance in snapdragons?",
+   "options": [
+    "white only",
+    "green only",
+    "flower colour intermediate pink",
+    "purple only"
+   ],
+   "correctIndex": 2,
+   "back": "flower colour intermediate pink",
+   "explanation": "Snapdragon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Multiple alleles can exist for one gene in a population.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each individual can carry only two alleles for a gene.",
+   "back": "True",
+   "explanation": "Diploid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Blood type AB is an example of ______.",
+   "back": "codominance",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Rh factor is determined by the presence of the ______ antigen.",
+   "back": "D",
+   "explanation": "Rh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain blood type inheritance from parents of types A and B.",
+   "back": "a parent with IAi and one with IBi can produce A, B, AB or O children.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is hemolytic disease of the newborn?",
+   "back": "mother’s antibodies attack foetal red cells in Rh incompatibility.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is codominance?",
+   "back": "both alleles are fully expressed in the heterozygote.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is incomplete dominance?",
+   "back": "heterozygote is intermediate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “polygenic inheritance”?",
+   "options": [
+    "trait controlled by one gene",
+    "trait controlled by many genes",
+    "trait controlled by no genes",
+    "trait controlled by mitochondria"
+   ],
+   "correctIndex": 1,
+   "back": "trait controlled by many genes",
+   "explanation": "Polygenic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Human height is a polygenic trait.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pleiotropy”?",
+   "options": [
+    "no genes",
+    "many genes affecting one trait",
+    "one gene with no effect",
+    "one gene affecting multiple traits"
+   ],
+   "correctIndex": 3,
+   "back": "one gene affecting multiple traits",
+   "explanation": "Pleiotropy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sickle-cell anaemia is an example of pleiotropy.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “epistasis”?",
+   "options": [
+    "equal genes",
+    "no genes",
+    "one gene masking another gene",
+    "genes on separate chromosomes"
+   ],
+   "correctIndex": 2,
+   "back": "one gene masking another gene",
+   "explanation": "Epistasis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the expected ratio in a cross showing epistasis?",
+   "back": "a modified ratio such as 9:3:4 (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “environmental effect on phenotype”?",
+   "options": [
+    "only mutations",
+    "environment changes how a genotype is expressed",
+    "no effect",
+    "genotype changes with environment only"
+   ],
+   "correctIndex": 1,
+   "back": "environment changes how a genotype is expressed",
+   "explanation": "Environment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrangea flower colour depends on soil pH.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Himalayan rabbit coat colour”?",
+   "options": [
+    "pigment from diet",
+    "radiation",
+    "virus infection",
+    "temperature-sensitive enzyme expression"
+   ],
+   "correctIndex": 3,
+   "back": "temperature-sensitive enzyme expression",
+   "explanation": "Himalayan.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an environmental effect on a human trait.",
+   "back": "diet affecting height or sun affecting skin colour (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “multiple alleles”?",
+   "options": [
+    "two alleles in one individual only",
+    "more than two alleles at one locus in a population",
+    "no alleles",
+    "one allele only"
+   ],
+   "correctIndex": 1,
+   "back": "more than two alleles at one locus in a population",
+   "explanation": "Multiple alleles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Blood group frequencies differ between populations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “X-linked codominance”?",
+   "options": [
+    "recessive on mitochondria",
+    "no inheritance",
+    "codominance on X chromosome",
+    "dominance on Y"
+   ],
+   "correctIndex": 2,
+   "back": "codominance on X chromosome",
+   "explanation": "X codominance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is it helpful to know a person’s blood group before transfusion?",
+   "back": "to avoid incompatible reactions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is antigen?",
+   "back": "molecule that triggers an immune response.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antibody”?",
+   "options": [
+    "sugar",
+    "fat",
+    "protein that binds antigens",
+    "DNA"
+   ],
+   "correctIndex": 2,
+   "back": "protein that binds antigens",
+   "explanation": "Antibody.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Anti-A and anti-B antibodies are found in some blood types.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “universal donor”?",
+   "options": [
+    "B-negative donor",
+    "O-negative blood donor",
+    "AB-positive donor",
+    "A-positive donor"
+   ],
+   "correctIndex": 1,
+   "back": "O-negative blood donor",
+   "explanation": "Universal donor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are AB individuals called universal recipients?",
+   "back": "they lack anti-A and anti-B antibodies.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transfusion reaction”?",
+   "options": [
+    "healing wound",
+    "bone growth",
+    "immune reaction to incompatible blood",
+    "normal clotting"
+   ],
+   "correctIndex": 2,
+   "back": "immune reaction to incompatible blood",
+   "explanation": "Transfusion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rh-negative women can be sensitised by Rh-positive pregnancies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anti-D injection”?",
+   "options": [
+    "prevention of Rh sensitisation",
+    "hormone for growth",
+    "treatment of anaemia",
+    "vaccine for TB"
+   ],
+   "correctIndex": 0,
+   "back": "prevention of Rh sensitisation",
+   "explanation": "Anti-D.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the purpose of anti-D injection in pregnancy?",
+   "back": "prevent the mother from making antibodies against Rh-positive foetal blood.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is polymorphism in genetics?",
+   "back": "presence of multiple alleles in a population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “codominant alleles”?",
+   "options": [
+    "both expressed in heterozygote",
+    "one masks other",
+    "both lethal",
+    "neither expressed"
+   ],
+   "correctIndex": 0,
+   "back": "both expressed in heterozygote",
+   "explanation": "Codominant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Non-Mendelian inheritance includes complex patterns of expression.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Blood group B genotype options include:",
+   "options": [
+    "IAIB only",
+    "ii only",
+    "IAIA only",
+    "IBIB or IBi"
+   ],
+   "correctIndex": 3,
+   "back": "IBIB or IBi",
+   "explanation": "B.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Blood group A genotype options include:",
+   "options": [
+    "IAIB only",
+    "ii only",
+    "IBi only",
+    "IAIA or IAi"
+   ],
+   "correctIndex": 3,
+   "back": "IAIA or IAi",
+   "explanation": "A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which blood type can receive from O-negative donors?",
+   "options": [
+    "only O",
+    "only AB",
+    "only A",
+    "all types"
+   ],
+   "correctIndex": 3,
+   "back": "all types",
+   "explanation": "Universal donor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which genetic pattern produces roan coat in cattle?",
+   "options": [
+    "codominance",
+    "Y-linked",
+    "X-linked",
+    "complete dominance"
+   ],
+   "correctIndex": 0,
+   "back": "codominance",
+   "explanation": "Roan.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Codominant alleles are both visible in the heterozygote.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rh-negative blood contains the D antigen.",
+   "back": "False",
+   "explanation": "It lacks the D antigen.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one trait showing multiple alleles in humans.",
+   "back": "ABO blood group (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an anti-Rh antibody?",
+   "back": "an antibody against the D antigen.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

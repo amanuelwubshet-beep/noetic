@@ -1,0 +1,550 @@
+{
+ "summary": "Solids are classified as crystalline (ordered particles, sharp melting points) or amorphous (disordered, softening over a range). Crystal lattices include cubic systems, unit cells and packing efficiency.",
+ "keyPoints": [
+  "Crystalline solid: long-range order, sharp melting point.",
+  "Amorphous solid: short-range order, gradual softening (glass, rubber).",
+  "Unit cell: repeating unit of a lattice.",
+  "Packing types: simple cubic, body-centred cubic, face-centred cubic."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.5 classifies solids as crystalline or amorphous and introduces unit cells and packing arrangements in crystal lattices."
+  },
+  {
+   "heading": "Crystal types",
+   "body": "Crystalline solids have long-range order and sharp melting points; amorphous solids have short-range order and soften gradually."
+  },
+  {
+   "heading": "Unit cells",
+   "body": "Simple cubic has 1 atom per cell, body-centred cubic 2, face-centred cubic 4."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A crystalline solid has:",
+   "options": [
+    "random order only",
+    "long-range order",
+    "liquid order",
+    "no order"
+   ],
+   "correctIndex": 1,
+   "back": "long-range order",
+   "explanation": "Crystal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An amorphous solid has:",
+   "options": [
+    "gas-like motion",
+    "no particles",
+    "long-range order",
+    "short-range order"
+   ],
+   "correctIndex": 3,
+   "back": "short-range order",
+   "explanation": "Amorphous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Glass is an example of:",
+   "options": [
+    "amorphous solid",
+    "gas",
+    "metal",
+    "crystalline solid"
+   ],
+   "correctIndex": 0,
+   "back": "amorphous solid",
+   "explanation": "Glass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sharp melting point is typical of:",
+   "options": [
+    "gases",
+    "amorphous solids",
+    "crystalline solids",
+    "liquids"
+   ],
+   "correctIndex": 2,
+   "back": "crystalline solids",
+   "explanation": "Crystal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The smallest repeating unit of a crystal is:",
+   "options": [
+    "isotope",
+    "mole",
+    "molecule",
+    "unit cell"
+   ],
+   "correctIndex": 3,
+   "back": "unit cell",
+   "explanation": "Unit cell.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Simple cubic has how many atoms per unit cell?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Corners: 8 × 1/8.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Body-centred cubic has how many atoms per unit cell?",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "8×1/8 + 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Face-centred cubic has how many atoms per unit cell?",
+   "options": [
+    "8",
+    "2",
+    "1",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "8×1/8 + 6×1/2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an amorphous solid?",
+   "options": [
+    "rubber",
+    "copper",
+    "NaCl",
+    "diamond"
+   ],
+   "correctIndex": 0,
+   "back": "rubber",
+   "explanation": "No lattice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which solid softens over a range of temperature?",
+   "options": [
+    "ice",
+    "glass",
+    "sodium chloride",
+    "iron"
+   ],
+   "correctIndex": 1,
+   "back": "glass",
+   "explanation": "Amorphous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crystalline solids have sharp melting points.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Amorphous solids are isotropic.",
+   "back": "True",
+   "explanation": "Properties same in all directions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All solids are crystalline.",
+   "back": "False",
+   "explanation": "Amorphous solids exist.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A crystal lattice repeats a ______ unit cell.",
+   "back": "unit",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The face-centred cubic arrangement has ______ atoms per unit cell.",
+   "back": "four",
+   "explanation": "Count.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Glass has ______ order.",
+   "back": "short-range",
+   "explanation": "Amorphous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why glass softens gradually.",
+   "back": "no sharp melting point because the structure lacks long-range order.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate atoms per unit cell in simple cubic.",
+   "back": "1 (8 corners each shared by 8 cells).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one property of crystalline solids.",
+   "back": "sharp melting point or cleavage along planes (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a crystalline solid?",
+   "back": "solid with ordered particles in a repeating lattice.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an amorphous solid?",
+   "back": "solid with disordered particles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is isotropy?",
+   "back": "same properties in all directions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cleavage”?",
+   "options": [
+    "melting",
+    "splitting along flat planes",
+    "dissolving",
+    "boiling"
+   ],
+   "correctIndex": 1,
+   "back": "splitting along flat planes",
+   "explanation": "Crystals.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lattice point”?",
+   "options": [
+    "gap between lattices",
+    "position in a lattice where a particle sits",
+    "edge of a liquid",
+    "boundary of a gas"
+   ],
+   "correctIndex": 1,
+   "back": "position in a lattice where a particle sits",
+   "explanation": "Lattice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quartz is crystalline.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “packing efficiency”?",
+   "options": [
+    "fraction of charge",
+    "fraction of mass",
+    "fraction of time",
+    "fraction of space filled by atoms"
+   ],
+   "correctIndex": 3,
+   "back": "fraction of space filled by atoms",
+   "explanation": "Packing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are crystals often shaped with flat faces?",
+   "back": "regular ordered arrangement of particles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which packing is the most efficient?",
+   "options": [
+    "simple cubic",
+    "body-centred cubic",
+    "hexagonal only",
+    "face-centred cubic"
+   ],
+   "correctIndex": 3,
+   "back": "face-centred cubic",
+   "explanation": "FCC.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Amorphous solids have a definite geometric shape.",
+   "back": "False",
+   "explanation": "Not like crystals.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “polymorphism”?",
+   "options": [
+    "existence of isotopes",
+    "existence of ions",
+    "existence of multiple crystal forms",
+    "existence of gases"
+   ],
+   "correctIndex": 2,
+   "back": "existence of multiple crystal forms",
+   "explanation": "Polymorphs.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of polymorphism.",
+   "back": "carbon as diamond and graphite (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isomorphism”?",
+   "options": [
+    "similar crystal structures for different compounds",
+    "ions with same mass",
+    "isotopes of an element",
+    "same compound with different forms"
+   ],
+   "correctIndex": 0,
+   "back": "similar crystal structures for different compounds",
+   "explanation": "Isomorphs.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plastic is usually amorphous.",
+   "back": "True",
+   "explanation": "Yes, often.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an unit cell edge?",
+   "back": "length of the side of the unit cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property indicates amorphous character?",
+   "options": [
+    "regular faces",
+    "sharp melting point",
+    "gradual softening",
+    "cleavage along planes"
+   ],
+   "correctIndex": 2,
+   "back": "gradual softening",
+   "explanation": "Amorphous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “X-ray diffraction”?",
+   "options": [
+    "technique to measure mass",
+    "technique to heat solids",
+    "technique to determine crystal structure",
+    "technique to dissolve"
+   ],
+   "correctIndex": 2,
+   "back": "technique to determine crystal structure",
+   "explanation": "XRD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diamond is crystalline.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does X-ray diffraction help study crystals?",
+   "back": "regular lattices diffract X-rays in patterns.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cubic system”?",
+   "options": [
+    "irregular shape",
+    "unit cell with equal sides and right angles",
+    "sphere",
+    "unit cell with unequal angles only"
+   ],
+   "correctIndex": 1,
+   "back": "unit cell with equal sides and right angles",
+   "explanation": "Cubic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is typical of crystalline solids?",
+   "options": [
+    "flexible",
+    "no order",
+    "definite melting point",
+    "gradual softening"
+   ],
+   "correctIndex": 2,
+   "back": "definite melting point",
+   "explanation": "Crystal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a metallic crystal lattice type?",
+   "options": [
+    "amorphous",
+    "ionic network",
+    "molecular",
+    "face-centred cubic"
+   ],
+   "correctIndex": 3,
+   "back": "face-centred cubic",
+   "explanation": "Metal packing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Plastics are generally:",
+   "options": [
+    "pure crystals",
+    "amorphous or partially crystalline",
+    "gases",
+    "liquid metals"
+   ],
+   "correctIndex": 1,
+   "back": "amorphous or partially crystalline",
+   "explanation": "Polymers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How many atoms per unit cell does body-centred cubic have?",
+   "options": [
+    "4",
+    "1",
+    "8",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Count.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crystals are anisotropic.",
+   "back": "True",
+   "explanation": "Properties depend on direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Amorphous solids have a sharp melting point.",
+   "back": "False",
+   "explanation": "They soften gradually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A crystal lattice has repeating ______ units.",
+   "back": "unit cell",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which of these is crystalline: quartz or glass?",
+   "back": "quartz is crystalline; glass is amorphous.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an anisotropic property?",
+   "back": "a property that depends on direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “X-ray diffraction pattern”?",
+   "options": [
+    "spots showing lattice structure",
+    "a smooth sheet",
+    "a sound wave",
+    "a liquid pool"
+   ],
+   "correctIndex": 0,
+   "back": "spots showing lattice structure",
+   "explanation": "Diffraction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lattice energy”?",
+   "options": [
+    "energy of a photon",
+    "energy released forming a lattice from gaseous ions",
+    "energy of a gas",
+    "energy of sound"
+   ],
+   "correctIndex": 1,
+   "back": "energy released forming a lattice from gaseous ions",
+   "explanation": "Lattice energy.",
+   "difficulty": "hard"
+  }
+ ]
+}

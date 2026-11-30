@@ -1,0 +1,522 @@
+{
+ "summary": "Genetic testing and counselling identify carriers and at-risk individuals, inform reproductive choices and provide support. Tests include DNA analysis, karyotyping and biochemical assays.",
+ "keyPoints": [
+  "Testing: DNA, karyotype, biochemical assays.",
+  "Counselling: information, risk assessment and support.",
+  "Ethics: confidentiality and voluntary consent.",
+  "Results can affect family members."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.10 covers genetic testing (DNA, karyotype, biochemical assays), counselling, informed consent, privacy and discrimination issues."
+  },
+  {
+   "heading": "Types of test",
+   "body": "Carrier, predictive, diagnostic, prenatal and newborn screening each answer different questions."
+  },
+  {
+   "heading": "Ethics",
+   "body": "Testing must be voluntary and confidential; counselling supports informed decisions and considers effects on relatives."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Genetic counselling provides:",
+   "options": [
+    "cosmetic surgery",
+    "drug dealing",
+    "food supply",
+    "risk information and support"
+   ],
+   "correctIndex": 3,
+   "back": "risk information and support",
+   "explanation": "Counselling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A karyotype shows:",
+   "options": [
+    "heart rate",
+    "chromosomes arranged in pairs",
+    "protein structure",
+    "blood sugar"
+   ],
+   "correctIndex": 1,
+   "back": "chromosomes arranged in pairs",
+   "explanation": "Karyotype.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA analysis can detect:",
+   "options": [
+    "specific gene mutations",
+    "the colour of cells",
+    "the size of organs",
+    "the temperature of skin"
+   ],
+   "correctIndex": 0,
+   "back": "specific gene mutations",
+   "explanation": "DNA test.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Biochemical assays measure:",
+   "options": [
+    "hair length",
+    "height",
+    "enzymes or metabolites",
+    "bones only"
+   ],
+   "correctIndex": 2,
+   "back": "enzymes or metabolites",
+   "explanation": "Biochemical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Genetic testing should be:",
+   "options": [
+    "forced",
+    "secret from patients",
+    "voluntary and confidential",
+    "public"
+   ],
+   "correctIndex": 2,
+   "back": "voluntary and confidential",
+   "explanation": "Ethics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Predictive testing estimates:",
+   "options": [
+    "eye colour",
+    "current weight",
+    "past illnesses only",
+    "risk of future disease"
+   ],
+   "correctIndex": 3,
+   "back": "risk of future disease",
+   "explanation": "Predictive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carrier testing helps couples plan pregnancies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic results have no implications for relatives.",
+   "back": "False",
+   "explanation": "They can.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic counselling is only for people already sick.",
+   "back": "False",
+   "explanation": "It also helps people at risk.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Genetic testing can identify ______ carriers.",
+   "back": "recessive",
+   "explanation": "Carrier.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ shows chromosome numbers and shapes.",
+   "back": "karyotype",
+   "explanation": "Test.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one ethical issue in genetic testing.",
+   "back": "risk of discrimination or privacy breach.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What should counselling include before a test?",
+   "back": "explanation of purpose, risks and options.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is predictive testing?",
+   "back": "testing for future disease risk.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is diagnostic testing?",
+   "back": "testing to confirm a current condition.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “informed consent for testing”?",
+   "options": [
+    "signed without reading",
+    "agreement after understanding test purpose and risks",
+    "not required",
+    "given by others"
+   ],
+   "correctIndex": 1,
+   "back": "agreement after understanding test purpose and risks",
+   "explanation": "Consent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic testing can be done before birth.",
+   "back": "True",
+   "explanation": "Prenatal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic privacy”?",
+   "options": [
+    "publishing DNA",
+    "protection of personal DNA data",
+    "selling DNA",
+    "public sharing of DNA"
+   ],
+   "correctIndex": 1,
+   "back": "protection of personal DNA data",
+   "explanation": "Privacy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is counselling important after a positive carrier test?",
+   "back": "to explain reproductive options and support decisions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic discrimination”?",
+   "options": [
+    "equal wages",
+    "free healthcare",
+    "fair treatment",
+    "unfair treatment because of genes"
+   ],
+   "correctIndex": 3,
+   "back": "unfair treatment because of genes",
+   "explanation": "Discrimination.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Laws can protect people from genetic discrimination.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DNA fingerprinting”?",
+   "options": [
+    "identifying colours",
+    "identifying rain",
+    "identifying soil",
+    "identifying individuals by DNA patterns"
+   ],
+   "correctIndex": 3,
+   "back": "identifying individuals by DNA patterns",
+   "explanation": "DNA fingerprint.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of DNA fingerprinting.",
+   "back": "forensic identification or paternity testing (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pharmacogenetics”?",
+   "options": [
+    "study of genes affecting drug response",
+    "study of weather",
+    "study of rocks",
+    "study of plants"
+   ],
+   "correctIndex": 0,
+   "back": "study of genes affecting drug response",
+   "explanation": "Pharmacogenetics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pharmacogenetic tests can guide drug dosing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “newborn screening programme”?",
+   "options": [
+    "routine testing of babies for inherited disease",
+    "testing of adults only",
+    "testing of soil",
+    "testing of animals"
+   ],
+   "correctIndex": 0,
+   "back": "routine testing of babies for inherited disease",
+   "explanation": "Newborn.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a benefit of genetic testing in families?",
+   "back": "identifying at-risk relatives early.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic test accuracy”?",
+   "options": [
+    "how colourful it is",
+    "how fast it runs",
+    "how expensive it is",
+    "how correctly a test identifies genotype"
+   ],
+   "correctIndex": 3,
+   "back": "how correctly a test identifies genotype",
+   "explanation": "Accuracy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "No genetic test is 100 percent accurate in all cases.",
+   "back": "True",
+   "explanation": "Yes, false positives and negatives can occur.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a false positive in genetic testing?",
+   "back": "a result that indicates disease when the person is not affected.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a genetic counsellor?",
+   "back": "trained professional who advises on genetic risk.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “family pedigree and testing”?",
+   "options": [
+    "testing animals",
+    "testing only strangers",
+    "ignoring history",
+    "using family history to guide testing"
+   ],
+   "correctIndex": 3,
+   "back": "using family history to guide testing",
+   "explanation": "Pedigree.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic testing is always free.",
+   "back": "False",
+   "explanation": "Costs vary by health system.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must genetic data be stored securely?",
+   "back": "to protect privacy and prevent misuse.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “autonomy”?",
+   "options": [
+    "right to make decisions about one’s own body",
+    "obligation to test",
+    "no choice",
+    "forced choice"
+   ],
+   "correctIndex": 0,
+   "back": "right to make decisions about one’s own body",
+   "explanation": "Autonomy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic counsellors support patients in making informed decisions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sample collection” for genetic testing?",
+   "options": [
+    "air sample",
+    "rock sample",
+    "blood, saliva or tissue sample",
+    "soil sample"
+   ],
+   "correctIndex": 2,
+   "back": "blood, saliva or tissue sample",
+   "explanation": "Sample.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one sample type used for DNA testing.",
+   "back": "blood or saliva (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic consultation outcome”?",
+   "options": [
+    "random result",
+    "final death",
+    "unrelated advice",
+    "decision support after risk assessment"
+   ],
+   "correctIndex": 3,
+   "back": "decision support after risk assessment",
+   "explanation": "Outcome.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic risk”?",
+   "options": [
+    "weather prediction",
+    "shoe size",
+    "probability of inheriting a disorder",
+    "income estimate"
+   ],
+   "correctIndex": 2,
+   "back": "probability of inheriting a disorder",
+   "explanation": "Risk.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reproductive option”?",
+   "options": [
+    "choice such as IVF or prenatal testing",
+    "choice of car",
+    "choice of school",
+    "choice of food"
+   ],
+   "correctIndex": 0,
+   "back": "choice such as IVF or prenatal testing",
+   "explanation": "Options.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Preimplantation genetic testing can screen embryos in IVF.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic tests always give certain answers.",
+   "back": "False",
+   "explanation": "Results carry uncertainty.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A test that screens people without symptoms is called ______ screening.",
+   "back": "population",
+   "explanation": "Screening.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is preimplantation genetic testing?",
+   "back": "testing embryos before implantation in IVF.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is IVF?",
+   "back": "in vitro fertilisation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “family support”?",
+   "options": [
+    "ignoring family",
+    "removing family",
+    "blaming family",
+    "help for families dealing with genetic disease"
+   ],
+   "correctIndex": 3,
+   "back": "help for families dealing with genetic disease",
+   "explanation": "Support.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic counsellors help families understand inheritance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “true positive”?",
+   "options": [
+    "missed disease",
+    "no result",
+    "false alarm",
+    "correct detection of disease"
+   ],
+   "correctIndex": 3,
+   "back": "correct detection of disease",
+   "explanation": "True positive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a false negative?",
+   "back": "a test failing to detect a present mutation.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

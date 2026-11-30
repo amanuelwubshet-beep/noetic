@@ -1,0 +1,550 @@
+{
+ "summary": "DNA is a double helix of two antiparallel strands of nucleotides held by base pairing: A with T (two hydrogen bonds), G with C (three). RNA is single-stranded with ribose and uracil. DNA replication is semi-conservative, catalysed by DNA polymerase.",
+ "keyPoints": [
+  "DNA: deoxyribose, phosphate, bases A, T, G, C.",
+  "RNA: ribose, phosphate, bases A, U, G, C; single strand.",
+  "Base pairing: A–T (2 H-bonds), G–C (3 H-bonds).",
+  "Replication is semi-conservative."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.2 describes DNA and RNA structure: nucleotides, base pairing, antiparallel double helix, and semi-conservative replication with DNA polymerase."
+  },
+  {
+   "heading": "Structure",
+   "body": "DNA: deoxyribose, phosphates and bases A, T, G, C. RNA: ribose, uracil replacing thymine, usually single-stranded."
+  },
+  {
+   "heading": "Replication",
+   "body": "Helicase unwinds the helix, primase lays primers, DNA polymerase extends strands, and ligase joins Okazaki fragments on the lagging strand."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "DNA sugar is:",
+   "options": [
+    "deoxyribose",
+    "fructose",
+    "ribose",
+    "glucose"
+   ],
+   "correctIndex": 0,
+   "back": "deoxyribose",
+   "explanation": "Deoxyribose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "RNA sugar is:",
+   "options": [
+    "ribose",
+    "lactose",
+    "deoxyribose",
+    "sucrose"
+   ],
+   "correctIndex": 0,
+   "back": "ribose",
+   "explanation": "Ribose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bases in DNA are:",
+   "options": [
+    "A, U, G, C",
+    "A, G, U, Y only",
+    "A, T, U, C",
+    "A, T, G, C"
+   ],
+   "correctIndex": 3,
+   "back": "A, T, G, C",
+   "explanation": "DNA bases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "RNA replaces thymine with:",
+   "options": [
+    "adenine",
+    "cytosine",
+    "uracil",
+    "guanine"
+   ],
+   "correctIndex": 2,
+   "back": "uracil",
+   "explanation": "Uracil.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A pairs with:",
+   "options": [
+    "A in DNA",
+    "C in DNA",
+    "G in DNA",
+    "T in DNA"
+   ],
+   "correctIndex": 3,
+   "back": "T in DNA",
+   "explanation": "Pairing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "G pairs with:",
+   "options": [
+    "C",
+    "A",
+    "U",
+    "T"
+   ],
+   "correctIndex": 0,
+   "back": "C",
+   "explanation": "Pairing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A–T pairs are held by:",
+   "options": [
+    "ionic bonds",
+    "covalent bonds",
+    "three hydrogen bonds",
+    "two hydrogen bonds"
+   ],
+   "correctIndex": 3,
+   "back": "two hydrogen bonds",
+   "explanation": "H-bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "G–C pairs are held by:",
+   "options": [
+    "three hydrogen bonds",
+    "metallic bonds",
+    "two hydrogen bonds",
+    "ionic bonds"
+   ],
+   "correctIndex": 0,
+   "back": "three hydrogen bonds",
+   "explanation": "H-bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA replication is:",
+   "options": [
+    "random",
+    "semi-conservative",
+    "fully conservative",
+    "dispersive only"
+   ],
+   "correctIndex": 1,
+   "back": "semi-conservative",
+   "explanation": "Meselson–Stahl.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA polymerase:",
+   "options": [
+    "makes lipids",
+    "adds nucleotides to a growing strand",
+    "cuts RNA",
+    "breaks proteins"
+   ],
+   "correctIndex": 1,
+   "back": "adds nucleotides to a growing strand",
+   "explanation": "Polymerase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "DNA strands run in opposite directions (antiparallel).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "RNA is usually double-stranded.",
+   "back": "False",
+   "explanation": "RNA is typically single-stranded.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The DNA backbone is made of sugar and phosphate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "DNA strands are held together by ______ bonds between bases.",
+   "back": "hydrogen",
+   "explanation": "Bonding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Semi-conservative replication keeps one ______ strand.",
+   "back": "original",
+   "explanation": "Replication.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The enzyme that unwinds DNA is ______.",
+   "back": "helicase",
+   "explanation": "Enzyme.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why semi-conservative replication was proven.",
+   "back": "the Meselson–Stahl experiment showed each daughter DNA has one old and one new strand.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the complementary strand for 5′-ATGC-3′.",
+   "back": "3′-TACG-5′.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is RNA less stable than DNA?",
+   "back": "its ribose has a hydroxyl group that makes it more reactive.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nucleotide?",
+   "back": "a base, sugar and phosphate unit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a base pair?",
+   "back": "two complementary bases held together by H-bonds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antiparallel”?",
+   "options": [
+    "strands run in opposite directions",
+    "strands are parallel only",
+    "strands run in the same direction",
+    "strands are circular only"
+   ],
+   "correctIndex": 0,
+   "back": "strands run in opposite directions",
+   "explanation": "Antiparallel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DNA ligase”?",
+   "options": [
+    "enzyme joining DNA fragments",
+    "enzyme making RNA only",
+    "enzyme unwinding DNA",
+    "enzyme cutting DNA"
+   ],
+   "correctIndex": 0,
+   "back": "enzyme joining DNA fragments",
+   "explanation": "Ligase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Okazaki fragments form on the lagging strand.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “origin of replication”?",
+   "options": [
+    "site where RNA ends",
+    "site where protein ends",
+    "site of cell death",
+    "site where DNA replication begins"
+   ],
+   "correctIndex": 3,
+   "back": "site where DNA replication begins",
+   "explanation": "Origin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a replication fork?",
+   "back": "a Y-shaped region where DNA is unwound and copied.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “primer”?",
+   "options": [
+    "lipid",
+    "sugar",
+    "short RNA sequence needed to start replication",
+    "protein that cuts DNA"
+   ],
+   "correctIndex": 2,
+   "back": "short RNA sequence needed to start replication",
+   "explanation": "Primer.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Telomeres protect chromosome ends.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transcription”?",
+   "options": [
+    "making protein from DNA directly",
+    "breaking RNA",
+    "copying DNA into RNA",
+    "copying DNA into DNA"
+   ],
+   "correctIndex": 2,
+   "back": "copying DNA into RNA",
+   "explanation": "Transcription.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the enzyme that makes RNA from DNA.",
+   "back": "RNA polymerase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mRNA?",
+   "back": "messenger RNA carrying genetic information to ribosomes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tRNA”?",
+   "options": [
+    "RNA carrying amino acids",
+    "RNA of viruses only",
+    "RNA of ribosomes only",
+    "RNA making DNA"
+   ],
+   "correctIndex": 0,
+   "back": "RNA carrying amino acids",
+   "explanation": "tRNA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "rRNA forms part of ribosomes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nucleic acid”?",
+   "options": [
+    "polymer of nucleotides",
+    "polymer of lipids",
+    "polymer of sugars only",
+    "polymer of amino acids"
+   ],
+   "correctIndex": 0,
+   "back": "polymer of nucleotides",
+   "explanation": "Nucleic acid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of DNA?",
+   "back": "storage and transmission of genetic information.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “purine”?",
+   "options": [
+    "single-ring base T or C",
+    "sugar",
+    "phosphate",
+    "double-ring base A or G"
+   ],
+   "correctIndex": 3,
+   "back": "double-ring base A or G",
+   "explanation": "Purine.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pyrimidines have a single ring.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pyrimidine”?",
+   "options": [
+    "double-ring base",
+    "phosphate",
+    "sugar",
+    "single-ring base C, T or U"
+   ],
+   "correctIndex": 3,
+   "back": "single-ring base C, T or U",
+   "explanation": "Pyrimidine.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does base pairing ensure faithful copying?",
+   "back": "A always pairs with T and G with C, so the copy matches the template.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nucleoside?",
+   "back": "a base attached to a sugar.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “DNA double helix”?",
+   "options": [
+    "ring",
+    "two strands twisted around a common axis",
+    "single flat strand",
+    "triple helix only"
+   ],
+   "correctIndex": 1,
+   "back": "two strands twisted around a common axis",
+   "explanation": "Helix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The double helix was described in 1953.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which base is found in RNA but not DNA?",
+   "options": [
+    "thymine",
+    "guanine",
+    "cytosine",
+    "uracil"
+   ],
+   "correctIndex": 3,
+   "back": "uracil",
+   "explanation": "U.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How many hydrogen bonds hold an A–T pair?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Two.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How many hydrogen bonds hold a G–C pair?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Three.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The sugar-phosphate backbone is on the:",
+   "options": [
+    "middle of cell",
+    "outside of the double helix",
+    "centre only",
+    "inside of the helix"
+   ],
+   "correctIndex": 1,
+   "back": "outside of the double helix",
+   "explanation": "Backbone.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme makes RNA primers in DNA replication?",
+   "options": [
+    "primase",
+    "topoisomerase",
+    "ligase",
+    "helicase"
+   ],
+   "correctIndex": 0,
+   "back": "primase",
+   "explanation": "Primase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Topoisomerase relieves supercoiling during replication.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DNA is more chemically stable than RNA.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the complementary RNA for DNA strand 3′-TAC-5′.",
+   "back": "5′-AUG-3′.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

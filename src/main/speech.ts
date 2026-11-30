@@ -17,6 +17,18 @@ const PIPER_DIR = join(homedir(), '.local', 'share', 'noetic-voices')
 const PIPER_PYTHON = join(PIPER_DIR, 'piper-venv', 'bin', 'python')
 const PIPER_MODEL = join(PIPER_DIR, 'en_US-lessac-high.onnx')
 
+/** Read-aloud voice packs: an espeak-ng voice with its speed and pitch. */
+export type VoicePack = 'us-female' | 'us-male' | 'uk-female' | 'uk-male' | 'calm' | 'fast'
+
+export const VOICE_PACKS: Record<VoicePack, { voice: string; speed: number; pitch: number }> = {
+  'us-female': { voice: 'en-us+f3', speed: 158, pitch: 45 },
+  'us-male': { voice: 'en-us+m3', speed: 150, pitch: 40 },
+  'uk-female': { voice: 'en-gb+f3', speed: 155, pitch: 45 },
+  'uk-male': { voice: 'en-gb+m3', speed: 150, pitch: 40 },
+  calm: { voice: 'en-us+f2', speed: 125, pitch: 50 },
+  fast: { voice: 'en-us+m1', speed: 200, pitch: 40 },
+}
+
 export interface SpeechResult {
   ok: boolean
   message: string
@@ -33,7 +45,7 @@ interface Engine {
 
 let current: ChildProcess | null = null
 
-function enginesFor(text: string): Engine[] {
+function enginesFor(text: string, pack: VoicePack): Engine[] {
   switch (process.platform) {
     case 'linux':
       return [
@@ -52,7 +64,12 @@ function enginesFor(text: string): Engine[] {
               },
             ]
           : []),
-        { name: 'espeak-ng', cmd: 'espeak-ng', args: ['-v', 'en-us+f3', '-s', '158', '-p', '45', '--stdin'], viaStdin: true },
+        {
+          name: 'espeak-ng',
+          cmd: 'espeak-ng',
+          args: ['-v', VOICE_PACKS[pack].voice, '-s', String(VOICE_PACKS[pack].speed), '-p', String(VOICE_PACKS[pack].pitch), '--stdin'],
+          viaStdin: true,
+        },
         { name: 'espeak', cmd: 'espeak', args: ['--stdin'], viaStdin: true },
         { name: 'spd-say', cmd: 'spd-say', args: ['-w', '--', text] },
       ]
@@ -96,9 +113,9 @@ export function stopSpeech(): void {
  * Read `text` aloud. Resolves when speech finishes or is stopped. Tries each
  * engine for the platform in turn, so a missing tool falls through to the next.
  */
-export function speak(text: string): Promise<SpeechResult> {
+export function speak(text: string, pack: VoicePack = 'us-female'): Promise<SpeechResult> {
   stopSpeech()
-  const engines = enginesFor(text)
+  const engines = enginesFor(text, pack in VOICE_PACKS ? pack : 'us-female')
 
   return new Promise((resolve) => {
     const tryEngine = (i: number) => {

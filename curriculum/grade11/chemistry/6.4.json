@@ -1,0 +1,557 @@
+{
+ "summary": "Carboxylic acids contain –COOH. They are weak acids that form dimers by hydrogen bonding, have high boiling points, and react with bases to form salts and with alcohols to form esters. Fatty acids are long-chain carboxylic acids.",
+ "keyPoints": [
+  "Carboxylic acid: –COOH; named with -oic acid.",
+  "Weak acids: partial ionisation in water.",
+  "Reactions: with bases (salt + water), metals (salt + H₂), alcohols (ester).",
+  "Fatty acids: long chains; saturated or unsaturated."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.4 covers carboxylic acids: the –COOH group, naming, weak acid behaviour, reactions with bases and metals, esterification, and fatty acids."
+  },
+  {
+   "heading": "Properties",
+   "body": "Carboxylic acids form hydrogen-bonded dimers, giving high boiling points; short chains are water-soluble, long chains are not."
+  },
+  {
+   "heading": "Reactions",
+   "body": "With NaOH: salt + water; with Na₂CO₃: CO₂ released; with alcohols: esters."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The functional group of a carboxylic acid is:",
+   "options": [
+    "–COOH",
+    "–OH",
+    "–CHO",
+    "–CO–"
+   ],
+   "correctIndex": 0,
+   "back": "–COOH",
+   "explanation": "Acid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanoic acid is also known as:",
+   "options": [
+    "acetone",
+    "formic acid",
+    "propanoic acid",
+    "acetic acid"
+   ],
+   "correctIndex": 3,
+   "back": "acetic acid",
+   "explanation": "CH3COOH.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Methanoic acid is:",
+   "options": [
+    "acetic acid",
+    "formic acid",
+    "propanoic acid",
+    "butanoic acid"
+   ],
+   "correctIndex": 1,
+   "back": "formic acid",
+   "explanation": "HCOOH.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carboxylic acids are classed as:",
+   "options": [
+    "weak acids",
+    "strong acids",
+    "neutral",
+    "bases"
+   ],
+   "correctIndex": 0,
+   "back": "weak acids",
+   "explanation": "Partial ionisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carboxylic acids react with sodium hydroxide to form:",
+   "options": [
+    "alcohol",
+    "salt and water",
+    "aldehyde",
+    "ester"
+   ],
+   "correctIndex": 1,
+   "back": "salt and water",
+   "explanation": "Neutralisation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Carboxylic acids react with alcohols to form:",
+   "options": [
+    "ethers",
+    "esters",
+    "ketones",
+    "aldehydes"
+   ],
+   "correctIndex": 1,
+   "back": "esters",
+   "explanation": "Esterification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carboxylic acids have high boiling points because:",
+   "options": [
+    "they are metallic",
+    "they are gases",
+    "they form hydrogen-bonded dimers",
+    "they are ionic"
+   ],
+   "correctIndex": 2,
+   "back": "they form hydrogen-bonded dimers",
+   "explanation": "Dimers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Fatty acids are:",
+   "options": [
+    "long-chain carboxylic acids",
+    "short aldehydes",
+    "inorganic acids",
+    "alkenes"
+   ],
+   "correctIndex": 0,
+   "back": "long-chain carboxylic acids",
+   "explanation": "Fatty.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A saturated fatty acid has:",
+   "options": [
+    "a triple bond",
+    "at least one C=C double bond",
+    "no C=C double bonds",
+    "no carbon"
+   ],
+   "correctIndex": 2,
+   "back": "no C=C double bonds",
+   "explanation": "Saturated.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An unsaturated fatty acid has:",
+   "options": [
+    "one or more C=C double bonds",
+    "no carboxyl",
+    "only OH groups",
+    "no double bonds"
+   ],
+   "correctIndex": 0,
+   "back": "one or more C=C double bonds",
+   "explanation": "Unsaturated.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vinegar contains acetic acid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carboxylic acids are generally soluble in water when short-chain.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carboxylic acids cannot form hydrogen bonds.",
+   "back": "False",
+   "explanation": "They form hydrogen bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Carboxylic acid names end with ______.",
+   "back": "-oic acid",
+   "explanation": "Nomenclature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Carboxylic acids are prepared by ______ of primary alcohols.",
+   "back": "oxidation",
+   "explanation": "Preparation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Esterification uses an alcohol and a ______.",
+   "back": "carboxylic acid",
+   "explanation": "Reaction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name CH₃CH₂COOH.",
+   "back": "propanoic acid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the neutralisation equation of ethanoic acid with NaOH.",
+   "back": "CH₃COOH + NaOH → CH₃COONa + H₂O.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why butanoic acid is less soluble in water than ethanoic acid.",
+   "back": "longer hydrophobic chain reduces water solubility.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a carboxyl group?",
+   "back": "–COOH.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is esterification?",
+   "back": "reaction of acid and alcohol giving ester and water.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fatty acid?",
+   "back": "long-chain carboxylic acid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vinegar”?",
+   "options": [
+    "dilute ethanol",
+    "dilute ethanoic acid solution",
+    "aldehyde solution",
+    "aqueous salt"
+   ],
+   "correctIndex": 1,
+   "back": "dilute ethanoic acid solution",
+   "explanation": "Vinegar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reagent gives CO₂ with a carboxylic acid?",
+   "options": [
+    "ethanol",
+    "sodium carbonate",
+    "water",
+    "sodium chloride"
+   ],
+   "correctIndex": 1,
+   "back": "sodium carbonate",
+   "explanation": "Effervescence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carboxylic acids react with reactive metals to produce hydrogen.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dimer”?",
+   "options": [
+    "a salt",
+    "a metal",
+    "a single molecule",
+    "two molecules linked together"
+   ],
+   "correctIndex": 3,
+   "back": "two molecules linked together",
+   "explanation": "Dimer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of ethanoic acid.",
+   "back": "food preservative or in making plastics (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation of acid”?",
+   "options": [
+    "partial release of H⁺ in water",
+    "complete release",
+    "no release",
+    "release of electrons"
+   ],
+   "correctIndex": 0,
+   "back": "partial release of H⁺ in water",
+   "explanation": "Weak.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stronger acids have larger Ka values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the strongest acid among these?",
+   "options": [
+    "HCl (not carboxylic)",
+    "methanoic acid",
+    "propanoic acid",
+    "ethanoic acid"
+   ],
+   "correctIndex": 0,
+   "back": "HCl (not carboxylic)",
+   "explanation": "Strong acid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the pKa relationship with acid strength?",
+   "back": "lower pKa means stronger acid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Ka”?",
+   "options": [
+    "alkali constant",
+    "acid dissociation constant",
+    "rate constant",
+    "solubility constant"
+   ],
+   "correctIndex": 1,
+   "back": "acid dissociation constant",
+   "explanation": "Ka.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carboxylic acids reduce to aldehydes easily.",
+   "back": "False",
+   "explanation": "They are hard to reduce.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “carboxylate ion”?",
+   "options": [
+    "R₂O",
+    "ROH",
+    "RCO⁺",
+    "RCOO⁻"
+   ],
+   "correctIndex": 3,
+   "back": "RCOO⁻",
+   "explanation": "Conjugate base.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the formula of sodium ethanoate.",
+   "back": "CH₃COONa.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the product when formic acid reacts with magnesium?",
+   "options": [
+    "water only",
+    "magnesium oxide only",
+    "magnesium formate and hydrogen",
+    "oxygen"
+   ],
+   "correctIndex": 2,
+   "back": "magnesium formate and hydrogen",
+   "explanation": "Metal reaction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a salt in this context?",
+   "back": "ionic product of acid–base reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “smell of carboxylic acids”?",
+   "options": [
+    "sweet and floral",
+    "minty",
+    "no smell",
+    "sharp and pungent"
+   ],
+   "correctIndex": 3,
+   "back": "sharp and pungent",
+   "explanation": "Acids.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Long-chain fatty acids are insoluble in water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which carboxylic acid is found in ants’ venom?",
+   "options": [
+    "methanoic acid",
+    "ethanoic acid",
+    "butanoic acid",
+    "propanoic acid"
+   ],
+   "correctIndex": 0,
+   "back": "methanoic acid",
+   "explanation": "Formic acid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for CH₃COOH is:",
+   "options": [
+    "ethanol",
+    "propanoic acid",
+    "ethanoic acid",
+    "methanoic acid"
+   ],
+   "correctIndex": 2,
+   "back": "ethanoic acid",
+   "explanation": "Acetic acid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which acid is in citrus fruits?",
+   "options": [
+    "nitric acid",
+    "sulfuric acid",
+    "citric acid (a carboxylic acid)",
+    "hydrochloric acid"
+   ],
+   "correctIndex": 2,
+   "back": "citric acid (a carboxylic acid)",
+   "explanation": "Citrus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property of carboxylic acids increases with chain length?",
+   "options": [
+    "water solubility",
+    "volatility only",
+    "hydrophobic character",
+    "acidity"
+   ],
+   "correctIndex": 2,
+   "back": "hydrophobic character",
+   "explanation": "Chain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a carboxylic acid?",
+   "options": [
+    "butanoic acid",
+    "butanal",
+    "butanol",
+    "butanone"
+   ],
+   "correctIndex": 0,
+   "back": "butanoic acid",
+   "explanation": "–COOH.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carboxylic acids are generally more acidic than alcohols.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethanoic acid is a strong acid.",
+   "back": "False",
+   "explanation": "It is weak.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the formula of butanoic acid.",
+   "back": "CH₃CH₂CH₂COOH.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the carboxylate ion?",
+   "back": "RCOO⁻, the conjugate base of a carboxylic acid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acid anhydride”?",
+   "options": [
+    "compound from two acids losing water",
+    "ketone",
+    "compound from alcohols",
+    "ether"
+   ],
+   "correctIndex": 0,
+   "back": "compound from two acids losing water",
+   "explanation": "Anhydride.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acidity”?",
+   "options": [
+    "ability to donate H⁺",
+    "ability to accept electrons",
+    "ability to bond",
+    "ability to dissolve"
+   ],
+   "correctIndex": 0,
+   "back": "ability to donate H⁺",
+   "explanation": "Acidity.",
+   "difficulty": "easy"
+  }
+ ]
+}

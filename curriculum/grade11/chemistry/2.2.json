@@ -1,0 +1,546 @@
+{
+ "summary": "Ionic bonds form by electron transfer from metals to nonmetals, giving oppositely charged ions held by electrostatic attraction. Ionic compounds form crystal lattices, have high melting points, conduct when molten or dissolved, and are often brittle.",
+ "keyPoints": [
+  "Lewis dot symbols show valence electrons.",
+  "Ionic bond: transfer of electrons; cation + anion.",
+  "Lattice energy stabilises ionic solids.",
+  "Properties: high melting point, brittle, conduct when molten or aqueous."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.2 covers ionic bonding: electron transfer, Lewis dot symbols, formation of ionic compounds and their properties."
+  },
+  {
+   "heading": "Properties",
+   "body": "Ionic compounds form lattices, have high melting points, are brittle, conduct when molten or dissolved, and are soluble in polar solvents such as water."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An ionic bond forms by:",
+   "options": [
+    "loss of neutrons",
+    "sharing protons",
+    "transfer of electrons from metal to nonmetal",
+    "sharing electrons"
+   ],
+   "correctIndex": 2,
+   "back": "transfer of electrons from metal to nonmetal",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sodium chloride is an example of:",
+   "options": [
+    "a covalent molecule",
+    "an ionic compound",
+    "a gas",
+    "a metal alloy"
+   ],
+   "correctIndex": 1,
+   "back": "an ionic compound",
+   "explanation": "NaCl.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sodium ion is:",
+   "options": [
+    "Na",
+    "Na²⁺",
+    "Na⁺",
+    "Na⁻"
+   ],
+   "correctIndex": 2,
+   "back": "Na⁺",
+   "explanation": "Loses one electron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A chloride ion is:",
+   "options": [
+    "Cl²⁻",
+    "Cl⁺",
+    "Cl",
+    "Cl⁻"
+   ],
+   "correctIndex": 3,
+   "back": "Cl⁻",
+   "explanation": "Gains one electron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic compounds usually have:",
+   "options": [
+    "melting near 0 °C",
+    "very low melting points",
+    "no melting point",
+    "high melting points"
+   ],
+   "correctIndex": 3,
+   "back": "high melting points",
+   "explanation": "Strong lattice.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic solids conduct electricity:",
+   "options": [
+    "always",
+    "never",
+    "in the solid state only",
+    "only when molten or dissolved"
+   ],
+   "correctIndex": 3,
+   "back": "only when molten or dissolved",
+   "explanation": "Mobile ions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionic solids are:",
+   "options": [
+    "elastic",
+    "ductile",
+    "very flexible",
+    "brittle"
+   ],
+   "correctIndex": 3,
+   "back": "brittle",
+   "explanation": "Ion layers shift.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lewis dot symbol shows:",
+   "options": [
+    "protons",
+    "valence electrons",
+    "neutrons",
+    "isotopes"
+   ],
+   "correctIndex": 1,
+   "back": "valence electrons",
+   "explanation": "Valence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Magnesium oxide has formula:",
+   "options": [
+    "MgO₂",
+    "MgO",
+    "Mg₂O",
+    "Mg₂O₃"
+   ],
+   "correctIndex": 1,
+   "back": "MgO",
+   "explanation": "Mg²⁺ and O²⁻.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Calcium chloride has formula:",
+   "options": [
+    "Ca₂Cl",
+    "CaCl₃",
+    "CaCl",
+    "CaCl₂"
+   ],
+   "correctIndex": 3,
+   "back": "CaCl₂",
+   "explanation": "Ca²⁺ and 2 Cl⁻.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic bonds involve electrostatic attraction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic compounds are usually soft solids.",
+   "back": "False",
+   "explanation": "They are hard but brittle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lattice energy is released when ions form a crystal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ion with positive charge is called a ______.",
+   "back": "cation",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ion with negative charge is called an ______.",
+   "back": "anion",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The arrangement of ions in a solid is a ______.",
+   "back": "lattice",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Show the formation of NaCl by electron transfer.",
+   "back": "Na loses one electron to become Na⁺; Cl gains it to become Cl⁻; attraction forms NaCl.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do ionic compounds dissolve in water?",
+   "back": "polar water molecules surround and separate ions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are ionic solids brittle?",
+   "back": "layers of like charges shift and repel when displaced.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ionic bond?",
+   "back": "electrostatic attraction between oppositely charged ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cation?",
+   "back": "a positively charged ion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an anion?",
+   "back": "a negatively charged ion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element forms a +2 ion?",
+   "options": [
+    "fluorine",
+    "calcium",
+    "oxygen",
+    "chlorine"
+   ],
+   "correctIndex": 1,
+   "back": "calcium",
+   "explanation": "Group 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element forms a −1 ion?",
+   "options": [
+    "fluorine",
+    "sodium",
+    "calcium",
+    "magnesium"
+   ],
+   "correctIndex": 0,
+   "back": "fluorine",
+   "explanation": "Group 17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “octet rule”?",
+   "options": [
+    "atoms tend to have eight valence electrons",
+    "atoms have eight shells",
+    "atoms have eight neutrons",
+    "atoms have eight protons"
+   ],
+   "correctIndex": 0,
+   "back": "atoms tend to have eight valence electrons",
+   "explanation": "Octet.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic bonding is strongest between small highly charged ions.",
+   "back": "True",
+   "explanation": "Coulomb law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is ionic?",
+   "options": [
+    "NaF",
+    "CO₂",
+    "H₂O",
+    "CH₄"
+   ],
+   "correctIndex": 0,
+   "back": "NaF",
+   "explanation": "Metal and nonmetal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is covalent?",
+   "options": [
+    "CO₂",
+    "MgO",
+    "NaCl",
+    "CaF₂"
+   ],
+   "correctIndex": 0,
+   "back": "CO₂",
+   "explanation": "Nonmetals only.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the formula of aluminium oxide.",
+   "back": "Al₂O₃ (Al³⁺, O²⁻).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “formula unit”?",
+   "options": [
+    "a mixture",
+    "a single atom",
+    "simplest ratio of ions in an ionic compound",
+    "a molecule"
+   ],
+   "correctIndex": 2,
+   "back": "simplest ratio of ions in an ionic compound",
+   "explanation": "Ionic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic compounds have definite molecules.",
+   "back": "False",
+   "explanation": "They form lattices, not discrete molecules.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a lattice?",
+   "back": "a regular three-dimensional arrangement of ions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the charge of an oxide ion?",
+   "options": [
+    "−1",
+    "0",
+    "+2",
+    "−2"
+   ],
+   "correctIndex": 3,
+   "back": "−2",
+   "explanation": "O²⁻.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the charge of an aluminium ion?",
+   "options": [
+    "+3",
+    "+2",
+    "−3",
+    "+1"
+   ],
+   "correctIndex": 0,
+   "back": "+3",
+   "explanation": "Al³⁺.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does NaCl have a high melting point?",
+   "back": "strong electrostatic forces hold the ions in the lattice.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrostatic attraction”?",
+   "options": [
+    "force between opposite charges",
+    "magnetic force",
+    "gravitational force",
+    "force between like charges"
+   ],
+   "correctIndex": 0,
+   "back": "force between opposite charges",
+   "explanation": "Attraction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals lose electrons easily.",
+   "back": "True",
+   "explanation": "Low ionisation energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nonmetals tend to gain electrons.",
+   "back": "True",
+   "explanation": "High electronegativity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation”?",
+   "options": [
+    "melting a solid",
+    "freezing a gas",
+    "formation of ions by gaining or losing electrons",
+    "boiling a liquid"
+   ],
+   "correctIndex": 2,
+   "back": "formation of ions by gaining or losing electrons",
+   "explanation": "Ion formation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of ionic compounds in daily life.",
+   "back": "table salt (NaCl) as food seasoning (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anion”?",
+   "options": [
+    "neutral atom",
+    "molecule",
+    "positive ion",
+    "negative ion"
+   ],
+   "correctIndex": 3,
+   "back": "negative ion",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula of potassium iodide?",
+   "back": "KI.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic solids have high boiling points.",
+   "back": "True",
+   "explanation": "Strong attractions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “brittleness”?",
+   "options": [
+    "tendency to shatter when stressed",
+    "ability to conduct",
+    "ability to stretch",
+    "ability to bend"
+   ],
+   "correctIndex": 0,
+   "back": "tendency to shatter when stressed",
+   "explanation": "Brittle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why ionic compounds conduct when molten.",
+   "back": "ions are free to move and carry charge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Lewis structure”?",
+   "options": [
+    "diagram of a cell",
+    "diagram of a crystal",
+    "diagram showing valence electrons",
+    "diagram of a motor"
+   ],
+   "correctIndex": 2,
+   "back": "diagram showing valence electrons",
+   "explanation": "Lewis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionic bonds are directional like covalent bonds.",
+   "back": "False",
+   "explanation": "They are non-directional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-directional bonding”?",
+   "options": [
+    "bond with no electrons",
+    "ionic attraction acts in all directions",
+    "bond with fixed angle",
+    "bond with double bonds"
+   ],
+   "correctIndex": 1,
+   "back": "ionic attraction acts in all directions",
+   "explanation": "Ionic.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a formula unit?",
+   "back": "the simplest ratio of ions in an ionic compound.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair forms an ionic compound?",
+   "options": [
+    "Mg and O",
+    "C and H",
+    "S and O",
+    "N and O"
+   ],
+   "correctIndex": 0,
+   "back": "Mg and O",
+   "explanation": "Metal and nonmetal.",
+   "difficulty": "easy"
+  }
+ ]
+}

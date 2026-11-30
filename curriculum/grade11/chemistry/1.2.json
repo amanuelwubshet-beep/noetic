@@ -1,0 +1,535 @@
+{
+ "summary": "Dalton proposed that matter is made of indivisible atoms of each element, identical within an element and different between elements. The modern atomic theory refines this: atoms are divisible into subatomic particles, and isotopes exist.",
+ "keyPoints": [
+  "Dalton: atoms are indivisible, identical for each element, combine in simple whole-number ratios.",
+  "Modern theory: atoms contain protons, neutrons and electrons; isotopes differ in neutrons.",
+  "Compounds form from atoms in fixed ratios."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.2 compares Dalton’s atomic theory with the modern atomic theory: the postulates Dalton proposed, the corrections made when subatomic particles and isotopes were discovered, and what remains valid."
+  },
+  {
+   "heading": "Dalton’s postulates",
+   "body": "Matter is made of indivisible atoms; atoms of one element are identical; compounds form from atoms in fixed simple ratios; atoms are rearranged, not created or destroyed, in reactions."
+  },
+  {
+   "heading": "Modern corrections",
+   "body": "Atoms contain protons, neutrons and electrons; isotopes differ in neutron number; nuclear reactions can change elements, which Dalton’s chemical-reaction model did not cover."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Dalton’s atomic theory states that atoms of the same element are:",
+   "options": [
+    "identical in mass and properties",
+    "different in mass",
+    "divisible",
+    "created in reactions"
+   ],
+   "correctIndex": 0,
+   "back": "identical in mass and properties",
+   "explanation": "Dalton postulate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dalton said atoms are:",
+   "options": [
+    "indivisible in chemical reactions",
+    "changed by reactions",
+    "nuclear",
+    "made of electrons only"
+   ],
+   "correctIndex": 0,
+   "back": "indivisible in chemical reactions",
+   "explanation": "Postulate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Compounds form when atoms combine in:",
+   "options": [
+    "any ratio",
+    "ratios set by temperature",
+    "random ratios",
+    "fixed whole-number ratios"
+   ],
+   "correctIndex": 3,
+   "back": "fixed whole-number ratios",
+   "explanation": "Law of definite proportions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which postulate of Dalton is no longer accepted?",
+   "options": [
+    "atoms are conserved",
+    "atoms are indivisible",
+    "atoms of an element are identical",
+    "atoms combine in simple ratios"
+   ],
+   "correctIndex": 1,
+   "back": "atoms are indivisible",
+   "explanation": "Subatomic particles exist.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Isotopes differ in:",
+   "options": [
+    "number of protons",
+    "number of electrons in neutral atoms",
+    "chemical symbol",
+    "number of neutrons"
+   ],
+   "correctIndex": 3,
+   "back": "number of neutrons",
+   "explanation": "Same Z.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the modern theory, atoms are made of:",
+   "options": [
+    "only electrons",
+    "only photons",
+    "only atoms",
+    "protons, neutrons and electrons"
+   ],
+   "correctIndex": 3,
+   "back": "protons, neutrons and electrons",
+   "explanation": "Subatomic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which law is supported by Dalton’s ideas?",
+   "options": [
+    "Boyle’s law of motion",
+    "Ohm’s law",
+    "law of conservation of mass",
+    "law of gravity"
+   ],
+   "correctIndex": 2,
+   "back": "law of conservation of mass",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the mass of atoms of a single element in modern theory?",
+   "options": [
+    "can vary for isotopes",
+    "always zero",
+    "always equal to electrons",
+    "always identical"
+   ],
+   "correctIndex": 0,
+   "back": "can vary for isotopes",
+   "explanation": "Isotopes.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dalton believed atoms cannot be created or destroyed in chemical reactions.",
+   "back": "True",
+   "explanation": "Postulate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Modern theory says all atoms of an element have exactly the same mass.",
+   "back": "False",
+   "explanation": "Isotopes have different masses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compounds have fixed composition.",
+   "back": "True",
+   "explanation": "Definite proportions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An atom of the same element with different neutron numbers is an ______.",
+   "back": "isotope",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Dalton’s atoms were considered to be ______.",
+   "back": "indivisible",
+   "explanation": "Postulate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A compound contains atoms combined in fixed ______.",
+   "back": "ratios",
+   "explanation": "Definite proportions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State two postulates of Dalton’s atomic theory.",
+   "back": "atoms are indivisible; atoms of the same element are identical (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one modern correction to Dalton’s theory?",
+   "back": "atoms are divisible into protons, neutrons and electrons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why did the discovery of isotopes change the idea of identical atoms?",
+   "back": "atoms of one element can differ in neutron number and mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an atom?",
+   "back": "the smallest unit of an element that keeps its identity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a compound?",
+   "back": "a substance of two or more elements chemically combined in fixed ratios.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an isotope?",
+   "back": "atoms of the same element with different neutron numbers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “law of definite proportions”?",
+   "options": [
+    "compounds always have the same mass ratio of elements",
+    "elements never combine",
+    "mass is destroyed",
+    "compounds vary in ratio"
+   ],
+   "correctIndex": 0,
+   "back": "compounds always have the same mass ratio of elements",
+   "explanation": "Proust.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “law of multiple proportions”?",
+   "options": [
+    "mass is always equal",
+    "elements form compounds with simple whole-number ratio of masses",
+    "ratios are random",
+    "elements never form compounds"
+   ],
+   "correctIndex": 1,
+   "back": "elements form compounds with simple whole-number ratio of masses",
+   "explanation": "Dalton.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dalton’s theory explained why mass is conserved in reactions.",
+   "back": "True",
+   "explanation": "Atoms rearrange.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle was unknown to Dalton?",
+   "options": [
+    "element",
+    "atom",
+    "molecule",
+    "electron"
+   ],
+   "correctIndex": 3,
+   "back": "electron",
+   "explanation": "Discovered later.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atom” in modern theory?",
+   "options": [
+    "a cell",
+    "smallest particle that can exist alone",
+    "smallest particle of an element that keeps its chemical identity",
+    "a molecule"
+   ],
+   "correctIndex": 2,
+   "back": "smallest particle of an element that keeps its chemical identity",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are carbon-12 and carbon-14 considered isotopes?",
+   "back": "same protons (6), different neutrons (6 and 8).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is the same for all isotopes of an element?",
+   "options": [
+    "atomic number",
+    "neutron count",
+    "mass number",
+    "radioactivity"
+   ],
+   "correctIndex": 0,
+   "back": "atomic number",
+   "explanation": "Same Z.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Isotopes of an element have identical chemical behaviour.",
+   "back": "True",
+   "explanation": "Electrons govern chemistry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a molecule?",
+   "back": "a group of atoms bonded together.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound of hydrogen and oxygen in water is formed in ratio:",
+   "options": [
+    "1:1",
+    "1:3",
+    "2:1 by atoms",
+    "3:1"
+   ],
+   "correctIndex": 2,
+   "back": "2:1 by atoms",
+   "explanation": "H2O.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why “indivisible” is no longer correct.",
+   "back": "atoms contain subatomic particles that can be separated, and nuclei can change.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “element”?",
+   "options": [
+    "a solution",
+    "a mixture",
+    "substance made of one kind of atom",
+    "substance of two kinds of atoms"
+   ],
+   "correctIndex": 2,
+   "back": "substance made of one kind of atom",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All atoms of oxygen are identical in mass.",
+   "back": "False",
+   "explanation": "Isotopes of oxygen exist.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The modern atomic theory includes the existence of ______.",
+   "back": "isotopes",
+   "explanation": "Concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a compound?",
+   "options": [
+    "oxygen gas",
+    "helium",
+    "water",
+    "gold"
+   ],
+   "correctIndex": 2,
+   "back": "water",
+   "explanation": "H2O.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an element?",
+   "options": [
+    "sugar",
+    "water",
+    "salt",
+    "oxygen gas"
+   ],
+   "correctIndex": 3,
+   "back": "oxygen gas",
+   "explanation": "O2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of the law of conservation of mass in a reaction.",
+   "back": "2H2 + O2 → 2H2O keeps total mass constant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a chemical reaction?",
+   "back": "a process where atoms rearrange to form new substances.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “postulate”?",
+   "options": [
+    "a final proof",
+    "a measurement",
+    "a random guess",
+    "an accepted starting assumption"
+   ],
+   "correctIndex": 3,
+   "back": "an accepted starting assumption",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dalton’s theory was supported by experiments on mass ratios.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “modern atomic theory”?",
+   "options": [
+    "model without atoms",
+    "refined model with subatomic particles and isotopes",
+    "model without electrons",
+    "model of only protons"
+   ],
+   "correctIndex": 1,
+   "back": "refined model with subatomic particles and isotopes",
+   "explanation": "Refinement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property did Dalton say differs between elements?",
+   "options": [
+    "atomic mass and properties",
+    "state only",
+    "size only",
+    "colour only"
+   ],
+   "correctIndex": 0,
+   "back": "atomic mass and properties",
+   "explanation": "Postulate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dalton’s theory explains the law of conservation of mass because atoms are:",
+   "options": [
+    "destroyed",
+    "split",
+    "rearranged, not destroyed",
+    "created"
+   ],
+   "correctIndex": 2,
+   "back": "rearranged, not destroyed",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water contains hydrogen and oxygen in the ratio:",
+   "options": [
+    "1 to 1 by atoms",
+    "3 to 1 by atoms",
+    "1 to 2 by atoms",
+    "2 to 1 by atoms"
+   ],
+   "correctIndex": 3,
+   "back": "2 to 1 by atoms",
+   "explanation": "H2O.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has two isotopes in ordinary chlorine?",
+   "options": [
+    "gold",
+    "chlorine",
+    "iron",
+    "lead"
+   ],
+   "correctIndex": 1,
+   "back": "chlorine",
+   "explanation": "Cl-35 and Cl-37.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dalton’s theory predicted subatomic particles.",
+   "back": "False",
+   "explanation": "It did not.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Atoms of different elements can have the same mass.",
+   "back": "True",
+   "explanation": "Example: argon-40 and calcium-40.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A reaction rearranges atoms but does not ______ them.",
+   "back": "create",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the term “element” in modern language.",
+   "back": "a pure substance of atoms with the same number of protons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a mixture?",
+   "back": "a combination of substances not chemically bonded.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

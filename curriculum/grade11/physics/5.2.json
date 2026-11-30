@@ -1,0 +1,565 @@
+{
+ "summary": "Heat transfers by conduction (through solids, by particle collisions), convection (by fluid movement) and radiation (by electromagnetic waves, needing no medium). Good conductors transfer heat quickly; insulators slow it down.",
+ "keyPoints": [
+  "Conduction: transfer through contact; solids conduct well.",
+  "Convection: transfer by moving fluids.",
+  "Radiation: electromagnetic waves; no medium needed.",
+  "Metals are good conductors; air and wood are insulators."
+ ],
+ "details": [
+  {
+   "heading": "Conduction",
+   "body": "Conduction is heat transfer through a material without the material moving. Energy is passed from particle to particle by collisions and by free electrons in metals. Metals are good conductors because their free electrons carry energy quickly. Wood, plastics and air are poor conductors, which is why they are used as insulators. The rate of heat flow is Q/t = kA(ΔT)/L, where k is thermal conductivity, A is area, ΔT is temperature difference and L is thickness."
+  },
+  {
+   "heading": "Convection",
+   "body": "Convection is heat transfer by the movement of a fluid. Warm fluid becomes less dense, rises, and is replaced by cooler, denser fluid. This circulation carries thermal energy. Convection drives weather, ocean currents and the heating of a room by a radiator."
+  },
+  {
+   "heading": "Radiation",
+   "body": "Radiation is heat transfer by electromagnetic waves, which need no medium. All bodies emit radiation, and the rate depends on temperature and surface properties. Dark, matte surfaces absorb and emit radiation better than shiny surfaces. This is why a thermos flask has a silvered surface to reduce radiative heat loss."
+  },
+  {
+   "heading": "Worked example: conduction through a wall",
+   "body": "A wall of area 10 m², thickness 0.2 m and conductivity 0.8 W/(m·K) has an inside temperature 20 °C and outside temperature 5 °C. The heat flow rate is Q/t = 0.8 × 10 × 15 / 0.2 = 600 W."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often think that convection occurs in solids. It does not, because a solid cannot flow. Heat in a solid moves by conduction. Also remember that radiation is the only mode that works through vacuum."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Conduction is heat transfer:",
+   "options": [
+    "by electromagnetic waves",
+    "by light only",
+    "through contact without bulk movement of matter",
+    "by moving fluid"
+   ],
+   "correctIndex": 2,
+   "back": "through contact without bulk movement of matter",
+   "explanation": "Conduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Convection is heat transfer:",
+   "options": [
+    "only in solids",
+    "by light",
+    "by movement of a fluid",
+    "through a vacuum"
+   ],
+   "correctIndex": 2,
+   "back": "by movement of a fluid",
+   "explanation": "Fluid currents.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation is heat transfer:",
+   "options": [
+    "by moving water only",
+    "by sound",
+    "by electromagnetic waves",
+    "through contact only"
+   ],
+   "correctIndex": 2,
+   "back": "by electromagnetic waves",
+   "explanation": "EM waves.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which mechanism needs no medium?",
+   "options": [
+    "radiation",
+    "conduction",
+    "friction",
+    "convection"
+   ],
+   "correctIndex": 0,
+   "back": "radiation",
+   "explanation": "Works in vacuum.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a good conductor of heat?",
+   "options": [
+    "copper",
+    "plastic",
+    "wood",
+    "air"
+   ],
+   "correctIndex": 0,
+   "back": "copper",
+   "explanation": "Metal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a good insulator?",
+   "options": [
+    "iron",
+    "aluminium",
+    "copper",
+    "wool"
+   ],
+   "correctIndex": 3,
+   "back": "wool",
+   "explanation": "Poor conductor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hot air rising in a room is an example of:",
+   "options": [
+    "radiation",
+    "conduction",
+    "insulation",
+    "convection"
+   ],
+   "correctIndex": 3,
+   "back": "convection",
+   "explanation": "Density-driven flow.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat from the Sun reaches Earth mainly by:",
+   "options": [
+    "friction",
+    "conduction",
+    "convection",
+    "radiation"
+   ],
+   "correctIndex": 3,
+   "back": "radiation",
+   "explanation": "Vacuum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "When you touch a hot pan, heat reaches your hand by:",
+   "options": [
+    "evaporation",
+    "radiation only",
+    "convection",
+    "conduction"
+   ],
+   "correctIndex": 3,
+   "back": "conduction",
+   "explanation": "Contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property determines how well a material conducts heat?",
+   "options": [
+    "shape",
+    "mass",
+    "colour",
+    "thermal conductivity"
+   ],
+   "correctIndex": 3,
+   "back": "thermal conductivity",
+   "explanation": "Conductivity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals conduct heat better than wood.",
+   "back": "True",
+   "explanation": "Free electrons carry energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation needs particles to carry energy.",
+   "back": "False",
+   "explanation": "It needs no medium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Convection occurs in gases and liquids.",
+   "back": "True",
+   "explanation": "Fluids.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat transfer through a solid by particle collisions is called ______.",
+   "back": "conduction",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat transfer by a moving fluid is called ______.",
+   "back": "convection",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat transfer by electromagnetic waves is called ______.",
+   "back": "radiation",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a metal spoon get hot in a cup of tea?",
+   "back": "heat conducts along the metal from the hot liquid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a thermos flask keeps drinks hot.",
+   "back": "vacuum and silvered walls reduce conduction, convection and radiation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does sunlight warm you without touching the Sun?",
+   "back": "radiation carries energy through space.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is conduction?",
+   "back": "heat transfer through contact.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is convection?",
+   "back": "heat transfer by fluid currents.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is radiation?",
+   "back": "heat transfer by electromagnetic waves.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best insulator?",
+   "options": [
+    "iron",
+    "glass",
+    "copper",
+    "vacuum"
+   ],
+   "correctIndex": 3,
+   "back": "vacuum",
+   "explanation": "Vacuum stops conduction and convection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do we wear wool in winter?",
+   "options": [
+    "wool has no air",
+    "wool conducts heat well",
+    "wool emits heat",
+    "wool traps air and reduces heat loss"
+   ],
+   "correctIndex": 3,
+   "back": "wool traps air and reduces heat loss",
+   "explanation": "Air insulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat transfer by radiation is faster than by conduction in all cases.",
+   "back": "False",
+   "explanation": "It depends.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The sea breeze is an example of:",
+   "options": [
+    "radiation only",
+    "evaporation",
+    "conduction in a solid",
+    "convection"
+   ],
+   "correctIndex": 3,
+   "back": "convection",
+   "explanation": "Air currents.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which surface is best for absorbing radiant heat?",
+   "options": [
+    "white",
+    "shiny silver",
+    "dull black",
+    "mirrored"
+   ],
+   "correctIndex": 2,
+   "back": "dull black",
+   "explanation": "Dark surfaces absorb.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A silver-coated flask reduces heat loss mainly by reducing:",
+   "options": [
+    "radiation",
+    "conduction only",
+    "friction",
+    "convection only"
+   ],
+   "correctIndex": 0,
+   "back": "radiation",
+   "explanation": "Reflects radiation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Convection can occur in a vacuum.",
+   "back": "False",
+   "explanation": "It needs a fluid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of conduction in daily life?",
+   "options": [
+    "a metal spoon heated at one end",
+    "sunlight on skin",
+    "steam rising",
+    "hot air in a balloon"
+   ],
+   "correctIndex": 0,
+   "back": "a metal spoon heated at one end",
+   "explanation": "Solid conduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of radiation in daily life?",
+   "options": [
+    "a closed window",
+    "a cold drink in a glass",
+    "ice on a tray",
+    "warmth from a fire felt at a distance"
+   ],
+   "correctIndex": 3,
+   "back": "warmth from a fire felt at a distance",
+   "explanation": "Radiant heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat transfer by conduction involves no net movement of the material.",
+   "back": "True",
+   "explanation": "Particles vibrate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how heat moves through a saucepan when it is heated from below.",
+   "back": "conduction through the base; convection currents in the water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is thermal conductivity?",
+   "back": "a material’s ability to conduct heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “insulator”?",
+   "options": [
+    "a poor conductor of heat",
+    "a metal",
+    "a good conductor",
+    "a magnet"
+   ],
+   "correctIndex": 0,
+   "back": "a poor conductor of heat",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Air is a good conductor of heat.",
+   "back": "False",
+   "explanation": "Air is a poor conductor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes radiation from a hot surface?",
+   "options": [
+    "vibration of strings",
+    "emission of infrared waves",
+    "sound pressure",
+    "flow of water"
+   ],
+   "correctIndex": 1,
+   "back": "emission of infrared waves",
+   "explanation": "Infrared.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are houses in hot climates often painted white?",
+   "back": "white reflects radiation and reduces heat absorption.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heat loss”?",
+   "options": [
+    "creation of heat",
+    "gain of energy",
+    "no change",
+    "transfer of thermal energy away from a body"
+   ],
+   "correctIndex": 3,
+   "back": "transfer of thermal energy away from a body",
+   "explanation": "Loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals are good conductors because of free electrons.",
+   "back": "True",
+   "explanation": "Electrons carry energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sun’s energy reaches Earth mainly through ______.",
+   "back": "radiation",
+   "explanation": "Radiation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes convection currents in a kettle?",
+   "options": [
+    "water freezes",
+    "hot water rises and cold water sinks",
+    "no movement",
+    "cold water rises first"
+   ],
+   "correctIndex": 1,
+   "back": "hot water rises and cold water sinks",
+   "explanation": "Density.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation depends on the temperature and surface of a body.",
+   "back": "True",
+   "explanation": "Stefan-type reasoning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the main process of heat transfer in liquids?",
+   "options": [
+    "evaporation only",
+    "convection",
+    "conduction only",
+    "radiation only"
+   ],
+   "correctIndex": 1,
+   "back": "convection",
+   "explanation": "Fluid motion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A metal handle on a pan gets hot because of:",
+   "options": [
+    "radiation",
+    "conduction",
+    "convection",
+    "condensation"
+   ],
+   "correctIndex": 1,
+   "back": "conduction",
+   "explanation": "Contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which surface is the poorest absorber of radiation?",
+   "options": [
+    "dull black",
+    "shiny silver",
+    "matt grey",
+    "dark blue"
+   ],
+   "correctIndex": 1,
+   "back": "shiny silver",
+   "explanation": "Reflective.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The inside of a vacuum flask is silvered to reduce:",
+   "options": [
+    "conduction through solids",
+    "evaporation",
+    "radiation",
+    "friction"
+   ],
+   "correctIndex": 2,
+   "back": "radiation",
+   "explanation": "Reflects radiant heat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat can flow by radiation through empty space.",
+   "back": "True",
+   "explanation": "Sun heats Earth this way.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three ways heat is transferred.",
+   "back": "conduction, convection and radiation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “insulator” in heat transfer?",
+   "options": [
+    "a liquid",
+    "a material that carries electricity",
+    "a magnet",
+    "a material that resists heat flow"
+   ],
+   "correctIndex": 3,
+   "back": "a material that resists heat flow",
+   "explanation": "Poor conductor.",
+   "difficulty": "easy"
+  }
+ ]
+}

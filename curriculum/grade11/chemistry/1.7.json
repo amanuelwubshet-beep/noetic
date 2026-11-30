@@ -1,0 +1,543 @@
+{
+ "summary": "Electrons fill orbitals in order of increasing energy (Aufbau principle), obey Pauli exclusion (at most two per orbital, opposite spins) and follow Hund’s rule (singly occupy degenerate orbitals first). Electron configurations and orbital diagrams show this arrangement.",
+ "keyPoints": [
+  "Aufbau: fill lowest energy first (1s, 2s, 2p, 3s, 3p, 4s, 3d…).",
+  "Pauli exclusion: at most two electrons per orbital, opposite spins.",
+  "Hund’s rule: maximum unpaired electrons in degenerate orbitals.",
+  "Example: O = 1s² 2s² 2p⁴."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.7 presents electronic configurations and orbital diagrams using the Aufbau principle, Pauli exclusion and Hund’s rule."
+  },
+  {
+   "heading": "Filling order",
+   "body": "1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p and so on. Electrons fill the lowest energy orbitals first and spread across degenerate orbitals before pairing."
+  },
+  {
+   "heading": "Examples",
+   "body": "O: 1s² 2s² 2p⁴ (two unpaired); C: 1s² 2s² 2p² (two unpaired); Ne: 1s² 2s² 2p⁶."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The Aufbau principle says electrons fill:",
+   "options": [
+    "lowest energy orbitals first",
+    "only s orbitals",
+    "highest energy orbitals first",
+    "random orbitals"
+   ],
+   "correctIndex": 0,
+   "back": "lowest energy orbitals first",
+   "explanation": "Aufbau.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hund’s rule says electrons occupy degenerate orbitals:",
+   "options": [
+    "randomly",
+    "singly before pairing",
+    "in pairs first",
+    "in one orbital"
+   ],
+   "correctIndex": 1,
+   "back": "singly before pairing",
+   "explanation": "Hund.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The Pauli exclusion principle states an orbital holds:",
+   "options": [
+    "one electron only",
+    "three electrons",
+    "at most two electrons with opposite spins",
+    "any number"
+   ],
+   "correctIndex": 2,
+   "back": "at most two electrons with opposite spins",
+   "explanation": "Pauli.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The ground-state configuration of oxygen (Z=8) is:",
+   "options": [
+    "1s¹ 2s² 2p⁵",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁶",
+    "1s² 2s¹ 2p⁵"
+   ],
+   "correctIndex": 1,
+   "back": "1s² 2s² 2p⁴",
+   "explanation": "Count electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ground-state configuration of carbon (Z=6) is:",
+   "options": [
+    "1s² 2s¹ 2p³",
+    "1s² 2s² 2p²",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁰"
+   ],
+   "correctIndex": 1,
+   "back": "1s² 2s² 2p²",
+   "explanation": "Count.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which orbital fills first, 4s or 3d?",
+   "options": [
+    "4s",
+    "3d",
+    "neither",
+    "they fill together"
+   ],
+   "correctIndex": 0,
+   "back": "4s",
+   "explanation": "4s is lower in energy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Iron (Z=26) has how many 3d electrons in ground state?",
+   "options": [
+    "6",
+    "8",
+    "2",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "[Ar] 3d⁶ 4s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A p subshell can hold up to:",
+   "options": [
+    "2",
+    "4",
+    "6 electrons",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "6 electrons",
+   "explanation": "2×3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hund’s rule for three p electrons in p orbitals gives:",
+   "options": [
+    "zero unpaired",
+    "three unpaired electrons",
+    "one pair",
+    "two pairs"
+   ],
+   "correctIndex": 1,
+   "back": "three unpaired electrons",
+   "explanation": "Singly.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The electron configuration of neon (Z=10) is:",
+   "options": [
+    "1s² 2s¹ 2p⁷",
+    "1s² 2s² 2p⁶",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁸"
+   ],
+   "correctIndex": 1,
+   "back": "1s² 2s² 2p⁶",
+   "explanation": "Full L shell.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons in the same orbital have the same spin.",
+   "back": "False",
+   "explanation": "They have opposite spins.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The 3s subshell fills before 3p.",
+   "back": "True",
+   "explanation": "Aufbau.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Half-filled subshells have extra stability.",
+   "back": "True",
+   "explanation": "Standard idea.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The configuration of sodium (Z=11) ends with 3s¹, so it has ______ valence electron.",
+   "back": "one",
+   "explanation": "Valence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The Aufbau order begins 1s, 2s, ______.",
+   "back": "2p",
+   "explanation": "Order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Maximum electrons in the n=2 shell is ______.",
+   "back": "8",
+   "explanation": "2n².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the configuration of chlorine (Z=17).",
+   "back": "1s² 2s² 2p⁶ 3s² 3p⁵.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Draw the orbital diagram for nitrogen (Z=7).",
+   "back": "1s↑↓; 2s↑↓; 2p↑ 2p↑ 2p↑.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the 4s orbital filled before 3d?",
+   "back": "4s has lower energy in the ground state of most elements.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electron configuration?",
+   "back": "an arrangement of electrons in orbitals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Aufbau principle?",
+   "back": "electrons fill lowest energy orbitals first.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Hund’s rule?",
+   "back": "orbitals of equal energy are singly occupied first.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has configuration 1s² 2s² 2p⁶ 3s¹?",
+   "options": [
+    "neon",
+    "aluminium",
+    "magnesium",
+    "sodium"
+   ],
+   "correctIndex": 3,
+   "back": "sodium",
+   "explanation": "Na.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has 2 unpaired electrons in ground state?",
+   "options": [
+    "helium",
+    "neon",
+    "oxygen",
+    "lithium"
+   ],
+   "correctIndex": 2,
+   "back": "oxygen",
+   "explanation": "O has two unpaired p electrons.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of unpaired electrons in carbon is:",
+   "options": [
+    "0",
+    "4",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "2p².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Noble gas configurations are very stable.",
+   "back": "True",
+   "explanation": "Full shells.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “degenerate orbitals”?",
+   "options": [
+    "orbitals of the same energy",
+    "orbitals with different shapes",
+    "orbitals with opposite spin",
+    "empty orbitals"
+   ],
+   "correctIndex": 0,
+   "back": "orbitals of the same energy",
+   "explanation": "Equal energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why 3d⁴ 4s² is written as [Ar] 3d⁴ 4s² for vanadium.",
+   "back": "the core of argon is shown, followed by valence configuration.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How many electrons are in the valence shell of calcium (Z=20)?",
+   "options": [
+    "2",
+    "4",
+    "20",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "4s².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chromium is an exception to the simple Aufbau order.",
+   "back": "True",
+   "explanation": "3d⁵ 4s¹.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a valence electron?",
+   "back": "an electron in the outermost shell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “orbital diagram”?",
+   "options": [
+    "map of atoms",
+    "graph of energy",
+    "list of masses",
+    "diagram showing arrows for electrons in each orbital"
+   ],
+   "correctIndex": 3,
+   "back": "diagram showing arrows for electrons in each orbital",
+   "explanation": "Diagram.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the total number of electrons in Mg²⁺?",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unpaired electron”?",
+   "options": [
+    "electron with no spin",
+    "electron alone in an orbital",
+    "electron in the nucleus",
+    "electron with a pair"
+   ],
+   "correctIndex": 1,
+   "back": "electron alone in an orbital",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Magnetism of atoms can be explained by unpaired electrons.",
+   "back": "True",
+   "explanation": "Paramagnetism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the electron configuration of Na⁺.",
+   "back": "1s² 2s² 2p⁶.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “shell”?",
+   "options": [
+    "group of orbitals with the same n",
+    "one orbital",
+    "a nucleus",
+    "group with the same l only"
+   ],
+   "correctIndex": 0,
+   "back": "group of orbitals with the same n",
+   "explanation": "Shell.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An atom can have electrons in the 4s orbital before filling 3d in all cases.",
+   "back": "False",
+   "explanation": "Exceptions and d-block order vary; the usual teaching order is 4s before 3d.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is paramagnetism?",
+   "back": "attraction to a magnetic field due to unpaired electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the configuration of Ca²⁺?",
+   "options": [
+    "[Ar] 4s²",
+    "[Kr]",
+    "[Ar]",
+    "[Ne] 3s²"
+   ],
+   "correctIndex": 2,
+   "back": "[Ar]",
+   "explanation": "Loses 4s².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Electron configuration of magnesium (Z=12):",
+   "options": [
+    "1s² 2s² 2p⁸",
+    "1s² 2s² 2p⁴ 3s²",
+    "1s² 2s² 2p⁶ 3s¹",
+    "1s² 2s² 2p⁶ 3s²"
+   ],
+   "correctIndex": 3,
+   "back": "1s² 2s² 2p⁶ 3s²",
+   "explanation": "12 electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electron configuration of aluminium (Z=13):",
+   "options": [
+    "1s² 2s² 2p⁵ 3s²",
+    "1s² 2s² 2p⁶ 3p³",
+    "1s² 2s² 2p⁶ 3s² 3p¹",
+    "1s² 2s² 2p⁶ 3s³"
+   ],
+   "correctIndex": 2,
+   "back": "1s² 2s² 2p⁶ 3s² 3p¹",
+   "explanation": "13 electrons.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of unpaired electrons in nitrogen is:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "2p³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which atom has the configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹?",
+   "options": [
+    "calcium",
+    "potassium",
+    "argon",
+    "sodium"
+   ],
+   "correctIndex": 1,
+   "back": "potassium",
+   "explanation": "K.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The 4s subshell is filled before 3d in the usual order.",
+   "back": "True",
+   "explanation": "Aufbau teaching order.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pauli exclusion forbids two electrons with the same quantum numbers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum number of electrons in a p subshell is ______.",
+   "back": "6",
+   "explanation": "2×3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the full electron configuration of K (Z=19).",
+   "back": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which atom has a half-filled 2p subshell?",
+   "options": [
+    "neon",
+    "oxygen",
+    "nitrogen",
+    "fluorine"
+   ],
+   "correctIndex": 2,
+   "back": "nitrogen",
+   "explanation": "2p³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electron shell?",
+   "back": "a group of subshells with the same n.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

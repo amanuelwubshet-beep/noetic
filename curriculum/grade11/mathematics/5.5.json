@@ -1,0 +1,500 @@
+{
+ "summary": "Vectors model physical situations: displacement, velocity, forces in equilibrium, relative velocity and motion in a plane. Problems are solved by resolving vectors into components.",
+ "keyPoints": [
+  "Relative velocity: v_AB = v_A − v_B.",
+  "Equilibrium: sum of force vectors = 0.",
+  "Use components to combine forces."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Vectors model velocity, force and displacement in physics and engineering. The resultant of several forces is their vector sum, and a body is in equilibrium when that sum is zero."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Resolve each vector into components. 2. Add components to find the resultant. 3. For equilibrium, set both component sums to zero and solve for unknowns."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Two forces (4, 0) and (−1, 3) act on a point. Their resultant is (3, 3), with magnitude 3√2. An equilibrant of (−3, −3) would balance the system."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A boat moves at (3,0) km/h relative to water with current (0,1). Its velocity relative to ground is:",
+   "options": [
+    "(3, −1)",
+    "(3, 1)",
+    "(1, 3)",
+    "(0, 3)"
+   ],
+   "correctIndex": 1,
+   "back": "(3, 1)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three forces (1,0),(0,1),(−1,−1) sum to:",
+   "options": [
+    "(1,1)",
+    "(−1,0)",
+    "(0,1)",
+    "(0, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 0)",
+   "explanation": "Equilibrium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two forces of 3 N east and 4 N north have resultant magnitude:",
+   "options": [
+    "7 N",
+    "12 N",
+    "1 N",
+    "5 N"
+   ],
+   "correctIndex": 3,
+   "back": "5 N",
+   "explanation": "Pythagoras.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium means the vector sum of forces is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative velocity is the sum of velocities always.",
+   "back": "False",
+   "explanation": "Subtract for relative velocity of one wrt other.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the resultant of (2,3) and (−2,−3).",
+   "back": "(0, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A plane flies at (200,0) km/h in still air with wind (0,30). Ground velocity?",
+   "back": "(200, 30).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is equilibrium?",
+   "back": "zero net force.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a rope pulled left with 10 N and right with 10 N, the net force is:",
+   "options": [
+    "10 N",
+    "0",
+    "20 N",
+    "−10 N"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Components of vectors can be found using trigonometry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Resolve 10 N at 60° into components.",
+   "back": "(5, 5√3) ≈ (5, 8.66).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a velocity relative to ground for a moving object in wind?",
+   "options": [
+    "zero",
+    "difference only",
+    "product",
+    "vector sum of airspeed and wind"
+   ],
+   "correctIndex": 3,
+   "back": "vector sum of airspeed and wind",
+   "explanation": "Sum.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Position vectors can describe moving points over time.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A particle at (1,2) moves with velocity (2,−1). Position after 3 s?",
+   "back": "(7, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector represents acceleration in uniform motion?",
+   "options": [
+    "constant vector",
+    "changing magnitude",
+    "unit vector",
+    "zero vector always"
+   ],
+   "correctIndex": 0,
+   "back": "constant vector",
+   "explanation": "Constant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two forces at 180° have resultant zero if equal magnitude.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the equilibrant of forces (3,4).",
+   "back": "(−3, −4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A crane holds a load with tensions symmetric at 45° each side. Each tension is:",
+   "options": [
+    "zero",
+    "equal to the load",
+    "less than half the load",
+    "larger than half the load"
+   ],
+   "correctIndex": 3,
+   "back": "larger than half the load",
+   "explanation": "Vertical component.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector addition is used in navigation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the net displacement after moves (2,0),(0,3),(−1,−1).",
+   "back": "(1, 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The resultant of three forces with zero sum has magnitude:",
+   "options": [
+    "total",
+    "3",
+    "1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative motion problems use vector subtraction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A river flows east at 2 m/s, a swimmer swims north at 3 m/s relative to water. Ground speed?",
+   "back": "√13 m/s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A block on a frictionless slope has weight component along the slope as the net force. This is:",
+   "options": [
+    "friction",
+    "the normal force",
+    "tension only",
+    "the resolved component of weight"
+   ],
+   "correctIndex": 3,
+   "back": "the resolved component of weight",
+   "explanation": "Resolution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Net force zero means no acceleration.",
+   "back": "True",
+   "explanation": "Newton.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the net force (5,0) + (−2,0) + (0,4).",
+   "back": "(3, 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A plane flies at (100,0) km/h, wind (−20,0). Ground speed vector:",
+   "options": [
+    "(80, 0)",
+    "(0,80)",
+    "(120,0)",
+    "(100,−20)"
+   ],
+   "correctIndex": 0,
+   "back": "(80, 0)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three forces (2,0),(0,2),(−2,−2) sum to:",
+   "options": [
+    "(0,0)",
+    "(0,4)",
+    "(2,2)",
+    "(−2,2)"
+   ],
+   "correctIndex": 0,
+   "back": "(0,0)",
+   "explanation": "Zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two equal forces at 180° to each other have resultant:",
+   "options": [
+    "√2 F",
+    "2F",
+    "0",
+    "F"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium implies the components of all forces sum to zero in each direction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A body at rest is in equilibrium.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 6 N and an 8 N force are perpendicular. Find resultant.",
+   "back": "10 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N load is supported by two ropes at 60° to the horizontal, equal tension. Tension is:",
+   "options": [
+    "5√3 N",
+    "5 N",
+    "20 N",
+    "10/√3 N ≈ 5.77 N"
+   ],
+   "correctIndex": 3,
+   "back": "10/√3 N ≈ 5.77 N",
+   "explanation": "2T sin60 = 10 → T = 10/√3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tension can differ between ropes in general.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the velocity of a swimmer (0,2) in a current (1,0).",
+   "back": "(1,2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Relative velocity of A with respect to B when vA=(3,1), vB=(1,1):",
+   "options": [
+    "(4,2)",
+    "(2, 0)",
+    "(−2,0)",
+    "(3,1)"
+   ],
+   "correctIndex": 1,
+   "back": "(2, 0)",
+   "explanation": "Subtract.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative velocity can be computed by vector subtraction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Position of a particle at time t: r(t)=(2t, 3t). Velocity vector?",
+   "back": "(2, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which motion has constant velocity vector?",
+   "options": [
+    "uniform motion in straight line",
+    "accelerating motion",
+    "free fall only",
+    "circular motion"
+   ],
+   "correctIndex": 0,
+   "back": "uniform motion in straight line",
+   "explanation": "Uniform.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Circular motion has changing velocity direction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the net force (1,2) + (3,−4) + (−1,1).",
+   "back": "(3, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The equilibrant of forces (3,4) is:",
+   "options": [
+    "(0,0)",
+    "(−3,−4)",
+    "(3,4)",
+    "(4,−3)"
+   ],
+   "correctIndex": 1,
+   "back": "(−3,−4)",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two forces of equal size at 120° have resultant of the same size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two forces 4 N and 4 N at 120°. Resultant magnitude?",
+   "back": "4 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rowing boat crosses a river perpendicular to flow; relative velocity components are:",
+   "options": [
+    "zero",
+    "opposite",
+    "parallel",
+    "perpendicular"
+   ],
+   "correctIndex": 3,
+   "back": "perpendicular",
+   "explanation": "Orthogonal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector resolution is useful for inclined planes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the vector direction of drift for a boat aimed north in an eastward current.",
+   "back": "northeast path, not due north.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resultant velocity”?",
+   "options": [
+    "vector sum of velocities",
+    "product",
+    "average",
+    "difference of speeds"
+   ],
+   "correctIndex": 0,
+   "back": "vector sum of velocities",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Resultant velocity can have different direction from individual velocities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two displacements (3,0) and (0,4). Find the total displacement magnitude.",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "summary": "The nervous system: neurons transmit impulses; the central nervous system (brain, spinal cord) processes information; the peripheral nervous system connects to the body. Reflexes are rapid, automatic responses. Drugs can disrupt neural function.",
+ "keyPoints": [
+  "Neurons: dendrites, cell body, axon, myelin.",
+  "Action potential propagates along axons.",
+  "Synapses use neurotransmitters.",
+  "Reflex arc bypasses the brain."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The nervous system has neurons that carry impulses. Dendrites receive signals and the axon carries them away, often insulated by myelin for faster conduction. An action potential is an all-or-none electrical signal. Synapses transmit signals using neurotransmitters. A reflex arc (sensory neuron, interneuron, motor neuron) gives fast, automatic responses."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Trace a signal from receptor to effector: stimulus, receptor, sensory neuron, CNS, motor neuron, effector. Explain each synapse with its neurotransmitter."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Touching a hot object: receptors send a signal up the sensory neuron to the spinal cord, an interneuron relays it to a motor neuron, and the arm muscle contracts before the brain registers pain."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The basic unit of the nervous system is the:",
+   "options": [
+    "osteon",
+    "alveolus",
+    "nephron",
+    "neuron"
+   ],
+   "correctIndex": 3,
+   "back": "neuron",
+   "explanation": "Neuron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Impulses travel toward the cell body via:",
+   "options": [
+    "myelin",
+    "dendrites",
+    "axon only",
+    "synapse only"
+   ],
+   "correctIndex": 1,
+   "back": "dendrites",
+   "explanation": "Dendrite.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Myelin sheath:",
+   "options": [
+    "speeds up impulse conduction",
+    "makes impulses stop",
+    "stores glucose",
+    "slows impulses"
+   ],
+   "correctIndex": 0,
+   "back": "speeds up impulse conduction",
+   "explanation": "Myelin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The brain and spinal cord form the:",
+   "options": [
+    "endocrine system",
+    "peripheral system",
+    "autonomic only",
+    "central nervous system"
+   ],
+   "correctIndex": 3,
+   "back": "central nervous system",
+   "explanation": "CNS.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A reflex arc typically includes:",
+   "options": [
+    "only glands",
+    "only muscles",
+    "sensory neuron, interneuron, motor neuron",
+    "only sensory neurons"
+   ],
+   "correctIndex": 2,
+   "back": "sensory neuron, interneuron, motor neuron",
+   "explanation": "Reflex.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Action potentials are all-or-none.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Synapses are electrical connections only.",
+   "back": "False",
+   "explanation": "Most are chemical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Chemical messengers released at synapses are called ______.",
+   "back": "neurotransmitters",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one neurotransmitter.",
+   "back": "acetylcholine (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the resting potential?",
+   "back": "membrane potential when neuron is not firing (about −70 mV).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a synapse?",
+   "back": "junction between two neurons or neuron and effector.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Saltatory conduction occurs in:",
+   "options": [
+    "muscles",
+    "bones",
+    "myelinated axons",
+    "unmyelinated dendrites"
+   ],
+   "correctIndex": 2,
+   "back": "myelinated axons",
+   "explanation": "Node.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The nodes of Ranvier are gaps in myelin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why reflexes are fast.",
+   "back": "the pathway is short, with few synapses.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the brain controls balance?",
+   "options": [
+    "cerebellum",
+    "medulla only",
+    "thalamus",
+    "pituitary"
+   ],
+   "correctIndex": 0,
+   "back": "cerebellum",
+   "explanation": "Balance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The medulla controls breathing and heart rate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the part of the brain that is the largest.",
+   "back": "cerebrum.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the autonomic nervous system?",
+   "options": [
+    "controls hormones only",
+    "controls involuntary actions",
+    "controls voluntary movement only",
+    "controls senses only"
+   ],
+   "correctIndex": 1,
+   "back": "controls involuntary actions",
+   "explanation": "Autonomic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sympathetic activation speeds up the heart rate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a sympathetic response.",
+   "back": "increased heart rate in fear (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which neuron type carries signals from the CNS to muscles?",
+   "options": [
+    "sensory neuron",
+    "glial cell",
+    "motor neuron",
+    "interneuron"
+   ],
+   "correctIndex": 2,
+   "back": "motor neuron",
+   "explanation": "Motor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sensory neurons carry signals to the CNS.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an interneuron?",
+   "back": "neuron connecting sensory and motor neurons within the CNS.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a neurotransmitter receptor?",
+   "options": [
+    "an enzyme only",
+    "a muscle cell",
+    "a bone",
+    "protein that binds neurotransmitter"
+   ],
+   "correctIndex": 3,
+   "back": "protein that binds neurotransmitter",
+   "explanation": "Receptor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acetylcholine stimulates skeletal muscle contraction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the role of sodium ions in an action potential.",
+   "back": "rapid inflow of Na⁺ depolarises the membrane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes depolarisation?",
+   "options": [
+    "membrane stops firing",
+    "neuron dies",
+    "membrane potential becomes more negative",
+    "membrane potential becomes less negative"
+   ],
+   "correctIndex": 3,
+   "back": "membrane potential becomes less negative",
+   "explanation": "Depolarise.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repolarisation involves K⁺ outflow.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define the refractory period.",
+   "back": "time when neuron cannot fire another action potential.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which drug type increases nervous system activity?",
+   "options": [
+    "antiseptics",
+    "sedatives",
+    "stimulants",
+    "anaesthetics only"
+   ],
+   "correctIndex": 2,
+   "back": "stimulants",
+   "explanation": "Stimulant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Drug abuse can damage neural function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one harmful effect of drug abuse on the brain.",
+   "back": "addiction or impaired memory (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a sedative?",
+   "options": [
+    "benzodiazepines",
+    "caffeine",
+    "nicotine",
+    "amphetamine"
+   ],
+   "correctIndex": 0,
+   "back": "benzodiazepines",
+   "explanation": "Sedative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alcohol is a central nervous system depressant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is addiction?",
+   "back": "compulsive drug use despite harm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The brain stem includes:",
+   "options": [
+    "hippocampus only",
+    "medulla, pons, midbrain",
+    "cerebrum only",
+    "cerebellum only"
+   ],
+   "correctIndex": 1,
+   "back": "medulla, pons, midbrain",
+   "explanation": "Brainstem.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The spinal cord carries messages between brain and body.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the function of the peripheral nervous system.",
+   "back": "connects CNS to body parts via nerves.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “neuroglia”?",
+   "options": [
+    "neurons",
+    "enzymes",
+    "support cells of nervous system",
+    "muscles"
+   ],
+   "correctIndex": 2,
+   "back": "support cells of nervous system",
+   "explanation": "Glia.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Schwann cells form myelin in the peripheral nervous system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a reflex.",
+   "back": "rapid, involuntary response to a stimulus.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which cells form myelin in the CNS?",
+   "options": [
+    "erythrocytes",
+    "Schwann cells",
+    "oligodendrocytes",
+    "osteoclasts"
+   ],
+   "correctIndex": 2,
+   "back": "oligodendrocytes",
+   "explanation": "Myelin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the neuron receives signals from other neurons?",
+   "options": [
+    "axon terminal only",
+    "dendrites",
+    "myelin",
+    "nucleus"
+   ],
+   "correctIndex": 1,
+   "back": "dendrites",
+   "explanation": "Receive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The sodium–potassium pump:",
+   "options": [
+    "creates action potential directly",
+    "produces myelin",
+    "stores glucose",
+    "uses ATP to restore ion gradients"
+   ],
+   "correctIndex": 3,
+   "back": "uses ATP to restore ion gradients",
+   "explanation": "Pump.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which neurotransmitter is involved in mood and reward?",
+   "options": [
+    "adrenaline only",
+    "dopamine",
+    "oxytocin only",
+    "insulin"
+   ],
+   "correctIndex": 1,
+   "back": "dopamine",
+   "explanation": "Dopamine.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Neurotransmitters are released by exocytosis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Neurons can regenerate fully in the adult CNS.",
+   "back": "False",
+   "explanation": "Regeneration is limited.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a nerve impulse?",
+   "back": "an electrical signal travelling along a neuron.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of calcium at the synapse.",
+   "back": "triggers vesicle fusion and neurotransmitter release.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a voluntary action?",
+   "options": [
+    "writing a letter",
+    "heartbeat",
+    "pupil reflex",
+    "digestion"
+   ],
+   "correctIndex": 0,
+   "back": "writing a letter",
+   "explanation": "Voluntary.",
+   "difficulty": "easy"
+  }
+ ]
+}

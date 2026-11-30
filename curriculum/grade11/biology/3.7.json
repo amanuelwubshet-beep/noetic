@@ -1,0 +1,543 @@
+{
+ "summary": "Enzyme activity depends on temperature (optimum, denaturation), pH (optimum within narrow range), substrate concentration (rises then plateaus at saturation), enzyme concentration and inhibitors.",
+ "keyPoints": [
+  "Temperature: rate rises to optimum then drops due to denaturation.",
+  "pH: each enzyme has an optimum pH.",
+  "Substrate concentration: rate plateaus at Vmax.",
+  "Inhibitors reduce activity."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.7 explains how temperature, pH, substrate concentration, enzyme concentration and inhibitors affect enzyme activity."
+  },
+  {
+   "heading": "Temperature and pH",
+   "body": "Activity rises to an optimum and falls sharply above it because of denaturation; each enzyme has its own optimum pH."
+  },
+  {
+   "heading": "Concentration",
+   "body": "Rate increases with substrate until active sites saturate at Vmax."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Enzyme activity usually rises with temperature until:",
+   "options": [
+    "the boiling point of water only",
+    "zero",
+    "the optimum temperature",
+    "the freezing point"
+   ],
+   "correctIndex": 2,
+   "back": "the optimum temperature",
+   "explanation": "Optimum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Above the optimum, enzymes:",
+   "options": [
+    "speed up forever",
+    "become more active",
+    "stop producing",
+    "denature"
+   ],
+   "correctIndex": 3,
+   "back": "denature",
+   "explanation": "Denature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Each enzyme has an optimum:",
+   "options": [
+    "mass",
+    "size",
+    "pH",
+    "colour"
+   ],
+   "correctIndex": 2,
+   "back": "pH",
+   "explanation": "pH.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pepsin works best at:",
+   "options": [
+    "low pH",
+    "pH 14",
+    "neutral only",
+    "high pH"
+   ],
+   "correctIndex": 0,
+   "back": "low pH",
+   "explanation": "Stomach.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme rate with increasing substrate concentration:",
+   "options": [
+    "rises then levels off",
+    "becomes zero",
+    "stays constant",
+    "falls steadily"
+   ],
+   "correctIndex": 0,
+   "back": "rises then levels off",
+   "explanation": "Vmax.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vmax is reached when:",
+   "options": [
+    "no substrate present",
+    "all enzyme active sites are saturated",
+    "temperature is zero",
+    "enzyme is absent"
+   ],
+   "correctIndex": 1,
+   "back": "all enzyme active sites are saturated",
+   "explanation": "Saturation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing enzyme concentration:",
+   "options": [
+    "decreases rate",
+    "has no effect ever",
+    "increases rate if substrate is in excess",
+    "stops reactions"
+   ],
+   "correctIndex": 2,
+   "back": "increases rate if substrate is in excess",
+   "explanation": "Enzyme level.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An enzyme in a very acidic environment may:",
+   "options": [
+    "denature",
+    "become larger",
+    "speed up always",
+    "turn into a lipid"
+   ],
+   "correctIndex": 0,
+   "back": "denature",
+   "explanation": "pH denature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme activity can be measured by product formed per time.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Optimum temperature for human enzymes is about 37 °C.",
+   "back": "True",
+   "explanation": "Body temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum reaction rate is called ______.",
+   "back": "Vmax",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Above the optimum temperature, enzymes ______.",
+   "back": "denature",
+   "explanation": "Effect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a graph of rate against temperature falls after the optimum.",
+   "back": "denaturation breaks the enzyme’s shape and reduces active sites.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the rate level off at high substrate concentration?",
+   "back": "all enzyme molecules are saturated with substrate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is optimum pH?",
+   "back": "the pH at which an enzyme works best.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is saturation?",
+   "back": "state where all active sites are occupied.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temperature coefficient Q₁₀”?",
+   "options": [
+    "pH change",
+    "rate ratio for a 10 °C rise",
+    "volume change",
+    "pressure change"
+   ],
+   "correctIndex": 1,
+   "back": "rate ratio for a 10 °C rise",
+   "explanation": "Q10.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most reactions roughly double in rate for every 10 °C rise.",
+   "back": "True",
+   "explanation": "Rule of thumb for Q10 ≈ 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “buffer”?",
+   "options": [
+    "solution that resists pH change",
+    "strong acid",
+    "pure water",
+    "salt crystal"
+   ],
+   "correctIndex": 0,
+   "back": "solution that resists pH change",
+   "explanation": "Buffer.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are buffers used in enzyme experiments?",
+   "back": "to keep pH constant so results reflect enzyme activity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At very low temperature, enzyme activity is:",
+   "options": [
+    "zero forever",
+    "low because molecules move slowly",
+    "high",
+    "infinite"
+   ],
+   "correctIndex": 1,
+   "back": "low because molecules move slowly",
+   "explanation": "Low temp.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Freezing permanently destroys most enzymes.",
+   "back": "False",
+   "explanation": "Activity stops but enzymes may recover on warming.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “initial velocity”?",
+   "options": [
+    "average over hours",
+    "rate at the start of a reaction",
+    "rate at zero substrate",
+    "rate at the end"
+   ],
+   "correctIndex": 1,
+   "back": "rate at the start of a reaction",
+   "explanation": "Initial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe an experiment to test the effect of pH on an enzyme.",
+   "back": "set up buffers at different pH, add enzyme and substrate, measure product formed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a control in an enzyme experiment?",
+   "back": "a test with no variable changed for comparison.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme assay”?",
+   "options": [
+    "test for DNA",
+    "test to measure blood sugar only",
+    "test to measure enzyme activity",
+    "test for pH only"
+   ],
+   "correctIndex": 2,
+   "back": "test to measure enzyme activity",
+   "explanation": "Assay.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme activity can be measured using colour change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor does NOT change the enzyme’s active site directly?",
+   "options": [
+    "temperature",
+    "pH",
+    "denaturing agent",
+    "substrate concentration"
+   ],
+   "correctIndex": 3,
+   "back": "substrate concentration",
+   "explanation": "Substrate.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one practical factor to control in an enzyme lab.",
+   "back": "temperature, pH, enzyme volume (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-optimum conditions”?",
+   "options": [
+    "ideal substrate only",
+    "ideal pH only",
+    "ideal conditions",
+    "conditions that reduce enzyme efficiency"
+   ],
+   "correctIndex": 3,
+   "back": "conditions that reduce enzyme efficiency",
+   "explanation": "Conditions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strong acids and alkalis can denature enzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heat denaturation”?",
+   "options": [
+    "cooling of enzyme",
+    "unfolding caused by heat",
+    "folding caused by cold",
+    "adding substrate"
+   ],
+   "correctIndex": 1,
+   "back": "unfolding caused by heat",
+   "explanation": "Heat.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the optimum pH of trypsin alkaline?",
+   "back": "it works in the small intestine, which is slightly alkaline.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes in plants may have different optima from human enzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme efficiency”?",
+   "options": [
+    "rate under given conditions",
+    "size of enzyme",
+    "weight of enzyme",
+    "colour of enzyme"
+   ],
+   "correctIndex": 0,
+   "back": "rate under given conditions",
+   "explanation": "Efficiency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the purpose of a blank in an enzyme experiment?",
+   "back": "to show that changes are due to the enzyme.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate of an enzyme-catalysed reaction in a very high salt solution is:",
+   "options": [
+    "often reduced",
+    "infinite",
+    "unchanged always",
+    "increased always"
+   ],
+   "correctIndex": 0,
+   "back": "often reduced",
+   "explanation": "Salt.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes in cold-adapted organisms often have:",
+   "options": [
+    "higher optima",
+    "no optima",
+    "lower optimum temperatures",
+    "colour"
+   ],
+   "correctIndex": 2,
+   "back": "lower optimum temperatures",
+   "explanation": "Adaptation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Extremophile enzymes from hot springs are:",
+   "options": [
+    "thermostable",
+    "inactive",
+    "cold-active only",
+    "fragile"
+   ],
+   "correctIndex": 0,
+   "back": "thermostable",
+   "explanation": "Thermostable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thermostability”?",
+   "options": [
+    "tendency to melt metal",
+    "resistance to denaturation by heat",
+    "tendency to dissolve",
+    "tendency to freeze"
+   ],
+   "correctIndex": 1,
+   "back": "resistance to denaturation by heat",
+   "explanation": "Thermostable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Taq polymerase is from a heat-loving bacterium.",
+   "back": "True",
+   "explanation": "Thermus aquaticus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme reaction rate doubles at every increase of 1 °C.",
+   "back": "False",
+   "explanation": "Rate changes less dramatically per degree.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes from extreme environments are called ______.",
+   "back": "extremozymes",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is Taq polymerase valuable in PCR?",
+   "back": "it survives high temperatures used in DNA denaturation steps.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an extremophile?",
+   "back": "an organism living in extreme conditions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “substrate excess”?",
+   "options": [
+    "no substrate",
+    "no product",
+    "substrate greatly above enzyme needs",
+    "no enzyme"
+   ],
+   "correctIndex": 2,
+   "back": "substrate greatly above enzyme needs",
+   "explanation": "Excess.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “limiting factor”?",
+   "options": [
+    "condition with no effect",
+    "condition that limits rate most",
+    "random factor",
+    "condition that increases rate always"
+   ],
+   "correctIndex": 1,
+   "back": "condition that limits rate most",
+   "explanation": "Limiting.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changing pH can change the ionisation of amino acids in the active site.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation”?",
+   "options": [
+    "melting",
+    "evaporation",
+    "gain or loss of charge",
+    "freezing"
+   ],
+   "correctIndex": 2,
+   "back": "gain or loss of charge",
+   "explanation": "Ionisation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why enzymes have an optimum pH.",
+   "back": "ionisable groups in the active site must have the right charge for binding and catalysis.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

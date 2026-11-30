@@ -1,0 +1,536 @@
+{
+ "summary": "Enzymes are used in industry for food processing, detergents, textiles, paper, pharmaceuticals and biofuels. Enzymes reduce energy use, speed processes and improve product quality.",
+ "keyPoints": [
+  "Food: amylase in baking, rennet in cheese.",
+  "Detergents: proteases and lipases remove stains.",
+  "Textiles: amylases for desizing.",
+  "Benefits: lower temperatures, less waste, specific reactions."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.9 describes industrial applications of enzymes in food, detergents, textiles, paper, biofuels and pharmaceuticals, and their benefits."
+  },
+  {
+   "heading": "Food and drink",
+   "body": "Rennet in cheese, amylase in baking and brewing, lactase for lactose-free milk, and pectinases for fruit juice."
+  },
+  {
+   "heading": "Benefits",
+   "body": "Lower energy use, milder conditions, reduced waste and higher specificity compared with chemical catalysts."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Enzymes used in cheese making include:",
+   "options": [
+    "rennin (chymosin)",
+    "pepsin only",
+    "lactase only",
+    "catalase"
+   ],
+   "correctIndex": 0,
+   "back": "rennin (chymosin)",
+   "explanation": "Cheese.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Amylase is used in baking to:",
+   "options": [
+    "harden bread",
+    "freeze dough",
+    "remove water",
+    "break starch into sugars"
+   ],
+   "correctIndex": 3,
+   "back": "break starch into sugars",
+   "explanation": "Baking.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Proteases in detergents remove:",
+   "options": [
+    "paint only",
+    "fuel only",
+    "protein stains",
+    "metal stains only"
+   ],
+   "correctIndex": 2,
+   "back": "protein stains",
+   "explanation": "Stain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lipases in detergents remove:",
+   "options": [
+    "rust",
+    "fat stains",
+    "protein stains only",
+    "salt"
+   ],
+   "correctIndex": 1,
+   "back": "fat stains",
+   "explanation": "Fat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme use in industry often:",
+   "options": [
+    "has no effect",
+    "lowers energy requirements",
+    "increases energy costs",
+    "harms products"
+   ],
+   "correctIndex": 1,
+   "back": "lowers energy requirements",
+   "explanation": "Benefit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactase is used to make:",
+   "options": [
+    "lactose-free milk",
+    "salt",
+    "yogurt without bacteria",
+    "sugar crystals only"
+   ],
+   "correctIndex": 0,
+   "back": "lactose-free milk",
+   "explanation": "Lactase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes in paper making are used to:",
+   "options": [
+    "add metals",
+    "freeze pulp",
+    "dye paper only",
+    "remove lignin or starch"
+   ],
+   "correctIndex": 3,
+   "back": "remove lignin or starch",
+   "explanation": "Paper.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can work at lower temperatures than chemical catalysts in some processes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes produce harmful waste in every industrial process.",
+   "back": "False",
+   "explanation": "They often reduce waste.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biofuel production can use enzymes to break down plant material.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes that break cellulose are ______.",
+   "back": "cellulases",
+   "explanation": "Enzyme.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pectinases are used in ______ juice clarification.",
+   "back": "fruit",
+   "explanation": "Application.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one benefit of enzymes in detergents.",
+   "back": "they clean at lower temperatures, saving energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name an industrial enzyme used in pharmaceuticals.",
+   "back": "penicillin acylase (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a biocatalyst in industry?",
+   "back": "an enzyme used to speed industrial reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is immobilised enzyme?",
+   "back": "enzyme fixed to a solid support for reuse.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “immobilised enzyme”?",
+   "options": [
+    "enzyme destroyed",
+    "enzyme floating freely",
+    "enzyme attached to a support for reuse",
+    "enzyme burned"
+   ],
+   "correctIndex": 2,
+   "back": "enzyme attached to a support for reuse",
+   "explanation": "Immobilised.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Immobilised enzymes can be reused.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bioprocess”?",
+   "options": [
+    "heat process only",
+    "purely mechanical process",
+    "process using living organisms or enzymes",
+    "chemical storage"
+   ],
+   "correctIndex": 2,
+   "back": "process using living organisms or enzymes",
+   "explanation": "Bioprocess.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are enzymes preferred in green chemistry?",
+   "back": "they are biodegradable and work under mild conditions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes used in brewing include:",
+   "options": [
+    "catalase only",
+    "amylase and protease",
+    "pepsin only",
+    "lipase only"
+   ],
+   "correctIndex": 1,
+   "back": "amylase and protease",
+   "explanation": "Brewing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes in leather tanning can reduce pollution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “desizing”?",
+   "options": [
+    "ironing fabric",
+    "removing starch from fabric",
+    "dyeing fabric",
+    "adding starch to fabric"
+   ],
+   "correctIndex": 1,
+   "back": "removing starch from fabric",
+   "explanation": "Desizing.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of rennet in cheese?",
+   "back": "it coagulates milk proteins.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “glucose isomerase”?",
+   "options": [
+    "enzyme breaking proteins",
+    "enzyme for paints",
+    "enzyme converting glucose to fructose",
+    "enzyme making glucose"
+   ],
+   "correctIndex": 2,
+   "back": "enzyme converting glucose to fructose",
+   "explanation": "HFCS.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "High-fructose corn syrup uses an enzyme step.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “feed enzyme”?",
+   "options": [
+    "enzyme for fuel",
+    "enzyme added to animal feed",
+    "enzyme for detergent",
+    "enzyme for paper"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme added to animal feed",
+   "explanation": "Feed.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of an enzyme used in animal feed.",
+   "back": "phytase or xylanase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is xylanase used for?",
+   "back": "breaking hemicellulose in feed or paper.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme cost”?",
+   "options": [
+    "size of plant",
+    "time of reaction",
+    "price of enzymes used in a process",
+    "colour of product"
+   ],
+   "correctIndex": 2,
+   "back": "price of enzymes used in a process",
+   "explanation": "Cost.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme engineering can improve industrial performance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What makes enzymes environmentally friendly?",
+   "back": "they are biodegradable and need less energy and chemicals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme engineering”?",
+   "options": [
+    "freezing enzymes",
+    "breaking enzymes",
+    "modifying enzymes to improve function",
+    "drying enzymes"
+   ],
+   "correctIndex": 2,
+   "back": "modifying enzymes to improve function",
+   "explanation": "Engineering.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Industrial enzymes are used only in Europe.",
+   "back": "False",
+   "explanation": "They are used worldwide.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme pectinase is used in:",
+   "options": [
+    "juice extraction",
+    "cement making",
+    "steel production",
+    "glass blowing"
+   ],
+   "correctIndex": 0,
+   "back": "juice extraction",
+   "explanation": "Juice.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme protease is used in:",
+   "options": [
+    "iron smelting",
+    "petrol refining",
+    "meat tenderising",
+    "paper bleaching only"
+   ],
+   "correctIndex": 2,
+   "back": "meat tenderising",
+   "explanation": "Tenderising.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme glucoamylase is used in:",
+   "options": [
+    "making salt",
+    "making cement",
+    "making glass",
+    "producing glucose syrups"
+   ],
+   "correctIndex": 3,
+   "back": "producing glucose syrups",
+   "explanation": "Syrup.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme catalase is used in:",
+   "options": [
+    "dyeing fabrics",
+    "tanning leather only",
+    "removing peroxide in food processing",
+    "welding steel"
+   ],
+   "correctIndex": 2,
+   "back": "removing peroxide in food processing",
+   "explanation": "Catalase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can reduce the need for harsh chemicals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are unsuitable for food processing.",
+   "back": "False",
+   "explanation": "They are widely used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes that break down cellulose are called ______.",
+   "back": "cellulases",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one enzyme used in brewing and why.",
+   "back": "amylase converts starch into fermentable sugars.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an enzyme’s industrial advantage?",
+   "back": "high specificity and lower energy needs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme stability”?",
+   "options": [
+    "ability to melt metal",
+    "ability to remain active under process conditions",
+    "ability to freeze",
+    "ability to dissolve glass"
+   ],
+   "correctIndex": 1,
+   "back": "ability to remain active under process conditions",
+   "explanation": "Stability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biodegradability”?",
+   "options": [
+    "ability to conduct electricity",
+    "ability to shine",
+    "ability to freeze",
+    "ability to be broken down naturally"
+   ],
+   "correctIndex": 3,
+   "back": "ability to be broken down naturally",
+   "explanation": "Biodegradable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be used in textile processing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme-based detergent”?",
+   "options": [
+    "detergent with metal",
+    "detergent with acid only",
+    "detergent containing enzymes",
+    "detergent with salt only"
+   ],
+   "correctIndex": 2,
+   "back": "detergent containing enzymes",
+   "explanation": "Detergent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason enzymes are used in leather tanning.",
+   "back": "they remove hair and fat more gently than harsh chemicals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lactose-free milk”?",
+   "options": [
+    "milk with metal",
+    "milk treated with lactase",
+    "milk with extra lactose",
+    "milk with no protein"
+   ],
+   "correctIndex": 1,
+   "back": "milk treated with lactase",
+   "explanation": "Lactase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lactase helps people with lactose intolerance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

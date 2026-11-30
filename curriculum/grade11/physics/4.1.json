@@ -1,0 +1,565 @@
+{
+ "summary": "Force is a push or pull that changes motion. Newton’s first law: an object stays at rest or constant velocity unless a net force acts. Second law: F = ma. Third law: forces come in equal and opposite pairs.",
+ "keyPoints": [
+  "F_net = ma.",
+  "Weight W = mg.",
+  "Newton’s third law: action and reaction act on different bodies.",
+  "Contact forces need touch; field forces act at a distance (gravity, electric, magnetic)."
+ ],
+ "details": [
+  {
+   "heading": "Force as an interaction",
+   "body": "A force is a push or pull that changes or tends to change the motion of a body. Forces are vectors and are measured in newtons (N), where 1 N = 1 kg·m/s². Forces always occur in pairs: when body A pushes body B, body B pushes body A with equal magnitude and opposite direction.\n\nForce can be contact force, such as friction or tension, or non-contact force, such as gravity or magnetic attraction."
+  },
+  {
+   "heading": "Newton’s three laws",
+   "body": "Newton’s first law: a body remains at rest or in uniform motion in a straight line unless a net external force acts on it. This is also called the law of inertia. Newton’s second law: the net force on a body equals the product of its mass and acceleration, F_net = ma. Newton’s third law: for every action force there is an equal and opposite reaction force, acting on a different body.\n\nThe second law gives the unit of force: a force of 1 N accelerates a 1 kg mass at 1 m/s²."
+  },
+  {
+   "heading": "Free-body diagrams",
+   "body": "A free-body diagram shows only the forces acting on one object. Draw the object as a dot or box, draw each force as an arrow from the dot, label each force, and include the weight mg downward and the normal force perpendicular to the surface. Choose axes, resolve forces into components, and apply F = ma along each axis."
+  },
+  {
+   "heading": "Worked example: pulling a trolley",
+   "body": "A 5 kg trolley is pulled by a 20 N force along a smooth, level floor. The acceleration is a = F/m = 20 / 5 = 4 m/s². If a friction force of 6 N also acts opposing the motion, the net force is 14 N and the acceleration is a = 14 / 5 = 2.8 m/s²."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often confuse mass with weight, or add action and reaction forces as if they act on the same object. Action and reaction act on different bodies, so they never cancel each other in a calculation about one body."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Newton’s first law states that an object remains at rest or in uniform motion unless:",
+   "options": [
+    "it is painted",
+    "it is hot",
+    "a net external force acts on it",
+    "it is heavy"
+   ],
+   "correctIndex": 2,
+   "back": "a net external force acts on it",
+   "explanation": "Inertia.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Newton’s second law is:",
+   "options": [
+    "F = mv",
+    "F = ma",
+    "F = m/a",
+    "F = a/m"
+   ],
+   "correctIndex": 1,
+   "back": "F = ma",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Newton’s third law says action and reaction:",
+   "options": [
+    "are never equal",
+    "cancel every time",
+    "act on the same body",
+    "are equal and opposite and act on different bodies"
+   ],
+   "correctIndex": 3,
+   "back": "are equal and opposite and act on different bodies",
+   "explanation": "Pair forces.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of force is:",
+   "options": [
+    "metre per second",
+    "kilogram",
+    "joule",
+    "newton"
+   ],
+   "correctIndex": 3,
+   "back": "newton",
+   "explanation": "N = kg·m/s².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Weight of a 2 kg mass (g = 10 m/s²) is:",
+   "options": [
+    "5 N",
+    "200 N",
+    "20 N",
+    "2 N"
+   ],
+   "correctIndex": 2,
+   "back": "20 N",
+   "explanation": "W = mg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A net force of 10 N on a 2 kg mass gives acceleration:",
+   "options": [
+    "5 m/s²",
+    "10 m/s²",
+    "20 m/s²",
+    "0.2 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "5 m/s²",
+   "explanation": "a = F/m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a contact force?",
+   "options": [
+    "friction",
+    "gravity",
+    "magnetism",
+    "electrostatic attraction at distance"
+   ],
+   "correctIndex": 0,
+   "back": "friction",
+   "explanation": "Needs contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a field force?",
+   "options": [
+    "push by hand",
+    "friction on a floor",
+    "tension in a rope",
+    "gravity"
+   ],
+   "correctIndex": 3,
+   "back": "gravity",
+   "explanation": "Acts at a distance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Inertia is the tendency of an object to:",
+   "options": [
+    "accelerate always",
+    "resist change in its state of motion",
+    "gain mass",
+    "stop immediately"
+   ],
+   "correctIndex": 1,
+   "back": "resist change in its state of motion",
+   "explanation": "Inertia defined.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass is a measure of:",
+   "options": [
+    "volume",
+    "inertia",
+    "temperature",
+    "weight only"
+   ],
+   "correctIndex": 1,
+   "back": "inertia",
+   "explanation": "Mass resists acceleration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Newton’s first law is also called the law of inertia.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Action and reaction forces cancel each other because they are equal and opposite.",
+   "back": "False",
+   "explanation": "They act on different bodies, so they do not cancel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Weight and mass are the same quantity.",
+   "back": "False",
+   "explanation": "Weight is force, mass is the quantity of matter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "F = ma is Newton’s ______ law.",
+   "back": "second",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Weight is the force due to ______.",
+   "back": "gravity",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The four fundamental forces include gravity, electromagnetic, strong and ______.",
+   "back": "weak",
+   "explanation": "Fundamental forces.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State Newton’s third law with an example.",
+   "back": "for every action there is an equal and opposite reaction; e.g. a rocket pushes gas down and gas pushes the rocket up.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 5 kg box is pushed with 20 N. Find its acceleration if friction is ignored.",
+   "back": "4 m/s².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a bus lurch backward when it starts?",
+   "back": "inertia of passengers resists the change in motion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a net force?",
+   "back": "the vector sum of all forces on an object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is inertia?",
+   "back": "resistance to change in motion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is weight?",
+   "back": "the gravitational force on a mass.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N force acts on a 5 kg body. The acceleration is:",
+   "options": [
+    "0.5 m/s²",
+    "50 m/s²",
+    "15 m/s²",
+    "2 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "2 m/s²",
+   "explanation": "a = 10/5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two equal forces act in opposite directions on a body. The net force is:",
+   "options": [
+    "F",
+    "F²",
+    "2F",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "Balanced forces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “free-body diagram”?",
+   "options": [
+    "a graph of time",
+    "a diagram showing forces acting on one body",
+    "a list of prices",
+    "a map of a city"
+   ],
+   "correctIndex": 1,
+   "back": "a diagram showing forces acting on one body",
+   "explanation": "FBD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A body at rest has no forces acting on it.",
+   "back": "False",
+   "explanation": "Forces may be balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rocket accelerates forward because:",
+   "options": [
+    "it is light",
+    "it is painted",
+    "it has wings",
+    "exhaust gases are pushed backward"
+   ],
+   "correctIndex": 3,
+   "back": "exhaust gases are pushed backward",
+   "explanation": "Third law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit kg·m/s² is the same as:",
+   "options": [
+    "joule",
+    "watt",
+    "newton",
+    "pascal"
+   ],
+   "correctIndex": 2,
+   "back": "newton",
+   "explanation": "N definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a contact force and a field force each with one example.",
+   "back": "contact: a push by hand; field: gravitational pull of Earth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the normal force?",
+   "back": "the contact force perpendicular to a surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “balanced forces”?",
+   "options": [
+    "forces that add up to a large value",
+    "forces that sum to zero",
+    "forces acting in the same direction",
+    "unmeasured forces"
+   ],
+   "correctIndex": 1,
+   "back": "forces that sum to zero",
+   "explanation": "Net zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is proportional to net force for constant mass.",
+   "back": "True",
+   "explanation": "F = ma.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling mass with constant force halves acceleration. True or false?",
+   "options": [
+    "True",
+    "It doubles",
+    "False",
+    "It stays the same"
+   ],
+   "correctIndex": 0,
+   "back": "True",
+   "explanation": "a ∝ 1/m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a heavy truck need more force to accelerate than a car?",
+   "back": "greater mass means greater inertia, so more force is needed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is a push or pull on an object.",
+   "back": "force",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which force keeps planets in orbit?",
+   "options": [
+    "friction",
+    "gravity",
+    "normal force",
+    "tension only"
+   ],
+   "correctIndex": 1,
+   "back": "gravity",
+   "explanation": "Gravity provides centripetal force.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gravitational force between two masses is always attractive.",
+   "back": "True",
+   "explanation": "Gravity attracts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the net force on a book resting on a table?",
+   "back": "zero (weight balanced by normal force).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg object has weight (g = 10 m/s²) of:",
+   "options": [
+    "0.3 N",
+    "300 N",
+    "30 N",
+    "3 N"
+   ],
+   "correctIndex": 2,
+   "back": "30 N",
+   "explanation": "W = mg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “force”?",
+   "options": [
+    "a measure of heat",
+    "push or pull that can change motion",
+    "a unit of time",
+    "a colour"
+   ],
+   "correctIndex": 1,
+   "back": "push or pull that can change motion",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg object with a 12 N net force has acceleration:",
+   "options": [
+    "4 m/s²",
+    "9 m/s²",
+    "36 m/s²",
+    "0.25 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "4 m/s²",
+   "explanation": "a = F/m.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is an action–reaction pair?",
+   "options": [
+    "a foot pushing ground and ground pushing foot",
+    "two forces on one body",
+    "weight and normal force on the same body",
+    "two equal forces that always cancel"
+   ],
+   "correctIndex": 0,
+   "back": "a foot pushing ground and ground pushing foot",
+   "explanation": "Different bodies.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A person pushes a wall and the wall pushes back. The forces are:",
+   "options": [
+    "equal and opposite",
+    "zero",
+    "unequal",
+    "the same direction"
+   ],
+   "correctIndex": 0,
+   "back": "equal and opposite",
+   "explanation": "Third law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The gravitational field strength near Earth is about:",
+   "options": [
+    "100 N/kg",
+    "10 N/kg",
+    "1 N/kg",
+    "0.1 N/kg"
+   ],
+   "correctIndex": 1,
+   "back": "10 N/kg",
+   "explanation": "Equivalent to g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a field force?",
+   "options": [
+    "a push by hand",
+    "a magnetic attraction at a distance",
+    "a rope pull",
+    "a collision"
+   ],
+   "correctIndex": 1,
+   "back": "a magnetic attraction at a distance",
+   "explanation": "Field.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0 N net force on a moving object means:",
+   "options": [
+    "decreasing velocity",
+    "stopping",
+    "increasing velocity",
+    "constant velocity"
+   ],
+   "correctIndex": 3,
+   "back": "constant velocity",
+   "explanation": "Newton 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Newton’s second law uses net force, not single forces.",
+   "back": "True",
+   "explanation": "ΣF = ma.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Weight is a force measured in newtons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The net force on an object of mass m and acceleration a is ______.",
+   "back": "ma",
+   "explanation": "Newton 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 0.5 kg ball is thrown with a net force of 5 N. Find its acceleration.",
+   "back": "10 m/s².",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

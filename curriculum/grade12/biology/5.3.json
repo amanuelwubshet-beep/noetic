@@ -1,0 +1,515 @@
+{
+ "summary": "Homeostasis in the human body: maintaining a stable internal environment using negative feedback. The kidney regulates water and solutes by filtration, reabsorption and secretion; the nephron is the functional unit.",
+ "keyPoints": [
+  "Homeostasis: stable internal conditions.",
+  "Negative feedback restores set points.",
+  "Nephron: glomerulus, tubules, collecting duct.",
+  "Kidneys filter blood and form urine."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Homeostasis keeps internal conditions stable through negative feedback. The kidney’s nephron filters blood at the glomerulus, reabsorbs water and useful solutes, and secretes wastes into urine. ADH increases water reabsorption; insulin and glucagon control blood glucose."
+  },
+  {
+   "heading": "How to solve",
+   "body": "For a feedback question: name the variable and set point, the sensor, the control centre and the effector, then explain how the response reverses the change."
+  },
+  {
+   "heading": "Worked example",
+   "body": "When blood glucose rises after a meal, the pancreas releases insulin, which increases glucose uptake by cells and lowers blood glucose back to the set point."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Homeostasis means:",
+   "options": [
+    "loss of heat only",
+    "constant change",
+    "maintaining a stable internal environment",
+    "lack of response"
+   ],
+   "correctIndex": 2,
+   "back": "maintaining a stable internal environment",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Negative feedback:",
+   "options": [
+    "has no effect",
+    "increases the change",
+    "reverses a change to restore the set point",
+    "stops all reactions"
+   ],
+   "correctIndex": 2,
+   "back": "reverses a change to restore the set point",
+   "explanation": "Feedback.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The functional unit of the kidney is the:",
+   "options": [
+    "alveolus",
+    "neuron",
+    "nephron",
+    "villus"
+   ],
+   "correctIndex": 2,
+   "back": "nephron",
+   "explanation": "Nephron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Filtration in the kidney occurs at the:",
+   "options": [
+    "urethra",
+    "collecting duct",
+    "glomerulus",
+    "loop of Henle"
+   ],
+   "correctIndex": 2,
+   "back": "glomerulus",
+   "explanation": "Glomerulus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Antidiuretic hormone (ADH) acts on the:",
+   "options": [
+    "lungs",
+    "heart",
+    "liver only",
+    "collecting duct to increase water reabsorption"
+   ],
+   "correctIndex": 3,
+   "back": "collecting duct to increase water reabsorption",
+   "explanation": "ADH.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Urine is formed in the kidney.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Positive feedback is the main way to maintain homeostasis.",
+   "back": "False",
+   "explanation": "Negative feedback is the main mechanism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The hormone that lowers blood glucose is ______.",
+   "back": "insulin",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three processes that form urine.",
+   "back": "filtration, reabsorption, secretion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of negative feedback in the body.",
+   "back": "thermoregulation or glucose control (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the set point?",
+   "back": "the value the body tries to maintain.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is excreted in urine as a waste product?",
+   "options": [
+    "haemoglobin",
+    "glucose normally",
+    "albumin normally",
+    "urea"
+   ],
+   "correctIndex": 3,
+   "back": "urea",
+   "explanation": "Urea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glucose is normally absent from urine.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how kidneys help control blood pressure.",
+   "back": "by regulating water and salt balance and releasing renin.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure carries urine from the kidney to the bladder?",
+   "options": [
+    "ureter",
+    "aorta",
+    "urethra",
+    "renal vein"
+   ],
+   "correctIndex": 0,
+   "back": "ureter",
+   "explanation": "Ureter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The bladder stores urine.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is diuresis?",
+   "back": "increased urine production.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hormone signals the kidney to reabsorb sodium?",
+   "options": [
+    "oxytocin",
+    "insulin",
+    "glucagon",
+    "aldosterone"
+   ],
+   "correctIndex": 3,
+   "back": "aldosterone",
+   "explanation": "Aldosterone.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kidney failure can be treated with dialysis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is dialysis?",
+   "back": "artificial filtration of blood when kidneys fail.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which part of the nephron is the loop?",
+   "options": [
+    "loop of Henle",
+    "collecting duct",
+    "glomerulus",
+    "Bowman’s capsule only"
+   ],
+   "correctIndex": 0,
+   "back": "loop of Henle",
+   "explanation": "Loop.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water is reabsorbed mainly in the proximal tubule.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the blood vessel that enters the glomerulus.",
+   "back": "afferent arteriole.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hormone raises blood glucose?",
+   "options": [
+    "aldosterone",
+    "ADH",
+    "insulin",
+    "glucagon"
+   ],
+   "correctIndex": 3,
+   "back": "glucagon",
+   "explanation": "Glucagon.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insulin and glucagon work antagonistically.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe what happens to blood glucose after a meal.",
+   "back": "rises, stimulating insulin release which lowers it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Thermoregulation in humans involves:",
+   "options": [
+    "sweating and shivering",
+    "digestion",
+    "photosynthesis",
+    "filtration only"
+   ],
+   "correctIndex": 0,
+   "back": "sweating and shivering",
+   "explanation": "Thermo.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The hypothalamus acts as a thermostat.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one symptom of dehydration.",
+   "back": "reduced urine output or dark urine (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gland secretes thyroid hormone?",
+   "options": [
+    "pancreas",
+    "pituitary only",
+    "thyroid",
+    "adrenal"
+   ],
+   "correctIndex": 2,
+   "back": "thyroid",
+   "explanation": "Thyroid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adrenaline increases heart rate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What organ regulates the body’s hormone levels?",
+   "back": "the hypothalamus and pituitary (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a common cause of kidney stones?",
+   "options": [
+    "iron deficiency",
+    "zinc",
+    "high calcium oxalate concentration",
+    "vitamin A"
+   ],
+   "correctIndex": 2,
+   "back": "high calcium oxalate concentration",
+   "explanation": "Stones.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Drinking enough water reduces stone formation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define osmoregulation.",
+   "back": "control of water and solute balance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “excretion”?",
+   "options": [
+    "movement",
+    "removal of metabolic wastes",
+    "absorption of food",
+    "secretion of hormones only"
+   ],
+   "correctIndex": 1,
+   "back": "removal of metabolic wastes",
+   "explanation": "Excretion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lungs excrete carbon dioxide.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one organ other than kidney involved in excretion.",
+   "back": "skin or lungs (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hormone is released from the posterior pituitary to increase water reabsorption?",
+   "options": [
+    "glucagon",
+    "ADH",
+    "insulin",
+    "adrenaline"
+   ],
+   "correctIndex": 1,
+   "back": "ADH",
+   "explanation": "ADH.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “osmolarity”?",
+   "options": [
+    "temperature of fluid",
+    "pressure of blood",
+    "volume of cells",
+    "concentration of solutes in fluid"
+   ],
+   "correctIndex": 3,
+   "back": "concentration of solutes in fluid",
+   "explanation": "Osmolarity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which kidney region concentrates urine?",
+   "options": [
+    "bladder",
+    "urethra",
+    "glomerulus",
+    "loop of Henle"
+   ],
+   "correctIndex": 3,
+   "back": "loop of Henle",
+   "explanation": "Concentrate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gland releases adrenaline?",
+   "options": [
+    "pituitary only",
+    "adrenal medulla",
+    "thyroid",
+    "pancreas only"
+   ],
+   "correctIndex": 1,
+   "back": "adrenal medulla",
+   "explanation": "Adrenal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Blood glucose is regulated by the pancreas.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kidneys cannot regulate blood pH.",
+   "back": "False",
+   "explanation": "They help regulate pH.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to urine volume when ADH is high?",
+   "back": "urine volume decreases.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a sign of kidney disease.",
+   "back": "protein in urine or swelling (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “homeostatic set point”?",
+   "options": [
+    "normal value the body defends",
+    "disease value",
+    "variable maximum",
+    "random number"
+   ],
+   "correctIndex": 0,
+   "back": "normal value the body defends",
+   "explanation": "Set point.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sweating cools the body through evaporation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one hormone involved in thermoregulation.",
+   "back": "thyroxine or adrenaline (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure filters blood in the kidney?",
+   "options": [
+    "urethra",
+    "glomerulus",
+    "collecting duct",
+    "loop of Henle"
+   ],
+   "correctIndex": 1,
+   "back": "glomerulus",
+   "explanation": "Filter.",
+   "difficulty": "easy"
+  }
+ ]
+}

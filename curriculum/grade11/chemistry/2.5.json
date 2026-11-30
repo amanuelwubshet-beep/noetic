@@ -1,0 +1,557 @@
+{
+ "summary": "Bonding theories explain molecules: valence bond theory describes sigma and pi bonds from orbital overlap; hybridisation (sp, sp², sp³) explains geometry; molecular orbital theory describes bonding and antibonding orbitals.",
+ "keyPoints": [
+  "Sigma (σ) bond: head-on overlap; pi (π) bond: sideways overlap.",
+  "sp³: tetrahedral; sp²: trigonal planar; sp: linear.",
+  "Bond order = (bonding − antibonding)/2.",
+  "MO theory: electrons in molecular orbitals spread over the molecule."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.5 explains bonding theories: valence bond theory with sigma and pi bonds, hybridisation (sp, sp², sp³), and molecular orbital theory."
+  },
+  {
+   "heading": "Hybridisation",
+   "body": "sp³ gives tetrahedral geometry (109.5°); sp² gives trigonal planar (120°); sp gives linear (180°)."
+  },
+  {
+   "heading": "Bond types",
+   "body": "Single: one sigma. Double: sigma plus pi. Triple: sigma plus two pi."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A sigma bond forms by:",
+   "options": [
+    "electron transfer",
+    "metallic sea",
+    "head-on overlap of orbitals",
+    "sideways overlap only"
+   ],
+   "correctIndex": 2,
+   "back": "head-on overlap of orbitals",
+   "explanation": "Sigma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A pi bond forms by:",
+   "options": [
+    "head-on overlap",
+    "ionic attraction",
+    "electron transfer",
+    "sideways overlap of p orbitals"
+   ],
+   "correctIndex": 3,
+   "back": "sideways overlap of p orbitals",
+   "explanation": "Pi.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sp³ hybridisation gives a:",
+   "options": [
+    "bent shape only",
+    "linear shape",
+    "tetrahedral shape",
+    "trigonal planar shape"
+   ],
+   "correctIndex": 2,
+   "back": "tetrahedral shape",
+   "explanation": "sp³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sp² hybridisation gives:",
+   "options": [
+    "tetrahedral geometry",
+    "trigonal planar geometry",
+    "linear geometry",
+    "octahedral geometry"
+   ],
+   "correctIndex": 1,
+   "back": "trigonal planar geometry",
+   "explanation": "sp².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "sp hybridisation gives:",
+   "options": [
+    "linear geometry",
+    "trigonal pyramidal",
+    "tetrahedral geometry",
+    "bent geometry"
+   ],
+   "correctIndex": 0,
+   "back": "linear geometry",
+   "explanation": "sp.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A double bond contains:",
+   "options": [
+    "one sigma and one pi bond",
+    "three sigma bonds",
+    "two pi bonds only",
+    "two sigma bonds"
+   ],
+   "correctIndex": 0,
+   "back": "one sigma and one pi bond",
+   "explanation": "Double.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A triple bond contains:",
+   "options": [
+    "one sigma and two pi bonds",
+    "two sigma bonds",
+    "one pi only",
+    "three sigma bonds"
+   ],
+   "correctIndex": 0,
+   "back": "one sigma and two pi bonds",
+   "explanation": "Triple.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bond order of O₂ in MO theory is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "O₂ double bond.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Hybridisation is:",
+   "options": [
+    "melting of solids",
+    "ionisation",
+    "splitting of atoms",
+    "mixing of atomic orbitals to form equivalent hybrid orbitals"
+   ],
+   "correctIndex": 3,
+   "back": "mixing of atomic orbitals to form equivalent hybrid orbitals",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In ethene (C₂H₄), carbon is:",
+   "options": [
+    "not hybridised",
+    "sp² hybridised",
+    "sp hybridised",
+    "sp³ hybridised"
+   ],
+   "correctIndex": 1,
+   "back": "sp² hybridised",
+   "explanation": "Trigonal planar.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "In ethyne, each carbon is sp hybridised.",
+   "back": "True",
+   "explanation": "Linear.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sigma bonds are generally stronger than pi bonds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibonding orbitals lower the bond strength.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An sp³ carbon has ______ hybrid orbitals.",
+   "back": "four",
+   "explanation": "Count.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A pi bond cannot rotate freely because of ______ overlap.",
+   "back": "sideways",
+   "explanation": "Restriction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The bond in H₂ is a ______ bond.",
+   "back": "sigma",
+   "explanation": "Head-on.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the hybridisation of carbon in methane.",
+   "back": "sp³, four equivalent orbitals forming tetrahedral geometry.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the hybridisation of carbon in CO₂?",
+   "back": "sp.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why pi bonds restrict rotation.",
+   "back": "sideways overlap would break if the atoms rotated.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sigma bond?",
+   "back": "bond from head-on orbital overlap.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pi bond?",
+   "back": "bond from sideways overlap.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is hybridisation?",
+   "back": "mixing of atomic orbitals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bonding orbital”?",
+   "options": [
+    "orbital that lowers energy when occupied",
+    "orbital that raises energy",
+    "empty orbital only",
+    "nuclear orbital"
+   ],
+   "correctIndex": 0,
+   "back": "orbital that lowers energy when occupied",
+   "explanation": "MO.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antibonding orbital”?",
+   "options": [
+    "orbital that lowers energy",
+    "bonding pair",
+    "orbital that raises energy",
+    "ionic orbital"
+   ],
+   "correctIndex": 2,
+   "back": "orbital that raises energy",
+   "explanation": "MO.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "O₂ is paramagnetic according to MO theory.",
+   "back": "True",
+   "explanation": "Two unpaired electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is sp² hybridised at its central atom?",
+   "options": [
+    "CH₄",
+    "NH₃",
+    "H₂O",
+    "BF₃"
+   ],
+   "correctIndex": 3,
+   "back": "BF₃",
+   "explanation": "Trigonal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has sp hybridised central atom?",
+   "options": [
+    "BeCl₂",
+    "BF₃",
+    "CH₄",
+    "H₂O"
+   ],
+   "correctIndex": 0,
+   "back": "BeCl₂",
+   "explanation": "Linear.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Count sigma and pi bonds in CO₂.",
+   "back": "two sigma and two pi.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “resonance”?",
+   "options": [
+    "condensation",
+    "delocalisation described by multiple structures",
+    "melting",
+    "ionisation"
+   ],
+   "correctIndex": 1,
+   "back": "delocalisation described by multiple structures",
+   "explanation": "Resonance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Benzene has delocalised pi electrons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “valence bond theory”?",
+   "options": [
+    "bonds from nuclear fusion",
+    "bonds from gravity",
+    "bonds from magnetism only",
+    "bonds formed from overlap of atomic orbitals"
+   ],
+   "correctIndex": 3,
+   "back": "bonds formed from overlap of atomic orbitals",
+   "explanation": "VB.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why ethene is planar.",
+   "back": "sp² carbons with a pi bond fix the arrangement in a plane.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “orbital overlap”?",
+   "options": [
+    "proton exchange",
+    "loss of electrons",
+    "sharing region between two atoms’ orbitals",
+    "separation of orbitals"
+   ],
+   "correctIndex": 2,
+   "back": "sharing region between two atoms’ orbitals",
+   "explanation": "Overlap.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hybrid orbitals have the same energy within a set.",
+   "back": "True",
+   "explanation": "Equivalent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is bond order?",
+   "back": "half the difference between bonding and antibonding electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the bond order of N₂?",
+   "options": [
+    "0",
+    "2",
+    "3",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "Triple bond.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the H₂ molecule stable?",
+   "back": "two electrons in a bonding orbital lower the energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How many sigma bonds are in ethane (C₂H₆)?",
+   "options": [
+    "1",
+    "7",
+    "6",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "7",
+   "explanation": "6 C–H and 1 C–C.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molecular orbital theory explains paramagnetism in O₂.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sp³ carbon”?",
+   "options": [
+    "carbon with four single bonds and tetrahedral geometry",
+    "carbon with no bonds",
+    "carbon with a double bond",
+    "carbon with a triple bond"
+   ],
+   "correctIndex": 0,
+   "back": "carbon with four single bonds and tetrahedral geometry",
+   "explanation": "sp³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the orbitals involved in a pi bond.",
+   "back": "unhybridised p orbitals overlapping sideways.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hybrid orbital”?",
+   "options": [
+    "orbital formed from mixing atomic orbitals",
+    "orbital with no electrons",
+    "nuclear orbital",
+    "free electron"
+   ],
+   "correctIndex": 0,
+   "back": "orbital formed from mixing atomic orbitals",
+   "explanation": "Hybrid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In ethyne, the carbon hybridisation is:",
+   "options": [
+    "sp³d",
+    "sp",
+    "sp³",
+    "sp²"
+   ],
+   "correctIndex": 1,
+   "back": "sp",
+   "explanation": "Triple bond.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The hybridisation of carbon in methane is:",
+   "options": [
+    "sp³",
+    "sp²",
+    "sp³d²",
+    "sp"
+   ],
+   "correctIndex": 0,
+   "back": "sp³",
+   "explanation": "Four bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How many pi bonds are in CO₂?",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Two double bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has a triple bond?",
+   "options": [
+    "H₂",
+    "O₂",
+    "F₂",
+    "N₂"
+   ],
+   "correctIndex": 3,
+   "back": "N₂",
+   "explanation": "N≡N.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has a double bond?",
+   "options": [
+    "Cl₂",
+    "F₂",
+    "O₂",
+    "H₂"
+   ],
+   "correctIndex": 2,
+   "back": "O₂",
+   "explanation": "O=O.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bonding orbitals hold electron density between nuclei.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "sp² hybridisation gives bond angles of about 120°.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "sp³ hybridised carbon forms ______ bond angles.",
+   "back": "109.5°",
+   "explanation": "Tetrahedral.",
+   "difficulty": "medium"
+  }
+ ]
+}

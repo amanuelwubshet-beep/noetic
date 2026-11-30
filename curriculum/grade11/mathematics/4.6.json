@@ -1,0 +1,507 @@
+{
+ "summary": "Cramer’s rule solves a system AX = B with det A ≠ 0: xᵢ = det(Aᵢ)/det(A), where Aᵢ replaces the i-th column of A by B.",
+ "keyPoints": [
+  "xᵢ = det(Aᵢ)/det A.",
+  "Works when det A ≠ 0.",
+  "Replace column i with the constants."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Cramer's rule solves AX = B when det A ≠ 0. Each unknown is x_i = det A_i / det A, where A_i is A with column i replaced by B. It is quick for small systems but slow for large ones."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Write the coefficient matrix A and compute det A. 2. For each variable, replace its column by the constants and compute the new determinant. 3. Divide each by det A. 4. If det A = 0, use another method."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Solve 2x + y = 5 and x + 3y = 10. det A = 6 − 1 = 5. For x: det [[5, 1], [10, 3]] = 15 − 10 = 5, so x = 1. For y: det [[2, 5], [1, 10]] = 20 − 5 = 15, so y = 3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "For 2x + y = 5 and x − y = 1, det A equals:",
+   "options": [
+    "1",
+    "−1",
+    "−3",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "−3",
+   "explanation": "2(−1)−1·1 = −3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2x + y = 5, x − y = 1 by Cramer’s rule: x equals:",
+   "options": [
+    "5/3",
+    "2",
+    "3",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Replace column 1 with (5,1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Continuing: y equals:",
+   "options": [
+    "−1",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "Replace column 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cramer’s rule requires:",
+   "options": [
+    "det A ≠ 0",
+    "A to be diagonal",
+    "det A = 0",
+    "A to be symmetric"
+   ],
+   "correctIndex": 0,
+   "back": "det A ≠ 0",
+   "explanation": "Condition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule can be used for 3×3 systems.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If det A = 0, Cramer’s rule gives a unique solution.",
+   "back": "False",
+   "explanation": "It does not apply.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In Cramer’s rule, Aᵢ is A with column i replaced by ______.",
+   "back": "B",
+   "explanation": "Method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve x + y = 3, 2x − y = 0 by Cramer’s rule.",
+   "back": "x = 1, y = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 3x + 2y = 8, x − y = −1 by Cramer’s rule.",
+   "back": "x = 6/5, y = 11/5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Cramer’s rule?",
+   "back": "solving linear systems using determinants.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the determinant of the coefficient matrix?",
+   "options": [
+    "numerator in each solution",
+    "sum of constants",
+    "zero",
+    "denominator in each solution"
+   ],
+   "correctIndex": 3,
+   "back": "denominator in each solution",
+   "explanation": "Denominator.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule gives the same solution as elimination.",
+   "back": "True",
+   "explanation": "Yes when det≠0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain when Cramer’s rule fails.",
+   "back": "when det A = 0 (singular system).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2x = 6 and y = 4 by Cramer’s rule for a 2×2 system with rows (2,0),(0,1). x equals:",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "det A = 2, det A₁ = 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule is efficient for large systems.",
+   "back": "False",
+   "explanation": "Gaussian elimination is more efficient.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find x for x + 2y = 4, 3x + 4y = 10 using Cramer’s rule.",
+   "back": "x = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “consistent system with unique solution”?",
+   "options": [
+    "A is zero",
+    "A is diagonal",
+    "det A ≠ 0",
+    "det A = 0"
+   ],
+   "correctIndex": 2,
+   "back": "det A ≠ 0",
+   "explanation": "Unique.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule applies to systems with equal number of equations and unknowns.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find y in the system in the last but one question.",
+   "back": "y = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which determinant appears in the denominator for x?",
+   "options": [
+    "det A",
+    "det A₂",
+    "det B",
+    "det A₁"
+   ],
+   "correctIndex": 0,
+   "back": "det A",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule uses determinants of matrices with a column replaced.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the Cramer solution form for a 3×3 system.",
+   "back": "xᵢ = det(Aᵢ)/det A.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the coefficient matrix?",
+   "back": "matrix of variable coefficients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A homogeneous system with det A ≠ 0 has solution:",
+   "options": [
+    "every vector",
+    "infinitely many",
+    "only the trivial one",
+    "no solution"
+   ],
+   "correctIndex": 2,
+   "back": "only the trivial one",
+   "explanation": "Trivial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule is named after a Swiss mathematician.",
+   "back": "True",
+   "explanation": "Gabriel Cramer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the value of det A for A = [[1,1],[1,−1]]?",
+   "back": "−2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve x + 2y = 5, 3x − y = 1 by Cramer: x equals:",
+   "options": [
+    "7/5",
+    "1",
+    "2",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "det=−7, x=−7/−7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 3x + y = 7, x − y = 1 by Cramer’s rule: x equals:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Solve: 4x=8, x=2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the same system, y equals:",
+   "options": [
+    "2",
+    "−1",
+    "1",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "y=x−1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2x − y = 3, x + y = 3: det A = 3, x equals:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "6/3"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Cramer.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule gives x = det(A₁)/det(A).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve x + y + z = 6, x − y = 0, y − z = 0 (check x = y = z = 2).",
+   "back": "(2, 2, 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For 4x + 2y = 10, 2x + y = 5 the determinant is:",
+   "options": [
+    "0",
+    "−1",
+    "2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Proportional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule fails when det A = 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 5x − 2y = 8, x + y = 1.",
+   "back": "x = 10/7, y = −3/7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In Cramer’s rule, the numerator for x is det of A with first column replaced by:",
+   "options": [
+    "the identity",
+    "zeros",
+    "B",
+    "A’s second column"
+   ],
+   "correctIndex": 2,
+   "back": "B",
+   "explanation": "Replace column.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule can be applied to 3×3 systems with nonzero det.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 2x + 3y = 13, x + y = 5 by Cramer’s rule.",
+   "back": "x = 2, y = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the solution form for 3×3 Cramer?",
+   "options": [
+    "xᵢ = det Aᵢ / det A",
+    "xᵢ = 1",
+    "xᵢ = det Aᵢ",
+    "xᵢ = det A / det Aᵢ"
+   ],
+   "correctIndex": 0,
+   "back": "xᵢ = det Aᵢ / det A",
+   "explanation": "Formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule uses only determinants, not elimination.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve x − y = 2, x + y = 6 by Cramer.",
+   "back": "x = 4, y = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which system has det A = 0?",
+   "options": [
+    "x + y = 1, x − y = 0",
+    "x = 1, y = 2",
+    "3x + 2y = 7, x − y = 1",
+    "x + y = 1, 2x + 2y = 2"
+   ],
+   "correctIndex": 3,
+   "back": "x + y = 1, 2x + 2y = 2",
+   "explanation": "Dependent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule can give a solution in fraction form.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 4x − y = 5, 2x + 3y = 12 (use Cramer).",
+   "back": "x = 27/14, y = 19/7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “coefficient matrix” in Cramer?",
+   "options": [
+    "matrix of constants",
+    "identity",
+    "solution vector",
+    "matrix of variable coefficients"
+   ],
+   "correctIndex": 3,
+   "back": "matrix of variable coefficients",
+   "explanation": "Coefficient.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule is useful for small systems by hand.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a 2×2 system with det = 0 may be inconsistent.",
+   "back": "rows are proportional, leading to no solution or infinitely many.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A system with unique solution has det A:",
+   "options": [
+    "negative only",
+    "nonzero",
+    "equal to 1 always",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "nonzero",
+   "explanation": "Unique.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cramer’s rule is named after Gabriel Cramer.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 3x + 2y = 2, x − 2y = 6.",
+   "back": "x = 2, y = −2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

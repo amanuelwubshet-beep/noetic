@@ -1,0 +1,547 @@
+{
+ "summary": "A change of phase (melting, freezing, boiling, condensation, sublimation) occurs at constant temperature. Heat absorbed or released during a phase change is latent heat, Q = mL (L is specific latent heat).",
+ "keyPoints": [
+  "Melting and boiling absorb heat without temperature change.",
+  "Latent heat Q = mL.",
+  "Specific latent heat of fusion for ice ≈ 3.34×10⁵ J/kg; of vaporisation for water ≈ 2.26×10⁶ J/kg.",
+  "Evaporation cools the surface."
+ ],
+ "details": [
+  {
+   "heading": "Phases of matter and phase change",
+   "body": "Matter exists in solid, liquid and gas phases. A change of phase occurs when energy is added or removed at constant temperature. Melting turns a solid into a liquid, freezing reverses it, vaporisation turns a liquid into a gas, condensation reverses it, and sublimation turns a solid directly into a gas."
+  },
+  {
+   "heading": "Latent heat",
+   "body": "Latent heat is the energy absorbed or released during a phase change without temperature change. Q = mL, where L is the specific latent heat. The latent heat of fusion for ice is about 334 kJ/kg, and the latent heat of vaporisation for water is about 2260 kJ/kg. Vaporisation needs much more energy than melting, because all bonds between molecules must be broken."
+  },
+  {
+   "heading": "Worked example: melting ice",
+   "body": "How much heat is needed to melt 0.5 kg of ice at 0 °C? Q = mL = 0.5 × 334 000 = 167 000 J, or 167 kJ."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes use Q = mcΔT during a phase change. During a phase change, temperature is constant, so ΔT = 0 and the latent heat formula applies instead."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A change of phase occurs at:",
+   "options": [
+    "zero heat",
+    "changing temperature",
+    "constant temperature",
+    "infinite temperature"
+   ],
+   "correctIndex": 2,
+   "back": "constant temperature",
+   "explanation": "Phase change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Melting is the change from:",
+   "options": [
+    "gas to liquid",
+    "liquid to gas",
+    "solid to gas",
+    "solid to liquid"
+   ],
+   "correctIndex": 3,
+   "back": "solid to liquid",
+   "explanation": "Melting.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Boiling is the change from:",
+   "options": [
+    "liquid to gas",
+    "gas to liquid",
+    "gas to solid",
+    "solid to liquid"
+   ],
+   "correctIndex": 0,
+   "back": "liquid to gas",
+   "explanation": "Boiling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Latent heat is:",
+   "options": [
+    "heat lost in a vacuum",
+    "heat absorbed or released during a phase change",
+    "heat from a battery",
+    "heat during temperature rise"
+   ],
+   "correctIndex": 1,
+   "back": "heat absorbed or released during a phase change",
+   "explanation": "Latent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The heat needed to melt 2 kg of ice with L = 3.34×10⁵ J/kg is:",
+   "options": [
+    "3.34×10⁵ J",
+    "6.68×10⁵ J",
+    "2.26×10⁶ J",
+    "1.67×10⁵ J"
+   ],
+   "correctIndex": 1,
+   "back": "6.68×10⁵ J",
+   "explanation": "Q = mL.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Specific latent heat is measured in:",
+   "options": [
+    "J/kg",
+    "J/K",
+    "J/m",
+    "J/s"
+   ],
+   "correctIndex": 0,
+   "back": "J/kg",
+   "explanation": "Units.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Evaporation cools a surface because:",
+   "options": [
+    "heat is added",
+    "the most energetic molecules escape",
+    "the temperature rises",
+    "molecules stop"
+   ],
+   "correctIndex": 1,
+   "back": "the most energetic molecules escape",
+   "explanation": "Energy loss.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Condensation releases:",
+   "options": [
+    "cold",
+    "only light",
+    "no heat",
+    "latent heat"
+   ],
+   "correctIndex": 3,
+   "back": "latent heat",
+   "explanation": "Releases heat.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Freezing is the change from:",
+   "options": [
+    "liquid to solid",
+    "solid to liquid",
+    "solid to gas",
+    "gas to solid"
+   ],
+   "correctIndex": 0,
+   "back": "liquid to solid",
+   "explanation": "Freezing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sublimation is the change from:",
+   "options": [
+    "liquid to gas",
+    "solid to liquid",
+    "gas to liquid",
+    "solid to gas"
+   ],
+   "correctIndex": 3,
+   "back": "solid to gas",
+   "explanation": "Direct.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature stays constant during melting of pure ice.",
+   "back": "True",
+   "explanation": "Latent heat absorbed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Latent heat of vaporisation is usually larger than latent heat of fusion for water.",
+   "back": "True",
+   "explanation": "2.26 MJ/kg vs 0.334 MJ/kg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sweating cools the body because of evaporation.",
+   "back": "True",
+   "explanation": "Latent heat from skin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat absorbed during melting is called latent heat of ______.",
+   "back": "fusion",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat absorbed during boiling is called latent heat of ______.",
+   "back": "vaporisation",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Q = mL gives the heat for a ______ change.",
+   "back": "phase",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How much heat is needed to boil 0.5 kg of water (L = 2.26×10⁶ J/kg)?",
+   "back": "1.13×10⁶ J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why steam burns are more severe than boiling water burns.",
+   "back": "steam releases latent heat on condensing as well as its sensible heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does ice keep drinks cold?",
+   "back": "melting ice absorbs latent heat from the drink.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is melting?",
+   "back": "solid to liquid change at constant temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is latent heat?",
+   "back": "heat that changes phase without changing temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sublimation?",
+   "back": "direct solid to gas change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of freezing?",
+   "options": [
+    "water turning into steam",
+    "water turning into ice",
+    "dry ice vanishing",
+    "ice turning into water"
+   ],
+   "correctIndex": 1,
+   "back": "water turning into ice",
+   "explanation": "Liquid to solid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “boiling point”?",
+   "options": [
+    "temperature of the Sun",
+    "temperature at which vapour pressure equals external pressure",
+    "temperature of space",
+    "temperature of ice"
+   ],
+   "correctIndex": 1,
+   "back": "temperature at which vapour pressure equals external pressure",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pressure can change the boiling point.",
+   "back": "True",
+   "explanation": "Higher pressure raises it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dry ice (solid CO₂) turns to gas without a liquid phase. This is:",
+   "options": [
+    "boiling",
+    "sublimation",
+    "condensation",
+    "melting"
+   ],
+   "correctIndex": 1,
+   "back": "sublimation",
+   "explanation": "Sublimation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "During condensation, the water vapour:",
+   "options": [
+    "gains temperature",
+    "releases heat",
+    "loses mass",
+    "absorbs heat"
+   ],
+   "correctIndex": 1,
+   "back": "releases heat",
+   "explanation": "Exothermic change.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The temperature of boiling water remains constant while it boils.",
+   "back": "True",
+   "explanation": "Latent heat absorbed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the specific latent heat of fusion of ice?",
+   "back": "about 3.34×10⁵ J/kg.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 kg block of ice at 0 °C melts. Heat absorbed is:",
+   "options": [
+    "3.34×10⁴ J",
+    "2.26×10⁶ J",
+    "3.34×10⁵ J",
+    "4200 J"
+   ],
+   "correctIndex": 2,
+   "back": "3.34×10⁵ J",
+   "explanation": "mL.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is specific latent heat?",
+   "back": "heat per unit mass for a phase change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evaporation”?",
+   "options": [
+    "vaporisation at the surface below boiling point",
+    "melting at the top",
+    "freezing",
+    "boiling in a pot"
+   ],
+   "correctIndex": 0,
+   "back": "vaporisation at the surface below boiling point",
+   "explanation": "Surface process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Evaporation depends on surface area.",
+   "back": "True",
+   "explanation": "Larger area evaporates faster.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these increases evaporation?",
+   "options": [
+    "no surface area",
+    "lower temperature and still air",
+    "higher temperature and air movement",
+    "higher humidity only"
+   ],
+   "correctIndex": 2,
+   "back": "higher temperature and air movement",
+   "explanation": "Factors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we use cold water to cool hot food quickly?",
+   "back": "it absorbs heat and warms; this is sensible heat, not latent heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phase”?",
+   "options": [
+    "a state of matter",
+    "a type of wave",
+    "a kind of force",
+    "a unit"
+   ],
+   "correctIndex": 0,
+   "back": "a state of matter",
+   "explanation": "Solid, liquid, gas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A solid can be heated to melt, and then the liquid can be heated to boil.",
+   "back": "True",
+   "explanation": "Standard path.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which latent heat is needed for water vapour at 100 °C to condense back?",
+   "options": [
+    "half always",
+    "double",
+    "same magnitude as boiling latent heat",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "same magnitude as boiling latent heat",
+   "explanation": "Reversible.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a practical use of latent heat in cooling.",
+   "back": "refrigerators using evaporation of refrigerant, or sweating (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct about heating curves for pure substances?",
+   "options": [
+    "flat sections occur during phase changes",
+    "no flat sections",
+    "only at 0 K",
+    "all sections are flat"
+   ],
+   "correctIndex": 0,
+   "back": "flat sections occur during phase changes",
+   "explanation": "Plateau at change.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Freezing releases latent heat.",
+   "back": "True",
+   "explanation": "Heat leaves the liquid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the unit of latent heat?",
+   "back": "joule per kilogram.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vapour”?",
+   "options": [
+    "gas below its boiling point",
+    "plasma only",
+    "liquid",
+    "solid"
+   ],
+   "correctIndex": 0,
+   "back": "gas below its boiling point",
+   "explanation": "Vapour definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The melting point of pure ice at standard pressure is:",
+   "options": [
+    "0 °C",
+    "50 °C",
+    "100 °C",
+    "−100 °C"
+   ],
+   "correctIndex": 0,
+   "back": "0 °C",
+   "explanation": "Melting point.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How much heat is absorbed when 0.5 kg of ice melts (L=3.34e5)?",
+   "options": [
+    "1.67×10⁴ J",
+    "3.34×10⁵ J",
+    "1.67×10⁵ J",
+    "6.68×10⁵ J"
+   ],
+   "correctIndex": 2,
+   "back": "1.67×10⁵ J",
+   "explanation": "Q = mL.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process releases heat in a refrigerator condenser?",
+   "options": [
+    "sublimation of dry ice",
+    "condensation of refrigerant",
+    "evaporation of refrigerant",
+    "melting ice"
+   ],
+   "correctIndex": 1,
+   "back": "condensation of refrigerant",
+   "explanation": "Condenser releases heat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Latent heat changes temperature of the substance.",
+   "back": "False",
+   "explanation": "It changes phase at constant temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water boils at 100 °C at standard atmospheric pressure.",
+   "back": "True",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The phase change from gas to liquid is called ______.",
+   "back": "condensation",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the change from liquid to solid.",
+   "back": "freezing.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "summary": "The inverse of a square matrix A is A⁻¹ with AA⁻¹ = A⁻¹A = I. For a 2×2 matrix [[a,b],[c,d]], A⁻¹ = (1/(ad−bc))[[d,−b],[−c,a]] when ad−bc ≠ 0.",
+ "keyPoints": [
+  "A⁻¹ exists iff det(A) ≠ 0.",
+  "2×2 inverse formula.",
+  "Inverse can be found by row reduction of [A | I]."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A square matrix A has an inverse A⁻¹ when A·A⁻¹ = A⁻¹·A = I. An inverse exists only when the determinant is non-zero (for order 2, ad − bc ≠ 0). For a 2 × 2 matrix [[a, b], [c, d]], the inverse is (1/(ad − bc))·[[d, −b], [−c, a]]."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Order 2: compute the determinant, swap the diagonal entries, negate the off-diagonal entries, and divide by the determinant. Order 3 or larger: row reduce [A | I] to [I | A⁻¹]. Check by multiplying A by the result."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For A = [[2, 1], [5, 3]], det = 6 − 5 = 1. A⁻¹ = (1/1)·[[3, −1], [−5, 2]] = [[3, −1], [−5, 2]]. Check: A·A⁻¹ = [[6 − 5, −2 + 2], [15 − 15, −5 + 6]] = I."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The inverse of [[2,0],[0,4]] is:",
+   "options": [
+    "[[1/4,0],[0,1/2]]",
+    "[[4,0],[0,2]]",
+    "[[2,0],[0,4]]",
+    "[[1/2,0],[0,1/4]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[1/2,0],[0,1/4]]",
+   "explanation": "Reciprocal diagonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = [[1,2],[3,4]], det(A) equals:",
+   "options": [
+    "10",
+    "−2",
+    "−10",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "−2",
+   "explanation": "1·4−2·3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ exists for A = [[1,2],[2,4]]?",
+   "options": [
+    "no, det = 0",
+    "always",
+    "yes",
+    "only if identity"
+   ],
+   "correctIndex": 0,
+   "back": "no, det = 0",
+   "explanation": "Singular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of [[1,2],[3,4]] is:",
+   "options": [
+    "[[4,−2],[−3,1]]",
+    "[[−2,1],[1.5,−0.5]]",
+    "[[0,1],[1,0]]",
+    "[[1,3],[2,4]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[−2,1],[1.5,−0.5]]",
+   "explanation": "(1/−2)[[4,−2],[−3,1]].",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "(AB)⁻¹ equals:",
+   "options": [
+    "(A⁻¹)(B⁻¹)ᵀ",
+    "A⁻¹B⁻¹",
+    "B⁻¹A⁻¹",
+    "AB"
+   ],
+   "correctIndex": 2,
+   "back": "B⁻¹A⁻¹",
+   "explanation": "Reverse order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "If A has an inverse, then A⁻¹A = I.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of the identity matrix is zero.",
+   "back": "False",
+   "explanation": "It is the identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The determinant of A must be ______ for A⁻¹ to exist.",
+   "back": "nonzero",
+   "explanation": "Condition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inverse of [[3,1],[5,2]].",
+   "back": "[[2,−1],[−5,3]] (det=1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Check that [[2,1],[1,1]] times its claimed inverse [[1,−1],[−1,2]] gives I.",
+   "back": "[[2−1, −2+2],[1−1, −1+2]] = I (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a singular matrix?",
+   "back": "a square matrix with no inverse.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve AX = B using inverse: X equals:",
+   "options": [
+    "B A",
+    "BA⁻¹",
+    "A⁻¹B",
+    "A B⁻¹"
+   ],
+   "correctIndex": 2,
+   "back": "A⁻¹B",
+   "explanation": "Left multiply.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix inverse is unique when it exists.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inverse of diag(1,2,4).",
+   "back": "diag(1, 1/2, 1/4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(A⁻¹)⁻¹ equals:",
+   "options": [
+    "A⁻¹",
+    "A",
+    "0",
+    "I"
+   ],
+   "correctIndex": 1,
+   "back": "A",
+   "explanation": "Involution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(Aᵀ)⁻¹ = (A⁻¹)ᵀ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "For A = [[4,7],[2,6]], find det(A).",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT an invertible matrix?",
+   "options": [
+    "[[1,2],[2,4]]",
+    "[[1,2],[3,5]]",
+    "I",
+    "[[2,1],[1,1]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[1,2],[2,4]]",
+   "explanation": "det=0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A matrix with a zero row has no inverse.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve [[1,2],[3,4]]·X = [[5],[6]] using the inverse.",
+   "back": "X = [[−4],[4.5]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the adjugate of a 2×2 matrix?",
+   "back": "the matrix [[d,−b],[−c,a]].",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “invertible matrix”?",
+   "options": [
+    "rectangular matrix",
+    "matrix with one row",
+    "square matrix with nonzero determinant",
+    "matrix with zero entries"
+   ],
+   "correctIndex": 2,
+   "back": "square matrix with nonzero determinant",
+   "explanation": "Invertible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diagonal matrices with nonzero diagonal are invertible.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[3,0],[0,3]] equals:",
+   "options": [
+    "6",
+    "0",
+    "3",
+    "9"
+   ],
+   "correctIndex": 3,
+   "back": "9",
+   "explanation": "Product of diagonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of an invertible diagonal matrix is diagonal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ if A = [[1,0],[0,−1]].",
+   "back": "A⁻¹ = A = [[1,0],[0,−1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of [[5,0],[0,2]] is:",
+   "options": [
+    "[[2,0],[0,5]]",
+    "[[1/5,0],[0,1/2]]",
+    "[[0,1/5],[1/2,0]]",
+    "[[5,0],[0,2]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[1/5,0],[0,1/2]]",
+   "explanation": "Diagonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,3],[2,6]] equals:",
+   "options": [
+    "0",
+    "6",
+    "12",
+    "−6"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Singular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of [[0,1],[1,0]] is:",
+   "options": [
+    "[[1,0],[0,0]]",
+    "−I",
+    "[[0,1],[1,0]]",
+    "I"
+   ],
+   "correctIndex": 2,
+   "back": "[[0,1],[1,0]]",
+   "explanation": "Self-inverse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A⁻¹ = [[2,1],[1,1]], then A is:",
+   "options": [
+    "[[2,1],[1,1]]",
+    "[[1,−1],[−1,2]]",
+    "I",
+    "[[1,1],[1,2]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[1,−1],[−1,2]]",
+   "explanation": "Inverse of inverse.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "If A is invertible then det(A) ≠ 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every 2×2 matrix with det = 1 is invertible with inverse equal to itself.",
+   "back": "False",
+   "explanation": "Only special cases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A⁻¹ exists iff det(A) is ______.",
+   "back": "nonzero",
+   "explanation": "Condition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[2,5],[1,3]].",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the inverse of [[2,5],[1,3]].",
+   "back": "[[3,−5],[−1,2]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the identity matrix?",
+   "back": "matrix with 1s on diagonal and 0 elsewhere.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If AX = I then X equals:",
+   "options": [
+    "0",
+    "A",
+    "I",
+    "A⁻¹"
+   ],
+   "correctIndex": 3,
+   "back": "A⁻¹",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A⁻¹ is unique.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve for X: 2X = [[4,0],[0,6]].",
+   "back": "X = [[2,0],[0,3]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(3A)⁻¹ equals:",
+   "options": [
+    "3A⁻¹",
+    "A⁻¹·3",
+    "(1/3)A⁻¹",
+    "A⁻¹/9"
+   ],
+   "correctIndex": 2,
+   "back": "(1/3)A⁻¹",
+   "explanation": "Scale.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverses of triangular matrices are triangular.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det and inverse of [[1,1],[0,1]].",
+   "back": "det = 1; inverse [[1,−1],[0,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is singular?",
+   "options": [
+    "[[1,0],[0,1]]",
+    "[[1,2],[3,4]]",
+    "[[2,4],[1,2]]",
+    "[[3,1],[2,1]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[2,4],[1,2]]",
+   "explanation": "Proportional rows.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A singular matrix has no inverse.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve [[1,2],[3,4]]·X = I.",
+   "back": "X = [[−2,1],[1.5,−0.5]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property holds for invertible A and B?",
+   "options": [
+    "(AB)⁻¹ = B⁻¹A⁻¹",
+    "(AB)⁻¹ = AB",
+    "(AB)⁻¹ = A⁻¹B⁻¹",
+    "(AB)⁻¹ = I"
+   ],
+   "correctIndex": 0,
+   "back": "(AB)⁻¹ = B⁻¹A⁻¹",
+   "explanation": "Reverse order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of the transpose is the transpose of the inverse.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a matrix with two equal rows is singular.",
+   "back": "its determinant is zero, so no inverse.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-singular matrix”?",
+   "options": [
+    "rectangular matrix",
+    "zero matrix",
+    "zero determinant",
+    "matrix with nonzero determinant"
+   ],
+   "correctIndex": 3,
+   "back": "matrix with nonzero determinant",
+   "explanation": "Non-singular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Row operations can be used to find inverses via [A | I].",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

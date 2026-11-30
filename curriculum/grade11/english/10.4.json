@@ -1,0 +1,531 @@
+{
+ "summary": "Vocabulary of artificial intelligence: learners learn words such as algorithm, data, automation, robot, machine learning and neural network, and form word families.",
+ "keyPoints": [
+  "Automate, automation, automatic.",
+  "Predict, prediction, predictable.",
+  "Analyse, analysis, analyst."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 10D covers AI vocabulary: algorithm, data, automation, neural network, robot, sensor and prototype, with word families and collocations."
+  },
+  {
+   "heading": "Word families",
+   "body": "Automate, automation, automatic; predict, prediction, predictable; analyse, analysis, analyst."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The noun of “automate” is:",
+   "options": [
+    "automation",
+    "automator only",
+    "automatism only",
+    "automating"
+   ],
+   "correctIndex": 0,
+   "back": "automation",
+   "explanation": "Noun.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The adjective of “predict” is:",
+   "options": [
+    "predictable",
+    "prediction",
+    "predicts",
+    "predicter"
+   ],
+   "correctIndex": 0,
+   "back": "predictable",
+   "explanation": "Adjective.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The noun of “analyse” is:",
+   "options": [
+    "analyst only",
+    "analyzing",
+    "analysis",
+    "analysed"
+   ],
+   "correctIndex": 2,
+   "back": "analysis",
+   "explanation": "Noun.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A “neural network” is:",
+   "options": [
+    "a fishing net",
+    "a type of road",
+    "a computer virus",
+    "a model inspired by brain structure"
+   ],
+   "correctIndex": 3,
+   "back": "a model inspired by brain structure",
+   "explanation": "Neural network.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“Robot” refers to:",
+   "options": [
+    "a fruit",
+    "a cloud",
+    "a plant",
+    "a machine that performs tasks"
+   ],
+   "correctIndex": 3,
+   "back": "a machine that performs tasks",
+   "explanation": "Robot.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Automatic” is related to “automation”.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Algorithm” is a word from computing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is a set of rules for solving a problem.",
+   "back": "algorithm",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use “predict” in a sentence about AI.",
+   "back": "AI can predict weather patterns more accurately (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one word family member of “robot”.",
+   "back": "robotics (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a neural network?",
+   "back": "a model of connected units inspired by brain neurons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “training data”?",
+   "options": [
+    "data used to teach a model",
+    "data hidden from models",
+    "data about colours",
+    "data destroyed after use"
+   ],
+   "correctIndex": 0,
+   "back": "data used to teach a model",
+   "explanation": "Training data.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Training data affects what a model learns.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pattern recognition”?",
+   "options": [
+    "writing poems",
+    "drawing pictures",
+    "identifying regularities in data",
+    "reading novels"
+   ],
+   "correctIndex": 2,
+   "back": "identifying regularities in data",
+   "explanation": "Pattern.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a collocation with “artificial”.",
+   "back": "artificial intelligence (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a collocation?",
+   "back": "words that commonly combine.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensor”?",
+   "options": [
+    "type of cloth",
+    "type of food",
+    "device detecting physical conditions",
+    "type of tree"
+   ],
+   "correctIndex": 2,
+   "back": "device detecting physical conditions",
+   "explanation": "Sensor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sensors provide data to AI systems.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “prototype”?",
+   "options": [
+    "final product sold",
+    "early model of a product",
+    "old machine",
+    "broken device"
+   ],
+   "correctIndex": 1,
+   "back": "early model of a product",
+   "explanation": "Prototype.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a synonym of “machine”.",
+   "back": "device (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a device?",
+   "back": "a tool or machine for a purpose.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prefix “un-” usually means:",
+   "options": [
+    "again",
+    "not",
+    "after",
+    "before"
+   ],
+   "correctIndex": 1,
+   "back": "not",
+   "explanation": "Prefix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prefix “re-” usually means:",
+   "options": [
+    "under",
+    "not",
+    "again",
+    "before"
+   ],
+   "correctIndex": 2,
+   "back": "again",
+   "explanation": "Prefix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A prefix “pre-” usually means:",
+   "options": [
+    "after",
+    "before",
+    "again",
+    "against"
+   ],
+   "correctIndex": 1,
+   "back": "before",
+   "explanation": "Prefix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A suffix “-ful” usually means:",
+   "options": [
+    "again",
+    "without",
+    "full of",
+    "before"
+   ],
+   "correctIndex": 2,
+   "back": "full of",
+   "explanation": "Suffix.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A suffix “-less” usually means:",
+   "options": [
+    "before",
+    "without",
+    "full of",
+    "again"
+   ],
+   "correctIndex": 1,
+   "back": "without",
+   "explanation": "Suffix.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A synonym of “important” is:",
+   "options": [
+    "silly",
+    "significant",
+    "minor",
+    "trivial"
+   ],
+   "correctIndex": 1,
+   "back": "significant",
+   "explanation": "Synonym.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An antonym of “increase” is:",
+   "options": [
+    "rise",
+    "grow",
+    "decrease",
+    "expand"
+   ],
+   "correctIndex": 2,
+   "back": "decrease",
+   "explanation": "Antonym.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An antonym of “early” is:",
+   "options": [
+    "morning",
+    "quick",
+    "late",
+    "soon"
+   ],
+   "correctIndex": 2,
+   "back": "late",
+   "explanation": "Antonym.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Prefixes can change the meaning of a word.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Suffixes never change the part of speech.",
+   "back": "False",
+   "explanation": "They often do.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The noun of “decide” is “______”.",
+   "back": "decision",
+   "explanation": "Word form.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The adjective of “nature” is “______”.",
+   "back": "natural",
+   "explanation": "Word form.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Form an adjective from “danger”.",
+   "back": "dangerous.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the verb form of “strength”.",
+   "back": "strengthen.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an antonym?",
+   "back": "a word with opposite meaning.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a synonym?",
+   "back": "a word with a similar meaning.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “homonym”?",
+   "options": [
+    "word with no meaning",
+    "word with same spelling but different meaning",
+    "word with opposite meaning",
+    "word from another language"
+   ],
+   "correctIndex": 1,
+   "back": "word with same spelling but different meaning",
+   "explanation": "Homonym.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "“Bank” can mean a riverside or a financial institution.",
+   "back": "True",
+   "explanation": "Yes, a homonym.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “idiomatic expression”?",
+   "options": [
+    "code word",
+    "phrase with non-literal meaning",
+    "plain literal sentence",
+    "mathematical formula"
+   ],
+   "correctIndex": 1,
+   "back": "phrase with non-literal meaning",
+   "explanation": "Idiom.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does “to break the ice” mean?",
+   "back": "to start a conversation in a friendly way.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “formal vocabulary”?",
+   "options": [
+    "slang",
+    "street talk",
+    "text messages",
+    "words suited to academic writing"
+   ],
+   "correctIndex": 3,
+   "back": "words suited to academic writing",
+   "explanation": "Formal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Slang is usually inappropriate in academic writing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “word origin”?",
+   "options": [
+    "its shape",
+    "where a word comes from",
+    "its length",
+    "its colour"
+   ],
+   "correctIndex": 1,
+   "back": "where a word comes from",
+   "explanation": "Etymology.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one common root meaning “write”.",
+   "back": "scrib- or graph- (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a root word?",
+   "back": "the base part of a word.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lexical set”?",
+   "options": [
+    "group of words related in meaning",
+    "group of numbers",
+    "group of colours",
+    "group of letters"
+   ],
+   "correctIndex": 0,
+   "back": "group of words related in meaning",
+   "explanation": "Lexical set.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learning words in sets helps memory.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vocabulary notebook”?",
+   "options": [
+    "list of places",
+    "shopping list",
+    "diary of events",
+    "record of new words with meanings and examples"
+   ],
+   "correctIndex": 3,
+   "back": "record of new words with meanings and examples",
+   "explanation": "Notebook.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one benefit of keeping a vocabulary notebook.",
+   "back": "it helps revision and retention.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,528 @@
+{
+ "summary": "Matrix addition and scalar multiplication are done entry by entry for matrices of the same size. Matrix multiplication: (AB)ᵢⱼ = Σₖ aᵢₖ bₖⱼ, defined when columns of A equal rows of B.",
+ "keyPoints": [
+  "Add: same size, add corresponding entries.",
+  "Scalar: k·A multiplies every entry by k.",
+  "AB defined when A is m×n and B is n×p, result m×p."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Matrices of the same size can be added and subtracted element by element. A matrix can be multiplied by a scalar by multiplying every element. Two matrices A (m × n) and B (n × p) can be multiplied, giving an m × p matrix, where each entry is the dot product of a row of A and a column of B."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Addition: check sizes match, add corresponding entries. Scalar multiplication: multiply every entry. Multiplication: the number of columns of the first matrix must equal the number of rows of the second. Entry (i, j) = sum of products of row i of A with column j of B. Matrix multiplication is generally not commutative."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Let A = [[1, 2], [3, 4]] and B = [[0, 1], [5, 6]]. Then AB = [[1·0 + 2·5, 1·1 + 2·6], [3·0 + 4·5, 3·1 + 4·6]] = [[10, 13], [20, 27]]."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "[[1,2],[3,4]] + [[5,6],[7,8]] equals:",
+   "options": [
+    "[[1,2],[3,4]]",
+    "[[6,8],[9,12]]",
+    "[[5,12],[21,32]]",
+    "[[6,8],[10,12]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[6,8],[10,12]]",
+   "explanation": "Add entries.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "3·[[1,2],[0,−1]] equals:",
+   "options": [
+    "[[3,6],[0,−3]]",
+    "[[4,5],[3,2]]",
+    "[[3,2],[0,−1]]",
+    "[[1,2],[0,−1]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[3,6],[0,−3]]",
+   "explanation": "Scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A is 2×3 and B is 3×2. The product AB is:",
+   "options": [
+    "3×3",
+    "2×2",
+    "2×3",
+    "3×2"
+   ],
+   "correctIndex": 1,
+   "back": "2×2",
+   "explanation": "Outer sizes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A is 2×3 and B is 2×2. AB is:",
+   "options": [
+    "2×3",
+    "undefined",
+    "2×2",
+    "3×2"
+   ],
+   "correctIndex": 1,
+   "back": "undefined",
+   "explanation": "Columns of A ≠ rows of B.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "[[1,2]]·[[3],[4]] equals:",
+   "options": [
+    "[[12]]",
+    "[[3,8]]",
+    "[[7]]",
+    "[[11]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[11]]",
+   "explanation": "1·3+2·4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "[[1,0],[0,1]]·[[2,3],[4,5]] equals:",
+   "options": [
+    "[[2,0],[0,5]]",
+    "[[1,1],[1,1]]",
+    "[[0,0],[0,0]]",
+    "[[2,3],[4,5]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[2,3],[4,5]]",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix multiplication is commutative in general.",
+   "back": "False",
+   "explanation": "AB ≠ BA usually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix addition is commutative.",
+   "back": "True",
+   "explanation": "A + B = B + A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Matrix addition requires the matrices to have the same ______.",
+   "back": "size",
+   "explanation": "Rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute [[2,1],[0,3]]·[[1,4],[2,5]].",
+   "back": "[[4,13],[6,15]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute [[1,2],[3,4]] − [[4,3],[2,1]].",
+   "back": "[[−3,−1],[1,3]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is scalar multiplication?",
+   "back": "multiplying each entry by a number.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(A+B)+C equals A+(B+C) because addition is:",
+   "options": [
+    "not defined",
+    "commutative only",
+    "distributive only",
+    "associative"
+   ],
+   "correctIndex": 3,
+   "back": "associative",
+   "explanation": "Associative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The product of a 3×1 and a 1×3 matrix is 3×3.",
+   "back": "True",
+   "explanation": "Outer product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute 2·[[1,−1]] + [[3,0]].",
+   "back": "[[5,−2]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2×3)(3×4) gives a result of size:",
+   "options": [
+    "2×4",
+    "4×2",
+    "2×3",
+    "3×3"
+   ],
+   "correctIndex": 0,
+   "back": "2×4",
+   "explanation": "Outer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Zero matrix is additive identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the additive inverse of [[1,−2],[3,0]].",
+   "back": "[[−1,2],[−3,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A = [[1,2],[3,4]], then A·I equals:",
+   "options": [
+    "A",
+    "0",
+    "2A",
+    "I"
+   ],
+   "correctIndex": 0,
+   "back": "A",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(kA)B = k(AB) for scalar k.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the product of [[2],[3]] and [[4,5]].",
+   "back": "[[8,10],[12,15]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which operation needs equal sizes?",
+   "options": [
+    "scalar multiplication",
+    "addition",
+    "transpose",
+    "multiplication"
+   ],
+   "correctIndex": 1,
+   "back": "addition",
+   "explanation": "Addition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an outer product?",
+   "back": "product of a column and a row giving a matrix.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A·0 equals:",
+   "options": [
+    "A",
+    "I",
+    "zero matrix of same size as A·0 (0 matrix)",
+    "−A"
+   ],
+   "correctIndex": 2,
+   "back": "zero matrix of same size as A·0 (0 matrix)",
+   "explanation": "Zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A matrix can be multiplied by itself only if square.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute [[1,1],[0,1]]² .",
+   "back": "[[1,2],[0,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "[[1,0],[2,3]] + [[−1,5],[0,1]] equals:",
+   "options": [
+    "[[0,5],[0,4]]",
+    "[[0,5],[2,4]]",
+    "[[0,0],[2,4]]",
+    "[[2,5],[2,4]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[0,5],[2,4]]",
+   "explanation": "Entrywise.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "2·[[3],[−4]] equals:",
+   "options": [
+    "[[6],[−8]]",
+    "[[6],[4]]",
+    "[[5],[−2]]",
+    "[[3],[−4]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[6],[−8]]",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "[[1,2],[3,4]]·[[0,1],[1,0]] equals:",
+   "options": [
+    "[[1,0],[0,1]]",
+    "[[2,1],[4,3]]",
+    "[[0,1],[1,0]]",
+    "[[1,2],[3,4]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[2,1],[4,3]]",
+   "explanation": "Column swap.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "[[2,0],[0,2]]·[[1,3],[2,4]] equals:",
+   "options": [
+    "[[2,6],[4,8]]",
+    "[[3,7],[2,6]]",
+    "[[4,6],[8,6]]",
+    "[[1,3],[2,4]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[2,6],[4,8]]",
+   "explanation": "Scalar 2 times.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(A + B) with A = [[1]], B = [[2]] equals:",
+   "options": [
+    "[[4]]",
+    "[[1]]",
+    "[[3]]",
+    "[[2]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[3]]",
+   "explanation": "Scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Subtraction of matrices is defined for equal sizes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "AB can be defined when BA is not.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute [[1,2]]·[[1],[2]] and [[1],[2]]·[[1,2]].",
+   "back": "[[5]] and [[1,2],[2,4]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute 3·[[1,−2],[0,4]] − [[1,1],[1,1]].",
+   "back": "[[2,−7],[−1,11]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an associative operation?",
+   "back": "grouping does not change result.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property holds for matrix multiplication?",
+   "options": [
+    "associativity",
+    "always cancellation",
+    "always invertibility",
+    "commutativity"
+   ],
+   "correctIndex": 0,
+   "back": "associativity",
+   "explanation": "Associative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "If AB = 0, A or B must be zero.",
+   "back": "False",
+   "explanation": "Not necessarily.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give 2×2 nonzero A,B with AB = 0.",
+   "back": "A=[[1,0],[0,0]], B=[[0,0],[0,1]] (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Scalar multiplication distributes over addition: k(A+B) equals:",
+   "options": [
+    "k + A + B",
+    "A + kB",
+    "kA·kB",
+    "kA + kB"
+   ],
+   "correctIndex": 3,
+   "back": "kA + kB",
+   "explanation": "Distribution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "k(AB) = (kA)B.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute (1 2)·[[3 4],[5 6]] as row times matrix.",
+   "back": "[13 16].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the 2×2 product [[1,1],[0,1]]·[[1,0],[1,1]]?",
+   "options": [
+    "[[1,1],[1,1]]",
+    "[[0,1],[1,0]]",
+    "[[2,1],[1,1]]",
+    "[[2,0],[0,2]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[2,1],[1,1]]",
+   "explanation": "Compute.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a zero matrix to A leaves A unchanged.",
+   "back": "True",
+   "explanation": "Identity for addition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the additive inverse of [[5,−1]]?",
+   "options": [
+    "[[−5,1]]",
+    "[[−5,−1]]",
+    "[[1,5]]",
+    "[[5,1]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[−5,1]]",
+   "explanation": "Negate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute A·A for A = [[0,1],[0,0]].",
+   "back": "the zero matrix [[0,0],[0,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “idempotent matrix”?",
+   "options": [
+    "A² = A",
+    "A = Aᵀ",
+    "A² = 0",
+    "A = −A"
+   ],
+   "correctIndex": 0,
+   "back": "A² = A",
+   "explanation": "Idempotent.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix multiplication respects the order of factors.",
+   "back": "True",
+   "explanation": "Non-commutative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute 2A − B for A = [[1,0],[0,1]], B = [[2,0],[0,2]].",
+   "back": "[[0,0],[0,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2×2)·(2×2) produces a matrix of size:",
+   "options": [
+    "2×2",
+    "4×4",
+    "2×4",
+    "1×1"
+   ],
+   "correctIndex": 0,
+   "back": "2×2",
+   "explanation": "Outer.",
+   "difficulty": "easy"
+  }
+ ]
+}

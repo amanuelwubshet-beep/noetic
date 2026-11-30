@@ -1,0 +1,515 @@
+{
+ "summary": "Physics continues to advance: recent discoveries include exoplanets, black hole images, particle physics and gravitational waves. Section 1.5 describes the current status of physics.",
+ "keyPoints": [
+  "Recent discoveries include exoplanets, black hole images and gravitational waves.",
+  "Particle accelerators study high-energy physics.",
+  "Physics continues to develop new technologies."
+ ],
+ "details": [
+  {
+   "heading": "The current status of physics",
+   "body": "Physics today is both mature and open. Classical mechanics, electromagnetism, thermodynamics and quantum mechanics describe a wide range of phenomena with great precision. Yet many questions remain. Physicists are searching for the nature of dark matter and dark energy, for a unified theory that combines gravity with quantum mechanics, and for practical materials such as high-temperature superconductors.\n\nThe field is also changing through computing, with simulations and data analysis handling problems that were once impossible to solve by hand."
+  },
+  {
+   "heading": "Recent achievements",
+   "body": "Recent decades have brought major achievements. The discovery of the Higgs boson in 2012 confirmed a key part of the particle physics model. Gravitational waves were first detected in 2015, opening a new way to observe the universe. Quantum computers have been built that can perform specific calculations in ways that classical computers cannot. Solar cells and batteries have become cheaper and more efficient, supporting cleaner energy.\n\nThese achievements show that basic research and practical technology often grow together."
+  },
+  {
+   "heading": "Open problems",
+   "body": "Several questions remain open. What makes up most of the mass of galaxies? Why is the expansion of the universe accelerating? How can quantum effects be reconciled with gravity? How can energy be stored at large scale? Each question invites students to think about physics as a living subject rather than a finished list of facts.\n\nAnswering them will require new instruments, new theories and collaborations across countries."
+  },
+  {
+   "heading": "Worked example: reading a physics news report",
+   "body": "Suppose a news report claims that a new material is a room-temperature superconductor. Step 1: identify the claim, which is zero electrical resistance at about 20 °C. Step 2: check whether independent groups have reproduced the result. Step 3: look for measurements showing both zero resistance and expulsion of magnetic fields. Step 4: consider whether the claim fits existing theory. A claim supported by replication and several measurements deserves more confidence than a single report."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Some people think physics is finished. Others think every new claim overturns established physics. Both views are mistaken. Established laws are very well tested and are rarely overturned in their domains of validity. New discoveries usually extend or refine existing knowledge."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which is a recent discovery in physics?",
+   "options": [
+    "the wheel",
+    "the printing press",
+    "the alphabet",
+    "gravitational waves"
+   ],
+   "correctIndex": 3,
+   "back": "gravitational waves",
+   "explanation": "Gravitational waves were detected in recent decades.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Particle accelerators are used to study:",
+   "options": [
+    "handwriting",
+    "high-energy physics",
+    "ordinary weather",
+    "cooking"
+   ],
+   "correctIndex": 1,
+   "back": "high-energy physics",
+   "explanation": "Accelerators study particles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An image of a black hole shows:",
+   "options": [
+    "a flat plain",
+    "a cloud of paper",
+    "a dark region surrounded by light",
+    "a forest"
+   ],
+   "correctIndex": 2,
+   "back": "a dark region surrounded by light",
+   "explanation": "Black hole images show shadows.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exoplanets are planets that:",
+   "options": [
+    "are inside the Sun",
+    "orbit stars other than the Sun",
+    "are made of water only",
+    "orbit the Moon"
+   ],
+   "correctIndex": 1,
+   "back": "orbit stars other than the Sun",
+   "explanation": "Exoplanets orbit other stars.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gravitational waves are caused by:",
+   "options": [
+    "accelerating massive objects",
+    "colours",
+    "still water",
+    "shadows"
+   ],
+   "correctIndex": 0,
+   "back": "accelerating massive objects",
+   "explanation": "Massive accelerating objects produce them.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Current physics research includes:",
+   "options": [
+    "only tailoring",
+    "only farming",
+    "only music",
+    "quantum technologies and space exploration"
+   ],
+   "correctIndex": 3,
+   "back": "quantum technologies and space exploration",
+   "explanation": "Active fields include quantum and space.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics continues to make new discoveries.",
+   "back": "True",
+   "explanation": "Research is ongoing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics has finished all its research.",
+   "back": "False",
+   "explanation": "Many open questions remain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gravitational waves were detected experimentally.",
+   "back": "True",
+   "explanation": "Detected by large instruments.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Large-scale structures in the universe can be studied using gravitational ______.",
+   "back": "waves",
+   "explanation": "Gravitational waves.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "High-energy physics uses particle ______.",
+   "back": "accelerators",
+   "explanation": "Accelerators.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one recent discovery in physics.",
+   "back": "exoplanets, gravitational waves, black hole images (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is high-energy physics important?",
+   "back": "it studies the fundamental particles and forces of nature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an exoplanet?",
+   "back": "a planet orbiting a star other than the Sun.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a particle accelerator?",
+   "back": "a machine that speeds particles to high energies.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “current status”?",
+   "options": [
+    "the present state of knowledge",
+    "a rumour",
+    "the past history",
+    "a future prediction only"
+   ],
+   "correctIndex": 0,
+   "back": "the present state of knowledge",
+   "explanation": "Status is present.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field studies the smallest particles of matter?",
+   "options": [
+    "botany",
+    "geography",
+    "music",
+    "particle physics"
+   ],
+   "correctIndex": 3,
+   "back": "particle physics",
+   "explanation": "Particle physics studies them.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Space telescopes help physicists study distant objects.",
+   "back": "True",
+   "explanation": "They observe distant objects.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why new technology drives physics.",
+   "back": "instruments and computers enable new measurements and discoveries.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is quantum physics?",
+   "back": "the physics of very small particles and energy levels.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “discovery”?",
+   "options": [
+    "finding something new",
+    "forgetting something",
+    "repeating old work",
+    "hiding knowledge"
+   ],
+   "correctIndex": 0,
+   "back": "finding something new",
+   "explanation": "Discovery is finding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A recent development in renewable energy uses:",
+   "options": [
+    "candles",
+    "solar cells",
+    "coal stoves",
+    "wood fire only"
+   ],
+   "correctIndex": 1,
+   "back": "solar cells",
+   "explanation": "Solar cells convert sunlight.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics research is only done in old libraries.",
+   "back": "False",
+   "explanation": "Research uses modern facilities.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason physics research is useful to society.",
+   "back": "it leads to technology in health, communication and energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a black hole?",
+   "back": "a region where gravity is so strong that light cannot escape.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gravity”?",
+   "options": [
+    "a sound",
+    "a smell",
+    "a colour",
+    "a force of attraction between masses"
+   ],
+   "correctIndex": 3,
+   "back": "a force of attraction between masses",
+   "explanation": "Gravity attracts masses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gravitational waves travel through space.",
+   "back": "True",
+   "explanation": "They propagate through space-time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Physics research can be done in national and international ______.",
+   "back": "laboratories",
+   "explanation": "Research facilities.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one open question in physics.",
+   "back": "e.g. the nature of dark matter or unified theory (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is dark matter?",
+   "back": "matter that does not emit light but affects gravity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “development”?",
+   "options": [
+    "a decline only",
+    "a loss",
+    "a mistake",
+    "progress or improvement over time"
+   ],
+   "correctIndex": 3,
+   "back": "progress or improvement over time",
+   "explanation": "Development means progress.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Students can learn about current physics through reading.",
+   "back": "True",
+   "explanation": "Reading helps.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of applied physics today?",
+   "options": [
+    "paper folding only",
+    "ancient pottery",
+    "cave painting",
+    "mobile phone design"
+   ],
+   "correctIndex": 3,
+   "back": "mobile phone design",
+   "explanation": "Phones apply physics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do scientists build large instruments?",
+   "back": "to detect very weak or distant signals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a satellite?",
+   "back": "an object orbiting a larger body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scientific progress”?",
+   "options": [
+    "stagnation",
+    "repetition only",
+    "decline",
+    "improvement in understanding over time"
+   ],
+   "correctIndex": 3,
+   "back": "improvement in understanding over time",
+   "explanation": "Progress is improvement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Discoveries in physics can change technology.",
+   "back": "True",
+   "explanation": "New physics leads to new devices.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which technology uses physics research on semiconductors?",
+   "options": [
+    "wooden tables",
+    "paper bags",
+    "computer chips",
+    "glass cups"
+   ],
+   "correctIndex": 2,
+   "back": "computer chips",
+   "explanation": "Chips rely on semiconductor physics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field studies the universe as a whole?",
+   "options": [
+    "botany",
+    "zoology",
+    "cosmology",
+    "geology"
+   ],
+   "correctIndex": 2,
+   "back": "cosmology",
+   "explanation": "Cosmology studies the universe.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lasers were developed through research in:",
+   "options": [
+    "cooking",
+    "optics and quantum physics",
+    "tailoring",
+    "sports"
+   ],
+   "correctIndex": 1,
+   "back": "optics and quantum physics",
+   "explanation": "Lasers come from quantum physics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An example of renewable energy research is:",
+   "options": [
+    "mining gold only",
+    "improving wind turbines",
+    "burning coal",
+    "cutting trees"
+   ],
+   "correctIndex": 1,
+   "back": "improving wind turbines",
+   "explanation": "Renewables are researched.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics research can improve medicine.",
+   "back": "True",
+   "explanation": "Medical imaging and treatments.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Sun is the only star with planets.",
+   "back": "False",
+   "explanation": "Exoplanets orbit other stars.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Telescopes detect light and other ______ radiation.",
+   "back": "electromagnetic",
+   "explanation": "Telescopes detect EM radiation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The study of very small particles is called particle ______.",
+   "back": "physics",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are large telescopes built?",
+   "back": "to collect more light and see fainter objects.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of lasers.",
+   "back": "barcode scanners, medical surgery, or communication (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a laser?",
+   "back": "a device producing coherent light of one wavelength.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cosmology?",
+   "back": "the study of the origin and structure of the universe.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “breakthrough”?",
+   "options": [
+    "an important new discovery",
+    "a repeat",
+    "a mistake",
+    "a loss"
+   ],
+   "correctIndex": 0,
+   "back": "an important new discovery",
+   "explanation": "Breakthrough is a major advance.",
+   "difficulty": "easy"
+  }
+ ]
+}

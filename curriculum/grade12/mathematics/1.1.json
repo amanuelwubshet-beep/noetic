@@ -1,0 +1,513 @@
+{
+ "summary": "A sequence is an ordered list of numbers (a₁, a₂, a₃, …) defined by a rule. A sequence may be given by an explicit formula aₙ = f(n) or a recursive rule (a₁ given, aₙ from aₙ₋₁).",
+ "keyPoints": [
+  "Explicit formula: aₙ = f(n).",
+  "Recursive: a₁ given, aₙ = g(aₙ₋₁)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A sequence is an ordered list of numbers a₁, a₂, a₃, …, aₙ. It may be given by a formula aₙ = f(n) or by a recursive rule: a first term plus a rule that gives each term from the previous one."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. For aₙ = f(n), substitute n = 1, 2, 3 to find terms. 2. For a recursive rule, compute terms in order from a₁. 3. To find a formula from a pattern, look at differences or ratios."
+  },
+  {
+   "heading": "Worked example",
+   "body": "If a₁ = 3 and aₙ = aₙ₋₁ + 4, the terms are 3, 7, 11, 15. The explicit formula is aₙ = 4n − 1."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The 5th term of aₙ = 2n + 1 is:",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "7"
+   ],
+   "correctIndex": 1,
+   "back": "11",
+   "explanation": "2·5+1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The 3rd term of aₙ = n² is:",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "correctIndex": 3,
+   "back": "9",
+   "explanation": "3².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If a₁=2 and aₙ = aₙ₋₁ + 3, then a₃ equals:",
+   "options": [
+    "8",
+    "5",
+    "6",
+    "11"
+   ],
+   "correctIndex": 0,
+   "back": "8",
+   "explanation": "2,5,8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The first term of aₙ = (−1)ⁿ is:",
+   "options": [
+    "1",
+    "2",
+    "−1",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "−1",
+   "explanation": "(−1)¹.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sequence whose terms are the squares 1,4,9,16 has nth term:",
+   "options": [
+    "2ⁿ",
+    "n²",
+    "2n",
+    "n+1"
+   ],
+   "correctIndex": 1,
+   "back": "n²",
+   "explanation": "Squares.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sequence is a function from natural numbers to real numbers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every sequence is increasing.",
+   "back": "False",
+   "explanation": "Sequences can alternate or decrease.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sequence 1,4,9,16,… has nth term aₙ = ______.",
+   "back": "n²",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the first four terms of aₙ = 3n − 2.",
+   "back": "1, 4, 7, 10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If a₁=1 and aₙ = 2aₙ₋₁, find a₄.",
+   "back": "8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sequence?",
+   "back": "an ordered list of numbers following a rule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The 10th term of aₙ = 1/n is:",
+   "options": [
+    "0.1 squared",
+    "10",
+    "1",
+    "1/10"
+   ],
+   "correctIndex": 3,
+   "back": "1/10",
+   "explanation": "1/10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The recursive definition needs an initial term.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a₅ if a₁=3 and aₙ = aₙ₋₁ + 2.",
+   "back": "11.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the 4th term of 2, 6, 18, 54?",
+   "options": [
+    "36",
+    "18",
+    "54",
+    "72"
+   ],
+   "correctIndex": 2,
+   "back": "54",
+   "explanation": "Not 4th; list.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sequence (−1)ⁿ alternates between −1 and 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the explicit formula for 5, 10, 15, 20, …",
+   "back": "aₙ = 5n.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a finite sequence?",
+   "options": [
+    "has no terms",
+    "has a last term",
+    "never ends",
+    "is infinite"
+   ],
+   "correctIndex": 1,
+   "back": "has a last term",
+   "explanation": "Finite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infinite sequences have no last term.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a₆ of aₙ = n(n+1)/2.",
+   "back": "21.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sequence aₙ = 1 + (−1)ⁿ is:",
+   "options": [
+    "2,4,6,…",
+    "0,0,0,…",
+    "0,2,0,2,…",
+    "1,2,3,…"
+   ],
+   "correctIndex": 2,
+   "back": "0,2,0,2,…",
+   "explanation": "Compute.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a recursive sequence?",
+   "back": "a sequence where each term depends on previous terms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain difference between explicit and recursive definitions.",
+   "back": "explicit gives term directly from n; recursive builds from previous term.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Term a₀ for aₙ = 2ⁿ is:",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "2⁰.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Fibonacci sequence is defined recursively.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the first five Fibonacci numbers starting 1,1.",
+   "back": "1,1,2,3,5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The 4th term of aₙ = n³ − 1 is:",
+   "options": [
+    "7",
+    "15",
+    "63",
+    "26"
+   ],
+   "correctIndex": 2,
+   "back": "63",
+   "explanation": "64−1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a recursive rule for 1, 2, 4, 8?",
+   "options": [
+    "aₙ = aₙ₋₁ + 1",
+    "aₙ = 2n",
+    "aₙ = 2aₙ₋₁",
+    "aₙ = n"
+   ],
+   "correctIndex": 2,
+   "back": "aₙ = 2aₙ₋₁",
+   "explanation": "Doubling.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sequence is constant?",
+   "options": [
+    "aₙ = (−1)ⁿ",
+    "aₙ = n",
+    "aₙ = 7",
+    "aₙ = 2ⁿ"
+   ],
+   "correctIndex": 2,
+   "back": "aₙ = 7",
+   "explanation": "No change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The limit of aₙ = 1/n as n grows is:",
+   "options": [
+    "∞",
+    "1",
+    "−1",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Tends to zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The limit of aₙ = n is infinite.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(−1)ⁿ does not converge.",
+   "back": "True",
+   "explanation": "Oscillates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a₁₀ for aₙ = 2n − 5.",
+   "back": "15.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the explicit formula for 3, 6, 9, 12, …",
+   "back": "aₙ = 3n.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The 7th term of 1, 1, 2, 3, 5, … (Fibonacci) is:",
+   "options": [
+    "21",
+    "5",
+    "8",
+    "13"
+   ],
+   "correctIndex": 3,
+   "back": "13",
+   "explanation": "1,1,2,3,5,8,13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sequences can be defined by graphs of functions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a term of a sequence?",
+   "back": "a value at a given position.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a bounded sequence?",
+   "options": [
+    "aₙ = n",
+    "aₙ = 1/n",
+    "aₙ = n²",
+    "aₙ = 2ⁿ"
+   ],
+   "correctIndex": 1,
+   "back": "aₙ = 1/n",
+   "explanation": "Between 0 and 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a₄ if a₁=1 and aₙ = aₙ₋₁ + n.",
+   "back": "a₂=3, a₃=6, a₄=10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a monotonic sequence?",
+   "options": [
+    "always increasing or always decreasing",
+    "constant",
+    "oscillating",
+    "alternating"
+   ],
+   "correctIndex": 0,
+   "back": "always increasing or always decreasing",
+   "explanation": "Monotonic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "aₙ = n² is monotonic for n ≥ 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Is aₙ = (−1)ⁿ/n monotonic? Explain briefly.",
+   "back": "no, it alternates.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the sequence 0.9, 0.99, 0.999, …?",
+   "options": [
+    "converges to 0",
+    "oscillates",
+    "diverges",
+    "converges to 1"
+   ],
+   "correctIndex": 3,
+   "back": "converges to 1",
+   "explanation": "Limit 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Limits describe long-term behaviour of sequences.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 12th term of aₙ = 4 − n.",
+   "back": "−8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the 5th term of aₙ = (n−1)²?",
+   "options": [
+    "9",
+    "25",
+    "16",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "16",
+   "explanation": "(5−1)².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a constant sequence?",
+   "back": "sequence with all terms equal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a recursive rule for 1, −1, 1, −1, …",
+   "back": "a₁=1, aₙ = −aₙ₋₁.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The 100th term of aₙ = 3 is:",
+   "options": [
+    "100",
+    "3",
+    "0",
+    "300"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every sequence has a limit.",
+   "back": "False",
+   "explanation": "Not every sequence converges.",
+   "difficulty": "easy"
+  }
+ ]
+}

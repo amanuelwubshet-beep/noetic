@@ -1,0 +1,528 @@
+{
+ "summary": "Controlling microorganisms: physical methods (heat, filtration, radiation), chemical methods (disinfectants, antiseptics, antibiotics) and biological control. Sterilisation kills all microbes; disinfection kills most pathogens.",
+ "keyPoints": [
+  "Sterilisation destroys all microbes including spores.",
+  "Autoclaving uses steam under pressure.",
+  "Antiseptics are used on living tissue; disinfectants on surfaces."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Sterilisation kills all microbes including endospores (autoclaving under steam at about 121 °C). Disinfection kills most pathogens on surfaces. Antiseptics are used on living tissue. Antibiotics target bacteria. Biological control uses natural enemies of pests."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Choose the method by the target: heat for instruments, chemicals for surfaces, antibiotics for bacterial infections only, and biocontrol to reduce pesticide use."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Surgical instruments are autoclaved, because steam under pressure kills endospores that boiling water can miss."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Autoclaving uses:",
+   "options": [
+    "steam under pressure",
+    "ultraviolet light only",
+    "dry air only",
+    "cold water"
+   ],
+   "correctIndex": 0,
+   "back": "steam under pressure",
+   "explanation": "Steam.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Pasteurisation mainly:",
+   "options": [
+    "freezes food",
+    "sterilises completely",
+    "irradiates",
+    "reduces pathogens by moderate heat"
+   ],
+   "correctIndex": 3,
+   "back": "reduces pathogens by moderate heat",
+   "explanation": "Pasteurise.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An antiseptic is used on:",
+   "options": [
+    "water tanks",
+    "living tissue",
+    "floors",
+    "instruments only"
+   ],
+   "correctIndex": 1,
+   "back": "living tissue",
+   "explanation": "Antiseptic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A disinfectant is used on:",
+   "options": [
+    "skin",
+    "eyes",
+    "hair",
+    "inanimate surfaces"
+   ],
+   "correctIndex": 3,
+   "back": "inanimate surfaces",
+   "explanation": "Disinfectant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which kills endospores most reliably?",
+   "options": [
+    "autoclaving",
+    "soap",
+    "alcohol wipe",
+    "cold storage"
+   ],
+   "correctIndex": 0,
+   "back": "autoclaving",
+   "explanation": "Spores.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Boiling water kills most vegetative bacteria.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibiotics are used to treat viral colds.",
+   "back": "False",
+   "explanation": "They do not work on viruses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Killing all microbes including spores is called ______.",
+   "back": "sterilisation",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one physical method of controlling microbes.",
+   "back": "ultraviolet radiation or heat (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is filtration used for?",
+   "back": "removing microbes from liquids or air.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bacteriostatic agent?",
+   "back": "substance that inhibits microbial growth without killing.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which chemical is commonly used as a surface disinfectant?",
+   "options": [
+    "glucose",
+    "sodium hypochlorite",
+    "starch",
+    "salt only"
+   ],
+   "correctIndex": 1,
+   "back": "sodium hypochlorite",
+   "explanation": "Bleach.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alcohol is used to disinfect skin before injection.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are sterile surgical tools needed?",
+   "back": "to prevent infection.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method is used to store food to slow microbial growth?",
+   "options": [
+    "salting only at high heat",
+    "cooking in open air",
+    "refrigeration",
+    "leaving at room temperature"
+   ],
+   "correctIndex": 2,
+   "back": "refrigeration",
+   "explanation": "Refrigeration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Refrigeration stops all microbial growth.",
+   "back": "False",
+   "explanation": "It slows growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one use of radiation for sterilisation.",
+   "back": "gamma rays to sterilise medical equipment (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biological control of pests uses:",
+   "options": [
+    "natural enemies",
+    "chemical fertilisers",
+    "irradiation",
+    "heat"
+   ],
+   "correctIndex": 0,
+   "back": "natural enemies",
+   "explanation": "Biocontrol.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biological control reduces chemical pesticide use.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a biological control agent.",
+   "back": "ladybirds eating aphids (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a chemical method of control?",
+   "options": [
+    "filtration",
+    "pasteurisation",
+    "refrigeration",
+    "chlorine in water"
+   ],
+   "correctIndex": 3,
+   "back": "chlorine in water",
+   "explanation": "Chemical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibiotic resistance can develop with misuse.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why antibiotics should be used correctly.",
+   "back": "to prevent resistance and preserve effectiveness.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a preservative method for food?",
+   "options": [
+    "boiling only",
+    "freezing only",
+    "salting",
+    "drying only"
+   ],
+   "correctIndex": 2,
+   "back": "salting",
+   "explanation": "Preservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Drying food reduces water activity and microbial growth.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a biosafety cabinet do?",
+   "back": "protects workers and samples using filtered airflow.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes sterilisation efficacy measurement?",
+   "options": [
+    "weight",
+    "colour change only",
+    "biological indicators",
+    "temperature only"
+   ],
+   "correctIndex": 2,
+   "back": "biological indicators",
+   "explanation": "Indicators.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Autoclave tapes can indicate steam exposure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one antiseptic.",
+   "back": "hydrogen peroxide or iodine (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor affects effectiveness of disinfectants?",
+   "options": [
+    "size of room",
+    "colour of container",
+    "time of day",
+    "contact time and concentration"
+   ],
+   "correctIndex": 3,
+   "back": "contact time and concentration",
+   "explanation": "Factors.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chlorination of water is a common public health measure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must surfaces be cleaned before disinfection?",
+   "back": "organic matter reduces disinfectant effectiveness.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a control method for mosquito larvae?",
+   "options": [
+    "larvicides",
+    "antibiotics",
+    "vaccines",
+    "antivirals"
+   ],
+   "correctIndex": 0,
+   "back": "larvicides",
+   "explanation": "Larvae.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Prevention of contamination is more effective than treatment.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define an antibiotic.",
+   "back": "a substance that kills or inhibits bacteria.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method is used to sterilise surgical instruments?",
+   "options": [
+    "autoclaving",
+    "air drying",
+    "boiling for 1 minute",
+    "wiping with water"
+   ],
+   "correctIndex": 0,
+   "back": "autoclaving",
+   "explanation": "Sterile.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ultraviolet light is used to:",
+   "options": [
+    "grow crops",
+    "cook food",
+    "dry clothes",
+    "disinfect air and surfaces"
+   ],
+   "correctIndex": 3,
+   "back": "disinfect air and surfaces",
+   "explanation": "UV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which chemical is commonly used as a hand antiseptic?",
+   "options": [
+    "sugar",
+    "starch",
+    "sodium chloride",
+    "ethanol (70%)"
+   ],
+   "correctIndex": 3,
+   "back": "ethanol (70%)",
+   "explanation": "Alcohol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a bacteriocidal agent?",
+   "options": [
+    "is a vaccine",
+    "is a food additive",
+    "kills bacteria",
+    "inhibits growth only"
+   ],
+   "correctIndex": 2,
+   "back": "kills bacteria",
+   "explanation": "Cidal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cooking to a high internal temperature mainly:",
+   "options": [
+    "increases bacterial growth",
+    "adds microbes",
+    "removes all water",
+    "kills vegetative pathogens"
+   ],
+   "correctIndex": 3,
+   "back": "kills vegetative pathogens",
+   "explanation": "Heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Filtration can remove bacteria from water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chlorine is never used in drinking water.",
+   "back": "False",
+   "explanation": "It is widely used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why food is stored at low temperature.",
+   "back": "slows microbial growth and enzyme activity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of physical control of microbes in homes.",
+   "back": "boiling water (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decontamination”?",
+   "options": [
+    "reducing contamination to a safe level",
+    "growing cultures",
+    "drying only",
+    "adding microbes"
+   ],
+   "correctIndex": 0,
+   "back": "reducing contamination to a safe level",
+   "explanation": "Decon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethanol is effective only at high concentrations.",
+   "back": "False",
+   "explanation": "70% is most effective.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does sterile mean?",
+   "back": "free of all living microbes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor reduces disinfectant effectiveness?",
+   "options": [
+    "clean surfaces",
+    "correct concentration",
+    "adequate time",
+    "organic matter"
+   ],
+   "correctIndex": 3,
+   "back": "organic matter",
+   "explanation": "Interference.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method kills spores in culture media?",
+   "options": [
+    "autoclaving at 121°C",
+    "cold storage",
+    "warm water",
+    "air drying"
+   ],
+   "correctIndex": 0,
+   "back": "autoclaving at 121°C",
+   "explanation": "Spores.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “aseptic technique”?",
+   "options": [
+    "methods that prevent contamination during handling",
+    "using dyes",
+    "adding preservatives",
+    "freezing only"
+   ],
+   "correctIndex": 0,
+   "back": "methods that prevent contamination during handling",
+   "explanation": "Aseptic.",
+   "difficulty": "medium"
+  }
+ ]
+}

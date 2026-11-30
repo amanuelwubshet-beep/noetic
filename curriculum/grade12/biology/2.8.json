@@ -1,0 +1,508 @@
+{
+ "summary": "Uses of microorganisms: food (yoghurt, cheese, bread, beer), medicine (antibiotics, vaccines, insulin), agriculture (biofertilisers, biopesticides), environment (bioremediation, sewage treatment), and industry (enzymes, biofuels).",
+ "keyPoints": [
+  "Fermentation converts sugars to alcohol or acids.",
+  "Antibiotics are microbial metabolites.",
+  "Biofertilisers fix nitrogen.",
+  "Bacteria clean pollutants."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Microorganisms are used in food (bread, yoghurt, cheese, soy sauce), medicine (antibiotics, vaccines, insulin), agriculture (Rhizobium biofertilisers, Bacillus thuringiensis biopesticide) and the environment (bioremediation and sewage treatment)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Name the microbe, the process (fermentation, enzyme production, nitrogen fixation, degradation) and the product or service it provides."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Rhizobium in legume root nodules converts atmospheric nitrogen into ammonia, which the plant uses to make proteins, reducing the need for fertiliser."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Penicillin was discovered from:",
+   "options": [
+    "Penicillium mould",
+    "a virus",
+    "a protozoan",
+    "a bacterium"
+   ],
+   "correctIndex": 0,
+   "back": "Penicillium mould",
+   "explanation": "Fungus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Bread rises due to:",
+   "options": [
+    "salt",
+    "heat only",
+    "oxygen gas",
+    "carbon dioxide from yeast"
+   ],
+   "correctIndex": 3,
+   "back": "carbon dioxide from yeast",
+   "explanation": "CO₂.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Biofertiliser bacteria that fix nitrogen include:",
+   "options": [
+    "Salmonella",
+    "Vibrio",
+    "Rhizobium",
+    "Clostridium tetani"
+   ],
+   "correctIndex": 2,
+   "back": "Rhizobium",
+   "explanation": "Legumes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bacillus thuringiensis is used as a:",
+   "options": [
+    "antibiotic",
+    "food additive",
+    "biopesticide",
+    "fertiliser"
+   ],
+   "correctIndex": 2,
+   "back": "biopesticide",
+   "explanation": "Bt.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microbes are used in sewage treatment.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microbes are never used in food production.",
+   "back": "False",
+   "explanation": "Many foods depend on them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Milk is turned into yoghurt by ______ bacteria.",
+   "back": "lactic acid",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one medical product made by microbes.",
+   "back": "insulin by genetically engineered bacteria (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are microbes used to clean oil spills?",
+   "back": "they degrade hydrocarbons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is bioremediation?",
+   "back": "using organisms to remove pollutants.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Vitamin B12 can be produced by:",
+   "options": [
+    "rocks",
+    "plants only",
+    "certain bacteria",
+    "fish only"
+   ],
+   "correctIndex": 2,
+   "back": "certain bacteria",
+   "explanation": "Bacteria.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biogas is produced by anaerobic microbial digestion.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one microbial enzyme used in detergents.",
+   "back": "proteases or lipases (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which fungus is used to produce citric acid?",
+   "options": [
+    "Vibrio",
+    "Saccharomyces",
+    "Rhizobium",
+    "Aspergillus niger"
+   ],
+   "correctIndex": 3,
+   "back": "Aspergillus niger",
+   "explanation": "Citric acid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vaccines can be made from weakened or killed microbes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how microbes help sewage treatment.",
+   "back": "they break down organic waste aerobically or anaerobically.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used in production of ethanol fuel?",
+   "options": [
+    "Trichoderma",
+    "Penicillium",
+    "yeast",
+    "Rhizopus only"
+   ],
+   "correctIndex": 2,
+   "back": "yeast",
+   "explanation": "Fermentation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Soy sauce is produced by fermentation with moulds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of microbial amylase.",
+   "back": "starch processing in brewing (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used in making cheese?",
+   "options": [
+    "Giardia",
+    "Trypanosoma",
+    "Plasmodium",
+    "Penicillium roqueforti"
+   ],
+   "correctIndex": 3,
+   "back": "Penicillium roqueforti",
+   "explanation": "Cheese.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Single-cell protein from microbes is used as food.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is single-cell protein?",
+   "back": "protein harvested from microbial biomass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microorganism is used to make insulin in industry?",
+   "options": [
+    "Plasmodium",
+    "Ascaris",
+    "Mucor",
+    "E. coli"
+   ],
+   "correctIndex": 3,
+   "back": "E. coli",
+   "explanation": "Recombinant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microbes are used to produce vitamins.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one microbial product in the food industry besides bread.",
+   "back": "vinegar (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used in biological control of pests?",
+   "options": [
+    "Rhizobium",
+    "Penicillium",
+    "Saccharomyces",
+    "Bacillus thuringiensis"
+   ],
+   "correctIndex": 3,
+   "back": "Bacillus thuringiensis",
+   "explanation": "Biopesticide.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microbial fermentation can produce organic acids.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one way microbes help crop yield.",
+   "back": "fix nitrogen or solubilise phosphorus (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe helps leach metals from ores?",
+   "options": [
+    "Clostridium",
+    "Mucor",
+    "Giardia",
+    "Acidithiobacillus"
+   ],
+   "correctIndex": 3,
+   "back": "Acidithiobacillus",
+   "explanation": "Bioleaching.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioleaching uses microbes to extract metals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why microbes are called “nature’s chemists”.",
+   "back": "they transform many chemicals through metabolism.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used to make antibiotic streptomycin?",
+   "options": [
+    "Rhizobium",
+    "Saccharomyces",
+    "Streptomyces griseus",
+    "Penicillium"
+   ],
+   "correctIndex": 2,
+   "back": "Streptomyces griseus",
+   "explanation": "Streptomycin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lactic acid bacteria are used in pickling.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a microbe that aids in composting.",
+   "back": "thermophilic bacteria or fungi (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an industrial use of Aspergillus?",
+   "options": [
+    "glass blowing",
+    "enzyme and citric acid production",
+    "paper bleaching only",
+    "steel making"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme and citric acid production",
+   "explanation": "Industrial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Industrial fermentation requires controlled conditions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how microbes help produce biofuels.",
+   "back": "fermentation of sugars into ethanol or biogas production.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used in production of soy sauce?",
+   "options": [
+    "Salmonella",
+    "Aspergillus oryzae",
+    "Vibrio",
+    "Rhizobium"
+   ],
+   "correctIndex": 1,
+   "back": "Aspergillus oryzae",
+   "explanation": "Soy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used to produce cheese flavour?",
+   "options": [
+    "Plasmodium",
+    "Lactococcus",
+    "Giardia",
+    "Trypanosoma"
+   ],
+   "correctIndex": 1,
+   "back": "Lactococcus",
+   "explanation": "Cheese.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used to produce vitamin B2 industrially?",
+   "options": [
+    "Ashbya gossypii",
+    "Giardia",
+    "Plasmodium",
+    "Mucor only"
+   ],
+   "correctIndex": 0,
+   "back": "Ashbya gossypii",
+   "explanation": "Riboflavin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe is used to clean up oil spills?",
+   "options": [
+    "Trypanosoma",
+    "Escherichia",
+    "Alcanivorax",
+    "Plasmodium"
+   ],
+   "correctIndex": 2,
+   "back": "Alcanivorax",
+   "explanation": "Oil degrader.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Microbes can produce plastics like PHA.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cheese is always made without microbes.",
+   "back": "False",
+   "explanation": "Most cheese needs microbes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of microbes in detergent manufacture.",
+   "back": "producing enzymes that break down stains (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is biogas composed mainly of?",
+   "back": "methane and carbon dioxide.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microorganism helps in biological nitrogen fixation in legumes?",
+   "options": [
+    "Saccharomyces",
+    "Plasmodium",
+    "Penicillium",
+    "Rhizobium"
+   ],
+   "correctIndex": 3,
+   "back": "Rhizobium",
+   "explanation": "Nodules.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioplastics can be produced by microbial fermentation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one microbial product used in cosmetics.",
+   "back": "hyaluronic acid or enzymes (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which microbe produces the antibiotic erythromycin?",
+   "options": [
+    "Lactobacillus",
+    "E. coli",
+    "Saccharopolyspora erythraea",
+    "Penicillium"
+   ],
+   "correctIndex": 2,
+   "back": "Saccharopolyspora erythraea",
+   "explanation": "Erythromycin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibiotics are commonly produced by fungi and bacteria.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

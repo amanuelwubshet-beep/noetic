@@ -1,0 +1,514 @@
+{
+ "summary": "Cellular metabolism: the sum of chemical reactions in cells. Catabolism breaks molecules down releasing energy; anabolism builds molecules using energy. ATP couples the two. Enzymes lower activation energy.",
+ "keyPoints": [
+  "Metabolism = catabolism + anabolism.",
+  "ATP is the energy currency of the cell.",
+  "Enzymes are biological catalysts."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Metabolism is the sum of chemical reactions in a cell. Catabolism breaks molecules down and releases energy; anabolism builds molecules and uses energy. ATP is the energy currency: its hydrolysis to ADP and phosphate releases energy that drives other reactions."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Decide whether a process is catabolic or anabolic. 2. Name the energy carrier involved (usually ATP). 3. Explain the coupling: an exergonic reaction (ATP hydrolysis) drives an endergonic one."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Protein synthesis is anabolic: amino acids are joined into polypeptides, which needs ATP and GTP energy from the cell."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Metabolism is the sum of:",
+   "options": [
+    "all chemical reactions in a cell",
+    "only transport",
+    "only breakdown",
+    "only synthesis"
+   ],
+   "correctIndex": 0,
+   "back": "all chemical reactions in a cell",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Catabolism involves:",
+   "options": [
+    "building molecules",
+    "storing energy only",
+    "heating only",
+    "breakdown releasing energy"
+   ],
+   "correctIndex": 3,
+   "back": "breakdown releasing energy",
+   "explanation": "Catabolism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Anabolism involves:",
+   "options": [
+    "building molecules using energy",
+    "transport only",
+    "releasing heat only",
+    "breakdown only"
+   ],
+   "correctIndex": 0,
+   "back": "building molecules using energy",
+   "explanation": "Anabolism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy currency of the cell is:",
+   "options": [
+    "ATP",
+    "protein",
+    "glucose only",
+    "DNA"
+   ],
+   "correctIndex": 0,
+   "back": "ATP",
+   "explanation": "ATP.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes work by:",
+   "options": [
+    "making reactions reversible",
+    "adding energy to products",
+    "increasing temperature",
+    "lowering activation energy"
+   ],
+   "correctIndex": 3,
+   "back": "lowering activation energy",
+   "explanation": "Catalysis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are used up in reactions.",
+   "back": "False",
+   "explanation": "They are regenerated.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme activity depends on temperature and pH.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Energy-releasing reactions are called ______ reactions.",
+   "back": "exergonic",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of anabolism.",
+   "back": "protein synthesis (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an enzyme’s active site?",
+   "back": "region where the substrate binds.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ATP?",
+   "back": "adenosine triphosphate, a high-energy molecule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a competitive inhibitor?",
+   "options": [
+    "destroys enzymes",
+    "adds energy",
+    "binds the active site",
+    "binds elsewhere"
+   ],
+   "correctIndex": 2,
+   "back": "binds the active site",
+   "explanation": "Inhibitor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metabolic pathways are often series of enzyme-catalysed steps.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the lock and key model.",
+   "back": "substrate fits into the active site like a key in a lock.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ATP is hydrolysed to:",
+   "options": [
+    "AMP only",
+    "glucose",
+    "protein",
+    "ADP and inorganic phosphate"
+   ],
+   "correctIndex": 3,
+   "back": "ADP and inorganic phosphate",
+   "explanation": "Hydrolysis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coupling reactions use energy from ATP hydrolysis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is ATP described as a short-term energy store?",
+   "back": "it is used quickly and regenerated.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme denaturation at high temperature changes:",
+   "options": [
+    "the glucose level",
+    "the shape of the active site",
+    "the cell colour",
+    "the amount of substrate"
+   ],
+   "correctIndex": 1,
+   "back": "the shape of the active site",
+   "explanation": "Shape.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most enzymes are proteins.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one factor that affects enzyme rate.",
+   "back": "temperature, pH, substrate concentration (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a cofactor?",
+   "options": [
+    "a non-protein helper for enzymes",
+    "a substrate",
+    "a product",
+    "a membrane"
+   ],
+   "correctIndex": 0,
+   "back": "a non-protein helper for enzymes",
+   "explanation": "Cofactor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vitamins often act as coenzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a coenzyme.",
+   "back": "organic molecule that helps an enzyme function.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Feedback inhibition regulates:",
+   "options": [
+    "ribosome size",
+    "DNA sequence",
+    "pathway end product",
+    "cell colour"
+   ],
+   "correctIndex": 2,
+   "back": "pathway end product",
+   "explanation": "Feedback.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metabolism stops at death.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a metabolic pathway?",
+   "back": "a series of linked chemical reactions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An enzyme’s optimum is the:",
+   "options": [
+    "destruction point",
+    "temperature or pH of highest activity",
+    "zero point",
+    "lowest activity"
+   ],
+   "correctIndex": 1,
+   "back": "temperature or pH of highest activity",
+   "explanation": "Optimum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are highly specific to substrates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a catabolic process.",
+   "back": "cellular respiration (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an anabolic process in plants?",
+   "options": [
+    "respiration",
+    "photosynthesis",
+    "excretion",
+    "digestion"
+   ],
+   "correctIndex": 1,
+   "back": "photosynthesis",
+   "explanation": "Synthesis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metabolism includes both energy release and energy storage.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why enzymes are needed in cells.",
+   "back": "speed up reactions at body temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes an allosteric site?",
+   "options": [
+    "the surface only",
+    "site other than active site that regulates enzyme",
+    "the nucleus",
+    "the active site"
+   ],
+   "correctIndex": 1,
+   "back": "site other than active site that regulates enzyme",
+   "explanation": "Regulation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Allosteric regulators can activate or inhibit enzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the role of ATP in muscle contraction.",
+   "back": "provides energy for myosin movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule stores energy long-term in animals?",
+   "options": [
+    "silica",
+    "cellulose",
+    "fat",
+    "chitin"
+   ],
+   "correctIndex": 2,
+   "back": "fat",
+   "explanation": "Storage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glycogen is a storage polysaccharide in animals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the storage polysaccharide in plants.",
+   "back": "starch.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes are classified as:",
+   "options": [
+    "lipids",
+    "nucleic acids",
+    "proteins that catalyse reactions",
+    "carbohydrates"
+   ],
+   "correctIndex": 2,
+   "back": "proteins that catalyse reactions",
+   "explanation": "Class.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are unaffected by pH.",
+   "back": "False",
+   "explanation": "pH affects enzymes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to a reaction rate after enzymes reach saturation?",
+   "back": "rate levels off.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is hydrolysed to release energy in many cell reactions?",
+   "options": [
+    "salt",
+    "ATP",
+    "water only",
+    "oxygen"
+   ],
+   "correctIndex": 1,
+   "back": "ATP",
+   "explanation": "ATP.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An endergonic reaction:",
+   "options": [
+    "releases energy",
+    "needs no energy",
+    "is always spontaneous",
+    "requires energy input"
+   ],
+   "correctIndex": 3,
+   "back": "requires energy input",
+   "explanation": "Endergonic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme specificity means:",
+   "options": [
+    "enzymes are not proteins",
+    "enzymes are destroyed",
+    "each enzyme acts on a particular substrate",
+    "all enzymes act on all substrates"
+   ],
+   "correctIndex": 2,
+   "back": "each enzyme acts on a particular substrate",
+   "explanation": "Specificity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a metabolic inhibitor that binds the enzyme’s active site?",
+   "options": [
+    "cofactor",
+    "allosteric activator",
+    "competitive inhibitor",
+    "coenzyme"
+   ],
+   "correctIndex": 2,
+   "back": "competitive inhibitor",
+   "explanation": "Competitive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be reused many times.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A high temperature always increases enzyme activity.",
+   "back": "False",
+   "explanation": "Above optimum denatures enzymes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of an enzyme in a reaction?",
+   "back": "to speed up the reaction by lowering activation energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is activation energy?",
+   "back": "energy needed to start a chemical reaction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a catalyst?",
+   "options": [
+    "is always a lipid",
+    "speeds reaction without being consumed",
+    "is consumed",
+    "slows reactions"
+   ],
+   "correctIndex": 1,
+   "back": "speeds reaction without being consumed",
+   "explanation": "Catalyst.",
+   "difficulty": "easy"
+  }
+ ]
+}

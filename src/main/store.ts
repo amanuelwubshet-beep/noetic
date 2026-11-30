@@ -52,6 +52,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
     },
   ],
   theme: 'light',
+  style: 'clay',
+  voicePack: 'us-female',
   cardsPerChunk: 8,
   chunkSize: 6000,
 }

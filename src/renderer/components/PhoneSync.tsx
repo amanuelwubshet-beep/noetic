@@ -104,7 +104,7 @@ export function PhoneSync() {
         <div className="text-xs font-semibold uppercase tracking-wide text-ink-faint">Paired phones</div>
         {devices.length === 0 && <p className="text-sm text-ink-muted dark:text-ink-dark-muted">No phones paired yet.</p>}
         {devices.map((d) => (
-          <div key={d.id} className="flex items-center justify-between gap-3 text-sm">
+          <div key={d.id} className="flex items-center justify-between gap-2 text-sm">
             <span>
               {d.name}
               {d.role === 'controller' && <span className="text-ink-muted dark:text-ink-dark-muted"> (control app)</span>}

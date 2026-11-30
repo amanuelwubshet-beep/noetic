@@ -290,7 +290,7 @@ export function SearchPage({
         </p>
       </header>
 
-      <label className="card-surface flex items-center gap-3 px-4 py-3">
+      <label className="card-surface flex items-center gap-2 px-4 py-3">
         <Search className="h-4 w-4 shrink-0 text-ink-faint" />
         <input
           ref={input}
@@ -347,7 +347,7 @@ export function SearchPage({
       )}
 
       {hits.length > 0 && (
-        <ul className="mt-5 space-y-2">
+        <ul className="mt-4 space-y-2">
           {hits.map((hit) => (
             <li key={hit.id}>
               <button
@@ -365,7 +365,7 @@ export function SearchPage({
                   {KIND_LABEL[hit.kind]}
                   <span className="font-normal normal-case tracking-normal">· {hit.where}</span>
                 </div>
-                <div className="mt-1.5 text-sm font-medium text-ink dark:text-ink-dark">
+                <div className="mt-1 text-sm font-medium text-ink dark:text-ink-dark">
                   {highlight(hit.title, patterns)}
                 </div>
                 {hit.snippet && (
@@ -380,7 +380,7 @@ export function SearchPage({
       )}
 
       {!hasQuery && decks.length > 0 && (
-        <div className="mt-8 flex items-center gap-2 text-[12px] text-ink-faint">
+        <div className="mt-6 flex items-center gap-2 text-[12px] text-ink-faint">
           <BookOpen className="h-3.5 w-3.5" />
           Searching {decks.length} textbook{decks.length === 1 ? '' : 's'} and {notes.length} note
           {notes.length === 1 ? '' : 's'}

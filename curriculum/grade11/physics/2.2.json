@@ -1,0 +1,540 @@
+{
+ "summary": "The graphical (geometric) method adds vectors by placing them head to tail, using the triangle or parallelogram rule, and measuring the resultant with a ruler and protractor.",
+ "keyPoints": [
+  "The resultant is the single vector equal in effect to two or more vectors.",
+  "Triangle law: place vectors head to tail; the resultant joins the tail of the first to the head of the last.",
+  "Parallelogram law: vectors drawn from a common point; the diagonal is the resultant.",
+  "Subtraction: add the negative of the vector."
+ ],
+ "details": [
+  {
+   "heading": "Graphical addition by the tip-to-tail method",
+   "body": "To add two vectors graphically, draw the first vector to scale. Place the tail of the second vector at the tip of the first. The resultant is drawn from the tail of the first vector to the tip of the second. This is the tip-to-tail method. Adding vectors in either order gives the same result, which shows that vector addition is commutative.\n\nThe parallelogram method is an alternative. Place both vectors tail to tail and complete a parallelogram. The diagonal from the common tail is the resultant."
+  },
+  {
+   "heading": "Scale and measurement",
+   "body": "A graphical solution must use a consistent scale. For example, 1 cm may represent 2 N. After drawing, measure the length of the resultant and convert it back to the real magnitude using the scale. Measure the direction with a protractor from a reference axis. Precise drawing matters: small angle errors can produce large errors in the final result."
+  },
+  {
+   "heading": "Worked example: two forces at right angles",
+   "body": "Two forces of 6 N east and 8 N north act on an object. Using scale 1 cm = 1 N, draw a 6 cm arrow east and an 8 cm arrow north. Complete the triangle. The resultant measures about 10 cm, so the resultant is about 10 N. Its direction is measured from the east direction as about 53°. The graphical result matches the Pythagorean calculation, √(6² + 8²) = 10 N, and the angle tan θ = 8/6 gives θ ≈ 53°."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes draw vectors with inconsistent lengths, forget the scale, or measure the angle from the wrong axis. Always label the arrows, state the scale and check the result with a simple calculation where possible."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The resultant vector is:",
+   "options": [
+    "the single vector equal in effect to all given vectors",
+    "the smallest vector",
+    "a random arrow",
+    "the largest vector only"
+   ],
+   "correctIndex": 0,
+   "back": "the single vector equal in effect to all given vectors",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In the triangle law, vectors are placed:",
+   "options": [
+    "tail to tail only",
+    "at random",
+    "side by side with no link",
+    "head to tail"
+   ],
+   "correctIndex": 3,
+   "back": "head to tail",
+   "explanation": "Head-to-tail placement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the parallelogram method, the resultant is:",
+   "options": [
+    "outside the figure",
+    "a side of the parallelogram",
+    "the diagonal from the common tail",
+    "zero always"
+   ],
+   "correctIndex": 2,
+   "back": "the diagonal from the common tail",
+   "explanation": "Diagonal is the resultant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To subtract vector B from A, we add:",
+   "options": [
+    "zero",
+    "twice B",
+    "the negative of B",
+    "B"
+   ],
+   "correctIndex": 2,
+   "back": "the negative of B",
+   "explanation": "A − B = A + (−B).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two displacements 3 m east and 4 m north give a resultant of:",
+   "options": [
+    "7 m",
+    "1 m",
+    "5 m",
+    "12 m"
+   ],
+   "correctIndex": 2,
+   "back": "5 m",
+   "explanation": "Pythagoras: √(9+16)=5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel vectors in the same direction have resultant magnitude equal to:",
+   "options": [
+    "their sum",
+    "zero",
+    "their difference",
+    "their product"
+   ],
+   "correctIndex": 0,
+   "back": "their sum",
+   "explanation": "Same direction adds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel vectors in opposite directions have resultant magnitude equal to:",
+   "options": [
+    "zero always",
+    "their difference",
+    "their sum",
+    "their product"
+   ],
+   "correctIndex": 1,
+   "back": "their difference",
+   "explanation": "Opposite direction subtracts.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The geometric method needs a ruler and:",
+   "options": [
+    "a protractor",
+    "a balance",
+    "a stopwatch",
+    "a thermometer"
+   ],
+   "correctIndex": 0,
+   "back": "a protractor",
+   "explanation": "Angles are measured with a protractor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Vectors drawn to a scale of 1 cm = 2 N and length 4 cm represent:",
+   "options": [
+    "4 N",
+    "16 N",
+    "8 N",
+    "2 N"
+   ],
+   "correctIndex": 2,
+   "back": "8 N",
+   "explanation": "Scale multiplication.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct triangle law expression?",
+   "options": [
+    "R = A ÷ B",
+    "R = A × B",
+    "R = A − 2B",
+    "R = A + B"
+   ],
+   "correctIndex": 3,
+   "back": "R = A + B",
+   "explanation": "Vector addition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of two vectors can be found by placing them head to tail.",
+   "back": "True",
+   "explanation": "Triangle method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of vectors depends on the order of addition.",
+   "back": "False",
+   "explanation": "Vector addition is commutative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector addition follows the same rules as adding ordinary numbers in all cases.",
+   "back": "False",
+   "explanation": "Direction matters.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The parallelogram law uses the diagonal as the resultant.",
+   "back": "True",
+   "explanation": "Diagonal gives the sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The resultant of two vectors is found by placing them ______ to tail.",
+   "back": "head",
+   "explanation": "Triangle method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Subtracting a vector is the same as adding its ______.",
+   "back": "negative",
+   "explanation": "A − B = A + (−B).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The resultant of perpendicular vectors 3 and 4 units is ______ units.",
+   "back": "5",
+   "explanation": "Pythagoras.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the geometric method of adding two vectors.",
+   "back": "draw each vector to scale head to tail, then draw the resultant from the first tail to the last head.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How do you find the resultant of two vectors in opposite directions?",
+   "back": "subtract the smaller magnitude from the larger and take the direction of the larger.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the geometric method useful?",
+   "back": "it gives a visual answer for magnitude and direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the resultant vector?",
+   "back": "the single vector equivalent to all given vectors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the triangle law of vector addition?",
+   "back": "placing vectors head to tail so the resultant closes the triangle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the parallelogram law?",
+   "back": "vectors from a common point form a parallelogram; the diagonal is the resultant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "How is vector subtraction done?",
+   "back": "add the negative of the vector being subtracted.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A boat moves 6 km north then 8 km east. The resultant displacement is:",
+   "options": [
+    "10 km",
+    "48 km",
+    "14 km",
+    "2 km"
+   ],
+   "correctIndex": 0,
+   "back": "10 km",
+   "explanation": "Pythagoras: √(36+64)=10.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collinear vectors”?",
+   "options": [
+    "vectors with no direction",
+    "vectors acting along the same line",
+    "vectors of zero size",
+    "vectors at right angles"
+   ],
+   "correctIndex": 1,
+   "back": "vectors acting along the same line",
+   "explanation": "Collinear means same line.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Collinear vectors can be added by simple addition or subtraction.",
+   "back": "True",
+   "explanation": "Same line simplifies.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The resultant of 5 N east and 5 N west is:",
+   "options": [
+    "5 N",
+    "10 N west",
+    "10 N east",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "Opposite and equal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is used to measure the angle between vectors?",
+   "options": [
+    "ruler",
+    "balance",
+    "protractor",
+    "stopwatch"
+   ],
+   "correctIndex": 2,
+   "back": "protractor",
+   "explanation": "Protractor measures angles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a real example of adding displacement vectors.",
+   "back": "walking 3 km east then 4 km north to reach a point.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric construction gives only the magnitude of the resultant.",
+   "back": "False",
+   "explanation": "It gives magnitude and direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two forces of 3 N and 4 N act at right angles. Their resultant is:",
+   "options": [
+    "5 N",
+    "1 N",
+    "7 N",
+    "12 N"
+   ],
+   "correctIndex": 0,
+   "back": "5 N",
+   "explanation": "Pythagoras.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scale drawing”?",
+   "options": [
+    "a drawing where lengths are proportional to quantities",
+    "a painting",
+    "a random sketch",
+    "a map with no measures"
+   ],
+   "correctIndex": 0,
+   "back": "a drawing where lengths are proportional to quantities",
+   "explanation": "Scale drawings are proportional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a scale in vector drawing?",
+   "back": "the ratio between a length on paper and the quantity it represents.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A resultant can be longer than any single vector.",
+   "back": "True",
+   "explanation": "Vectors combine.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two equal vectors at 60° to each other give a resultant that:",
+   "options": [
+    "is along one vector",
+    "lies along their bisector",
+    "is zero always",
+    "is larger than their sum"
+   ],
+   "correctIndex": 1,
+   "back": "lies along their bisector",
+   "explanation": "Symmetry places resultant at midangle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The resultant of two vectors at an angle is found using the ______ method.",
+   "back": "geometric",
+   "explanation": "Method name.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the resultant if one vector is reversed?",
+   "back": "its magnitude changes to the difference of the two (direction along the larger).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the first step of the triangle method?",
+   "options": [
+    "measure angles",
+    "draw the first vector to scale",
+    "draw the resultant",
+    "add numbers"
+   ],
+   "correctIndex": 1,
+   "back": "draw the first vector to scale",
+   "explanation": "Start with the first vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a head in vector diagrams?",
+   "back": "the arrow tip showing direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant must be drawn from the tail of the first vector.",
+   "back": "True",
+   "explanation": "Standard construction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 N and 2 N force at 0° act on a body. The resultant is:",
+   "options": [
+    "0 N",
+    "4 N",
+    "2 N",
+    "8 N"
+   ],
+   "correctIndex": 1,
+   "back": "4 N",
+   "explanation": "Same direction adds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The resultant of a 3 N east force and a 3 N north force has direction:",
+   "options": [
+    "northeast at 45°",
+    "due north",
+    "due south",
+    "due east"
+   ],
+   "correctIndex": 0,
+   "back": "northeast at 45°",
+   "explanation": "Equal perpendicular forces give 45°.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method places vectors on a common starting point?",
+   "options": [
+    "parallelogram method",
+    "triangle method only",
+    "scale method",
+    "subtraction method"
+   ],
+   "correctIndex": 0,
+   "back": "parallelogram method",
+   "explanation": "Vectors start at a common point.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the triangle method, the resultant starts at the tail of the first vector.",
+   "back": "True",
+   "explanation": "Standard construction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The negative of a vector has the same magnitude and ______ direction.",
+   "back": "opposite",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to find the resultant of vectors A and B using the parallelogram method.",
+   "back": "draw A and B from one point; complete the parallelogram; the diagonal from that point is A + B.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If vector A is 5 units east and B is 3 units east, the resultant is:",
+   "options": [
+    "8 units east",
+    "15 units east",
+    "2 units east",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "8 units east",
+   "explanation": "Same direction adds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the parallelogram method?",
+   "back": "a method of adding vectors using the diagonal of a parallelogram.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “head”?",
+   "options": [
+    "the arrowhead end of a vector",
+    "the tail end",
+    "the middle",
+    "the scale"
+   ],
+   "correctIndex": 0,
+   "back": "the arrowhead end of a vector",
+   "explanation": "Head is the arrow end.",
+   "difficulty": "easy"
+  }
+ ]
+}

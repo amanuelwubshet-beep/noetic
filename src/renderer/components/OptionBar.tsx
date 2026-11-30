@@ -24,7 +24,7 @@ export function OptionBar({
       onClick={onClick}
       disabled={disabled}
       className={cn(
-        'flex w-full items-center gap-3 rounded-2xl border px-4 py-3 text-left transition-colors',
+        'flex w-full items-center gap-2 rounded-2xl border px-4 py-3 text-left transition-colors',
         'disabled:cursor-not-allowed disabled:opacity-50',
         active
           ? 'border-brand-300 bg-brand-50 dark:border-brand-500/40 dark:bg-brand-500/10'

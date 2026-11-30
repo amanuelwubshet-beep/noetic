@@ -1,0 +1,528 @@
+{
+ "summary": "Rational equations are equations with rational expressions; multiply by the least common denominator to clear fractions, then check for extraneous solutions. Rational inequalities use sign analysis of the critical points.",
+ "keyPoints": [
+  "Multiply by LCD to clear denominators.",
+  "Check solutions against restrictions.",
+  "Use sign charts for rational inequalities."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A rational equation has a rational expression equal to a value or another expression. A rational inequality compares a rational expression with zero. For inequalities, the sign of the expression changes at its zeros and at the restrictions, so the critical values split the number line into intervals."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Equations: multiply both sides by the common denominator, solve the polynomial equation, then reject any root that makes a denominator zero. Inequalities: 1. Move everything to one side. 2. Write as a single fraction. 3. Find the zeros of numerator and denominator. 4. Test one value in each interval. 5. Respect the strict or non-strict inequality at zeros of the numerator, and exclude zeros of the denominator."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Solve (x + 1)/(x − 3) ≥ 0. Critical values: −1 (numerator zero, included) and 3 (denominator zero, excluded). Test x = 0: (1)/(−3) < 0, not included. Test x = 4: 5/1 > 0, included. Solution: x ≤ −1 or x > 3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Solve 1/x = 2 (x ≠ 0):",
+   "options": [
+    "x = 2",
+    "x = 1/2",
+    "x = 0",
+    "x = −2"
+   ],
+   "correctIndex": 1,
+   "back": "x = 1/2",
+   "explanation": "Reciprocal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve x/2 + 1 = 3:",
+   "options": [
+    "x = 2",
+    "x = 6",
+    "x = 8",
+    "x = 4"
+   ],
+   "correctIndex": 3,
+   "back": "x = 4",
+   "explanation": "Linear.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 3/(x−1) = 2 (x ≠ 1):",
+   "options": [
+    "x = 5/2",
+    "x = 3",
+    "x = 1",
+    "x = 2"
+   ],
+   "correctIndex": 0,
+   "back": "x = 5/2",
+   "explanation": "Cross-multiply: 3 = 2(x−1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2/x + 1/x = 3 (x ≠ 0):",
+   "options": [
+    "x = 3",
+    "x = 2",
+    "x = 1/3",
+    "x = 1"
+   ],
+   "correctIndex": 3,
+   "back": "x = 1",
+   "explanation": "3/x = 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An extraneous solution is:",
+   "options": [
+    "the correct answer",
+    "a solution that violates a restriction",
+    "a negative number only",
+    "zero only"
+   ],
+   "correctIndex": 1,
+   "back": "a solution that violates a restriction",
+   "explanation": "Extraneous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rational equations must be checked for restrictions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "x = 0 is a solution of 1/x = 0.",
+   "back": "False",
+   "explanation": "No solution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To clear fractions, multiply by the ______.",
+   "back": "LCD",
+   "explanation": "Method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve (x+1)/(x−2) = 3 (x ≠ 2).",
+   "back": "x + 1 = 3x − 6, so x = 7/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 1/(x−1) + 1/(x+1) = 1 (x ≠ ±1).",
+   "back": "2x = (x²−1), so x = 1 ± √2 ... check: x²−2x−1=0, x = 1 ± √2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a rational inequality?",
+   "back": "an inequality involving rational expressions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve (x−2)/(x+1) > 0.",
+   "options": [
+    "x > −1",
+    "−1 < x < 2",
+    "x < 2",
+    "x < −1 or x > 2"
+   ],
+   "correctIndex": 3,
+   "back": "x < −1 or x > 2",
+   "explanation": "Sign analysis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Critical points of a rational inequality come from zeros of numerator and denominator.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 1/x > 0.",
+   "options": [
+    "x < 0",
+    "x ≠ 0 only",
+    "all real x",
+    "x > 0"
+   ],
+   "correctIndex": 3,
+   "back": "x > 0",
+   "explanation": "Positive reciprocal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 2/(x+3) = 0.",
+   "back": "no solution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the LCD?",
+   "back": "least common denominator.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve x/(x−2) = 2 (x ≠ 2):",
+   "options": [
+    "x = 2",
+    "x = 4",
+    "x = 1",
+    "x = 0"
+   ],
+   "correctIndex": 1,
+   "back": "x = 4",
+   "explanation": "x = 2x − 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rational equation can have no solutions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 5/x = x (x ≠ 0).",
+   "back": "x = ±√5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 1/(x+2) = 1/5.",
+   "options": [
+    "x = 5",
+    "x = 3",
+    "x = −3",
+    "x = 7"
+   ],
+   "correctIndex": 1,
+   "back": "x = 3",
+   "explanation": "Equal reciprocals.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cross-multiplication is valid for equations a/b = c/d with b, d ≠ 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve (2x)/(x+1) = 1 (x ≠ −1).",
+   "back": "x = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a restriction for 3/(x²−4)?",
+   "options": [
+    "none",
+    "x ≠ ±2",
+    "x ≠ 0 only",
+    "x ≠ 4"
+   ],
+   "correctIndex": 1,
+   "back": "x ≠ ±2",
+   "explanation": "Zeros.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sign chart checks where a rational expression is positive or negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve x + 1/x = 2 (x ≠ 0).",
+   "back": "x = 1 (double root).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve (x+3)/(x−1) < 0.",
+   "options": [
+    "x < 1",
+    "x > 1",
+    "x < −3 or x > 1",
+    "−3 < x < 1"
+   ],
+   "correctIndex": 3,
+   "back": "−3 < x < 1",
+   "explanation": "Sign analysis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does extraneous mean?",
+   "back": "introduced by algebra but not valid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Multiplying both sides by a variable may introduce extraneous solutions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 4/(2x−1) = 2 (x ≠ 1/2).",
+   "back": "x = 3/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 6/(x+1) = 2.",
+   "options": [
+    "x = 1",
+    "x = 2",
+    "x = 3",
+    "x = −2"
+   ],
+   "correctIndex": 1,
+   "back": "x = 2",
+   "explanation": "6 = 2(x+1).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve x/3 = 4:",
+   "options": [
+    "x = 7/3",
+    "x = 1",
+    "x = 12",
+    "x = 4/3"
+   ],
+   "correctIndex": 2,
+   "back": "x = 12",
+   "explanation": "Multiply by 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2/(x+1) = 4 (x ≠ −1):",
+   "options": [
+    "x = −1/2",
+    "x = −3/2",
+    "x = 3/2",
+    "x = 1/2"
+   ],
+   "correctIndex": 0,
+   "back": "x = −1/2",
+   "explanation": "2 = 4(x+1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve (x)/(x+2) = 1/2 (x ≠ −2):",
+   "options": [
+    "x = 2",
+    "x = 4",
+    "x = 1",
+    "x = −2"
+   ],
+   "correctIndex": 0,
+   "back": "x = 2",
+   "explanation": "2x = x+2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 1/x + 1/2 = 1 (x ≠ 0):",
+   "options": [
+    "x = 2",
+    "x = 3",
+    "x = 1/2",
+    "x = 1"
+   ],
+   "correctIndex": 0,
+   "back": "x = 2",
+   "explanation": "1/x = 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solving a rational equation may produce a value that makes a denominator zero.",
+   "back": "True",
+   "explanation": "Yes; reject it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 3/(x−2) + 1 = 0 (x ≠ 2).",
+   "back": "x = −1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve (x+4)/(x) = 3 (x ≠ 0).",
+   "back": "x = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 2/(x−3) = 1 (x ≠ 3):",
+   "options": [
+    "x = 5",
+    "x = 1",
+    "x = 2",
+    "x = 3"
+   ],
+   "correctIndex": 0,
+   "back": "x = 5",
+   "explanation": "2 = x−3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 5/(2x) = 1 (x ≠ 0):",
+   "options": [
+    "x = 2",
+    "x = 10",
+    "x = 5",
+    "x = 5/2"
+   ],
+   "correctIndex": 3,
+   "back": "x = 5/2",
+   "explanation": "5 = 2x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 1/(x+1) = 2/(x+3) (x ≠ −1, −3).",
+   "back": "x = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve (x−1)/(x+1) = 0 (x ≠ −1):",
+   "options": [
+    "x = −1",
+    "x = 0",
+    "x = 1",
+    "no solution"
+   ],
+   "correctIndex": 2,
+   "back": "x = 1",
+   "explanation": "Numerator zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "x = −1 is a solution of (x−1)/(x+1) = 0.",
+   "back": "False",
+   "explanation": "x = −1 is excluded.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 4/x − 1/x = 3 (x ≠ 0).",
+   "back": "x = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an extraneous solution?",
+   "options": [
+    "x = 4",
+    "x = 1",
+    "x = 2 for (x)/(x−2) = 2+2/(x−2)",
+    "x = 0"
+   ],
+   "correctIndex": 2,
+   "back": "x = 2 for (x)/(x−2) = 2+2/(x−2)",
+   "explanation": "x = 2 excluded.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Clearing denominators always gives valid solutions.",
+   "back": "False",
+   "explanation": "Check for extraneous solutions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve x/(x−1) − 1 = 1/(x−1) (x ≠ 1).",
+   "back": "x = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 1/(2x) = 3/(x+4) (x ≠ 0, −4).",
+   "options": [
+    "x = 1/5",
+    "x = 2",
+    "x = 4",
+    "x = 4/5"
+   ],
+   "correctIndex": 3,
+   "back": "x = 4/5",
+   "explanation": "x + 4 = 6x.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve (x+2)/3 = (x−1)/2.",
+   "back": "x = 7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve x²/(x+1) = 0:",
+   "options": [
+    "x = 0",
+    "x = −1",
+    "x = 1",
+    "x = ±1"
+   ],
+   "correctIndex": 0,
+   "back": "x = 0",
+   "explanation": "Numerator zero, x ≠ −1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inequality (x−5)/(x) ≤ 0 has solution 0 < x ≤ 5.",
+   "back": "True",
+   "explanation": "Sign chart.",
+   "difficulty": "easy"
+  }
+ ]
+}

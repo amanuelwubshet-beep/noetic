@@ -1,0 +1,515 @@
+{
+ "summary": "Sense organs: skin, tongue, nose, eye and ear detect touch, taste, smell, sight, sound and balance. Receptors convert stimuli into nerve impulses processed by the brain.",
+ "keyPoints": [
+  "Receptors detect stimuli.",
+  "Eye: cornea, lens, retina (rods and cones).",
+  "Ear: cochlea for hearing, semicircular canals for balance.",
+  "Taste buds detect sweet, sour, salty, bitter, umami."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Sense organs convert stimuli into nerve impulses. The eye focuses light through the cornea and lens onto the retina, where rods detect dim light and cones detect colour. The ear’s cochlea detects sound and the semicircular canals detect balance. Taste buds and olfactory receptors detect chemicals."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Name the stimulus, the receptor cell or structure, the structure that carries the message, and the brain area that interprets it."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Light entering the eye is focused by the cornea and lens; rods and cones convert it into impulses carried by the optic nerve to the visual cortex."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Sense organs convert stimuli into:",
+   "options": [
+    "heat only",
+    "nerve impulses",
+    "hormones only",
+    "sound only"
+   ],
+   "correctIndex": 1,
+   "back": "nerve impulses",
+   "explanation": "Transduction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The light-sensitive layer of the eye is the:",
+   "options": [
+    "lens",
+    "sclera",
+    "cornea",
+    "retina"
+   ],
+   "correctIndex": 3,
+   "back": "retina",
+   "explanation": "Retina.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rods in the retina detect:",
+   "options": [
+    "dim light",
+    "sound",
+    "colour only",
+    "taste"
+   ],
+   "correctIndex": 0,
+   "back": "dim light",
+   "explanation": "Rods.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cones detect:",
+   "options": [
+    "smell",
+    "colour and bright light",
+    "dim light only",
+    "pressure"
+   ],
+   "correctIndex": 1,
+   "back": "colour and bright light",
+   "explanation": "Cones.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hearing is detected in the:",
+   "options": [
+    "cochlea",
+    "retina",
+    "semicircular canals",
+    "cornea"
+   ],
+   "correctIndex": 0,
+   "back": "cochlea",
+   "explanation": "Cochlea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The semicircular canals help maintain balance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Taste buds are located only in the stomach.",
+   "back": "False",
+   "explanation": "On the tongue.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The eardrum is also called the ______ membrane.",
+   "back": "tympanic",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the five basic tastes.",
+   "back": "sweet, sour, salty, bitter, umami.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the cornea do?",
+   "back": "refracts light entering the eye.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is accommodation in the eye?",
+   "back": "lens changes shape to focus on near or far objects.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure regulates light entering the eye?",
+   "options": [
+    "sclera",
+    "choroid only",
+    "cornea only",
+    "iris"
+   ],
+   "correctIndex": 3,
+   "back": "iris",
+   "explanation": "Iris.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The optic nerve carries impulses from the retina.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the blind spot.",
+   "back": "area where optic nerve leaves the retina, with no photoreceptors.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the Eustachian tube’s role?",
+   "options": [
+    "detects smell",
+    "equalises pressure in middle ear",
+    "focuses light",
+    "makes saliva"
+   ],
+   "correctIndex": 1,
+   "back": "equalises pressure in middle ear",
+   "explanation": "Pressure.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Olfactory receptors are in the nasal epithelium.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason smell and taste are linked.",
+   "back": "flavour depends on both smell and taste.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sense of touch is detected by:",
+   "options": [
+    "mechanoreceptors in skin",
+    "taste buds",
+    "rods",
+    "cochlea"
+   ],
+   "correctIndex": 0,
+   "back": "mechanoreceptors in skin",
+   "explanation": "Touch.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pain receptors are called nociceptors.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one function of skin as a sense organ.",
+   "back": "detects temperature, pressure and pain.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bone is in the middle ear?",
+   "options": [
+    "scapula",
+    "femur",
+    "radius",
+    "ossicles (malleus, incus, stapes)"
+   ],
+   "correctIndex": 3,
+   "back": "ossicles (malleus, incus, stapes)",
+   "explanation": "Ossicles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sound waves cause the eardrum to vibrate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of the vestibule in the ear?",
+   "back": "helps sense balance and linear movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disorder is related to lens focus failure?",
+   "options": [
+    "colour blindness",
+    "anosmia",
+    "deafness",
+    "presbyopia"
+   ],
+   "correctIndex": 3,
+   "back": "presbyopia",
+   "explanation": "Lens.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Colour blindness is often inherited.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how the iris changes pupil size.",
+   "back": "contracts in bright light and dilates in dim light.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the transparent outer layer of the eye?",
+   "options": [
+    "retina",
+    "sclera",
+    "choroid",
+    "cornea"
+   ],
+   "correctIndex": 3,
+   "back": "cornea",
+   "explanation": "Cornea.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sclera is the white outer covering.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of the choroid?",
+   "back": "supplies blood and absorbs stray light.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a stimulus?",
+   "options": [
+    "a nerve",
+    "a change detected by a receptor",
+    "a response",
+    "a hormone"
+   ],
+   "correctIndex": 1,
+   "back": "a change detected by a receptor",
+   "explanation": "Stimulus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Receptors can adapt to constant stimuli.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a receptor.",
+   "back": "cell or structure that detects a stimulus.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sense organ includes the cochlea?",
+   "options": [
+    "ear",
+    "tongue",
+    "eye",
+    "nose"
+   ],
+   "correctIndex": 0,
+   "back": "ear",
+   "explanation": "Ear.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Taste and smell both use chemical receptors.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one sign of hearing loss.",
+   "back": "difficulty understanding speech (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the function of the lacrimal gland?",
+   "options": [
+    "produces tears to moisten the eye",
+    "makes saliva",
+    "focuses light",
+    "detects sound"
+   ],
+   "correctIndex": 0,
+   "back": "produces tears to moisten the eye",
+   "explanation": "Tears.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tears contain antibacterial enzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a condition affecting the eye lens.",
+   "back": "cataract (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sense is most closely linked to memory?",
+   "options": [
+    "smell",
+    "hearing only",
+    "taste only",
+    "touch"
+   ],
+   "correctIndex": 0,
+   "back": "smell",
+   "explanation": "Olfaction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The brain processes sensory information in specific regions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is sensory adaptation?",
+   "back": "decrease in response to a constant stimulus.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure controls the amount of light entering the eye?",
+   "options": [
+    "pupil",
+    "retina",
+    "sclera",
+    "cornea"
+   ],
+   "correctIndex": 0,
+   "back": "pupil",
+   "explanation": "Pupil.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the sense of equilibrium?",
+   "options": [
+    "sight only",
+    "vestibular sense",
+    "smell",
+    "taste"
+   ],
+   "correctIndex": 1,
+   "back": "vestibular sense",
+   "explanation": "Balance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the function of the eustachian tube?",
+   "options": [
+    "makes wax",
+    "detects light",
+    "helps focus",
+    "equalises ear pressure"
+   ],
+   "correctIndex": 3,
+   "back": "equalises ear pressure",
+   "explanation": "Pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which receptor type detects pressure in skin?",
+   "options": [
+    "rods",
+    "Pacinian corpuscle",
+    "taste buds",
+    "olfactory"
+   ],
+   "correctIndex": 1,
+   "back": "Pacinian corpuscle",
+   "explanation": "Pacinian.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cones are concentrated in the fovea.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sense of smell is linked to the limbic system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the function of earwax.",
+   "back": "protects the ear canal from debris (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the eye structure that contains the photoreceptors.",
+   "back": "retina.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes nearsightedness?",
+   "options": [
+    "colour loss",
+    "difficulty seeing distant objects",
+    "night blindness",
+    "difficulty seeing near objects"
+   ],
+   "correctIndex": 1,
+   "back": "difficulty seeing distant objects",
+   "explanation": "Myopia.",
+   "difficulty": "medium"
+  }
+ ]
+}

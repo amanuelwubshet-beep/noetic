@@ -1,0 +1,500 @@
+{
+ "summary": "Graphical displays of grouped data: histograms (bars touching), frequency polygons (line joining class marks), and ogives (cumulative frequency curves).",
+ "keyPoints": [
+  "Histogram: bars with area proportional to frequency.",
+  "Frequency polygon: join class marks.",
+  "Ogive: plot cumulative frequency against upper limits."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Grouped data are shown by histograms (bars touch, area proportional to frequency), frequency polygons (lines joining class marks) and cumulative frequency curves (ogives) that show how many values lie below each limit."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Histogram: plot class boundaries on the horizontal axis and frequency density on the vertical axis when widths differ. Ogive: use upper class boundaries and cumulative frequencies, then join the points smoothly."
+  },
+  {
+   "heading": "Worked example",
+   "body": "With cumulative frequencies 5, 14, 30, 40 at upper limits 10, 20, 30, 40, the ogive rises from (10, 5) to (40, 40). The median is at cumulative frequency 20, which reads about 24 (between 20 and 30, where the curve passes 14 and 30)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A histogram for continuous grouped data has bars:",
+   "options": [
+    "zero height",
+    "overlapping",
+    "separated",
+    "touching"
+   ],
+   "correctIndex": 3,
+   "back": "touching",
+   "explanation": "Continuous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frequency polygon joins points at:",
+   "options": [
+    "upper limits only",
+    "class widths",
+    "class marks",
+    "lower limits only"
+   ],
+   "correctIndex": 2,
+   "back": "class marks",
+   "explanation": "Midpoints.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ogive plots:",
+   "options": [
+    "cumulative frequency",
+    "class width",
+    "range",
+    "mean"
+   ],
+   "correctIndex": 0,
+   "back": "cumulative frequency",
+   "explanation": "Cumulative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An ogive is always increasing.",
+   "back": "True",
+   "explanation": "Cumulative totals never decrease.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A bar chart is used for continuous quantitative data.",
+   "back": "False",
+   "explanation": "Bar charts are for categories.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The graph of cumulative frequency is called an ______.",
+   "back": "ogive",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the height of a histogram bar represent when widths are equal?",
+   "back": "the frequency.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is a frequency polygon drawn from a histogram?",
+   "back": "join midpoints of the tops of bars.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pie chart used for?",
+   "back": "showing proportions of a whole.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best display for comparing two groups?",
+   "options": [
+    "scatter plot only",
+    "pie chart only",
+    "back-to-back stem and leaf",
+    "map"
+   ],
+   "correctIndex": 2,
+   "back": "back-to-back stem and leaf",
+   "explanation": "Comparison.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A stem-and-leaf plot preserves the data values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of a histogram over a table.",
+   "back": "shows distribution shape clearly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes skew?",
+   "options": [
+    "equal spread",
+    "central value",
+    "range",
+    "asymmetry in the distribution"
+   ],
+   "correctIndex": 3,
+   "back": "asymmetry in the distribution",
+   "explanation": "Skew.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A histogram can show skewed data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the shape of a histogram with the tail to the right.",
+   "back": "positively (right) skewed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a bimodal distribution?",
+   "options": [
+    "two peaks",
+    "one peak",
+    "no peak",
+    "flat"
+   ],
+   "correctIndex": 0,
+   "back": "two peaks",
+   "explanation": "Bimodal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ogives help estimate the median.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to estimate the median from an ogive.",
+   "back": "find the cumulative frequency at half the total.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which axis of an ogive has upper class limits?",
+   "options": [
+    "horizontal",
+    "diagonal",
+    "none",
+    "vertical"
+   ],
+   "correctIndex": 0,
+   "back": "horizontal",
+   "explanation": "x-axis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Histograms and bar charts look the same in all cases.",
+   "back": "False",
+   "explanation": "They differ in data type.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of a frequency polygon.",
+   "back": "comparing distributions of two data sets on one graph.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct for drawing a histogram?",
+   "options": [
+    "unequal axes only",
+    "equal scales and no gaps for continuous data",
+    "random gaps",
+    "no labels"
+   ],
+   "correctIndex": 1,
+   "back": "equal scales and no gaps for continuous data",
+   "explanation": "Drawing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Axes must be labelled in statistical graphs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why label axes on a graph?",
+   "back": "so readers understand what is shown.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which display best compares two groups side by side?",
+   "options": [
+    "single histogram",
+    "ogive only",
+    "back-to-back bar chart",
+    "single pie"
+   ],
+   "correctIndex": 2,
+   "back": "back-to-back bar chart",
+   "explanation": "Comparison.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A bar chart can compare categories.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a display that shows exact data values.",
+   "back": "stem-and-leaf plot (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A histogram with all frequencies equal has:",
+   "options": [
+    "no bars",
+    "bars with gaps",
+    "bars of different width",
+    "bars of equal height"
+   ],
+   "correctIndex": 3,
+   "back": "bars of equal height",
+   "explanation": "Equal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which display is best for showing parts of a whole?",
+   "options": [
+    "line graph",
+    "scatter plot",
+    "pie chart",
+    "histogram"
+   ],
+   "correctIndex": 2,
+   "back": "pie chart",
+   "explanation": "Proportions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A line graph is best for:",
+   "options": [
+    "proportions",
+    "trends over time",
+    "categories only",
+    "distribution of ages"
+   ],
+   "correctIndex": 1,
+   "back": "trends over time",
+   "explanation": "Trends.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which shows relationship between two variables?",
+   "options": [
+    "scatter plot",
+    "bar chart",
+    "pie chart",
+    "histogram"
+   ],
+   "correctIndex": 0,
+   "back": "scatter plot",
+   "explanation": "Two variables.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pie charts should show few categories.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Histograms show frequency distribution of continuous data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one display for qualitative data.",
+   "back": "bar chart or pie chart (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a symmetric histogram look like?",
+   "back": "bell-shaped with mirror-image sides.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A box plot shows:",
+   "options": [
+    "frequencies only",
+    "class marks",
+    "correlation",
+    "median and quartiles"
+   ],
+   "correctIndex": 3,
+   "back": "median and quartiles",
+   "explanation": "Five-number summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A box plot displays the range.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the five-number summary.",
+   "back": "minimum, Q1, median, Q3, maximum.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a uniform distribution?",
+   "options": [
+    "left skew",
+    "two peaks",
+    "equal frequencies across classes",
+    "one tall bar"
+   ],
+   "correctIndex": 2,
+   "back": "equal frequencies across classes",
+   "explanation": "Uniform.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bar charts have gaps between bars.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why use a stem-and-leaf plot?",
+   "back": "to show data and shape while keeping values.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outlier in graph”?",
+   "options": [
+    "zero bar",
+    "average bar",
+    "central bar",
+    "bar far from others"
+   ],
+   "correctIndex": 3,
+   "back": "bar far from others",
+   "explanation": "Outlier.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphs should have titles.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one misleading feature of a poor graph.",
+   "back": "truncated vertical axis (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which display works best for discrete counts?",
+   "options": [
+    "histogram without gaps",
+    "bar chart",
+    "ogive only",
+    "continuous curve"
+   ],
+   "correctIndex": 1,
+   "back": "bar chart",
+   "explanation": "Discrete.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frequency polygon is a closed shape when extended to zero frequencies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a positively skewed distribution graph.",
+   "back": "tail extends to the right.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “normal distribution”?",
+   "options": [
+    "skewed left",
+    "uniform",
+    "bimodal",
+    "symmetric bell curve"
+   ],
+   "correctIndex": 3,
+   "back": "symmetric bell curve",
+   "explanation": "Normal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Normal distributions have mean equal to median.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of an ogive.",
+   "back": "estimating quartiles and median from grouped data.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

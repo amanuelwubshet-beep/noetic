@@ -1,0 +1,554 @@
+{
+ "summary": "The algebraic method resolves vectors into perpendicular components (x and y), adds the components, and finds magnitude by Pythagoras and direction by trigonometry.",
+ "keyPoints": [
+  "Components: Ax = A cos θ, Ay = A sin θ.",
+  "Resultant magnitude R = √(Rx² + Ry²).",
+  "Direction θ = tan⁻¹(Ry/Rx), measured from a reference axis.",
+  "Collinear vectors add directly along one line."
+ ],
+ "details": [
+  {
+   "heading": "Algebraic addition using components",
+   "body": "Algebraic addition is more accurate than drawing. Resolve each vector into x and y components, add the x components to get Rₓ, add the y components to get R_y, and then find the magnitude and direction of the resultant.\n\nR = √(Rₓ² + R_y²) and θ = tan⁻¹(R_y / Rₓ), with the quadrant chosen so that θ matches the signs of Rₓ and R_y."
+  },
+  {
+   "heading": "Procedure step by step",
+   "body": "Step 1: draw a sketch and label each vector. Step 2: choose axes, usually x to the east and y to the north. Step 3: resolve each vector into components using cos and sin of its angle from the x-axis. Step 4: add the components, paying attention to signs. Step 5: compute the magnitude using Pythagoras. Step 6: compute the direction using tan⁻¹, and check which quadrant the result lies in."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Three displacements are given: A = 4 m at 0°, B = 3 m at 90°, and C = 5 m at 233°. Components: Aₓ = 4, A_y = 0; Bₓ = 0, B_y = 3; Cₓ = 5 cos 233° = −3.0, C_y = 5 sin 233° = −4.0. Sum: Rₓ = 4 + 0 − 3.0 = 1.0 m, R_y = 0 + 3 − 4.0 = −1.0 m. Magnitude R = √(1² + (−1)²) = 1.41 m. Direction θ = tan⁻¹(−1.0/1.0) = −45°, which is 315° measured counter-clockwise from east."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "The most common error is the sign of a component. A vector pointing west has a negative x-component. Another error is using tan⁻¹ without checking the quadrant. A calculator gives an angle between −90° and 90°, so for vectors in other quadrants the angle must be adjusted by 180°."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The x-component of a vector of magnitude A at angle θ is:",
+   "options": [
+    "A cos θ",
+    "A tan θ",
+    "A sin θ",
+    "A/θ"
+   ],
+   "correctIndex": 0,
+   "back": "A cos θ",
+   "explanation": "Resolution formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The y-component of a vector of magnitude A at angle θ is:",
+   "options": [
+    "A sin θ",
+    "A²",
+    "A cot θ",
+    "A cos θ"
+   ],
+   "correctIndex": 0,
+   "back": "A sin θ",
+   "explanation": "Resolution formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of the resultant from components Rx and Ry is:",
+   "options": [
+    "Rx + Ry",
+    "√(Rx² + Ry²)",
+    "Rx × Ry",
+    "Rx − Ry"
+   ],
+   "correctIndex": 1,
+   "back": "√(Rx² + Ry²)",
+   "explanation": "Pythagoras.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of a resultant is given by:",
+   "options": [
+    "θ = Rx/Ry",
+    "θ = Rx·Ry",
+    "θ = tan⁻¹(Ry/Rx)",
+    "θ = sin Rx"
+   ],
+   "correctIndex": 2,
+   "back": "θ = tan⁻¹(Ry/Rx)",
+   "explanation": "Inverse tangent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two perpendicular vectors 3 N and 4 N give a resultant of:",
+   "options": [
+    "5 N",
+    "7 N",
+    "1 N",
+    "12 N"
+   ],
+   "correctIndex": 0,
+   "back": "5 N",
+   "explanation": "Pythagoras.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two collinear vectors 6 m east and 2 m west give:",
+   "options": [
+    "4 m west",
+    "8 m west",
+    "4 m east",
+    "8 m east"
+   ],
+   "correctIndex": 2,
+   "back": "4 m east",
+   "explanation": "Subtract along the line.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector of 10 units at 30° has an x-component of:",
+   "options": [
+    "10 sin 30°",
+    "10 × 30",
+    "10 tan 30°",
+    "10 cos 30°"
+   ],
+   "correctIndex": 3,
+   "back": "10 cos 30°",
+   "explanation": "cos for x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector of 10 units at 30° has a y-component of:",
+   "options": [
+    "10 cos 30°",
+    "10 tan 30°",
+    "3",
+    "10 sin 30° = 5"
+   ],
+   "correctIndex": 3,
+   "back": "10 sin 30° = 5",
+   "explanation": "sin for y.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Resolving a vector means:",
+   "options": [
+    "reversing it",
+    "removing direction",
+    "splitting it into perpendicular parts",
+    "doubling it"
+   ],
+   "correctIndex": 2,
+   "back": "splitting it into perpendicular parts",
+   "explanation": "Components are parts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle of a resultant is measured from:",
+   "options": [
+    "the y-axis only",
+    "a reference direction such as the x-axis",
+    "the vector tail only",
+    "no reference"
+   ],
+   "correctIndex": 1,
+   "back": "a reference direction such as the x-axis",
+   "explanation": "Reference axis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The x-component of a vector at 90° is the full magnitude.",
+   "back": "False",
+   "explanation": "cos 90° = 0, so x-component is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Algebraic and geometric methods should give the same resultant.",
+   "back": "True",
+   "explanation": "Both methods agree.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Components of a vector are always larger than the vector.",
+   "back": "False",
+   "explanation": "Components are at most the magnitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of two collinear vectors is found by adding or subtracting magnitudes.",
+   "back": "True",
+   "explanation": "Along one line.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rx = A cos θ is the ______ component of the vector.",
+   "back": "horizontal",
+   "explanation": "x-component.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ry = A sin θ is the ______ component.",
+   "back": "vertical",
+   "explanation": "y-component.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "R = √(Rx² + Ry²) follows from the ______ theorem.",
+   "back": "Pythagoras",
+   "explanation": "Right-triangle rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the resultant of 3 N east and 4 N north.",
+   "back": "5 N at tan⁻¹(4/3) ≈ 53° north of east.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to find the direction of a resultant.",
+   "back": "use θ = tan⁻¹(Ry/Rx) from the reference axis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Resolve a 20 N force at 60° into components.",
+   "back": "Fx = 20 cos 60° = 10 N; Fy = 20 sin 60° ≈ 17.3 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a component of a vector?",
+   "back": "the projection of the vector along a chosen axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does resolving a vector mean?",
+   "back": "finding its perpendicular components.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the resultant?",
+   "back": "the single vector equal in effect to others.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “algebraic method”?",
+   "options": [
+    "using components and trigonometry to add vectors",
+    "guessing",
+    "using a ruler only",
+    "drawing only"
+   ],
+   "correctIndex": 0,
+   "back": "using components and trigonometry to add vectors",
+   "explanation": "Method name.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two forces of 5 N and 12 N act at right angles. The resultant is:",
+   "options": [
+    "17 N",
+    "60 N",
+    "13 N",
+    "7 N"
+   ],
+   "correctIndex": 2,
+   "back": "13 N",
+   "explanation": "5-12-13 triangle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A displacement of 3 m east and 4 m south has a magnitude of:",
+   "options": [
+    "12 m",
+    "5 m",
+    "1 m",
+    "7 m"
+   ],
+   "correctIndex": 1,
+   "back": "5 m",
+   "explanation": "Pythagoras.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sum of components in x for vectors 2 N east and 3 N west is:",
+   "options": [
+    "1 N",
+    "6 N",
+    "−1 N",
+    "5 N"
+   ],
+   "correctIndex": 2,
+   "back": "−1 N",
+   "explanation": "East positive, west negative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If θ = 0°, the x-component of a vector equals:",
+   "options": [
+    "infinity",
+    "its negative",
+    "its magnitude",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "its magnitude",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If θ = 90°, the y-component equals:",
+   "options": [
+    "half",
+    "negative",
+    "zero",
+    "its magnitude"
+   ],
+   "correctIndex": 3,
+   "back": "its magnitude",
+   "explanation": "sin 90 = 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rx and Ry are always positive.",
+   "back": "False",
+   "explanation": "Signs depend on direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector at 135° has a negative:",
+   "options": [
+    "angle",
+    "x-component",
+    "y-component only",
+    "magnitude"
+   ],
+   "correctIndex": 1,
+   "back": "x-component",
+   "explanation": "cos 135° negative.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we choose perpendicular axes?",
+   "back": "so components can be added and the triangle relation applied.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cos θ?",
+   "back": "the ratio of adjacent to hypotenuse in a right triangle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sin θ?",
+   "back": "the ratio of opposite to hypotenuse.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vector addition by components”?",
+   "options": [
+    "adding magnitudes only",
+    "dividing by time",
+    "multiplying vectors",
+    "adding x parts and y parts separately"
+   ],
+   "correctIndex": 3,
+   "back": "adding x parts and y parts separately",
+   "explanation": "Component addition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The algebraic method works for vectors not at right angles.",
+   "back": "True",
+   "explanation": "Components are general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two vectors of 7 N and 7 N in the same direction give:",
+   "options": [
+    "14 N",
+    "49 N",
+    "0 N",
+    "7 N"
+   ],
+   "correctIndex": 0,
+   "back": "14 N",
+   "explanation": "Same direction adds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the resultant of 9 m north and 12 m east?",
+   "back": "15 m at tan⁻¹(9/12) ≈ 37° north of east.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A plane flies 100 km at 0°. Its x-component is:",
+   "options": [
+    "141 km",
+    "0 km",
+    "50 km",
+    "100 km"
+   ],
+   "correctIndex": 3,
+   "back": "100 km",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is tan θ?",
+   "back": "the ratio of opposite to adjacent side.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reference axis”?",
+   "options": [
+    "the vector’s head",
+    "the line from which an angle is measured",
+    "a random line",
+    "the vector’s tail"
+   ],
+   "correctIndex": 1,
+   "back": "the line from which an angle is measured",
+   "explanation": "Angles measured from axis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding components can give direction as well as magnitude.",
+   "back": "True",
+   "explanation": "Direction from components.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two perpendicular forces of 6 N and 8 N have resultant:",
+   "options": [
+    "10 N",
+    "2 N",
+    "48 N",
+    "14 N"
+   ],
+   "correctIndex": 0,
+   "back": "10 N",
+   "explanation": "6-8-10 triangle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector of 8 units at 0° has y-component equal to:",
+   "options": [
+    "0",
+    "4",
+    "−8",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "sin 0 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector of 8 units at 90° has x-component equal to:",
+   "options": [
+    "8",
+    "−8",
+    "0",
+    "4"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "cos 90 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two perpendicular vectors of 9 and 12 units give a resultant of:",
+   "options": [
+    "3 units",
+    "15 units",
+    "108 units",
+    "21 units"
+   ],
+   "correctIndex": 1,
+   "back": "15 units",
+   "explanation": "9-12-15 is a triple.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The resultant of two vectors at right angles is always the sum of their magnitudes.",
+   "back": "False",
+   "explanation": "It is the Pythagorean magnitude.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The component of a vector along an axis is found using ______ and sine.",
+   "back": "cosine",
+   "explanation": "Trigonometry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two forces act: 6 N east and 8 N north. Find the magnitude of the resultant.",
+   "back": "10 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reference direction?",
+   "back": "the direction from which the angle of a vector is measured.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

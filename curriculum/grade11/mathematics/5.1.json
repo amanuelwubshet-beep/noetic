@@ -1,0 +1,507 @@
+{
+ "summary": "A scalar has magnitude only; a vector has magnitude and direction. Vectors can be written as components (a, b) or (a, b, c), with magnitude |v| = √(a²+b²) and unit vector v/|v|.",
+ "keyPoints": [
+  "Vector components (a,b).",
+  "|v| = √(a²+b²).",
+  "Unit vector: v/|v|."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A scalar has only magnitude; a vector has magnitude and direction. A vector can be written in component form v = (a, b) or v = a i + b j, where i and j are unit vectors along the axes. The magnitude is |v| = √(a² + b²)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Find components from start and end points: subtract coordinates (end − start). 2. Find the magnitude with Pythagoras. 3. Find direction with tan θ = b/a, respecting the quadrant. 4. Scalar multiplication multiplies each component."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Vector from A(1, 2) to B(4, 6) is (3, 4). Its magnitude is √(9 + 16) = 5."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The magnitude of (3,4) is:",
+   "options": [
+    "12",
+    "√7",
+    "7",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Pythagoras.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of (−6, 8) is:",
+   "options": [
+    "√28",
+    "14",
+    "2",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "36+64=100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A scalar quantity example is:",
+   "options": [
+    "displacement",
+    "force",
+    "temperature",
+    "velocity"
+   ],
+   "correctIndex": 2,
+   "back": "temperature",
+   "explanation": "No direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit vector in the direction of (3,4) is:",
+   "options": [
+    "(3,4)",
+    "(3/5, 4/5)",
+    "(1,1)",
+    "(5,5)"
+   ],
+   "correctIndex": 1,
+   "back": "(3/5, 4/5)",
+   "explanation": "Divide by 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector from (1,2) to (4,6) has components:",
+   "options": [
+    "(4, 6)",
+    "(5, 8)",
+    "(−3, −4)",
+    "(3, 4)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 4)",
+   "explanation": "End minus start.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity is a vector quantity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speed is a vector quantity.",
+   "back": "False",
+   "explanation": "Speed is a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A vector with magnitude 1 is a ______ vector.",
+   "back": "unit",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find |v| for v = (5, 12).",
+   "back": "13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the unit vector of (0, −2).",
+   "back": "(0, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a position vector?",
+   "back": "vector from origin to a point.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The zero vector has magnitude:",
+   "options": [
+    "0",
+    "negative",
+    "undefined",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two equal vectors have equal magnitudes and directions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the vector from (2,−1) to (5,3) in component form.",
+   "back": "(3, 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "|(1,1,1)| equals:",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "√3"
+   ],
+   "correctIndex": 3,
+   "back": "√3",
+   "explanation": "Three dimensions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The magnitude of a vector is never negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the magnitude of (2, 2, 1).",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The vector (2,3)+(−2,3) equals:",
+   "options": [
+    "(4, 6)",
+    "(0, 0)",
+    "(2, 6)",
+    "(0, 6)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 6)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector components depend on the coordinate system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the magnitude of 2v if |v| = 3?",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a scalar multiple of a vector?",
+   "back": "vector multiplied by a number.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector has direction east?",
+   "options": [
+    "(−1, 0)",
+    "(0, −1)",
+    "(1, 0)",
+    "(0, 1)"
+   ],
+   "correctIndex": 2,
+   "back": "(1, 0)",
+   "explanation": "East is positive x.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector can be drawn as an arrow.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the components of the vector of length 10 in direction (1,0).",
+   "back": "(10, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of (0,7) is:",
+   "options": [
+    "0",
+    "√7",
+    "49",
+    "7"
+   ],
+   "correctIndex": 3,
+   "back": "7",
+   "explanation": "Length.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of (1,−1) is:",
+   "options": [
+    "2",
+    "√2",
+    "1",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "√2",
+   "explanation": "√(1+1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is a scalar?",
+   "options": [
+    "velocity and force",
+    "acceleration and force",
+    "mass and time",
+    "displacement and velocity"
+   ],
+   "correctIndex": 2,
+   "back": "mass and time",
+   "explanation": "No direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A unit vector along (0,5) is:",
+   "options": [
+    "(5,0)",
+    "(0,5)",
+    "(1,1)",
+    "(0,1)"
+   ],
+   "correctIndex": 3,
+   "back": "(0,1)",
+   "explanation": "Divide by 5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is a vector quantity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance is a vector quantity.",
+   "back": "False",
+   "explanation": "Scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The vector (a,b) has components a and ______.",
+   "back": "b",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find |v| for v=(8,6).",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the unit vector of (3,0,4).",
+   "back": "(3/5, 0, 4/5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a direction vector?",
+   "back": "a vector showing direction, often normalised.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector has magnitude 5?",
+   "options": [
+    "(2,2)",
+    "(4,4)",
+    "(1,1)",
+    "(3,4)"
+   ],
+   "correctIndex": 3,
+   "back": "(3,4)",
+   "explanation": "3,4,5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(a,b) and (b,a) have the same magnitude.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the magnitude of (1,2,2).",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The vector from (0,0) to (−3,4) has magnitude:",
+   "options": [
+    "7",
+    "5",
+    "1",
+    "√7"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Pythagoras.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unit vectors have magnitude 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a vector of magnitude 10 in direction (1,0).",
+   "back": "(10, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a vector quantity?",
+   "options": [
+    "velocity",
+    "displacement",
+    "mass",
+    "force"
+   ],
+   "correctIndex": 2,
+   "back": "mass",
+   "explanation": "Scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equal vectors have the same length.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a unit vector along (1,1).",
+   "back": "(1/√2, 1/√2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of (2,−2) is:",
+   "options": [
+    "0",
+    "4",
+    "2√2",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "2√2",
+   "explanation": "√8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector can have zero magnitude and nonzero components.",
+   "back": "False",
+   "explanation": "Zero magnitude means zero vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the length of the vector from (1,1) to (4,5).",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the direction cosine of (3,4) along x?",
+   "options": [
+    "1",
+    "3/5",
+    "4/5",
+    "3/4"
+   ],
+   "correctIndex": 1,
+   "back": "3/5",
+   "explanation": "a/|v|.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Direction cosines of a unit vector satisfy cos²α+cos²β+cos²γ=1 in 3D.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the direction cosine along x of (0,0,2) (in 3D).",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "|v| for v=(1,1,1,1) in 4D is:",
+   "options": [
+    "√3",
+    "2",
+    "1",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "√4.",
+   "difficulty": "hard"
+  }
+ ]
+}

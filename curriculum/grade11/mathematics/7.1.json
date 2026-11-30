@@ -1,0 +1,514 @@
+{
+ "summary": "Data are collected as qualitative (categorical) or quantitative (numerical; discrete or continuous). Each variable has a level of measurement: nominal, ordinal, interval or ratio.",
+ "keyPoints": [
+  "Qualitative vs quantitative.",
+  "Discrete counts; continuous measured.",
+  "Levels: nominal, ordinal, interval, ratio."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Data are values collected about a population. Qualitative (categorical) data describe qualities, such as colour or type. Quantitative data are numbers: discrete data are counted (number of students), continuous data are measured (height, time). Ordinal data have an order; nominal data do not."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Decide if the data are qualitative or quantitative. 2. For quantitative data, decide discrete or continuous. 3. Choose a display suitable for the type: bar charts for categories, histograms for continuous data."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Number of siblings per student is discrete quantitative data. Blood group is nominal qualitative data. Waiting time in minutes is continuous quantitative data."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Eye colour is:",
+   "options": [
+    "qualitative (nominal)",
+    "quantitative discrete",
+    "quantitative continuous",
+    "ordinal"
+   ],
+   "correctIndex": 0,
+   "back": "qualitative (nominal)",
+   "explanation": "Category.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of students in a class is:",
+   "options": [
+    "quantitative discrete",
+    "qualitative",
+    "nominal",
+    "continuous"
+   ],
+   "correctIndex": 0,
+   "back": "quantitative discrete",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Height in metres is:",
+   "options": [
+    "qualitative",
+    "discrete",
+    "quantitative continuous",
+    "nominal"
+   ],
+   "correctIndex": 2,
+   "back": "quantitative continuous",
+   "explanation": "Measured.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Satisfaction rated 1–5 is:",
+   "options": [
+    "ordinal",
+    "interval only",
+    "nominal",
+    "ratio"
+   ],
+   "correctIndex": 0,
+   "back": "ordinal",
+   "explanation": "Ordered categories.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature in Celsius is:",
+   "options": [
+    "nominal",
+    "ordinal",
+    "interval",
+    "ratio"
+   ],
+   "correctIndex": 2,
+   "back": "interval",
+   "explanation": "No true zero.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Income in birr (with zero) is:",
+   "options": [
+    "nominal",
+    "ratio",
+    "ordinal",
+    "interval"
+   ],
+   "correctIndex": 1,
+   "back": "ratio",
+   "explanation": "True zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Discrete data take values from a countable set.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Colour is quantitative data.",
+   "back": "False",
+   "explanation": "It is qualitative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Data that can be counted are ______ data.",
+   "back": "discrete",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify “number of goals scored” by type.",
+   "back": "quantitative discrete.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify “blood group” by level of measurement.",
+   "back": "nominal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a population?",
+   "back": "the entire group of interest.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sample is:",
+   "options": [
+    "the whole population",
+    "a subset of a population",
+    "a variable",
+    "a graph"
+   ],
+   "correctIndex": 1,
+   "back": "a subset of a population",
+   "explanation": "Subset.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Random sampling reduces bias.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one source of bias in sampling.",
+   "back": "convenience or self-selection (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A variable is:",
+   "options": [
+    "a constant",
+    "a sample size",
+    "a characteristic that varies among individuals",
+    "a graph"
+   ],
+   "correctIndex": 2,
+   "back": "a characteristic that varies among individuals",
+   "explanation": "Variable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ratio data permit meaningful ratios.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of interval data.",
+   "back": "calendar year or temperature in °C (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a census?",
+   "back": "a survey of every member of a population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a parameter?",
+   "options": [
+    "a variable name",
+    "a population summary value",
+    "a data point",
+    "a sample statistic"
+   ],
+   "correctIndex": 1,
+   "back": "a population summary value",
+   "explanation": "Parameter.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A statistic describes a sample.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a statistic.",
+   "back": "sample mean (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “frequency”?",
+   "options": [
+    "range",
+    "how often a value occurs",
+    "size of sample",
+    "median"
+   ],
+   "correctIndex": 1,
+   "back": "how often a value occurs",
+   "explanation": "Frequency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Qualitative data can be summarised with counts.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a ratio scale allows multiplication.",
+   "back": "it has a true zero, so ratios are meaningful.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Shoe size is:",
+   "options": [
+    "nominal only",
+    "continuous only",
+    "ordinal or interval-like numeric",
+    "qualitative"
+   ],
+   "correctIndex": 2,
+   "back": "ordinal or interval-like numeric",
+   "explanation": "Debate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Type of transport used (bus, car) is:",
+   "options": [
+    "ordinal",
+    "quantitative discrete",
+    "ratio",
+    "qualitative nominal"
+   ],
+   "correctIndex": 3,
+   "back": "qualitative nominal",
+   "explanation": "Nominal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Time to finish a race in seconds is:",
+   "options": [
+    "quantitative continuous",
+    "discrete",
+    "ordinal",
+    "nominal"
+   ],
+   "correctIndex": 0,
+   "back": "quantitative continuous",
+   "explanation": "Measured.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of cars sold per day is:",
+   "options": [
+    "nominal",
+    "continuous",
+    "quantitative discrete",
+    "qualitative"
+   ],
+   "correctIndex": 2,
+   "back": "quantitative discrete",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Letter grades A, B, C are:",
+   "options": [
+    "ratio",
+    "ordinal",
+    "interval",
+    "nominal"
+   ],
+   "correctIndex": 1,
+   "back": "ordinal",
+   "explanation": "Order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Weight in kilograms is:",
+   "options": [
+    "ratio",
+    "interval",
+    "ordinal",
+    "nominal"
+   ],
+   "correctIndex": 0,
+   "back": "ratio",
+   "explanation": "True zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gender is qualitative data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Age in years (with zero) is ratio data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Continuous data can take any value in an interval.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ordinal data can be ranked.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify “favourite subject” as a variable type.",
+   "back": "qualitative nominal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify “number of children in a family”.",
+   "back": "quantitative discrete.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify “distance travelled in km”.",
+   "back": "quantitative continuous (ratio).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is nominal data?",
+   "back": "categories with no order.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ordinal data?",
+   "back": "categories with order.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an interval scale example?",
+   "options": [
+    "weight",
+    "blood type",
+    "number of pupils",
+    "year on calendar"
+   ],
+   "correctIndex": 3,
+   "back": "year on calendar",
+   "explanation": "No true zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a ratio scale example?",
+   "options": [
+    "blood group",
+    "grade letter",
+    "ranking of teams",
+    "height in cm"
+   ],
+   "correctIndex": 3,
+   "back": "height in cm",
+   "explanation": "True zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ratio scales permit statements like “twice as much”.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the census not always used?",
+   "back": "it is costly and slow for large populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “discrete variable”?",
+   "options": [
+    "takes countable values",
+    "is categorical",
+    "takes any real value",
+    "is ordered"
+   ],
+   "correctIndex": 0,
+   "back": "takes countable values",
+   "explanation": "Discrete.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Number of phone calls per hour is discrete.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a qualitative variable from daily life.",
+   "back": "marital status (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best sample design to avoid bias?",
+   "options": [
+    "asking friends",
+    "volunteer sampling",
+    "random sampling",
+    "convenience sampling"
+   ],
+   "correctIndex": 2,
+   "back": "random sampling",
+   "explanation": "Random.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A convenience sample is always representative.",
+   "back": "False",
+   "explanation": "It is often biased.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a sampling frame?",
+   "back": "a list from which the sample is drawn.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

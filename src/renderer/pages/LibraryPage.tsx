@@ -18,7 +18,7 @@ export function LibraryPage({
 }) {
   return (
     <div className="mx-auto max-w-6xl px-8 py-8">
-      <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">Your Library</h1>
           <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">
@@ -35,7 +35,7 @@ export function LibraryPage({
         </Button>
       </header>
 
-      <div className="mx-auto max-w-3xl space-y-6">
+      <div className="mx-auto max-w-3xl space-y-4">
         {bookPanel}
 
         {decks.length === 0 && (

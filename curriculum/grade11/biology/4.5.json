@@ -1,0 +1,557 @@
+{
+ "summary": "Mendel’s laws: the law of segregation (alleles separate into gametes), the law of independent assortment (genes for different traits assort independently), and dominance. Monohybrid crosses give a 3:1 phenotype ratio; dihybrid crosses give 9:3:3:1; test crosses reveal unknown genotypes.",
+ "keyPoints": [
+  "Dominant allele masks recessive when heterozygous.",
+  "Monohybrid F2 ratio 3:1 phenotype, 1:2:1 genotype.",
+  "Dihybrid F2 ratio 9:3:3:1.",
+  "Test cross: unknown × homozygous recessive."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.5 covers Mendel’s laws of segregation and independent assortment, monohybrid and dihybrid crosses, test crosses and the Punnett square."
+  },
+  {
+   "heading": "Ratios",
+   "body": "Monohybrid: phenotype 3:1, genotype 1:2:1. Dihybrid: phenotype 9:3:3:1. Test cross reveals heterozygosity."
+  },
+  {
+   "heading": "Vocabulary",
+   "body": "Genotype, phenotype, dominance, recessiveness, homozygous, heterozygous, F1 and F2 generations."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Mendel’s law of segregation states that:",
+   "options": [
+    "both alleles go into every gamete",
+    "genes are fused",
+    "each parent passes one allele to each gamete",
+    "alleles never separate"
+   ],
+   "correctIndex": 2,
+   "back": "each parent passes one allele to each gamete",
+   "explanation": "Segregation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mendel’s law of independent assortment applies to:",
+   "options": [
+    "no genes",
+    "genes on different chromosomes",
+    "genes on the same chromosome always",
+    "mitochondrial genes"
+   ],
+   "correctIndex": 1,
+   "back": "genes on different chromosomes",
+   "explanation": "Independent assortment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A monohybrid cross Aa × Aa gives phenotype ratio:",
+   "options": [
+    "1:1",
+    "9:3:3:1",
+    "3:1",
+    "2:1"
+   ],
+   "correctIndex": 2,
+   "back": "3:1",
+   "explanation": "3:1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A monohybrid cross Aa × Aa gives genotype ratio:",
+   "options": [
+    "1:1",
+    "1:2:1",
+    "3:1",
+    "9:3:3:1"
+   ],
+   "correctIndex": 1,
+   "back": "1:2:1",
+   "explanation": "1:2:1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A dihybrid cross (AaBb × AaBb) gives phenotype ratio:",
+   "options": [
+    "1:1:1:1 only",
+    "9:3:3:1",
+    "3:1",
+    "1:2:1"
+   ],
+   "correctIndex": 1,
+   "back": "9:3:3:1",
+   "explanation": "9:3:3:1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A test cross uses the:",
+   "options": [
+    "heterozygote only",
+    "dominant homozygote only",
+    "gamete",
+    "recessive homozygote"
+   ],
+   "correctIndex": 3,
+   "back": "recessive homozygote",
+   "explanation": "Test cross.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Homozygous means:",
+   "options": [
+    "two identical alleles",
+    "two different alleles",
+    "three alleles",
+    "no alleles"
+   ],
+   "correctIndex": 0,
+   "back": "two identical alleles",
+   "explanation": "Homozygous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Heterozygous means:",
+   "options": [
+    "no alleles",
+    "two identical alleles",
+    "one allele",
+    "two different alleles"
+   ],
+   "correctIndex": 3,
+   "back": "two different alleles",
+   "explanation": "Heterozygous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mendel worked with:",
+   "options": [
+    "pea plants",
+    "humans only",
+    "bacteria",
+    "fruit flies only"
+   ],
+   "correctIndex": 0,
+   "back": "pea plants",
+   "explanation": "Peas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dominant allele is shown by:",
+   "options": [
+    "a number",
+    "a colour",
+    "a lowercase letter only",
+    "a capital letter"
+   ],
+   "correctIndex": 3,
+   "back": "a capital letter",
+   "explanation": "Notation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Recessive traits show only when homozygous recessive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The 3:1 ratio appears in F2 of monohybrid crosses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mendel’s laws apply to all genes regardless of linkage.",
+   "back": "False",
+   "explanation": "Linked genes deviate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mendel’s first law is the law of ______.",
+   "back": "segregation",
+   "explanation": "Law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mendel’s second law is the law of independent ______.",
+   "back": "assortment",
+   "explanation": "Law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An individual with alleles Aa is ______.",
+   "back": "heterozygous",
+   "explanation": "Genotype.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the cross for Aa × aa and state the ratio.",
+   "back": "Aa × aa gives 1 Aa : 1 aa (1:1 genotypic ratio).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "In pea plants, purple flowers (P) are dominant to white (p). What is the phenotype of Pp?",
+   "back": "purple.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the F1 generation in a monohybrid cross?",
+   "back": "offspring of the parental cross, all showing the dominant trait for complete dominance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a genotype?",
+   "back": "genetic makeup of an organism.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a phenotype?",
+   "back": "observable trait.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a gene locus?",
+   "back": "location of a gene on a chromosome.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “P generation”?",
+   "options": [
+    "test offspring",
+    "F1 hybrids",
+    "parental generation",
+    "F2 generation"
+   ],
+   "correctIndex": 2,
+   "back": "parental generation",
+   "explanation": "P.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “F1 generation”?",
+   "options": [
+    "parental generation",
+    "first filial generation",
+    "test cross",
+    "second generation"
+   ],
+   "correctIndex": 1,
+   "back": "first filial generation",
+   "explanation": "F1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Punnett square”?",
+   "options": [
+    "diagram predicting offspring genotypes",
+    "map of organs",
+    "map of cells",
+    "chart of blood"
+   ],
+   "correctIndex": 0,
+   "back": "diagram predicting offspring genotypes",
+   "explanation": "Punnett.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A Punnett square can predict probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a cross Tt × tt, the probability of a tall (T) offspring is:",
+   "options": [
+    "100%",
+    "75%",
+    "50%",
+    "25%"
+   ],
+   "correctIndex": 2,
+   "back": "50%",
+   "explanation": "Tt × tt.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a cross Tt × Tt, the probability of recessive tt is:",
+   "options": [
+    "50%",
+    "25%",
+    "0%",
+    "75%"
+   ],
+   "correctIndex": 1,
+   "back": "25%",
+   "explanation": "Tt × Tt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mendelian traits are controlled by single genes in simple cases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What did Mendel’s experiments show about inheritance?",
+   "back": "traits are inherited as discrete units (genes) in predictable ratios.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “law of dominance”?",
+   "options": [
+    "one allele masks another in heterozygotes",
+    "alleles never interact",
+    "alleles are lost",
+    "both alleles blend"
+   ],
+   "correctIndex": 0,
+   "back": "one allele masks another in heterozygotes",
+   "explanation": "Dominance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “incomplete dominance”?",
+   "options": [
+    "heterozygote shows dominant only",
+    "heterozygote is lethal",
+    "heterozygote shows intermediate phenotype",
+    "heterozygote shows nothing"
+   ],
+   "correctIndex": 2,
+   "back": "heterozygote shows intermediate phenotype",
+   "explanation": "Incomplete.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mendel ignored intermediate traits.",
+   "back": "False",
+   "explanation": "Mendel’s original peas showed clear dominance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “monohybrid”?",
+   "options": [
+    "cross for one trait",
+    "cross for no traits",
+    "cross for three traits",
+    "cross for two traits"
+   ],
+   "correctIndex": 0,
+   "back": "cross for one trait",
+   "explanation": "Monohybrid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dihybrid”?",
+   "options": [
+    "cross with lethal",
+    "cross for two traits",
+    "cross for no traits",
+    "cross for one trait"
+   ],
+   "correctIndex": 1,
+   "back": "cross for two traits",
+   "explanation": "Dihybrid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many gamete types does an AaBb individual produce?",
+   "back": "four (AB, Ab, aB, ab).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “linkage”?",
+   "options": [
+    "genes on separate chromosomes",
+    "random mating",
+    "mutation",
+    "genes close on the same chromosome inherited together"
+   ],
+   "correctIndex": 3,
+   "back": "genes close on the same chromosome inherited together",
+   "explanation": "Linkage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Linked genes do not assort independently.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “lethal allele”?",
+   "options": [
+    "allele with no effect",
+    "allele that is always dominant",
+    "allele that adds colour",
+    "allele causing death in homozygotes"
+   ],
+   "correctIndex": 3,
+   "back": "allele causing death in homozygotes",
+   "explanation": "Lethal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a recessive genetic disorder.",
+   "back": "cystic fibrosis or sickle-cell anaemia (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is penetrance?",
+   "back": "proportion of individuals with a genotype who show the phenotype.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “expressivity”?",
+   "options": [
+    "degree of expression of a phenotype",
+    "colour of blood",
+    "number of genes",
+    "size of cells"
+   ],
+   "correctIndex": 0,
+   "back": "degree of expression of a phenotype",
+   "explanation": "Expressivity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Environment can influence expression of some genes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pedigree”?",
+   "options": [
+    "list of cells",
+    "family tree of inherited traits",
+    "table of prices",
+    "map of rivers"
+   ],
+   "correctIndex": 1,
+   "back": "family tree of inherited traits",
+   "explanation": "Pedigree.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why did Mendel choose peas for experiments?",
+   "back": "they have clear traits, are easy to grow and cross-pollinate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genotypic ratio”?",
+   "options": [
+    "ratio of colours",
+    "ratio of times",
+    "ratio of weights",
+    "ratio of genotypes in offspring"
+   ],
+   "correctIndex": 3,
+   "back": "ratio of genotypes in offspring",
+   "explanation": "Genotypic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The phenotypic ratio can differ from genotypic ratio.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Mendelian ratio”?",
+   "options": [
+    "classic ratio from Mendel’s crosses",
+    "unknown ratio",
+    "colour ratio",
+    "random ratio"
+   ],
+   "correctIndex": 0,
+   "back": "classic ratio from Mendel’s crosses",
+   "explanation": "Mendelian.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the probability of a dihybrid double recessive offspring?",
+   "back": "1/16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heredity”?",
+   "options": [
+    "passing of traits from parents to offspring",
+    "growth of cells",
+    "change in environment",
+    "loss of genes"
+   ],
+   "correctIndex": 0,
+   "back": "passing of traits from parents to offspring",
+   "explanation": "Heredity.",
+   "difficulty": "easy"
+  }
+ ]
+}

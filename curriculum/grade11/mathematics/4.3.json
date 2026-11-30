@@ -1,0 +1,506 @@
+{
+ "summary": "The determinant of a 3×3 matrix is found by cofactor expansion along a row or column, or by the rule of Sarrus: det = a(ei − fh) − b(di − fg) + c(dh − eg).",
+ "keyPoints": [
+  "Expansion along row 1: det = a·C₁₁ + b·C₁₂ + c·C₁₃.",
+  "Choose a row with zeros to simplify."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "For a 3 × 3 matrix, expand along any row or column: det A = Σ a_ij C_ij. Choose a row or column with many zeros to simplify the work. The rule of Sarrus gives a quick mnemonic for order 3."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Choose a row or column, preferably with zeros. 2. For each non-zero entry, multiply it by its cofactor. 3. Add the results with correct signs."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For A = [[2, 0, 1], [1, 3, 2], [0, 1, 4]], expand along row 1: det = 2·det[[3,2],[1,4]] − 0 + 1·det[[1,3],[0,1]] = 2(12 − 2) + (1 − 0) = 21."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "det[[1,0,0],[0,2,0],[0,0,3]] equals:",
+   "options": [
+    "5",
+    "6",
+    "0",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Triangular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[2,0,0],[1,3,0],[4,5,6]] equals:",
+   "options": [
+    "36",
+    "30",
+    "12",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "36",
+   "explanation": "Lower triangular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,2,3],[0,1,4],[0,0,1]] equals:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Upper triangular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det of the identity I₃ is:",
+   "options": [
+    "0",
+    "9",
+    "3",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,2,3],[4,5,6],[7,8,9]] equals:",
+   "options": [
+    "3",
+    "−3",
+    "0",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Rows dependent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 3×3 determinant can be found by expansion along the first row.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Determinants of triangular matrices are products of diagonal entries.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The determinant of a triangular matrix equals the product of its ______ entries.",
+   "back": "diagonal",
+   "explanation": "Rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,2,0],[3,4,0],[5,6,7]] by expansion along column 3.",
+   "back": "−14 (expansion along column 3: 7·(1·4 − 2·3)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[2,1,3],[0,1,4],[0,0,5]].",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rule of Sarrus?",
+   "back": "a shortcut for 3×3 determinants.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using the first row expansion, det = a·C₁₁ + b·C₁₂ + c·C₁₃ where C₁₁ is:",
+   "options": [
+    "ei + fh",
+    "+ (ei − fh)",
+    "ei",
+    "− (ei − fh)"
+   ],
+   "correctIndex": 1,
+   "back": "+ (ei − fh)",
+   "explanation": "Cofactor.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Row operations change determinants in predictable ways.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,1,1],[1,2,3],[1,3,6]].",
+   "back": "1·(12−9) −1·(6−3) + 1·(3−2) = 3−3+1 = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Swapping two rows of a 3×3 matrix multiplies det by:",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "−1",
+   "explanation": "Sign.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a multiple of one row to another does not change det.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det[[3,0,0],[2,4,0],[1,1,5]].",
+   "back": "60.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,2,3],[2,4,6],[1,0,1]] equals:",
+   "options": [
+    "0",
+    "2",
+    "6",
+    "−2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Rows 1 and 2 proportional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 3×3 matrix with a repeated row has determinant zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[0,1,0],[1,0,0],[0,0,1]].",
+   "back": "−1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Laplace expansion”?",
+   "options": [
+    "diagonalisation",
+    "row reduction",
+    "cofactor expansion",
+    "integration"
+   ],
+   "correctIndex": 2,
+   "back": "cofactor expansion",
+   "explanation": "Laplace.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(3I₃) = 27.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,2,3],[0,4,5],[0,0,6]].",
+   "back": "24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the determinant of a diagonal matrix?",
+   "back": "the product of diagonal entries.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,0,0],[0,0,1],[0,1,0]] equals:",
+   "options": [
+    "2",
+    "0",
+    "−1",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "−1",
+   "explanation": "Swap two rows.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Expanding along column 2 of a 3×3 matrix is valid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[2,0,0],[1,3,0],[0,0,4]].",
+   "back": "24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,2,0],[0,1,0],[3,4,5]] equals:",
+   "options": [
+    "7",
+    "1",
+    "0",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Expand column 3: 5·1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[2,0,0],[0,2,0],[0,0,2]] equals:",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "2³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,1,0],[0,1,1],[1,0,1]] equals:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "1(1−0)−1(0−1)+0=2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 3×3 matrix with a column of zeros has determinant 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,0,2],[0,1,0],[3,0,4]].",
+   "back": "−2 (expand row 2: 1·(4−6)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[4,1,0],[2,3,0],[1,5,2]] equals:",
+   "options": [
+    "22",
+    "20",
+    "18",
+    "10"
+   ],
+   "correctIndex": 1,
+   "back": "20",
+   "explanation": "2·(12−2)=20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Expansion along a row with zeros simplifies computation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,2,3],[4,5,6],[7,8,10]].",
+   "back": "−3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[3,1,0],[0,3,1],[1,0,3]] equals:",
+   "options": [
+    "30",
+    "28",
+    "27",
+    "24"
+   ],
+   "correctIndex": 1,
+   "back": "28",
+   "explanation": "3·9 − 1·(−1) = 28.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Sarrus’ scheme?",
+   "back": "diagonal products method for 3×3.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The determinant of a 3×3 identity is 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[2,3,1],[0,0,0],[1,4,5]].",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,0,0],[2,1,0],[3,4,1]] equals:",
+   "options": [
+    "6",
+    "0",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Lower triangular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diagonal matrices have determinant equal to the sum of diagonal entries.",
+   "back": "False",
+   "explanation": "Product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[1,1,1],[0,2,2],[0,0,3]].",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[a,0,0],[0,b,0],[0,0,c]] equals:",
+   "options": [
+    "0",
+    "abc",
+    "a+b+c",
+    "ab"
+   ],
+   "correctIndex": 1,
+   "back": "abc",
+   "explanation": "Product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Row operations preserve triangularity.",
+   "back": "False",
+   "explanation": "Not always.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[0,0,1],[0,1,0],[1,0,0]].",
+   "back": "−1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det[[1,2,3],[1,2,3],[0,1,0]] equals:",
+   "options": [
+    "2",
+    "0",
+    "−1",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Equal rows.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(A) for 3×3 A uses 6 terms in Sarrus.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det[[2,1,0],[1,2,1],[0,1,2]].",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The determinant of [[1,2,3],[0,4,5],[1,2,3]] is:",
+   "options": [
+    "−2",
+    "12",
+    "0",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Equal rows 1 and 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A matrix with all diagonal entries zero may still be invertible.",
+   "back": "True",
+   "explanation": "Yes (e.g. [[0,1],[1,0]]).",
+   "difficulty": "easy"
+  }
+ ]
+}

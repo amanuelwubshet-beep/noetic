@@ -69,7 +69,7 @@ const api: AmexApi = {
   saveNote: (note) => ipcRenderer.invoke('notes:save', note),
   deleteNote: (noteId: string) => ipcRenderer.invoke('notes:delete', noteId),
 
-  speak: (text: string): Promise<SpeechResult> => ipcRenderer.invoke('speech:speak', text),
+  speak: (text: string, pack?: string): Promise<SpeechResult> => ipcRenderer.invoke('speech:speak', text, pack),
   stopSpeech: (): Promise<void> => ipcRenderer.invoke('speech:stop'),
   explainCard: (cardId: string): Promise<{ ok: boolean; text: string }> =>
     ipcRenderer.invoke('explain:card', cardId),

@@ -1,0 +1,507 @@
+{
+ "summary": "Permutations: ordered arrangements, P(n,r) = n!/(n−r)!. Combinations: unordered selections, C(n,r) = n!/(r!(n−r)!).",
+ "keyPoints": [
+  "P(n,r) = n!/(n−r)!.",
+  "C(n,r) = n!/(r!(n−r)!).",
+  "Order matters for permutations only."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A permutation of r items from n is P(n, r) = n!/(n − r)!. A combination is C(n, r) = n!/(r!(n − r)!), where order does not matter. Combinations count the subsets of size r."
+  },
+  {
+   "heading": "How to solve",
+   "body": "If order matters, use P(n, r). If order does not matter, use C(n, r). Check the word problem: “arrange” suggests permutations; “choose” or “select” suggests combinations."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A committee of 3 from 8 people: C(8, 3) = 56. Seating 3 people in order from 8: P(8, 3) = 336."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "P(5,2) equals:",
+   "options": [
+    "120",
+    "25",
+    "10",
+    "20"
+   ],
+   "correctIndex": 3,
+   "back": "20",
+   "explanation": "5·4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "C(5,2) equals:",
+   "options": [
+    "20",
+    "10",
+    "5",
+    "120"
+   ],
+   "correctIndex": 1,
+   "back": "10",
+   "explanation": "5!/(2!3!).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "C(6,3) equals:",
+   "options": [
+    "15",
+    "120",
+    "6",
+    "20"
+   ],
+   "correctIndex": 3,
+   "back": "20",
+   "explanation": "6!/(3!3!).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(4,4) equals:",
+   "options": [
+    "16",
+    "4",
+    "24",
+    "256"
+   ],
+   "correctIndex": 2,
+   "back": "24",
+   "explanation": "4!.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C(n,0) equals:",
+   "options": [
+    "n",
+    "n!",
+    "1",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "1",
+   "explanation": "One way.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,r) = C(n, n−r).",
+   "back": "True",
+   "explanation": "Symmetry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(n,r) is always less than or equal to C(n,r) times r!.",
+   "back": "True",
+   "explanation": "Yes, equal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The number of ways to choose r objects from n when order does not matter is C(n, ______).",
+   "back": "r",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many 3-letter arrangements from ABCDE?",
+   "back": "P(5,3) = 60.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many committees of 3 from 8 people?",
+   "back": "C(8,3) = 56.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is n factorial?",
+   "back": "product of positive integers up to n.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "5! equals:",
+   "options": [
+    "25",
+    "100",
+    "120",
+    "60"
+   ],
+   "correctIndex": 2,
+   "back": "120",
+   "explanation": "5·4·3·2·1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "0! equals 1.",
+   "back": "True",
+   "explanation": "Convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute 6!/4!.",
+   "back": "30.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a permutation?",
+   "options": [
+    "unordered group",
+    "ordered arrangement",
+    "average",
+    "sum"
+   ],
+   "correctIndex": 1,
+   "back": "ordered arrangement",
+   "explanation": "Permutation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combinations ignore order.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many ways to seat 4 people in a row?",
+   "back": "24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C(10,1) equals:",
+   "options": [
+    "10",
+    "45",
+    "100",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Choose one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,n) = 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many handshakes among 5 people (each pair once)?",
+   "back": "C(5,2) = 10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the formula for P(n,r)?",
+   "options": [
+    "n!/(r!(n−r)!)",
+    "n!/(n−r)!",
+    "n!·r!",
+    "n!/r!"
+   ],
+   "correctIndex": 1,
+   "back": "n!/(n−r)!",
+   "explanation": "Permutation formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(n,r) grows faster than C(n,r) for fixed n, r.",
+   "back": "True",
+   "explanation": "Yes, by r!.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the number of 2-digit numbers with distinct digits from 1–5.",
+   "back": "P(5,2) = 20.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C(7,2) equals:",
+   "options": [
+    "21",
+    "42",
+    "14",
+    "7"
+   ],
+   "correctIndex": 0,
+   "back": "21",
+   "explanation": "7·6/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Permutations of letters of word CAT are 6.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many ways to choose 2 cards from 52 (unordered)?",
+   "back": "C(52,2) = 1326.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(4,2) equals:",
+   "options": [
+    "12",
+    "6",
+    "24",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "12",
+   "explanation": "4·3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "C(4,2) equals:",
+   "options": [
+    "4",
+    "6",
+    "12",
+    "8"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Choose 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "C(10,3) equals:",
+   "options": [
+    "120",
+    "210",
+    "45",
+    "720"
+   ],
+   "correctIndex": 0,
+   "back": "120",
+   "explanation": "10·9·8/6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(6,3) equals:",
+   "options": [
+    "216",
+    "20",
+    "120",
+    "60"
+   ],
+   "correctIndex": 2,
+   "back": "120",
+   "explanation": "6·5·4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,r) ≤ P(n,r).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(5,5) equals 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many ways to arrange 5 books in a shelf?",
+   "back": "120.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many ways to choose 4 books from 9?",
+   "back": "C(9,4) = 126.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a combination?",
+   "back": "selection where order does not matter.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ways to pick a 2-person group from 6:",
+   "options": [
+    "30",
+    "15",
+    "6",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "15",
+   "explanation": "C(6,2).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Permutations use factorials.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many anagrams of the word BOOK?",
+   "back": "4!/2! = 12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Arrangements of the word LEVEL:",
+   "options": [
+    "120",
+    "30",
+    "15",
+    "60"
+   ],
+   "correctIndex": 1,
+   "back": "30",
+   "explanation": "5!/(2!2!) = 30.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repeated letters reduce distinct permutations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Choose 3 letters from 5, order not important: count.",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(n,n) equals:",
+   "options": [
+    "n²",
+    "n!",
+    "n",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "n!",
+   "explanation": "All arrangements.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,r) = n!/(r!(n−r)!).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Select a committee of 2 from 4 men and 3 women total 7 people.",
+   "back": "C(7,2)=21.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “arrangement”?",
+   "options": [
+    "sum",
+    "average",
+    "unordered selection",
+    "ordered selection"
+   ],
+   "correctIndex": 3,
+   "back": "ordered selection",
+   "explanation": "Arrangement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Combinations count subsets of a given size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Number of ways to form a line of 3 people from 5 (ordered)?",
+   "back": "60.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C(12,11) equals:",
+   "options": [
+    "11",
+    "132",
+    "1",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "C(n,n−1)=n.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C(n,0) = C(n,n) = 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find 8!/6! value.",
+   "back": "56.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

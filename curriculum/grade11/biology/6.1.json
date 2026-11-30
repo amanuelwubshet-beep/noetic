@@ -1,0 +1,550 @@
+{
+ "summary": "Population ecology studies population size, density, dispersal, growth and regulation. Exponential growth follows dN/dt = rN; logistic growth includes carrying capacity K. Age structure and demographic changes affect population growth, and density-dependent factors regulate it.",
+ "keyPoints": [
+  "Density = individuals per unit area.",
+  "Exponential growth: J-shaped; logistic growth: S-shaped.",
+  "Carrying capacity K limits population size.",
+  "Dispersal: movement of individuals."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.1 covers population size, density, dispersal, exponential and logistic growth, age structure, carrying capacity, and regulation by density-dependent and independent factors."
+  },
+  {
+   "heading": "Growth models",
+   "body": "Exponential growth: dN/dt = rN (J-shaped). Logistic growth: dN/dt = rN(1 − N/K) (S-shaped)."
+  },
+  {
+   "heading": "Regulation",
+   "body": "Density-dependent factors such as competition, predation and disease intensify as populations grow; density-independent factors such as floods and fires act regardless of density."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Population density is:",
+   "options": [
+    "area per individual",
+    "number of individuals per unit area",
+    "age only",
+    "total mass only"
+   ],
+   "correctIndex": 1,
+   "back": "number of individuals per unit area",
+   "explanation": "Density.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Exponential growth gives a curve that is:",
+   "options": [
+    "S-shaped",
+    "U-shaped",
+    "J-shaped",
+    "flat"
+   ],
+   "correctIndex": 2,
+   "back": "J-shaped",
+   "explanation": "J-shape.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Logistic growth gives a curve that is:",
+   "options": [
+    "linear",
+    "S-shaped",
+    "flat",
+    "J-shaped"
+   ],
+   "correctIndex": 1,
+   "back": "S-shaped",
+   "explanation": "S-shape.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Carrying capacity is:",
+   "options": [
+    "the death rate",
+    "the population birth rate",
+    "the minimum population",
+    "the maximum population the environment supports"
+   ],
+   "correctIndex": 3,
+   "back": "the maximum population the environment supports",
+   "explanation": "K.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Exponential growth equation is:",
+   "options": [
+    "dN/dt = rN",
+    "dN/dt = K",
+    "N = 0",
+    "dN/dt = -rN only"
+   ],
+   "correctIndex": 0,
+   "back": "dN/dt = rN",
+   "explanation": "Exponential.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Dispersal is:",
+   "options": [
+    "death of individuals",
+    "fixed living",
+    "movement of individuals away from birthplace or population",
+    "asexual reproduction"
+   ],
+   "correctIndex": 2,
+   "back": "movement of individuals away from birthplace or population",
+   "explanation": "Dispersal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Density-dependent factors:",
+   "options": [
+    "are constant",
+    "depend only on weather",
+    "never affect population",
+    "become stronger as population increases"
+   ],
+   "correctIndex": 3,
+   "back": "become stronger as population increases",
+   "explanation": "Density dependent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Density-independent factors include:",
+   "options": [
+    "disease only",
+    "floods and fires",
+    "predation only",
+    "competition only"
+   ],
+   "correctIndex": 1,
+   "back": "floods and fires",
+   "explanation": "Density independent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carrying capacity changes with resources.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Logistic growth slows as population approaches K.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Population growth in unlimited resources is ______ growth.",
+   "back": "exponential",
+   "explanation": "Type.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The age structure of a population affects its ______ rate.",
+   "back": "growth",
+   "explanation": "Demography.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate density: 100 animals in 20 hectares.",
+   "back": "5 animals per hectare.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a density-dependent factor.",
+   "back": "competition for food or disease spread (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is r in dN/dt = rN?",
+   "back": "intrinsic rate of increase.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is K?",
+   "back": "carrying capacity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “population”?",
+   "options": [
+    "group of species",
+    "group of individuals of one species in an area",
+    "group of biomes",
+    "group of ecosystems"
+   ],
+   "correctIndex": 1,
+   "back": "group of individuals of one species in an area",
+   "explanation": "Population.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “age structure”?",
+   "options": [
+    "mass of leaves",
+    "size of cells",
+    "colour of animals",
+    "proportion of individuals of each age class"
+   ],
+   "correctIndex": 3,
+   "back": "proportion of individuals of each age class",
+   "explanation": "Age structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A population with many young individuals may grow rapidly.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “survivorship curve”?",
+   "options": [
+    "graph of rainfall",
+    "graph of survival by age",
+    "graph of tides",
+    "graph of colour"
+   ],
+   "correctIndex": 1,
+   "back": "graph of survival by age",
+   "explanation": "Survivorship.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a Type I survivorship curve.",
+   "back": "most survive to old age, then die sharply (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “population regulation”?",
+   "options": [
+    "processes that increase size",
+    "processes that do nothing",
+    "processes that stop growth only",
+    "processes that control population size"
+   ],
+   "correctIndex": 3,
+   "back": "processes that control population size",
+   "explanation": "Regulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Predators can regulate prey population size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “limiting factor”?",
+   "options": [
+    "factor that accelerates growth",
+    "factor that restricts population growth",
+    "factor that adds water",
+    "factor with no effect"
+   ],
+   "correctIndex": 1,
+   "back": "factor that restricts population growth",
+   "explanation": "Limiting.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between dispersal and migration?",
+   "back": "dispersal is one-way spreading; migration is seasonal return movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “immigration”?",
+   "options": [
+    "individuals born",
+    "individuals dying",
+    "individuals entering a population",
+    "individuals leaving"
+   ],
+   "correctIndex": 2,
+   "back": "individuals entering a population",
+   "explanation": "Immigration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Emigration decreases population size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “birth rate”?",
+   "options": [
+    "mass per time",
+    "deaths per time",
+    "number of births per individual per time",
+    "area per time"
+   ],
+   "correctIndex": 2,
+   "back": "number of births per individual per time",
+   "explanation": "Birth rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the formula for population change.",
+   "back": "ΔN = B − D + I − E.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “death rate”?",
+   "options": [
+    "mass per time",
+    "births per time",
+    "area per time",
+    "number of deaths per time"
+   ],
+   "correctIndex": 3,
+   "back": "number of deaths per time",
+   "explanation": "Death rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Overcrowding can increase disease spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “population cycle”?",
+   "options": [
+    "regular fluctuations in population numbers",
+    "constant size",
+    "no change",
+    "random noise"
+   ],
+   "correctIndex": 0,
+   "back": "regular fluctuations in population numbers",
+   "explanation": "Cycle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a population cycle.",
+   "back": "snowshoe hare and lynx cycle (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a predator–prey cycle?",
+   "back": "population oscillation between predators and prey.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “r-selected species”?",
+   "options": [
+    "species producing many offspring with little care",
+    "species with long life only",
+    "species with no offspring",
+    "species with few offspring"
+   ],
+   "correctIndex": 0,
+   "back": "species producing many offspring with little care",
+   "explanation": "r-selected.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "K-selected species invest heavily in each offspring.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “K-selected species”?",
+   "options": [
+    "species with no predators",
+    "species with no care",
+    "species with few offspring and high care",
+    "species with many offspring"
+   ],
+   "correctIndex": 2,
+   "back": "species with few offspring and high care",
+   "explanation": "K-selected.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an r-selected organism.",
+   "back": "mice or insects (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “population viability”?",
+   "options": [
+    "population colour",
+    "population size only",
+    "ability of a population to persist",
+    "population age only"
+   ],
+   "correctIndex": 2,
+   "back": "ability of a population to persist",
+   "explanation": "Viability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Small populations face higher extinction risk.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Allee effect”?",
+   "options": [
+    "growth only at high density",
+    "increase at low density",
+    "no change at any density",
+    "reduced growth at low population density"
+   ],
+   "correctIndex": 3,
+   "back": "reduced growth at low population density",
+   "explanation": "Allee.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is conservation of small populations urgent?",
+   "back": "they have higher extinction risk due to genetic and demographic factors.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a metapopulation?",
+   "back": "a set of populations linked by dispersal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “niche”?",
+   "options": [
+    "size of a tree",
+    "role of an organism in its environment",
+    "address of an animal",
+    "colour of a plant"
+   ],
+   "correctIndex": 1,
+   "back": "role of an organism in its environment",
+   "explanation": "Niche.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Competition can limit population size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interspecific competition”?",
+   "options": [
+    "feeding only",
+    "competition between different species",
+    "competition within species",
+    "mating only"
+   ],
+   "correctIndex": 1,
+   "back": "competition between different species",
+   "explanation": "Interspecific.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of intraspecific competition.",
+   "back": "lions competing for territory (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A population of 500 grows at r = 0.1 per year (exponential). After one year it is roughly:",
+   "options": [
+    "5000",
+    "50",
+    "550",
+    "500"
+   ],
+   "correctIndex": 2,
+   "back": "550",
+   "explanation": "500 × 1.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is most density-dependent?",
+   "options": [
+    "fire",
+    "competition for food",
+    "flood",
+    "drought"
+   ],
+   "correctIndex": 1,
+   "back": "competition for food",
+   "explanation": "Density dependent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Logistic growth is more realistic for most natural populations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

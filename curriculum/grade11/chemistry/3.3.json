@@ -1,0 +1,550 @@
+{
+ "summary": "The gas laws: Boyle’s law (P ∝ 1/V at constant T), Charles’s law (V ∝ T at constant P), Gay-Lussac’s law (P ∝ T at constant V), Avogadro’s law (V ∝ n). Combined ideal gas law PV = nRT with R = 8.314 J/(mol·K). Temperature must be in kelvin.",
+ "keyPoints": [
+  "Boyle: P1V1 = P2V2.",
+  "Charles: V1/T1 = V2/T2.",
+  "Ideal gas: PV = nRT.",
+  "Standard molar volume at STP ≈ 22.4 L/mol."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.3 covers the gas laws: Boyle, Charles, Gay-Lussac and Avogadro, the ideal gas equation PV = nRT, and standard molar volume."
+  },
+  {
+   "heading": "Key equations",
+   "body": "P1V1 = P2V2 (constant T); V1/T1 = V2/T2 (constant P); P1/T1 = P2/T2 (constant V); PV = nRT."
+  },
+  {
+   "heading": "Units",
+   "body": "Use kelvin for temperature, consistent pressure and volume units, and R = 8.314 J/(mol·K) with SI units."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Boyle’s law states that at constant temperature pressure is:",
+   "options": [
+    "proportional to temperature",
+    "directly proportional to volume",
+    "independent of volume",
+    "inversely proportional to volume"
+   ],
+   "correctIndex": 3,
+   "back": "inversely proportional to volume",
+   "explanation": "Boyle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Charles’s law states that at constant pressure volume is:",
+   "options": [
+    "directly proportional to Kelvin temperature",
+    "independent of temperature",
+    "proportional to pressure",
+    "inversely proportional to temperature"
+   ],
+   "correctIndex": 0,
+   "back": "directly proportional to Kelvin temperature",
+   "explanation": "Charles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The ideal gas equation is:",
+   "options": [
+    "V = PnT",
+    "PV = nR/T",
+    "PV = nRT",
+    "P = nVT"
+   ],
+   "correctIndex": 2,
+   "back": "PV = nRT",
+   "explanation": "Ideal gas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of R in SI units is:",
+   "options": [
+    "6.02 J/K",
+    "8.314 J/(mol·K)",
+    "22.4 L/mol",
+    "0.0821 J/mol"
+   ],
+   "correctIndex": 1,
+   "back": "8.314 J/(mol·K)",
+   "explanation": "Gas constant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At STP, one mole of an ideal gas occupies about:",
+   "options": [
+    "6.02 L",
+    "1 L",
+    "100 L",
+    "22.4 L"
+   ],
+   "correctIndex": 3,
+   "back": "22.4 L",
+   "explanation": "Molar volume.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas at 2 atm occupies 3 L. At constant T, at 6 atm volume is:",
+   "options": [
+    "9 L",
+    "1 L",
+    "6 L",
+    "3 L"
+   ],
+   "correctIndex": 1,
+   "back": "1 L",
+   "explanation": "Boyle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas at 300 K occupies 2 L. At 600 K, at constant P, volume is:",
+   "options": [
+    "4 L",
+    "8 L",
+    "2 L",
+    "1 L"
+   ],
+   "correctIndex": 0,
+   "back": "4 L",
+   "explanation": "Charles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Avogadro’s law: at constant T and P, volume is proportional to:",
+   "options": [
+    "pressure",
+    "molar mass",
+    "number of moles",
+    "temperature"
+   ],
+   "correctIndex": 2,
+   "back": "number of moles",
+   "explanation": "Avogadro.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature in gas law calculations must be in:",
+   "options": [
+    "Celsius",
+    "kelvin",
+    "ºR only",
+    "Fahrenheit"
+   ],
+   "correctIndex": 1,
+   "back": "kelvin",
+   "explanation": "Absolute scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gay-Lussac’s law: at constant volume, pressure is proportional to:",
+   "options": [
+    "volume",
+    "absolute temperature",
+    "moles",
+    "molar mass"
+   ],
+   "correctIndex": 1,
+   "back": "absolute temperature",
+   "explanation": "P ∝ T.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Boyle’s law applies at constant temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charles’s law uses Celsius temperatures directly.",
+   "back": "False",
+   "explanation": "It uses kelvin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One mole of any ideal gas at STP occupies 22.4 L.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pressure and volume are ______ proportional at constant temperature.",
+   "back": "inversely",
+   "explanation": "Boyle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The gas constant R equals 8.314 J/(mol·K) in ______ units.",
+   "back": "SI",
+   "explanation": "Units.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Absolute zero is ______ K.",
+   "back": "0",
+   "explanation": "Kelvin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A gas occupies 5 L at 1 atm. What volume at 4 atm (constant T)?",
+   "back": "1.25 L.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate n for 2 atm, 10 L at 300 K (R = 0.0821 L·atm/(mol·K)).",
+   "back": "0.81 mol (PV/RT).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption makes the ideal gas law approximate?",
+   "back": "particles have negligible volume and no intermolecular forces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Boyle’s law?",
+   "back": "P inversely proportional to V at constant T.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Charles’s law?",
+   "back": "V proportional to T at constant P.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the combined gas law?",
+   "back": "P1V1/T1 = P2V2/T2.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas at 1 atm and 273 K has volume 22.4 L for 1 mol. This is:",
+   "options": [
+    "vacuum",
+    "SATP",
+    "triple point",
+    "STP conditions"
+   ],
+   "correctIndex": 3,
+   "back": "STP conditions",
+   "explanation": "STP.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pressure unit is standard in gas law tables?",
+   "options": [
+    "kelvin",
+    "atmosphere",
+    "newton",
+    "joule"
+   ],
+   "correctIndex": 1,
+   "back": "atmosphere",
+   "explanation": "Atm.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the moles at constant P and T doubles the volume.",
+   "back": "True",
+   "explanation": "Avogadro.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “standard temperature”?",
+   "options": [
+    "298 K",
+    "373 K",
+    "0 K",
+    "273.15 K"
+   ],
+   "correctIndex": 3,
+   "back": "273.15 K",
+   "explanation": "STP.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 25 °C to kelvin.",
+   "back": "298 K.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A balloon at 300 K has 2 L. If warmed to 330 K at constant P, volume is:",
+   "options": [
+    "2 L",
+    "3 L",
+    "2.2 L",
+    "1.8 L"
+   ],
+   "correctIndex": 2,
+   "back": "2.2 L",
+   "explanation": "2×330/300.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas density increases with increasing molar mass at constant P and T.",
+   "back": "True",
+   "explanation": "d = PM/RT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “partial pressure”?",
+   "options": [
+    "total pressure of a solid",
+    "pressure of one gas in a mixture",
+    "pressure in a liquid",
+    "pressure of ice"
+   ],
+   "correctIndex": 1,
+   "back": "pressure of one gas in a mixture",
+   "explanation": "Dalton.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a sealed can explodes when heated.",
+   "back": "pressure rises with temperature at constant volume (Gay-Lussac).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which law explains that gases mix according to their partial pressures?",
+   "options": [
+    "Hess’s law",
+    "Dalton’s law",
+    "Charles’s law",
+    "Boyle’s law"
+   ],
+   "correctIndex": 1,
+   "back": "Dalton’s law",
+   "explanation": "Dalton.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gases at high pressure deviate from ideal behaviour.",
+   "back": "True",
+   "explanation": "Real gases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molar volume”?",
+   "options": [
+    "density of gas",
+    "speed of gas",
+    "mass of gas",
+    "volume occupied by one mole of gas"
+   ],
+   "correctIndex": 3,
+   "back": "volume occupied by one mole of gas",
+   "explanation": "Molar volume.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the molar mass of CO₂?",
+   "back": "44 g/mol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ideal gas constant”?",
+   "options": [
+    "G in gravity",
+    "h in quantum",
+    "k in Boltzmann only",
+    "R in PV = nRT"
+   ],
+   "correctIndex": 3,
+   "back": "R in PV = nRT",
+   "explanation": "R.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is STP?",
+   "back": "standard temperature and pressure: 273.15 K and 1 atm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the density of an ideal gas at STP for molar mass 28 g/mol?",
+   "options": [
+    "28 g/L",
+    "1.25 g/L",
+    "0.5 g/L",
+    "5 g/L"
+   ],
+   "correctIndex": 1,
+   "back": "1.25 g/L",
+   "explanation": "28/22.4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas law problems often require converting units.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At constant pressure, doubling the Kelvin temperature doubles the:",
+   "options": [
+    "mass",
+    "pressure",
+    "moles",
+    "volume"
+   ],
+   "correctIndex": 3,
+   "back": "volume",
+   "explanation": "Charles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At constant volume, doubling Kelvin temperature doubles the:",
+   "options": [
+    "volume",
+    "moles",
+    "pressure",
+    "molar mass"
+   ],
+   "correctIndex": 2,
+   "back": "pressure",
+   "explanation": "Gay-Lussac.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is 1 atm in mmHg?",
+   "options": [
+    "100 mmHg",
+    "760 mmHg",
+    "1000 mmHg",
+    "7.6 mmHg"
+   ],
+   "correctIndex": 1,
+   "back": "760 mmHg",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is 0 °C in kelvin?",
+   "options": [
+    "100 K",
+    "273 K",
+    "373 K",
+    "0 K"
+   ],
+   "correctIndex": 1,
+   "back": "273 K",
+   "explanation": "Conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which volume is 2 mol of an ideal gas at STP?",
+   "options": [
+    "22.4 L",
+    "11.2 L",
+    "44.8 L",
+    "67.2 L"
+   ],
+   "correctIndex": 2,
+   "back": "44.8 L",
+   "explanation": "2×22.4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The ideal gas law is valid at all conditions.",
+   "back": "False",
+   "explanation": "Real gases deviate at high pressure and low temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One atmosphere equals 101.3 kPa.",
+   "back": "True",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Absolute temperature scale is the ______ scale.",
+   "back": "Kelvin",
+   "explanation": "Scale.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What volume does 0.5 mol of gas occupy at STP?",
+   "back": "11.2 L.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation is the combined gas law?",
+   "options": [
+    "P1V1/T1 = P2V2/T2",
+    "P1/V1 = P2/V2",
+    "V1T1 = V2T2",
+    "P1T1 = P2V2"
+   ],
+   "correctIndex": 0,
+   "back": "P1V1/T1 = P2V2/T2",
+   "explanation": "Combined.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the value of R in L·atm/(mol·K)?",
+   "back": "0.0821.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

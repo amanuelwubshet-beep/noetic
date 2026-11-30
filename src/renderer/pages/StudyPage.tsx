@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { Select } from '../components/Select'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   BookOpen,
@@ -171,7 +172,7 @@ export function StudyPage({
   return (
     <div className="mx-auto flex h-full max-w-3xl flex-col px-8 py-8">
       {/* Header */}
-      <header className="mb-5 flex items-center justify-between gap-4">
+      <header className="mb-4 flex items-center justify-between gap-4">
         <div className="min-w-0">
           <h1 className="truncate text-xl font-semibold tracking-tight text-ink dark:text-ink-dark">
             {deck.title}
@@ -181,17 +182,14 @@ export function StudyPage({
             {sessionStats.seen > 0 && ` · ${accuracy}% correct`}
           </p>
         </div>
-        <select
+        <Select
+          className="w-52"
+          ariaLabel="Deck"
+          size="sm"
           value={allDecks.find((d) => d.id === deck.id)?.id ?? ''}
-          onChange={(e) => onPickDeck(e.target.value)}
-          className="max-w-[200px] rounded-lg border border-border bg-surface-raised px-2.5 py-1.5 text-sm outline-none dark:border-border-dark dark:bg-surface-dark-raised"
-        >
-          {allDecks.map((d) => (
-            <option key={d.id} value={d.id}>
-              {d.title}
-            </option>
-          ))}
-        </select>
+          onChange={(v) => onPickDeck(v)}
+          options={allDecks.map((d) => ({ value: d.id, label: d.title }))}
+        />
       </header>
 
       {(unitFilter || levelFilter) && (
@@ -203,7 +201,7 @@ export function StudyPage({
       )}
 
       {/* Mode tabs */}
-      <div className="mb-5 flex gap-1 rounded-xl bg-surface p-1 dark:bg-surface-dark-raised">
+      <div className="mb-4 flex gap-1 rounded-xl bg-surface p-1 dark:bg-surface-dark-raised">
         {(
           [
             ['due', `Due (${dueNow})`],
@@ -228,7 +226,7 @@ export function StudyPage({
 
       {/* Session progress */}
       {order.length > 0 && !finished && (
-        <ProgressBar value={index / order.length} className="mb-5" />
+        <ProgressBar value={index / order.length} className="mb-4" />
       )}
 
       {/* Body */}
@@ -267,7 +265,7 @@ export function StudyPage({
                     {picked === null ? 'Select an answer' : 'Check answer'}
                   </Button>
                 ) : (
-                  <div className="flex gap-3">
+                  <div className="flex gap-2">
                     <Button
                       variant="outline"
                       size="lg"
@@ -375,7 +373,7 @@ function StudyCard({
           </p>
           {card.explanation && (
             <p className="flex max-w-md items-start gap-2 rounded-xl bg-surface px-3 py-2 text-left text-sm text-ink-muted dark:bg-surface-dark-raised dark:text-ink-dark-muted">
-              <Lightbulb className="mt-0.5 h-3.5 w-3.5 shrink-0 text-warning" />
+              <Lightbulb className="mt-1 h-3.5 w-3.5 shrink-0 text-warning" />
               {card.explanation}
             </p>
           )}
@@ -397,17 +395,17 @@ function McqCard({
   onPick: (i: number) => void
 }) {
   return (
-    <div className="space-y-3">
-      <div className="card-surface p-6">
+    <div className="space-y-2">
+      <div className="card-surface p-5">
         <span className="rounded-full bg-brand-50 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-brand-600 dark:bg-brand-500/15 dark:text-brand-300">
           {TYPE_LABEL.mcq}
         </span>
-        <p className="mt-3 text-base font-medium leading-relaxed text-ink dark:text-ink-dark">
+        <p className="mt-2 text-base font-medium leading-relaxed text-ink dark:text-ink-dark">
           {card.front}
         </p>
       </div>
 
-      <div className="grid gap-2.5">
+      <div className="grid gap-2">
         {(card.options ?? []).map((opt, i) => {
           const isCorrect = i === card.correctIndex
           const isPicked = i === picked
@@ -428,7 +426,7 @@ function McqCard({
               onClick={() => !revealed && onPick(i)}
               disabled={revealed}
               className={cn(
-                'flex items-center gap-3 rounded-2xl border-2 border-border bg-surface-raised p-3.5 text-left text-sm shadow-clay  transition-all duration-200 dark:border-border-dark dark:bg-surface-dark-raised',
+                'flex items-center gap-2 rounded-2xl border-2 border-border bg-surface-raised p-3.5 text-left text-sm shadow-clay  transition-all duration-200 dark:border-border-dark dark:bg-surface-dark-raised',
                 !revealed && 'hover:-translate-y-0.5 hover:shadow-lift active:translate-y-0.5 active:shadow-clay-press',
                 tone,
                 revealed && isCorrect && 'ring-1 ring-success/40',
@@ -454,7 +452,7 @@ function McqCard({
             exit={{ opacity: 0 }}
             className="flex items-start gap-2 rounded-xl bg-surface px-4 py-3 text-sm text-ink-muted dark:bg-surface-dark-raised dark:text-ink-dark-muted"
           >
-            <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-warning" />
+            <Lightbulb className="mt-1 h-4 w-4 shrink-0 text-warning" />
             {card.explanation}
           </motion.div>
         )}
@@ -506,7 +504,7 @@ function SessionComplete({
 
       {stats.seen > 0 && (
         <>
-          <p className="mt-1.5 text-sm text-ink-muted dark:text-ink-dark-muted">
+          <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">
             {stats.correct} of {stats.seen} correct · {pct}%
           </p>
           <ProgressBar value={pct / 100} className="mt-4" />
@@ -514,12 +512,12 @@ function SessionComplete({
       )}
 
       {mode === 'due' && dueRemaining === 0 && (
-        <Banner tone="success" className="mt-5">
+        <Banner tone="success" className="mt-4">
           No cards are due right now. Come back later or study everything.
         </Banner>
       )}
 
-      <div className="mt-6 flex flex-wrap justify-center gap-3">
+      <div className="mt-6 flex flex-wrap justify-center gap-2">
         {mode !== 'all' && (
           <Button variant="outline" onClick={() => onSwitchMode('all')}>
             Study everything

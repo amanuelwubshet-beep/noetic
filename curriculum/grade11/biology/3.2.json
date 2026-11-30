@@ -1,0 +1,536 @@
+{
+ "summary": "Enzymes have general properties: high catalytic efficiency, specificity, reusability and sensitivity to conditions. Their functions include digestion, respiration, DNA replication and metabolic regulation.",
+ "keyPoints": [
+  "Efficiency: enzymes speed reactions very much.",
+  "Specificity by active site fit.",
+  "Reusable; not consumed.",
+  "Functions: digestion, metabolism, DNA synthesis."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.2 describes general properties of enzymes (efficiency, specificity, reusability, sensitivity) and their functions in digestion, respiration and DNA replication."
+  },
+  {
+   "heading": "Examples",
+   "body": "Catalase (H₂O₂ breakdown), DNA polymerase (DNA synthesis), lipase (fats), pepsin (proteins in stomach), succinate dehydrogenase (respiration)."
+  },
+  {
+   "heading": "Regulation",
+   "body": "Enzymes can be activated or inhibited; some are made as inactive zymogens that are activated when needed."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An enzyme’s catalytic efficiency is:",
+   "options": [
+    "zero",
+    "negative",
+    "very high",
+    "fixed at one"
+   ],
+   "correctIndex": 2,
+   "back": "very high",
+   "explanation": "Efficiency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme function includes:",
+   "options": [
+    "making DNA mutations",
+    "digestion of food",
+    "burning fuel",
+    "storing water"
+   ],
+   "correctIndex": 1,
+   "back": "digestion of food",
+   "explanation": "Digestion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA polymerase is an enzyme that:",
+   "options": [
+    "breaks down DNA",
+    "makes proteins from RNA only",
+    "synthesises DNA",
+    "breaks cell walls"
+   ],
+   "correctIndex": 2,
+   "back": "synthesises DNA",
+   "explanation": "DNA polymerase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Catalase breaks down:",
+   "options": [
+    "starch",
+    "hydrogen peroxide",
+    "glucose",
+    "protein"
+   ],
+   "correctIndex": 1,
+   "back": "hydrogen peroxide",
+   "explanation": "H2O2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes in respiration are found in:",
+   "options": [
+    "nucleus only",
+    "mitochondria and cytoplasm",
+    "vacuole",
+    "cell wall"
+   ],
+   "correctIndex": 1,
+   "back": "mitochondria and cytoplasm",
+   "explanation": "Respiration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes work best within a range of:",
+   "options": [
+    "temperature and pH",
+    "size",
+    "shape only",
+    "colour"
+   ],
+   "correctIndex": 0,
+   "back": "temperature and pH",
+   "explanation": "Conditions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property means enzymes act on specific substrates?",
+   "options": [
+    "specificity",
+    "efficiency",
+    "solubility",
+    "reusability"
+   ],
+   "correctIndex": 0,
+   "back": "specificity",
+   "explanation": "Specificity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme efficiency means they raise activation energy.",
+   "back": "False",
+   "explanation": "They lower activation energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes take part in DNA replication.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are not affected by temperature.",
+   "back": "False",
+   "explanation": "They are affected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Catalase breaks hydrogen ______ into water and oxygen.",
+   "back": "peroxide",
+   "explanation": "Reaction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "DNA ______ is an enzyme that copies DNA.",
+   "back": "polymerase",
+   "explanation": "Enzyme.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why catalase is important in cells.",
+   "back": "it breaks down toxic hydrogen peroxide produced in metabolism.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two types of enzyme function in the body.",
+   "back": "digestion and respiration (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is catalysis?",
+   "back": "acceleration of a reaction by a catalyst.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a metabolic pathway?",
+   "back": "a series of linked enzyme-catalysed reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reusability”?",
+   "options": [
+    "enzyme destroyed",
+    "enzyme consumed",
+    "enzyme converted to fat",
+    "enzyme not consumed in reaction"
+   ],
+   "correctIndex": 3,
+   "back": "enzyme not consumed in reaction",
+   "explanation": "Reuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme efficiency”?",
+   "options": [
+    "large increase in reaction rate",
+    "no effect on rate",
+    "rate of zero",
+    "slower rate"
+   ],
+   "correctIndex": 0,
+   "back": "large increase in reaction rate",
+   "explanation": "Efficiency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be used repeatedly.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “digestive enzyme”?",
+   "options": [
+    "enzyme that moves muscles",
+    "enzyme that stores energy",
+    "enzyme that makes DNA",
+    "enzyme that breaks food"
+   ],
+   "correctIndex": 3,
+   "back": "enzyme that breaks food",
+   "explanation": "Digestion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an enzyme used in respiration.",
+   "back": "succinate dehydrogenase or ATP synthase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrolase”?",
+   "options": [
+    "enzyme catalysing polymerisation",
+    "enzyme catalysing decarboxylation",
+    "enzyme catalysing hydrolysis",
+    "enzyme catalysing oxidation"
+   ],
+   "correctIndex": 2,
+   "back": "enzyme catalysing hydrolysis",
+   "explanation": "Hydrolases.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lipase breaks down fats.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oxidoreductase”?",
+   "options": [
+    "enzyme making fats",
+    "enzyme breaking DNA",
+    "enzyme breaking water",
+    "enzyme catalysing oxidation or reduction"
+   ],
+   "correctIndex": 3,
+   "back": "enzyme catalysing oxidation or reduction",
+   "explanation": "Oxidoreductase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the body need many enzymes?",
+   "back": "each reaction requires a specific enzyme for efficiency.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme regulation”?",
+   "options": [
+    "fixing enzyme size",
+    "removing enzymes",
+    "control of enzyme activity",
+    "changing enzyme colour"
+   ],
+   "correctIndex": 2,
+   "back": "control of enzyme activity",
+   "explanation": "Regulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be stored in inactive forms.",
+   "back": "True",
+   "explanation": "Zymogens.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an inactive enzyme precursor?",
+   "options": [
+    "ATP",
+    "glucose",
+    "zymogen (e.g., pepsinogen)",
+    "pepsin"
+   ],
+   "correctIndex": 2,
+   "back": "zymogen (e.g., pepsinogen)",
+   "explanation": "Zymogen.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of pepsinogen?",
+   "back": "it becomes pepsin in the stomach to digest proteins.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a zymogen?",
+   "back": "an inactive precursor of an enzyme.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metabolic regulation”?",
+   "options": [
+    "stopping all reactions",
+    "growing hair",
+    "control of metabolic pathways by enzymes",
+    "breaking cells"
+   ],
+   "correctIndex": 2,
+   "back": "control of metabolic pathways by enzymes",
+   "explanation": "Regulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can catalyse both forward and reverse reactions.",
+   "back": "True",
+   "explanation": "Yes, reversible reactions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme kinetics”?",
+   "options": [
+    "study of organism size",
+    "study of climate",
+    "study of gene expression",
+    "study of reaction rates with enzymes"
+   ],
+   "correctIndex": 3,
+   "back": "study of reaction rates with enzymes",
+   "explanation": "Kinetics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a practical use of protease enzymes.",
+   "back": "meat tenderising or detergents (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme function” in general?",
+   "options": [
+    "absorbing light",
+    "storing genetic code",
+    "speeding up biochemical reactions",
+    "moving the body"
+   ],
+   "correctIndex": 2,
+   "back": "speeding up biochemical reactions",
+   "explanation": "Function.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are usually globular proteins.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes in the stomach work best at:",
+   "options": [
+    "pH 14",
+    "high pH",
+    "low pH",
+    "neutral pH"
+   ],
+   "correctIndex": 2,
+   "back": "low pH",
+   "explanation": "Pepsin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes in the small intestine work best at:",
+   "options": [
+    "slightly alkaline pH",
+    "pH 0",
+    "very acidic pH",
+    "neutral pH only"
+   ],
+   "correctIndex": 0,
+   "back": "slightly alkaline pH",
+   "explanation": "Pancreatic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme is important in photosynthesis?",
+   "options": [
+    "amylase",
+    "RuBisCO",
+    "pepsin",
+    "lipase"
+   ],
+   "correctIndex": 1,
+   "back": "RuBisCO",
+   "explanation": "Carbon fixation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme breaks down hydrogen peroxide in cells?",
+   "options": [
+    "trypsin",
+    "pepsin",
+    "catalase",
+    "lipase"
+   ],
+   "correctIndex": 2,
+   "back": "catalase",
+   "explanation": "Catalase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme joins amino acids during protein synthesis?",
+   "options": [
+    "amylase",
+    "lipase",
+    "pepsin",
+    "peptidyl transferase (ribosome)"
+   ],
+   "correctIndex": 3,
+   "back": "peptidyl transferase (ribosome)",
+   "explanation": "Ribosome.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process uses ATP synthase?",
+   "options": [
+    "fat storage",
+    "ATP production by chemiosmosis",
+    "bone growth",
+    "protein digestion"
+   ],
+   "correctIndex": 1,
+   "back": "ATP production by chemiosmosis",
+   "explanation": "ATP synthase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can work outside the body in industry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are always active at all temperatures.",
+   "back": "False",
+   "explanation": "Activity depends on temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes increase the energy of products.",
+   "back": "False",
+   "explanation": "They do not change products’ energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The enzyme RuBisCO fixes ______ in photosynthesis.",
+   "back": "carbon dioxide",
+   "explanation": "Process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "ATP synthase produces ______ in mitochondria.",
+   "back": "ATP",
+   "explanation": "Energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why enzymes are essential for life.",
+   "back": "they make biochemical reactions fast enough to sustain life.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one enzyme that is part of DNA replication.",
+   "back": "DNA helicase or DNA polymerase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is catalytic efficiency?",
+   "back": "rate enhancement by an enzyme.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

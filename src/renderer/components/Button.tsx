@@ -26,9 +26,9 @@ const VARIANTS: Record<Variant, string> = {
 }
 
 const SIZES: Record<Size, string> = {
-  sm: 'h-8 px-3 text-[13px] gap-1.5 rounded-xl',
+  sm: 'h-8 px-3 text-[13px] gap-1 rounded-xl',
   md: 'h-10 px-4 text-sm gap-2 rounded-2xl',
-  lg: 'h-12 px-6 text-[15px] gap-2.5 rounded-3xl',
+  lg: 'h-12 px-6 text-[15px] gap-2 rounded-3xl',
 }
 
 export const Button = forwardRef<HTMLButtonElement, Props>(function Button(

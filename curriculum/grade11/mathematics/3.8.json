@@ -1,0 +1,513 @@
+{
+ "summary": "Matrix applications include solving systems in economics and engineering, representing networks and transformations, and encoding data. Models translate situations into matrix equations.",
+ "keyPoints": [
+  "Model with AX = B.",
+  "Solve with X = A⁻¹B when A is invertible."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Matrices model situations such as production planning, transport and cost. Inverses solve systems of the form AX = B, where X = A⁻¹B."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Write the quantities as a matrix equation AX = B. 2. Check that A is invertible. 3. Compute X = A⁻¹B. 4. Interpret each component in context."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A shop sells two items at prices x and y. Two sales give 2x + y = 50 and x + 3y = 60. In matrix form, A = [[2, 1], [1, 3]] and B = [[50], [60]]. Since det A = 5, A⁻¹ = (1/5)[[3, −1], [−1, 2]], so X = (1/5)[[150 − 60], [−50 + 120]] = [[18], [14]]. Each item costs 18 and 14 birr."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A shop sells pens and books; total cost system is modelled by:",
+   "options": [
+    "A + X = B",
+    "X = A + B",
+    "XA = B²",
+    "AX = B"
+   ],
+   "correctIndex": 3,
+   "back": "AX = B",
+   "explanation": "Linear model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If 2 pens and 1 book cost 15 and 1 pen and 2 books cost 18, the pen price is:",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Solve: 2p+b=15, p+2b=18 → p=4, b=7.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "With the same data, the book price is:",
+   "options": [
+    "4",
+    "9",
+    "5",
+    "7"
+   ],
+   "correctIndex": 3,
+   "back": "7",
+   "explanation": "Solve.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix methods are useful for systems with many equations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A matrix can represent a network of connections.",
+   "back": "True",
+   "explanation": "Adjacency matrix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In AX = B, X is the vector of ______.",
+   "back": "unknowns",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the system 2x+y=15, x+2y=18 in matrix form.",
+   "back": "[[2,1],[1,2]]·[[x],[y]] = [[15],[18]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve the system from the previous question.",
+   "back": "x = 4, y = 7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an adjacency matrix?",
+   "back": "matrix recording connections between nodes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Entries of an adjacency matrix are typically:",
+   "options": [
+    "0 or 1",
+    "any real",
+    "only negative",
+    "only 100"
+   ],
+   "correctIndex": 0,
+   "back": "0 or 1",
+   "explanation": "Connections.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transformation matrices map points in the plane.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformation matrix for 90° anticlockwise rotation is:",
+   "options": [
+    "[[0,−1],[1,0]]",
+    "[[−1,0],[0,−1]]",
+    "[[1,0],[0,−1]]",
+    "[[0,1],[1,0]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[0,−1],[1,0]]",
+   "explanation": "Rotation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Apply [[0,−1],[1,0]] to (1,0).",
+   "back": "(0,1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Encoding messages can use invertible matrices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a Leslie matrix application?",
+   "options": [
+    "sorting numbers",
+    "population growth over age classes",
+    "probability of coins",
+    "geometry of triangles"
+   ],
+   "correctIndex": 1,
+   "back": "population growth over age classes",
+   "explanation": "Population.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of an application of linear systems in engineering.",
+   "back": "analysing forces in trusses (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a model?",
+   "back": "a mathematical representation of reality.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “input–output model”?",
+   "options": [
+    "economic model using matrices",
+    "geography map",
+    "chemistry formula",
+    "physics law"
+   ],
+   "correctIndex": 0,
+   "back": "economic model using matrices",
+   "explanation": "Leontief.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrices can compute sales totals by multiplying quantities and prices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A total cost matrix: 3 items at prices [2,5]. Compute total for quantities [4,1].",
+   "back": "4·2+1·5 = 13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the dimension of a 3-item price row times 3×1 quantity column?",
+   "options": [
+    "3×1",
+    "1×1",
+    "1×3",
+    "3×3"
+   ],
+   "correctIndex": 1,
+   "back": "1×1",
+   "explanation": "Scalar result.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix methods can solve for unknown prices given totals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the advantage of matrix form for large systems?",
+   "back": "it allows efficient solving with computers.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transformation”?",
+   "options": [
+    "constant function",
+    "mapping from input vectors to output vectors",
+    "random set",
+    "unit circle"
+   ],
+   "correctIndex": 1,
+   "back": "mapping from input vectors to output vectors",
+   "explanation": "Transformation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix multiplication can represent successive transformations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1×2 price row [3 4] times column [2;5] gives:",
+   "options": [
+    "20",
+    "26",
+    "14",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "26",
+   "explanation": "6+20.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A shop sells 5 chairs and 2 tables for 2000; 3 chairs and 1 table for 1100. Chair price:",
+   "options": [
+    "300",
+    "200",
+    "150",
+    "250"
+   ],
+   "correctIndex": 1,
+   "back": "200",
+   "explanation": "5c+2t=2000, 3c+t=1100 → c=200.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "With c = 200, table price t is:",
+   "options": [
+    "500",
+    "300",
+    "400",
+    "600"
+   ],
+   "correctIndex": 0,
+   "back": "500",
+   "explanation": "3·200+t=1100.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An adjacency matrix of a 3-node path has how many nonzero entries?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Two edges, symmetric.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Matrix representing a reflection in the x-axis is:",
+   "options": [
+    "[[1,0],[0,−1]]",
+    "[[−1,0],[0,1]]",
+    "[[0,0],[0,0]]",
+    "[[0,1],[1,0]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[1,0],[0,−1]]",
+   "explanation": "Reflection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix multiplication can compose transformations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Apply reflection [[1,0],[0,−1]] to (2,3).",
+   "back": "(2, −3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a real-life situation modelled by AX = B.",
+   "back": "solving prices from total costs (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A diet problem with nutrient matrix uses:",
+   "options": [
+    "probability only",
+    "linear systems",
+    "geometry only",
+    "calculus only"
+   ],
+   "correctIndex": 1,
+   "back": "linear systems",
+   "explanation": "Linear.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transformation matrices preserve the origin in linear maps.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For traffic flow at intersections, matrices model:",
+   "options": [
+    "flow conservation equations",
+    "random walks only",
+    "fonts",
+    "colour choices"
+   ],
+   "correctIndex": 0,
+   "back": "flow conservation equations",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a zero entry in an adjacency matrix mean?",
+   "back": "no direct connection.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrix methods only work for small systems.",
+   "back": "False",
+   "explanation": "They scale well.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “input vector”?",
+   "options": [
+    "inverse only",
+    "output only",
+    "zero vector",
+    "vector fed into a transformation"
+   ],
+   "correctIndex": 3,
+   "back": "vector fed into a transformation",
+   "explanation": "Input.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an application of matrices in computer graphics.",
+   "back": "rotating and scaling images (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a linear model?",
+   "back": "model whose equations are linear.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cost model C = AX with A prices and X quantities uses:",
+   "options": [
+    "transpose only",
+    "matrix product",
+    "sum only",
+    "determinant"
+   ],
+   "correctIndex": 1,
+   "back": "matrix product",
+   "explanation": "Matrix product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solving AX = B for X uses the inverse of A when A is invertible.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve 2x + 3y = 8 and x − y = 1 by matrix methods (state the answer).",
+   "back": "(11/5, 6/5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “coding with matrices”?",
+   "options": [
+    "drawing shapes",
+    "writing random letters",
+    "sorting lists",
+    "encryption using invertible matrix"
+   ],
+   "correctIndex": 3,
+   "back": "encryption using invertible matrix",
+   "explanation": "Hill cipher.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hill ciphers use invertible matrices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the encoding matrix be invertible for decryption?",
+   "back": "to recover the original message.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A population model with two age groups uses:",
+   "options": [
+    "matrix multiplication per time step",
+    "only division",
+    "only addition",
+    "only logic"
+   ],
+   "correctIndex": 0,
+   "back": "matrix multiplication per time step",
+   "explanation": "Projection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Economic input–output models use matrix inverses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of modelling with matrices.",
+   "back": "efficient handling of many variables (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

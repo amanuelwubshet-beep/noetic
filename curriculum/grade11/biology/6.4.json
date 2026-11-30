@@ -1,0 +1,529 @@
+{
+ "summary": "Traffic accidents harm wild and domestic animals through collisions, habitat fragmentation and pollution from vehicles. Road design, speed control, wildlife crossings and awareness reduce these impacts.",
+ "keyPoints": [
+  "Roads cause animal deaths by collision.",
+  "Roads fragment habitats and isolate populations.",
+  "Vehicle pollution affects animal health.",
+  "Mitigation: wildlife crossings, speed limits, signage."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.4 examines impacts of traffic accidents on wild and domestic animals: collisions, habitat fragmentation, pollution and noise, and mitigation."
+  },
+  {
+   "heading": "Impacts",
+   "body": "Collisions kill animals; roads isolate populations; exhaust, noise and light disturb wildlife."
+  },
+  {
+   "heading": "Mitigation",
+   "body": "Wildlife crossings, speed control, fencing and signage reduce harm."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Traffic accidents harm animals mainly through:",
+   "options": [
+    "dust only",
+    "collision with vehicles",
+    "radiation",
+    "water"
+   ],
+   "correctIndex": 1,
+   "back": "collision with vehicles",
+   "explanation": "Collisions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Roads can split habitats into:",
+   "options": [
+    "new species",
+    "fragments",
+    "unchanged units",
+    "larger areas"
+   ],
+   "correctIndex": 1,
+   "back": "fragments",
+   "explanation": "Fragmentation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Wildlife crossings help animals:",
+   "options": [
+    "run faster",
+    "hide underground",
+    "stop moving",
+    "move safely across roads"
+   ],
+   "correctIndex": 3,
+   "back": "move safely across roads",
+   "explanation": "Crossings.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Speed limits help by:",
+   "options": [
+    "reducing collisions with animals",
+    "increasing accidents",
+    "blocking roads",
+    "destroying habitat"
+   ],
+   "correctIndex": 0,
+   "back": "reducing collisions with animals",
+   "explanation": "Speed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Vehicle exhaust can:",
+   "options": [
+    "harm animal lungs and health",
+    "strengthen animal bones",
+    "improve vision",
+    "cure disease"
+   ],
+   "correctIndex": 0,
+   "back": "harm animal lungs and health",
+   "explanation": "Pollution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Domestic animals hit by vehicles are:",
+   "options": [
+    "fish only",
+    "wild bees",
+    "fungi",
+    "livestock and pets"
+   ],
+   "correctIndex": 3,
+   "back": "livestock and pets",
+   "explanation": "Domestic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Roads can isolate animal populations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Traffic has no effect on wildlife.",
+   "back": "False",
+   "explanation": "It has major effects.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Warning signs can reduce animal road deaths.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Splitting habitat into patches is called ______.",
+   "back": "fragmentation",
+   "explanation": "Process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An overpass or underpass for animals is a ______.",
+   "back": "wildlife crossing",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to reduce road kills.",
+   "back": "speed control, signage or crossings (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does isolation of populations matter?",
+   "back": "it reduces gene flow and genetic diversity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is habitat fragmentation?",
+   "back": "breaking habitat into smaller isolated patches.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is road kill?",
+   "back": "animal killed by a vehicle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “noise pollution”?",
+   "options": [
+    "dark nights",
+    "excess sound affecting wildlife",
+    "clear water",
+    "clean air"
+   ],
+   "correctIndex": 1,
+   "back": "excess sound affecting wildlife",
+   "explanation": "Noise.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Noise from roads can disturb birds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “light pollution”?",
+   "options": [
+    "starlight",
+    "artificial light disturbing nocturnal animals",
+    "moonlight only",
+    "sunlight"
+   ],
+   "correctIndex": 1,
+   "back": "artificial light disturbing nocturnal animals",
+   "explanation": "Light pollution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does light pollution affect moths?",
+   "back": "it disrupts navigation and feeding at night (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “road ecology”?",
+   "options": [
+    "study of roads’ impacts on nature",
+    "study of road paint",
+    "study of traffic jams only",
+    "study of tyre rubber only"
+   ],
+   "correctIndex": 0,
+   "back": "study of roads’ impacts on nature",
+   "explanation": "Road ecology.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Road ecology studies animal movement across roads.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “barrier effect”?",
+   "options": [
+    "road preventing animal movement",
+    "road creating forests",
+    "road encouraging movement",
+    "road removing noise"
+   ],
+   "correctIndex": 0,
+   "back": "road preventing animal movement",
+   "explanation": "Barrier.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one animal often killed on roads in Ethiopia.",
+   "back": "various mammals or birds (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mitigation?",
+   "back": "actions that reduce harm.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vehicle emission”?",
+   "options": [
+    "fresh air",
+    "clean water",
+    "rain",
+    "gas released from engines"
+   ],
+   "correctIndex": 3,
+   "back": "gas released from engines",
+   "explanation": "Emission.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exhaust gases contribute to air pollution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pet safety”?",
+   "options": [
+    "keeping pets away from traffic",
+    "feeding pets on roads",
+    "washing pets in roads",
+    "letting pets roam roads"
+   ],
+   "correctIndex": 0,
+   "back": "keeping pets away from traffic",
+   "explanation": "Pets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should pets be kept safe from traffic?",
+   "back": "to avoid injury and reduce accidents.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wildlife monitoring”?",
+   "options": [
+    "feeding animals",
+    "chasing animals",
+    "tracking animal numbers and movements",
+    "selling animals"
+   ],
+   "correctIndex": 2,
+   "back": "tracking animal numbers and movements",
+   "explanation": "Monitoring.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Monitoring helps plan road safety measures.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one benefit of reducing road deaths for animals?",
+   "back": "healthier populations and ecosystems.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “speed bump”?",
+   "options": [
+    "device slowing vehicles",
+    "device speeding vehicles",
+    "device lighting roads",
+    "device blocking roads"
+   ],
+   "correctIndex": 0,
+   "back": "device slowing vehicles",
+   "explanation": "Speed bump.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Road design can include fences to guide animals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vehicle impact affects amphibians?",
+   "options": [
+    "wool growth",
+    "honey production",
+    "silk spinning",
+    "road mortality during migration"
+   ],
+   "correctIndex": 3,
+   "back": "road mortality during migration",
+   "explanation": "Amphibians.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species groups are often killed on rural roads?",
+   "options": [
+    "fungi only",
+    "plants only",
+    "livestock and wildlife",
+    "fish only"
+   ],
+   "correctIndex": 2,
+   "back": "livestock and wildlife",
+   "explanation": "Roads.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure reduces bird collisions with cars?",
+   "options": [
+    "vegetation management near roads",
+    "tall fences only",
+    "loud horns",
+    "bright lights"
+   ],
+   "correctIndex": 0,
+   "back": "vegetation management near roads",
+   "explanation": "Birds.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wildlife underpass”?",
+   "options": [
+    "tunnel allowing animals beneath roads",
+    "road bridge for cars",
+    "paved shoulder",
+    "drainage ditch"
+   ],
+   "correctIndex": 0,
+   "back": "tunnel allowing animals beneath roads",
+   "explanation": "Underpass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fences can guide animals to crossings.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vehicle collisions can injure humans as well as animals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An animal killed by a vehicle is called a ______.",
+   "back": "road kill",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why animals cross roads.",
+   "back": "to find food, mates or new territory.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ecopassage?",
+   "back": "structure allowing wildlife to cross barriers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vehicle density”?",
+   "options": [
+    "vehicle colour",
+    "number of vehicles per road length",
+    "vehicle age",
+    "vehicle weight"
+   ],
+   "correctIndex": 1,
+   "back": "number of vehicles per road length",
+   "explanation": "Density.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "High traffic volume increases animal deaths.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “roadside vegetation”?",
+   "options": [
+    "gravel only",
+    "asphalt",
+    "plants along road edges",
+    "concrete"
+   ],
+   "correctIndex": 2,
+   "back": "plants along road edges",
+   "explanation": "Vegetation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a benefit of wildlife-friendly roads?",
+   "back": "fewer deaths and healthier animal populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “habitat connectivity”?",
+   "options": [
+    "destruction of habitat",
+    "separation of habitats",
+    "links between habitat patches",
+    "removal of plants"
+   ],
+   "correctIndex": 2,
+   "back": "links between habitat patches",
+   "explanation": "Connectivity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Roads can increase access for poachers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wildlife poaching”?",
+   "options": [
+    "legal hunting licence",
+    "research tagging",
+    "illegal killing of animals",
+    "zoo breeding"
+   ],
+   "correctIndex": 2,
+   "back": "illegal killing of animals",
+   "explanation": "Poaching.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to reduce poaching near roads.",
+   "back": "patrols and community watch (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

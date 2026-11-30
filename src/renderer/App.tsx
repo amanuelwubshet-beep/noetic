@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
+  Atom,
   BookOpen,
+  CreditCard,
+  FileText,
   BarChart3,
   FolderOpen,
   Layers,
@@ -21,7 +24,8 @@ import { LibraryPage } from './pages/LibraryPage'
 import { UnitPicker } from './components/UnitPicker'
 import { LevelPicker, type Format } from './components/LevelPicker'
 import { InteractiveRunner } from './components/InteractiveRunner'
-import { BookReader } from './components/BookReader'
+import { ReaderPage, type ReadingTarget } from './reader/ReaderPage'
+import { SimulationsPage } from './pages/SimulationsPage'
 import type { Level } from '@shared/levels'
 import { PracticePage } from './pages/PracticePage'
 import { BooksPage } from './pages/BooksPage'
@@ -37,7 +41,7 @@ import { DEFAULT_SETTINGS } from './lib/defaults'
 import { isDue } from '@shared/sm2'
 import type { AppSettings, Deck, ReviewLogEntry, ReviewState, Unit } from '@shared/types'
 
-type Route = 'library' | 'import' | 'units' | 'study' | 'progress' | 'notes' | 'search' | 'questions' | 'practice' | 'settings'
+type Route = 'library' | 'import' | 'units' | 'study' | 'reader' | 'simulations' | 'progress' | 'notes' | 'search' | 'questions' | 'practice' | 'settings'
 
 const VERSION = '1.0.0'
 
@@ -103,15 +107,27 @@ export default function App() {
   /* ------------------------------- theme -------------------------------- */
 
   useEffect(() => {
+    document.documentElement.dataset.style = settings.style ?? 'clay'
+  }, [settings.style])
+
+  useEffect(() => {
+    const c = settings.backgroundColor || ''
+    document.documentElement.style.setProperty('--user-bg', c)
+    document.body.style.backgroundColor = c
+  }, [settings.backgroundColor])
+
+  // The theme comes from Settings → Appearance (light, dark or system).
+  useEffect(() => {
     const apply = () => {
-      const pref = localStorage.getItem('noetic.theme') ?? 'light'
-      const isDark = pref === 'dark'
+      const pref = settings.theme ?? 'light'
+      const isDark = pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
       setDark(isDark)
       document.documentElement.classList.toggle('dark', isDark)
       document.documentElement.classList.toggle('light', !isDark)
     }
 
     apply()
+    if (settings.theme !== 'system') return
     const mq = window.matchMedia('(prefers-color-scheme: dark)')
     mq.addEventListener('change', apply)
     return () => mq.removeEventListener('change', apply)
@@ -129,13 +145,13 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKey)
   }, [])
 
+  // The top-bar button flips light and dark and saves the choice, same as Settings.
   const toggleTheme = useCallback(() => {
-    const next = dark ? 'light' : 'dark'
-    localStorage.setItem('noetic.theme', next)
-    setDark(next === 'dark')
-    document.documentElement.classList.toggle('dark', next === 'dark')
-    document.documentElement.classList.toggle('light', next === 'light')
-  }, [dark])
+    const next: AppSettings['theme'] = dark ? 'light' : 'dark'
+    const updated = { ...settings, theme: next }
+    setSettings(updated)
+    void window.amex.saveSettings(updated)
+  }, [dark, settings])
 
   /* ----------------------------- derived -------------------------------- */
 
@@ -150,22 +166,12 @@ export default function App() {
     return n
   }, [decks])
 
-  /** A unit chosen from a subject that has its original PDF is read, not drilled. */
-  const studyBook = useMemo(
-    () => (studyUnits && studyUnits.length === 1 ? decks.find((d) => d.id === activeDeckId && d.sourcePath) ?? null : null),
-    [studyUnits, decks, activeDeckId],
-  )
-  const studyUnit = useMemo(
-    () =>
-      studyBook && studyUnits
-        ? studyBook.units.find((u) => u.number === studyUnits[0]) ??
-          // Unit 0 means "the whole book": open the PDF from its first page.
-          (studyUnits[0] === 0
-            ? { name: studyBook.title, number: 0, kind: null, pageStart: 1, pageEnd: 1, summary: '', keyPoints: [], cardCount: 0 }
-            : null)
-        : null,
-    [studyBook, studyUnits],
-  )
+  // The Reader section: which book and page are open.
+  const [reading, setReading] = useState<ReadingTarget | null>(null)
+  const openReader = useCallback((deckId: string, page = 1) => {
+    setReading({ deckId, page })
+    setRoute('reader')
+  }, [])
 
   const navItems: NavItem[] = useMemo(
     () => [
@@ -179,10 +185,12 @@ export default function App() {
         icon: <BookOpen className="h-[18px] w-[18px]" />,
         badge: dueCount,
       },
+      { id: 'reader', label: 'Reader', icon: <FileText className="h-[18px] w-[18px]" /> },
+      { id: 'simulations', label: 'Simulations', icon: <Atom className="h-[18px] w-[18px]" /> },
       { id: 'progress', label: 'Progress', icon: <BarChart3 className="h-[18px] w-[18px]" /> },
       { id: 'notes', label: 'Notes', icon: <NotebookPen className="h-[18px] w-[18px]" /> },
       { id: 'questions', label: 'Questions', icon: <MessageCircle className="h-[18px] w-[18px]" /> },
-      { id: 'practice', label: 'Flashcards', icon: <Layers className="h-[18px] w-[18px]" /> },
+      { id: 'practice', label: 'Flashcards', icon: <CreditCard className="h-[18px] w-[18px]" /> },
       { id: 'settings', label: 'Settings', icon: <SettingsIcon className="h-[18px] w-[18px]" /> },
     ],
     [dueCount],
@@ -210,7 +218,7 @@ export default function App() {
   if (!ready) {
     return (
       <div className="grid h-full place-items-center">
-        <div className="flex flex-col items-center gap-3">
+        <div className="flex flex-col items-center gap-2">
           <div className="h-8 w-8 animate-spin rounded-full border-2 border-brand-500 border-t-transparent" />
           <div className="text-sm text-ink-muted dark:text-ink-dark-muted">Loading your library…</div>
         </div>
@@ -328,8 +336,11 @@ export default function App() {
                 bookPanel={
                   <BooksPage
                     decks={decks}
-                    onOpenBook={(deckId) => openStudy(deckId, [0], null)}
-                    onStudy={(deckId, unitNumber) => openStudy(deckId, [unitNumber], null)}
+                    onOpenBook={(deckId) => openReader(deckId, 1)}
+                    onStudy={(deckId, unitNumber) => {
+                      const d = decks.find((x) => x.id === deckId)
+                      openReader(deckId, d?.units.find((u) => u.number === unitNumber)?.pageStart ?? 1)
+                    }}
                     onInteractive={(deckId, unit) => {
                       setPickDeckId(deckId)
                       setLevelUnit(unit)
@@ -364,15 +375,13 @@ export default function App() {
               />
             )}
 
-            {route === 'study' && studyBook && studyUnit && (
-              <BookReader
-                deck={studyBook}
-                startUnit={studyUnit}
-                onBack={() => setStudyUnits(null)}
-              />
+            {route === 'simulations' && <SimulationsPage />}
+
+            {route === 'reader' && (
+              <ReaderPage decks={decks} reading={reading} onOpen={openReader} onClose={() => setReading(null)} />
             )}
 
-            {route === 'study' && !(studyBook && studyUnit) && (
+            {route === 'study' && (
               <StudyPage
                 deck={decks.find((d) => d.id === activeDeckId) ?? null}
                 unitFilter={studyUnits}

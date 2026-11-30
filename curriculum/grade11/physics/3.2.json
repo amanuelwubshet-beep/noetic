@@ -1,0 +1,545 @@
+{
+ "summary": "The equations of uniformly accelerated motion relate displacement s, initial velocity u, final velocity v, acceleration a and time t: v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t.",
+ "keyPoints": [
+  "v = u + at.",
+  "s = ut + ½at².",
+  "v² = u² + 2as.",
+  "s = ½(u+v)t.",
+  "Use sign convention: taking one direction as positive."
+ ],
+ "details": [
+  {
+   "heading": "The four equations of uniformly accelerated motion",
+   "body": "For motion with constant acceleration in one dimension, the standard equations are:\nv = u + at\ns = ut + ½at²\nv² = u² + 2as\ns = ½(u + v)t\n\nHere u is initial velocity, v is final velocity, a is acceleration, t is time and s is displacement. Any three of the five quantities determine the other two, so choosing the right equation is a matter of listing what is known and what is asked."
+  },
+  {
+   "heading": "How to choose an equation",
+   "body": "Make a table with the five symbols s, u, v, a and t. Fill in the known values. Find the equation that contains the unknown and only the known quantities. For example, if the time is not given and not needed, use v² = u² + 2as. If the final velocity is unknown and the time is given, use v = u + at.\n\nCheck signs carefully. If the body accelerates opposite to its motion, a is negative. If a body starts from rest, u = 0."
+  },
+  {
+   "heading": "Worked example: braking a car",
+   "body": "A car moving at 20 m/s brakes with constant deceleration 4 m/s². How far does it travel before stopping? Known: u = 20, v = 0, a = −4. Use v² = u² + 2as: 0 = 400 + 2(−4)s, so s = 400 / 8 = 50 m. The time to stop is from v = u + at: 0 = 20 − 4t, so t = 5 s."
+  },
+  {
+   "heading": "Worked example: free fall from a height",
+   "body": "A stone is dropped from rest from a cliff 45 m high. Take downward as positive, a = 9.8 m/s², u = 0. Use s = ut + ½at²: 45 = 0 + ½ (9.8) t², so t² = 9.18 and t ≈ 3.0 s. The speed on landing is v = u + at = 9.8 × 3.0 ≈ 29 m/s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "The most common mistake is to use an equation that requires a quantity not given, forcing an error in another step. Another is to mix sign conventions within one problem. Finally, students sometimes forget that the equations apply only when acceleration is constant."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The first equation of motion is:",
+   "options": [
+    "v = u − at only",
+    "s = vt",
+    "v = u + at",
+    "a = vt"
+   ],
+   "correctIndex": 2,
+   "back": "v = u + at",
+   "explanation": "Standard equation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The second equation of motion for displacement is:",
+   "options": [
+    "s = a + t",
+    "s = v/t",
+    "s = ut − at",
+    "s = ut + ½at²"
+   ],
+   "correctIndex": 3,
+   "back": "s = ut + ½at²",
+   "explanation": "Standard equation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The third equation without time is:",
+   "options": [
+    "v = u·t",
+    "v = s + t",
+    "s = a/t",
+    "v² = u² + 2as"
+   ],
+   "correctIndex": 3,
+   "back": "v² = u² + 2as",
+   "explanation": "Eliminates t.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car starts from rest and accelerates at 2 m/s² for 5 s. Its final velocity is:",
+   "options": [
+    "5 m/s",
+    "20 m/s",
+    "2 m/s",
+    "10 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "10 m/s",
+   "explanation": "v = 0 + 2×5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body starts at 4 m/s and accelerates at 3 m/s² for 2 s. Its displacement is:",
+   "options": [
+    "14 m",
+    "12 m",
+    "8 m",
+    "20 m"
+   ],
+   "correctIndex": 0,
+   "back": "14 m",
+   "explanation": "s = 4×2 + ½×3×4 = 14.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball starts at 10 m/s and decelerates at 2 m/s² to rest. Its displacement is:",
+   "options": [
+    "10 m",
+    "25 m",
+    "5 m",
+    "50 m"
+   ],
+   "correctIndex": 1,
+   "back": "25 m",
+   "explanation": "v² = u² + 2as → 0 = 100 + 2(−2)s; s=25.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation does not contain acceleration?",
+   "options": [
+    "s = ut + ½at²",
+    "v = u + at",
+    "v² = u² + 2as",
+    "s = ½(u + v)t"
+   ],
+   "correctIndex": 3,
+   "back": "s = ½(u + v)t",
+   "explanation": "Average-velocity form.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object accelerates from 0 to 30 m/s over 150 m. Its acceleration is:",
+   "options": [
+    "3 m/s²",
+    "5 m/s²",
+    "30 m/s²",
+    "0.2 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "3 m/s²",
+   "explanation": "v² = 2as → 900 = 300a, a=3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the initial velocity is zero, which equation simplifies to s = ½at²?",
+   "options": [
+    "a = (v−u)/t",
+    "v² = u² + 2as",
+    "s = ut + ½at²",
+    "v = u + at"
+   ],
+   "correctIndex": 2,
+   "back": "s = ut + ½at²",
+   "explanation": "u = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity must be taken with a sign convention?",
+   "options": [
+    "time only",
+    "temperature",
+    "velocity and acceleration",
+    "mass"
+   ],
+   "correctIndex": 2,
+   "back": "velocity and acceleration",
+   "explanation": "Direction matters.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation v = u + at holds only for uniform acceleration.",
+   "back": "True",
+   "explanation": "Constant acceleration assumed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation s = ut + ½at² can be used with negative acceleration.",
+   "back": "True",
+   "explanation": "Deceleration uses negative a.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement and distance are the same for motion in one straight line that does not reverse.",
+   "back": "True",
+   "explanation": "No reversal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In v = u + at, u is the ______ velocity.",
+   "back": "initial",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The equation v² = u² + 2as does not need ______.",
+   "back": "time",
+   "explanation": "Eliminates t.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In s = ½(u + v)t, the average velocity is ______.",
+   "back": "(u + v)/2",
+   "explanation": "Uniform acceleration average.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A car accelerates from 5 m/s to 15 m/s over 200 m. Find its acceleration.",
+   "back": "0.5 m/s² (from v² = u² + 2as: 225 = 25 + 400a → a = 0.5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Derive v = u + at from a = (v − u)/t.",
+   "back": "rearrange: v − u = at, so v = u + at.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A stone is dropped from rest and falls 20 m (g = 10 m/s²). Find its speed.",
+   "back": "20 m/s (v² = 2gs = 400).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does u represent?",
+   "back": "the initial velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does v represent?",
+   "back": "the final velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a represent?",
+   "back": "the acceleration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A train at 20 m/s decelerates uniformly to rest in 10 s. Its deceleration is:",
+   "options": [
+    "20 m/s²",
+    "10 m/s²",
+    "0.5 m/s²",
+    "2 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "2 m/s²",
+   "explanation": "(0−20)/10 = −2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body falls freely from rest for 3 s (g = 10 m/s²). Its velocity is:",
+   "options": [
+    "3 m/s",
+    "10 m/s",
+    "300 m/s",
+    "30 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "30 m/s",
+   "explanation": "v = gt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body falls freely from rest for 3 s. Its displacement is:",
+   "options": [
+    "30 m",
+    "45 m",
+    "15 m",
+    "90 m"
+   ],
+   "correctIndex": 1,
+   "back": "45 m",
+   "explanation": "½×10×9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation s = ½(u+v)t is equivalent to the average-velocity method.",
+   "back": "True",
+   "explanation": "Average velocity times time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation gives time without displacement?",
+   "options": [
+    "v = u + at",
+    "v² = u² + 2as",
+    "s = ½(u+v)t",
+    "s = ut + ½at²"
+   ],
+   "correctIndex": 0,
+   "back": "v = u + at",
+   "explanation": "Has t, no s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A motorbike accelerates at 4 m/s² from rest. What distance does it cover in 6 s?",
+   "back": "72 m (s = ½ × 4 × 36).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equations of motion”?",
+   "options": [
+    "relations among displacement, velocity, acceleration and time for uniform motion",
+    "relations among colours",
+    "laws of chemistry",
+    "rules of grammar"
+   ],
+   "correctIndex": 0,
+   "back": "relations among displacement, velocity, acceleration and time for uniform motion",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equations can be applied to vertical motion under gravity.",
+   "back": "True",
+   "explanation": "Replace a with g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why v² = u² + 2as is useful.",
+   "back": "it gives velocity or displacement without needing time.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car decelerates at 5 m/s² from 25 m/s. Distance to stop is:",
+   "options": [
+    "62.5 m",
+    "25 m",
+    "5 m",
+    "125 m"
+   ],
+   "correctIndex": 0,
+   "back": "62.5 m",
+   "explanation": "v² = 2as: 0 = 625 − 10s → s=62.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "The equation ______ links final velocity to acceleration and time.",
+   "back": "v = u + at",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is uniform acceleration?",
+   "back": "constant acceleration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with u = 6 m/s, a = 2 m/s² moves 9 m. Its final velocity is about:",
+   "options": [
+    "18 m/s",
+    "6 m/s",
+    "12 m/s",
+    "8.5 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "8.5 m/s",
+   "explanation": "v² = 36+36=72, v≈8.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sign convention matters when solving equations of motion.",
+   "back": "True",
+   "explanation": "Direction signs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption makes these equations valid?",
+   "back": "constant (uniform) acceleration in a straight line.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body moves with u = 0, a = 4 m/s² for 3 s. Its final velocity is:",
+   "options": [
+    "36 m/s",
+    "7 m/s",
+    "12 m/s",
+    "4 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "12 m/s",
+   "explanation": "v = at.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "With u = 2 m/s, a = 3 m/s², t = 4 s, the displacement is:",
+   "options": [
+    "20 m",
+    "8 m",
+    "32 m",
+    "14 m"
+   ],
+   "correctIndex": 2,
+   "back": "32 m",
+   "explanation": "s = 8 + 24.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A block slides with u = 10 m/s and a = −2 m/s². Velocity after 3 s is:",
+   "options": [
+    "4 m/s",
+    "16 m/s",
+    "0 m/s",
+    "6 m/s"
+   ],
+   "correctIndex": 0,
+   "back": "4 m/s",
+   "explanation": "v = 10 − 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A body starts from rest and covers 16 m in 4 s. Its acceleration is:",
+   "options": [
+    "16 m/s²",
+    "2 m/s²",
+    "4 m/s²",
+    "8 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "2 m/s²",
+   "explanation": "s = ½at²: 16 = ½a·16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with v = 20 m/s and u = 0 over 40 m has acceleration:",
+   "options": [
+    "20 m/s²",
+    "10 m/s²",
+    "2 m/s²",
+    "5 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "5 m/s²",
+   "explanation": "v² = 2as: 400 = 80a.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation links s, u, v and t without a?",
+   "options": [
+    "s = ½(u + v)t",
+    "s = ut + ½at²",
+    "v = u + at",
+    "v² = u² + 2as"
+   ],
+   "correctIndex": 0,
+   "back": "s = ½(u + v)t",
+   "explanation": "Average velocity form.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The equation v² = u² + 2as can give a negative velocity.",
+   "back": "False",
+   "explanation": "It gives the square; take root with sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In uniform motion, the average velocity is (u + v)/2.",
+   "back": "True",
+   "explanation": "Valid for uniform acceleration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a body starting from rest, u = ______.",
+   "back": "0",
+   "explanation": "Rest.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In s = ut + ½at², the term ½at² comes from ______.",
+   "back": "acceleration",
+   "explanation": "Acceleration term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A car brakes from 30 m/s to rest over 75 m. Find the deceleration magnitude.",
+   "back": "6 m/s² (v² = 2as: 900 = 150a magnitude 6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the time to reach 20 m/s from rest at 4 m/s².",
+   "back": "5 s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first equation of motion?",
+   "back": "v = u + at.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

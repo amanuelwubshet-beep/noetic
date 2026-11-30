@@ -1,0 +1,550 @@
+{
+ "summary": "Enzyme activity is regulated by allosteric binding, covalent modification (phosphorylation), proteolytic activation, feedback inhibition and changes in enzyme concentration.",
+ "keyPoints": [
+  "Allosteric regulators bind non-active sites.",
+  "Phosphorylation adds phosphate groups to switch enzymes on or off.",
+  "Feedback inhibition by end products.",
+  "Gene expression controls enzyme amounts."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.5 covers enzyme regulation: allosteric control, phosphorylation by kinases, proteolytic activation of zymogens, feedback inhibition and changes in enzyme amounts."
+  },
+  {
+   "heading": "Mechanisms",
+   "body": "Allosteric effectors bind non-active sites; kinases add phosphate and phosphatases remove it; end products inhibit early enzymes in pathways."
+  },
+  {
+   "heading": "Health",
+   "body": "Drugs such as aspirin inhibit specific enzymes, showing the medical importance of enzyme regulation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Allosteric regulation involves binding at:",
+   "options": [
+    "the membrane",
+    "a site other than the active site",
+    "the active site only",
+    "the nucleus"
+   ],
+   "correctIndex": 1,
+   "back": "a site other than the active site",
+   "explanation": "Allosteric.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Phosphorylation adds:",
+   "options": [
+    "a phosphate group",
+    "a metal",
+    "a sugar",
+    "a lipid"
+   ],
+   "correctIndex": 0,
+   "back": "a phosphate group",
+   "explanation": "Phosphate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Feedback inhibition occurs when:",
+   "options": [
+    "enzyme increases product",
+    "nothing happens",
+    "the end product inhibits an early enzyme",
+    "substrate increases enzyme"
+   ],
+   "correctIndex": 2,
+   "back": "the end product inhibits an early enzyme",
+   "explanation": "Feedback.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzyme levels can be controlled by:",
+   "options": [
+    "shape only",
+    "gene expression",
+    "colour",
+    "size only"
+   ],
+   "correctIndex": 1,
+   "back": "gene expression",
+   "explanation": "Expression.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Zymogens are activated by:",
+   "options": [
+    "phosphorylation only",
+    "freezing",
+    "cleavage of part of the protein",
+    "drying"
+   ],
+   "correctIndex": 2,
+   "back": "cleavage of part of the protein",
+   "explanation": "Proteolysis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Kinases are enzymes that:",
+   "options": [
+    "remove phosphate only",
+    "break DNA",
+    "make lipids",
+    "add phosphate groups"
+   ],
+   "correctIndex": 3,
+   "back": "add phosphate groups",
+   "explanation": "Kinases.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Phosphatases:",
+   "options": [
+    "add phosphate groups",
+    "break peptides",
+    "remove phosphate groups",
+    "synthesise DNA"
+   ],
+   "correctIndex": 2,
+   "back": "remove phosphate groups",
+   "explanation": "Phosphatases.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Feedback inhibition helps prevent overproduction of a product.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme regulation is unnecessary in living cells.",
+   "back": "False",
+   "explanation": "Regulation is essential.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Allosteric effectors can be activators or inhibitors.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Adding a phosphate group is called ______.",
+   "back": "phosphorylation",
+   "explanation": "Process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes that add phosphate are called ______.",
+   "back": "kinases",
+   "explanation": "Class.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain feedback inhibition with an example.",
+   "back": "an end product such as isoleucine inhibits the first enzyme of its pathway.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can a cell increase the amount of an enzyme?",
+   "back": "by increasing transcription and translation of its gene.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is allosteric regulation?",
+   "back": "control of enzyme activity by binding at a non-active site.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is phosphorylation?",
+   "back": "addition of phosphate to a molecule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “covalent modification”?",
+   "options": [
+    "colour change",
+    "temporary binding",
+    "chemical change that alters enzyme activity",
+    "heat change"
+   ],
+   "correctIndex": 2,
+   "back": "chemical change that alters enzyme activity",
+   "explanation": "Covalent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “proteolysis”?",
+   "options": [
+    "storage of proteins",
+    "colour of proteins",
+    "synthesis of proteins",
+    "cutting of proteins by enzymes"
+   ],
+   "correctIndex": 3,
+   "back": "cutting of proteins by enzymes",
+   "explanation": "Proteolysis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzyme regulation helps cells respond to changing conditions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cascade”?",
+   "options": [
+    "random event",
+    "single reaction",
+    "sequence of enzyme activations",
+    "cell death"
+   ],
+   "correctIndex": 2,
+   "back": "sequence of enzyme activations",
+   "explanation": "Cascade.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a signalling cascade.",
+   "back": "blood clotting cascade or MAP kinase pathway (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “down-regulation”?",
+   "options": [
+    "changing colour",
+    "reducing enzyme amount or activity",
+    "increasing enzyme amount",
+    "melting enzyme"
+   ],
+   "correctIndex": 1,
+   "back": "reducing enzyme amount or activity",
+   "explanation": "Down-regulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hormones can regulate enzyme activity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isozyme”?",
+   "options": [
+    "enzyme for DNA only",
+    "enzyme for membranes only",
+    "enzyme made of ice",
+    "different forms of an enzyme catalysing the same reaction"
+   ],
+   "correctIndex": 3,
+   "back": "different forms of an enzyme catalysing the same reaction",
+   "explanation": "Isozyme.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do cells need several isozymes?",
+   "back": "different tissues or conditions require different kinetics.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a MAP kinase?",
+   "back": "an enzyme in a signalling cascade.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme inhibition by drugs”?",
+   "options": [
+    "drug that slows enzyme activity",
+    "drug that destroys DNA",
+    "drug that burns cells",
+    "drug that speeds enzyme"
+   ],
+   "correctIndex": 0,
+   "back": "drug that slows enzyme activity",
+   "explanation": "Drugs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Many drugs act by inhibiting enzymes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “aspirin”?",
+   "options": [
+    "drug that inhibits DNA polymerase",
+    "drug that breaks sugar",
+    "drug that makes lipids",
+    "drug that inhibits cyclooxygenase"
+   ],
+   "correctIndex": 3,
+   "back": "drug that inhibits cyclooxygenase",
+   "explanation": "Aspirin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one drug that inhibits an enzyme.",
+   "back": "aspirin or statins (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “regulatory enzyme”?",
+   "options": [
+    "enzyme whose activity is controlled",
+    "enzyme that never changes",
+    "enzyme in ice",
+    "enzyme in fire"
+   ],
+   "correctIndex": 0,
+   "back": "enzyme whose activity is controlled",
+   "explanation": "Regulatory.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Regulatory enzymes often catalyse committed steps.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rate-limiting step”?",
+   "options": [
+    "last product",
+    "fastest step",
+    "slowest step in a pathway",
+    "first product"
+   ],
+   "correctIndex": 2,
+   "back": "slowest step in a pathway",
+   "explanation": "Rate-limit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are regulatory steps often placed early in pathways?",
+   "back": "so that cells do not waste energy making unneeded products.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a metabolic pathway?",
+   "back": "a series of linked reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “negative control”?",
+   "options": [
+    "random signal",
+    "a signal that turns a pathway off",
+    "signal with no effect",
+    "signal that turns pathway on"
+   ],
+   "correctIndex": 1,
+   "back": "a signal that turns a pathway off",
+   "explanation": "Control.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason why enzyme regulation matters for health.",
+   "back": "prevents uncontrolled reactions and metabolic imbalance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “induced enzyme”?",
+   "options": [
+    "enzyme that is destroyed by substrate",
+    "enzyme with no substrate",
+    "enzyme of ice",
+    "enzyme whose synthesis increases with a substrate"
+   ],
+   "correctIndex": 3,
+   "back": "enzyme whose synthesis increases with a substrate",
+   "explanation": "Induction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule commonly binds allosterically to haemoglobin?",
+   "options": [
+    "ATP only",
+    "2,3-bisphosphoglycerate",
+    "glucose",
+    "sodium"
+   ],
+   "correctIndex": 1,
+   "back": "2,3-bisphosphoglycerate",
+   "explanation": "2,3-BPG.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme modification switches glycogen phosphorylase on?",
+   "options": [
+    "phosphorylation",
+    "ligation",
+    "oxidation only",
+    "hydrolysis"
+   ],
+   "correctIndex": 0,
+   "back": "phosphorylation",
+   "explanation": "Glycogen.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme regulation happens by gene expression?",
+   "options": [
+    "changing enzyme mass only",
+    "changing enzyme size only",
+    "changing enzyme amount",
+    "changing enzyme colour"
+   ],
+   "correctIndex": 2,
+   "back": "changing enzyme amount",
+   "explanation": "Expression.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process removes an enzyme’s signal peptide?",
+   "options": [
+    "glycosylation only",
+    "proteolytic cleavage",
+    "methylation only",
+    "phosphorylation"
+   ],
+   "correctIndex": 1,
+   "back": "proteolytic cleavage",
+   "explanation": "Cleavage.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “negative feedback”?",
+   "options": [
+    "product speeds pathway",
+    "substrate destroys enzyme",
+    "enzyme stops synthesis of DNA",
+    "product inhibits pathway"
+   ],
+   "correctIndex": 3,
+   "back": "product inhibits pathway",
+   "explanation": "Feedback.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protein kinases are often part of signalling pathways.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Allosteric regulators can increase enzyme activity.",
+   "back": "True",
+   "explanation": "Activators.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes that remove phosphate groups are ______.",
+   "back": "phosphatases",
+   "explanation": "Class.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why cells regulate enzymes.",
+   "back": "to match metabolic output to need and avoid waste.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an effector?",
+   "back": "molecule that alters protein activity by binding.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “signal transduction”?",
+   "options": [
+    "mechanical pressure",
+    "heat transfer",
+    "passing signals through molecular steps",
+    "random noise"
+   ],
+   "correctIndex": 2,
+   "back": "passing signals through molecular steps",
+   "explanation": "Signal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “zymogen”?",
+   "options": [
+    "product",
+    "active enzyme",
+    "substrate",
+    "inactive enzyme precursor"
+   ],
+   "correctIndex": 3,
+   "back": "inactive enzyme precursor",
+   "explanation": "Zymogen.",
+   "difficulty": "medium"
+  }
+ ]
+}

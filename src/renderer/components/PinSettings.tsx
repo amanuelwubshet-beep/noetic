@@ -58,7 +58,7 @@ export function PinSettings() {
     'h-11 w-full rounded-xl border border-border bg-transparent px-3 text-center text-[18px] tracking-[0.4em] text-ink outline-none focus:border-brand-500 dark:border-border-dark dark:text-ink-dark'
 
   return (
-    <section className="card-surface mt-5 p-5">
+    <section className="card-surface mt-4 p-5">
       <div className="flex items-center gap-2">
         {enabled ? <Lock className="h-4 w-4 text-brand-600" /> : <LockOpen className="h-4 w-4 text-ink-muted" />}
         <h2 className="text-sm font-semibold text-ink dark:text-ink-dark">PIN lock</h2>
@@ -83,7 +83,7 @@ export function PinSettings() {
       )}
 
       {mode !== 'idle' && (
-        <div className="mt-4 flex flex-col gap-3">
+        <div className="mt-4 flex flex-col gap-2">
           {enabled && (
             <label className="flex flex-col gap-1 text-[12px] text-ink-muted dark:text-ink-dark-muted">
               Current PIN
@@ -113,8 +113,8 @@ export function PinSettings() {
         </div>
       )}
 
-      {error && <p className="mt-3 text-[13px] text-danger" role="alert">{error}</p>}
-      {message && <p className="mt-3 text-[13px] text-brand-700 dark:text-brand-300">{message}</p>}
+      {error && <p className="mt-2 text-[13px] text-danger" role="alert">{error}</p>}
+      {message && <p className="mt-2 text-[13px] text-brand-700 dark:text-brand-300">{message}</p>}
     </section>
   )
 }

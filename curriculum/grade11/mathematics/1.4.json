@@ -1,0 +1,507 @@
+{
+ "summary": "The composition of functions (f∘g)(x) = f(g(x)) applies g first, then f. Its domain is the set of x in the domain of g such that g(x) is in the domain of f.",
+ "keyPoints": [
+  "(f∘g)(x) = f(g(x)).",
+  "Apply the inner function first.",
+  "Composition is generally not commutative."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The composition (f ∘ g)(x) means apply g first, then f: (f ∘ g)(x) = f(g(x)). The domain of f ∘ g is the set of x in the domain of g for which g(x) is in the domain of f. Composition is not usually commutative: f ∘ g and g ∘ f are generally different."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Write the inner function inside the outer function. 2. Substitute the whole inner expression wherever the outer variable appears. 3. Simplify. 4. Check the domain: exclude values that make the inner output invalid for the outer function."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Let f(x) = x² and g(x) = x + 1. Then (f ∘ g)(x) = (x + 1)² = x² + 2x + 1, and (g ∘ f)(x) = x² + 1. The two results differ, which shows composition is not commutative."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "If f(x) = x + 1 and g(x) = 2x, then (f∘g)(x) is:",
+   "options": [
+    "2x",
+    "2x + 2",
+    "x + 3",
+    "2x + 1"
+   ],
+   "correctIndex": 3,
+   "back": "2x + 1",
+   "explanation": "f(2x).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x + 1 and g(x) = 2x, then (g∘f)(x) is:",
+   "options": [
+    "2x + 2",
+    "2x",
+    "2x + 1",
+    "x + 2"
+   ],
+   "correctIndex": 0,
+   "back": "2x + 2",
+   "explanation": "g(x+1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x² and g(x) = x + 3, then (f∘g)(1) is:",
+   "options": [
+    "16",
+    "7",
+    "4",
+    "10"
+   ],
+   "correctIndex": 0,
+   "back": "16",
+   "explanation": "g(1)=4, f(4)=16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = √x and g(x) = x − 4, the domain of f∘g is:",
+   "options": [
+    "ℝ",
+    "[4, ∞)",
+    "(0, 4)",
+    "(−∞, 4]"
+   ],
+   "correctIndex": 1,
+   "back": "[4, ∞)",
+   "explanation": "x−4 ≥ 0.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Composition of functions is always commutative.",
+   "back": "False",
+   "explanation": "Order matters in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(f∘g)(x) means f(g(x)).",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "(f∘g)(x) = f(______).",
+   "back": "g(x)",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f(x) = 3x and g(x) = x − 2, find (f∘g)(4).",
+   "back": "f(2) = 6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (g∘f)(x) for f(x)=x+5, g(x)=x².",
+   "back": "(x + 5)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is composition?",
+   "back": "applying one function to the output of another.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=2x and g(x)=x/2, then (f∘g)(x) is:",
+   "options": [
+    "x",
+    "x/4",
+    "2x",
+    "4x"
+   ],
+   "correctIndex": 0,
+   "back": "x",
+   "explanation": "Inverses compose to identity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "If g is the inverse of f, then f∘g equals the identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = 1/x and g(x) = x + 1, the domain of f∘g excludes:",
+   "options": [
+    "0",
+    "−1",
+    "1",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "−1",
+   "explanation": "g(x)=0 at x=−1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (f∘f)(2) if f(x) = x² − 1.",
+   "back": "f(3) = 8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is f∘g called?",
+   "back": "composite function.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=x+2 and g(x)=x−2, then (f∘g)(x) is:",
+   "options": [
+    "x−4",
+    "x",
+    "x+4",
+    "2x"
+   ],
+   "correctIndex": 1,
+   "back": "x",
+   "explanation": "Cancel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(f∘g)(0) equals f(g(0)).",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compose h(x) = (x+1)² with x ↦ 2x; state h(2x).",
+   "back": "(2x + 1)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x² and g(x) = −x, then (g∘f)(3) is:",
+   "options": [
+    "9",
+    "−9",
+    "−3",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "−9",
+   "explanation": "g(9) = −9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The composition of two linear functions is linear.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (f∘g)(x) if f(x)=x+1 and g(x)=x³.",
+   "back": "x³ + 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the domain of a composite function?",
+   "back": "inputs x with g(x) in domain of f.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=2x+3, what is f(f(0))?",
+   "options": [
+    "9",
+    "12",
+    "3",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "9",
+   "explanation": "f(3)=9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(f(x)) is the same as f(x) squared in general.",
+   "back": "False",
+   "explanation": "No; it means f applied twice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give g(x) such that (f∘g)(x) = (2x+1)² with f(x)=x².",
+   "back": "g(x) = 2x+1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “composite function”?",
+   "options": [
+    "constant function",
+    "function with two inputs only",
+    "function formed by combining two functions",
+    "function with no output"
+   ],
+   "correctIndex": 2,
+   "back": "function formed by combining two functions",
+   "explanation": "Composite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x + 2 and g(x) = 3x. (f∘g)(2) equals:",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "10"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "f(6)=8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x + 2 and g(x) = 3x. (g∘f)(2) equals:",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "12",
+   "explanation": "g(4)=12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=x+1 and g(x)=x², then (f∘g)(3) equals:",
+   "options": [
+    "16",
+    "4",
+    "10",
+    "9"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "f(9)=10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=x² and g(x)=x+1, then (f∘g)(3) equals:",
+   "options": [
+    "9",
+    "4",
+    "10",
+    "16"
+   ],
+   "correctIndex": 3,
+   "back": "16",
+   "explanation": "f(4)=16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "(f∘g)(x) can be computed by substituting g(x) into f.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(f∘g) and (g∘f) are always equal.",
+   "back": "False",
+   "explanation": "Not in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "(g∘f)(x) = g(______).",
+   "back": "f(x)",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f(x) = 2x and g(x) = x + 5, find (g∘f)(x).",
+   "back": "2x + 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f(x) = x² and g(x) = 2x, find (f∘g)(x).",
+   "back": "4x².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the identity function?",
+   "back": "f(x) = x.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(f∘g)(x) = x for all x in a suitable domain means:",
+   "options": [
+    "f and g are inverses",
+    "f is constant",
+    "g is constant",
+    "f and g are equal"
+   ],
+   "correctIndex": 0,
+   "back": "f and g are inverses",
+   "explanation": "Inverses.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Functions f(x) = x+3 and g(x) = x−3 are inverses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (f∘g)(x) if f(x)=√x and g(x)=x²+1.",
+   "back": "√(x²+1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x) = x + 1, then (f∘f)(x) equals:",
+   "options": [
+    "x²+2",
+    "x + 2",
+    "x + 1",
+    "2x + 2"
+   ],
+   "correctIndex": 1,
+   "back": "x + 2",
+   "explanation": "Apply twice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f(x) = 1/x and g(x) = x − 2, find (f∘g)(x).",
+   "back": "1/(x−2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the composite of f and g?",
+   "back": "f∘g.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If g(x) = 4 and f(x) = x², then (f∘g)(x) is:",
+   "options": [
+    "8",
+    "16",
+    "x²",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "16",
+   "explanation": "Constant inside.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A constant function composed with any function is constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate (f∘g)(0) if f(x)=x+1 and g(x)=x²−4.",
+   "back": "−3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which function is g if (f∘g)(x) = 3x+6 and f(x)=3x?",
+   "options": [
+    "x + 6",
+    "3x + 2",
+    "3x + 6",
+    "x + 2"
+   ],
+   "correctIndex": 3,
+   "back": "x + 2",
+   "explanation": "3(x+2) = 3x+6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find g(x) if (f∘g)(x) = (x + 1)² and f(x)=x².",
+   "back": "g(x) = x + 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is f∘g defined?",
+   "back": "when g(x) is in the domain of f.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=x−1 and g(x)=x+1, (f∘g)(x) is:",
+   "options": [
+    "x²",
+    "x",
+    "x+2",
+    "x−2"
+   ],
+   "correctIndex": 1,
+   "back": "x",
+   "explanation": "Inverse-like.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Composition is associative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "summary": "Rotation about the origin by angle θ: (x,y) ↦ (x cos θ − y sin θ, x sin θ + y cos θ). Common angles: 90°, 180°, 270°. Rotation preserves distances and orientation.",
+ "keyPoints": [
+  "(x,y)→(x cos θ − y sin θ, x sin θ + y cos θ).",
+  "90°: (x,y)→(−y,x).",
+  "180°: (x,y)→(−x,−y).",
+  "270°: (x,y)→(y,−x)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A rotation by angle θ about the origin maps (x, y) to (x cos θ − y sin θ, x sin θ + y cos θ). A positive angle turns anticlockwise. Rotation by 90° maps (x, y) to (−y, x); by 180° to (−x, −y)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Substitute the angle into the matrix form, multiply, and apply to each vertex. For rotations about other centres, first translate the centre to the origin, rotate, then translate back."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Rotate (1, 0) by 90° anticlockwise: (1·0 − 0·1, 1·1 + 0·0) = (0, 1)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Rotation by 90° about the origin maps (x,y) to:",
+   "options": [
+    "(−y, x)",
+    "(−x, −y)",
+    "(y, x)",
+    "(x, −y)"
+   ],
+   "correctIndex": 0,
+   "back": "(−y, x)",
+   "explanation": "90° rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 180° maps (2,3) to:",
+   "options": [
+    "(3,2)",
+    "(−2, −3)",
+    "(2,−3)",
+    "(−2, 3)"
+   ],
+   "correctIndex": 1,
+   "back": "(−2, −3)",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 270° maps (1,0) to:",
+   "options": [
+    "(−1,0)",
+    "(1,0)",
+    "(0,1)",
+    "(0, −1)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, −1)",
+   "explanation": "270° rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 60° maps (1,0) to:",
+   "options": [
+    "(√3/2, 1/2)",
+    "(1/2, √3/2)",
+    "(0,1)",
+    "(1,1)"
+   ],
+   "correctIndex": 1,
+   "back": "(1/2, √3/2)",
+   "explanation": "cos60, sin60.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation preserves distance from the origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 360° is the identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rotation by 90° anticlockwise maps (x,y) to (______, ______).",
+   "back": "−y, x",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (3,0) by 90° anticlockwise about origin.",
+   "back": "(0, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (1,2) by 180°.",
+   "back": "(−1, −2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the direction of positive rotation?",
+   "back": "anticlockwise.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by −90° (clockwise) maps (x,y) to:",
+   "options": [
+    "(−x, −y)",
+    "(y, −x)",
+    "(−y, x)",
+    "(x, y)"
+   ],
+   "correctIndex": 1,
+   "back": "(y, −x)",
+   "explanation": "Inverse of 90°.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation of a square by 90° about its centre maps the square to itself.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (1,1) under 45° rotation (exact form).",
+   "back": "(0, √2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation is a rotation by 180°?",
+   "options": [
+    "(x,y)→(y,x)",
+    "(x,y)→(−x,y)",
+    "(x,y)→(−x,−y)",
+    "(x,y)→(x,−y)"
+   ],
+   "correctIndex": 2,
+   "back": "(x,y)→(−x,−y)",
+   "explanation": "Point reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation changes the shape of a figure.",
+   "back": "False",
+   "explanation": "Shape preserved.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate the triangle (0,0),(1,0),(0,1) by 90°.",
+   "back": "(0,0),(0,1),(−1,0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The composition of two 90° rotations is:",
+   "options": [
+    "90° rotation",
+    "180° rotation",
+    "identity only",
+    "reflection"
+   ],
+   "correctIndex": 1,
+   "back": "180° rotation",
+   "explanation": "Add angles.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation about a point other than the origin is a composition of translation and rotation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (2,−1) by 90° anticlockwise.",
+   "back": "(1, 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the 270° rotation of (0,1)?",
+   "options": [
+    "(0,−1)",
+    "(0,1)",
+    "(−1,0)",
+    "(1, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(1, 0)",
+   "explanation": "270° rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotations preserve orientation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the matrix of 90° rotation.",
+   "back": "[[0,−1],[1,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 90° maps (2,0) to:",
+   "options": [
+    "(0,−2)",
+    "(0, 2)",
+    "(−2,0)",
+    "(2,0)"
+   ],
+   "correctIndex": 1,
+   "back": "(0, 2)",
+   "explanation": "90°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 90° maps (0,2) to (−2,0).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (1,−1) by 90° anticlockwise.",
+   "back": "(−1, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 180° of (1,1) gives:",
+   "options": [
+    "(1,1)",
+    "(1,−1)",
+    "(−1,−1)",
+    "(−1,1)"
+   ],
+   "correctIndex": 2,
+   "back": "(−1,−1)",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 270° is the same as rotation by −90°.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 180° about origin of (0,−2) is:",
+   "options": [
+    "(−2,0)",
+    "(2,0)",
+    "(0, 2)",
+    "(0,−2)"
+   ],
+   "correctIndex": 2,
+   "back": "(0, 2)",
+   "explanation": "Opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 90° of (0,0) is:",
+   "options": [
+    "(−1,0)",
+    "(0,1)",
+    "(1,1)",
+    "(0, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 0)",
+   "explanation": "Origin fixed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 360° of (4,5) is:",
+   "options": [
+    "(−4,−5)",
+    "(4, 5)",
+    "(5,4)",
+    "(−4,5)"
+   ],
+   "correctIndex": 1,
+   "back": "(4, 5)",
+   "explanation": "Full turn.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 90° maps (1,1) to (−1,1).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (1,1) by 270° anticlockwise.",
+   "back": "(1, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which angle maps (x,y) to (−x,y)?",
+   "options": [
+    "90°",
+    "180°",
+    "not a rotation (reflection)",
+    "270°"
+   ],
+   "correctIndex": 2,
+   "back": "not a rotation (reflection)",
+   "explanation": "Reflection.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rotation about the origin keeps the origin fixed.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate y = x by 90° about origin. New equation?",
+   "back": "y = −x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation by 90° of the line y = 0 gives:",
+   "options": [
+    "y = 0",
+    "y = x",
+    "x = 1",
+    "x = 0"
+   ],
+   "correctIndex": 3,
+   "back": "x = 0",
+   "explanation": "Perpendicular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 90° maps the x-axis to the y-axis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (−2,3) by 180°.",
+   "back": "(2, −3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the matrix of 180° rotation?",
+   "options": [
+    "[[1,0],[0,−1]]",
+    "[[0,1],[1,0]]",
+    "[[−1,0],[0,−1]]",
+    "[[0,−1],[1,0]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[−1,0],[0,−1]]",
+   "explanation": "−I.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 180° equals a point reflection in the origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (3,4) by 90° anticlockwise.",
+   "back": "(−4, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rotation of angle θ then −θ gives:",
+   "options": [
+    "reflection",
+    "identity",
+    "180° rotation",
+    "dilation"
+   ],
+   "correctIndex": 1,
+   "back": "identity",
+   "explanation": "Inverse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotations commute about the origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (0,1) under rotation by 60°.",
+   "back": "(−√3/2, 1/2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes rotation direction “clockwise”?",
+   "options": [
+    "zero angle",
+    "positive angle",
+    "infinite",
+    "negative angle"
+   ],
+   "correctIndex": 3,
+   "back": "negative angle",
+   "explanation": "Sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation of a point at the origin keeps distance zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the matrix for 270° rotation.",
+   "back": "[[0,1],[−1,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which image is correct for (1,0) under 90° rotation?",
+   "options": [
+    "(−1,0)",
+    "(0,1)",
+    "(1,0)",
+    "(0,−1)"
+   ],
+   "correctIndex": 1,
+   "back": "(0,1)",
+   "explanation": "90°.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotations change distances from the origin.",
+   "back": "False",
+   "explanation": "They preserve distances.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate the vector (1,0) by 45°.",
+   "back": "(√2/2, √2/2).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

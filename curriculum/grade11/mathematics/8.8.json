@@ -1,0 +1,507 @@
+{
+ "summary": "Real-life probability: risk assessment, games of chance, quality control and medical testing use probability models to make decisions.",
+ "keyPoints": [
+  "Use expected frequency.",
+  "Interpret risk and odds.",
+  "Use relative frequency to estimate probability."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Expected value is the average outcome weighted by probabilities: E = Σ x·P(x). A fair game has expected value zero. Probability models help assess risk in insurance, medicine and business."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. List outcomes and their probabilities. 2. Multiply each outcome value by its probability. 3. Add the products. 4. Interpret the sign: positive favours the player, negative favours the house."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A lottery ticket costs 10 birr and pays 500 birr with probability 0.01. The expected value is 0.01 × 500 − 10 = −5 birr per ticket."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Expected number of heads in 100 fair coin tosses:",
+   "options": [
+    "75",
+    "50",
+    "100",
+    "25"
+   ],
+   "correctIndex": 1,
+   "back": "50",
+   "explanation": "np.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A test with 95% accuracy on 200 people gives expected correct:",
+   "options": [
+    "180",
+    "190",
+    "195",
+    "100"
+   ],
+   "correctIndex": 1,
+   "back": "190",
+   "explanation": "0.95×200.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Odds of 1 in 4 means probability:",
+   "options": [
+    "1/3",
+    "4",
+    "1/4",
+    "1/5"
+   ],
+   "correctIndex": 3,
+   "back": "1/5",
+   "explanation": "Odds.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A lottery with 1 in 1,000,000 chance; expected wins in 1 million tickets:",
+   "options": [
+    "1000",
+    "0",
+    "10",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Expected.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative frequency approximates probability in the long run.",
+   "back": "True",
+   "explanation": "Law of large numbers.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability predicts exact outcomes in small samples.",
+   "back": "False",
+   "explanation": "It describes long-run behaviour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Expected count = probability × ______.",
+   "back": "number of trials",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A quality check finds 2% defective items in 500 items. Expected defective count?",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A game pays 5 birr with probability 1/10; expected value?",
+   "back": "0.5 birr.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is expected value?",
+   "back": "average outcome weighted by probabilities.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fair game has expected value:",
+   "options": [
+    "1",
+    "0",
+    "5",
+    "−1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Fair.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Medical tests can have false positives.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one real example of probability in weather forecasts.",
+   "back": "a 70% chance of rain (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “risk”?",
+   "options": [
+    "a colour",
+    "certainty",
+    "probability times consequence",
+    "a fixed number"
+   ],
+   "correctIndex": 2,
+   "back": "probability times consequence",
+   "explanation": "Risk.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insurance pricing uses probability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the expected value matters to a business.",
+   "back": "it estimates average long-run gain or loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “odds ratio”?",
+   "options": [
+    "probability of event over probability of not event",
+    "mean",
+    "probability of event",
+    "sample size"
+   ],
+   "correctIndex": 0,
+   "back": "probability of event over probability of not event",
+   "explanation": "Odds.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability can be used to decide whether to take an action.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one use of probability in sports.",
+   "back": "estimating win chances (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Expected value of a game with prize 50 at probability 0.1 and cost 5 to play:",
+   "options": [
+    "0 birr net",
+    "−5 birr",
+    "10 birr",
+    "5 birr"
+   ],
+   "correctIndex": 0,
+   "back": "0 birr net",
+   "explanation": "0.1·50 − 5 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A game with positive expected value is favourable to the player.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Probability of 3 heads in 3 fair coin tosses expressed as expected count in 80 trials.",
+   "back": "10 (80/8).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hazard rate”?",
+   "options": [
+    "colour",
+    "risk per unit time",
+    "price",
+    "length"
+   ],
+   "correctIndex": 1,
+   "back": "risk per unit time",
+   "explanation": "Hazard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Expected wins: 0.1 chance of winning 100 birr each play. Expected value per play:",
+   "options": [
+    "100 birr",
+    "10 birr",
+    "0.1 birr",
+    "1 birr"
+   ],
+   "correctIndex": 1,
+   "back": "10 birr",
+   "explanation": "0.1×100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A machine fails 1% of days. Expected failures in 300 days:",
+   "options": [
+    "300",
+    "30",
+    "3",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "3",
+   "explanation": "0.01×300.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A test has 5% false positive rate. Among 1000 healthy people, expected false positives:",
+   "options": [
+    "5",
+    "500",
+    "50",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "50",
+   "explanation": "0.05×1000.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a fair bet?",
+   "options": [
+    "expected value positive",
+    "expected value negative",
+    "no expectation",
+    "expected value zero"
+   ],
+   "correctIndex": 3,
+   "back": "expected value zero",
+   "explanation": "Fair.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insurance companies rely on expected values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities cannot be used for sports betting decisions.",
+   "back": "False",
+   "explanation": "They can inform odds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Expected cost if a 2% chance of loss of 500 birr.",
+   "back": "10 birr.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the expected value of a game paying 20 birr with probability 0.25 and losing 5 birr otherwise.",
+   "back": "0.25·20 − 0.75·5 = 5 − 3.75 = 1.25 birr.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is risk management?",
+   "back": "reducing expected losses.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reliability”?",
+   "options": [
+    "size of product",
+    "consistency of results",
+    "colour of product",
+    "price of product"
+   ],
+   "correctIndex": 1,
+   "back": "consistency of results",
+   "explanation": "Reliability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quality control uses sampling probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one real example of probability in weather.",
+   "back": "70% chance of rain (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decision tree”?",
+   "options": [
+    "list of prices",
+    "diagram for choosing with probabilities",
+    "diagram of rivers",
+    "table of heights"
+   ],
+   "correctIndex": 1,
+   "back": "diagram for choosing with probabilities",
+   "explanation": "Decision tree.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Expected values help compare alternatives.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A lottery ticket costs 10 birr and pays 1000 with probability 1/500. Expected value?",
+   "back": "2 birr (loss 8 birr on average).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Probability of disease among a screened population is 0.02. In 500 people, expected cases:",
+   "options": [
+    "100",
+    "2",
+    "50",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "0.02×500.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Screening can lead to false alarms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why many people buy lottery tickets despite negative expected value.",
+   "back": "it is a psychological choice with small chance of high gain (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensitivity” of a test?",
+   "options": [
+    "probability of negative given healthy",
+    "speed of test",
+    "probability of positive result given disease",
+    "cost of test"
+   ],
+   "correctIndex": 2,
+   "back": "probability of positive result given disease",
+   "explanation": "Sensitivity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specificity measures the test’s accuracy for healthy people.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of expected value in business planning.",
+   "back": "estimating average monthly revenue (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a risk of 0.5 with loss 100?",
+   "options": [
+    "expected loss 100",
+    "expected loss 200",
+    "expected loss 0",
+    "expected loss 50"
+   ],
+   "correctIndex": 3,
+   "back": "expected loss 50",
+   "explanation": "0.5×100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Risk equals probability times severity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a 1% risk can still be significant for a large population.",
+   "back": "because many individuals may be affected.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “odds in favour”?",
+   "options": [
+    "unfavourable over total",
+    "favourable over unfavourable",
+    "total over favourable",
+    "favourable over total"
+   ],
+   "correctIndex": 1,
+   "back": "favourable over unfavourable",
+   "explanation": "Odds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability of an event can be converted to odds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert probability 0.2 to odds in favour.",
+   "back": "1:4.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

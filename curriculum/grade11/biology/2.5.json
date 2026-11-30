@@ -1,0 +1,543 @@
+{
+ "summary": "Animal behaviour is how animals act and respond to stimuli. Innate behaviours are inherited (reflexes, instincts); learned behaviours come from experience (habituation, conditioning). Patterns include territoriality, migration, courtship, social hierarchies and communication.",
+ "keyPoints": [
+  "Innate: reflexes, instincts, fixed action patterns.",
+  "Learned: habituation, imprinting, conditioning.",
+  "Patterns: territorial, migratory, courtship, social.",
+  "Communication uses sound, scent, visual signals and dance."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.5 covers animal behaviour: innate and learned behaviours, learning types, and behavioural patterns such as territoriality, migration, courtship and communication."
+  },
+  {
+   "heading": "Innate vs learned",
+   "body": "Innate behaviours like reflexes and fixed action patterns are inherited. Learned behaviours such as habituation and conditioning depend on experience."
+  },
+  {
+   "heading": "Communication",
+   "body": "Animals use sound, scent (pheromones), visual displays and dance to communicate food, danger and mates."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Innate behaviour is:",
+   "options": [
+    "caused by pollution",
+    "random",
+    "learned from experience",
+    "inherited and not learned"
+   ],
+   "correctIndex": 3,
+   "back": "inherited and not learned",
+   "explanation": "Innate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A reflex is:",
+   "options": [
+    "a learned habit",
+    "a fast automatic response to a stimulus",
+    "a migration",
+    "a conscious choice"
+   ],
+   "correctIndex": 1,
+   "back": "a fast automatic response to a stimulus",
+   "explanation": "Reflex.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Habituation is:",
+   "options": [
+    "mating",
+    "decreasing response to a repeated harmless stimulus",
+    "increasing response",
+    "memorising colours"
+   ],
+   "correctIndex": 1,
+   "back": "decreasing response to a repeated harmless stimulus",
+   "explanation": "Habituation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Imprinting occurs in:",
+   "options": [
+    "adults only",
+    "fungi",
+    "plants",
+    "young animals learning about parents early"
+   ],
+   "correctIndex": 3,
+   "back": "young animals learning about parents early",
+   "explanation": "Imprinting.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Pavlov’s dogs learned through:",
+   "options": [
+    "reflex only",
+    "classical conditioning",
+    "imprinting",
+    "migration"
+   ],
+   "correctIndex": 1,
+   "back": "classical conditioning",
+   "explanation": "Conditioning.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Territorial behaviour helps animals:",
+   "options": [
+    "avoid mating",
+    "defend resources",
+    "move randomly",
+    "share all food"
+   ],
+   "correctIndex": 1,
+   "back": "defend resources",
+   "explanation": "Territory.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Migration is:",
+   "options": [
+    "hibernation only",
+    "seasonal movement between habitats",
+    "random walking",
+    "sleeping"
+   ],
+   "correctIndex": 1,
+   "back": "seasonal movement between habitats",
+   "explanation": "Migration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Courtship behaviour helps:",
+   "options": [
+    "hide from predators",
+    "find food",
+    "excrete waste",
+    "attract a mate"
+   ],
+   "correctIndex": 3,
+   "back": "attract a mate",
+   "explanation": "Courtship.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dominance hierarchy is:",
+   "options": [
+    "no social order",
+    "equal sharing",
+    "ranking of individuals in a group",
+    "random mating"
+   ],
+   "correctIndex": 2,
+   "back": "ranking of individuals in a group",
+   "explanation": "Hierarchy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Honeybee dances communicate:",
+   "options": [
+    "nothing",
+    "colour preferences",
+    "location of food sources",
+    "weather only"
+   ],
+   "correctIndex": 2,
+   "back": "location of food sources",
+   "explanation": "Waggle dance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learned behaviour can change with experience.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Migration is always a learned behaviour.",
+   "back": "False",
+   "explanation": "Many migrations are innate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pheromones are used for communication.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An unlearned response to a stimulus is called ______ behaviour.",
+   "back": "innate",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Territorial animals defend a ______.",
+   "back": "territory",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Honeybees communicate food locations with a ______.",
+   "back": "dance",
+   "explanation": "Waggle dance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an innate behaviour.",
+   "back": "a newborn sucking or a spider spinning a web (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a learned behaviour.",
+   "back": "a dog learning to sit on command (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is migration beneficial?",
+   "back": "it lets animals find food and breeding sites in different seasons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pheromone?",
+   "back": "a chemical signal released by an animal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a stimulus?",
+   "back": "a change in environment that triggers a response.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fixed action pattern?",
+   "back": "a stereotyped behaviour triggered by a specific stimulus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “courtship display”?",
+   "options": [
+    "behaviour used to fight",
+    "behaviour used to eat",
+    "behaviour used to hide",
+    "behaviour used to attract mates"
+   ],
+   "correctIndex": 3,
+   "back": "behaviour used to attract mates",
+   "explanation": "Display.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “altruism”?",
+   "options": [
+    "aggression",
+    "selfish behaviour",
+    "behaviour that helps others at a cost to self",
+    "random behaviour"
+   ],
+   "correctIndex": 2,
+   "back": "behaviour that helps others at a cost to self",
+   "explanation": "Altruism.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ants show altruistic behaviour in colonies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “circadian rhythm”?",
+   "options": [
+    "random pattern",
+    "yearly cycle",
+    "daily biological cycle",
+    "lunar cycle"
+   ],
+   "correctIndex": 2,
+   "back": "daily biological cycle",
+   "explanation": "Circadian.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a circadian rhythm an example of?",
+   "back": "a daily cycle of activity such as sleeping at night.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hibernation”?",
+   "options": [
+    "migration",
+    "aggression",
+    "courtship",
+    "dormancy during cold periods"
+   ],
+   "correctIndex": 3,
+   "back": "dormancy during cold periods",
+   "explanation": "Hibernation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Animals can communicate with sound.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alarm call”?",
+   "options": [
+    "signal warning of danger",
+    "territory marking",
+    "food call",
+    "mating song"
+   ],
+   "correctIndex": 0,
+   "back": "signal warning of danger",
+   "explanation": "Alarm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do birds sing?",
+   "back": "to defend territory and attract mates.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is aggression?",
+   "back": "behaviour that threatens or attacks others.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “learning by trial and error”?",
+   "options": [
+    "reflex",
+    "instinct",
+    "trial and error learning",
+    "imprinting"
+   ],
+   "correctIndex": 2,
+   "back": "trial and error learning",
+   "explanation": "Trial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Imprinting has a sensitive period.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “social learning”?",
+   "options": [
+    "learning by watching others",
+    "learning by reflex",
+    "learning by instinct",
+    "learning by mutation"
+   ],
+   "correctIndex": 0,
+   "back": "learning by watching others",
+   "explanation": "Social learning.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of social learning.",
+   "back": "young monkeys learning to crack nuts by watching adults (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “foraging behaviour”?",
+   "options": [
+    "search for mates",
+    "search for water",
+    "search for food",
+    "search for shelter"
+   ],
+   "correctIndex": 2,
+   "back": "search for food",
+   "explanation": "Foraging.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Foraging strategies can change with food availability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “predator avoidance”?",
+   "options": [
+    "courtship",
+    "migration only",
+    "behaviour that reduces risk of being eaten",
+    "feeding"
+   ],
+   "correctIndex": 2,
+   "back": "behaviour that reduces risk of being eaten",
+   "explanation": "Avoidance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one defence behaviour in prey animals.",
+   "back": "freezing, fleeing, or alarm calling (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is camouflage?",
+   "back": "colouring that helps an animal blend with surroundings.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mimicry”?",
+   "options": [
+    "resembling another organism for protection",
+    "copying sounds only",
+    "moving quickly",
+    "hiding in water"
+   ],
+   "correctIndex": 0,
+   "back": "resembling another organism for protection",
+   "explanation": "Mimicry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bees use visual cues to find flowers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ethology”?",
+   "options": [
+    "scientific study of animal behaviour",
+    "study of stars",
+    "study of plants",
+    "study of rocks"
+   ],
+   "correctIndex": 0,
+   "back": "scientific study of animal behaviour",
+   "explanation": "Ethology.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a scientist associated with animal behaviour study.",
+   "back": "Konrad Lorenz or Karl von Frisch (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which behaviour helps a bird find food after migration?",
+   "options": [
+    "learned route memory",
+    "aggression",
+    "random flight",
+    "sleep"
+   ],
+   "correctIndex": 0,
+   "back": "learned route memory",
+   "explanation": "Learned.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A moth flying toward a light source shows:",
+   "options": [
+    "geotaxis",
+    "thermotaxis only",
+    "chemotaxis only",
+    "phototaxis"
+   ],
+   "correctIndex": 3,
+   "back": "phototaxis",
+   "explanation": "Phototaxis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bats use echolocation to navigate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which signal do wolves use to mark territory?",
+   "options": [
+    "light",
+    "heat",
+    "sound only",
+    "scent marking"
+   ],
+   "correctIndex": 3,
+   "back": "scent marking",
+   "explanation": "Scent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a fixed action pattern.",
+   "back": "goose rolling an egg back into the nest.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

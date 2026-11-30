@@ -1,0 +1,539 @@
+{
+ "summary": "Early experiments identified the electron, the nucleus and the neutron. Thomson’s cathode-ray experiments showed negatively charged particles; Rutherford’s gold-foil experiment showed a small dense positive nucleus; Chadwick discovered the neutron.",
+ "keyPoints": [
+  "Cathode rays: Thomson found electrons and measured charge-to-mass ratio.",
+  "Rutherford: most alpha particles pass through gold foil, a few deflect strongly, showing a small dense nucleus.",
+  "Chadwick: neutral particles (neutrons) found.",
+  "Radioactivity revealed the nucleus structure."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.3 describes early experiments: cathode-ray tubes (electron), radioactivity (nucleus evidence), gold-foil scattering (nuclear model) and Chadwick’s discovery of the neutron."
+  },
+  {
+   "heading": "Key experiments",
+   "body": "Thomson used cathode rays and measured charge-to-mass ratio. Rutherford fired alpha particles at thin gold foil; most passed through, a few were deflected strongly, showing a small dense nucleus. Chadwick found neutral particles of similar mass to protons."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Thomson’s cathode-ray experiment discovered:",
+   "options": [
+    "the neutron",
+    "the proton",
+    "the electron",
+    "the nucleus"
+   ],
+   "correctIndex": 2,
+   "back": "the electron",
+   "explanation": "Electron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rutherford’s gold-foil experiment showed that the atom has:",
+   "options": [
+    "a small dense positive nucleus",
+    "no nucleus",
+    "a large electron cloud only",
+    "a uniform positive sphere"
+   ],
+   "correctIndex": 0,
+   "back": "a small dense positive nucleus",
+   "explanation": "Nuclear model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Most alpha particles passed through gold foil because:",
+   "options": [
+    "electrons blocked them",
+    "atoms are mostly empty space",
+    "gold is thin",
+    "alpha particles are slow"
+   ],
+   "correctIndex": 1,
+   "back": "atoms are mostly empty space",
+   "explanation": "Empty space.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chadwick discovered:",
+   "options": [
+    "the alpha particle",
+    "the electron",
+    "the photon",
+    "the neutron"
+   ],
+   "correctIndex": 3,
+   "back": "the neutron",
+   "explanation": "Neutron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The neutron has:",
+   "options": [
+    "a negative charge",
+    "a positive charge",
+    "a magnetic charge",
+    "no charge"
+   ],
+   "correctIndex": 3,
+   "back": "no charge",
+   "explanation": "Neutral.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle was found in cathode rays?",
+   "options": [
+    "helium nucleus",
+    "neutron",
+    "proton",
+    "electron"
+   ],
+   "correctIndex": 3,
+   "back": "electron",
+   "explanation": "Negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alpha particles are:",
+   "options": [
+    "neutrons",
+    "photons",
+    "electrons",
+    "helium nuclei"
+   ],
+   "correctIndex": 3,
+   "back": "helium nuclei",
+   "explanation": "Two protons two neutrons.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radioactivity was discovered by:",
+   "options": [
+    "Newton",
+    "Bohr",
+    "Becquerel",
+    "Dalton"
+   ],
+   "correctIndex": 2,
+   "back": "Becquerel",
+   "explanation": "Discovery.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Thomson’s model is known as:",
+   "options": [
+    "cube model",
+    "crystal model",
+    "solar system model",
+    "plum pudding model"
+   ],
+   "correctIndex": 3,
+   "back": "plum pudding model",
+   "explanation": "Electrons in positive sphere.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rutherford’s model proposed electrons:",
+   "options": [
+    "orbiting a central nucleus",
+    "absent",
+    "inside a positive pudding",
+    "fixed in the nucleus"
+   ],
+   "correctIndex": 0,
+   "back": "orbiting a central nucleus",
+   "explanation": "Planetary model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electron has a negative charge.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The nucleus contains electrons.",
+   "back": "False",
+   "explanation": "Nucleus contains protons and neutrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rutherford found the nucleus is very small compared with the atom.",
+   "back": "True",
+   "explanation": "Gold-foil result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The neutron was discovered by ______.",
+   "back": "Chadwick",
+   "explanation": "Historical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrons were discovered in ______ ray experiments.",
+   "back": "cathode",
+   "explanation": "Thomson.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alpha particles carry a ______ charge.",
+   "back": "positive",
+   "explanation": "Helium nucleus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What did Rutherford’s experiment show about the atom?",
+   "back": "a small dense positively charged nucleus with mostly empty space.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why was the neutron hard to detect?",
+   "back": "it has no charge and is not deflected by electric or magnetic fields.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why Thomson’s model could not explain alpha scattering.",
+   "back": "a uniform positive sphere would not deflect alpha particles strongly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cathode ray?",
+   "back": "a stream of electrons from a cathode in a vacuum tube.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nucleus?",
+   "back": "the dense central part of an atom made of protons and neutrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a neutron?",
+   "back": "a neutral particle in the nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alpha scattering”?",
+   "options": [
+    "heating of a metal",
+    "deflection of alpha particles by a gold foil",
+    "emission of sound",
+    "absorption of light"
+   ],
+   "correctIndex": 1,
+   "back": "deflection of alpha particles by a gold foil",
+   "explanation": "Experiment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “charge-to-mass ratio”?",
+   "options": [
+    "ratio of neutrons to protons",
+    "ratio measured to identify electrons",
+    "ratio of time to distance",
+    "ratio of mass to volume"
+   ],
+   "correctIndex": 1,
+   "back": "ratio measured to identify electrons",
+   "explanation": "Thomson measurement.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The proton was discovered before the neutron.",
+   "back": "True",
+   "explanation": "Rutherford found protons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle is neutral?",
+   "options": [
+    "electron",
+    "alpha particle",
+    "proton",
+    "neutron"
+   ],
+   "correctIndex": 3,
+   "back": "neutron",
+   "explanation": "No charge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In an atom, the number of electrons in a neutral atom equals the number of:",
+   "options": [
+    "isotopes",
+    "protons",
+    "nucleons",
+    "neutrons"
+   ],
+   "correctIndex": 1,
+   "back": "protons",
+   "explanation": "Balance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why did Rutherford’s result surprise scientists?",
+   "back": "most atoms were expected to be uniform, but alpha particles deflected strongly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactivity is evidence that the nucleus has structure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plum pudding”?",
+   "options": [
+    "nucleus with orbits",
+    "cloud of neutrons",
+    "solid ball of protons",
+    "positive sphere with embedded electrons"
+   ],
+   "correctIndex": 3,
+   "back": "positive sphere with embedded electrons",
+   "explanation": "Thomson.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alpha particle?",
+   "back": "a helium-4 nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gold foil”?",
+   "options": [
+    "thin sheet of gold used in scattering",
+    "gas",
+    "thick block",
+    "liquid"
+   ],
+   "correctIndex": 0,
+   "back": "thin sheet of gold used in scattering",
+   "explanation": "Experiment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the charge of a helium nucleus?",
+   "back": "+2 (two protons).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons are found outside the nucleus.",
+   "back": "True",
+   "explanation": "Orbitals.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best evidence for a nucleus?",
+   "options": [
+    "sound echo",
+    "light refraction",
+    "large-angle scattering of alpha particles",
+    "heating"
+   ],
+   "correctIndex": 2,
+   "back": "large-angle scattering of alpha particles",
+   "explanation": "Rutherford.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a proton?",
+   "back": "a positively charged particle in the nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “deflection”?",
+   "options": [
+    "change in mass",
+    "change in colour",
+    "change in temperature",
+    "change in direction of motion"
+   ],
+   "correctIndex": 3,
+   "back": "change in direction of motion",
+   "explanation": "Motion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vacuum tube”?",
+   "options": [
+    "glass of water",
+    "metal plate",
+    "ice chamber",
+    "evacuated tube used in cathode-ray experiments"
+   ],
+   "correctIndex": 3,
+   "back": "evacuated tube used in cathode-ray experiments",
+   "explanation": "Experiment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is the neutron’s existence confirmed?",
+   "back": "by Chadwick’s experiment on particles without deflection that had mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “radioactive emission”?",
+   "options": [
+    "particles or rays released by an unstable nucleus",
+    "water from a tap",
+    "light from a lamp",
+    "sound from a bell"
+   ],
+   "correctIndex": 0,
+   "back": "particles or rays released by an unstable nucleus",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chadwick’s neutron has mass similar to the proton.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rutherford worked with alpha particles and ______ foil.",
+   "back": "gold",
+   "explanation": "Experiment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear model”?",
+   "options": [
+    "atom with a central dense nucleus and orbiting electrons",
+    "solid cube",
+    "ring of charges",
+    "uniform sphere"
+   ],
+   "correctIndex": 0,
+   "back": "atom with a central dense nucleus and orbiting electrons",
+   "explanation": "Rutherford.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The gold-foil experiment showed most alpha particles:",
+   "options": [
+    "were stopped by electrons",
+    "passed straight through",
+    "were absorbed",
+    "bounced back"
+   ],
+   "correctIndex": 1,
+   "back": "passed straight through",
+   "explanation": "Empty space.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Thomson’s experiment used:",
+   "options": [
+    "gold foil",
+    "telescopes",
+    "pendulums",
+    "cathode-ray tubes"
+   ],
+   "correctIndex": 3,
+   "back": "cathode-ray tubes",
+   "explanation": "Thomson.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle was detected in Chadwick’s experiment?",
+   "options": [
+    "positron",
+    "photon",
+    "electron",
+    "neutron"
+   ],
+   "correctIndex": 3,
+   "back": "neutron",
+   "explanation": "Neutron.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electron has a mass much smaller than a proton.",
+   "back": "True",
+   "explanation": "About 1/1836.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rutherford’s model had electrons orbiting the nucleus.",
+   "back": "True",
+   "explanation": "Planetary model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The nucleus contains protons and ______.",
+   "back": "neutrons",
+   "explanation": "Subatomic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a deflected alpha particle indicate?",
+   "back": "a concentrated positive charge (nucleus) is nearby.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

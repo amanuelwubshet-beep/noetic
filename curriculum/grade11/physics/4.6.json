@@ -1,0 +1,552 @@
+{
+ "summary": "Linear momentum p = mv is a vector. Impulse J = FΔt = Δp. Momentum is conserved in an isolated system. Collisions can be elastic (kinetic energy conserved) or inelastic (kinetic energy not conserved). The centre of mass moves as if all mass were concentrated there when no external force acts.",
+ "keyPoints": [
+  "p = mv (vector).",
+  "Impulse J = FΔt = Δp.",
+  "Momentum conservation: total p before = total p after for isolated systems.",
+  "Elastic collisions conserve KE; inelastic collisions do not.",
+  "Centre of mass x_cm = Σm_i x_i / Σm_i."
+ ],
+ "details": [
+  {
+   "heading": "Linear momentum",
+   "body": "Linear momentum is p = mv. It is a vector, with the same direction as velocity. The unit is kg·m/s. Newton’s second law can be written as F_net = Δp/Δt, which shows that a net force changes momentum."
+  },
+  {
+   "heading": "Impulse",
+   "body": "Impulse is the change in momentum, J = FΔt = Δp, where F is the average force and Δt is the time of contact. A large force acting for a short time can produce the same impulse as a small force acting for a long time. This is why airbags and crumple zones extend the time of a collision and reduce the force."
+  },
+  {
+   "heading": "Conservation of momentum",
+   "body": "When no net external force acts on a system, its total momentum is conserved. In a collision, the total momentum before equals the total momentum after. Collisions can be elastic, when kinetic energy is also conserved, or inelastic, when kinetic energy is not conserved. In a perfectly inelastic collision the bodies stick together."
+  },
+  {
+   "heading": "Worked example: a collision of two trolleys",
+   "body": "A 2 kg trolley moving at 3 m/s strikes a 1 kg trolley at rest and they stick together. Total momentum before: 2 × 3 + 0 = 6 kg·m/s. Total mass after: 3 kg. Final velocity: v = 6 / 3 = 2 m/s. Kinetic energy before: ½ × 2 × 9 = 9 J. After: ½ × 3 × 4 = 6 J, so 3 J was lost to deformation and heat."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often forget the direction of momentum and treat it as a scalar. Choose a sign convention and apply it consistently. Another mistake is to assume kinetic energy is conserved in every collision, which is true only for elastic collisions."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Linear momentum is defined as:",
+   "options": [
+    "mass times velocity",
+    "force divided by time",
+    "mass plus velocity",
+    "energy divided by mass"
+   ],
+   "correctIndex": 0,
+   "back": "mass times velocity",
+   "explanation": "p = mv.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of momentum is:",
+   "options": [
+    "N·m",
+    "kg·m/s²",
+    "kg·m/s",
+    "J/s"
+   ],
+   "correctIndex": 2,
+   "back": "kg·m/s",
+   "explanation": "SI.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Impulse equals:",
+   "options": [
+    "velocity times time",
+    "force divided by mass",
+    "energy times mass",
+    "force times time interval"
+   ],
+   "correctIndex": 3,
+   "back": "force times time interval",
+   "explanation": "J = FΔt.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Impulse is equal to change in:",
+   "options": [
+    "momentum",
+    "energy",
+    "velocity only",
+    "mass"
+   ],
+   "correctIndex": 0,
+   "back": "momentum",
+   "explanation": "J = Δp.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an isolated system, total momentum is:",
+   "options": [
+    "always zero",
+    "doubled",
+    "conserved",
+    "always increasing"
+   ],
+   "correctIndex": 2,
+   "back": "conserved",
+   "explanation": "Conservation law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An elastic collision conserves:",
+   "options": [
+    "only energy",
+    "neither",
+    "both momentum and kinetic energy",
+    "only momentum"
+   ],
+   "correctIndex": 2,
+   "back": "both momentum and kinetic energy",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An inelastic collision conserves:",
+   "options": [
+    "kinetic energy but not momentum",
+    "momentum but not kinetic energy",
+    "neither",
+    "only mass"
+   ],
+   "correctIndex": 1,
+   "back": "momentum but not kinetic energy",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg ball moving at 3 m/s has momentum:",
+   "options": [
+    "5 kg·m/s",
+    "1.5 kg·m/s",
+    "6 kg·m/s",
+    "9 kg·m/s"
+   ],
+   "correctIndex": 2,
+   "back": "6 kg·m/s",
+   "explanation": "p = 2×3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For the same change in momentum, which change reduces the average force?",
+   "options": [
+    "a smaller mass",
+    "a longer time of contact",
+    "a shorter time of contact",
+    "a lower speed"
+   ],
+   "correctIndex": 1,
+   "back": "a longer time of contact",
+   "explanation": "F = Δp/Δt.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Airbags reduce injury by:",
+   "options": [
+    "increasing mass",
+    "increasing force",
+    "increasing time of impact to reduce force",
+    "reducing time"
+   ],
+   "correctIndex": 2,
+   "back": "increasing time of impact to reduce force",
+   "explanation": "Impulse same, force lower.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Momentum is a vector quantity.",
+   "back": "True",
+   "explanation": "Has direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kinetic energy is conserved in every collision.",
+   "back": "False",
+   "explanation": "Only in elastic collisions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The centre of mass of a symmetric uniform object is at its geometric centre.",
+   "back": "True",
+   "explanation": "Symmetry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Impulse is the product of force and ______.",
+   "back": "time",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "In an isolated system, momentum before collision equals momentum ______.",
+   "back": "after",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Momentum conservation applies to systems with no ______ forces.",
+   "back": "external",
+   "explanation": "Isolated.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 1 kg ball at 4 m/s hits a wall and bounces back at 4 m/s. Find the impulse.",
+   "back": "−8 N·s (magnitude 8 N·s).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two carts of 2 kg and 1 kg: the 2 kg moves at 3 m/s and collides with the 1 kg at rest, sticking together. Find final velocity.",
+   "back": "2 m/s (total momentum 6 divided by mass 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a longer collision time reduces force.",
+   "back": "impulse is fixed by momentum change; a longer time means smaller force.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is momentum?",
+   "back": "mass times velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is impulse?",
+   "back": "the change in momentum produced by a force over time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the centre of mass?",
+   "back": "the average position of mass in a system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a perfectly inelastic collision?",
+   "options": [
+    "objects bounce apart with same KE",
+    "objects stick together after collision",
+    "objects never touch",
+    "objects pass through"
+   ],
+   "correctIndex": 1,
+   "back": "objects stick together after collision",
+   "explanation": "Stick together.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.1 kg bullet at 300 m/s stops in a 0.01 s impact. Average force is:",
+   "options": [
+    "30 N",
+    "3000 N",
+    "300 N",
+    "0.3 N"
+   ],
+   "correctIndex": 1,
+   "back": "3000 N",
+   "explanation": "Δp/Δt = 30/0.01.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Momentum is always conserved, even with external forces.",
+   "back": "False",
+   "explanation": "Only in isolated systems.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two equal masses moving toward each other at equal speed in an isolated system have total momentum:",
+   "options": [
+    "twice p",
+    "p",
+    "zero",
+    "undefined"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "Opposite vectors cancel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how a rocket gains momentum.",
+   "back": "it expels gas backward; the rocket gains forward momentum by conservation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “elastic collision”?",
+   "options": [
+    "collision where kinetic energy is conserved",
+    "collision where objects stick",
+    "collision with no speed",
+    "collision with no contact"
+   ],
+   "correctIndex": 0,
+   "back": "collision where kinetic energy is conserved",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Centre of mass motion is unaffected by internal forces.",
+   "back": "True",
+   "explanation": "Internal forces cancel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an elastic collision?",
+   "back": "a collision in which kinetic energy is conserved.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4 kg cart at 2 m/s and a 2 kg cart at rest collide and stick. Final speed:",
+   "options": [
+    "6 m/s",
+    "4/3 m/s",
+    "1 m/s",
+    "2 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "4/3 m/s",
+   "explanation": "Total p = 8, mass 6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of impulse in sports.",
+   "back": "a cricket player pulls the hands back when catching to increase the contact time (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the momentum of a 3 kg body at rest?",
+   "options": [
+    "zero",
+    "3 N",
+    "9 J",
+    "3 kg·m/s"
+   ],
+   "correctIndex": 0,
+   "back": "zero",
+   "explanation": "Zero velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Impulse and momentum change have the same units.",
+   "back": "True",
+   "explanation": "N·s = kg·m/s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A crash test uses:",
+   "options": [
+    "hard surfaces to shorten time",
+    "padding to extend collision time",
+    "no impact",
+    "heavier cars only"
+   ],
+   "correctIndex": 1,
+   "back": "padding to extend collision time",
+   "explanation": "Longer time less force.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption makes momentum conserved in a collision?",
+   "back": "no net external force acts on the system during the collision.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the law of conservation of momentum?",
+   "back": "total momentum of an isolated system remains constant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “recoil”?",
+   "options": [
+    "backward motion of a gun when fired",
+    "rotation",
+    "no motion",
+    "forward motion of a bullet only"
+   ],
+   "correctIndex": 0,
+   "back": "backward motion of a gun when fired",
+   "explanation": "Conservation example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In an elastic collision of equal masses, the velocities may exchange.",
+   "back": "True",
+   "explanation": "Classic result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the centre of mass of masses 1 kg at 0 m and 3 kg at 4 m.",
+   "back": "3 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct centre-of-mass formula for two masses?",
+   "options": [
+    "x = x1 x2",
+    "x = m1 + m2",
+    "x = (m1 − m2)/x",
+    "x = (m1x1 + m2x2)/(m1 + m2)"
+   ],
+   "correctIndex": 3,
+   "back": "x = (m1x1 + m2x2)/(m1 + m2)",
+   "explanation": "Weighted average.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.5 kg ball moves at 8 m/s. Its momentum is:",
+   "options": [
+    "0.06 kg·m/s",
+    "4 kg·m/s",
+    "40 kg·m/s",
+    "16 kg·m/s"
+   ],
+   "correctIndex": 1,
+   "back": "4 kg·m/s",
+   "explanation": "p = mv.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 60 N force acts for 0.2 s. The impulse is:",
+   "options": [
+    "3 N·s",
+    "0.2 N·s",
+    "300 N·s",
+    "12 N·s"
+   ],
+   "correctIndex": 3,
+   "back": "12 N·s",
+   "explanation": "J = FΔt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg cart at rest is struck by a 2 N·s impulse. Its velocity becomes:",
+   "options": [
+    "0.2 m/s",
+    "2 m/s",
+    "0.67 m/s",
+    "6 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "0.67 m/s",
+   "explanation": "Δp/m = 2/3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a head-on elastic collision of equal masses with one at rest, the moving one:",
+   "options": [
+    "reverses",
+    "stops and the other moves with its speed",
+    "continues unchanged",
+    "doubles its speed"
+   ],
+   "correctIndex": 1,
+   "back": "stops and the other moves with its speed",
+   "explanation": "Velocity exchange.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Momentum is conserved in an isolated system.",
+   "back": "True",
+   "explanation": "Law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Impulse can be negative.",
+   "back": "True",
+   "explanation": "Direction of force.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct unit for impulse?",
+   "options": [
+    "kg·m",
+    "N/s",
+    "J/s",
+    "N·s"
+   ],
+   "correctIndex": 3,
+   "back": "N·s",
+   "explanation": "J = Ns.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An inelastic collision where objects stick together is a ______ inelastic collision.",
+   "back": "perfectly",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the centre of mass of a symmetric uniform rod?",
+   "back": "its geometric midpoint.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

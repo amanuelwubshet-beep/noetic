@@ -1,0 +1,514 @@
+{
+ "summary": "Linear programming: maximise or minimise an objective P = ax + by subject to linear constraints. The optimum occurs at a vertex (corner point) of the feasible region.",
+ "keyPoints": [
+  "Find feasible region vertices.",
+  "Evaluate objective at each vertex.",
+  "Max/min at vertices."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A linear programme maximises or minimises an objective function P = ax + by over a feasible region. If an optimum exists on a bounded region, it occurs at a corner point of the region."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the constraints and the objective. 2. Draw the feasible region and find its corner points. 3. Evaluate P at each corner. 4. The largest value is the maximum, the smallest is the minimum."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Maximise P = 3x + 2y over the region with corners (0, 0), (4, 0), (0, 5), (2, 4). P values: 0, 12, 10, 14. The maximum is 14 at (2, 4)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Objective P = 3x + 2y at vertex (4,0) equals:",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "12",
+   "explanation": "3·4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Maximum of P = x + y over region with vertices (0,0),(3,0),(0,3):",
+   "options": [
+    "6",
+    "9",
+    "0",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Evaluate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An optimum of a linear programme occurs at:",
+   "options": [
+    "a vertex",
+    "a random point",
+    "any interior point",
+    "the centre"
+   ],
+   "correctIndex": 0,
+   "back": "a vertex",
+   "explanation": "Corner.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Minimum of P = 2x + y over vertices (0,0),(4,0),(0,6):",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "At origin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A linear objective always attains max at a vertex if bounded.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An optimal point must be unique.",
+   "back": "False",
+   "explanation": "Could be multiple optimal points.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate P = 5x + 3y at (2,4).",
+   "back": "22.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum or minimum of a linear programme occurs at a ______.",
+   "back": "vertex",
+   "explanation": "Corner.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an objective function?",
+   "back": "the linear quantity being maximised or minimised.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If P has same value at two adjacent vertices, optimum is:",
+   "options": [
+    "zero",
+    "undefined",
+    "only one point",
+    "along the edge"
+   ],
+   "correctIndex": 3,
+   "back": "along the edge",
+   "explanation": "Multiple optima.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find max of P = x + 2y on vertices (0,0),(0,3),(2,3),(2,0).",
+   "back": "P(2,3)=8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes an unbounded feasible region?",
+   "options": [
+    "always max",
+    "no solution",
+    "always min",
+    "may have no max"
+   ],
+   "correctIndex": 3,
+   "back": "may have no max",
+   "explanation": "Depends.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Constraints define the feasible region; the objective selects the optimum.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A factory: profit 3x + 4y. Vertices (0,0),(10,0),(0,5),(4,3). Max?",
+   "back": "(4,3): 24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method finds the optimum of an LP graphically?",
+   "options": [
+    "evaluate objective at vertices",
+    "use mean",
+    "integrate",
+    "differentiate"
+   ],
+   "correctIndex": 0,
+   "back": "evaluate objective at vertices",
+   "explanation": "Vertex method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The objective may be minimised over a bounded region.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Minimise C = 4x + y at vertices (0,6),(3,0),(2,2).",
+   "back": "(3,0) gives 12, (2,2) gives 10, (0,6) gives 6 — min 6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is a corner point?",
+   "options": [
+    "midpoint of edge",
+    "intersection of constraint boundaries",
+    "origin only",
+    "centre of region"
+   ],
+   "correctIndex": 1,
+   "back": "intersection of constraint boundaries",
+   "explanation": "Corner.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An LP with feasible region empty has no solution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why we check all vertices.",
+   "back": "the optimum is at one of them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P = x − y at vertex (5,2) equals:",
+   "options": [
+    "10",
+    "3",
+    "7",
+    "−3"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "5−2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Objective coefficients affect the optimal vertex.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate P = 2x + 5y at (3,1).",
+   "back": "11.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about optimal solutions is true?",
+   "options": [
+    "they lie on the feasible region boundary",
+    "they are always interior",
+    "they never exist",
+    "they are outside the region"
+   ],
+   "correctIndex": 0,
+   "back": "they lie on the feasible region boundary",
+   "explanation": "Boundary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A feasible region with no vertices can still have a max if unbounded in the right direction.",
+   "back": "True",
+   "explanation": "Yes, possibly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find max of x+y with constraint x+y≤5, x≥0, y≥0.",
+   "back": "5 at any point on x+y=5 edge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertex gives maximum of P = 2x + 3y over (0,0),(4,0),(0,2)?",
+   "options": [
+    "(0,0)",
+    "(0,2)",
+    "(2,1)",
+    "(4,0)"
+   ],
+   "correctIndex": 1,
+   "back": "(0,2)",
+   "explanation": "P=6 vs 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Linear programming is used in resource allocation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a feasible solution.",
+   "back": "any point satisfying all constraints.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An LP with objective max P=x and region x≤3 has max:",
+   "options": [
+    "−3",
+    "0",
+    "∞",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Vertex.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Optimal value is unique even if optimal points are multiple.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the graphical method in three steps.",
+   "back": "graph region, find vertices, evaluate objective.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is an objective function?",
+   "options": [
+    "x + y ≤ 6",
+    "P = 4x + 3y",
+    "x ≥ 0",
+    "y < 5"
+   ],
+   "correctIndex": 1,
+   "back": "P = 4x + 3y",
+   "explanation": "Objective.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Constraints are inequalities, objective is an equation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A company maximises profit P = 6x + 8y with x ≤ 4, y ≤ 3 and x,y≥0. Max?",
+   "back": "P(4,3)=48.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Max of P = 2x + y over vertices (0,0),(5,0),(0,4): P at (5,0) is:",
+   "options": [
+    "10",
+    "12",
+    "4",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "2·5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Optimum at (0,4) for P = x + 3y over (0,0),(5,0),(0,4) is:",
+   "options": [
+    "4",
+    "5",
+    "15",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "3·4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Min of P = 5x + 2y over vertices (1,0),(4,0),(1,3) is:",
+   "options": [
+    "8",
+    "16",
+    "5",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "At (1,0): 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If an LP has a unique optimum, it is at:",
+   "options": [
+    "none",
+    "infinitely many points",
+    "a whole edge",
+    "a single vertex"
+   ],
+   "correctIndex": 3,
+   "back": "a single vertex",
+   "explanation": "Unique.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A linear objective function is constant along level lines.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Optimal solutions must be integer.",
+   "back": "False",
+   "explanation": "Not necessarily.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate P = 3x − 2y at vertex (4,1).",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Max of x + 4y at vertex (0,5) and (5,0).",
+   "back": "20 at (0,5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a bounded LP feasible set?",
+   "options": [
+    "closed and finite area",
+    "line",
+    "infinite area",
+    "open set"
+   ],
+   "correctIndex": 0,
+   "back": "closed and finite area",
+   "explanation": "Bounded.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An LP can have a unique optimum only at a vertex.",
+   "back": "False",
+   "explanation": "Optimum may be along an edge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the vertex method?",
+   "back": "evaluate objective at each corner point and compare.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a constraint for LP?",
+   "options": [
+    "x > y²",
+    "x + 2y ≤ 10",
+    "x² = 4",
+    "x·y = 10"
+   ],
+   "correctIndex": 1,
+   "back": "x + 2y ≤ 10",
+   "explanation": "Linear.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A feasible region bounded by three lines is a triangle when bounded.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Max of P = 2x + 3y on triangle (0,0),(0,4),(6,0).",
+   "back": "P(0,4)=12, P(6,0)=12; max 12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Min of P = x + y over region x≥2, y≥1 (unbounded) is:",
+   "options": [
+    "0",
+    "3",
+    "2",
+    "∞"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "At (2,1).",
+   "difficulty": "medium"
+  }
+ ]
+}

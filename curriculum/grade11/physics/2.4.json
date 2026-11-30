@@ -1,0 +1,554 @@
+{
+ "summary": "The dot (scalar) product of two vectors is A·B = AB cos θ, a scalar quantity. It is used to find work and the angle between vectors.",
+ "keyPoints": [
+  "Dot product: A·B = AB cos θ.",
+  "The result is a scalar.",
+  "Dot product is zero when vectors are perpendicular.",
+  "Work W = F·d is a dot product."
+ ],
+ "details": [
+  {
+   "heading": "Scalar product",
+   "body": "The scalar product, or dot product, of two vectors is A · B = AB cos θ, where θ is the angle between them. The result is a scalar. The dot product is zero when the vectors are perpendicular. It is used to compute work: W = F · d = Fd cos θ.\n\nIn component form, A · B = AₓBₓ + A_yB_y + A_zB_z for three-dimensional vectors."
+  },
+  {
+   "heading": "Vector product",
+   "body": "The vector product, or cross product, of two vectors is A × B, with magnitude AB sin θ and direction perpendicular to both vectors following the right-hand rule. The cross product is zero when vectors are parallel. It is used for torque, τ = r × F, and for magnetic force on a moving charge.\n\nThe right-hand rule: point the fingers along A, curl them towards B, and the thumb gives the direction of A × B. Reversing the order reverses the sign: A × B = −B × A."
+  },
+  {
+   "heading": "Worked example: work done by a force at an angle",
+   "body": "A person pulls a box with a force of 50 N at 30° above the horizontal while the box moves 4 m along the floor. The work done is W = F d cos θ = 50 × 4 × cos 30° = 200 × 0.866 = 173 J. Only the horizontal component of the force, 50 cos 30° = 43.3 N, does work along the displacement. The vertical component does no work in this direction."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse the dot and cross products. Remember that the dot product gives a scalar and the cross product gives a vector. Also remember that the angle in the dot product is the angle between the vectors placed tail to tail, not the angle from an axis."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The dot product of A and B is:",
+   "options": [
+    "AB cos θ",
+    "A + B",
+    "A/B",
+    "AB sin θ"
+   ],
+   "correctIndex": 0,
+   "back": "AB cos θ",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product of two vectors is a:",
+   "options": [
+    "scalar",
+    "vector",
+    "matrix",
+    "unit"
+   ],
+   "correctIndex": 0,
+   "back": "scalar",
+   "explanation": "Dot product gives a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product is zero when vectors are:",
+   "options": [
+    "equal",
+    "parallel",
+    "perpendicular",
+    "opposite"
+   ],
+   "correctIndex": 2,
+   "back": "perpendicular",
+   "explanation": "cos 90° = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product is maximum when vectors are:",
+   "options": [
+    "perpendicular",
+    "zero",
+    "opposite only",
+    "parallel"
+   ],
+   "correctIndex": 3,
+   "back": "parallel",
+   "explanation": "cos 0° = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Work done by a force is:",
+   "options": [
+    "F × d only",
+    "F / d",
+    "F + d",
+    "F·d"
+   ],
+   "correctIndex": 3,
+   "back": "F·d",
+   "explanation": "Work is a dot product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If F = 10 N and d = 5 m at 60°, work is:",
+   "options": [
+    "0 J",
+    "25 J",
+    "43 J",
+    "50 J"
+   ],
+   "correctIndex": 1,
+   "back": "25 J",
+   "explanation": "10 × 5 × cos 60° = 25.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Maximum work is done when the force is:",
+   "options": [
+    "zero",
+    "parallel to displacement",
+    "opposite to nothing",
+    "perpendicular to displacement"
+   ],
+   "correctIndex": 1,
+   "back": "parallel to displacement",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = 3 and B = 4 at 0°, A·B equals:",
+   "options": [
+    "7",
+    "1",
+    "0",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "3 × 4 × 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = 3 and B = 4 at 90°, A·B equals:",
+   "options": [
+    "7",
+    "1",
+    "0",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "cos 90 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of a dot product of force and displacement is:",
+   "options": [
+    "metre",
+    "newton",
+    "joule",
+    "second"
+   ],
+   "correctIndex": 2,
+   "back": "joule",
+   "explanation": "Work unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A·B equals B·A.",
+   "back": "True",
+   "explanation": "Dot product is commutative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product of a vector with itself equals its magnitude squared.",
+   "back": "True",
+   "explanation": "A·A = A².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product of perpendicular vectors is maximum.",
+   "back": "False",
+   "explanation": "It is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The dot product is written with a ______ between the vectors.",
+   "back": "dot",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Work W = F·d = Fd ______ θ.",
+   "back": "cos",
+   "explanation": "Dot product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the dot product of 2 and 5 at 60°.",
+   "back": "2 × 5 × cos 60° = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why work is a dot product.",
+   "back": "only the component of force along displacement does work.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the dot product of (2,0) and (0,3) in components.",
+   "back": "zero, since they are perpendicular.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dot product?",
+   "back": "the product AB cos θ of two vectors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does a dot product give?",
+   "back": "a scalar.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scalar product”?",
+   "options": [
+    "cross product",
+    "vector sum",
+    "difference",
+    "another name for the dot product"
+   ],
+   "correctIndex": 3,
+   "back": "another name for the dot product",
+   "explanation": "Dot product is scalar product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If the angle between two vectors is 180°, A·B equals:",
+   "options": [
+    "−AB",
+    "A/B",
+    "AB",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−AB",
+   "explanation": "cos 180 = −1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product can be negative.",
+   "back": "True",
+   "explanation": "When the angle is obtuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A force of 20 N moves an object 3 m perpendicular to the force. Work is:",
+   "options": [
+    "20 J",
+    "60 J",
+    "0 J",
+    "3 J"
+   ],
+   "correctIndex": 2,
+   "back": "0 J",
+   "explanation": "cos 90 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two parallel vectors of magnitude 2 and 4 have dot product:",
+   "options": [
+    "6",
+    "8",
+    "2",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "8",
+   "explanation": "2 × 4 × 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product is useful for finding:",
+   "options": [
+    "the colour of a vector",
+    "the mass of a body",
+    "the time taken",
+    "the angle between two vectors"
+   ],
+   "correctIndex": 3,
+   "back": "the angle between two vectors",
+   "explanation": "Angle from dot product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use the dot product to find the angle between A and B when A·B = 0.",
+   "back": "90°, since cos θ = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does θ represent in A·B = AB cos θ?",
+   "back": "the angle between the two vectors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector quantity is found by a dot product of force and displacement?",
+   "options": [
+    "work",
+    "momentum",
+    "acceleration",
+    "velocity"
+   ],
+   "correctIndex": 0,
+   "back": "work",
+   "explanation": "Work is a dot product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product is used for both work and power in simple cases.",
+   "back": "True",
+   "explanation": "Power is work over time (scalar).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5 N force at 0° moves a box 4 m. Work done is:",
+   "options": [
+    "0 J",
+    "9 J",
+    "1.25 J",
+    "20 J"
+   ],
+   "correctIndex": 3,
+   "back": "20 J",
+   "explanation": "5 × 4 × cos 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct expression for power P from W and t?",
+   "options": [
+    "P = W + t",
+    "P = W/t",
+    "P = t/W",
+    "P = W·t"
+   ],
+   "correctIndex": 1,
+   "back": "P = W/t",
+   "explanation": "Power is work per time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Maximum work occurs when the angle is ______ degrees.",
+   "back": "0",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the dot product of unit vectors i and j?",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a unit vector i?",
+   "back": "unit vector along the x-axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “orthogonal vectors”?",
+   "options": [
+    "equal vectors",
+    "perpendicular vectors",
+    "parallel vectors",
+    "zero vectors"
+   ],
+   "correctIndex": 1,
+   "back": "perpendicular vectors",
+   "explanation": "Orthogonal means perpendicular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product uses the cosine of the angle.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N force makes 60° with a 2 m displacement. Work is:",
+   "options": [
+    "5 J",
+    "10 J",
+    "17 J",
+    "20 J"
+   ],
+   "correctIndex": 1,
+   "back": "10 J",
+   "explanation": "10 × 2 × cos 60 = 10.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A dot product of 6 with magnitudes 2 and 4 gives cos θ equal to:",
+   "options": [
+    "0",
+    "0.5",
+    "0.75",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "0.75",
+   "explanation": "6/(2×4)=0.75.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one practical use of the dot product.",
+   "back": "calculating work done by a force on an object (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the scalar product of two vectors?",
+   "back": "the dot product.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What happens to work when displacement is perpendicular to force?",
+   "options": [
+    "work is zero",
+    "work is negative",
+    "work is maximum",
+    "work doubles"
+   ],
+   "correctIndex": 0,
+   "back": "work is zero",
+   "explanation": "cos 90 = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product of a vector with a unit vector gives the component along that unit vector.",
+   "back": "True",
+   "explanation": "Projection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product of i and i is:",
+   "options": [
+    "−1",
+    "1",
+    "0",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "Unit vectors dotted with themselves.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The dot product of i and j is:",
+   "options": [
+    "0",
+    "−1",
+    "2",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Perpendicular unit vectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = 4 and B = 2 at 60°, A·B equals:",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "4 × 2 × cos 60 = 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product of a vector with itself is always negative.",
+   "back": "False",
+   "explanation": "It is positive, equal to magnitude squared.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "When the angle between vectors is 180°, the dot product is ______ times the product of magnitudes.",
+   "back": "minus one",
+   "explanation": "cos 180 = −1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a negative dot product tell you about the angle?",
+   "back": "the angle between the vectors is greater than 90°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an orthogonal vector pair?",
+   "back": "two perpendicular vectors.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

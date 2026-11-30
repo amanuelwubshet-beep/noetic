@@ -1,0 +1,561 @@
+{
+ "summary": "Coulomb’s law: the electric force between two point charges is F = k|q1 q2|/r², directed along the line joining them. Like charges repel, unlike charges attract. k ≈ 9×10⁹ N·m²/C².",
+ "keyPoints": [
+  "F = k q1 q2 / r².",
+  "k = 9×10⁹ N·m²/C².",
+  "Like charges repel; unlike attract.",
+  "The coulomb (C) is the SI unit of charge."
+ ],
+ "details": [
+  {
+   "heading": "Electric charge",
+   "body": "Electric charge is a property of matter. There are two kinds: positive and negative. Like charges repel and unlike charges attract. The SI unit is the coulomb (C). The elementary charge is e ≈ 1.6 × 10⁻¹⁹ C, carried by the proton. Electrons carry −e. Charge is conserved: it cannot be created or destroyed, only transferred."
+  },
+  {
+   "heading": "Coulomb’s law",
+   "body": "The force between two point charges q₁ and q₂ separated by distance r is F = k q₁q₂ / r², where k ≈ 9.0 × 10⁹ N·m²/C². The force is attractive when charges have opposite signs and repulsive when they have the same sign. It is a vector along the line joining the charges."
+  },
+  {
+   "heading": "Worked example: force between two charges",
+   "body": "Two charges, +2 μC and −3 μC, are 0.3 m apart. F = k q₁ q₂ / r² = 9 × 10⁹ × (2 × 10⁻⁶)(3 × 10⁻⁶) / 0.09 = 9 × 10⁹ × 6 × 10⁻¹² / 0.09 = 0.6 N. The force is attractive."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students forget to convert microcoulombs into coulombs, and they forget the sign. Always use the absolute values in the magnitude and then decide the direction from the signs."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Coulomb’s law states that the force between point charges is proportional to:",
+   "options": [
+    "the product of the charges",
+    "the difference of the charges",
+    "the sum of the charges",
+    "the square of the masses"
+   ],
+   "correctIndex": 0,
+   "back": "the product of the charges",
+   "explanation": "F ∝ q1 q2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The electric force varies with distance as:",
+   "options": [
+    "1/r²",
+    "r²",
+    "r",
+    "1/r"
+   ],
+   "correctIndex": 0,
+   "back": "1/r²",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Like charges:",
+   "options": [
+    "attract each other",
+    "have no force",
+    "repel each other",
+    "cancel"
+   ],
+   "correctIndex": 2,
+   "back": "repel each other",
+   "explanation": "Like charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Unlike charges:",
+   "options": [
+    "neutralise instantly",
+    "repel",
+    "do nothing",
+    "attract each other"
+   ],
+   "correctIndex": 3,
+   "back": "attract each other",
+   "explanation": "Unlike.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of electric charge is:",
+   "options": [
+    "ohm",
+    "ampere",
+    "volt",
+    "coulomb"
+   ],
+   "correctIndex": 3,
+   "back": "coulomb",
+   "explanation": "C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of Coulomb’s constant k is approximately:",
+   "options": [
+    "9.8 m/s²",
+    "1.6×10⁻¹⁹",
+    "9×10⁹ N·m²/C²",
+    "6.6×10⁻¹¹"
+   ],
+   "correctIndex": 2,
+   "back": "9×10⁹ N·m²/C²",
+   "explanation": "k.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two charges of 1 C and 1 C at 1 m repel with force about:",
+   "options": [
+    "1 N",
+    "9 N",
+    "9×10⁻⁹ N",
+    "9×10⁹ N"
+   ],
+   "correctIndex": 3,
+   "back": "9×10⁹ N",
+   "explanation": "k×1×1/1².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the distance between two charges doubles, the force becomes:",
+   "options": [
+    "four times",
+    "one half",
+    "double",
+    "one quarter"
+   ],
+   "correctIndex": 3,
+   "back": "one quarter",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An electron charge is about:",
+   "options": [
+    "+1 C",
+    "+1.6×10⁻¹⁹ C",
+    "−1.6×10⁻¹⁹ C",
+    "−9.1 C"
+   ],
+   "correctIndex": 2,
+   "back": "−1.6×10⁻¹⁹ C",
+   "explanation": "Elementary charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a point charge?",
+   "options": [
+    "a charge treated as concentrated at a point",
+    "a magnetic bar",
+    "a long wire",
+    "a large plate"
+   ],
+   "correctIndex": 0,
+   "back": "a charge treated as concentrated at a point",
+   "explanation": "Idealisation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coulomb’s law applies to point charges.",
+   "back": "True",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Force between like charges is attractive.",
+   "back": "False",
+   "explanation": "Repulsive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling both charges quadruples the force.",
+   "back": "True",
+   "explanation": "Product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Like charges ______ each other.",
+   "back": "repel",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The electric force follows an ______ square law with distance.",
+   "back": "inverse",
+   "explanation": "1/r².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of charge is the ______.",
+   "back": "coulomb",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the force between +2 μC and +3 μC at 0.2 m (k=9×10⁹).",
+   "back": "1.35 N (repulsive).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the direction of the force between an electron and a proton.",
+   "back": "attractive, along the line joining them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why charges must be at rest for Coulomb’s law.",
+   "back": "the simple law describes electrostatics; moving charges add magnetic effects.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Coulomb’s law?",
+   "back": "electric force between point charges is k q1 q2 / r².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a coulomb?",
+   "back": "SI unit of charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the elementary charge?",
+   "back": "magnitude of charge of an electron or proton, about 1.6×10⁻¹⁹ C.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electrostatics”?",
+   "options": [
+    "study of stationary electric charges",
+    "study of moving magnets",
+    "study of heat",
+    "study of light"
+   ],
+   "correctIndex": 0,
+   "back": "study of stationary electric charges",
+   "explanation": "Static charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A proton and an electron separated by r experience:",
+   "options": [
+    "no force",
+    "rotation",
+    "repulsion",
+    "attraction"
+   ],
+   "correctIndex": 3,
+   "back": "attraction",
+   "explanation": "Opposite charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gravity and electric force both follow an inverse square law.",
+   "back": "True",
+   "explanation": "Both 1/r².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Halving the distance between two charges multiplies force by:",
+   "options": [
+    "2",
+    "8",
+    "4",
+    "1/2"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "1/r².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “attractive force”?",
+   "options": [
+    "force pushing apart",
+    "force pulling two bodies together",
+    "force of zero",
+    "force with no direction"
+   ],
+   "correctIndex": 1,
+   "back": "force pulling two bodies together",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a charged comb attract small paper pieces?",
+   "back": "induced polarisation causes attraction to the comb.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The force between two charges is zero when:",
+   "options": [
+    "charges are equal",
+    "one charge is zero",
+    "both charges are non-zero",
+    "distance is zero"
+   ],
+   "correctIndex": 1,
+   "back": "one charge is zero",
+   "explanation": "Product zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Charge is quantised.",
+   "back": "True",
+   "explanation": "Multiples of e.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The magnitude of a charge of 3 μC is:",
+   "options": [
+    "3×10⁶ C",
+    "3×10⁻⁶ C",
+    "3×10⁻⁹ C",
+    "3 C"
+   ],
+   "correctIndex": 1,
+   "back": "3×10⁻⁶ C",
+   "explanation": "μ = 10⁻⁶.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State two properties that affect the electric force.",
+   "back": "magnitude of charges and distance between them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a vector force?",
+   "back": "a force with magnitude and direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric force direction”?",
+   "options": [
+    "perpendicular to the line",
+    "along the line joining the charges",
+    "always downward",
+    "random"
+   ],
+   "correctIndex": 1,
+   "back": "along the line joining the charges",
+   "explanation": "Along the line.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Three charges in a line: force on the middle charge from the other two can be found by:",
+   "options": [
+    "multiplying",
+    "vector addition",
+    "dividing",
+    "adding magnitudes only"
+   ],
+   "correctIndex": 1,
+   "back": "vector addition",
+   "explanation": "Vector sum.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric force can be attractive or repulsive.",
+   "back": "True",
+   "explanation": "Depends on signs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “charge”?",
+   "options": [
+    "property of matter that causes electric force",
+    "temperature",
+    "colour",
+    "mass"
+   ],
+   "correctIndex": 0,
+   "back": "property of matter that causes electric force",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the unit of k in Coulomb’s law?",
+   "options": [
+    "J/C",
+    "N/C",
+    "C/N",
+    "N·m²/C²"
+   ],
+   "correctIndex": 3,
+   "back": "N·m²/C²",
+   "explanation": "Unit.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is Coulomb’s law similar to Newton’s law of gravitation?",
+   "back": "both are inverse-square laws with a product of quantities.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protons repel each other electrically.",
+   "back": "True",
+   "explanation": "Both positive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A −2 μC and +2 μC at 1 m separation: the force is:",
+   "options": [
+    "repulsive",
+    "attractive",
+    "zero",
+    "infinite"
+   ],
+   "correctIndex": 1,
+   "back": "attractive",
+   "explanation": "Unlike charges.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electrostatic attraction?",
+   "back": "attraction between opposite charges.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “charge conservation”?",
+   "options": [
+    "charge is created",
+    "charge depends on mass",
+    "total charge stays constant",
+    "charge is destroyed"
+   ],
+   "correctIndex": 2,
+   "back": "total charge stays constant",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Coulomb’s constant k”?",
+   "options": [
+    "speed of light",
+    "Planck constant",
+    "proportionality constant in the force law",
+    "gravitational constant"
+   ],
+   "correctIndex": 2,
+   "back": "proportionality constant in the force law",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two identical charges placed at equal distances experience equal forces.",
+   "back": "True",
+   "explanation": "Newton’s third law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one practical application of Coulomb’s law.",
+   "back": "designing electrostatic precipitators or understanding atoms (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor does Coulomb’s law NOT depend on?",
+   "options": [
+    "the distance between charges",
+    "the time of interaction",
+    "the charge magnitudes",
+    "the sign of the charges"
+   ],
+   "correctIndex": 1,
+   "back": "the time of interaction",
+   "explanation": "Force is instantaneous in the static model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two charges of +1 μC and −1 μC at 0.1 m attract with a force of about:",
+   "options": [
+    "90 N",
+    "9 N",
+    "900 N",
+    "0.9 N"
+   ],
+   "correctIndex": 1,
+   "back": "9 N",
+   "explanation": "k q² / r² = 9e9×1e-12/0.01 = 9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of charges repels?",
+   "options": [
+    "+3 μC and −2 μC",
+    "+1 μC and 0 C",
+    "−3 μC and +2 μC",
+    "+3 μC and +2 μC"
+   ],
+   "correctIndex": 3,
+   "back": "+3 μC and +2 μC",
+   "explanation": "Like charges repel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the force if one charge is doubled and distance is halved?",
+   "back": "force increases eight times (2 × 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

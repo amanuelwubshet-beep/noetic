@@ -1,0 +1,507 @@
+{
+ "summary": "Time value of money: a birr today is worth more than a birr tomorrow. Future value FV = PV(1+r)ⁿ; present value PV = FV/(1+r)ⁿ; annuity future value FV = P[((1+r)ⁿ−1)/r].",
+ "keyPoints": [
+  "FV = PV(1+r)ⁿ.",
+  "PV = FV/(1+r)ⁿ.",
+  "Annuity FV formula."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Money now is worth more than the same money later. Future value FV = PV(1 + r)ⁿ. Present value PV = FV/(1 + r)ⁿ. The future value of an annuity of regular payments P is P[((1 + r)ⁿ − 1)/r]."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify PV or FV and the number of periods. 2. Use the matching formula. 3. For annuities, use the annuity formula with the payment amount. 4. Check whether interest is compounded yearly or more often."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The present value of 1210 birr received in two years at 10% is 1210/1.1² = 1000 birr."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "FV of 1000 at 5% for 2 years (compound annually):",
+   "options": [
+    "1100",
+    "1200",
+    "1050",
+    "1102.50"
+   ],
+   "correctIndex": 3,
+   "back": "1102.50",
+   "explanation": "1000·1.05².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PV of 1210 received in 2 years at 10%:",
+   "options": [
+    "1331",
+    "1100",
+    "1000",
+    "900"
+   ],
+   "correctIndex": 2,
+   "back": "1000",
+   "explanation": "1210/1.21.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Compounding monthly vs yearly, for same nominal rate:",
+   "options": [
+    "monthly gives more",
+    "same",
+    "yearly gives more",
+    "cannot tell"
+   ],
+   "correctIndex": 0,
+   "back": "monthly gives more",
+   "explanation": "More frequent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An annuity pays 100 each year for 3 years at 0% interest. Total:",
+   "options": [
+    "330",
+    "150",
+    "100",
+    "300"
+   ],
+   "correctIndex": 3,
+   "back": "300",
+   "explanation": "3·100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Present value is always smaller than future value for positive interest.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Higher interest rates increase present value.",
+   "back": "False",
+   "explanation": "They decrease it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "FV of 500 at 6% for 1 year.",
+   "back": "530.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "PV of 530 in 1 year at 6%.",
+   "back": "500.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the time value of money?",
+   "back": "money now is worth more than the same money later.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Effective annual rate for 12% compounded monthly is about:",
+   "options": [
+    "11.5%",
+    "12.68%",
+    "13%",
+    "12%"
+   ],
+   "correctIndex": 1,
+   "back": "12.68%",
+   "explanation": "(1.01)^12−1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inflation reduces the real value of money over time.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "FV of 1000 at 10% for 3 years (annual compounding).",
+   "back": "1331.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An annuity due is paid:",
+   "options": [
+    "once",
+    "at the beginning of each period",
+    "at end",
+    "never"
+   ],
+   "correctIndex": 1,
+   "back": "at the beginning of each period",
+   "explanation": "Due.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ordinary annuities pay at the end of each period.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find FV of annuity 100 per year for 3 years at 10% (ordinary).",
+   "back": "331 (100[(1.1)³−1]/0.1 = 331).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Discount factor for 5% for 1 year is:",
+   "options": [
+    "0.05",
+    "0.95",
+    "1/1.05",
+    "1.05"
+   ],
+   "correctIndex": 2,
+   "back": "1/1.05",
+   "explanation": "1/(1+r).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Discounting converts future values to present.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "PV of 1000 received in 5 years at 8%.",
+   "back": "about 680.58.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases future value?",
+   "options": [
+    "lower interest",
+    "higher interest rate",
+    "less principal",
+    "shorter time"
+   ],
+   "correctIndex": 1,
+   "back": "higher interest rate",
+   "explanation": "Growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compound interest grows faster than simple interest over long periods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find FV of 200 at 3% for 4 years.",
+   "back": "225.10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "NPV of a project is:",
+   "options": [
+    "sum of undiscounted flows",
+    "sum of discounted cash flows minus initial cost",
+    "revenue only",
+    "profit only"
+   ],
+   "correctIndex": 1,
+   "back": "sum of discounted cash flows minus initial cost",
+   "explanation": "NPV.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A positive NPV suggests a worthwhile investment.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a bank pays interest on savings.",
+   "back": "to compensate for time value of money.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the formula for effective rate?",
+   "options": [
+    "(1 + r/m)ᵐ − 1",
+    "r·m",
+    "1 + r",
+    "r/m"
+   ],
+   "correctIndex": 0,
+   "back": "(1 + r/m)ᵐ − 1",
+   "explanation": "Compounding.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Annuity present value uses discounting of each payment.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the FV after 10 years of 1 birr compounded at 7%.",
+   "back": "about 1.97.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Loan repayment that includes interest is:",
+   "options": [
+    "annuity only",
+    "discount",
+    "amortisation",
+    "rent"
+   ],
+   "correctIndex": 2,
+   "back": "amortisation",
+   "explanation": "Repayment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Money received sooner is more valuable at same nominal amount.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the PV of a 2000 payment in 4 years at 5%.",
+   "back": "about 1645.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor is used to find FV?",
+   "options": [
+    "(1+r)ⁿ",
+    "1/(1+r)ⁿ",
+    "n·r",
+    "r/n"
+   ],
+   "correctIndex": 0,
+   "back": "(1+r)ⁿ",
+   "explanation": "Growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If r = 0, PV equals FV.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given FV = 1210 and r = 10% for 2 years, find PV.",
+   "back": "1000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an annuity?",
+   "options": [
+    "monthly rent payments",
+    "a single lottery win",
+    "a one-time gift",
+    "a bank deposit"
+   ],
+   "correctIndex": 0,
+   "back": "monthly rent payments",
+   "explanation": "Series.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Perpetuity is an annuity that lasts forever.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the formula for the present value of a perpetuity.",
+   "back": "PV = P/r.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "FV of 2000 at 5% for 1 year:",
+   "options": [
+    "2100",
+    "2050",
+    "2200",
+    "2010"
+   ],
+   "correctIndex": 0,
+   "back": "2100",
+   "explanation": "2000·1.05.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "FV of 1000 at 10% for 2 years:",
+   "options": [
+    "1100",
+    "1200",
+    "1331",
+    "1210"
+   ],
+   "correctIndex": 3,
+   "back": "1210",
+   "explanation": "1000·1.21.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "PV of 1100 received in 1 year at 10%:",
+   "options": [
+    "1111",
+    "1000",
+    "1210",
+    "990"
+   ],
+   "correctIndex": 1,
+   "back": "1000",
+   "explanation": "1100/1.1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases present value?",
+   "options": [
+    "shorter time",
+    "higher discount rate",
+    "lower amount",
+    "lower discount rate"
+   ],
+   "correctIndex": 3,
+   "back": "lower discount rate",
+   "explanation": "Inverse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Money available now is worth more than money in the future.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Future value always equals present value for any positive rate.",
+   "back": "False",
+   "explanation": "Only when rate is zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "FV of 500 at 4% for 2 years.",
+   "back": "540.80.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "PV of 605 in 2 years at 10%.",
+   "back": "500.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sum of 500 at 0% over any time has FV:",
+   "options": [
+    "500",
+    "0",
+    "1000",
+    "500 times rate"
+   ],
+   "correctIndex": 0,
+   "back": "500",
+   "explanation": "No growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Annuity FV uses the sum of geometric terms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "FV of annuity 200 per year for 2 years at 5% (ordinary).",
+   "back": "410.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An annuity due with 3 payments at 0% total:",
+   "options": [
+    "2 payments",
+    "infinite",
+    "3 payments",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "3 payments",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Discounting reduces the value of future cash flows.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why discounting is used in investment appraisal.",
+   "back": "to compare cash flows at different times on equal footing.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

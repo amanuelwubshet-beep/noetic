@@ -1,0 +1,547 @@
+{
+ "summary": "Uniform circular motion is motion at constant speed along a circle. The velocity is always tangent to the path and changes direction, so there is a centripetal acceleration a = v²/r directed to the centre.",
+ "keyPoints": [
+  "Angular velocity ω = θ/t; v = rω.",
+  "Centripetal acceleration a = v²/r = rω².",
+  "Centripetal force F = mv²/r points toward the centre.",
+  "Speed is constant, but velocity changes."
+ ],
+ "details": [
+  {
+   "heading": "Uniform circular motion",
+   "body": "Uniform circular motion is motion along a circle at constant speed. Although the speed is constant, the velocity changes direction, so the object accelerates toward the centre of the circle. This centripetal acceleration has magnitude a = v²/r = ω²r, where ω = v/r is the angular speed in radians per second.\n\nThe period T is the time for one revolution, T = 2πr/v. The frequency f = 1/T is the number of revolutions per second."
+  },
+  {
+   "heading": "Centripetal force",
+   "body": "A net force toward the centre is needed to keep an object in circular motion. Its magnitude is F = mv²/r. This force is not a new kind of force: it may be tension in a string, friction between a tyre and road, gravity for a satellite, or a normal force on a car going over a hill.\n\nIf the force disappears, the object moves in a straight line along the tangent to the circle, as the velocity points along the tangent."
+  },
+  {
+   "heading": "Worked example: a stone on a string",
+   "body": "A 0.5 kg stone moves in a horizontal circle of radius 1.2 m at 4 m/s. The centripetal force is F = mv²/r = 0.5 × 16 / 1.2 ≈ 6.7 N, provided by tension in the string. The period is T = 2πr/v = 2π × 1.2 / 4 ≈ 1.9 s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often draw an outward centrifugal force in the free-body diagram. In an inertial frame, there is no outward force: only the inward net force is present. A second mistake is to forget that the centripetal force is the net inward force, not an additional force."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In uniform circular motion, the speed is:",
+   "options": [
+    "zero",
+    "infinite",
+    "changing",
+    "constant"
+   ],
+   "correctIndex": 3,
+   "back": "constant",
+   "explanation": "Uniform speed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The direction of velocity in circular motion is:",
+   "options": [
+    "toward the centre",
+    "away from the centre",
+    "tangent to the circle",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "tangent to the circle",
+   "explanation": "Tangent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The centripetal acceleration points:",
+   "options": [
+    "outward",
+    "toward the centre of the circle",
+    "downward only",
+    "along the tangent"
+   ],
+   "correctIndex": 1,
+   "back": "toward the centre of the circle",
+   "explanation": "Centre-seeking.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Centripetal acceleration is given by:",
+   "options": [
+    "v·r",
+    "r/v",
+    "v²/r",
+    "v/r²"
+   ],
+   "correctIndex": 2,
+   "back": "v²/r",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car of speed 10 m/s turns in a circle of radius 20 m. Its centripetal acceleration is:",
+   "options": [
+    "5 m/s²",
+    "0.5 m/s²",
+    "10 m/s²",
+    "200 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "5 m/s²",
+   "explanation": "v²/r = 100/20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Angular velocity is measured in:",
+   "options": [
+    "metres per second",
+    "radians per second",
+    "seconds squared",
+    "newtons"
+   ],
+   "correctIndex": 1,
+   "back": "radians per second",
+   "explanation": "ω unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation between linear speed v and angular velocity ω is:",
+   "options": [
+    "v = ω²r",
+    "v = r/ω",
+    "v = rω",
+    "v = ω/r"
+   ],
+   "correctIndex": 2,
+   "back": "v = rω",
+   "explanation": "Arc speed.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which force provides centripetal force for a car on a flat curve?",
+   "options": [
+    "gravity only",
+    "friction",
+    "buoyancy",
+    "magnetism"
+   ],
+   "correctIndex": 1,
+   "back": "friction",
+   "explanation": "Friction supplies centripetal force.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If the radius doubles and speed is constant, centripetal acceleration:",
+   "options": [
+    "doubles",
+    "quadruples",
+    "stays the same",
+    "halves"
+   ],
+   "correctIndex": 3,
+   "back": "halves",
+   "explanation": "a ∝ 1/r.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If speed doubles at constant radius, centripetal acceleration:",
+   "options": [
+    "halves",
+    "stays the same",
+    "quadruples",
+    "doubles"
+   ],
+   "correctIndex": 2,
+   "back": "quadruples",
+   "explanation": "a ∝ v².",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uniform circular motion has constant velocity.",
+   "back": "False",
+   "explanation": "Velocity changes direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Centripetal force does work on the object in uniform circular motion.",
+   "back": "False",
+   "explanation": "Force is perpendicular to motion, so no work.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A body moving in a circle at constant speed has acceleration.",
+   "back": "True",
+   "explanation": "Direction changes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Centripetal acceleration is directed toward the ______ of the circle.",
+   "back": "centre",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The period T is related to angular velocity by ω = 2π/______.",
+   "back": "T",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Angular displacement is measured in ______.",
+   "back": "radians",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a satellite in a circular orbit accelerates.",
+   "back": "its velocity direction changes continuously toward the centre (gravity supplies the centripetal force).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 1 kg stone whirled on a 0.5 m string at 2 m/s. Find its centripetal acceleration.",
+   "back": "8 m/s² (v²/r = 4/0.5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the angular velocity of a point at radius 2 m moving at 4 m/s.",
+   "back": "2 rad/s (ω = v/r).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is uniform circular motion?",
+   "back": "motion in a circle at constant speed.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is centripetal acceleration?",
+   "back": "acceleration toward the centre of a circular path.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is angular velocity?",
+   "back": "rate of change of angular displacement.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of circular motion?",
+   "options": [
+    "a car going around a roundabout at constant speed",
+    "a falling stone",
+    "a ball rolling straight",
+    "a sliding box on a flat floor"
+   ],
+   "correctIndex": 0,
+   "back": "a car going around a roundabout at constant speed",
+   "explanation": "Curved path.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A satellite in circular orbit has its speed:",
+   "options": [
+    "constant",
+    "decreasing to zero",
+    "zero",
+    "increasing"
+   ],
+   "correctIndex": 0,
+   "back": "constant",
+   "explanation": "Uniform motion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Centripetal force is a real force that acts on the object toward the centre.",
+   "back": "True",
+   "explanation": "Provided by friction, tension or gravity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A string-swung ball moves in a horizontal circle. The tension in the string provides:",
+   "options": [
+    "buoyancy",
+    "centripetal force",
+    "friction only",
+    "weight"
+   ],
+   "correctIndex": 1,
+   "back": "centripetal force",
+   "explanation": "String tension toward centre.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The period of uniform circular motion is:",
+   "options": [
+    "time for half a revolution",
+    "the speed",
+    "time for one full revolution",
+    "the radius"
+   ],
+   "correctIndex": 2,
+   "back": "time for one full revolution",
+   "explanation": "Period definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is frequency f related to period T?",
+   "back": "f = 1/T.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A wheel makes 2 revolutions per second. Its frequency is:",
+   "options": [
+    "0.5 Hz",
+    "π Hz",
+    "4 Hz",
+    "2 Hz"
+   ],
+   "correctIndex": 3,
+   "back": "2 Hz",
+   "explanation": "Revolutions per second.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Angular displacement is measured in degrees or radians.",
+   "back": "True",
+   "explanation": "Both used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A point on a rotating disc at larger radius has:",
+   "options": [
+    "zero linear speed",
+    "smaller linear speed",
+    "the same linear speed",
+    "larger linear speed at the same angular velocity"
+   ],
+   "correctIndex": 3,
+   "back": "larger linear speed at the same angular velocity",
+   "explanation": "v = rω.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a car skid outward on a sharp curve if friction is insufficient?",
+   "back": "the required centripetal force is greater than the available friction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A mass on a string is whirled faster. The tension in the string:",
+   "options": [
+    "stays zero",
+    "decreases",
+    "increases",
+    "becomes zero"
+   ],
+   "correctIndex": 2,
+   "back": "increases",
+   "explanation": "Larger centripetal force needs more tension.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Centripetal force equals mass times centripetal ______.",
+   "back": "acceleration",
+   "explanation": "F = ma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a radian?",
+   "back": "the angle subtended at the centre by an arc equal to the radius.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moves 360° around a circle of radius r. The distance travelled is:",
+   "options": [
+    "2πr",
+    "r²",
+    "4r",
+    "πr"
+   ],
+   "correctIndex": 0,
+   "back": "2πr",
+   "explanation": "Circumference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The direction of centripetal acceleration changes continuously in uniform circular motion.",
+   "back": "True",
+   "explanation": "It always points to centre.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of centripetal force in daily life.",
+   "back": "a stone whirled on a string (tension) or a car turning (friction).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “orbit”?",
+   "options": [
+    "a zigzag path",
+    "a straight path",
+    "a curved path of a body around another",
+    "a random path"
+   ],
+   "correctIndex": 2,
+   "back": "a curved path of a body around another",
+   "explanation": "Orbit is circular or elliptical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speed and velocity are equal in uniform circular motion.",
+   "back": "False",
+   "explanation": "Speed is constant; velocity is not.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg mass on a 2 m string at speed 4 m/s has centripetal force:",
+   "options": [
+    "16 N",
+    "8 N",
+    "2 N",
+    "4 N"
+   ],
+   "correctIndex": 1,
+   "back": "8 N",
+   "explanation": "F = mv²/r = 2×16/2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does work done by centripetal force equal zero?",
+   "back": "the force is perpendicular to the velocity, so it does no work.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A satellite moves in a circle of radius 4 m at 4 m/s. Its centripetal acceleration is:",
+   "options": [
+    "4 m/s²",
+    "8 m/s²",
+    "16 m/s²",
+    "1 m/s²"
+   ],
+   "correctIndex": 0,
+   "back": "4 m/s²",
+   "explanation": "v²/r = 16/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is the same everywhere on a rotating rigid disc?",
+   "options": [
+    "tangential speed",
+    "radius",
+    "angular velocity",
+    "linear speed at all points"
+   ],
+   "correctIndex": 2,
+   "back": "angular velocity",
+   "explanation": "ω is uniform across the disc.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car on a banked curve may need friction-free centripetal force from:",
+   "options": [
+    "magnetism",
+    "buoyancy",
+    "the normal force component",
+    "heat"
+   ],
+   "correctIndex": 2,
+   "back": "the normal force component",
+   "explanation": "Banking uses normal force.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Centripetal acceleration does not change the speed of the object.",
+   "back": "True",
+   "explanation": "It changes direction only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of angular velocity is radian per ______.",
+   "back": "second",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the period of a satellite that completes one orbit in 90 minutes?",
+   "back": "90 minutes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair of quantities is connected by v = rω?",
+   "options": [
+    "force and time",
+    "power and work",
+    "speed and angular velocity",
+    "mass and speed"
+   ],
+   "correctIndex": 2,
+   "back": "speed and angular velocity",
+   "explanation": "Linear to angular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does centripetal mean?",
+   "back": "directed toward the centre.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

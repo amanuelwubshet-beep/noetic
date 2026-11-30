@@ -1,0 +1,536 @@
+{
+ "summary": "Breeding improves plants and animals by selecting desirable traits. Selective breeding, hybridisation and mutation breeding have produced improved crops and livestock. Ethiopian farmers have long used indigenous knowledge in breeding.",
+ "keyPoints": [
+  "Selective breeding: choose parents with desired traits.",
+  "Hybridisation: crossing different varieties to combine traits.",
+  "Mutation breeding: radiation or chemicals create new variation.",
+  "Indigenous knowledge guides local breeding."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.12 describes breeding: selective breeding, hybridisation, mutation breeding and polyploidy, with the role of indigenous knowledge in Ethiopian agriculture."
+  },
+  {
+   "heading": "Methods",
+   "body": "Selective breeding, hybridisation, backcrossing, mutation breeding, polyploidy and tissue culture all aim to combine desirable traits."
+  },
+  {
+   "heading": "Diversity",
+   "body": "Breeding can reduce genetic diversity; gene banks and landraces help conserve variation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Selective breeding chooses:",
+   "options": [
+    "only dead animals",
+    "random parents",
+    "only wild species",
+    "parents with desired traits"
+   ],
+   "correctIndex": 3,
+   "back": "parents with desired traits",
+   "explanation": "Selection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hybridisation combines:",
+   "options": [
+    "rocks",
+    "DNA from viruses only",
+    "cells from one organism only",
+    "traits from different varieties or species"
+   ],
+   "correctIndex": 3,
+   "back": "traits from different varieties or species",
+   "explanation": "Hybrid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mutation breeding uses:",
+   "options": [
+    "heat only",
+    "music",
+    "light only",
+    "radiation or chemicals to induce mutations"
+   ],
+   "correctIndex": 3,
+   "back": "radiation or chemicals to induce mutations",
+   "explanation": "Mutation breeding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Indigenous knowledge in farming is:",
+   "options": [
+    "foreign patent",
+    "imported modern technique only",
+    "secret data",
+    "local traditional knowledge passed through generations"
+   ],
+   "correctIndex": 3,
+   "back": "local traditional knowledge passed through generations",
+   "explanation": "Indigenous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a crop improved by breeding?",
+   "options": [
+    "plastic",
+    "stone",
+    "metal",
+    "high-yielding wheat"
+   ],
+   "correctIndex": 3,
+   "back": "high-yielding wheat",
+   "explanation": "Crop.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of animal breeding?",
+   "options": [
+    "rock breeding",
+    "soil breeding",
+    "water breeding",
+    "dairy cattle for high milk yield"
+   ],
+   "correctIndex": 3,
+   "back": "dairy cattle for high milk yield",
+   "explanation": "Animal breeding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Selective breeding can cause loss of genetic diversity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Breeding changes allele frequencies in a population.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Breeding is never used in Ethiopian agriculture.",
+   "back": "False",
+   "explanation": "It is used.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A breeding programme selects for ______ traits.",
+   "back": "desirable",
+   "explanation": "Selection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Hybrids often show ______ vigour.",
+   "back": "hybrid",
+   "explanation": "Trait.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one advantage of selective breeding.",
+   "back": "higher yields or disease resistance (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one disadvantage of breeding for uniformity.",
+   "back": "low genetic diversity increases vulnerability to disease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a landrace?",
+   "back": "a traditional crop variety developed by local farmers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hybrid?",
+   "back": "offspring of genetically different parents.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inbreeding”?",
+   "options": [
+    "cloning",
+    "mutation",
+    "mating of related individuals",
+    "mating of unrelated individuals"
+   ],
+   "correctIndex": 2,
+   "back": "mating of related individuals",
+   "explanation": "Inbreeding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outbreeding”?",
+   "options": [
+    "cloning",
+    "mating of related individuals",
+    "mating of unrelated individuals",
+    "no mating"
+   ],
+   "correctIndex": 2,
+   "back": "mating of unrelated individuals",
+   "explanation": "Outbreeding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inbreeding increases homozygosity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hybrid vigour”?",
+   "options": [
+    "sterile hybrids only",
+    "improved performance of hybrids",
+    "weakened hybrids",
+    "dead hybrids"
+   ],
+   "correctIndex": 1,
+   "back": "improved performance of hybrids",
+   "explanation": "Heterosis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how indigenous knowledge helps breeding.",
+   "back": "farmers select seeds adapted to local climate and pests.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene bank”?",
+   "options": [
+    "bank for food",
+    "bank for money",
+    "storage of seeds or genetic material for future use",
+    "bank for water"
+   ],
+   "correctIndex": 2,
+   "back": "storage of seeds or genetic material for future use",
+   "explanation": "Gene bank.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene banks help protect crop diversity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic erosion”?",
+   "options": [
+    "gene doubling",
+    "gain of diversity",
+    "mutation boost",
+    "loss of genetic diversity"
+   ],
+   "correctIndex": 3,
+   "back": "loss of genetic diversity",
+   "explanation": "Erosion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one Ethiopian crop often improved by breeding.",
+   "back": "teff, wheat, or barley (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is teff?",
+   "back": "an Ethiopian cereal used for injera.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “backcross”?",
+   "options": [
+    "crossing a cell with itself",
+    "crossing two wild species",
+    "crossing a rock",
+    "crossing a hybrid back to a parent"
+   ],
+   "correctIndex": 3,
+   "back": "crossing a hybrid back to a parent",
+   "explanation": "Backcross.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Backcrosses can transfer a desirable trait into a parent line.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “polyploidy breeding”?",
+   "options": [
+    "increasing chromosome sets to improve plants",
+    "breaking DNA",
+    "doubling DNA only",
+    "removing chromosomes"
+   ],
+   "correctIndex": 0,
+   "back": "increasing chromosome sets to improve plants",
+   "explanation": "Polyploidy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a polyploid crop.",
+   "back": "wheat or strawberry (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tissue culture breeding”?",
+   "options": [
+    "growing in sand only",
+    "growing in dark only",
+    "growing in ice",
+    "rapid multiplication of selected plants"
+   ],
+   "correctIndex": 3,
+   "back": "rapid multiplication of selected plants",
+   "explanation": "TC.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Breeding programmes need long-term record keeping.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “breeding value”?",
+   "options": [
+    "genetic merit of an animal for traits",
+    "weight of an animal",
+    "age of an animal",
+    "colour of an animal"
+   ],
+   "correctIndex": 0,
+   "back": "genetic merit of an animal for traits",
+   "explanation": "Breeding value.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a trait selected for in dairy cattle breeding?",
+   "back": "milk yield or disease resistance (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is artificial insemination?",
+   "back": "introducing semen into the female reproductive tract artificially.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sustainable breeding”?",
+   "options": [
+    "breeding that protects diversity and health",
+    "breeding without records",
+    "breeding for one trait only",
+    "breeding with chemicals only"
+   ],
+   "correctIndex": 0,
+   "back": "breeding that protects diversity and health",
+   "explanation": "Sustainable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Farmers can combine modern and indigenous breeding methods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which technique crosses two inbred lines to produce hybrid crops?",
+   "options": [
+    "hybridisation",
+    "grafting only",
+    "cloning only",
+    "dyeing"
+   ],
+   "correctIndex": 0,
+   "back": "hybridisation",
+   "explanation": "Hybrids.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crop is famous for Green Revolution hybrids?",
+   "options": [
+    "only onions",
+    "wheat and rice",
+    "only potatoes",
+    "only bananas"
+   ],
+   "correctIndex": 1,
+   "back": "wheat and rice",
+   "explanation": "Green revolution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which breeding uses artificial insemination?",
+   "options": [
+    "soil testing",
+    "livestock breeding",
+    "bacterial culture",
+    "rock formation"
+   ],
+   "correctIndex": 1,
+   "back": "livestock breeding",
+   "explanation": "AI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which breeding method uses marker-assisted selection?",
+   "options": [
+    "pruning",
+    "exposure to radiation",
+    "DNA-based selection of traits",
+    "random mating"
+   ],
+   "correctIndex": 2,
+   "back": "DNA-based selection of traits",
+   "explanation": "MAS.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Marker-assisted selection uses DNA markers to choose parents.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mutation breeding always produces useful traits.",
+   "back": "False",
+   "explanation": "Most mutations are neutral or harmful.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A traditional farmer’s variety is a ______.",
+   "back": "landrace",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of an animal improved by selective breeding.",
+   "back": "dairy cow or poultry (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is marker-assisted selection?",
+   "back": "choosing parents using DNA markers linked to traits.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inbred line”?",
+   "options": [
+    "a line produced by repeated self-fertilisation",
+    "a line of wild species",
+    "a line of clones",
+    "a line of bacteria"
+   ],
+   "correctIndex": 0,
+   "back": "a line produced by repeated self-fertilisation",
+   "explanation": "Inbred line.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inbred lines are used to produce hybrid seed.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “yield”?",
+   "options": [
+    "height of tree",
+    "colour of plant",
+    "size of seed",
+    "amount harvested per area"
+   ],
+   "correctIndex": 3,
+   "back": "amount harvested per area",
+   "explanation": "Yield.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “disease resistance”?",
+   "options": [
+    "sterility",
+    "lack of flowers",
+    "susceptibility",
+    "ability of crop to tolerate disease"
+   ],
+   "correctIndex": 3,
+   "back": "ability of crop to tolerate disease",
+   "explanation": "Resistance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a benefit of drought-tolerant crop varieties?",
+   "back": "they yield better under water shortage.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

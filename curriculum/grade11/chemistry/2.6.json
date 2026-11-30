@@ -1,0 +1,550 @@
+{
+ "summary": "Crystalline solids have ordered particle arrangements. Types include ionic, metallic, covalent network (diamond, graphite, silicon dioxide), and molecular crystals. Each has characteristic melting points, hardness and conductivity.",
+ "keyPoints": [
+  "Ionic crystals: high melting point, brittle.",
+  "Metallic crystals: conduct, malleable.",
+  "Covalent network: very hard, very high melting point (diamond, quartz).",
+  "Molecular crystals: low melting point, soft (ice, iodine)."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.6 classifies crystals: ionic, metallic, covalent network and molecular, and relates their structure to melting point, hardness and conductivity."
+  },
+  {
+   "heading": "Comparison",
+   "body": "Ionic: high melting, brittle. Metallic: conductive, malleable. Covalent network: very hard, very high melting. Molecular: low melting, soft."
+  },
+  {
+   "heading": "Examples",
+   "body": "NaCl (ionic), Cu (metallic), diamond and SiO₂ (covalent network), ice and I₂ (molecular)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Diamond is a:",
+   "options": [
+    "metallic solid",
+    "molecular solid",
+    "covalent network solid",
+    "ionic solid"
+   ],
+   "correctIndex": 2,
+   "back": "covalent network solid",
+   "explanation": "Carbon network.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ice is a:",
+   "options": [
+    "covalent network",
+    "metallic crystal",
+    "molecular crystal",
+    "ionic crystal"
+   ],
+   "correctIndex": 2,
+   "back": "molecular crystal",
+   "explanation": "H₂O molecules.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Table salt is a:",
+   "options": [
+    "ionic crystal",
+    "molecular crystal",
+    "metallic crystal",
+    "covalent network"
+   ],
+   "correctIndex": 0,
+   "back": "ionic crystal",
+   "explanation": "NaCl.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Graphite conducts electricity because:",
+   "options": [
+    "delocalised electrons exist in its layers",
+    "it has no bonds",
+    "it is ionic",
+    "it is a gas"
+   ],
+   "correctIndex": 0,
+   "back": "delocalised electrons exist in its layers",
+   "explanation": "Pi electrons.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Diamond is very hard because:",
+   "options": [
+    "it is ionic",
+    "it has weak forces",
+    "it is a metal",
+    "each carbon forms four strong covalent bonds in a 3D network"
+   ],
+   "correctIndex": 3,
+   "back": "each carbon forms four strong covalent bonds in a 3D network",
+   "explanation": "Network.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crystal type has the lowest melting point?",
+   "options": [
+    "ionic",
+    "molecular",
+    "metallic",
+    "covalent network"
+   ],
+   "correctIndex": 1,
+   "back": "molecular",
+   "explanation": "Weak forces.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Quartz (SiO₂) is a:",
+   "options": [
+    "ionic molecule",
+    "molecular solid",
+    "covalent network solid",
+    "metallic solid"
+   ],
+   "correctIndex": 2,
+   "back": "covalent network solid",
+   "explanation": "Network.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Iodine crystals are:",
+   "options": [
+    "network",
+    "metallic",
+    "molecular solids",
+    "ionic"
+   ],
+   "correctIndex": 2,
+   "back": "molecular solids",
+   "explanation": "I₂ molecules.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crystal is brittle?",
+   "options": [
+    "ionic",
+    "ice",
+    "metallic",
+    "molecular"
+   ],
+   "correctIndex": 0,
+   "back": "ionic",
+   "explanation": "Ionic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crystal is malleable?",
+   "options": [
+    "molecular",
+    "network",
+    "metallic",
+    "ionic"
+   ],
+   "correctIndex": 2,
+   "back": "metallic",
+   "explanation": "Metal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Covalent network solids usually have very high melting points.",
+   "back": "True",
+   "explanation": "Strong bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molecular crystals conduct electricity well in the solid state.",
+   "back": "False",
+   "explanation": "They are insulators.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphite is a good electrical conductor.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Diamond is a ______ network solid.",
+   "back": "covalent",
+   "explanation": "Type.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ice is a ______ crystal.",
+   "back": "molecular",
+   "explanation": "Type.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sodium chloride is an ______ crystal.",
+   "back": "ionic",
+   "explanation": "Type.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare diamond and graphite.",
+   "back": "both are carbon; diamond is hard tetrahedral network, graphite has layers with delocalised electrons that conduct.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does iodine sublime easily?",
+   "back": "weak intermolecular forces between I₂ molecules.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why metals are malleable but ionic solids are brittle.",
+   "back": "metallic layers slide with delocalised electrons; ionic layers shift and repel.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a crystal?",
+   "back": "a solid with an ordered repeating arrangement of particles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a covalent network solid?",
+   "back": "a solid where atoms are bonded covalently in a continuous network.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a molecular crystal?",
+   "back": "a solid made of discrete molecules held by intermolecular forces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the hardest common solid?",
+   "options": [
+    "graphite",
+    "diamond",
+    "salt",
+    "ice"
+   ],
+   "correctIndex": 1,
+   "back": "diamond",
+   "explanation": "Diamond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which solid is a good lubricant due to layers?",
+   "options": [
+    "ice",
+    "salt",
+    "diamond",
+    "graphite"
+   ],
+   "correctIndex": 3,
+   "back": "graphite",
+   "explanation": "Layers slide.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ice floats on water because it is less dense than liquid water.",
+   "back": "True",
+   "explanation": "Hydrogen bonding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “crystal lattice”?",
+   "options": [
+    "liquid structure",
+    "gas pattern",
+    "random mixture",
+    "regular repeating arrangement of particles"
+   ],
+   "correctIndex": 3,
+   "back": "regular repeating arrangement of particles",
+   "explanation": "Lattice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does silicon dioxide have a high melting point?",
+   "back": "strong covalent bonds form a continuous network.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which solid would dissolve in water to conduct electricity?",
+   "options": [
+    "iodine",
+    "graphite",
+    "diamond",
+    "NaCl"
+   ],
+   "correctIndex": 3,
+   "back": "NaCl",
+   "explanation": "Ions dissolve.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diamond conducts electricity.",
+   "back": "False",
+   "explanation": "It is an insulator.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “amorphous solid”?",
+   "options": [
+    "crystalline solid",
+    "gas",
+    "solid without long-range order",
+    "liquid"
+   ],
+   "correctIndex": 2,
+   "back": "solid without long-range order",
+   "explanation": "Glass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an amorphous solid.",
+   "back": "glass (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the bonding in NaCl crystals?",
+   "options": [
+    "molecular",
+    "ionic",
+    "covalent network",
+    "metallic"
+   ],
+   "correctIndex": 1,
+   "back": "ionic",
+   "explanation": "Ionic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Molecular solids are usually soft.",
+   "back": "True",
+   "explanation": "Weak forces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unit cell”?",
+   "options": [
+    "smallest repeating unit of a crystal",
+    "a single molecule",
+    "largest crystal",
+    "a gas"
+   ],
+   "correctIndex": 0,
+   "back": "smallest repeating unit of a crystal",
+   "explanation": "Unit cell.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What makes molecular solids have low melting points?",
+   "back": "weak intermolecular forces require little energy to overcome.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sublimation”?",
+   "options": [
+    "liquid turns to gas",
+    "gas turns to solid",
+    "solid turns directly into gas",
+    "solid turns to liquid"
+   ],
+   "correctIndex": 2,
+   "back": "solid turns directly into gas",
+   "explanation": "Sublimation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbon can form many different crystal structures.",
+   "back": "True",
+   "explanation": "Allotropes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an allotrope of carbon?",
+   "options": [
+    "quartz",
+    "calcite only",
+    "graphite",
+    "salt"
+   ],
+   "correctIndex": 2,
+   "back": "graphite",
+   "explanation": "Allotropes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an allotrope?",
+   "back": "different structural forms of the same element.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of graphite.",
+   "back": "pencils or lubricants (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hardness”?",
+   "options": [
+    "ability to conduct",
+    "ability to dissolve",
+    "resistance to scratching",
+    "ability to melt"
+   ],
+   "correctIndex": 2,
+   "back": "resistance to scratching",
+   "explanation": "Hardness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metallic solids can conduct heat and electricity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “crystal defect”?",
+   "options": [
+    "unit cell",
+    "perfect lattice",
+    "liquid pool",
+    "irregularity in a crystal lattice"
+   ],
+   "correctIndex": 3,
+   "back": "irregularity in a crystal lattice",
+   "explanation": "Defect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crystal is most likely to be an insulator?",
+   "options": [
+    "metal",
+    "molecular solid",
+    "graphite",
+    "ionic in water"
+   ],
+   "correctIndex": 1,
+   "back": "molecular solid",
+   "explanation": "Few charge carriers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crystal shows high melting point and is brittle?",
+   "options": [
+    "iodine",
+    "ice",
+    "NaCl",
+    "copper"
+   ],
+   "correctIndex": 2,
+   "back": "NaCl",
+   "explanation": "Ionic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best description of silicon dioxide?",
+   "options": [
+    "covalent network solid",
+    "ionic solid",
+    "metal",
+    "molecular solid"
+   ],
+   "correctIndex": 0,
+   "back": "covalent network solid",
+   "explanation": "SiO₂.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property best describes covalent network solids?",
+   "options": [
+    "softness",
+    "very high melting point",
+    "conducts when solid",
+    "very low melting point"
+   ],
+   "correctIndex": 1,
+   "back": "very high melting point",
+   "explanation": "Network.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphite is slippery due to layers sliding over each other.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Iodine sublimes at room temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a unit cell?",
+   "back": "the smallest repeating unit of a crystal lattice.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

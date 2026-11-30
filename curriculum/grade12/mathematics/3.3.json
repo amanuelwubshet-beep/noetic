@@ -1,0 +1,507 @@
+{
+ "summary": "Frequency curves: histograms and frequency polygons summarise distributions. Symmetric, skewed (positively or negatively) and bell-shaped (normal) curves describe shape.",
+ "keyPoints": [
+  "Symmetric: mean = median.",
+  "Positive skew: tail to the right.",
+  "Normal: bell-shaped, symmetric."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A histogram shows the shape of a distribution. A symmetric curve has mean = median; a positively skewed curve has a long right tail and mean > median; a negatively skewed curve has a long left tail and mean < median. A normal curve is bell-shaped and symmetric."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Sketch or read the histogram. 2. Identify the peak (mode) and the tail direction. 3. Compare mean and median to confirm skew. 4. For a normal curve, about 68% of values lie within one standard deviation of the mean."
+  },
+  {
+   "heading": "Worked example",
+   "body": "If incomes have mean 5000 and median 3500, the distribution is positively skewed: a few high incomes pull the mean up."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A distribution with a long right tail is:",
+   "options": [
+    "negatively skewed",
+    "symmetric",
+    "uniform",
+    "positively skewed"
+   ],
+   "correctIndex": 3,
+   "back": "positively skewed",
+   "explanation": "Right tail.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a symmetric distribution, the mean and median are:",
+   "options": [
+    "zero",
+    "undefined",
+    "equal",
+    "different"
+   ],
+   "correctIndex": 2,
+   "back": "equal",
+   "explanation": "Symmetry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The normal curve is:",
+   "options": [
+    "J-shaped",
+    "bell-shaped and symmetric",
+    "skewed left",
+    "flat"
+   ],
+   "correctIndex": 1,
+   "back": "bell-shaped and symmetric",
+   "explanation": "Bell.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A histogram displays:",
+   "options": [
+    "a time series",
+    "frequency of class intervals",
+    "coordinates",
+    "individual values only"
+   ],
+   "correctIndex": 1,
+   "back": "frequency of class intervals",
+   "explanation": "Frequencies.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frequency polygon is drawn by joining midpoints of histogram bars.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a negatively skewed distribution the mean is usually less than the median.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A distribution with mean = median = mode is ______.",
+   "back": "symmetric",
+   "explanation": "Shape.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the shape of data with mean 50, median 40.",
+   "back": "positively skewed (right tail).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the modal class of a histogram with the tallest bar?",
+   "back": "the class with the highest frequency.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a frequency curve?",
+   "back": "smooth curve showing frequency distribution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which shape has most values on the right?",
+   "options": [
+    "positively skewed",
+    "negatively skewed",
+    "bimodal",
+    "symmetric"
+   ],
+   "correctIndex": 1,
+   "back": "negatively skewed",
+   "explanation": "Left tail.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The normal curve extends infinitely in both directions.",
+   "back": "True",
+   "explanation": "Asymptotic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Sketch in words a left-skewed distribution.",
+   "back": "long tail to the left, peak to the right.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Class width in a histogram with classes 10–20, 20–30 is:",
+   "options": [
+    "10",
+    "30",
+    "20",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bars of a histogram are touching.",
+   "back": "True",
+   "explanation": "Continuous data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why histograms are used for continuous data.",
+   "back": "classes represent intervals of continuous values.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a bimodal distribution?",
+   "options": [
+    "no peak",
+    "one peak",
+    "two peaks",
+    "flat"
+   ],
+   "correctIndex": 2,
+   "back": "two peaks",
+   "explanation": "Two modes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A uniform distribution has equal frequencies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the modal class if frequencies are 3, 7, 5 for classes A, B, C.",
+   "back": "B.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cumulative frequency curve is also called:",
+   "options": [
+    "pie chart",
+    "ogive",
+    "bar chart",
+    "histogram"
+   ],
+   "correctIndex": 1,
+   "back": "ogive",
+   "explanation": "Ogive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cumulative frequencies never decrease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between a histogram and bar chart.",
+   "back": "histogram bars touch and show continuous intervals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a normal distribution, about what fraction lies within one standard deviation?",
+   "options": [
+    "50%",
+    "99.7%",
+    "95%",
+    "68%"
+   ],
+   "correctIndex": 3,
+   "back": "68%",
+   "explanation": "Empirical rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "About 95% of data lie within two standard deviations in a normal distribution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which measure of centre is best for skewed data?",
+   "back": "median.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A test score distribution with most scores high is:",
+   "options": [
+    "negatively skewed",
+    "symmetric",
+    "positively skewed",
+    "uniform"
+   ],
+   "correctIndex": 0,
+   "back": "negatively skewed",
+   "explanation": "Left tail.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A symmetric histogram has a vertical axis of symmetry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a J-shaped curve.",
+   "back": "frequencies increase steadily to a maximum at one end.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a frequency polygon?",
+   "options": [
+    "pie chart",
+    "line joining midpoints of bar tops",
+    "scatter plot",
+    "bar graph of categories"
+   ],
+   "correctIndex": 1,
+   "back": "line joining midpoints of bar tops",
+   "explanation": "Polygon.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Frequency curves summarise large data sets.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one real example of a positively skewed distribution.",
+   "back": "household incomes (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Mode of a symmetric unimodal distribution equals:",
+   "options": [
+    "variance",
+    "mean",
+    "range",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "mean",
+   "explanation": "Symmetric.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Histograms require equal class widths.",
+   "back": "False",
+   "explanation": "Not required, but common.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the area under a histogram represent?",
+   "back": "total frequency (or 100% when relative).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a normal distribution?",
+   "back": "symmetric bell-shaped probability distribution.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes positive skew?",
+   "options": [
+    "mean = median = mode",
+    "mean = 0",
+    "mean < median",
+    "mean > median"
+   ],
+   "correctIndex": 3,
+   "back": "mean > median",
+   "explanation": "Right skew.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Skewness measures asymmetry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the empirical rule for a normal distribution within three standard deviations.",
+   "back": "about 99.7%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A histogram with bars of equal width and total frequency 100 represents:",
+   "options": [
+    "a pie chart",
+    "a frequency distribution",
+    "a scatter plot",
+    "a regression"
+   ],
+   "correctIndex": 1,
+   "back": "a frequency distribution",
+   "explanation": "Distribution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is symmetric?",
+   "options": [
+    "bell curve",
+    "step",
+    "exponential",
+    "J curve"
+   ],
+   "correctIndex": 0,
+   "back": "bell curve",
+   "explanation": "Normal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Right-skewed data typically has:",
+   "options": [
+    "mean > median",
+    "mean < median",
+    "median = 0",
+    "mean = mode only"
+   ],
+   "correctIndex": 0,
+   "back": "mean > median",
+   "explanation": "Right skew.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Left-skewed data typically has:",
+   "options": [
+    "median > mode",
+    "mean = 0",
+    "mean > median",
+    "mean < median"
+   ],
+   "correctIndex": 3,
+   "back": "mean < median",
+   "explanation": "Left skew.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mode is the peak of a unimodal frequency curve.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A histogram shows relative frequency only.",
+   "back": "False",
+   "explanation": "It shows frequency or relative frequency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the shape of a histogram with a single peak at the right and long tail left.",
+   "back": "negatively skewed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many modes does a uniform distribution have?",
+   "back": "none (or all equal).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a unimodal distribution?",
+   "options": [
+    "two peaks",
+    "many peaks",
+    "no peak",
+    "one peak"
+   ],
+   "correctIndex": 3,
+   "back": "one peak",
+   "explanation": "Unimodal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A bimodal curve has two distinct peaks.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a unimodal distribution?",
+   "back": "distribution with a single peak.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Frequency polygon endpoints are typically:",
+   "options": [
+    "at the mean",
+    "at the top",
+    "on the x-axis",
+    "at infinity"
+   ],
+   "correctIndex": 2,
+   "back": "on the x-axis",
+   "explanation": "Closed.",
+   "difficulty": "medium"
+  }
+ ]
+}

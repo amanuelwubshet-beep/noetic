@@ -1,0 +1,550 @@
+{
+ "summary": "Enzymes are classified by structure (simple versus conjugated) and by reaction type into six classes: oxidoreductases, transferases, hydrolases, lyases, isomerases and ligases.",
+ "keyPoints": [
+  "Six enzyme classes by reaction type.",
+  "Simple enzymes are proteins only; conjugated enzymes have cofactors.",
+  "Hydrolases break bonds with water.",
+  "Ligases join molecules using ATP."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.6 classifies enzymes by structure (simple or conjugated) and by reaction type into six classes: oxidoreductases, transferases, hydrolases, lyases, isomerases and ligases."
+  },
+  {
+   "heading": "Six classes",
+   "body": "Oxidoreductases (redox), transferases (group transfer), hydrolases (water-based breakdown), lyases (bond cleavage without water), isomerases (rearrangement), ligases (joining using ATP)."
+  },
+  {
+   "heading": "Structure",
+   "body": "Simple enzymes are proteins alone; conjugated enzymes need cofactors such as metal ions or coenzymes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "How many main enzyme classes are recognised by reaction type?",
+   "options": [
+    "four",
+    "twelve",
+    "six",
+    "three"
+   ],
+   "correctIndex": 2,
+   "back": "six",
+   "explanation": "EC classes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidoreductases catalyse:",
+   "options": [
+    "ligation",
+    "hydrolysis",
+    "isomerisation",
+    "oxidation and reduction"
+   ],
+   "correctIndex": 3,
+   "back": "oxidation and reduction",
+   "explanation": "EC 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transferases catalyse:",
+   "options": [
+    "rearrangement",
+    "breakdown with water",
+    "joining with ATP",
+    "transfer of functional groups"
+   ],
+   "correctIndex": 3,
+   "back": "transfer of functional groups",
+   "explanation": "EC 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hydrolases catalyse:",
+   "options": [
+    "hydrolysis (breakdown using water)",
+    "ligation",
+    "oxidation",
+    "isomerisation"
+   ],
+   "correctIndex": 0,
+   "back": "hydrolysis (breakdown using water)",
+   "explanation": "EC 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lyases:",
+   "options": [
+    "oxidise",
+    "join with ATP",
+    "add water",
+    "cleave bonds without water or oxidation"
+   ],
+   "correctIndex": 3,
+   "back": "cleave bonds without water or oxidation",
+   "explanation": "EC 4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Isomerases catalyse:",
+   "options": [
+    "transfer of groups",
+    "rearrangement within a molecule",
+    "hydrolysis",
+    "ligation"
+   ],
+   "correctIndex": 1,
+   "back": "rearrangement within a molecule",
+   "explanation": "EC 5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ligases join molecules using:",
+   "options": [
+    "ATP",
+    "water only",
+    "light",
+    "salt"
+   ],
+   "correctIndex": 0,
+   "back": "ATP",
+   "explanation": "EC 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A conjugated enzyme has:",
+   "options": [
+    "only RNA",
+    "no cofactor",
+    "only lipid",
+    "a non-protein cofactor"
+   ],
+   "correctIndex": 3,
+   "back": "a non-protein cofactor",
+   "explanation": "Conjugated.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Simple enzymes are made only of protein.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lipase is a hydrolase.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An enzyme that breaks a bond using water is a ______.",
+   "back": "hydrolase",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ligases use ______ to form bonds.",
+   "back": "ATP",
+   "explanation": "Energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the class of enzyme that moves a phosphate group.",
+   "back": "transferase (kinase).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Classify catalase by reaction type.",
+   "back": "oxidoreductase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a hydrolase?",
+   "back": "enzyme catalysing hydrolysis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a ligase?",
+   "back": "enzyme that joins molecules using ATP.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isomerase”?",
+   "options": [
+    "enzyme that breaks water",
+    "enzyme that transfers phosphate",
+    "enzyme that joins molecules",
+    "enzyme that rearranges atoms within a molecule"
+   ],
+   "correctIndex": 3,
+   "back": "enzyme that rearranges atoms within a molecule",
+   "explanation": "Isomerase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "DNA ligase is a ligase.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cofactor”?",
+   "options": [
+    "non-protein helper for enzymes",
+    "substrate",
+    "inhibitor",
+    "product"
+   ],
+   "correctIndex": 0,
+   "back": "non-protein helper for enzymes",
+   "explanation": "Cofactor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are the two groups of enzymes by structure?",
+   "back": "simple and conjugated enzymes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metalloenzyme”?",
+   "options": [
+    "enzyme with metal ion cofactor",
+    "enzyme with DNA",
+    "enzyme with lipid",
+    "enzyme with sugar"
+   ],
+   "correctIndex": 0,
+   "back": "enzyme with metal ion cofactor",
+   "explanation": "Metal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbonic anhydrase needs zinc.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “esterase”?",
+   "options": [
+    "lyase of carbon",
+    "hydrolase breaking esters",
+    "isomerase of sugars",
+    "ligase joining esters"
+   ],
+   "correctIndex": 1,
+   "back": "hydrolase breaking esters",
+   "explanation": "Esterase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a lyase.",
+   "back": "pyruvate decarboxylase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “EC number”?",
+   "options": [
+    "energy count",
+    "electron count",
+    "classification number of an enzyme",
+    "element count"
+   ],
+   "correctIndex": 2,
+   "back": "classification number of an enzyme",
+   "explanation": "EC.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "EC numbers start with the class number.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oxidoreductase family”?",
+   "options": [
+    "enzymes for sugar only",
+    "enzymes for redox reactions",
+    "enzymes for membranes only",
+    "enzymes for DNA only"
+   ],
+   "correctIndex": 1,
+   "back": "enzymes for redox reactions",
+   "explanation": "Redox.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which enzyme class would catalyse glucose-6-phosphate isomerisation?",
+   "back": "isomerase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a transferase?",
+   "back": "enzyme that transfers groups between molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “simple enzyme”?",
+   "options": [
+    "enzyme with metal",
+    "enzyme with DNA",
+    "protein enzyme without cofactor",
+    "enzyme with lipid"
+   ],
+   "correctIndex": 2,
+   "back": "protein enzyme without cofactor",
+   "explanation": "Simple.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every enzyme belongs to exactly one class.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class would break starch into maltose?",
+   "options": [
+    "lyase",
+    "ligase",
+    "hydrolase",
+    "isomerase"
+   ],
+   "correctIndex": 2,
+   "back": "hydrolase",
+   "explanation": "Amylase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is classification useful?",
+   "back": "it helps predict enzyme function and reaction type.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decarboxylase”?",
+   "options": [
+    "enzyme making water",
+    "enzyme removing CO₂ from a molecule",
+    "enzyme breaking DNA",
+    "enzyme adding CO₂"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme removing CO₂ from a molecule",
+   "explanation": "Decarboxylase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxidases are oxidoreductases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a conjugated protein?",
+   "back": "a protein with a non-protein component.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogenase”?",
+   "options": [
+    "enzyme handling hydrogen in redox reactions",
+    "enzyme making lipids",
+    "enzyme breaking sugars",
+    "enzyme cutting DNA"
+   ],
+   "correctIndex": 0,
+   "back": "enzyme handling hydrogen in redox reactions",
+   "explanation": "Hydrogenase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one class and an example of an enzyme you learned.",
+   "back": "hydrolase — amylase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes dehydrogenases?",
+   "options": [
+    "ligases",
+    "lyases",
+    "isomerases",
+    "oxidoreductases"
+   ],
+   "correctIndex": 3,
+   "back": "oxidoreductases",
+   "explanation": "Dehydrogenase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes kinases?",
+   "options": [
+    "transferases",
+    "ligases",
+    "isomerases",
+    "hydrolases"
+   ],
+   "correctIndex": 0,
+   "back": "transferases",
+   "explanation": "Kinases.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes peptidases?",
+   "options": [
+    "transferases",
+    "hydrolases",
+    "lyases",
+    "ligases"
+   ],
+   "correctIndex": 1,
+   "back": "hydrolases",
+   "explanation": "Peptidases.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes aldolases?",
+   "options": [
+    "oxidoreductases",
+    "hydrolases",
+    "isomerases",
+    "lyases"
+   ],
+   "correctIndex": 3,
+   "back": "lyases",
+   "explanation": "Aldolase.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes triose phosphate isomerase?",
+   "options": [
+    "ligases",
+    "oxidoreductases",
+    "transferases",
+    "isomerases"
+   ],
+   "correctIndex": 3,
+   "back": "isomerases",
+   "explanation": "TPI.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which class includes glutamine synthetase?",
+   "options": [
+    "hydrolases",
+    "ligases",
+    "isomerases",
+    "lyases"
+   ],
+   "correctIndex": 1,
+   "back": "ligases",
+   "explanation": "Joins with ATP.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dehydrogenases use NAD⁺ or FAD.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Peptidases are hydrolases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The class that uses ATP to join molecules is ______.",
+   "back": "ligases",
+   "explanation": "Class.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an oxidoreductase?",
+   "back": "enzyme catalysing oxidation or reduction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dehydrogenase?",
+   "back": "oxidoreductase that removes hydrogen.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “apoenzyme”?",
+   "options": [
+    "enzyme with cofactor",
+    "enzyme without cofactor",
+    "product",
+    "substrate"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme without cofactor",
+   "explanation": "Apoenzyme.",
+   "difficulty": "hard"
+  }
+ ]
+}

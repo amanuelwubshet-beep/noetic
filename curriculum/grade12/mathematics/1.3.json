@@ -1,0 +1,507 @@
+{
+ "summary": "Sigma notation: ∑ₖ₌ₘⁿ aₖ denotes the sum of terms. Partial sums Sₙ are sums of the first n terms. Standard sums: ∑k = n(n+1)/2, ∑k² = n(n+1)(2n+1)/6, ∑k³ = (n(n+1)/2)².",
+ "keyPoints": [
+  "∑ notation.",
+  "Partial sums Sₙ.",
+  "Standard formulas for ∑k, ∑k², ∑k³."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Sigma notation writes sums compactly: Σₖ₌₁ⁿ aₖ. Standard sums are Σk = n(n + 1)/2, Σk² = n(n + 1)(2n + 1)/6 and Σk³ = [n(n + 1)/2]². Partial sums Sₙ are sums of the first n terms."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Expand the sum to check the pattern. Split sums using linearity: Σ(aₖ + bₖ) = Σaₖ + Σbₖ. Use the standard formulas for polynomials in k. Telescoping sums collapse to the first and last terms."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Σₖ₌₁⁵ (k² + 2k) = (55) + 2(15) = 85."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁³ k equals:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "6",
+   "explanation": "1+2+3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁⁴ k² equals:",
+   "options": [
+    "30",
+    "16",
+    "25",
+    "20"
+   ],
+   "correctIndex": 0,
+   "back": "30",
+   "explanation": "1+4+9+16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁³ 2 equals:",
+   "options": [
+    "8",
+    "6",
+    "2",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "2·3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁ⁿ k formula:",
+   "options": [
+    "n+1",
+    "n(n+1)/2",
+    "n(n−1)",
+    "n²"
+   ],
+   "correctIndex": 1,
+   "back": "n(n+1)/2",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁⁵ (2k−1) equals:",
+   "options": [
+    "20",
+    "15",
+    "25",
+    "30"
+   ],
+   "correctIndex": 2,
+   "back": "25",
+   "explanation": "Odd sum n².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ 1 = n.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ k³ = (∑k)².",
+   "back": "True",
+   "explanation": "Nicomachus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "∑ₖ₌₁ⁿ k² = n(n+1)(2n+1)/______.",
+   "back": "6",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁⁴ (k+1).",
+   "back": "14.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁¹⁰ k.",
+   "back": "55.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the sigma notation?",
+   "back": "compact notation for sums.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "S₃ for aₖ = 2k is:",
+   "options": [
+    "12",
+    "9",
+    "18",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "12",
+   "explanation": "2+4+6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Partial sum Sₙ is the sum of first n terms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁³ k³.",
+   "back": "36.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₀⁴ 1 equals:",
+   "options": [
+    "5",
+    "4",
+    "0",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "Five terms from 0 to 4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Summation index can start at any integer.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write 1 + 4 + 9 + … + 100 in sigma notation.",
+   "back": "∑ₖ₌₁¹⁰ k².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁ⁿ (aₖ + bₖ) equals:",
+   "options": [
+    "∑aₖ·∑bₖ",
+    "∑aₖ + ∑bₖ",
+    "∑(aₖ−bₖ)",
+    "∑aₖ/∑bₖ"
+   ],
+   "correctIndex": 1,
+   "back": "∑aₖ + ∑bₖ",
+   "explanation": "Linearity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ c·aₖ = c ∑aₖ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find ∑ₖ₌₁⁵ (k² − k).",
+   "back": "40 (55−15).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a telescoping sum example?",
+   "options": [
+    "∑k²",
+    "∑2ᵏ",
+    "∑(1/k − 1/(k+1))",
+    "∑k"
+   ],
+   "correctIndex": 2,
+   "back": "∑(1/k − 1/(k+1))",
+   "explanation": "Cancellation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Telescoping sums collapse to a few terms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute ∑ₖ₌₁ⁿ (1/k − 1/(k+1)) (partial sum).",
+   "back": "1 − 1/(n+1) = n/(n+1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does Sₙ = ∑ₖ₌₁ⁿ aₖ represent?",
+   "back": "the nth partial sum.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁³ k³ equals:",
+   "options": [
+    "9",
+    "27",
+    "36",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "36",
+   "explanation": "1+8+27.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ k = n²  is always true.",
+   "back": "False",
+   "explanation": "False; it is n(n+1)/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find n so that ∑ₖ₌₁ⁿ k = 78.",
+   "back": "n = 12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁⁵ 3k equals:",
+   "options": [
+    "15",
+    "45",
+    "60",
+    "30"
+   ],
+   "correctIndex": 1,
+   "back": "45",
+   "explanation": "3·15.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁² (k² + 1) equals:",
+   "options": [
+    "7",
+    "6",
+    "9",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "7",
+   "explanation": "2+5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁ⁿ 2 equals:",
+   "options": [
+    "n",
+    "2n",
+    "n²",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "2n",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁⁶ k equals:",
+   "options": [
+    "18",
+    "15",
+    "21",
+    "36"
+   ],
+   "correctIndex": 2,
+   "back": "21",
+   "explanation": "n(n+1)/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ (2k) = n(n+1).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ k² equals (∑k)².",
+   "back": "False",
+   "explanation": "It equals ∑k³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁³ (2k+1).",
+   "back": "15.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁⁴ k³.",
+   "back": "100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Partial sum S₄ of aₖ = k² is:",
+   "options": [
+    "25",
+    "30",
+    "20",
+    "16"
+   ],
+   "correctIndex": 1,
+   "back": "30",
+   "explanation": "1+4+9+16.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌ₘⁿ aₖ = ∑ₖ₌₁ⁿ aₖ − ∑ₖ₌₁ᵐ⁻¹ aₖ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Express ∑ₖ₌₃⁵ k in terms of the sum from 1.",
+   "back": "15 − 3 = 12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁ⁿ (k+1)² − ∑ₖ₌₁ⁿ k² equals:",
+   "options": [
+    "n²",
+    "n+1",
+    "2n+1",
+    "(n+1)²−1"
+   ],
+   "correctIndex": 3,
+   "back": "(n+1)²−1",
+   "explanation": "Telescoping.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum ∑ₖ₌₁ⁿ (2k−1) equals n².",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find ∑ₖ₌₁⁶ (2k−1).",
+   "back": "36.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the formula for ∑k³?",
+   "options": [
+    "(n(n+1)/2)²",
+    "n³",
+    "n²(n+1)",
+    "n(n+1)(2n+1)/6"
+   ],
+   "correctIndex": 0,
+   "back": "(n(n+1)/2)²",
+   "explanation": "Nicomachus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sigma notation allows writing long sums compactly.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write 2 + 4 + 6 + … + 20 in sigma notation.",
+   "back": "∑ₖ₌₁¹⁰ 2k.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₖ₌₁^∞ aₖ is a:",
+   "options": [
+    "function",
+    "series",
+    "sequence",
+    "matrix"
+   ],
+   "correctIndex": 1,
+   "back": "series",
+   "explanation": "Series.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Partial sums can be used to find series sums.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find S₅ for aₖ = 1/k(k+1) (telescoping).",
+   "back": "5/6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is ∑ₖ₌₁ⁿ c for constant c?",
+   "options": [
+    "c",
+    "n+c",
+    "c/n",
+    "nc"
+   ],
+   "correctIndex": 3,
+   "back": "nc",
+   "explanation": "n copies.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ₖ₌₁ⁿ (aₖ − aₖ₋₁) telescopes to aₙ − a₀.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∑ₖ₌₁^∞ (1/2)^k partial sum S₃.",
+   "back": "7/8.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

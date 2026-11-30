@@ -1,0 +1,515 @@
+{
+ "summary": "Applications of derivatives: slope of tangent lines, increasing/decreasing intervals, stationary points (f′ = 0), maxima and minima (first and second derivative tests), and rates of change in economics and motion.",
+ "keyPoints": [
+  "Tangent: y − y₀ = f′(x₀)(x − x₀).",
+  "f′ > 0: increasing; f′ < 0: decreasing.",
+  "Max/min at critical points where f′ = 0.",
+  "Second derivative test: f″ < 0 max, f″ > 0 min."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The derivative gives slope of tangents, rates of change, and sign for increasing or decreasing behaviour. Stationary points occur where f′(x) = 0. The second derivative test: f″ < 0 gives a local maximum, f″ > 0 a local minimum."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Find f′(x). 2. Solve f′(x) = 0 for critical points. 3. Use the sign of f′ or f″ to classify. 4. For optimisation, define the quantity, write it as a function of one variable, differentiate and check endpoints for closed intervals."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Maximise A = x(10 − x) for 0 ≤ x ≤ 10. A′ = 10 − 2x = 0 gives x = 5, A = 25, and A″ = −2 < 0, so 25 is a maximum."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The tangent slope of y = x² at x = 3 is:",
+   "options": [
+    "3",
+    "2",
+    "9",
+    "6"
+   ],
+   "correctIndex": 3,
+   "back": "6",
+   "explanation": "2x at 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Stationary points occur where:",
+   "options": [
+    "f(x) = 0",
+    "f(x) = x",
+    "f′(x) = 0",
+    "f″(x) = 0 only"
+   ],
+   "correctIndex": 2,
+   "back": "f′(x) = 0",
+   "explanation": "Critical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = x² − 4x, the minimum occurs at x:",
+   "options": [
+    "4",
+    "2",
+    "0",
+    "−2"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "f′=2x−4=0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f″(x) < 0 at a critical point, the point is a:",
+   "options": [
+    "inflection",
+    "minimum",
+    "maximum",
+    "not critical"
+   ],
+   "correctIndex": 2,
+   "back": "maximum",
+   "explanation": "Second derivative test.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Velocity is the derivative of:",
+   "options": [
+    "mass",
+    "time",
+    "acceleration",
+    "position"
+   ],
+   "correctIndex": 3,
+   "back": "position",
+   "explanation": "Motion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "f′ > 0 means f is increasing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every critical point is a maximum or minimum.",
+   "back": "False",
+   "explanation": "Could be inflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A point where f′ = 0 is a ______ point.",
+   "back": "stationary",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the equation of the tangent to y = x² at (1,1).",
+   "back": "y = 2x − 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the maximum of f(x) = −x² + 6x.",
+   "back": "x = 3, f(3) = 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a critical point?",
+   "back": "point where f′ is zero or undefined.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Position s(t) = t³ − 3t; velocity at t=1 is:",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "−3"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "3t²−3=0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is the derivative of velocity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find intervals where f(x)=x³−3x is increasing.",
+   "back": "x < −1 or x > 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a point of inflection?",
+   "options": [
+    "zero slope only",
+    "maximum value",
+    "concavity changes",
+    "minimum value"
+   ],
+   "correctIndex": 2,
+   "back": "concavity changes",
+   "explanation": "Inflection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stationary points can be inflection points.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the marginal cost if C(x)=x²+4x.",
+   "back": "C′(x) = 2x+4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Revenue R = 10x − x²; maximum revenue at x equals:",
+   "options": [
+    "5",
+    "2",
+    "20",
+    "10"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "R′=10−2x=0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rates of change in economics are derivatives.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the slope of the normal to y=x² at x=1.",
+   "back": "−1/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the first derivative test concept?",
+   "options": [
+    "size of f",
+    "limit at infinity",
+    "sign change of f′",
+    "value of f″ only"
+   ],
+   "correctIndex": 2,
+   "back": "sign change of f′",
+   "explanation": "Sign test.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The second derivative tells concavity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the stationary points of y = x³ − 3x².",
+   "back": "x=0 and x=2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The tangent to y = x³ at x=1 has slope:",
+   "options": [
+    "3",
+    "1",
+    "9",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "3x².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Tangent line to y = x² at x = 2:",
+   "options": [
+    "y = 2x + 4",
+    "y = 4x − 4",
+    "y = 4x + 4",
+    "y = x + 2"
+   ],
+   "correctIndex": 1,
+   "back": "y = 4x − 4",
+   "explanation": "y − 4 = 4(x−2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Function f(x)=x³−3x has local maximum at x:",
+   "options": [
+    "−1",
+    "3",
+    "0",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "−1",
+   "explanation": "f′=3x²−3=0; f″<0 at −1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Minimum of f(x)=x²−6x+10 is:",
+   "options": [
+    "1",
+    "−1",
+    "6",
+    "10"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "f(3)=1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Critical point of f(x)=eˣ − x is:",
+   "options": [
+    "x = −1",
+    "x = 1",
+    "none",
+    "x = 0"
+   ],
+   "correctIndex": 3,
+   "back": "x = 0",
+   "explanation": "f′=eˣ−1=0.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "If f′(x) changes from positive to negative at c, f has a local maximum at c.",
+   "back": "True",
+   "explanation": "First derivative test.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All stationary points are local extrema.",
+   "back": "False",
+   "explanation": "Inflection points are not extrema.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "f″(x) > 0 means the graph is concave ______.",
+   "back": "up",
+   "explanation": "Concavity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the local minimum of f(x) = x² − 4x + 3.",
+   "back": "x=2, f=−1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the interval where f(x) = x³ − 3x² is decreasing.",
+   "back": "0 < x < 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an inflection point?",
+   "back": "point where concavity changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Velocity of a particle with s = 2t² is:",
+   "options": [
+    "4t",
+    "t²",
+    "2t",
+    "4"
+   ],
+   "correctIndex": 0,
+   "back": "4t",
+   "explanation": "Derivative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Acceleration of s = t³ is:",
+   "options": [
+    "3t²",
+    "6",
+    "6t",
+    "t"
+   ],
+   "correctIndex": 2,
+   "back": "6t",
+   "explanation": "Second derivative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speed is the absolute value of velocity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A ball thrown up has h = 20t − 5t². Find its maximum height.",
+   "back": "20 m at t = 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the slope of the normal to y = x³ at x=1.",
+   "back": "−1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Marginal revenue is the derivative of:",
+   "options": [
+    "cost C(x)",
+    "price p only",
+    "revenue R(x)",
+    "profit only"
+   ],
+   "correctIndex": 2,
+   "back": "revenue R(x)",
+   "explanation": "Economics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Profit is maximised where marginal revenue equals marginal cost.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given C(x) = 100 + 5x + 0.1x², find marginal cost at x=10.",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average cost per unit is:",
+   "options": [
+    "x/C(x)",
+    "C(x)/x",
+    "C′(x)",
+    "C(x)·x"
+   ],
+   "correctIndex": 1,
+   "back": "C(x)/x",
+   "explanation": "Average.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Marginal cost is the derivative of total cost.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the critical numbers of f(x)=x⁴−4x³.",
+   "back": "x=0 and x=3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A function is increasing on an interval where:",
+   "options": [
+    "f′ < 0",
+    "f″ < 0",
+    "f = 0",
+    "f′ > 0"
+   ],
+   "correctIndex": 3,
+   "back": "f′ > 0",
+   "explanation": "Monotonic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Second derivative test fails if f″ = 0 at the critical point.",
+   "back": "True",
+   "explanation": "Inconclusive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the first derivative test in one sentence.",
+   "back": "sign change of f′ at a critical point gives max or min.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Global maximum of f(x)=−x²+4 on [−1,3] is:",
+   "options": [
+    "4",
+    "−5",
+    "3",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "At x=0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Endpoints can give absolute extrema on closed intervals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

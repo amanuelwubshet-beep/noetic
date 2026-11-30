@@ -1,0 +1,515 @@
+{
+ "summary": "The derivative f′(x) = lim_{h→0} [f(x+h) − f(x)]/h measures instantaneous rate of change. Rules: power rule (xⁿ)′ = n xⁿ⁻¹, constant multiple, sum rule, product and quotient rules, chain rule.",
+ "keyPoints": [
+  "(xⁿ)′ = n xⁿ⁻¹.",
+  "(cf)′ = c f′.",
+  "(f+g)′ = f′ + g′.",
+  "Product: (fg)′ = f′g + fg′; quotient and chain rules."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The derivative f′(x) is the instantaneous rate of change of f, defined as the limit of (f(x + h) − f(x))/h. Rules: (xⁿ)′ = nxⁿ⁻¹; constant multiple; sum; product (fg)′ = f′g + fg′; quotient; chain rule (f(g(x)))′ = f′(g(x)) g′(x)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the form of the function. 2. Apply the matching rule. 3. Simplify. 4. For a value, substitute the point. Use the chain rule for compositions and the product or quotient rule for products and quotients."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For y = x²(3x − 1), product rule: y′ = 2x(3x − 1) + 3x² = 9x² − 2x."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The derivative of x³ is:",
+   "options": [
+    "x³",
+    "x²",
+    "3x",
+    "3x²"
+   ],
+   "correctIndex": 3,
+   "back": "3x²",
+   "explanation": "Power rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of 5x is:",
+   "options": [
+    "x",
+    "0",
+    "5x",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "Constant multiple.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of a constant 7 is:",
+   "options": [
+    "7x",
+    "1",
+    "7",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of x² + 3x is:",
+   "options": [
+    "2x",
+    "x + 3",
+    "2x + 3",
+    "x² + 3"
+   ],
+   "correctIndex": 2,
+   "back": "2x + 3",
+   "explanation": "Sum rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of (x²)(x) (product) is:",
+   "options": [
+    "3x²",
+    "2x",
+    "x²",
+    "x³"
+   ],
+   "correctIndex": 0,
+   "back": "3x²",
+   "explanation": "Product or simplify.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of 1/x (x≠0) is:",
+   "options": [
+    "−1/x²",
+    "−1/x",
+    "1/x²",
+    "x"
+   ],
+   "correctIndex": 0,
+   "back": "−1/x²",
+   "explanation": "Power −1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The derivative measures slope of the tangent.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(x²)′ = 2x.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The derivative of xⁿ is n x^(______).",
+   "back": "n−1",
+   "explanation": "Power rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate f(x) = 4x³ − 2x + 1.",
+   "back": "12x² − 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f′(2) for f(x) = x²·... use f(x) = x² (value at 2).",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a derivative?",
+   "back": "rate of change of a function.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of √x is:",
+   "options": [
+    "2√x",
+    "1/√x",
+    "1/(2√x)",
+    "√x"
+   ],
+   "correctIndex": 2,
+   "back": "1/(2√x)",
+   "explanation": "x^(1/2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Derivative of sin x is cos x.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate y = (x+1)(x−1) by expanding first.",
+   "back": "2x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of eˣ is:",
+   "options": [
+    "eˣ",
+    "1",
+    "eˣ⁻¹",
+    "x eˣ⁻¹"
+   ],
+   "correctIndex": 0,
+   "back": "eˣ",
+   "explanation": "Exponential.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chain rule: (f(g(x)))′ = f′(g(x))·g′(x).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate (2x+1)³ using the chain rule.",
+   "back": "6(2x+1)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of ln x is:",
+   "options": [
+    "ln x",
+    "1/x²",
+    "x",
+    "1/x"
+   ],
+   "correctIndex": 3,
+   "back": "1/x",
+   "explanation": "Log.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quotient rule: (f/g)′ = (f′g − fg′)/g².",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate f(x) = x/(x+1).",
+   "back": "1/(x+1)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the limit definition of derivative?",
+   "back": "lim h→0 (f(x+h)−f(x))/h.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The second derivative of x⁴ is:",
+   "options": [
+    "12x²",
+    "24x",
+    "12x",
+    "4x³"
+   ],
+   "correctIndex": 0,
+   "back": "12x²",
+   "explanation": "Twice.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The derivative of a sum is the sum of derivatives.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the derivative of y = 3√x.",
+   "back": "3/(2√x).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of x⁵ is:",
+   "options": [
+    "4x⁵",
+    "5x⁵",
+    "x⁴",
+    "5x⁴"
+   ],
+   "correctIndex": 3,
+   "back": "5x⁴",
+   "explanation": "Power rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of 4x² − 7x is:",
+   "options": [
+    "8x",
+    "8x²−7",
+    "8x − 7",
+    "4x−7"
+   ],
+   "correctIndex": 2,
+   "back": "8x − 7",
+   "explanation": "Sum rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of (3x+2)² is:",
+   "options": [
+    "18x",
+    "2(3x+2)",
+    "9x+4",
+    "6(3x+2)"
+   ],
+   "correctIndex": 3,
+   "back": "6(3x+2)",
+   "explanation": "Chain rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of cos x is:",
+   "options": [
+    "sin x",
+    "−cos x",
+    "−sin x",
+    "cos x"
+   ],
+   "correctIndex": 2,
+   "back": "−sin x",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of tan x is:",
+   "options": [
+    "cot x",
+    "sec²x",
+    "sec x tan x",
+    "csc²x"
+   ],
+   "correctIndex": 1,
+   "back": "sec²x",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The derivative of 2ˣ is:",
+   "options": [
+    "2ˣ ln 2",
+    "ln 2",
+    "2ˣ",
+    "x2ˣ⁻¹"
+   ],
+   "correctIndex": 0,
+   "back": "2ˣ ln 2",
+   "explanation": "Exponential base.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The derivative of a product is not the product of derivatives.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The derivative of e^(2x) is 2e^(2x).",
+   "back": "True",
+   "explanation": "Chain rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "d/dx (x⁰) = 0.",
+   "back": "True",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Derivatives of odd functions are odd.",
+   "back": "False",
+   "explanation": "Derivatives of odd functions are even.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "d/dx (sin x) = ______.",
+   "back": "cos x",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "d/dx (x³ + 2) = ______.",
+   "back": "3x²",
+   "explanation": "Power.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate y = x⁴ − 3x² + 5x − 2.",
+   "back": "4x³ − 6x + 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate y = 5/x.",
+   "back": "−5/x².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate y = x²·eˣ.",
+   "back": "2x eˣ + x² eˣ = eˣ(x²+2x).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Differentiate y = ln(x²+1).",
+   "back": "2x/(x²+1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find dy/dx for y = √(x³).",
+   "back": "3x^{1/2}/2 = (3/2)√x.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The second derivative of sin x is:",
+   "options": [
+    "−sin x",
+    "cos x",
+    "sin x",
+    "−cos x"
+   ],
+   "correctIndex": 0,
+   "back": "−sin x",
+   "explanation": "Two derivatives.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average rate of change of f on [a,b] is:",
+   "options": [
+    "f(b)−f(a)",
+    "f′(a)",
+    "(f(b)−f(a))/(b−a)",
+    "(b−a)/f"
+   ],
+   "correctIndex": 2,
+   "back": "(f(b)−f(a))/(b−a)",
+   "explanation": "Secant slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Instantaneous rate of change is the limit of average rates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does f′(a) represent geometrically?",
+   "back": "slope of the tangent at x = a.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "d/dx (xⁿ) for n = 0 is:",
+   "options": [
+    "n",
+    "0",
+    "x",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The derivative of |x| at 0 does not exist.",
+   "back": "True",
+   "explanation": "Corner.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find f′(x) for f(x) = (x+1)/(x−1), x ≠ 1.",
+   "back": "−2/(x−1)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If f(x)=x³, the slope at x = −1 is:",
+   "options": [
+    "−3",
+    "−1",
+    "1",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "3x².",
+   "difficulty": "medium"
+  }
+ ]
+}

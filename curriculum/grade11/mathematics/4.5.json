@@ -1,0 +1,507 @@
+{
+ "summary": "The inverse of a 2×2 matrix is A⁻¹ = (1/det A)[[d,−b],[−c,a]]. For 3×3 matrices, A⁻¹ = adj(A)/det(A), where adj(A) is the transpose of the cofactor matrix.",
+ "keyPoints": [
+  "2×2: A⁻¹ = adj(A)/det A.",
+  "3×3: adjugate = transpose of cofactor matrix.",
+  "A⁻¹ exists iff det ≠ 0."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The inverse of a square matrix A is A⁻¹ = (1/det A)·adj(A), where adj(A) is the transpose of the matrix of cofactors. It exists only when det A ≠ 0."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Compute det A; stop if it is zero. 2. Form the matrix of cofactors. 3. Transpose it to get the adjugate. 4. Divide by det A. 5. Check A·A⁻¹ = I."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For A = [[1, 2, 0], [0, 1, 3], [1, 0, 1]], det A = 1·(1 − 0) − 2·(0 − 3) + 0 = 7. The cofactor matrix gives adj(A), and dividing by 7 gives A⁻¹, which can be checked by multiplication."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "For A = [[a,b],[c,d]], adj(A) is:",
+   "options": [
+    "[[a,b],[c,d]]",
+    "[[−a,b],[c,−d]]",
+    "[[d,b],[c,a]]",
+    "[[d,−b],[−c,a]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[d,−b],[−c,a]]",
+   "explanation": "Adjugate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for A = [[2,1],[1,1]] is:",
+   "options": [
+    "[[1,−1],[−1,1]]",
+    "[[1,1],[1,2]]",
+    "[[1,−1],[−1,2]]",
+    "[[2,−1],[−1,1]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[1,−1],[−1,2]]",
+   "explanation": "det=1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for A = [[4,0],[0,2]] is:",
+   "options": [
+    "[[4,0],[0,2]]",
+    "[[1/4,0],[0,1/2]]",
+    "[[2,0],[0,4]]",
+    "[[0,1/2],[1/4,0]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[1/4,0],[0,1/2]]",
+   "explanation": "Diagonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for A = [[1,2],[2,4]]:",
+   "options": [
+    "does not exist",
+    "[[1,0],[0,1]]",
+    "[[1/2,0],[0,1/4]]",
+    "[[4,−2],[−2,1]]"
+   ],
+   "correctIndex": 0,
+   "back": "does not exist",
+   "explanation": "det = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A⁻¹ = adj(A)/det(A).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "adj(A) of 2×2 swaps the diagonal entries and negates the off-diagonal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a 2×2 matrix, A⁻¹ = (1/det A) × ______.",
+   "back": "adj(A)",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[3,2],[1,1]].",
+   "back": "[[1,−2],[−1,3]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[0,1],[2,3]].",
+   "back": "[[−3/2,1/2],[1,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the adjugate?",
+   "back": "transpose of the cofactor matrix.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a 3×3 matrix, A⁻¹ equals:",
+   "options": [
+    "A/det(A)",
+    "adj(A)/det(A)",
+    "adj(A)·det(A)",
+    "det(A)/adj(A)"
+   ],
+   "correctIndex": 1,
+   "back": "adj(A)/det(A)",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The adjugate of the identity is the identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for A = [[1,1],[0,1]].",
+   "back": "[[1,−1],[0,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which entry of adj(A) for 2×2 A = [[a,b],[c,d]] equals a?",
+   "options": [
+    "the (2,2) entry",
+    "the (1,2) entry",
+    "the (2,1) entry",
+    "the (1,1) entry"
+   ],
+   "correctIndex": 0,
+   "back": "the (2,2) entry",
+   "explanation": "Swapped.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A⁻¹ always exists for square matrices.",
+   "back": "False",
+   "explanation": "Only when det ≠ 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Use A⁻¹ to solve Ax = b for A = [[1,2],[3,4]], b = [5,6]ᵀ (give x).",
+   "back": "[−4, 4.5]ᵀ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the inverse of [[1,0],[0,−1]]?",
+   "options": [
+    "zero",
+    "[[−1,0],[0,1]]",
+    "[[0,1],[1,0]]",
+    "itself"
+   ],
+   "correctIndex": 3,
+   "back": "itself",
+   "explanation": "Self-inverse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(adj A) = (det A)^(n−1) for n×n.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det of adj(A) for 2×2 A with det A = 5.",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “adjugate method”?",
+   "options": [
+    "inverse via adjugate and determinant",
+    "trace method",
+    "row swapping only",
+    "inverse via LU only"
+   ],
+   "correctIndex": 0,
+   "back": "inverse via adjugate and determinant",
+   "explanation": "Adj method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an invertible matrix?",
+   "back": "square matrix with nonzero determinant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Adjugate of [[1,2],[3,5]] is:",
+   "options": [
+    "[[1,2],[3,5]]",
+    "[[−1,2],[3,−5]]",
+    "[[5,2],[3,1]]",
+    "[[5,−2],[−3,1]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[5,−2],[−3,1]]",
+   "explanation": "Swap diag.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[3,1],[5,2]].",
+   "back": "[[2,−1],[−5,3]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The adjugate of a 2×2 invertible matrix times A equals det(A) I.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = [[2,2],[1,3]], det A equals:",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "6−2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[2,2],[1,3]].",
+   "back": "(1/4)[[3,−2],[−1,2]] = [[3/4,−1/2],[−1/4,1/2]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "For 2×2 A, A⁻¹ equals adj(A) times det(A).",
+   "back": "False",
+   "explanation": "It is adj(A) divided by det(A).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for [[1,2],[0,1]] is:",
+   "options": [
+    "[[1,−2],[0,1]]",
+    "[[1,2],[0,1]]",
+    "[[−1,2],[0,−1]]",
+    "[[1,0],[2,1]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[1,−2],[0,1]]",
+   "explanation": "Unipotent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for [[2,0],[0,5]] is:",
+   "options": [
+    "[[2,0],[0,5]]",
+    "[[1/2,0],[0,1/5]]",
+    "[[0,1/5],[1/2,0]]",
+    "[[5,0],[0,2]]"
+   ],
+   "correctIndex": 1,
+   "back": "[[1/2,0],[0,1/5]]",
+   "explanation": "Diagonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for [[1,3],[2,5]] is:",
+   "options": [
+    "[[−1,3],[2,−5]]",
+    "[[5,−3],[−2,1]]",
+    "[[−5,3],[2,−1]]",
+    "[[1,3],[2,5]]"
+   ],
+   "correctIndex": 2,
+   "back": "[[−5,3],[2,−1]]",
+   "explanation": "det=−1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverse of a diagonal matrix is diagonal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "adj(A) of 2×2 uses the same diagonal entries swapped.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[2,1],[3,2]].",
+   "back": "[[2,−1],[−3,2]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A⁻¹ for [[0,2],[1,0]] is:",
+   "options": [
+    "[[0,2],[1,0]]",
+    "[[1,0],[0,1]]",
+    "[[0,−2],[−1,0]]",
+    "[[0,1],[1/2,0]]"
+   ],
+   "correctIndex": 3,
+   "back": "[[0,1],[1/2,0]]",
+   "explanation": "det=−2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Verify A·A⁻¹ = I for A=[[1,2],[3,4]], A⁻¹=[[−2,1],[1.5,−0.5]].",
+   "back": "[[−2+3, 1−1],[−6+6, 3−2]] = I ✓.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the adjugate of [[3,4],[1,2]]?",
+   "options": [
+    "[[2,−4],[−1,3]]",
+    "[[3,1],[4,2]]",
+    "[[−2,4],[1,−3]]",
+    "[[2,4],[1,3]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[2,−4],[−1,3]]",
+   "explanation": "Swap diag, negate off.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverse exists if the determinant is nonzero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det(adj(A)) for 2×2 A with det A = 7.",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which entry of A⁻¹ is 1/det(A) times d for A = [[a,b],[c,d]]?",
+   "options": [
+    "(1,1)",
+    "(2,1)",
+    "(1,2)",
+    "(2,2)"
+   ],
+   "correctIndex": 0,
+   "back": "(1,1)",
+   "explanation": "Position.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The inverse of [[1,1],[1,1]] exists.",
+   "back": "False",
+   "explanation": "det = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for A = [[4,7],[2,4]].",
+   "back": "[[2,−7/2],[−1,2]] (det=2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which determinant is needed in A⁻¹ = adj(A)/det(A)?",
+   "options": [
+    "det(A)",
+    "trace",
+    "det(adj A) only",
+    "det(I)"
+   ],
+   "correctIndex": 0,
+   "back": "det(A)",
+   "explanation": "Formula.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(A⁻¹)⁻¹ = A.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[1,0],[2,1]].",
+   "back": "[[1,0],[−2,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the “adjugate approach”?",
+   "options": [
+    "trace method",
+    "LU factorisation",
+    "row swapping only",
+    "compute inverse using adj over det"
+   ],
+   "correctIndex": 3,
+   "back": "compute inverse using adj over det",
+   "explanation": "Method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverse of a 3×3 matrix uses the 3×3 adjugate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[1,1],[2,3]].",
+   "back": "[[3,−1],[−2,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "What is the determinant of [[1,3],[2,5]]?",
+   "options": [
+    "−1",
+    "5",
+    "1",
+    "−5"
+   ],
+   "correctIndex": 0,
+   "back": "−1",
+   "explanation": "5−6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A matrix and its inverse have determinants that multiply to 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A⁻¹ for [[5,2],[2,1]].",
+   "back": "[[1,−2],[−2,5]].",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

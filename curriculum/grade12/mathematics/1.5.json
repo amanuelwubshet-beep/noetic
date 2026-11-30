@@ -1,0 +1,507 @@
+{
+ "summary": "Applications of sequences and series: compound interest, depreciation, population growth, loan repayments and savings schedules are modelled by geometric and arithmetic sequences.",
+ "keyPoints": [
+  "Compound growth: aₙ = a(1+r)ⁿ.",
+  "Arithmetic growth: linear increase.",
+  "Savings: sum of geometric series."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Sequences and series model compound interest (geometric growth), loan repayments, depreciation and population growth. Compound growth is aₙ = a(1 + r)ⁿ, while simple linear change is arithmetic."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify whether the change is by a fixed amount (arithmetic) or a fixed percentage (geometric). 2. Set up the formula with the given values. 3. Solve for the unknown and check the units and the context."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A deposit of 1000 birr grows at 5% a year compounded annually. After 4 years it is 1000 × 1.05⁴ ≈ 1215.51 birr."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A deposit of 1000 at 5% compound yearly after 2 years is:",
+   "options": [
+    "1100",
+    "1102.50",
+    "1200",
+    "1050"
+   ],
+   "correctIndex": 1,
+   "back": "1102.50",
+   "explanation": "1000·1.05².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Population doubles each year from 100. After 4 years:",
+   "options": [
+    "800",
+    "400",
+    "1600",
+    "1000"
+   ],
+   "correctIndex": 2,
+   "back": "1600",
+   "explanation": "100·2⁴.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A car depreciates 10% yearly from 20000. Value after 1 year:",
+   "options": [
+    "20000",
+    "10000",
+    "18000",
+    "19000"
+   ],
+   "correctIndex": 2,
+   "back": "18000",
+   "explanation": "0.9·20000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Saving 100 at the start of each month with 0 interest for 12 months gives:",
+   "options": [
+    "12",
+    "100",
+    "1200",
+    "1000"
+   ],
+   "correctIndex": 2,
+   "back": "1200",
+   "explanation": "100·12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compound interest is a geometric sequence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Simple interest is modelled by an arithmetic sequence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Compound growth multiplies by (1 + ______) each period.",
+   "back": "r",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the value after 3 years of 2000 at 4% compound.",
+   "back": "2249.73 (2000·1.04³).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find total paid on 12 monthly payments of 150.",
+   "back": "1800.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is depreciation?",
+   "back": "reduction in value over time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An arithmetic sequence models:",
+   "options": [
+    "equal yearly increase",
+    "constant ratio",
+    "equal percentage increase",
+    "constant zero"
+   ],
+   "correctIndex": 0,
+   "back": "equal yearly increase",
+   "explanation": "Arithmetic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loan repayment schedules can use geometric series.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the population after 5 years if it grows 3% per year from 10000.",
+   "back": "11592.74.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “annuity”?",
+   "options": [
+    "debt-free payments",
+    "single lump sum",
+    "random payments",
+    "series of equal payments"
+   ],
+   "correctIndex": 3,
+   "back": "series of equal payments",
+   "explanation": "Annuity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Annuity values use geometric series sums.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a geometric model fits compound interest.",
+   "back": "each period multiplies by the same growth factor.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A salary increases by 500 each year starting at 10000. Year 3 salary:",
+   "options": [
+    "11000",
+    "10000",
+    "10500",
+    "12000"
+   ],
+   "correctIndex": 0,
+   "back": "11000",
+   "explanation": "10000 + 2·500.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arithmetic models are suitable for constant increases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute the total savings after 5 months of 200 at the start of each month, no interest.",
+   "back": "1000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor gives 3% decrease?",
+   "options": [
+    "0.03",
+    "0.3",
+    "0.97",
+    "1.03"
+   ],
+   "correctIndex": 2,
+   "back": "0.97",
+   "explanation": "1−0.03.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Models help predict future values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one limitation of compound growth models.",
+   "back": "assumes constant rate, which may not hold (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Growth factor for 8% annual rate:",
+   "options": [
+    "1.8",
+    "8",
+    "0.08",
+    "1.08"
+   ],
+   "correctIndex": 3,
+   "back": "1.08",
+   "explanation": "1+r.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling time can be estimated using growth models.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Estimate the doubling time at 10% compound yearly (≈ 72/rate rule).",
+   "back": "about 7 years.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A loan of 10000 at 6% interest compounded yearly for 3 years gives:",
+   "options": [
+    "11000",
+    "12000",
+    "10600",
+    "11910.16"
+   ],
+   "correctIndex": 3,
+   "back": "11910.16",
+   "explanation": "10000·1.06³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A bacteria colony triples each hour from 50. After 2 hours:",
+   "options": [
+    "250",
+    "450",
+    "300",
+    "150"
+   ],
+   "correctIndex": 1,
+   "back": "450",
+   "explanation": "50·3².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A machine worth 5000 depreciates by 500 each year. Value after 4 years:",
+   "options": [
+    "4500",
+    "5000",
+    "3000",
+    "2500"
+   ],
+   "correctIndex": 2,
+   "back": "3000",
+   "explanation": "5000−2000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Monthly savings of 100 with 12% annual interest compounded monthly: growth factor per month:",
+   "options": [
+    "1.1",
+    "1.12",
+    "0.12",
+    "1.01"
+   ],
+   "correctIndex": 3,
+   "back": "1.01",
+   "explanation": "1+0.12/12.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Depreciation with fixed amount per year is linear.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compound interest makes money grow faster than simple interest.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the balance after 5 years of 1000 at 3% compound.",
+   "back": "1159.27.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A population starts at 2000 and grows by 200 each year. Population after 6 years?",
+   "back": "3200.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An annual payment of 1000 for 5 years at 0% interest totals:",
+   "options": [
+    "1000",
+    "5500",
+    "4000",
+    "5000"
+   ],
+   "correctIndex": 3,
+   "back": "5000",
+   "explanation": "5·1000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Simple interest I = P × r × ______.",
+   "back": "t",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total cost of a 20-month plan of 200 per month without interest.",
+   "back": "4000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The value of an asset after n years with 5% depreciation per year is:",
+   "options": [
+    "V − 0.05n",
+    "V(1.05)ⁿ",
+    "V(0.95)ⁿ",
+    "V(0.05)ⁿ"
+   ],
+   "correctIndex": 2,
+   "back": "V(0.95)ⁿ",
+   "explanation": "Decay.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exponential decay models depreciation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many years until 1000 at 10% grows to 2000 (use doubling rule approx).",
+   "back": "about 7 years.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Half-life models use:",
+   "options": [
+    "constant change",
+    "arithmetic growth",
+    "linear regression",
+    "geometric decay"
+   ],
+   "correctIndex": 3,
+   "back": "geometric decay",
+   "explanation": "Half-life.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactive decay follows a geometric sequence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A radioactive sample halves every 3 hours from 80 g. Amount after 9 hours?",
+   "back": "10 g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a sinking fund?",
+   "options": [
+    "fixed payments to accumulate a sum",
+    "tax",
+    "borrowing with interest",
+    "spending plan"
+   ],
+   "correctIndex": 0,
+   "back": "fixed payments to accumulate a sum",
+   "explanation": "Sinking fund.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sinking funds use series of equal payments.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why population growth often follows a geometric sequence.",
+   "back": "each generation multiplies by a constant growth factor.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An arithmetic increase of 5 per week from 20 gives week 4 value:",
+   "options": [
+    "25",
+    "40",
+    "35",
+    "30"
+   ],
+   "correctIndex": 2,
+   "back": "35",
+   "explanation": "20+3·5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Models should be checked against real data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a model for a salary increasing by 4% each year from 12000.",
+   "back": "S(n) = 12000(1.04)ⁿ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the present value of 1000 received after 1 year at 10%?",
+   "options": [
+    "1100",
+    "1000",
+    "909.09",
+    "900"
+   ],
+   "correctIndex": 2,
+   "back": "909.09",
+   "explanation": "1000/1.1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Present value discounts future money.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

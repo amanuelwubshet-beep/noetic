@@ -1,0 +1,507 @@
+{
+ "summary": "Taxation: tax is a percentage of income or sales. Progressive tax rates increase with income. Net income = gross − tax. Value added tax (VAT) is charged on sales.",
+ "keyPoints": [
+  "Tax = rate × taxable income.",
+  "Net = gross − tax.",
+  "VAT price = net × (1 + VAT rate)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Tax is calculated on taxable income using a rate or progressive brackets. Net income = gross − tax. Value added tax (VAT) is added to the price of goods and services. A progressive system charges higher rates on higher incomes."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the taxable amount. 2. Apply each bracket rate to the part of income within it. 3. Add the amounts to find total tax. 4. For VAT on a net price, multiply by (1 + rate)."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Tax 10% on the first 2000 birr and 20% on the rest of an income of 5000 birr: 200 + 600 = 800 birr tax, net 4200 birr."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Tax 15% on income 10000:",
+   "options": [
+    "1500",
+    "500",
+    "1000",
+    "15000"
+   ],
+   "correctIndex": 0,
+   "back": "1500",
+   "explanation": "0.15·10000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Net income after 20% tax on 5000:",
+   "options": [
+    "3000",
+    "5000",
+    "4000",
+    "1000"
+   ],
+   "correctIndex": 2,
+   "back": "4000",
+   "explanation": "0.8·5000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "VAT 15% on net 200:",
+   "options": [
+    "215",
+    "300",
+    "200",
+    "230"
+   ],
+   "correctIndex": 3,
+   "back": "230",
+   "explanation": "200·1.15.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Progressive tax means:",
+   "options": [
+    "fixed amount",
+    "no tax",
+    "higher income pays higher rate",
+    "flat rate"
+   ],
+   "correctIndex": 2,
+   "back": "higher income pays higher rate",
+   "explanation": "Progressive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Flat tax applies the same rate to all incomes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tax is paid on gross income before deductions in all cases.",
+   "back": "False",
+   "explanation": "Deductions can reduce taxable income.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute net pay if gross 8000 and tax 10%.",
+   "back": "7200.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total cost of a 400 birr item including 15% VAT.",
+   "back": "460.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is VAT?",
+   "back": "a tax added to the price of goods and services.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tax applies to income earned?",
+   "options": [
+    "VAT",
+    "sales tax only",
+    "property tax only",
+    "income tax"
+   ],
+   "correctIndex": 3,
+   "back": "income tax",
+   "explanation": "Income.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "VAT is typically paid by the final consumer.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 10% sales tax on 250; total price?",
+   "back": "275.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tax bracket system with increasing rates is:",
+   "options": [
+    "progressive",
+    "regressive",
+    "flat",
+    "proportional"
+   ],
+   "correctIndex": 0,
+   "back": "progressive",
+   "explanation": "Brackets.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Regressive taxes take a larger share from low incomes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between gross and net salary.",
+   "back": "gross is before deductions; net is take-home.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tax on 30000 at 10% for first 10000 and 20% above:",
+   "options": [
+    "4000",
+    "6000",
+    "3000",
+    "5000"
+   ],
+   "correctIndex": 3,
+   "back": "5000",
+   "explanation": "1000+4000.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tax deductions reduce taxable income.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the net price of a product with price 1150 including VAT of 15%.",
+   "back": "1000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a direct tax?",
+   "options": [
+    "property tax",
+    "VAT",
+    "income tax",
+    "corporate tax"
+   ],
+   "correctIndex": 1,
+   "back": "VAT",
+   "explanation": "Indirect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "VAT is an indirect tax.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute tax on income 12000 at 25%.",
+   "back": "3000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Effective tax rate is:",
+   "options": [
+    "total tax divided by income",
+    "tax times income",
+    "rate only",
+    "net income"
+   ],
+   "correctIndex": 0,
+   "back": "total tax divided by income",
+   "explanation": "Effective.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Effective rate is usually lower than marginal rate in progressive systems.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the gross wage for net 900 after 10% tax.",
+   "back": "1000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a tax return?",
+   "options": [
+    "report of income and tax owed",
+    "a bank statement",
+    "a shop receipt",
+    "a refund of goods"
+   ],
+   "correctIndex": 0,
+   "back": "report of income and tax owed",
+   "explanation": "Return.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tax evasion is illegal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason governments levy taxes.",
+   "back": "fund public services (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5% tax on 1000 reduces take-home by:",
+   "options": [
+    "1000",
+    "100",
+    "5",
+    "50"
+   ],
+   "correctIndex": 3,
+   "back": "50",
+   "explanation": "5% of 1000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tax-free allowances reduce tax due.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the tax on 2000 with 5% allowance deducted first (taxable 1900 at 10%).",
+   "back": "190.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tax applies to property?",
+   "options": [
+    "excise",
+    "VAT",
+    "property tax",
+    "income tax"
+   ],
+   "correctIndex": 2,
+   "back": "property tax",
+   "explanation": "Property.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sales tax is charged at point of sale.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why progressive taxes are used.",
+   "back": "to reduce inequality by taxing higher incomes more.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Net price with 20% discount then 10% tax on 100:",
+   "options": [
+    "80",
+    "110",
+    "90",
+    "88"
+   ],
+   "correctIndex": 3,
+   "back": "88",
+   "explanation": "80·1.1=88.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Order of applying discount and tax can matter.",
+   "back": "False",
+   "explanation": "Multiplicative, order does not change result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the formula for net salary after tax t on gross G.",
+   "back": "G(1 − t).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tax 25% on 400 is:",
+   "options": [
+    "25",
+    "150",
+    "400",
+    "100"
+   ],
+   "correctIndex": 3,
+   "back": "100",
+   "explanation": "0.25·400.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Net pay for gross 2000 with 20% tax:",
+   "options": [
+    "400",
+    "1600",
+    "2000",
+    "1800"
+   ],
+   "correctIndex": 1,
+   "back": "1600",
+   "explanation": "0.8·2000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "VAT 15% on price 230 (tax-inclusive) implies net:",
+   "options": [
+    "200",
+    "215",
+    "34.5",
+    "245"
+   ],
+   "correctIndex": 0,
+   "back": "200",
+   "explanation": "230/1.15.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tax is based on property value?",
+   "options": [
+    "property tax",
+    "excise",
+    "VAT",
+    "income tax"
+   ],
+   "correctIndex": 0,
+   "back": "property tax",
+   "explanation": "Property.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Excise duties are taxes on specific goods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A progressive tax has the same rate for all.",
+   "back": "False",
+   "explanation": "That is a flat tax.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find VAT on a net price of 350 at 15%.",
+   "back": "52.50.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A salary of 15000 with 10% tax on first 10000 and 20% above; tax?",
+   "back": "1000 + 1000 = 2000.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Effective tax rate on income 10000 paying 2000 tax:",
+   "options": [
+    "20%",
+    "2%",
+    "10%",
+    "200%"
+   ],
+   "correctIndex": 0,
+   "back": "20%",
+   "explanation": "2000/10000.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tax reliefs can lower taxable income.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain what a tax bracket is.",
+   "back": "a range of income taxed at a particular rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an indirect tax?",
+   "options": [
+    "VAT",
+    "wealth tax",
+    "income tax",
+    "property tax"
+   ],
+   "correctIndex": 0,
+   "back": "VAT",
+   "explanation": "Indirect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Governments collect taxes to fund public goods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the total payable on 800 with 5% sales tax.",
+   "back": "840.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

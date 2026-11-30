@@ -1,0 +1,547 @@
+{
+ "summary": "Electric potential V = kq/r at a distance r from a point charge; V = W/q is work per unit charge. Potential difference (voltage) is measured in volts (V = J/C). Equipotential surfaces are perpendicular to field lines.",
+ "keyPoints": [
+  "V = kq/r (point charge).",
+  "V = W/q; 1 V = 1 J/C.",
+  "Potential difference ΔV = W/q.",
+  "Equipotential surfaces are perpendicular to field lines."
+ ],
+ "details": [
+  {
+   "heading": "Electric potential energy and potential",
+   "body": "The electric potential V at a point is the potential energy per unit charge: V = U/q. The unit is the volt (V), where 1 V = 1 J/C. For a point charge Q, V = kQ/r. Potential is a scalar, which makes it easier to add than the field."
+  },
+  {
+   "heading": "Potential difference and energy",
+   "body": "The potential difference between two points is ΔV = W/q, where W is the work done by the field when a charge q moves between them. A charge moves from high to low potential if it is free to do so, as positive charges do in a field."
+  },
+  {
+   "heading": "Worked example: potential from a charge",
+   "body": "What is the potential 0.5 m from a charge of +5 nC? V = kQ/r = 9 × 10⁹ × 5 × 10⁻⁹ / 0.5 = 90 V."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students mix up potential and potential energy. Potential is a property of a point; potential energy belongs to a charge at a point. Also, potential and field are related but not the same: a point can have high potential and zero field."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electric potential is:",
+   "options": [
+    "energy per unit mass only",
+    "work per unit charge",
+    "force per unit charge",
+    "charge per unit work"
+   ],
+   "correctIndex": 1,
+   "back": "work per unit charge",
+   "explanation": "V = W/q.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of potential difference is:",
+   "options": [
+    "ampere",
+    "volt",
+    "ohm",
+    "coulomb"
+   ],
+   "correctIndex": 1,
+   "back": "volt",
+   "explanation": "V.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "One volt equals:",
+   "options": [
+    "one newton per coulomb",
+    "one ampere per second",
+    "one coulomb per joule",
+    "one joule per coulomb"
+   ],
+   "correctIndex": 3,
+   "back": "one joule per coulomb",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Potential at distance r from a point charge is:",
+   "options": [
+    "kq/r",
+    "k r/q",
+    "kq/r²",
+    "k q r"
+   ],
+   "correctIndex": 0,
+   "back": "kq/r",
+   "explanation": "Scalar.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Equipotential surfaces are:",
+   "options": [
+    "random",
+    "circular only",
+    "parallel to field lines",
+    "perpendicular to field lines"
+   ],
+   "correctIndex": 3,
+   "back": "perpendicular to field lines",
+   "explanation": "Geometry.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Work done in moving a charge along an equipotential is:",
+   "options": [
+    "equal to q",
+    "zero",
+    "maximum",
+    "infinite"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "No potential change.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric potential is a:",
+   "options": [
+    "vector",
+    "matrix",
+    "tensor",
+    "scalar"
+   ],
+   "correctIndex": 3,
+   "back": "scalar",
+   "explanation": "No direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Potential difference between two points is:",
+   "options": [
+    "charge times distance",
+    "power per unit charge",
+    "work per unit charge between them",
+    "force times time"
+   ],
+   "correctIndex": 2,
+   "back": "work per unit charge between them",
+   "explanation": "ΔV.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A battery of 12 V moves 2 C of charge. Work done is:",
+   "options": [
+    "2 J",
+    "6 J",
+    "24 J",
+    "12 J"
+   ],
+   "correctIndex": 2,
+   "back": "24 J",
+   "explanation": "W = qV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric potential energy of a charge q at potential V is:",
+   "options": [
+    "q + V",
+    "qV",
+    "q/V",
+    "V/q"
+   ],
+   "correctIndex": 1,
+   "back": "qV",
+   "explanation": "U = qV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric potential is a scalar.",
+   "back": "True",
+   "explanation": "No direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equipotential surfaces are perpendicular to electric field lines.",
+   "back": "True",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Potential difference and emf are identical in all circuits.",
+   "back": "False",
+   "explanation": "Emf is energy supplied per charge by the source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "One volt is one joule per ______.",
+   "back": "coulomb",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "V = kq/r gives the potential at distance r from a ______ charge.",
+   "back": "point",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric potential energy equals qV, and V is measured in ______.",
+   "back": "volts",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the potential 0.5 m from a +2 μC charge (k=9×10⁹).",
+   "back": "3.6×10⁴ V.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the work done moving 3 C through a potential difference of 4 V?",
+   "back": "12 J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the meaning of a volt in words.",
+   "back": "the energy transferred per coulomb of charge moved.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electric potential?",
+   "back": "energy per unit charge at a point.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an equipotential surface?",
+   "back": "a surface where potential is constant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is potential difference?",
+   "back": "work per unit charge between two points.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emf”?",
+   "options": [
+    "force on a magnet",
+    "heat from a fire",
+    "energy supplied per coulomb by a source",
+    "speed of light"
+   ],
+   "correctIndex": 2,
+   "back": "energy supplied per coulomb by a source",
+   "explanation": "Source energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A charge moved from 0 V to 10 V gains:",
+   "options": [
+    "potential energy of 10 q (for charge q)",
+    "zero",
+    "negative energy",
+    "infinite"
+   ],
+   "correctIndex": 0,
+   "back": "potential energy of 10 q (for charge q)",
+   "explanation": "ΔU = qΔV.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Potential is highest close to a positive charge.",
+   "back": "True",
+   "explanation": "Positive source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Potential at infinity from a point charge is taken as:",
+   "options": [
+    "one",
+    "infinite",
+    "minus one",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "Reference.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field is the negative gradient of potential.",
+   "back": "True",
+   "explanation": "E = −dV/dr.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “voltmeter”?",
+   "options": [
+    "instrument measuring mass",
+    "instrument measuring current",
+    "instrument measuring potential difference",
+    "instrument measuring force"
+   ],
+   "correctIndex": 2,
+   "back": "instrument measuring potential difference",
+   "explanation": "Voltmeter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the gravitational potential analogous to electric potential?",
+   "back": "both are energy per unit mass or charge in an inverse-distance relation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A potential difference of 230 V drives 2 A for 5 s. Energy used is:",
+   "options": [
+    "2300 J",
+    "11500 J",
+    "230 J",
+    "460 J"
+   ],
+   "correctIndex": 0,
+   "back": "2300 J",
+   "explanation": "E = VIt = 230×2×5 = 2300 J.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “potential gradient”?",
+   "options": [
+    "change of potential per unit distance",
+    "change of speed",
+    "change of temperature per time",
+    "change of charge per unit mass"
+   ],
+   "correctIndex": 0,
+   "back": "change of potential per unit distance",
+   "explanation": "Field strength relation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Potential is path-independent for electrostatic fields.",
+   "back": "True",
+   "explanation": "Conservative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a volt?",
+   "back": "joule per coulomb.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the potential energy of a 1 C charge at 5 V?",
+   "options": [
+    "0.2 J",
+    "1 J",
+    "5 J",
+    "10 J"
+   ],
+   "correctIndex": 2,
+   "back": "5 J",
+   "explanation": "U = qV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement is correct?",
+   "options": [
+    "field is parallel to equipotentials",
+    "equipotential surfaces carry no work when charge moves along them",
+    "potential varies on them",
+    "equipotentials do work"
+   ],
+   "correctIndex": 1,
+   "back": "equipotential surfaces carry no work when charge moves along them",
+   "explanation": "Work zero.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How is a battery’s voltage related to potential difference?",
+   "back": "battery maintains a potential difference across its terminals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A potential difference of 0 V means no field.",
+   "back": "False",
+   "explanation": "Field depends on gradient, not value.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is potential reference?",
+   "back": "the point taken as zero potential.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The potential at 1 m from a 1 μC charge (k=9e9) is:",
+   "options": [
+    "9×10⁶ V",
+    "9 V",
+    "900 V",
+    "9000 V"
+   ],
+   "correctIndex": 3,
+   "back": "9000 V",
+   "explanation": "kq/r = 9e9×1e-6/1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Work done moving 2 μC through 5 V is:",
+   "options": [
+    "7 μJ",
+    "2.5 μJ",
+    "10 μJ",
+    "100 μJ"
+   ],
+   "correctIndex": 2,
+   "back": "10 μJ",
+   "explanation": "qV.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair is in an equipotential?",
+   "options": [
+    "points at different distances from a charge along a field line",
+    "two points on a sphere of uniform charge",
+    "points along a field line",
+    "opposite plates of a capacitor"
+   ],
+   "correctIndex": 1,
+   "back": "two points on a sphere of uniform charge",
+   "explanation": "Same radius.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Potential energy stored by moving a charge 2 C through 6 V is:",
+   "options": [
+    "12 J",
+    "6 J",
+    "8 J",
+    "3 J"
+   ],
+   "correctIndex": 0,
+   "back": "12 J",
+   "explanation": "U = qV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A potential difference of 9 V across a resistor of 3 Ω drives current:",
+   "options": [
+    "3 A",
+    "6 A",
+    "0.33 A",
+    "27 A"
+   ],
+   "correctIndex": 0,
+   "back": "3 A",
+   "explanation": "V = IR.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equipotential lines are closer together where the field is weaker.",
+   "back": "False",
+   "explanation": "They are closer where the field is stronger.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The electric potential energy of a charge depends on its position.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The potential due to two equal and opposite charges at the midpoint is zero.",
+   "back": "True",
+   "explanation": "Cancellation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the equation linking potential V and field E in a uniform field?",
+   "back": "ΔV = E d (for displacement d along the field).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does no work get done moving a charge along an equipotential?",
+   "back": "no potential difference between the points.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 12 V car battery moves 5 C of charge. The energy delivered is:",
+   "options": [
+    "17 J",
+    "60 J",
+    "12 J",
+    "2.4 J"
+   ],
+   "correctIndex": 1,
+   "back": "60 J",
+   "explanation": "E = QV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a potential difference of 1 V?",
+   "back": "1 J of energy per coulomb of charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

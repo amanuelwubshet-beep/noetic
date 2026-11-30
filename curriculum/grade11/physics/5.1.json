@@ -1,0 +1,547 @@
+{
+ "summary": "Heat is energy transferred between objects because of a temperature difference. Temperature measures how hot or cold an object is (average kinetic energy of particles); heat is the energy transferred.",
+ "keyPoints": [
+  "Heat is energy in transit due to temperature difference.",
+  "Temperature is a measure of average kinetic energy of particles.",
+  "Heat flows from hot to cold.",
+  "Thermal equilibrium: no net heat flow."
+ ],
+ "details": [
+  {
+   "heading": "Heat and temperature",
+   "body": "Temperature measures the average kinetic energy of the particles of a substance. Heat is energy transferred between bodies because of a temperature difference. The SI unit of heat and of all energy is the joule. Heat flows from hot to cold until the temperatures are equal."
+  },
+  {
+   "heading": "Thermal energy",
+   "body": "Thermal energy is the total internal energy of the particles of a body, including their kinetic and potential energies. Two bodies at the same temperature can contain very different amounts of thermal energy if their masses differ. A bath of warm water contains more thermal energy than a cup of boiling water."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Heat flows from a hot metal block at 90 °C to cold water at 20 °C. The water warms and the metal cools until both reach an equilibrium temperature between the two. The heat lost by the metal equals the heat gained by the water, which is the basis of calorimetry."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often confuse heat and temperature. A cold object does not contain less heat; it has less thermal energy and a lower temperature. Heat describes a transfer, not a stored quantity."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Heat is:",
+   "options": [
+    "a type of temperature",
+    "energy transferred due to a temperature difference",
+    "a substance",
+    "a particle"
+   ],
+   "correctIndex": 1,
+   "back": "energy transferred due to a temperature difference",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature measures:",
+   "options": [
+    "the mass",
+    "the average kinetic energy of particles",
+    "the volume",
+    "the total heat stored"
+   ],
+   "correctIndex": 1,
+   "back": "the average kinetic energy of particles",
+   "explanation": "Average KE.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat flows:",
+   "options": [
+    "from a hotter object to a colder one",
+    "only in vacuum",
+    "from colder to hotter spontaneously",
+    "only in liquids"
+   ],
+   "correctIndex": 0,
+   "back": "from a hotter object to a colder one",
+   "explanation": "Second-law idea.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Thermal equilibrium occurs when:",
+   "options": [
+    "they are both solid",
+    "they have the same mass",
+    "two bodies have the same temperature",
+    "one is larger"
+   ],
+   "correctIndex": 2,
+   "back": "two bodies have the same temperature",
+   "explanation": "No net heat flow.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of heat energy is:",
+   "options": [
+    "kelvin",
+    "joule",
+    "watt",
+    "newton"
+   ],
+   "correctIndex": 1,
+   "back": "joule",
+   "explanation": "Energy unit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of temperature is:",
+   "options": [
+    "metre",
+    "kelvin",
+    "joule",
+    "watt"
+   ],
+   "correctIndex": 1,
+   "back": "kelvin",
+   "explanation": "Kelvin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which scale has zero at absolute zero?",
+   "options": [
+    "Fahrenheit only",
+    "Romer",
+    "Kelvin",
+    "Celsius"
+   ],
+   "correctIndex": 2,
+   "back": "Kelvin",
+   "explanation": "Absolute scale.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water boils at what temperature in Kelvin at standard pressure?",
+   "options": [
+    "273 K",
+    "573 K",
+    "100 K",
+    "373 K"
+   ],
+   "correctIndex": 3,
+   "back": "373 K",
+   "explanation": "100 °C + 273.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ice melts at:",
+   "options": [
+    "100 K",
+    "0 K",
+    "373 K",
+    "273 K"
+   ],
+   "correctIndex": 3,
+   "back": "273 K",
+   "explanation": "0 °C.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two objects at the same temperature but different sizes:",
+   "options": [
+    "have the same temperature",
+    "have the same mass",
+    "have the same energy",
+    "have the same heat"
+   ],
+   "correctIndex": 0,
+   "back": "have the same temperature",
+   "explanation": "Temperature is intensive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat and temperature are the same quantity.",
+   "back": "False",
+   "explanation": "Heat is energy transfer; temperature is a measure of hotness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat flows spontaneously from hot to cold.",
+   "back": "True",
+   "explanation": "Natural direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Absolute zero is 0 K.",
+   "back": "True",
+   "explanation": "Lowest possible temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Temperature in SI units is measured in ______.",
+   "back": "kelvin",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat is energy transferred because of a temperature ______.",
+   "back": "difference",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Thermal equilibrium means no net ______ flow.",
+   "back": "heat",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 25 °C to kelvin.",
+   "back": "298 K.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between heat and temperature.",
+   "back": "temperature measures hotness; heat is energy transferred due to a temperature difference.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a metal rod feel colder than wood at the same temperature?",
+   "back": "metal conducts heat faster away from the hand.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is temperature?",
+   "back": "a measure of average kinetic energy of particles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is heat?",
+   "back": "energy transferred between bodies due to temperature difference.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is absolute zero?",
+   "back": "the lowest possible temperature, 0 K.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thermal energy”?",
+   "options": [
+    "the colour of a body",
+    "the speed of sound",
+    "the mass of a body",
+    "the internal energy due to particle motion"
+   ],
+   "correctIndex": 3,
+   "back": "the internal energy due to particle motion",
+   "explanation": "Internal energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature is a scalar quantity.",
+   "back": "True",
+   "explanation": "No direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 kg block at 300 K and another at 300 K are:",
+   "options": [
+    "always different",
+    "in thermal equilibrium if in contact",
+    "always at zero heat",
+    "not comparable"
+   ],
+   "correctIndex": 1,
+   "back": "in thermal equilibrium if in contact",
+   "explanation": "Same temperature.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "When ice melts at 0 °C, its temperature while melting:",
+   "options": [
+    "stays constant",
+    "becomes zero",
+    "rises steadily",
+    "falls"
+   ],
+   "correctIndex": 0,
+   "back": "stays constant",
+   "explanation": "Latent heat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the Kelvin temperature of −273 °C?",
+   "back": "approximately 0 K.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat can be transferred by conduction, convection and radiation.",
+   "back": "True",
+   "explanation": "Mechanisms in 5.2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best definition of “calorie”?",
+   "options": [
+    "mass of a block",
+    "energy needed to raise 1 g of water by 1 °C",
+    "power of a lamp",
+    "energy of a battery"
+   ],
+   "correctIndex": 1,
+   "back": "energy needed to raise 1 g of water by 1 °C",
+   "explanation": "Calorie definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Energy is conserved during heat transfer.",
+   "back": "True",
+   "explanation": "First law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Celsius-to-Kelvin relation?",
+   "back": "K = °C + 273.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A glass of hot tea cools in a room. Its thermal energy:",
+   "options": [
+    "decreases",
+    "becomes infinite",
+    "increases",
+    "stays the same"
+   ],
+   "correctIndex": 0,
+   "back": "decreases",
+   "explanation": "Heat leaves.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we say heat is energy in transit?",
+   "back": "it flows between objects and is not stored as heat itself.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hot”?",
+   "options": [
+    "greater volume",
+    "lower mass",
+    "slower speed",
+    "higher temperature than its surroundings"
+   ],
+   "correctIndex": 3,
+   "back": "higher temperature than its surroundings",
+   "explanation": "Relative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object at high temperature always has more heat than a cold one.",
+   "back": "False",
+   "explanation": "Heat depends on mass and temperature change too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “internal energy”?",
+   "options": [
+    "energy of sound",
+    "energy of the body’s motion only",
+    "total energy of particles in a body",
+    "energy of a lamp"
+   ],
+   "correctIndex": 2,
+   "back": "total energy of particles in a body",
+   "explanation": "Internal energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat flows from a ______ body to a cooler body.",
+   "back": "hotter",
+   "explanation": "Direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how heat transfers from a hot cup to the surrounding air.",
+   "back": "heat leaves the cup by conduction, convection and radiation to the cooler air.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is thermal equilibrium?",
+   "back": "the state where no net heat flows between bodies at the same temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body at 20 °C and another at 293 K are:",
+   "options": [
+    "unknown",
+    "zero heat",
+    "different",
+    "at the same temperature"
+   ],
+   "correctIndex": 3,
+   "back": "at the same temperature",
+   "explanation": "20 °C = 293 K.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature cannot be negative in Kelvin.",
+   "back": "True",
+   "explanation": "Kelvin is absolute.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the particles of a hot gas?",
+   "options": [
+    "are fewer",
+    "are larger",
+    "stop moving",
+    "move faster on average"
+   ],
+   "correctIndex": 3,
+   "back": "move faster on average",
+   "explanation": "KE higher.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the SI unit of heat.",
+   "back": "joule.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “calorimetry”?",
+   "options": [
+    "study of light",
+    "measurement of heat transfer",
+    "study of cells",
+    "study of sound"
+   ],
+   "correctIndex": 1,
+   "back": "measurement of heat transfer",
+   "explanation": "Calorimetry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4 kg block at 300 K loses heat. Its temperature falls. Heat has:",
+   "options": [
+    "left the block",
+    "entered the block",
+    "been created",
+    "doubled"
+   ],
+   "correctIndex": 0,
+   "back": "left the block",
+   "explanation": "Energy leaves.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The temperature 100 °C equals:",
+   "options": [
+    "100 K",
+    "473 K",
+    "273 K",
+    "373 K"
+   ],
+   "correctIndex": 3,
+   "back": "373 K",
+   "explanation": "Add 273.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The average kinetic energy of particles increases when:",
+   "options": [
+    "temperature falls",
+    "temperature rises",
+    "volume is zero",
+    "mass decreases"
+   ],
+   "correctIndex": 1,
+   "back": "temperature rises",
+   "explanation": "Temperature measures KE.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about absolute zero is correct?",
+   "options": [
+    "it is a negative Celsius value only",
+    "it is the lowest possible temperature",
+    "it is the boiling point of water",
+    "it is the melting point of ice"
+   ],
+   "correctIndex": 1,
+   "back": "it is the lowest possible temperature",
+   "explanation": "0 K.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat can be stored in a body.",
+   "back": "False",
+   "explanation": "Heat is energy in transit; the body stores internal energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the Celsius value of 0 K?",
+   "back": "−273 °C (approximately).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

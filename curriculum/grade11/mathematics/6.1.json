@@ -1,0 +1,506 @@
+{
+ "summary": "Plane transformations map each point (x, y) to a new point. Common types: translation, reflection, rotation, and dilation. Transformations can be written with coordinates or with matrices.",
+ "keyPoints": [
+  "Transformation maps points to images.",
+  "Translation shifts by a vector; reflection flips; rotation turns about a point."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A transformation maps each point of the plane to another point. Translation shifts every point by a fixed vector, reflection mirrors across a line, and rotation turns points about a centre through an angle. These isometries preserve distances and shapes."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Identify the type of transformation first, then apply the rule to each vertex of the figure. Check that distances between points are unchanged for isometries."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The triangle with vertices (0, 0), (2, 0), (0, 3) is translated by (1, −2). The image vertices are (1, −2), (3, −2), (1, 1)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A transformation that moves every point by the same vector is:",
+   "options": [
+    "rotation",
+    "translation",
+    "dilation",
+    "reflection"
+   ],
+   "correctIndex": 1,
+   "back": "translation",
+   "explanation": "Translation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A reflection in the x-axis maps (2,5) to:",
+   "options": [
+    "(−2,5)",
+    "(5,2)",
+    "(2, −5)",
+    "(−2,−5)"
+   ],
+   "correctIndex": 2,
+   "back": "(2, −5)",
+   "explanation": "Flip y.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A reflection in the y-axis maps (2,5) to:",
+   "options": [
+    "(5,2)",
+    "(−2,−5)",
+    "(2,−5)",
+    "(−2, 5)"
+   ],
+   "correctIndex": 3,
+   "back": "(−2, 5)",
+   "explanation": "Flip x.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rotation by 90° anticlockwise about the origin maps (1,0) to:",
+   "options": [
+    "(0,−1)",
+    "(−1,0)",
+    "(0, 1)",
+    "(1,0)"
+   ],
+   "correctIndex": 2,
+   "back": "(0, 1)",
+   "explanation": "Rotate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A dilation with factor 2 about origin maps (3,4) to:",
+   "options": [
+    "(6, 8)",
+    "(5, 6)",
+    "(3, 8)",
+    "(1.5, 2)"
+   ],
+   "correctIndex": 0,
+   "back": "(6, 8)",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translations preserve shape and size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dilations preserve shape.",
+   "back": "True",
+   "explanation": "Similar figures.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A reflection in the line y = x maps (a,b) to (______, ______).",
+   "back": "b, a",
+   "explanation": "Swap.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate (1,2) by (3,−1).",
+   "back": "(4, 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rotate (0,2) by 90° anticlockwise about the origin.",
+   "back": "(−2, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a transformation?",
+   "back": "a mapping of points to points.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation preserves distances?",
+   "options": [
+    "dilation only",
+    "isometry (translation/rotation/reflection)",
+    "projection",
+    "shear only"
+   ],
+   "correctIndex": 1,
+   "back": "isometry (translation/rotation/reflection)",
+   "explanation": "Isometry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A rotation about the origin preserves distance from origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (2,2) under reflection in y = x.",
+   "back": "(2, 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Image of (1,2) under translation by (−1,−2) is:",
+   "options": [
+    "(1, −2)",
+    "(2, 4)",
+    "(0, 0)",
+    "(−1, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(0, 0)",
+   "explanation": "Add vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A dilation with scale factor 1 is the identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (−3,4) under reflection in the x-axis.",
+   "back": "(−3, −4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation changes size?",
+   "options": [
+    "translation",
+    "dilation",
+    "rotation",
+    "reflection"
+   ],
+   "correctIndex": 1,
+   "back": "dilation",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotation by 360° is the identity transformation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (1,0) under rotation by 180°.",
+   "back": "(−1, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an isometry?",
+   "back": "a distance-preserving transformation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The composition of two reflections in parallel lines is:",
+   "options": [
+    "a translation",
+    "identity only",
+    "a rotation",
+    "a dilation"
+   ],
+   "correctIndex": 0,
+   "back": "a translation",
+   "explanation": "Translation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transformations can be combined.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the x-axis of (−1,−4) is:",
+   "options": [
+    "(1,4)",
+    "(−1,−4)",
+    "(4,−1)",
+    "(−1, 4)"
+   ],
+   "correctIndex": 3,
+   "back": "(−1, 4)",
+   "explanation": "Negate y.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dilation by factor 3 about origin of (−2,1) is:",
+   "options": [
+    "(−6, 3)",
+    "(−6,1)",
+    "(3,−2)",
+    "(−2,3)"
+   ],
+   "correctIndex": 0,
+   "back": "(−6, 3)",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation maps a square to a congruent square?",
+   "options": [
+    "shear",
+    "translation",
+    "dilation with k=2",
+    "projection onto x-axis"
+   ],
+   "correctIndex": 1,
+   "back": "translation",
+   "explanation": "Congruent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A dilation with scale factor 0.5 halves distances from origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dilations preserve angles.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (4,−2) under dilation with factor −1.",
+   "back": "(−4, 2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Shear transformations preserve:",
+   "options": [
+    "angles",
+    "areas",
+    "lengths",
+    "orientation of all lines"
+   ],
+   "correctIndex": 1,
+   "back": "areas",
+   "explanation": "Area preserved.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflections preserve area.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the transformation (x,y)→(x+1,y) in words.",
+   "back": "translation one unit right.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a rotation of 90° clockwise?",
+   "options": [
+    "(x,y)→(−x,−y)",
+    "(x,y)→(−y,x)",
+    "(x,y)→(y,−x)",
+    "(x,y)→(x,−y)"
+   ],
+   "correctIndex": 2,
+   "back": "(x,y)→(y,−x)",
+   "explanation": "Clockwise.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rotations and reflections are both isometries.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (0,5) under dilation by 2 then translation by (1,1).",
+   "back": "(1, 11).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation sends (x,y) to (x,0)?",
+   "options": [
+    "rotation",
+    "dilation",
+    "reflection",
+    "projection onto x-axis"
+   ],
+   "correctIndex": 3,
+   "back": "projection onto x-axis",
+   "explanation": "Not isometry.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Projection is an isometry.",
+   "back": "False",
+   "explanation": "It collapses distances.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the map (x,y)→(2x,y) in words.",
+   "back": "horizontal stretch by factor 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation maps (x,y) to (x,2y)?",
+   "options": [
+    "translation",
+    "vertical stretch by 2",
+    "reflection",
+    "horizontal stretch"
+   ],
+   "correctIndex": 1,
+   "back": "vertical stretch by 2",
+   "explanation": "Stretch.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stretches change area.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (3,3) under (x,y)→(x,2y).",
+   "back": "(3, 6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A transformation that maps each point to itself is:",
+   "options": [
+    "reflection",
+    "identity",
+    "rotation",
+    "translation"
+   ],
+   "correctIndex": 1,
+   "back": "identity",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The identity is an isometry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (1,−2) under the identity.",
+   "back": "(1, −2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Composition of translation by (1,0) and by (0,1) is:",
+   "options": [
+    "dilation",
+    "reflection",
+    "translation by (1,1)",
+    "rotation"
+   ],
+   "correctIndex": 2,
+   "back": "translation by (1,1)",
+   "explanation": "Vector sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translations form a group under composition.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What transformation undoes a dilation by 4?",
+   "back": "dilation by 1/4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a transformation of the plane (not a graph)?",
+   "options": [
+    "map (x,y)→(y,x)",
+    "x² + y² = 4",
+    "x = 3",
+    "y = x²"
+   ],
+   "correctIndex": 0,
+   "back": "map (x,y)→(y,x)",
+   "explanation": "Point map.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transformations map points to points.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a transformation changing size.",
+   "back": "dilation with factor ≠ 1 (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

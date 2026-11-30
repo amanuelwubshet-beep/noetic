@@ -10,7 +10,7 @@ import { listGeminiModels, listOllamaModels, benchmark, testProvider, chatWithFa
 import { generateForChunk, summarizeUnit } from './generator'
 import { LlmError } from './llm'
 import { exportDeck } from './exporter'
-import { speak, stopSpeech } from './speech'
+import { speak, stopSpeech, type VoicePack } from './speech'
 import { explainCard } from './explain'
 import { schedule } from '../shared/sm2'
 import { parseUnitMarker } from '../shared/units'
@@ -520,8 +520,8 @@ function registerIpc(): void {
   )
   ipcMain.handle('notes:delete', (_e, noteId: string) => store.deleteNote(noteId))
 
-  ipcMain.handle('speech:speak', (_e, text: string) =>
-    speak(String(text ?? '').slice(0, 200_000)),
+  ipcMain.handle('speech:speak', (_e, text: string, pack?: string) =>
+    speak(String(text ?? '').slice(0, 200_000), (pack as VoicePack) ?? 'us-female'),
   )
   ipcMain.handle('speech:stop', () => stopSpeech())
 

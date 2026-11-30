@@ -1,0 +1,572 @@
+{
+ "summary": "Household electrical installations: appliances are connected in parallel to a fixed voltage (230 V in Ethiopia); fuses or circuit breakers protect wires; earthing protects users. Power P = VI; energy kWh = power in kW × hours.",
+ "keyPoints": [
+  "Household appliances are in parallel at the mains voltage.",
+  "Fuses and circuit breakers protect against overcurrent.",
+  "Earthing protects from electric shock.",
+  "Energy (kWh) = P(kW) × t(h)."
+ ],
+ "details": [
+  {
+   "heading": "Electric circuits at home",
+   "body": "A household circuit supplies alternating current at about 230 V in many countries. Appliances are connected in parallel so that each receives the full voltage and can be switched independently. Circuits are protected by fuses or circuit breakers that disconnect power when the current is too large."
+  },
+  {
+   "heading": "Series and parallel resistors",
+   "body": "In series, the total resistance is R = R₁ + R₂ + ..., and the current is the same through each. In parallel, 1/R = 1/R₁ + 1/R₂ + ..., and the voltage is the same across each. Parallel connections give lower total resistance and allow more current."
+  },
+  {
+   "heading": "Safety",
+   "body": "Electric shock is dangerous because current through the body can disrupt the heart. Earthing connects appliance casings to the ground so that a fault current flows to earth instead of through a person. Insulation, fuses and residual-current devices reduce risk."
+  },
+  {
+   "heading": "Worked example: two lamps in parallel",
+   "body": "Two lamps of 230 Ω and 115 Ω are connected in parallel across 230 V. Currents: I₁ = 230/230 = 1 A and I₂ = 230/115 = 2 A. Total current is 3 A. Total resistance is R = V/I = 230/3 ≈ 76.7 Ω."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often think that current is used up by appliances. Current is the same through a series element, but the total current in a parallel branch divides between branches. Energy is used up, not charge."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Household appliances are usually connected in:",
+   "options": [
+    "parallel",
+    "short circuit",
+    "series",
+    "open circuit"
+   ],
+   "correctIndex": 0,
+   "back": "parallel",
+   "explanation": "Independent operation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The typical household mains voltage in Ethiopia is:",
+   "options": [
+    "1000 V",
+    "230 V",
+    "12 V",
+    "5 V"
+   ],
+   "correctIndex": 1,
+   "back": "230 V",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fuse protects a circuit by:",
+   "options": [
+    "melting when current exceeds a safe value",
+    "increasing voltage",
+    "reducing resistance",
+    "storing charge"
+   ],
+   "correctIndex": 0,
+   "back": "melting when current exceeds a safe value",
+   "explanation": "Protection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An earth wire protects users by:",
+   "options": [
+    "storing charge",
+    "increasing voltage",
+    "cooling the house",
+    "carrying fault current safely to earth"
+   ],
+   "correctIndex": 3,
+   "back": "carrying fault current safely to earth",
+   "explanation": "Safety.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1000 W kettle used for 2 h uses:",
+   "options": [
+    "2 kWh",
+    "1 kWh",
+    "0.5 kWh",
+    "2000 kWh"
+   ],
+   "correctIndex": 0,
+   "back": "2 kWh",
+   "explanation": "P × t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Current drawn by a 2300 W heater on 230 V is:",
+   "options": [
+    "100 A",
+    "10 A",
+    "0.1 A",
+    "1 A"
+   ],
+   "correctIndex": 1,
+   "back": "10 A",
+   "explanation": "I = P/V.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A circuit breaker:",
+   "options": [
+    "makes sound only",
+    "increases voltage",
+    "stores energy",
+    "switches off the circuit when overloaded"
+   ],
+   "correctIndex": 3,
+   "back": "switches off the circuit when overloaded",
+   "explanation": "Breaker.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a double-insulated appliance feature?",
+   "options": [
+    "bare metal casing",
+    "no insulation",
+    "no switch",
+    "no earth connection needed"
+   ],
+   "correctIndex": 3,
+   "back": "no earth connection needed",
+   "explanation": "Safety design.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct unit of household energy?",
+   "options": [
+    "volt",
+    "kilowatt-hour",
+    "ampere",
+    "kilowatt"
+   ],
+   "correctIndex": 1,
+   "back": "kilowatt-hour",
+   "explanation": "kWh.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A short circuit causes:",
+   "options": [
+    "zero resistance only",
+    "very large current",
+    "zero current",
+    "zero voltage"
+   ],
+   "correctIndex": 1,
+   "back": "very large current",
+   "explanation": "Low resistance path.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fuses should be replaced with larger ones to stop them blowing.",
+   "back": "False",
+   "explanation": "That is dangerous; wrong rating.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Earthing reduces the risk of electric shock.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Appliances in parallel operate at the same voltage.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electrical energy in kWh equals kW times ______.",
+   "back": "hours",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A fuse rated 13 A protects a circuit drawing more than ______ A.",
+   "back": "13",
+   "explanation": "Rating.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Power is voltage times ______.",
+   "back": "current",
+   "explanation": "P = VI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the energy used by a 1500 W iron for 3 h.",
+   "back": "4.5 kWh.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why plugs have three pins in many countries.",
+   "back": "the third pin is an earth connection for safety.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must cables be thick for high-current appliances?",
+   "back": "thick cables have lower resistance and avoid overheating.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a fuse?",
+   "back": "a safety device that melts to break a circuit.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is earthing?",
+   "back": "connecting a metal part to earth for safety.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a kilowatt-hour?",
+   "back": "energy delivered by 1 kW power for 1 hour.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ring circuit”?",
+   "options": [
+    "a cell in series",
+    "a single bulb circuit",
+    "a magnet",
+    "a household circuit supplying outlets"
+   ],
+   "correctIndex": 3,
+   "back": "a household circuit supplying outlets",
+   "explanation": "Household wiring.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which device protects against electric shock by detecting leakage current?",
+   "options": [
+    "transformer",
+    "residual current device (RCD)",
+    "resistor",
+    "capacitor"
+   ],
+   "correctIndex": 1,
+   "back": "residual current device (RCD)",
+   "explanation": "RCD.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water and electricity together are dangerous.",
+   "back": "True",
+   "explanation": "Shock risk.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which appliance uses the most energy?",
+   "options": [
+    "phone charger",
+    "LED bulb",
+    "radio",
+    "electric heater"
+   ],
+   "correctIndex": 3,
+   "back": "electric heater",
+   "explanation": "High power.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 60 W bulb operates for 10 h. Energy used is:",
+   "options": [
+    "60 kWh",
+    "6 kWh",
+    "0.6 kWh",
+    "0.06 kWh"
+   ],
+   "correctIndex": 2,
+   "back": "0.6 kWh",
+   "explanation": "60 W = 0.06 kW × 10 h.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrical wiring should be insulated.",
+   "back": "True",
+   "explanation": "Safety.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a good practice?",
+   "options": [
+    "using damaged cords",
+    "overloading sockets",
+    "cleaning while plugged in",
+    "unplugging devices before cleaning"
+   ],
+   "correctIndex": 3,
+   "back": "unplugging devices before cleaning",
+   "explanation": "Safety.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an overload?",
+   "back": "current higher than the circuit is designed to carry.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which appliance is most likely to have an earth wire?",
+   "options": [
+    "torch",
+    "remote control",
+    "battery toy",
+    "washing machine"
+   ],
+   "correctIndex": 3,
+   "back": "washing machine",
+   "explanation": "Metal casing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we connect appliances in parallel in homes?",
+   "back": "each appliance receives full mains voltage and can work independently.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “standby power”?",
+   "options": [
+    "power used when an appliance is switched off but plugged in",
+    "power used while running",
+    "power from batteries",
+    "power from solar only"
+   ],
+   "correctIndex": 0,
+   "back": "power used when an appliance is switched off but plugged in",
+   "explanation": "Standby.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Circuit breakers can be reset after tripping.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “power rating”?",
+   "options": [
+    "power the appliance uses at normal operation",
+    "time it runs",
+    "mass of the appliance",
+    "voltage it is connected to"
+   ],
+   "correctIndex": 0,
+   "back": "power the appliance uses at normal operation",
+   "explanation": "Rating.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 kW kettle runs for 30 min. Energy used is:",
+   "options": [
+    "2 kWh",
+    "0.5 kWh",
+    "0.05 kWh",
+    "30 kWh"
+   ],
+   "correctIndex": 1,
+   "back": "0.5 kWh",
+   "explanation": "1 × 0.5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kW water heater runs for 4 h. Energy used is:",
+   "options": [
+    "7 kWh",
+    "3000 kWh",
+    "12 kWh",
+    "0.75 kWh"
+   ],
+   "correctIndex": 2,
+   "back": "12 kWh",
+   "explanation": "3 × 4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fuse protects a 230 V circuit from a 15 A overload. Which fuse is suitable?",
+   "options": [
+    "no fuse",
+    "a fuse rated just above normal current",
+    "a fuse of zero rating",
+    "a fuse rated far above normal current"
+   ],
+   "correctIndex": 1,
+   "back": "a fuse rated just above normal current",
+   "explanation": "Proper rating.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which safety feature cuts supply when current to earth leaks?",
+   "options": [
+    "fuse only",
+    "resistor",
+    "transformer",
+    "residual current device"
+   ],
+   "correctIndex": 3,
+   "back": "residual current device",
+   "explanation": "RCD.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 100 W lamp on 230 V draws approximately:",
+   "options": [
+    "0.43 A",
+    "4.3 A",
+    "0.043 A",
+    "23 A"
+   ],
+   "correctIndex": 0,
+   "back": "0.43 A",
+   "explanation": "I = P/V.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plugging too many high-power appliances into one socket can overheat it.",
+   "back": "True",
+   "explanation": "Overload.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Earthing is needed only for appliances with metal casings.",
+   "back": "True",
+   "explanation": "Typically.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An appliance rated 2300 W on 230 V draws ______ A.",
+   "back": "10",
+   "explanation": "I = P/V.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are fuses placed in the live wire?",
+   "back": "to disconnect the supply when there is an overload or fault.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a live wire?",
+   "back": "the wire at mains voltage that carries current.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “short circuit hazard”?",
+   "options": [
+    "no current",
+    "low current",
+    "high voltage with no current",
+    "high current causing overheating"
+   ],
+   "correctIndex": 3,
+   "back": "high current causing overheating",
+   "explanation": "Overheat.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which appliance type is connected to mains in parallel with others?",
+   "options": [
+    "refrigerator",
+    "a torch in a series string",
+    "a single battery",
+    "a cell in series with a bulb"
+   ],
+   "correctIndex": 0,
+   "back": "refrigerator",
+   "explanation": "Parallel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric shock”?",
+   "options": [
+    "current passing through the body",
+    "a voltage drop only",
+    "a loud sound",
+    "a bright flash"
+   ],
+   "correctIndex": 0,
+   "back": "current passing through the body",
+   "explanation": "Shock definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A circuit breaker trips when the current is too high.",
+   "back": "True",
+   "explanation": "Protection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the most cost-efficient device for lighting?",
+   "options": [
+    "LED bulb",
+    "heater",
+    "toaster",
+    "filament bulb"
+   ],
+   "correctIndex": 0,
+   "back": "LED bulb",
+   "explanation": "Lower power for same light.",
+   "difficulty": "easy"
+  }
+ ]
+}

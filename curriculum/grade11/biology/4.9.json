@@ -1,0 +1,543 @@
+{
+ "summary": "Genetic disorders arise from mutations in single genes (sickle-cell anaemia, cystic fibrosis, haemophilia), chromosomal changes (Down syndrome, Turner syndrome) or multifactorial causes (heart disease, diabetes). Early diagnosis and management improve outcomes.",
+ "keyPoints": [
+  "Single-gene disorders follow Mendelian inheritance.",
+  "Chromosomal disorders result from abnormal chromosome number or structure.",
+  "Sickle-cell: HbS mutation in β-globin.",
+  "Cystic fibrosis: CFTR gene mutation."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.9 classifies genetic disorders as single-gene, chromosomal or multifactorial, with examples such as sickle-cell anaemia, cystic fibrosis, Down syndrome and diabetes."
+  },
+  {
+   "heading": "Single-gene",
+   "body": "Sickle-cell (HBB), cystic fibrosis (CFTR), haemophilia (X-linked), PKU and Huntington disease illustrate Mendelian inheritance."
+  },
+  {
+   "heading": "Chromosomal",
+   "body": "Down syndrome (trisomy 21), Turner syndrome (XO) and Klinefelter syndrome (XXY) arise from chromosome number changes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Sickle-cell anaemia is caused by a mutation in:",
+   "options": [
+    "the insulin gene",
+    "the lactase gene",
+    "the β-globin gene",
+    "the amylase gene"
+   ],
+   "correctIndex": 2,
+   "back": "the β-globin gene",
+   "explanation": "HBB.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cystic fibrosis is caused by a mutation in:",
+   "options": [
+    "the HBB gene",
+    "the TP53 gene",
+    "the SRY gene",
+    "the CFTR gene"
+   ],
+   "correctIndex": 3,
+   "back": "the CFTR gene",
+   "explanation": "CFTR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Haemophilia is usually:",
+   "options": [
+    "Y-linked",
+    "mitochondrial",
+    "X-linked recessive",
+    "autosomal dominant"
+   ],
+   "correctIndex": 2,
+   "back": "X-linked recessive",
+   "explanation": "Haemophilia.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Down syndrome is caused by:",
+   "options": [
+    "XXY",
+    "trisomy 21",
+    "trisomy 18 only",
+    "XO"
+   ],
+   "correctIndex": 1,
+   "back": "trisomy 21",
+   "explanation": "Trisomy 21.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Turner syndrome is:",
+   "options": [
+    "XYY in males",
+    "XXY in males",
+    "trisomy 21",
+    "XO in females"
+   ],
+   "correctIndex": 3,
+   "back": "XO in females",
+   "explanation": "Turner.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Huntington disease is:",
+   "options": [
+    "mitochondrial",
+    "autosomal dominant",
+    "X-linked",
+    "autosomal recessive"
+   ],
+   "correctIndex": 1,
+   "back": "autosomal dominant",
+   "explanation": "Huntington.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Phenylketonuria is:",
+   "options": [
+    "mitochondrial",
+    "autosomal recessive",
+    "autosomal dominant",
+    "X-linked dominant"
+   ],
+   "correctIndex": 1,
+   "back": "autosomal recessive",
+   "explanation": "PKU.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disorder is multifactorial?",
+   "options": [
+    "Down syndrome",
+    "type 2 diabetes",
+    "sickle cell",
+    "haemophilia"
+   ],
+   "correctIndex": 1,
+   "back": "type 2 diabetes",
+   "explanation": "Multifactorial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sickle-cell trait gives some protection against malaria.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chromosomal disorders can be detected by karyotyping.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sickle-cell anaemia is autosomal ______.",
+   "back": "recessive",
+   "explanation": "Inheritance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Cystic fibrosis causes thick ______ in the lungs.",
+   "back": "mucus",
+   "explanation": "Symptom.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why sickle-cell trait protects against malaria.",
+   "back": "HbS in carriers makes cells less favourable for Plasmodium growth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one treatment for phenylketonuria.",
+   "back": "a low-phenylalanine diet (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a single-gene disorder?",
+   "back": "disorder caused by one gene mutation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a chromosomal disorder?",
+   "back": "disorder from abnormal chromosome number or structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trisomy”?",
+   "options": [
+    "one copy",
+    "zero copies",
+    "two copies",
+    "three copies of a chromosome"
+   ],
+   "correctIndex": 3,
+   "back": "three copies of a chromosome",
+   "explanation": "Trisomy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “monosomy”?",
+   "options": [
+    "two copies",
+    "one copy of a chromosome",
+    "three copies",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "one copy of a chromosome",
+   "explanation": "Monosomy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most cases of Down syndrome come from nondisjunction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one symptom of cystic fibrosis.",
+   "back": "chronic lung infections or poor digestion (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic screening”?",
+   "options": [
+    "testing for diet only",
+    "testing for height",
+    "testing for risk of disorders",
+    "testing for colour"
+   ],
+   "correctIndex": 2,
+   "back": "testing for risk of disorders",
+   "explanation": "Screening.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Early diagnosis can improve management of genetic disorders.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “congenital disorder”?",
+   "options": [
+    "disorder present at birth",
+    "disorder from infection only",
+    "disorder acquired later",
+    "disorder from injury"
+   ],
+   "correctIndex": 0,
+   "back": "disorder present at birth",
+   "explanation": "Congenital.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is folic acid recommended in pregnancy?",
+   "back": "it reduces risk of neural tube defects.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mutation”?",
+   "options": [
+    "change in DNA sequence",
+    "change in weather",
+    "change in diet",
+    "change in colour"
+   ],
+   "correctIndex": 0,
+   "back": "change in DNA sequence",
+   "explanation": "Mutation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Not all mutations cause disease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “carrier screening”?",
+   "options": [
+    "testing for eye damage",
+    "testing healthy people for recessive alleles",
+    "testing for infections",
+    "testing for blood pressure"
+   ],
+   "correctIndex": 1,
+   "back": "testing healthy people for recessive alleles",
+   "explanation": "Carrier screening.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why might Ethiopia prioritise carrier screening for sickle-cell?",
+   "back": "sickle-cell trait is common in some populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic heterogeneity”?",
+   "options": [
+    "same gene causing many diseases",
+    "all genes identical",
+    "same disease caused by different genes",
+    "no genes"
+   ],
+   "correctIndex": 2,
+   "back": "same disease caused by different genes",
+   "explanation": "Heterogeneity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Muscular dystrophy can be X-linked.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “prenatal diagnosis”?",
+   "options": [
+    "testing at school",
+    "testing after death",
+    "testing the foetus before birth",
+    "testing the father only"
+   ],
+   "correctIndex": 2,
+   "back": "testing the foetus before birth",
+   "explanation": "Prenatal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a prenatal test.",
+   "back": "amniocentesis or chorionic villus sampling (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is amniocentesis?",
+   "back": "sampling of amniotic fluid for foetal tests.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “newborn screening”?",
+   "options": [
+    "testing plants",
+    "testing animals",
+    "testing adults",
+    "testing babies soon after birth"
+   ],
+   "correctIndex": 3,
+   "back": "testing babies soon after birth",
+   "explanation": "Newborn.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Newborn screening can detect PKU.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one benefit of early diagnosis of PKU?",
+   "back": "a special diet can prevent intellectual disability.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic disorder”?",
+   "options": [
+    "disease caused by bacteria only",
+    "disease caused by genetic change",
+    "disease caused by fire",
+    "disease caused by air"
+   ],
+   "correctIndex": 1,
+   "back": "disease caused by genetic change",
+   "explanation": "Genetic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Environmental factors can influence multifactorial disorders.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dominant negative mutation”?",
+   "options": [
+    "mutant protein disrupts normal protein",
+    "mutation with no effect",
+    "mutation that stops DNA",
+    "mutation that cures"
+   ],
+   "correctIndex": 0,
+   "back": "mutant protein disrupts normal protein",
+   "explanation": "Dominant negative.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why one copy of a dominant disease allele causes disease.",
+   "back": "the single mutant allele produces disease in heterozygotes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disease is caused by a mutation in the HBB gene?",
+   "options": [
+    "Huntington disease",
+    "Down syndrome",
+    "cystic fibrosis",
+    "sickle-cell anaemia"
+   ],
+   "correctIndex": 3,
+   "back": "sickle-cell anaemia",
+   "explanation": "HBB.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disorder is caused by a mutation in the HTT gene?",
+   "options": [
+    "sickle cell",
+    "haemophilia",
+    "PKU",
+    "Huntington disease"
+   ],
+   "correctIndex": 3,
+   "back": "Huntington disease",
+   "explanation": "HTT.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disease is linked to a defective enzyme phenylalanine hydroxylase?",
+   "options": [
+    "Turner syndrome",
+    "sickle cell",
+    "PKU",
+    "Down syndrome"
+   ],
+   "correctIndex": 2,
+   "back": "PKU",
+   "explanation": "PAH.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disorder involves missing or abnormal clotting factor VIII?",
+   "options": [
+    "Huntington disease",
+    "Turner syndrome",
+    "haemophilia A",
+    "sickle cell"
+   ],
+   "correctIndex": 2,
+   "back": "haemophilia A",
+   "explanation": "Factor VIII.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Turner syndrome affects females.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Klinefelter syndrome affects males.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Sickle-cell disease is caused by an abnormal form of ______.",
+   "back": "haemoglobin",
+   "explanation": "Protein.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one symptom of haemophilia.",
+   "back": "prolonged bleeding after injury (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a neural tube defect?",
+   "back": "a birth defect of brain or spine.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chromosome breakage”?",
+   "options": [
+    "normal division",
+    "normal translation",
+    "normal copying",
+    "structural chromosome change"
+   ],
+   "correctIndex": 3,
+   "back": "structural chromosome change",
+   "explanation": "Structural.",
+   "difficulty": "medium"
+  }
+ ]
+}

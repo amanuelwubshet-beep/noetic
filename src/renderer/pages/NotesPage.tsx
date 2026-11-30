@@ -3,8 +3,9 @@ import { NotebookPen, Plus, Search, Square, Trash2, Volume2 } from 'lucide-react
 
 import { Button } from '../components/Button'
 import { EmptyState } from '../components/Banner'
+import { CurriculumPicker, curriculumNoteBody, subtopicsOf } from '../components/CurriculumPicker'
 import { cn } from '../lib/cn'
-import type { Note } from '@shared/types'
+import type { Deck, Note } from '@shared/types'
 
 type SaveState = 'saved' | 'unsaved' | 'saving' | 'error'
 
@@ -45,6 +46,9 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
   const [notes, setNotes] = useState<Note[]>([])
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [query, setQuery] = useState('')
+  const [decks, setDecks] = useState<Deck[]>([])
+  const [pickGrade, setPickGrade] = useState<number | null>(null)
+  const [pickDeckId, setPickDeckId] = useState<string | null>(null)
   const [title, setTitle] = useState('')
   const [body, setBody] = useState('')
   const [saveState, setSaveState] = useState<SaveState>('saved')
@@ -77,7 +81,8 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
     setSpeech('playing')
     setSpeechNote('')
     try {
-      const result = await window.amex.speak(text)
+      const { voicePack } = await window.amex.getSettings()
+      const result = await window.amex.speak(text, voicePack)
       if (run === speechRun.current && !result.ok) setSpeechNote(result.message)
     } catch {
       if (run === speechRun.current) setSpeechNote('Could not start speech.')
@@ -99,8 +104,9 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
     let cancelled = false
     void (async () => {
       try {
-        const list = await window.amex.getNotes()
+        const [list, deckList] = await Promise.all([window.amex.getNotes(), window.amex.getDecks()])
         if (cancelled) return
+        setDecks(deckList)
         setNotes(list)
         const wanted = list.find((n) => n.id === initialNoteId)
         setSelectedId(wanted?.id ?? list[0]?.id ?? null)
@@ -114,6 +120,15 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
   }, [])
 
   const selected = useMemo(() => notes.find((n) => n.id === selectedId) ?? null, [notes, selectedId])
+
+  const pickedDeck = useMemo(
+    () => decks.find((d) => d.id === pickDeckId && d.grade === pickGrade) ?? null,
+    [decks, pickDeckId, pickGrade],
+  )
+  const pickedSubtopics = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    return subtopicsOf(pickedDeck).filter((u) => !q || u.name.toLowerCase().includes(q))
+  }, [pickedDeck, query])
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -174,6 +189,28 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
     draft.current = { id: selected.id, title: selected.title, body: selected.body }
   }, [selected])
 
+  /** Open the note for a curriculum sub-topic, creating it the first time. */
+  async function pickCurriculum(noteTitle: string, noteBody: string) {
+    if (timer.current !== null) await persist()
+    const existing = notes.find((n) => n.title === noteTitle)
+    if (existing) {
+      await select(existing.id)
+      return
+    }
+    setSaveState('saving')
+    try {
+      const created = await window.amex.saveNote({ id: '', title: noteTitle, body: noteBody })
+      setNotes((prev) => [created, ...prev])
+      setSelectedId(created.id)
+      setTitle(created.title)
+      setBody(created.body)
+      draft.current = { id: created.id, title: created.title, body: created.body }
+      setSaveState('saved')
+    } catch {
+      setSaveState('error')
+    }
+  }
+
   async function createNote() {
     if (timer.current !== null) await persist()
     setSaveState('saving')
@@ -217,7 +254,15 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
 
   if (notes.length === 0) {
     return (
-      <div className="mx-auto max-w-4xl px-8 py-8">
+      <div className="mx-auto max-w-4xl space-y-4 px-8 py-8">
+        <CurriculumPicker
+          decks={decks}
+          grade={pickGrade}
+          deckId={pickDeckId}
+          onGrade={setPickGrade}
+          onDeck={setPickDeckId}
+          onPick={(t, b) => void pickCurriculum(t, b)}
+        />
         <EmptyState
           icon={<NotebookPen className="h-7 w-7" />}
           title="No notes yet"
@@ -246,10 +291,21 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
         </Button>
       </header>
 
-      <div className="grid gap-5 md:grid-cols-[280px_minmax(0,1fr)]">
+      <div className="mb-4">
+        <CurriculumPicker
+          decks={decks}
+          grade={pickGrade}
+          deckId={pickDeckId}
+          onGrade={setPickGrade}
+          onDeck={setPickDeckId}
+          onPick={(t, b) => void pickCurriculum(t, b)}
+        />
+      </div>
+
+      <div className="grid gap-4 md:grid-cols-[280px_minmax(0,1fr)]">
         {/* List */}
-        <section className="card-surface flex min-h-[420px] flex-col p-3">
-          <label className="mb-3 flex items-center gap-2 rounded-2xl bg-surface px-3 py-2 shadow-clay-press dark:bg-surface-dark">
+        <section className="card-surface flex min-h-[420px] flex-col p-4">
+          <label className="mb-2 flex items-center gap-2 rounded-2xl bg-surface px-3 py-2 shadow-clay-press dark:bg-surface-dark">
             <Search className="h-4 w-4 shrink-0 text-ink-faint" />
             <input
               value={query}
@@ -259,7 +315,38 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
             />
           </label>
 
-          <ul className="max-h-[560px] flex-1 space-y-1.5 overflow-y-auto pr-0.5">
+          <ul className="max-h-[560px] flex-1 space-y-1 overflow-y-auto pr-0.5">
+            {pickedDeck ? (
+              <>
+                <li className="px-2 pb-1 pt-1 text-[11px] font-semibold uppercase tracking-wide text-ink-muted dark:text-ink-dark-muted">
+                  Grade {pickGrade} · {pickedDeck.subject ?? pickedDeck.title}
+                </li>
+                {pickedSubtopics.length === 0 && (
+                  <li className="px-2 py-6 text-center text-sm text-ink-faint">No sub-topics match.</li>
+                )}
+                {pickedSubtopics.map((u) => {
+                  const active = selected?.title === u.name
+                  return (
+                    <li key={u.subtopicKey}>
+                      <button
+                        onClick={() => void pickCurriculum(u.name, curriculumNoteBody(u))}
+                        aria-current={active ? 'true' : undefined}
+                        className={cn(
+                          'w-full rounded-2xl px-3.5 py-3 text-left transition-all duration-200 hover:-translate-y-px',
+                          active ? 'bg-brand-50 shadow-clay dark:bg-brand-500/15' : 'hover:bg-surface dark:hover:bg-surface',
+                        )}
+                      >
+                        <div className="truncate text-sm font-semibold text-ink dark:text-ink-dark">{u.name}</div>
+                        <div className="mt-1 truncate text-[12px] text-ink-muted dark:text-ink-dark-muted">
+                          {u.keyPoints[0] ?? 'Notes not written yet'}
+                        </div>
+                      </button>
+                    </li>
+                  )
+                })}
+              </>
+            ) : (
+              <>
             {visible.length === 0 && (
               <li className="px-2 py-6 text-center text-sm text-ink-faint">No notes match “{query}”.</li>
             )}
@@ -278,7 +365,7 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
                     )}
                   >
                     <div className="truncate text-sm font-semibold text-ink dark:text-ink-dark">{n.title}</div>
-                    <div className="mt-0.5 truncate text-[12px] text-ink-muted dark:text-ink-dark-muted">
+                    <div className="mt-1 truncate text-[12px] text-ink-muted dark:text-ink-dark-muted">
                       {preview(n.body)}
                     </div>
                     <div className="mt-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
@@ -288,14 +375,16 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
                 </li>
               )
             })}
+              </>
+            )}
           </ul>
         </section>
 
         {/* Editor */}
-        <section className="card-surface flex min-h-[420px] flex-col p-6">
+        <section className="card-surface flex min-h-[420px] flex-col p-5">
           {selected ? (
             <>
-              <div className="mb-4 flex items-center justify-between gap-3">
+              <div className="mb-4 flex items-center justify-between gap-2">
                 <span
                   className={cn(
                     'text-[11px] font-semibold uppercase tracking-wide',
@@ -352,7 +441,7 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
                   schedule(e.target.value, body)
                 }}
                 placeholder="Note title"
-                className="mb-3 w-full bg-transparent text-2xl font-semibold tracking-tight text-ink outline-none placeholder:text-ink-faint dark:text-ink-dark"
+                className="mb-2 w-full bg-transparent text-2xl font-semibold tracking-tight text-ink outline-none placeholder:text-ink-faint dark:text-ink-dark"
               />
 
               <textarea
@@ -370,7 +459,7 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
                   {noteFigures(body).map((f) => (
                     <figure
                       key={f.src}
-                      className="overflow-hidden rounded-2xl bg-white p-3 shadow-clay-press dark:bg-surface-dark"
+                      className="overflow-hidden rounded-2xl bg-white p-4 shadow-clay-press dark:bg-surface-dark"
                     >
                       <img src={f.src} alt={f.caption} className="w-full rounded-lg" />
                       {f.caption && (
@@ -383,7 +472,7 @@ export function NotesPage({ initialNoteId }: { initialNoteId?: string } = {}) {
                 </div>
               )}
 
-              <p className="mt-3 text-[11px] text-ink-faint dark:text-ink-dark-faint">
+              <p className="mt-2 text-[11px] text-ink-faint dark:text-ink-dark-faint">
                 Last edited {formatDate(selected.updatedAt)}
               </p>
             </>

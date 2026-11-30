@@ -1,0 +1,500 @@
+{
+ "summary": "Integration reverses differentiation: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1). Definite integrals ∫ₐᵇ f(x) dx = F(b) − F(a) give areas under curves.",
+ "keyPoints": [
+  "Indefinite: antiderivative + C.",
+  "Definite: F(b) − F(a).",
+  "∫ eˣ dx = eˣ + C; ∫1/x dx = ln|x| + C."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Integration reverses differentiation: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1. The definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F′ = f, gives the net area under the curve."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Find an antiderivative with the standard rules. 2. Add the constant C for indefinite integrals. 3. For definite integrals, evaluate F at the limits and subtract. 4. Area needs care: split where the curve crosses the axis."
+  },
+  {
+   "heading": "Worked example",
+   "body": "∫₁³ (2x + 1) dx = [x² + x]₁³ = (9 + 3) − (1 + 1) = 10."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "∫ x² dx equals:",
+   "options": [
+    "x³/3 + C",
+    "x²/2 + C",
+    "2x + C",
+    "x³ + C"
+   ],
+   "correctIndex": 0,
+   "back": "x³/3 + C",
+   "explanation": "Power rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ 3 dx equals:",
+   "options": [
+    "3x²",
+    "3 + C",
+    "0",
+    "3x + C"
+   ],
+   "correctIndex": 3,
+   "back": "3x + C",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫₀¹ 2x dx equals:",
+   "options": [
+    "1",
+    "1/2",
+    "0",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "[x²]₀¹.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ 1/x dx equals:",
+   "options": [
+    "x",
+    "1/x²",
+    "ln x only",
+    "ln|x| + C"
+   ],
+   "correctIndex": 3,
+   "back": "ln|x| + C",
+   "explanation": "Log rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Integration is the reverse of differentiation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The constant of integration appears in indefinite integrals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "∫ xⁿ dx = xⁿ⁺¹/(n+1) + ______.",
+   "back": "C",
+   "explanation": "Constant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∫₁² x dx.",
+   "back": "3/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find ∫ (2x + 1) dx.",
+   "back": "x² + x + C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an antiderivative?",
+   "back": "function whose derivative is given.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫₀² x³ dx equals:",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "[x⁴/4]₀².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "∫ eˣ dx = eˣ + C.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the area under y = 2 from x=0 to x=3.",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ cos x dx equals:",
+   "options": [
+    "−cos x",
+    "sin x + C",
+    "−sin x + C",
+    "cos x"
+   ],
+   "correctIndex": 1,
+   "back": "sin x + C",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Definite integral can be negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∫₀^π sin x dx.",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ (x + 1)² dx equals:",
+   "options": [
+    "x²+1+C",
+    "(x+1)³/3 + C",
+    "(x+1)²/2 + C",
+    "x³ + C"
+   ],
+   "correctIndex": 1,
+   "back": "(x+1)³/3 + C",
+   "explanation": "Substitution.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Area under a curve is a definite integral.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find ∫₁³ (1/x) dx.",
+   "back": "ln 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ x⁻² dx equals:",
+   "options": [
+    "ln x + C",
+    "−1/x + C",
+    "1/x + C",
+    "−2x⁻³ + C"
+   ],
+   "correctIndex": 1,
+   "back": "−1/x + C",
+   "explanation": "Power −2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Linearity: ∫(f+g) = ∫f + ∫g.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the area between y=x and the x-axis from 0 to 2.",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the fundamental theorem of calculus?",
+   "back": "definite integral equals F(b) − F(a).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ 4x³ dx equals:",
+   "options": [
+    "x⁴/4 + C",
+    "x⁴ + C",
+    "12x² + C",
+    "4x⁴ + C"
+   ],
+   "correctIndex": 1,
+   "back": "x⁴ + C",
+   "explanation": "Power.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ e^(2x) dx equals:",
+   "options": [
+    "e^x/2 + C",
+    "e^(2x)/2 + C",
+    "2e^(2x) + C",
+    "e^(2x) + C"
+   ],
+   "correctIndex": 1,
+   "back": "e^(2x)/2 + C",
+   "explanation": "Chain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫₀¹ eˣ dx equals:",
+   "options": [
+    "e²",
+    "e − 1",
+    "e",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "e − 1",
+   "explanation": "Evaluate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ sec²x dx equals:",
+   "options": [
+    "sin x",
+    "tan x + C",
+    "−cot x",
+    "sec x tan x"
+   ],
+   "correctIndex": 1,
+   "back": "tan x + C",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Definite integral of an odd function over symmetric interval is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∫ f(x) dx = F(x) + C where F′ = f.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "∫ sin x dx = −______ + C.",
+   "back": "cos x",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∫₀² (3x²+1) dx.",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the area between y=x² and the x-axis from 0 to 1.",
+   "back": "1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the area under a curve?",
+   "back": "definite integral of the function over the interval.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ 1/(2x) dx equals:",
+   "options": [
+    "(1/2)ln|x| + C",
+    "1/(2x²) + C",
+    "ln 2x + C",
+    "2 ln x + C"
+   ],
+   "correctIndex": 0,
+   "back": "(1/2)ln|x| + C",
+   "explanation": "Constant factor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "∫₁¹ f(x) dx = 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∫₁³ (2x) dx.",
+   "back": "8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Net change theorem: ∫ₐᵇ v(t) dt equals:",
+   "options": [
+    "s(b) − s(a)",
+    "v(b) − v(a)",
+    "ab",
+    "s′(b)"
+   ],
+   "correctIndex": 0,
+   "back": "s(b) − s(a)",
+   "explanation": "Displacement.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Definite integrals can represent net change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given velocity v(t) = 2t, find displacement from t=0 to t=4.",
+   "back": "16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ (x²+x) dx equals:",
+   "options": [
+    "x³/3 + x²/2 + C",
+    "x³ + x² + C",
+    "2x + 1 + C",
+    "x³/3 + x + C"
+   ],
+   "correctIndex": 0,
+   "back": "x³/3 + x²/2 + C",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∫ 0 dx = C.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the average value of f(x)=x on [0,2].",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ dx/(x+1) equals:",
+   "options": [
+    "ln(x) + C",
+    "1/(x+1)² + C",
+    "x + C",
+    "ln|x+1| + C"
+   ],
+   "correctIndex": 3,
+   "back": "ln|x+1| + C",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Integration by parts is a technique for integrals of products.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find ∫ x e^x dx by parts (give result).",
+   "back": "(x−1)e^x + C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Area between y = x and y = x² on [0,1] is:",
+   "options": [
+    "1/3",
+    "1/2",
+    "1",
+    "1/6"
+   ],
+   "correctIndex": 3,
+   "back": "1/6",
+   "explanation": "∫(x−x²).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Area is always nonnegative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Evaluate ∫₋₁¹ x³ dx.",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∫ √x dx equals:",
+   "options": [
+    "(2/3)x^{3/2} + C",
+    "x^{3/2} + C",
+    "2√x + C",
+    "(1/2)x^{−1/2} + C"
+   ],
+   "correctIndex": 0,
+   "back": "(2/3)x^{3/2} + C",
+   "explanation": "Power 1/2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Indefinite integrals are unique up to the constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

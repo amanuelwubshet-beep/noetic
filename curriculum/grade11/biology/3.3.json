@@ -1,0 +1,550 @@
+{
+ "summary": "Protein structure has four levels: primary (amino acid sequence), secondary (α-helices and β-sheets via hydrogen bonds), tertiary (3D folding from R-group interactions) and quaternary (multi-subunit assembly). Structure determines enzyme function.",
+ "keyPoints": [
+  "Primary: sequence linked by peptide bonds.",
+  "Secondary: α-helix and β-sheet stabilised by H-bonds.",
+  "Tertiary: 3D folding by disulphide bonds, hydrophobic effects, ionic bonds.",
+  "Quaternary: multiple polypeptide chains."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.3 explains the four levels of protein structure and how the 3D folded form determines enzyme and protein function."
+  },
+  {
+   "heading": "Bonds",
+   "body": "Peptide bonds form the backbone; hydrogen bonds stabilise secondary structure; disulfide, ionic and hydrophobic interactions stabilise tertiary structure."
+  },
+  {
+   "heading": "Examples",
+   "body": "Keratin (hair), collagen (connective tissue), hemoglobin (quaternary structure with four subunits)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The primary structure of a protein is:",
+   "options": [
+    "its amino acid sequence",
+    "its colour",
+    "its shape",
+    "its charge"
+   ],
+   "correctIndex": 0,
+   "back": "its amino acid sequence",
+   "explanation": "Primary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Peptide bonds link:",
+   "options": [
+    "nucleotides",
+    "sugars",
+    "lipids",
+    "amino acids"
+   ],
+   "correctIndex": 3,
+   "back": "amino acids",
+   "explanation": "Peptide.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An α-helix is an example of:",
+   "options": [
+    "primary structure",
+    "quaternary structure",
+    "secondary structure",
+    "lipid structure"
+   ],
+   "correctIndex": 2,
+   "back": "secondary structure",
+   "explanation": "Secondary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "β-sheets are held together by:",
+   "options": [
+    "hydrogen bonds",
+    "covalent bonds only",
+    "metallic bonds",
+    "ionic lattices"
+   ],
+   "correctIndex": 0,
+   "back": "hydrogen bonds",
+   "explanation": "Sheets.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tertiary structure is stabilised by:",
+   "options": [
+    "metal sea",
+    "DNA",
+    "peptide bonds only",
+    "R-group interactions"
+   ],
+   "correctIndex": 3,
+   "back": "R-group interactions",
+   "explanation": "Tertiary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Quaternary structure involves:",
+   "options": [
+    "one chain only",
+    "multiple polypeptide subunits",
+    "DNA",
+    "a lipid bilayer"
+   ],
+   "correctIndex": 1,
+   "back": "multiple polypeptide subunits",
+   "explanation": "Quaternary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hemoglobin is an example of:",
+   "options": [
+    "quaternary structure",
+    "primary structure only",
+    "sugar",
+    "lipid"
+   ],
+   "correctIndex": 0,
+   "back": "quaternary structure",
+   "explanation": "Four subunits.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Disulfide bonds link:",
+   "options": [
+    "phosphate groups",
+    "glycine residues",
+    "cysteine residues",
+    "sugar groups"
+   ],
+   "correctIndex": 2,
+   "back": "cysteine residues",
+   "explanation": "Disulfide.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protein shape determines function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All proteins have the same amino acids.",
+   "back": "False",
+   "explanation": "Proteins differ in sequence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sequence of amino acids is the ______ structure.",
+   "back": "primary",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Helical protein structure is the ______ structure.",
+   "back": "secondary",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the four levels of protein structure briefly.",
+   "back": "primary: sequence; secondary: helices and sheets; tertiary: 3D fold; quaternary: multiple chains.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does denaturation affect enzymes?",
+   "back": "it breaks bonds that maintain tertiary structure, altering the active site.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a peptide bond?",
+   "back": "covalent bond linking amino acids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an amino acid?",
+   "back": "building block of proteins with amine and carboxyl groups.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “R group”?",
+   "options": [
+    "peptide bond",
+    "the backbone",
+    "variable side chain of an amino acid",
+    "the nucleus"
+   ],
+   "correctIndex": 2,
+   "back": "variable side chain of an amino acid",
+   "explanation": "R group.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bond is strongest in primary structure?",
+   "options": [
+    "peptide bond",
+    "hydrogen bond",
+    "van der Waals",
+    "ionic bond"
+   ],
+   "correctIndex": 0,
+   "back": "peptide bond",
+   "explanation": "Covalent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrogen bonds stabilise α-helices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrophobic interaction”?",
+   "options": [
+    "peptide bond",
+    "ionic bond",
+    "polar side chains outside",
+    "nonpolar side chains clustering inside protein"
+   ],
+   "correctIndex": 3,
+   "back": "nonpolar side chains clustering inside protein",
+   "explanation": "Hydrophobic.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is protein folding important?",
+   "back": "it creates the active site and binding surfaces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “denatured protein”?",
+   "options": [
+    "protein with new peptide bonds",
+    "protein without amino acids",
+    "protein that lost its native structure",
+    "protein in DNA"
+   ],
+   "correctIndex": 2,
+   "back": "protein that lost its native structure",
+   "explanation": "Denature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Amino acids are linked by ionic bonds.",
+   "back": "False",
+   "explanation": "They are linked by peptide bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “globular protein”?",
+   "options": [
+    "long fibrous strand",
+    "compact folded protein",
+    "lipid",
+    "sugar"
+   ],
+   "correctIndex": 1,
+   "back": "compact folded protein",
+   "explanation": "Globular.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fibrous proteins like collagen have simple structures.",
+   "back": "True",
+   "explanation": "Yes, structural roles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which protein forms hair?",
+   "options": [
+    "hemoglobin",
+    "amylase",
+    "insulin",
+    "keratin"
+   ],
+   "correctIndex": 3,
+   "back": "keratin",
+   "explanation": "Keratin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one function of collagen.",
+   "back": "structural support in connective tissue (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polypeptide?",
+   "back": "a chain of amino acids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isoelectric point”?",
+   "options": [
+    "pH where a protein has no net charge",
+    "pH of blood",
+    "temperature of protein",
+    "size of protein"
+   ],
+   "correctIndex": 0,
+   "back": "pH where a protein has no net charge",
+   "explanation": "pI.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "pH can alter protein charge.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chaperone protein”?",
+   "options": [
+    "sugar",
+    "lipid",
+    "protein that helps others fold correctly",
+    "protein that breaks others"
+   ],
+   "correctIndex": 2,
+   "back": "protein that helps others fold correctly",
+   "explanation": "Chaperone.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of hydrogen bonds in DNA?",
+   "back": "hold the two strands together (base pairs).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “amino acid sequence”?",
+   "options": [
+    "colour of protein",
+    "size of protein",
+    "order of amino acids in a protein",
+    "shape of protein"
+   ],
+   "correctIndex": 2,
+   "back": "order of amino acids in a protein",
+   "explanation": "Sequence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every protein has exactly 20 amino acids.",
+   "back": "False",
+   "explanation": "Only 20 standard amino acids exist but proteins vary in length.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “glycoprotein”?",
+   "options": [
+    "protein with attached sugar",
+    "protein with attached lipid",
+    "protein with attached DNA",
+    "protein with attached metal only"
+   ],
+   "correctIndex": 0,
+   "back": "protein with attached sugar",
+   "explanation": "Glycoprotein.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one protein with quaternary structure.",
+   "back": "hemoglobin or ATP synthase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a protein subunit?",
+   "back": "a single polypeptide within a larger protein.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conformational change”?",
+   "options": [
+    "change in mass",
+    "change in protein shape",
+    "change in colour",
+    "change in volume"
+   ],
+   "correctIndex": 1,
+   "back": "change in protein shape",
+   "explanation": "Conformation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conformational changes can switch enzymes on or off.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bond holds the primary sequence together?",
+   "options": [
+    "ionic bond",
+    "peptide bond",
+    "van der Waals",
+    "hydrogen bond"
+   ],
+   "correctIndex": 1,
+   "back": "peptide bond",
+   "explanation": "Primary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bond stabilises the β-pleated sheet?",
+   "options": [
+    "ionic bonds only",
+    "disulfide bonds only",
+    "hydrogen bonds between backbone atoms",
+    "hydrophobic bonds only"
+   ],
+   "correctIndex": 2,
+   "back": "hydrogen bonds between backbone atoms",
+   "explanation": "β-sheet.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which amino acid has a sulfur-containing side chain?",
+   "options": [
+    "cysteine",
+    "serine",
+    "alanine",
+    "glycine"
+   ],
+   "correctIndex": 0,
+   "back": "cysteine",
+   "explanation": "Cysteine.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which amino acid is the simplest?",
+   "options": [
+    "glycine",
+    "lysine",
+    "cysteine",
+    "valine"
+   ],
+   "correctIndex": 0,
+   "back": "glycine",
+   "explanation": "Glycine.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which amino acid is positively charged at neutral pH?",
+   "options": [
+    "aspartate",
+    "glutamate",
+    "glycine",
+    "lysine"
+   ],
+   "correctIndex": 3,
+   "back": "lysine",
+   "explanation": "Lysine.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Proteins with polar side chains are often on the outside of globular proteins.",
+   "back": "True",
+   "explanation": "Solubility.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protein folding can be disrupted by heat.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ______ structure of a protein describes its 3D folding.",
+   "back": "tertiary",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the function of hemoglobin’s quaternary structure?",
+   "back": "it allows cooperative oxygen binding among subunits.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cooperative binding?",
+   "back": "binding at one site increases affinity at others.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “domain”?",
+   "options": [
+    "a membrane",
+    "structural unit within a protein",
+    "a nucleus",
+    "a whole cell"
+   ],
+   "correctIndex": 1,
+   "back": "structural unit within a protein",
+   "explanation": "Domain.",
+   "difficulty": "medium"
+  }
+ ]
+}

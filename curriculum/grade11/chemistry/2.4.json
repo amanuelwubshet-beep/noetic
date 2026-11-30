@@ -1,0 +1,536 @@
+{
+ "summary": "Metals consist of cations in a sea of delocalised electrons. This metallic bonding explains conductivity, malleability, ductility and lustre.",
+ "keyPoints": [
+  "Electron-sea model: delocalised electrons bind positive ions.",
+  "Metals conduct electricity and heat.",
+  "Malleable (can be hammered) and ductile (can be drawn into wires).",
+  "Alloys mix metals to change properties."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.4 introduces metallic bonding through the electron-sea model and explains conductivity, malleability, ductility and lustre; alloys are examined."
+  },
+  {
+   "heading": "Electron sea",
+   "body": "Metal atoms lose their valence electrons which become delocalised, forming a lattice of cations surrounded by a mobile electron sea."
+  },
+  {
+   "heading": "Alloys",
+   "body": "Mixing metals (brass, steel, bronze) changes properties: alloys are usually harder and less ductile than pure metals."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In metallic bonding, electrons are:",
+   "options": [
+    "delocalised over the metal",
+    "absent",
+    "fixed to one atom",
+    "shared in pairs only"
+   ],
+   "correctIndex": 0,
+   "back": "delocalised over the metal",
+   "explanation": "Electron sea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Metals conduct electricity because:",
+   "options": [
+    "they are gases",
+    "electrons are absent",
+    "ions are fixed",
+    "delocalised electrons move freely"
+   ],
+   "correctIndex": 3,
+   "back": "delocalised electrons move freely",
+   "explanation": "Conductivity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Malleability means:",
+   "options": [
+    "can be drawn into wires",
+    "can be hammered into sheets",
+    "can dissolve",
+    "can conduct"
+   ],
+   "correctIndex": 1,
+   "back": "can be hammered into sheets",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ductility means:",
+   "options": [
+    "can be hammered",
+    "can be drawn into wires",
+    "brittle",
+    "soluble"
+   ],
+   "correctIndex": 1,
+   "back": "can be drawn into wires",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Alloys are:",
+   "options": [
+    "mixtures of metals or metals with other elements",
+    "pure elements",
+    "ionic salts",
+    "gases"
+   ],
+   "correctIndex": 0,
+   "back": "mixtures of metals or metals with other elements",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Brass is an alloy of:",
+   "options": [
+    "copper and zinc",
+    "tin and lead",
+    "gold and silver",
+    "iron and carbon"
+   ],
+   "correctIndex": 0,
+   "back": "copper and zinc",
+   "explanation": "Brass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Steel is an alloy of:",
+   "options": [
+    "copper and zinc",
+    "tin and copper",
+    "iron and carbon",
+    "aluminium and magnesium"
+   ],
+   "correctIndex": 2,
+   "back": "iron and carbon",
+   "explanation": "Steel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Metals are lustrous because:",
+   "options": [
+    "delocalised electrons reflect light",
+    "they are ionic",
+    "they are gases",
+    "they are liquids"
+   ],
+   "correctIndex": 0,
+   "back": "delocalised electrons reflect light",
+   "explanation": "Reflection.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The electron-sea model describes:",
+   "options": [
+    "ionic lattice only",
+    "metallic bonding",
+    "hydrogen bonding",
+    "covalent sharing"
+   ],
+   "correctIndex": 1,
+   "back": "metallic bonding",
+   "explanation": "Model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property does NOT typically describe metals?",
+   "options": [
+    "malleability",
+    "brittle in all forms",
+    "lustre",
+    "conductivity"
+   ],
+   "correctIndex": 1,
+   "back": "brittle in all forms",
+   "explanation": "Most metals malleable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals conduct heat well.",
+   "back": "True",
+   "explanation": "Free electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metal cations sit in a sea of delocalised electrons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alloys usually have different properties from their pure metals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Metallic bonds involve delocalised ______.",
+   "back": "electrons",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Pure gold is a soft metal, so it is often mixed to form ______.",
+   "back": "alloys",
+   "explanation": "Hardening.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Copper is ______ and used in wires.",
+   "back": "ductile",
+   "explanation": "Property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why metals can be bent without breaking.",
+   "back": "layers of cations slide past each other while electrons stay delocalised.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is an alloy harder than a pure metal?",
+   "back": "different atom sizes disrupt layer sliding.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name an alloy and its uses.",
+   "back": "stainless steel for cutlery and kitchen equipment (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is metallic bonding?",
+   "back": "attraction between metal cations and delocalised electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alloy?",
+   "back": "a mixture of a metal with other elements.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is lustre?",
+   "back": "shiny appearance of metals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “delocalised electron”?",
+   "options": [
+    "electron fixed in a shell",
+    "neutron",
+    "electron not bound to one atom",
+    "proton"
+   ],
+   "correctIndex": 2,
+   "back": "electron not bound to one atom",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which metal is most ductile among common ones?",
+   "options": [
+    "iron",
+    "zinc",
+    "gold",
+    "lead"
+   ],
+   "correctIndex": 2,
+   "back": "gold",
+   "explanation": "Gold ductile.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mercury is a metal that is liquid at room temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cation lattice”?",
+   "options": [
+    "negative ion array",
+    "molecule array",
+    "regular array of positive metal ions",
+    "gas cloud"
+   ],
+   "correctIndex": 2,
+   "back": "regular array of positive metal ions",
+   "explanation": "Lattice.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do metals have high melting points generally?",
+   "back": "strong metallic bonds hold the lattice together.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conductivity”?",
+   "options": [
+    "ability to rust",
+    "ability to melt",
+    "ability to carry electric current",
+    "ability to dissolve"
+   ],
+   "correctIndex": 2,
+   "back": "ability to carry electric current",
+   "explanation": "Conductivity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals are poor conductors of heat.",
+   "back": "False",
+   "explanation": "Metals are good conductors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which metal is used for aluminium foil?",
+   "options": [
+    "lead",
+    "iron",
+    "aluminium",
+    "tin"
+   ],
+   "correctIndex": 2,
+   "back": "aluminium",
+   "explanation": "Al foil.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is copper used in electrical wiring?",
+   "back": "high conductivity and ductility.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metallic lustre”?",
+   "options": [
+    "shiny reflection of light",
+    "dullness",
+    "transparency",
+    "colour change"
+   ],
+   "correctIndex": 0,
+   "back": "shiny reflection of light",
+   "explanation": "Lustre.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals have low electronegativity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alloy strength”?",
+   "options": [
+    "increased hardness from mixed atom sizes",
+    "decrease in hardness",
+    "fully ionic",
+    "loss of conductivity"
+   ],
+   "correctIndex": 0,
+   "back": "increased hardness from mixed atom sizes",
+   "explanation": "Alloy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason metals are used in construction.",
+   "back": "strength and malleability (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metallic character”?",
+   "options": [
+    "tendency to share electrons",
+    "tendency to be a gas",
+    "tendency to lose electrons",
+    "tendency to gain electrons"
+   ],
+   "correctIndex": 2,
+   "back": "tendency to lose electrons",
+   "explanation": "Metallic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sodium is a metal that is soft and can be cut with a knife.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is malleable?",
+   "back": "can be shaped by hammering.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a metallic compound with bonding?",
+   "options": [
+    "carbon dioxide",
+    "methane",
+    "water",
+    "bronze"
+   ],
+   "correctIndex": 3,
+   "back": "bronze",
+   "explanation": "Alloy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of delocalised electrons in conduction?",
+   "back": "they move through the lattice carrying charge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metal ion”?",
+   "options": [
+    "positively charged metal atom",
+    "neutral metal molecule",
+    "free electron",
+    "negatively charged metal atom"
+   ],
+   "correctIndex": 0,
+   "back": "positively charged metal atom",
+   "explanation": "Cation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals form covalent bonds with each other.",
+   "back": "False",
+   "explanation": "They form metallic bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “ductility” in a wire-drawing process?",
+   "options": [
+    "wire drawn without breaking",
+    "wire melted",
+    "wire burned",
+    "wire painted"
+   ],
+   "correctIndex": 0,
+   "back": "wire drawn without breaking",
+   "explanation": "Ductile.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why metals are shiny.",
+   "back": "free electrons absorb and re-emit light across visible wavelengths.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which metal property is due to delocalised electrons reflecting light?",
+   "options": [
+    "lustre",
+    "malleability",
+    "hardness",
+    "solubility"
+   ],
+   "correctIndex": 0,
+   "back": "lustre",
+   "explanation": "Lustre.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Copper is used in wires mainly because it is:",
+   "options": [
+    "brittle and soluble",
+    "gaseous",
+    "ductile and conductive",
+    "ionic and soft"
+   ],
+   "correctIndex": 2,
+   "back": "ductile and conductive",
+   "explanation": "Wires.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alloys can have higher hardness than their parent metals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metallic bonds are directional like covalent bonds.",
+   "back": "False",
+   "explanation": "They are non-directional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Steel is an alloy of iron and ______.",
+   "back": "carbon",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one metal that is very malleable.",
+   "back": "gold or aluminium (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

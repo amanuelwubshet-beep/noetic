@@ -1,0 +1,558 @@
+{
+ "summary": "The nucleus contains protons and neutrons. The atomic number Z counts protons; mass number A = Z + N. Isotopes have the same Z but different N. Binding energy holds the nucleus together; the strong nuclear force binds nucleons, and the weak nuclear force governs some decays.",
+ "keyPoints": [
+  "A = Z + N.",
+  "Isotopes share Z, differ in N.",
+  "Binding energy holds nucleons together.",
+  "Strong force is attractive and short range; weak force governs beta decay."
+ ],
+ "details": [
+  {
+   "heading": "Structure of the nucleus",
+   "body": "The nucleus contains protons and neutrons, which together are called nucleons. The number of protons Z is the atomic number; the total number of nucleons A is the mass number. The number of neutrons is N = A − Z. Isotopes of an element have the same Z but different N. Nuclei are about 10⁻¹⁵ m across, far smaller than atoms."
+  },
+  {
+   "heading": "Nuclear forces and binding energy",
+   "body": "The strong nuclear force holds nucleons together at very short range. Protons repel each other electrostatically, so the strong force must overcome that repulsion. The binding energy is the energy needed to split a nucleus into its nucleons. The mass of a nucleus is less than the sum of its nucleons’ masses; the difference corresponds to binding energy through E = mc²."
+  },
+  {
+   "heading": "Notation",
+   "body": "A nucleus is written as ᴬ_ZX, for example ²³⁸₉₂U. The symbol X is the element name, Z is the number of protons and A is the mass number. This notation is used in nuclear reactions to track charge and nucleon number."
+  },
+  {
+   "heading": "Worked example: neutrons in a nucleus",
+   "body": "For carbon-14, A = 14 and Z = 6. The number of neutrons is N = 14 − 6 = 8."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse mass number with atomic mass. The mass number is an integer count of nucleons, while the atomic mass is a measured quantity that is not an integer. Also remember that Z identifies the element."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The nucleus contains:",
+   "options": [
+    "electrons and neutrons only",
+    "electrons only",
+    "photons",
+    "protons and neutrons"
+   ],
+   "correctIndex": 3,
+   "back": "protons and neutrons",
+   "explanation": "Nucleons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The atomic number Z equals the number of:",
+   "options": [
+    "protons",
+    "neutrons",
+    "nucleons only",
+    "electrons only"
+   ],
+   "correctIndex": 0,
+   "back": "protons",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mass number A is:",
+   "options": [
+    "electrons only",
+    "protons plus neutrons",
+    "protons only",
+    "neutrons only"
+   ],
+   "correctIndex": 1,
+   "back": "protons plus neutrons",
+   "explanation": "A = Z + N.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Isotopes of an element differ in:",
+   "options": [
+    "chemical symbol",
+    "number of neutrons",
+    "atomic number",
+    "number of protons"
+   ],
+   "correctIndex": 1,
+   "back": "number of neutrons",
+   "explanation": "Same Z.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Binding energy is:",
+   "options": [
+    "energy of light",
+    "energy needed to separate a nucleus into its nucleons",
+    "energy of an electron",
+    "heat of melting"
+   ],
+   "correctIndex": 1,
+   "back": "energy needed to separate a nucleus into its nucleons",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The strong nuclear force:",
+   "options": [
+    "repels all nucleons",
+    "binds protons and neutrons together",
+    "is gravity",
+    "acts only on electrons"
+   ],
+   "correctIndex": 1,
+   "back": "binds protons and neutrons together",
+   "explanation": "Strong.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The weak nuclear force is responsible for:",
+   "options": [
+    "holding electrons to nuclei",
+    "some types of radioactive decay",
+    "gravity",
+    "magnetism"
+   ],
+   "correctIndex": 1,
+   "back": "some types of radioactive decay",
+   "explanation": "Beta decay.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The nucleus of hydrogen-1 contains:",
+   "options": [
+    "one neutron only",
+    "one proton and no neutrons",
+    "two protons",
+    "one electron"
+   ],
+   "correctIndex": 1,
+   "back": "one proton and no neutrons",
+   "explanation": "H-1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon-14 has how many neutrons?",
+   "options": [
+    "8",
+    "14",
+    "6",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "8",
+   "explanation": "14 − 6 = 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The nucleus is about how big compared with the atom?",
+   "options": [
+    "equal in size",
+    "much larger",
+    "much smaller",
+    "the same mass only"
+   ],
+   "correctIndex": 2,
+   "back": "much smaller",
+   "explanation": "Tiny nucleus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protons and neutrons are both nucleons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons are inside the nucleus.",
+   "back": "False",
+   "explanation": "They orbit outside.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Isotopes of an element have different chemical properties.",
+   "back": "False",
+   "explanation": "Chemistry depends on electrons, which are the same.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The number of neutrons equals mass number minus ______ number.",
+   "back": "atomic",
+   "explanation": "N = A − Z.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Binding energy holds the ______ together.",
+   "back": "nucleus",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The strong nuclear force acts between ______.",
+   "back": "nucleons",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the number of neutrons in uranium-238 with Z = 92.",
+   "back": "146.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a nucleus with many protons need more neutrons to be stable?",
+   "back": "extra neutrons add strong-force attraction to offset proton repulsion.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define an isotope with an example.",
+   "back": "atoms of the same element with different neutron numbers, e.g. carbon-12 and carbon-14.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nucleon?",
+   "back": "a proton or neutron.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the atomic number?",
+   "back": "the number of protons in a nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the mass number?",
+   "back": "the total number of protons and neutrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear force”?",
+   "options": [
+    "force of friction",
+    "force of magnetism",
+    "force that pushes electrons out",
+    "force that holds nucleons together"
+   ],
+   "correctIndex": 3,
+   "back": "force that holds nucleons together",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle has the smallest mass?",
+   "options": [
+    "electron",
+    "nucleus",
+    "neutron",
+    "proton"
+   ],
+   "correctIndex": 0,
+   "back": "electron",
+   "explanation": "Electron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The nucleus has a positive charge.",
+   "back": "True",
+   "explanation": "From protons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which nucleus is the largest?",
+   "options": [
+    "lithium-7",
+    "helium-4",
+    "uranium-238",
+    "hydrogen-1"
+   ],
+   "correctIndex": 2,
+   "back": "uranium-238",
+   "explanation": "Most nucleons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What holds an electron to the nucleus?",
+   "back": "electromagnetic attraction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Binding energy per nucleon tends to be largest for:",
+   "options": [
+    "helium only",
+    "uranium only",
+    "hydrogen",
+    "medium-mass nuclei (around iron)"
+   ],
+   "correctIndex": 3,
+   "back": "medium-mass nuclei (around iron)",
+   "explanation": "Peak near iron.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Helium-4 has two protons and two neutrons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “weak force”?",
+   "options": [
+    "magnetic force",
+    "force holding atoms together",
+    "long-range force like gravity",
+    "short-range force responsible for beta decay"
+   ],
+   "correctIndex": 3,
+   "back": "short-range force responsible for beta decay",
+   "explanation": "Weak force.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an isotope?",
+   "back": "same element with different neutron number.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mass defect”?",
+   "options": [
+    "mass lost in a chemical reaction",
+    "sum of electron masses",
+    "mass of an atom’s orbit",
+    "difference between sum of nucleon masses and nucleus mass"
+   ],
+   "correctIndex": 3,
+   "back": "difference between sum of nucleon masses and nucleus mass",
+   "explanation": "Binding energy from mass defect.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason nuclei are dense.",
+   "back": "nucleons are packed tightly within a very small volume.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has atomic number 1?",
+   "options": [
+    "lithium",
+    "carbon",
+    "hydrogen",
+    "helium"
+   ],
+   "correctIndex": 2,
+   "back": "hydrogen",
+   "explanation": "Z = 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changing the number of neutrons changes the element.",
+   "back": "False",
+   "explanation": "Changing protons changes the element.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the nucleon number?",
+   "back": "the mass number A.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear stability”?",
+   "options": [
+    "random arrangement",
+    "repulsion of protons only",
+    "absence of nucleons",
+    "balance of forces that keeps a nucleus together"
+   ],
+   "correctIndex": 3,
+   "back": "balance of forces that keeps a nucleus together",
+   "explanation": "Stability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the symbol ²³⁵₉₂U tell you?",
+   "back": "mass number 235, atomic number 92 (protons 92, neutrons 143).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strong nuclear force is stronger than electromagnetic force at short range.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nucleus size”?",
+   "options": [
+    "about 10⁻¹⁵ m",
+    "about 1 m",
+    "about 10⁻¹⁰ m",
+    "about 1 km"
+   ],
+   "correctIndex": 0,
+   "back": "about 10⁻¹⁵ m",
+   "explanation": "Femtometres.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon-12 has how many protons?",
+   "options": [
+    "14",
+    "6",
+    "8",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Z = 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Helium-4 has how many neutrons?",
+   "options": [
+    "4",
+    "1",
+    "6",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "4 − 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle carries a positive charge in the nucleus?",
+   "options": [
+    "photon",
+    "electron",
+    "neutron",
+    "proton"
+   ],
+   "correctIndex": 3,
+   "back": "proton",
+   "explanation": "Proton.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An atom with 6 protons and 8 neutrons has mass number:",
+   "options": [
+    "2",
+    "6",
+    "14",
+    "8"
+   ],
+   "correctIndex": 2,
+   "back": "14",
+   "explanation": "6+8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which term describes atoms of the same element with different neutron numbers?",
+   "options": [
+    "isobars only",
+    "isotopes",
+    "ions",
+    "molecules"
+   ],
+   "correctIndex": 1,
+   "back": "isotopes",
+   "explanation": "Isotopes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The nuclear radius is roughly proportional to:",
+   "options": [
+    "the cube root of mass number",
+    "the atomic number only",
+    "the square of mass number",
+    "the mass number"
+   ],
+   "correctIndex": 0,
+   "back": "the cube root of mass number",
+   "explanation": "R ∝ A^(1/3).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Neutrons have no electric charge.",
+   "back": "True",
+   "explanation": "Neutral.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protons and neutrons have nearly equal masses.",
+   "back": "True",
+   "explanation": "About the same.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define mass number.",
+   "back": "the total number of protons and neutrons in a nucleus.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the nuclear force?",
+   "back": "the force that binds nucleons together.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

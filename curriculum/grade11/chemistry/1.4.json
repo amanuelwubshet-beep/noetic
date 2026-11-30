@@ -1,0 +1,543 @@
+{
+ "summary": "The nucleus contains protons (positive) and neutrons (neutral). The atomic number Z is the number of protons; the mass number A = Z + N. Isotopes share Z and differ in A; relative atomic mass is the weighted average of isotopic masses.",
+ "keyPoints": [
+  "Proton: charge +1, mass ≈ 1 u. Neutron: charge 0, mass ≈ 1 u. Electron: charge −1, mass ≈ 1/1836 u.",
+  "A = Z + N.",
+  "Relative atomic mass = Σ(abundance × isotope mass).",
+  "Isotopes: same Z, different N."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.4 explains the make-up of the nucleus: protons, neutrons, mass number, atomic number, isotopes and relative atomic mass."
+  },
+  {
+   "heading": "Subatomic particles",
+   "body": "Proton: charge +1, mass about 1 u. Neutron: no charge, mass about 1 u. Electron: charge −1, mass about 1/1836 u, located outside the nucleus."
+  },
+  {
+   "heading": "Relative atomic mass",
+   "body": "The relative atomic mass of an element is the average of its isotopic masses weighted by natural abundance; chlorine’s value of 35.5 arises from Cl-35 and Cl-37."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The atomic number of an element is the number of:",
+   "options": [
+    "nucleons",
+    "neutrons",
+    "protons",
+    "electrons only"
+   ],
+   "correctIndex": 2,
+   "back": "protons",
+   "explanation": "Z.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mass number equals:",
+   "options": [
+    "protons plus neutrons",
+    "protons plus electrons",
+    "electrons plus neutrons",
+    "neutrons only"
+   ],
+   "correctIndex": 0,
+   "back": "protons plus neutrons",
+   "explanation": "A = Z + N.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An atom with 11 protons and 12 neutrons has mass number:",
+   "options": [
+    "1",
+    "11",
+    "23",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "23",
+   "explanation": "11+12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The charge of a neutron is:",
+   "options": [
+    "+2",
+    "zero",
+    "−1",
+    "+1"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "Neutral.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An electron has a mass about:",
+   "options": [
+    "1/1836 of a proton",
+    "1000 times a proton",
+    "twice a proton",
+    "equal to a proton"
+   ],
+   "correctIndex": 0,
+   "back": "1/1836 of a proton",
+   "explanation": "Electron mass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Relative atomic mass is:",
+   "options": [
+    "number of electrons",
+    "mass of the most common isotope only",
+    "sum of protons",
+    "weighted average of isotope masses"
+   ],
+   "correctIndex": 3,
+   "back": "weighted average of isotope masses",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chlorine has isotopes of mass 35 (75%) and 37 (25%). Its relative atomic mass is about:",
+   "options": [
+    "35.5",
+    "36",
+    "35",
+    "37"
+   ],
+   "correctIndex": 0,
+   "back": "35.5",
+   "explanation": "0.75×35 + 0.25×37 = 35.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair are isotopes?",
+   "options": [
+    "sodium-23 and neon-23",
+    "carbon-12 and nitrogen-14",
+    "carbon-12 and carbon-14",
+    "oxygen-16 and fluorine-19"
+   ],
+   "correctIndex": 2,
+   "back": "carbon-12 and carbon-14",
+   "explanation": "Same Z.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of neutrons in carbon-14 is:",
+   "options": [
+    "6",
+    "14",
+    "8",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "14−6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The nucleus is:",
+   "options": [
+    "made of electrons",
+    "positive and very dense",
+    "neutral and empty",
+    "negative and light"
+   ],
+   "correctIndex": 1,
+   "back": "positive and very dense",
+   "explanation": "Structure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protons and neutrons are nucleons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All atoms of an element have the same mass number.",
+   "back": "False",
+   "explanation": "Isotopes differ in mass number.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons contribute significantly to mass.",
+   "back": "False",
+   "explanation": "Electrons contribute very little mass.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An element is defined by its number of ______.",
+   "back": "protons",
+   "explanation": "Atomic number.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Isotopes differ in the number of ______.",
+   "back": "neutrons",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Relative atomic mass is measured on the ______ scale.",
+   "back": "carbon-12",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the number of neutrons in ²³⁵U with Z = 92.",
+   "back": "143.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the relative atomic mass of boron given B-10 (20%) and B-11 (80%).",
+   "back": "10.8 (0.2×10 + 0.8×11).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between mass number and atomic mass?",
+   "back": "mass number is an integer count of nucleons; atomic mass is a weighted average.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a proton?",
+   "back": "positively charged particle in the nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a neutron?",
+   "back": "neutral particle in the nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an isotope?",
+   "back": "atoms of the same element with different neutron numbers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unified atomic mass unit”?",
+   "options": [
+    "mass of a proton",
+    "1/12 of the mass of a carbon-12 atom",
+    "mass of an electron",
+    "mass of a gram"
+   ],
+   "correctIndex": 1,
+   "back": "1/12 of the mass of a carbon-12 atom",
+   "explanation": "u.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has Z = 8?",
+   "options": [
+    "nitrogen",
+    "oxygen",
+    "carbon",
+    "neon"
+   ],
+   "correctIndex": 1,
+   "back": "oxygen",
+   "explanation": "Oxygen.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has A = 20 and Z = 10?",
+   "options": [
+    "fluorine-20",
+    "neon-20",
+    "sodium-20",
+    "oxygen-20"
+   ],
+   "correctIndex": 1,
+   "back": "neon-20",
+   "explanation": "Ne has Z = 10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactive isotopes are unstable.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a nuclide?",
+   "options": [
+    "a compound",
+    "a specific nucleus defined by Z and A",
+    "a solution",
+    "a molecule"
+   ],
+   "correctIndex": 1,
+   "back": "a specific nucleus defined by Z and A",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the symbol for an atom with Z = 6 and A = 13.",
+   "back": "¹³₆C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of electrons in a neutral atom equals:",
+   "options": [
+    "the isotopes",
+    "the number of protons",
+    "the number of neutrons",
+    "the mass number"
+   ],
+   "correctIndex": 1,
+   "back": "the number of protons",
+   "explanation": "Neutral.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ions have a different number of electrons from protons.",
+   "back": "True",
+   "explanation": "Charge imbalance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nuclide?",
+   "back": "a specific nucleus with given numbers of protons and neutrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “atomic mass unit”?",
+   "options": [
+    "one proton mass",
+    "one twelfth of a carbon-12 atom",
+    "one electron",
+    "one gram"
+   ],
+   "correctIndex": 1,
+   "back": "one twelfth of a carbon-12 atom",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the mass of an electron usually neglected?",
+   "back": "it is very small compared with the proton and neutron.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which particle contributes most to atomic mass?",
+   "options": [
+    "nucleons",
+    "photons",
+    "electrons",
+    "ions"
+   ],
+   "correctIndex": 0,
+   "back": "nucleons",
+   "explanation": "Nucleons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Isotopes have identical chemical properties.",
+   "back": "True",
+   "explanation": "Electron arrangement same.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the symbol for an isotope of hydrogen with one neutron?",
+   "options": [
+    "⁴H",
+    "¹H",
+    "²H (deuterium)",
+    "³H only"
+   ],
+   "correctIndex": 2,
+   "back": "²H (deuterium)",
+   "explanation": "Deuterium.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain “weighted average”.",
+   "back": "average where each value is multiplied by its abundance fraction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “abundance”?",
+   "options": [
+    "percentage of an isotope in nature",
+    "mass of one atom",
+    "number of electrons",
+    "charge of nucleus"
+   ],
+   "correctIndex": 0,
+   "back": "percentage of an isotope in nature",
+   "explanation": "Natural abundance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The neutron number can be calculated from A and Z.",
+   "back": "True",
+   "explanation": "N = A − Z.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The symbol for atomic number is ______.",
+   "back": "Z",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear charge”?",
+   "options": [
+    "number of protons times elementary charge",
+    "number of isotopes",
+    "number of neutrons",
+    "mass number"
+   ],
+   "correctIndex": 0,
+   "back": "number of protons times elementary charge",
+   "explanation": "Q = +Ze.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which isotope has 6 protons and 7 neutrons?",
+   "options": [
+    "carbon-13",
+    "carbon-12",
+    "boron-13",
+    "nitrogen-13"
+   ],
+   "correctIndex": 0,
+   "back": "carbon-13",
+   "explanation": "A=13.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the mass number of an atom with 17 protons and 18 neutrons?",
+   "options": [
+    "18",
+    "35",
+    "1",
+    "17"
+   ],
+   "correctIndex": 1,
+   "back": "35",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The nucleus of an oxygen-18 atom has how many neutrons?",
+   "options": [
+    "10",
+    "18",
+    "26",
+    "8"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "18−8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons are located in the nucleus.",
+   "back": "False",
+   "explanation": "They are outside.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protons have a positive charge equal in magnitude to electrons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Relative atomic mass is based on carbon-______ as reference.",
+   "back": "12",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the atomic mass of chlorine not a whole number?",
+   "back": "it is an average of isotopes weighted by abundance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the number of electrons in Cl⁻?",
+   "options": [
+    "17",
+    "16",
+    "35",
+    "18"
+   ],
+   "correctIndex": 3,
+   "back": "18",
+   "explanation": "Gains 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cation?",
+   "back": "a positively charged ion.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

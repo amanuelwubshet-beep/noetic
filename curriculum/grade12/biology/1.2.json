@@ -1,0 +1,514 @@
+{
+ "summary": "Food and nutrition security: availability, access, utilisation and stability of food. Biological tools such as improved crop varieties, fortification and food safety improve nutrition.",
+ "keyPoints": [
+  "Food security has four pillars: availability, access, utilisation, stability.",
+  "Malnutrition includes undernutrition and micronutrient deficiency.",
+  "Biotechnology and good agricultural practice increase yields."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Food security has four pillars: availability, access, utilisation and stability. Malnutrition includes undernutrition (kwashiorkor, marasmus) and micronutrient deficiency (vitamin A causes night blindness; iodine deficiency causes goitre; iron deficiency causes anaemia)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify which pillar is weak. 2. Link the deficiency to the nutrient and its body function. 3. Suggest an intervention: biofortified crops, iodised salt, supplements, food safety or better storage."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A child with swollen legs and low body weight on a diet low in protein has signs of kwashiorkor. Intervention: protein-rich foods such as legumes, milk and eggs, with medical care."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The four pillars of food security include all EXCEPT:",
+   "options": [
+    "colour of food",
+    "stability",
+    "access",
+    "availability"
+   ],
+   "correctIndex": 0,
+   "back": "colour of food",
+   "explanation": "Pillars.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Kwashiorkor is caused mainly by:",
+   "options": [
+    "iodine deficiency",
+    "iron overload",
+    "vitamin C deficiency",
+    "protein deficiency"
+   ],
+   "correctIndex": 3,
+   "back": "protein deficiency",
+   "explanation": "Protein.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Goitre is linked to a deficiency of:",
+   "options": [
+    "iron",
+    "calcium",
+    "iodine",
+    "vitamin A"
+   ],
+   "correctIndex": 2,
+   "back": "iodine",
+   "explanation": "Thyroid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Night blindness is caused by lack of:",
+   "options": [
+    "vitamin C",
+    "vitamin D",
+    "vitamin A",
+    "vitamin K"
+   ],
+   "correctIndex": 2,
+   "back": "vitamin A",
+   "explanation": "Vitamin A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Scurvy is caused by deficiency of:",
+   "options": [
+    "vitamin C",
+    "vitamin B1",
+    "vitamin D",
+    "vitamin A"
+   ],
+   "correctIndex": 0,
+   "back": "vitamin C",
+   "explanation": "Ascorbic acid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Food security exists when all people have physical and economic access to food.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Iodised salt helps prevent iodine deficiency disorders.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vitamin ______ deficiency causes rickets in children.",
+   "back": "D",
+   "explanation": "Bone health.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the four pillars of food security.",
+   "back": "availability, access, utilisation, stability.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does iron deficiency affect the body?",
+   "back": "causes anaemia and reduced oxygen transport.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is malnutrition?",
+   "back": "condition from deficient or excessive nutrient intake.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crop was improved to provide more vitamin A?",
+   "options": [
+    "maize",
+    "wheat",
+    "sorghum",
+    "golden rice"
+   ],
+   "correctIndex": 3,
+   "back": "golden rice",
+   "explanation": "Biofortification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biofortification increases nutrient content in crops.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one method to improve food utilisation.",
+   "back": "education on balanced diet and sanitation (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which nutrient is needed for building muscle?",
+   "options": [
+    "fat only",
+    "protein",
+    "water only",
+    "fibre"
+   ],
+   "correctIndex": 1,
+   "back": "protein",
+   "explanation": "Body building.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Food fortification adds micronutrients to staple foods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is food safety part of nutrition security?",
+   "back": "to prevent contamination and foodborne disease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which organism is a common cause of food spoilage?",
+   "options": [
+    "only plants",
+    "bacteria and moulds",
+    "only viruses",
+    "none"
+   ],
+   "correctIndex": 1,
+   "back": "bacteria and moulds",
+   "explanation": "Spoilage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pasteurisation kills many pathogenic microbes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one way to reduce post-harvest losses.",
+   "back": "proper storage and drying (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes stability in food security?",
+   "options": [
+    "one-time harvest",
+    "consistent access over time",
+    "high price only",
+    "single meal"
+   ],
+   "correctIndex": 1,
+   "back": "consistent access over time",
+   "explanation": "Stability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Drought can threaten food stability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the link between diet diversity and micronutrient status.",
+   "back": "varied diets supply more vitamins and minerals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vitamin B12 is mainly obtained from:",
+   "options": [
+    "animal products",
+    "only fruit",
+    "cellulose",
+    "starch"
+   ],
+   "correctIndex": 0,
+   "back": "animal products",
+   "explanation": "Source.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vegetarians may need supplements for vitamin B12.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how biotechnology helps food security.",
+   "back": "develops high-yield, pest-resistant and nutritious crops (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a sign of protein-energy malnutrition?",
+   "options": [
+    "oedema and wasting",
+    "high blood pressure",
+    "bright eyes",
+    "acne only"
+   ],
+   "correctIndex": 0,
+   "back": "oedema and wasting",
+   "explanation": "Signs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Breastfeeding supports infant nutrition.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a balanced diet?",
+   "back": "a diet with all nutrients in appropriate amounts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which micronutrient is essential for thyroid hormone?",
+   "options": [
+    "iodine",
+    "iron",
+    "zinc",
+    "copper"
+   ],
+   "correctIndex": 0,
+   "back": "iodine",
+   "explanation": "Iodine.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Zinc deficiency can impair growth.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one food source of iron.",
+   "back": "red meat or legumes (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor most affects access to food?",
+   "options": [
+    "shape of plate",
+    "income",
+    "colour of food",
+    "time of meal"
+   ],
+   "correctIndex": 1,
+   "back": "income",
+   "explanation": "Economics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Food aid can help during emergencies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why community gardens support food security.",
+   "back": "increase local food availability and diet variety.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a food-borne disease?",
+   "options": [
+    "malaria only",
+    "cholera",
+    "HIV only",
+    "tuberculosis only"
+   ],
+   "correctIndex": 1,
+   "back": "cholera",
+   "explanation": "Cholera.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hand washing reduces spread of food-borne pathogens.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one nutritional role of dietary fibre.",
+   "back": "aids digestion and bowel regularity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “utilisation” in food security?",
+   "options": [
+    "income of families",
+    "body’s ability to absorb nutrients",
+    "crop yield only",
+    "transport distance"
+   ],
+   "correctIndex": 1,
+   "back": "body’s ability to absorb nutrients",
+   "explanation": "Utilisation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Clean water is important for nutrient utilisation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a sustainable way to improve household nutrition.",
+   "back": "home gardening with diverse vegetables (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vitamin deficiency causes beriberi?",
+   "options": [
+    "C",
+    "B1 (thiamine)",
+    "D",
+    "K"
+   ],
+   "correctIndex": 1,
+   "back": "B1 (thiamine)",
+   "explanation": "Thiamine.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which mineral is important for bone strength?",
+   "options": [
+    "iodine",
+    "fluoride only",
+    "calcium",
+    "selenium"
+   ],
+   "correctIndex": 2,
+   "back": "calcium",
+   "explanation": "Bones.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Marasmus results mainly from:",
+   "options": [
+    "iron excess",
+    "total energy deficiency",
+    "vitamin D excess",
+    "sodium overload"
+   ],
+   "correctIndex": 1,
+   "back": "total energy deficiency",
+   "explanation": "Energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which food group provides most energy?",
+   "options": [
+    "carbohydrates and fats",
+    "water",
+    "minerals only",
+    "vitamins only"
+   ],
+   "correctIndex": 0,
+   "back": "carbohydrates and fats",
+   "explanation": "Energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vitamin A is fat-soluble.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Excess intake of vitamins is always harmless.",
+   "back": "False",
+   "explanation": "Some can be toxic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one food source of vitamin A.",
+   "back": "carrots or liver (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is breast milk important for infants?",
+   "back": "provides nutrients and antibodies.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes food security?",
+   "options": [
+    "luxury consumption",
+    "fast food only",
+    "daily feast",
+    "reliable access to sufficient nutritious food"
+   ],
+   "correctIndex": 3,
+   "back": "reliable access to sufficient nutritious food",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  }
+ ]
+}

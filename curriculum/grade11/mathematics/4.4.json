@@ -1,0 +1,514 @@
+{
+ "summary": "Properties of determinants: det(AB) = det(A)det(B); det(Aᵀ) = det(A); swapping rows changes sign; multiplying a row by k multiplies det by k; a row of zeros or two equal rows give det 0.",
+ "keyPoints": [
+  "det(AB) = det A · det B.",
+  "det(Aᵀ) = det A.",
+  "det(kA) = kⁿ det A for n×n."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Properties of determinants: swapping two rows changes the sign; a row of zeros gives zero; a repeated row gives zero; multiplying a row by k multiplies the determinant by k; adding a multiple of one row to another leaves it unchanged; det(AB) = det A · det B; det(Aᵀ) = det A."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Use row operations that keep the determinant unchanged (adding a multiple of a row) to create zeros, then expand. Track sign changes from row swaps and scale factors from multiplications."
+  },
+  {
+   "heading": "Worked example",
+   "body": "If det [[a, b], [c, d]] = 5, then det [[c, d], [a, b]] = −5 (rows swapped). Also det [[2a, 2b], [c, d]] = 10."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "If det A = 2 and det B = 3, det(AB) equals:",
+   "options": [
+    "1",
+    "6",
+    "5",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "Product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If det A = 4, det(Aᵀ) equals:",
+   "options": [
+    "16",
+    "−4",
+    "1/4",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "Transpose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If det A = 2 for 2×2 A, det(3A) equals:",
+   "options": [
+    "18",
+    "6",
+    "9",
+    "12"
+   ],
+   "correctIndex": 0,
+   "back": "18",
+   "explanation": "3²·2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Swapping two rows changes det by:",
+   "options": [
+    "no change",
+    "a sign change",
+    "zero",
+    "doubling"
+   ],
+   "correctIndex": 1,
+   "back": "a sign change",
+   "explanation": "Sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If two rows are equal, det equals:",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "−1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Dependent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(A+B) = det A + det B in general.",
+   "back": "False",
+   "explanation": "Not true in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(AB) = det(BA).",
+   "back": "True",
+   "explanation": "Yes, both equal det A det B.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "det(Aᵀ) = det ______.",
+   "back": "A",
+   "explanation": "Property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given det A = 5, find det(A²).",
+   "back": "25.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If det A = −3 for 3×3 A, find det(2A).",
+   "back": "−24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a multiplicative property of determinants?",
+   "back": "det(AB) = det A det B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det(A⁻¹) equals:",
+   "options": [
+    "1/det(A)",
+    "−det A",
+    "0",
+    "det A"
+   ],
+   "correctIndex": 0,
+   "back": "1/det(A)",
+   "explanation": "Inverse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(A⁻¹) = 1/det(A) for invertible A.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det(A⁻¹) if det A = 1/4.",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Multiplying a row by 5 multiplies det by:",
+   "options": [
+    "25",
+    "5",
+    "1/5",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Linear in rows.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a multiple of one row to another keeps det unchanged.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why det(kA) ≠ k det(A) for 2×2.",
+   "back": "det(kA) = k² det A.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If det A = 0, then:",
+   "options": [
+    "A = I",
+    "A is invertible",
+    "A is diagonal",
+    "A is singular"
+   ],
+   "correctIndex": 3,
+   "back": "A is singular",
+   "explanation": "Singular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A row of zeros makes det zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det of a matrix with two rows proportional, e.g. rows (1,2) and (2,4).",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det(I) = 1 implies det(I⁻¹) equals:",
+   "options": [
+    "0",
+    "−1",
+    "2",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(ABC) = det A det B det C.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If det A = 2 and det B = −3, find det(AB⁻¹).",
+   "back": "2 / (−3) = −2/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is linearity in each row?",
+   "options": [
+    "adding rows adds dets",
+    "transpose doubles",
+    "scaling a row multiplies det",
+    "swapping rows adds"
+   ],
+   "correctIndex": 2,
+   "back": "scaling a row multiplies det",
+   "explanation": "Multilinear.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "det is additive over rows (det(A+B) ≠ det A + det B) for entries.",
+   "back": "True",
+   "explanation": "Only for one row differing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is multilinearity?",
+   "back": "linear in each row separately.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "det(A) = 3 and A is 3×3. det(2A) equals:",
+   "options": [
+    "12",
+    "3",
+    "24",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "24",
+   "explanation": "2³·3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(AB) = det(A)·det(B) holds for square matrices of equal size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If det A = 3 and det B = 5, det(A²B) equals:",
+   "options": [
+    "25",
+    "45",
+    "30",
+    "15"
+   ],
+   "correctIndex": 1,
+   "back": "45",
+   "explanation": "9·5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If det(A)= −2, det(−A) for 3×3 equals:",
+   "options": [
+    "−8",
+    "4",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "(−1)³(−2)=2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "det(A⁻¹) when det A = −4 equals:",
+   "options": [
+    "4",
+    "1/4",
+    "−4",
+    "−1/4"
+   ],
+   "correctIndex": 3,
+   "back": "−1/4",
+   "explanation": "Reciprocal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If A is singular, det(AB) = 0 for any B.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If det A = 2, find det(4A) for 3×3 A.",
+   "back": "128.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A matrix with two identical columns has determinant:",
+   "options": [
+    "1",
+    "−1",
+    "0",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Dependent columns.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exchanging two columns changes the sign of the determinant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to det when a row is multiplied by −1?",
+   "back": "the determinant changes sign.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If det A = 10 for 2×2 A, det(Aᵀ A) equals:",
+   "options": [
+    "20",
+    "100",
+    "10",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "100",
+   "explanation": "det(Aᵀ)det(A)=100.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(A+I) = det A + 1 in general.",
+   "back": "False",
+   "explanation": "Not in general.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute det(2I₃).",
+   "back": "8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The determinant of the product of three matrices is:",
+   "options": [
+    "determinant of sum",
+    "zero",
+    "sum of determinants",
+    "product of determinants"
+   ],
+   "correctIndex": 3,
+   "back": "product of determinants",
+   "explanation": "Multiplicative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "det(AB) ≠ det(BA) in general.",
+   "back": "False",
+   "explanation": "They are equal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find det(A) if A⁻¹ has determinant 1/7.",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det(kI₂) equals:",
+   "options": [
+    "2k",
+    "1",
+    "k",
+    "k²"
+   ],
+   "correctIndex": 3,
+   "back": "k²",
+   "explanation": "Scalar.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "det is invariant under adding multiples of rows.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is det(A⁻¹ B) if det A = 2, det B = 6?",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property relates to swapping rows?",
+   "options": [
+    "no effect",
+    "sign change",
+    "doubling",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "sign change",
+   "explanation": "Swap.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Determinant scaling with k applies per row.",
+   "back": "True",
+   "explanation": "Linearity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If det(M)=5 for 2×2 M, what is det(M³)?",
+   "back": "125.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "det is zero for matrices with:",
+   "options": [
+    "independent rows",
+    "integer entries",
+    "linearly dependent rows",
+    "positive entries"
+   ],
+   "correctIndex": 2,
+   "back": "linearly dependent rows",
+   "explanation": "Dependence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Determinants are used to test linear independence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

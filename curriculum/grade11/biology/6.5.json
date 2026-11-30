@@ -1,0 +1,529 @@
+{
+ "summary": "Human activities degrade the environment: climate change and global warming (greenhouse gases), ozone depletion (CFCs), acid rain (SO₂ and NOₓ), biodiversity loss, toxic bioaccumulation and resource depletion. Reducing emissions and protecting ecosystems are key responses.",
+ "keyPoints": [
+  "Greenhouse gases trap heat: CO₂, CH₄, N₂O.",
+  "CFCs deplete ozone; UV increases.",
+  "Acid rain harms forests and lakes.",
+  "Bioaccumulation concentrates toxins up food chains."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.5 explains human impacts on the environment: climate change, global warming, ozone depletion, acid rain, biodiversity loss, bioaccumulation and resource depletion."
+  },
+  {
+   "heading": "Atmosphere",
+   "body": "Greenhouse gases trap heat; CFCs break down ozone; SO₂ and NOₓ form acid rain."
+  },
+  {
+   "heading": "Ecosystems",
+   "body": "Bioaccumulation concentrates toxins up the food chain; biodiversity loss and eutrophication damage ecosystems."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Global warming is mainly caused by:",
+   "options": [
+    "greenhouse gas emissions",
+    "ozone depletion only",
+    "acid rain only",
+    "sunlight only"
+   ],
+   "correctIndex": 0,
+   "back": "greenhouse gas emissions",
+   "explanation": "GHG.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main greenhouse gas from fossil fuel burning is:",
+   "options": [
+    "neon",
+    "helium",
+    "carbon dioxide",
+    "argon"
+   ],
+   "correctIndex": 2,
+   "back": "carbon dioxide",
+   "explanation": "CO₂.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ozone depletion is caused by:",
+   "options": [
+    "nitrogen only",
+    "oxygen gas",
+    "CFCs",
+    "CO₂ only"
+   ],
+   "correctIndex": 2,
+   "back": "CFCs",
+   "explanation": "CFCs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acid rain is caused by:",
+   "options": [
+    "argon",
+    "sulfur dioxide and nitrogen oxides",
+    "carbon monoxide only",
+    "helium"
+   ],
+   "correctIndex": 1,
+   "back": "sulfur dioxide and nitrogen oxides",
+   "explanation": "Acid rain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bioaccumulation means:",
+   "options": [
+    "toxins disappear",
+    "toxins move down food chain only",
+    "toxins concentrate in organisms up the food chain",
+    "toxins become food"
+   ],
+   "correctIndex": 2,
+   "back": "toxins concentrate in organisms up the food chain",
+   "explanation": "Bioaccumulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biodiversity loss is caused by:",
+   "options": [
+    "protecting habitats",
+    "habitat destruction",
+    "recycling",
+    "planting trees"
+   ],
+   "correctIndex": 1,
+   "back": "habitat destruction",
+   "explanation": "Loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Resource depletion results from:",
+   "options": [
+    "overuse of resources",
+    "conservation",
+    "recycling",
+    "renewal of resources"
+   ],
+   "correctIndex": 0,
+   "back": "overuse of resources",
+   "explanation": "Depletion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Global warming can cause sea level rise.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ozone depletion increases UV reaching Earth’s surface.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acid rain can damage forests and lakes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Excess greenhouse gases cause ______ warming.",
+   "back": "global",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The layer that absorbs UV radiation is the ______ layer.",
+   "back": "ozone",
+   "explanation": "Layer.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how bioaccumulation affects top predators.",
+   "back": "toxins like mercury or DDT accumulate, harming predators’ health.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one measure to reduce greenhouse gas emissions.",
+   "back": "use renewable energy or improve energy efficiency (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a CFC?",
+   "back": "chlorofluorocarbon, a gas that depletes ozone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is acid rain?",
+   "back": "precipitation with low pH caused by pollutants.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “climate change”?",
+   "options": [
+    "short storm",
+    "seasonal breeze",
+    "long-term shift in climate patterns",
+    "daily weather change"
+   ],
+   "correctIndex": 2,
+   "back": "long-term shift in climate patterns",
+   "explanation": "Climate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Climate change affects ecosystems and species distribution.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “carbon footprint”?",
+   "options": [
+    "total greenhouse emissions caused by an activity",
+    "shape of carbon",
+    "colour of soot",
+    "weight of a foot"
+   ],
+   "correctIndex": 0,
+   "back": "total greenhouse emissions caused by an activity",
+   "explanation": "Footprint.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one way to reduce a personal carbon footprint.",
+   "back": "use public transport or save energy (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “deforestation impact”?",
+   "options": [
+    "cleaner rivers only",
+    "rise in biodiversity",
+    "loss of carbon sinks and habitat",
+    "increase in forests"
+   ],
+   "correctIndex": 2,
+   "back": "loss of carbon sinks and habitat",
+   "explanation": "Deforestation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Forests act as carbon sinks.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “eutrophication”?",
+   "options": [
+    "dry lakes",
+    "excess nutrients causing algal blooms",
+    "clear water",
+    "no algae"
+   ],
+   "correctIndex": 1,
+   "back": "excess nutrients causing algal blooms",
+   "explanation": "Eutrophication.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What causes eutrophication in lakes?",
+   "back": "fertiliser runoff or sewage (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mercury poisoning”?",
+   "options": [
+    "vitamin deficiency",
+    "bone growth",
+    "benefit of mercury",
+    "toxic effect of mercury on organisms"
+   ],
+   "correctIndex": 3,
+   "back": "toxic effect of mercury on organisms",
+   "explanation": "Mercury.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mercury can bioaccumulate in fish.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “species extinction”?",
+   "options": [
+    "species migration",
+    "species reproduction",
+    "loss of a species forever",
+    "species growth"
+   ],
+   "correctIndex": 2,
+   "back": "loss of a species forever",
+   "explanation": "Extinction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one cause of species extinction.",
+   "back": "habitat loss, pollution, invasive species (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an extinction rate?",
+   "back": "rate at which species disappear.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “habitat destruction”?",
+   "options": [
+    "removal of natural habitats",
+    "protecting habitats",
+    "restoring habitats",
+    "creating habitats"
+   ],
+   "correctIndex": 0,
+   "back": "removal of natural habitats",
+   "explanation": "Destruction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Human activity is the main driver of current biodiversity loss.",
+   "back": "True",
+   "explanation": "Widely accepted.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Paris Agreement”?",
+   "options": [
+    "international climate treaty",
+    "sports rule",
+    "trade rule",
+    "fishing rule"
+   ],
+   "correctIndex": 0,
+   "back": "international climate treaty",
+   "explanation": "Paris.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is international cooperation needed for climate change?",
+   "back": "because greenhouse gases affect the whole atmosphere.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sea level rise?",
+   "back": "increase in ocean level due to warming and melting ice.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ocean acidification”?",
+   "options": [
+    "decrease in ocean pH due to CO₂ absorption",
+    "drying of oceans",
+    "freezing of oceans",
+    "increase in ocean pH"
+   ],
+   "correctIndex": 0,
+   "back": "decrease in ocean pH due to CO₂ absorption",
+   "explanation": "Acidification.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ocean acidification harms shell-forming organisms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one group of organisms affected by ocean acidification.",
+   "back": "corals or molluscs (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gas is a major contributor to global warming from agriculture?",
+   "options": [
+    "helium",
+    "methane",
+    "neon",
+    "argon"
+   ],
+   "correctIndex": 1,
+   "back": "methane",
+   "explanation": "Methane.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gas is produced by burning coal and contributes to acid rain?",
+   "options": [
+    "argon",
+    "neon",
+    "helium",
+    "sulfur dioxide"
+   ],
+   "correctIndex": 3,
+   "back": "sulfur dioxide",
+   "explanation": "SO2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “albedo”?",
+   "options": [
+    "size of atom",
+    "speed of wind",
+    "reflectivity of a surface",
+    "mass of planet"
+   ],
+   "correctIndex": 2,
+   "back": "reflectivity of a surface",
+   "explanation": "Albedo.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “greenhouse effect”?",
+   "options": [
+    "sea effect",
+    "trapping of heat by gases",
+    "cooling by clouds only",
+    "wind effect"
+   ],
+   "correctIndex": 1,
+   "back": "trapping of heat by gases",
+   "explanation": "Greenhouse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The greenhouse effect is necessary for life on Earth.",
+   "back": "True",
+   "explanation": "It keeps Earth warm enough.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ozone depletion has been reduced by international agreements.",
+   "back": "True",
+   "explanation": "Montreal Protocol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "International agreement to phase out CFCs is the ______ Protocol.",
+   "back": "Montreal",
+   "explanation": "Agreement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one human activity that increases methane.",
+   "back": "rice cultivation or livestock (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is bioaccumulation?",
+   "back": "concentration of a toxin in organisms over time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biomagnification”?",
+   "options": [
+    "removal of toxins",
+    "increase of toxin concentration up food chain",
+    "no change",
+    "decrease up food chain"
+   ],
+   "correctIndex": 1,
+   "back": "increase of toxin concentration up food chain",
+   "explanation": "Biomagnification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mercury can biomagnify in predatory fish.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acidification of lakes”?",
+   "options": [
+    "raising pH",
+    "boiling water",
+    "lowering pH due to acid rain",
+    "freezing lakes"
+   ],
+   "correctIndex": 2,
+   "back": "lowering pH due to acid rain",
+   "explanation": "Acid lakes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one effect of acid rain on forests.",
+   "back": "damaged leaves and soils (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

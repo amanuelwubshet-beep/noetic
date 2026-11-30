@@ -1,0 +1,547 @@
+{
+ "summary": "Motion graphs show how position, velocity and acceleration change with time. The slope of a displacement–time graph is velocity; the slope of a velocity–time graph is acceleration; the area under a velocity–time graph is displacement.",
+ "keyPoints": [
+  "Slope of s–t graph = velocity.",
+  "Slope of v–t graph = acceleration.",
+  "Area under v–t graph = displacement.",
+  "Straight line on v–t graph = uniform acceleration."
+ ],
+ "details": [
+  {
+   "heading": "Velocity–time graphs",
+   "body": "A velocity–time graph shows velocity on the vertical axis and time on the horizontal axis. The slope of the graph is the acceleration, and the area between the graph and the time axis is the displacement. For uniform acceleration, the graph is a straight line. A horizontal line means zero acceleration. A line sloping upward means positive acceleration, and a line sloping downward means negative acceleration.\n\nWhen the graph crosses the time axis, the body changes direction. The displacement is the signed area: area above the axis counts as positive and area below counts as negative."
+  },
+  {
+   "heading": "Displacement–time graphs",
+   "body": "A displacement–time graph shows position against time. Its slope is velocity. A straight line gives constant velocity. A curved line gives changing velocity. For uniform acceleration the displacement–time graph is a parabola. The steepness of the curve at any instant equals the instantaneous velocity at that instant."
+  },
+  {
+   "heading": "Worked example: reading a graph",
+   "body": "A velocity–time graph starts at 0 m/s, rises linearly to 10 m/s at t = 5 s, stays at 10 m/s until t = 9 s, and then falls linearly to 0 at t = 12 s. The acceleration in the first part is 10/5 = 2 m/s². The displacement in the first part is the triangle area ½ × 5 × 10 = 25 m. The middle part is a rectangle of area 10 × 4 = 40 m. The final part is a triangle ½ × 3 × 10 = 15 m. The total displacement is 80 m."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students mix up the slope and the area on the two graphs. On a velocity–time graph, the slope gives acceleration and the area gives displacement. On a displacement–time graph, the slope gives velocity. Always read the axis labels before reading values."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "On a displacement–time graph, the slope gives:",
+   "options": [
+    "velocity",
+    "acceleration",
+    "mass",
+    "force"
+   ],
+   "correctIndex": 0,
+   "back": "velocity",
+   "explanation": "Slope of s–t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "On a velocity–time graph, the slope gives:",
+   "options": [
+    "mass",
+    "displacement",
+    "force",
+    "acceleration"
+   ],
+   "correctIndex": 3,
+   "back": "acceleration",
+   "explanation": "Slope of v–t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The area under a velocity–time graph gives:",
+   "options": [
+    "acceleration",
+    "mass",
+    "power",
+    "displacement"
+   ],
+   "correctIndex": 3,
+   "back": "displacement",
+   "explanation": "Area under v–t.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A horizontal line on a displacement–time graph means:",
+   "options": [
+    "the object is at rest",
+    "zero time",
+    "constant acceleration",
+    "increasing velocity"
+   ],
+   "correctIndex": 0,
+   "back": "the object is at rest",
+   "explanation": "No change in position.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A straight sloping line on a velocity–time graph shows:",
+   "options": [
+    "uniform acceleration",
+    "zero acceleration",
+    "changing acceleration",
+    "uniform velocity only"
+   ],
+   "correctIndex": 0,
+   "back": "uniform acceleration",
+   "explanation": "Constant slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A horizontal line on a velocity–time graph means:",
+   "options": [
+    "increasing acceleration",
+    "constant velocity (zero acceleration)",
+    "zero displacement",
+    "zero velocity"
+   ],
+   "correctIndex": 1,
+   "back": "constant velocity (zero acceleration)",
+   "explanation": "Zero slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A curved displacement–time graph indicates:",
+   "options": [
+    "constant mass",
+    "constant velocity",
+    "zero displacement",
+    "changing velocity"
+   ],
+   "correctIndex": 3,
+   "back": "changing velocity",
+   "explanation": "Changing slope.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moves at 4 m/s for 3 s on a v–t graph. Its displacement is:",
+   "options": [
+    "12 m",
+    "4 m",
+    "7 m",
+    "1.33 m"
+   ],
+   "correctIndex": 0,
+   "back": "12 m",
+   "explanation": "Area = 4×3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A velocity–time graph rises from 0 to 10 m/s in 5 s. Acceleration is:",
+   "options": [
+    "0.5 m/s²",
+    "2 m/s²",
+    "5 m/s²",
+    "10 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "2 m/s²",
+   "explanation": "Slope = 10/5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of slope of a velocity–time graph is:",
+   "options": [
+    "s",
+    "m/s",
+    "m",
+    "m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "m/s²",
+   "explanation": "Velocity over time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The slope of a position–time graph gives velocity.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Area under an acceleration–time graph gives velocity change.",
+   "back": "True",
+   "explanation": "Area = change in velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A downward-sloping v–t line means negative acceleration.",
+   "back": "True",
+   "explanation": "Slope negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The slope of a velocity–time graph is the ______.",
+   "back": "acceleration",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The area under a v–t graph gives ______.",
+   "back": "displacement",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A straight line on an s–t graph means constant ______.",
+   "back": "velocity",
+   "explanation": "Constant slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the velocity–time graph of a ball thrown up and falling back (ignore air resistance).",
+   "back": "a straight line with negative slope (constant downward acceleration), crossing zero velocity at the top.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to find displacement from a v–t graph.",
+   "back": "find the area under the graph between the two times.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A v–t graph is a horizontal line at 6 m/s from t=0 to t=4 s. Find the displacement.",
+   "back": "24 m.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an s–t graph?",
+   "back": "a graph of displacement against time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a v–t graph?",
+   "back": "a graph of velocity against time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an a–t graph?",
+   "back": "a graph of acceleration against time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which graph would show a stationary object?",
+   "options": [
+    "a sloping line on an s–t graph",
+    "a vertical line on a v–t graph",
+    "a curve on a v–t graph",
+    "a horizontal line on an s–t graph"
+   ],
+   "correctIndex": 3,
+   "back": "a horizontal line on an s–t graph",
+   "explanation": "Stationary means not changing position.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A steeper slope on an s–t graph means:",
+   "options": [
+    "negative mass",
+    "smaller velocity",
+    "zero velocity",
+    "greater velocity"
+   ],
+   "correctIndex": 3,
+   "back": "greater velocity",
+   "explanation": "Larger slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area below the time axis on a v–t graph represents negative displacement.",
+   "back": "True",
+   "explanation": "Negative velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An acceleration–time graph horizontal at 3 m/s² means:",
+   "options": [
+    "velocity zero",
+    "uniform acceleration of 3 m/s²",
+    "zero acceleration",
+    "displacement zero"
+   ],
+   "correctIndex": 1,
+   "back": "uniform acceleration of 3 m/s²",
+   "explanation": "Constant a.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the area under an a–t graph represent?",
+   "back": "change in velocity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gradient”?",
+   "options": [
+    "area under a curve",
+    "energy",
+    "mass",
+    "slope of a line"
+   ],
+   "correctIndex": 3,
+   "back": "slope of a line",
+   "explanation": "Gradient is slope.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A v–t graph can show deceleration as a downward slope.",
+   "back": "True",
+   "explanation": "Negative slope.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A car’s v–t graph curves upward. Its acceleration is:",
+   "options": [
+    "constant",
+    "increasing",
+    "zero",
+    "decreasing"
+   ],
+   "correctIndex": 1,
+   "back": "increasing",
+   "explanation": "Slope increasing.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the gradient of a line?",
+   "back": "the change in y divided by change in x.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A v–t graph shows 0 at t = 0 rising to 8 m/s at t = 4 s. Displacement during this is:",
+   "options": [
+    "16 m",
+    "2 m",
+    "32 m",
+    "8 m"
+   ],
+   "correctIndex": 0,
+   "back": "16 m",
+   "explanation": "Triangle area = ½×4×8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “area under a graph”?",
+   "options": [
+    "the colour",
+    "the region enclosed between the curve and the axis",
+    "the height of the graph",
+    "the width only"
+   ],
+   "correctIndex": 1,
+   "back": "the region enclosed between the curve and the axis",
+   "explanation": "Area definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement can be found from an s–t graph by reading the value at a time.",
+   "back": "True",
+   "explanation": "Position at that time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a zero slope on a v–t graph mean?",
+   "back": "zero acceleration (constant velocity).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is uniform velocity?",
+   "back": "constant velocity with no acceleration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is the y-axis of a v–t graph?",
+   "options": [
+    "acceleration",
+    "distance",
+    "velocity",
+    "time"
+   ],
+   "correctIndex": 2,
+   "back": "velocity",
+   "explanation": "Velocity on y.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is the x-axis of most motion graphs?",
+   "options": [
+    "force",
+    "velocity",
+    "time",
+    "mass"
+   ],
+   "correctIndex": 2,
+   "back": "time",
+   "explanation": "Time on x.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Motion graphs can be used to compare two objects.",
+   "back": "True",
+   "explanation": "Compare slopes or areas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the motion shown by a straight line with positive slope on an s–t graph.",
+   "back": "uniform velocity in the positive direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object is at 5 m at t=0 and 15 m at t=5 s on an s–t graph. Its velocity is:",
+   "options": [
+    "5 m/s",
+    "3 m/s",
+    "10 m/s",
+    "2 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "2 m/s",
+   "explanation": "Slope = 10/5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A curved v–t graph that is concave down means:",
+   "options": [
+    "zero displacement",
+    "acceleration increasing",
+    "acceleration decreasing",
+    "zero acceleration"
+   ],
+   "correctIndex": 2,
+   "back": "acceleration decreasing",
+   "explanation": "Shape reasoning.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "fillblank",
+   "front": "Velocity–time graphs with constant slope indicate ______ acceleration.",
+   "back": "uniform",
+   "explanation": "Constant slope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the slope of an s–t graph?",
+   "back": "velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A v–t graph with a line below the axis shows:",
+   "options": [
+    "negative velocity",
+    "undefined velocity",
+    "positive velocity",
+    "zero velocity"
+   ],
+   "correctIndex": 0,
+   "back": "negative velocity",
+   "explanation": "Below axis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphs must be labelled with units to be useful.",
+   "back": "True",
+   "explanation": "Units matter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are motion graphs helpful?",
+   "back": "they show relationships between quantities visually.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A v–t graph line passes through (0,0) and (4 s, 12 m/s). The acceleration is:",
+   "options": [
+    "12 m/s²",
+    "0.33 m/s²",
+    "48 m/s²",
+    "3 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "3 m/s²",
+   "explanation": "Slope = 12/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moves at constant velocity 5 m/s for 10 s. Its displacement is:",
+   "options": [
+    "50 m",
+    "500 m",
+    "15 m",
+    "2 m"
+   ],
+   "correctIndex": 0,
+   "back": "50 m",
+   "explanation": "Velocity × time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The area under a v–t graph below the axis counts as negative displacement.",
+   "back": "True",
+   "explanation": "Velocity negative there.",
+   "difficulty": "easy"
+  }
+ ]
+}

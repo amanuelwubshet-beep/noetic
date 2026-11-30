@@ -1,0 +1,513 @@
+{
+ "summary": "A minor Mᵢⱼ is the determinant of the submatrix obtained by deleting row i and column j. The cofactor Cᵢⱼ = (−1)^(i+j) Mᵢⱼ.",
+ "keyPoints": [
+  "Minor: delete row i and column j.",
+  "Cofactor sign pattern: + − + / − + −."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The minor M_ij of an element a_ij is the determinant of the matrix left after deleting row i and column j. The cofactor C_ij = (−1)^(i+j) M_ij, which gives the sign pattern of checkerboard signs."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Delete row i and column j. 2. Compute the determinant of the remaining matrix to get the minor. 3. Multiply by (−1) raised to i + j to get the cofactor."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For A = [[1, 2], [3, 4]], the minor of a₁₁ is 4 and the cofactor is C₁₁ = (+1)·4 = 4. The minor of a₁₂ is 3 and the cofactor is C₁₂ = (−1)·3 = −3."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The minor M₁₁ of [[1,2],[3,4]] is:",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Delete row 1 col 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The minor M₁₂ of [[1,2],[3,4]] is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Delete row 1 col 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cofactor C₁₂ of [[1,2],[3,4]] is:",
+   "options": [
+    "3",
+    "−3",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 1,
+   "back": "−3",
+   "explanation": "(−1)^3·3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sign of cofactor (2,2) in a 3×3 matrix is:",
+   "options": [
+    "0",
+    "depends",
+    "−",
+    "+"
+   ],
+   "correctIndex": 3,
+   "back": "+",
+   "explanation": "(−1)^4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The sign of cofactor (1,2) is:",
+   "options": [
+    "−",
+    "+",
+    "none",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−",
+   "explanation": "(−1)^3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactors alternate in sign in a checkerboard pattern.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The minor is obtained by deleting row i and column ______.",
+   "back": "j",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the minor M₂₁ of [[2,5],[3,7]].",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find C₂₂ of [[2,5],[3,7]].",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cofactor?",
+   "back": "signed minor.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For a 3×3 matrix, a minor is a:",
+   "options": [
+    "scalar",
+    "1×1 entry",
+    "2×2 determinant",
+    "3×3 determinant"
+   ],
+   "correctIndex": 2,
+   "back": "2×2 determinant",
+   "explanation": "Minor size.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A minor of a 2×2 matrix is a number.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find M₁₁ of [[1,0,2],[3,4,5],[6,7,8]].",
+   "back": "4·8 − 5·7 = −3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C₁₁ of [[1,0,2],[3,4,5],[6,7,8]] equals:",
+   "options": [
+    "−3",
+    "4",
+    "3",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "−3",
+   "explanation": "Sign +.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactor expansion along any row gives the determinant.",
+   "back": "True",
+   "explanation": "Laplace.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find M₃₃ of [[2,1,0],[1,2,1],[0,1,2]].",
+   "back": "4 − 1 = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cofactor sign for position (3,3) is:",
+   "options": [
+    "+",
+    "undefined",
+    "0",
+    "−"
+   ],
+   "correctIndex": 0,
+   "back": "+",
+   "explanation": "(−1)^6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Minors are defined only for square matrices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find C₃₁ for [[2,1,0],[1,2,1],[0,1,2]].",
+   "back": "(−1)^4 · (1·1 − 0·2) = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “submatrix”?",
+   "options": [
+    "matrix left after deleting row and column",
+    "matrix with more rows",
+    "identity matrix",
+    "transpose"
+   ],
+   "correctIndex": 0,
+   "back": "matrix left after deleting row and column",
+   "explanation": "Submatrix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactors of a matrix form the cofactor matrix.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the minor M₁₃ of [[1,2,3],[4,5,6],[7,8,9]]?",
+   "back": "4·8 − 5·7 = −3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C₁₃ of [[1,2,3],[4,5,6],[7,8,9]] equals:",
+   "options": [
+    "6",
+    "3",
+    "−3",
+    "−6"
+   ],
+   "correctIndex": 2,
+   "back": "−3",
+   "explanation": "Sign +.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactor expansion simplifies determinants of larger matrices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The minor M₂₂ of [[1,2,3],[4,5,6],[7,8,9]] is:",
+   "options": [
+    "−3",
+    "12",
+    "1·9 − 3·7 = −12",
+    "−12 with sign"
+   ],
+   "correctIndex": 2,
+   "back": "1·9 − 3·7 = −12",
+   "explanation": "Delete row2 col2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The minor M₁₁ of [[2,3],[1,4]] is:",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "Remaining entry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The cofactor C₂₁ of [[2,3],[1,4]] is:",
+   "options": [
+    "−1",
+    "−3",
+    "1",
+    "3"
+   ],
+   "correctIndex": 1,
+   "back": "−3",
+   "explanation": "−M21 = −3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactor of a 2×2 entry is ± the opposite diagonal entry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find C₁₂ of [[2,3],[1,4]].",
+   "back": "−1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The sign of cofactor (2,1) in a 3×3 matrix is:",
+   "options": [
+    "+",
+    "−",
+    "undefined",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "−",
+   "explanation": "(−1)^3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A minor can be zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find M₂₃ of [[1,2,3],[4,5,6],[7,8,9]].",
+   "back": "1·8 − 2·7 = −6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the minor of an entry in a 2×2 matrix?",
+   "back": "the entry in the opposite position.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "C₃₃ sign is:",
+   "options": [
+    "undefined",
+    "0",
+    "−",
+    "+"
+   ],
+   "correctIndex": 3,
+   "back": "+",
+   "explanation": "(−1)^6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactors are used in Laplace expansion.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find C₂₂ of [[1,0,0],[0,2,0],[0,0,3]].",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which entry’s cofactor appears with sign −?",
+   "options": [
+    "entry (1,2)",
+    "entry (2,2)",
+    "entry (3,3)",
+    "entry (1,1)"
+   ],
+   "correctIndex": 0,
+   "back": "entry (1,2)",
+   "explanation": "Odd sum.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a 3×3 matrix, the minor M₁₂ uses rows 2,3 and columns 1,3.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the submatrix after deleting row 3 and column 1 of a 3×3 matrix.",
+   "back": "a 2×2 matrix of remaining rows 1,2 and columns 2,3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C₁₁ of [[1,2],[3,4]] equals:",
+   "options": [
+    "4",
+    "−4",
+    "−2",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "4",
+   "explanation": "Same as minor.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cofactor matrix of the identity I₃ is I₃.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the minor M₃₁ of [[1,2,3],[4,5,6],[7,8,9]].",
+   "back": "2·6 − 3·5 = −3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cofactor C₃₂ sign is:",
+   "options": [
+    "0",
+    "+",
+    "undefined",
+    "−"
+   ],
+   "correctIndex": 3,
+   "back": "−",
+   "explanation": "(−1)^5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cofactor expansion works for any row.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the cofactor C₃₃ for [[2,0,1],[1,3,0],[0,1,4]] (use M₃₃=2·3−0·1=6).",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the cofactor matrix?",
+   "options": [
+    "matrix of all minors without signs",
+    "matrix of all cofactors",
+    "identity",
+    "transpose"
+   ],
+   "correctIndex": 1,
+   "back": "matrix of all cofactors",
+   "explanation": "Cofactor matrix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The transpose of the cofactor matrix is the adjugate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the sign pattern of cofactors for a 3×3 matrix top-left entry.",
+   "back": "+.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "C₁₃ sign is:",
+   "options": [
+    "−",
+    "+",
+    "undefined",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "+",
+   "explanation": "(−1)^4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Minors and cofactors depend on the entire matrix except the removed row and column.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -24,7 +24,7 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
   const [openSub, setOpenSub] = useState<number | null>(null)
 
   return (
-    <div className="mx-auto max-w-3xl space-y-4 p-6">
+    <div className="mx-auto max-w-3xl space-y-4 p-5">
 
       {grades.map((grade) => {
         const gradeBooks = books.filter((b) => b.grade === grade)
@@ -43,7 +43,7 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
             </button>
 
             {gradeOpen && (
-              <div className="mt-3 space-y-2">
+              <div className="mt-2 space-y-2">
                 {gradeBooks.length === 0 && (
                   <p className="px-3 py-2 text-sm text-ink-muted dark:text-ink-dark-muted">
                     No subjects for Grade {grade} yet.
@@ -51,7 +51,8 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                 )}
                 {gradeBooks.map((book) => {
                   const bookOpen = openBook === book.id
-                  const units = groupUnits(book.units)
+                  // Grade → subject → sub-topic: the unit level is skipped, so all sub-topics are listed directly.
+                  const units = [{ title: '', subs: book.units.filter((u): u is SubTopic => u.number != null) }].filter((g) => g.subs.length > 0)
                   return (
                     <div key={book.id} className="rounded-xl border border-border dark:border-border-dark">
                       <button
@@ -70,12 +71,12 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                       </button>
 
                       {bookOpen && (
-                        <div className="space-y-2 px-3 pb-3">
+                        <div className="space-y-2 px-3 pb-2">
                           <button
                             onClick={() => onOpenBook(book.id)}
                             disabled={!book.sourcePath}
                             title={book.sourcePath ? 'Read the whole PDF' : 'The PDF for this subject is not linked'}
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-brand-600 px-3 py-1.5 text-sm text-white disabled:opacity-40"
+                            className="inline-flex items-center gap-1 rounded-xl bg-brand-600 px-3 py-1.5 text-sm text-white disabled:opacity-40"
                           >
                             <BookOpen className="h-4 w-4" /> Open PDF
                           </button>
@@ -88,7 +89,8 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                             const unitKey = `${book.id}::${unit.title}`
                             const unitOpen = openUnit === unitKey
                             return (
-                            <div key={unit.title}>
+                            <div key={unit.title || 'all'}>
+                              {unit.title && (
                               <button
                                 onClick={() => {
                                   setOpenUnit(unitOpen ? null : unitKey)
@@ -100,7 +102,8 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                                 <span>{unit.title}</span>
                                 <span className="ml-auto font-normal normal-case">{unit.subs.length} sub-topics</span>
                               </button>
-                              {unitOpen && (
+                              )}
+                              {(!unit.title || unitOpen) && (
                               <ul className="mt-1 space-y-1">
                                 {unit.subs.map((sub) => {
                                   const isOpen = openSub === sub.number
@@ -119,14 +122,14 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                                       </button>
 
                                       {isOpen && (
-                                        <div className="space-y-3 border-t border-border px-3 py-3 text-sm dark:border-border-dark">
+                                        <div className="space-y-2 border-t border-border px-3 py-3 text-sm dark:border-border-dark">
                                           {sub.summary ? (
                                             <p className="leading-relaxed text-ink dark:text-ink-dark">{sub.summary}</p>
                                           ) : (
                                             <p className="text-ink-muted dark:text-ink-dark-muted">Notes for this sub-topic are not written yet.</p>
                                           )}
                                           {sub.details && sub.details.length > 0 && (
-                                            <div className="space-y-3">
+                                            <div className="space-y-2">
                                               {sub.details.map((d) => (
                                                 <section key={d.heading}>
                                                   <h4 className="font-semibold text-ink dark:text-ink-dark">{d.heading}</h4>
@@ -149,7 +152,7 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                                               onClick={() => onStudy(book.id, sub.number)}
                                               disabled={!book.sourcePath}
                                               className={cn(
-                                                'inline-flex items-center gap-1.5 rounded-xl bg-brand-600 px-3 py-1.5 text-white disabled:opacity-40',
+                                                'inline-flex items-center gap-1 rounded-xl bg-brand-600 px-3 py-1.5 text-white disabled:opacity-40',
                                               )}
                                             >
                                               <BookOpen className="h-4 w-4" /> Read in PDF
@@ -168,7 +171,7 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
                                                 })
                                               }
                                               disabled={questions === 0}
-                                              className="inline-flex items-center gap-1.5 rounded-xl border border-border px-3 py-1.5 text-ink disabled:opacity-40 dark:border-border-dark dark:text-ink-dark"
+                                              className="inline-flex items-center gap-1 rounded-xl border border-border px-3 py-1.5 text-ink disabled:opacity-40 dark:border-border-dark dark:text-ink-dark"
                                             >
                                               <Play className="h-4 w-4" /> Interactive
                                             </button>
@@ -198,20 +201,6 @@ export function BooksPage({ decks, onOpenBook, onStudy, onInteractive }: Props) 
       })}
     </div>
   )
-}
-
-/** Groups a book's sub-topics under their unit, keeping the book's order. */
-function groupUnits(units: Unit[]): { title: string; subs: SubTopic[] }[] {
-  const groups: { title: string; subs: SubTopic[] }[] = []
-  for (const u of units) {
-    if (u.number == null) continue
-    const sub: SubTopic = { ...u, number: u.number }
-    const title = u.parent ?? u.name
-    const last = groups[groups.length - 1]
-    if (last && last.title === title) last.subs.push(sub)
-    else groups.push({ title, subs: [sub] })
-  }
-  return groups
 }
 
 /** A sub-topic always has a unit number, so it can be studied on its own. */

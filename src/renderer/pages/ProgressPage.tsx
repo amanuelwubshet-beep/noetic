@@ -145,7 +145,7 @@ export function ProgressPage({
 
   return (
     <div className="mx-auto max-w-6xl px-8 py-8">
-      <header className="mb-7">
+      <header className="mb-6">
         <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">Progress</h1>
         <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">
           How your study is going across every deck.
@@ -223,7 +223,7 @@ export function ProgressPage({
               of {totals.total} cards
             </div>
           </div>
-          <div className="space-y-2.5">
+          <div className="space-y-2">
             {decks
               .map((d) => ({
                 deck: d,
@@ -254,7 +254,7 @@ export function ProgressPage({
                 : 0
             return (
               <div key={deck.id}>
-                <div className="mb-1.5 flex items-center justify-between text-sm">
+                <div className="mb-1 flex items-center justify-between text-sm">
                   <span className="truncate font-medium text-ink dark:text-ink-dark">{deck.title}</span>
                   <span className="shrink-0 tabular-nums text-ink-muted dark:text-ink-dark-muted">
                     {Math.round(avg * 100)}% · {deck.cards.length} cards

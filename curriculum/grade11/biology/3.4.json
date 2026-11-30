@@ -1,0 +1,536 @@
+{
+ "summary": "The substrate fits into the enzyme active site. Models include lock-and-key (fixed fit) and induced fit (active site changes shape to bind the substrate). The transition state is the high-energy intermediate that the enzyme stabilises.",
+ "keyPoints": [
+  "Lock and key: substrate fits exactly.",
+  "Induced fit: enzyme changes shape on binding.",
+  "Transition state: enzyme lowers its energy.",
+  "Active site binding uses weak interactions."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.4 describes enzyme-substrate models: lock-and-key, induced fit, the transition state and inhibition by competitive and non-competitive molecules."
+  },
+  {
+   "heading": "Models",
+   "body": "Lock and key: fixed fit. Induced fit: active site adjusts to bind substrate. Both explain specificity; induced fit also explains flexibility."
+  },
+  {
+   "heading": "Transition state",
+   "body": "Enzymes stabilise the high-energy transition state, lowering activation energy and speeding reactions."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The lock-and-key model describes:",
+   "options": [
+    "a flexible fit only",
+    "no binding",
+    "a membrane",
+    "a fixed fit between substrate and active site"
+   ],
+   "correctIndex": 3,
+   "back": "a fixed fit between substrate and active site",
+   "explanation": "Lock and key.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The induced fit model suggests:",
+   "options": [
+    "enzymes are fixed",
+    "the enzyme is destroyed",
+    "the substrate never binds",
+    "the active site changes shape on binding"
+   ],
+   "correctIndex": 3,
+   "back": "the active site changes shape on binding",
+   "explanation": "Induced fit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The transition state is:",
+   "options": [
+    "the product",
+    "the enzyme",
+    "a high-energy intermediate state",
+    "the water molecule"
+   ],
+   "correctIndex": 2,
+   "back": "a high-energy intermediate state",
+   "explanation": "Transition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes stabilise the transition state to:",
+   "options": [
+    "increase activation energy",
+    "make products",
+    "stop reactions",
+    "lower activation energy"
+   ],
+   "correctIndex": 3,
+   "back": "lower activation energy",
+   "explanation": "Stabilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Substrate binding is held by:",
+   "options": [
+    "metallic bonds",
+    "ionic lattices only",
+    "weak interactions such as hydrogen bonds",
+    "covalent bonds only"
+   ],
+   "correctIndex": 2,
+   "back": "weak interactions such as hydrogen bonds",
+   "explanation": "Weak bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The active site is:",
+   "options": [
+    "the nucleus",
+    "the region where substrate binds",
+    "the cell wall",
+    "the ribosome"
+   ],
+   "correctIndex": 1,
+   "back": "the region where substrate binds",
+   "explanation": "Active site.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which model explains enzyme flexibility?",
+   "options": [
+    "lock and key only",
+    "induced fit",
+    "osmosis",
+    "simple diffusion"
+   ],
+   "correctIndex": 1,
+   "back": "induced fit",
+   "explanation": "Flexibility.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lock-and-key explains specificity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Induced fit explains flexibility.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Substrate binding always changes the substrate permanently.",
+   "back": "False",
+   "explanation": "Binding is usually reversible until catalysis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The substrate fits into the ______ site of the enzyme.",
+   "back": "active",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An enzyme-substrate complex forms during ______.",
+   "back": "binding",
+   "explanation": "Process.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare lock-and-key and induced fit.",
+   "back": "lock and key: fixed fit; induced fit: active site adjusts shape to bind.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the transition state represent?",
+   "back": "the highest energy point between reactants and products.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an enzyme-substrate complex?",
+   "back": "temporary association of enzyme and substrate.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is catalysis at the active site?",
+   "back": "the process by which the enzyme lowers activation energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “binding site”?",
+   "options": [
+    "region for growth",
+    "region for cell division",
+    "region where ligand attaches",
+    "region for DNA copying"
+   ],
+   "correctIndex": 2,
+   "back": "region where ligand attaches",
+   "explanation": "Binding.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “allosteric site”?",
+   "options": [
+    "site other than active site that changes enzyme activity",
+    "active site itself",
+    "substrate",
+    "product"
+   ],
+   "correctIndex": 0,
+   "back": "site other than active site that changes enzyme activity",
+   "explanation": "Allosteric.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Allosteric regulation changes enzyme shape.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “competitive inhibitor”?",
+   "options": [
+    "molecule that binds elsewhere",
+    "molecule that binds the active site",
+    "product only",
+    "substrate"
+   ],
+   "correctIndex": 1,
+   "back": "molecule that binds the active site",
+   "explanation": "Competitive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a competitive inhibitor work?",
+   "back": "it occupies the active site, blocking the substrate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-competitive inhibitor”?",
+   "options": [
+    "molecule that binds an allosteric site",
+    "coenzyme",
+    "molecule that binds active site",
+    "substrate"
+   ],
+   "correctIndex": 0,
+   "back": "molecule that binds an allosteric site",
+   "explanation": "Non-competitive.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Competitive inhibition can be overcome by more substrate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme saturation”?",
+   "options": [
+    "all active sites occupied",
+    "no enzyme",
+    "no substrate",
+    "no product"
+   ],
+   "correctIndex": 0,
+   "back": "all active sites occupied",
+   "explanation": "Saturation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why enzymes can process many substrates in a short time.",
+   "back": "each enzyme cycles through many substrate molecules rapidly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a ligand?",
+   "back": "a molecule that binds to a protein.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “steric hindrance”?",
+   "options": [
+    "speed of reaction",
+    "colour change",
+    "blocking by molecular size",
+    "temperature change"
+   ],
+   "correctIndex": 2,
+   "back": "blocking by molecular size",
+   "explanation": "Steric.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The transition state is stable.",
+   "back": "False",
+   "explanation": "It is unstable and short-lived.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “catalytic residues”?",
+   "options": [
+    "amino acids on the surface",
+    "sugars",
+    "lipids",
+    "amino acids in the active site that participate in catalysis"
+   ],
+   "correctIndex": 3,
+   "back": "amino acids in the active site that participate in catalysis",
+   "explanation": "Residues.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one amino acid often found in catalytic sites.",
+   "back": "histidine, serine, or aspartate (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is substrate specificity?",
+   "back": "the ability of an enzyme to bind only certain substrates.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molecular recognition”?",
+   "options": [
+    "random binding",
+    "specific binding of a molecule by a protein",
+    "colour change",
+    "cell division"
+   ],
+   "correctIndex": 1,
+   "back": "specific binding of a molecule by a protein",
+   "explanation": "Recognition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can change shape during catalysis.",
+   "back": "True",
+   "explanation": "Induced fit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the fit between enzyme and substrate important?",
+   "back": "it determines specificity and catalytic efficiency.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme model”?",
+   "options": [
+    "a plastic toy",
+    "a computer virus",
+    "representation of how enzymes bind substrates",
+    "a map"
+   ],
+   "correctIndex": 2,
+   "back": "representation of how enzymes bind substrates",
+   "explanation": "Model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most enzymes have a single active site.",
+   "back": "True",
+   "explanation": "Most have one.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes the “zymogen activation” step?",
+   "options": [
+    "adding a product",
+    "adding a substrate",
+    "cleaving an inactive precursor to an active enzyme",
+    "changing a colour"
+   ],
+   "correctIndex": 2,
+   "back": "cleaving an inactive precursor to an active enzyme",
+   "explanation": "Zymogen.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which model explains enzyme shape change during catalysis?",
+   "options": [
+    "osmosis",
+    "induced fit",
+    "lock and key",
+    "simple diffusion"
+   ],
+   "correctIndex": 1,
+   "back": "induced fit",
+   "explanation": "Induced fit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An enzyme-substrate complex is formed by:",
+   "options": [
+    "metallic bonding",
+    "covalent sharing only",
+    "non-covalent interactions",
+    "ionic lattice"
+   ],
+   "correctIndex": 2,
+   "back": "non-covalent interactions",
+   "explanation": "Binding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme-product complex”?",
+   "options": [
+    "enzyme alone",
+    "substrate alone",
+    "enzyme bound to product after catalysis",
+    "cofactor alone"
+   ],
+   "correctIndex": 2,
+   "back": "enzyme bound to product after catalysis",
+   "explanation": "EP complex.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “competitive vs non-competitive”?",
+   "options": [
+    "both bind membranes",
+    "both bind DNA",
+    "competitive binds active site; non-competitive binds elsewhere",
+    "both bind active site"
+   ],
+   "correctIndex": 2,
+   "back": "competitive binds active site; non-competitive binds elsewhere",
+   "explanation": "Inhibition.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Non-competitive inhibitors change enzyme shape.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding more substrate overcomes non-competitive inhibition.",
+   "back": "False",
+   "explanation": "It does not fully overcome it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An inhibitor that binds the active site is ______.",
+   "back": "competitive",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how a non-competitive inhibitor changes enzyme activity.",
+   "back": "it binds an allosteric site, changing the active site and reducing activity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an allosteric enzyme?",
+   "back": "an enzyme regulated by binding at a site other than its active site.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “feedback inhibition”?",
+   "options": [
+    "end product inhibits an early enzyme",
+    "substrate increases enzyme",
+    "product increases enzyme",
+    "enzyme destroys product"
+   ],
+   "correctIndex": 0,
+   "back": "end product inhibits an early enzyme",
+   "explanation": "Feedback.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Feedback inhibition helps control metabolic pathways.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “active site shape”?",
+   "options": [
+    "unrelated to substrate",
+    "complementary to the substrate",
+    "identical to product",
+    "random"
+   ],
+   "correctIndex": 1,
+   "back": "complementary to the substrate",
+   "explanation": "Complementary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is meant by complementarity?",
+   "back": "the active site shape matches the substrate shape and charge.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

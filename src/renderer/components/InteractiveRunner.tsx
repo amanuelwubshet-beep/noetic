@@ -90,7 +90,7 @@ export function InteractiveRunner({
       <div className="mx-auto max-w-3xl px-8 py-8">
         {back}
         {header}
-        <div className="card-surface p-6 text-[15px] text-ink-muted dark:text-ink-dark-muted">
+        <div className="card-surface p-5 text-[15px] text-ink-muted dark:text-ink-dark-muted">
           There are no interactive exercises for this unit yet. Use the Questions option instead.
         </div>
       </div>
@@ -110,10 +110,10 @@ export function InteractiveRunner({
           <div className="text-5xl font-semibold tabular-nums text-ink dark:text-ink-dark">
             {score} / {tasks.length}
           </div>
-          <p className="mt-3 text-base text-ink-muted dark:text-ink-dark-muted">
+          <p className="mt-2 text-base text-ink-muted dark:text-ink-dark-muted">
             {score === tasks.length ? 'Every task correct.' : 'Try again for a higher score.'}
           </p>
-          <div className="mt-6 flex justify-center gap-3">
+          <div className="mt-6 flex justify-center gap-2">
             <Button variant="secondary" onClick={restart} icon={<RotateCcw className="h-4 w-4" />}>
               New set
             </Button>
@@ -123,7 +123,7 @@ export function InteractiveRunner({
           </div>
         </div>
       ) : (
-        <div className="card-surface space-y-6 p-7">
+        <div className="card-surface space-y-4 p-7">
           <p className="text-[17px] leading-relaxed text-ink dark:text-ink-dark">{task.prompt}</p>
 
           {/* Keyed so each task starts with fresh widget state. */}
@@ -143,11 +143,11 @@ export function InteractiveRunner({
             <div className="space-y-4">
               <div
                 className={cn(
-                  'flex items-start gap-3 rounded-xl p-4 text-[15px]',
+                  'flex items-start gap-2 rounded-xl p-4 text-[15px]',
                   checked ? 'bg-success/10 text-success' : 'bg-danger/10 text-danger',
                 )}
               >
-                {checked ? <Check className="mt-0.5 h-5 w-5 shrink-0" /> : <X className="mt-0.5 h-5 w-5 shrink-0" />}
+                {checked ? <Check className="mt-1 h-5 w-5 shrink-0" /> : <X className="mt-1 h-5 w-5 shrink-0" />}
                 <span>
                   {checked ? 'Correct.' : 'Not quite.'}
                   <span className="mt-1 block text-ink-muted dark:text-ink-dark-muted">{task.reveal}</span>
@@ -376,7 +376,7 @@ function PlotGraph({
   for (let v = -PLOT_RANGE; v <= PLOT_RANGE; v++) grid.push(v)
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-2">
       <div className="flex justify-center">
         <svg
           ref={svgRef}
@@ -489,7 +489,7 @@ function SliderValue({
   const cartPct = motion && runT !== null ? Math.min(100, Math.max(0, (pos(runT * duration, value) / scaleMax) * 100)) : 0
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <div>
         <div className="flex items-center justify-between text-[15px] text-ink-muted dark:text-ink-dark-muted">
           <span>Set the value</span>
@@ -505,7 +505,7 @@ function SliderValue({
           value={value}
           disabled={locked}
           onChange={(e) => setValue(Number(e.target.value))}
-          className="mt-3 h-3 w-full accent-brand-500"
+          className="mt-2 h-3 w-full accent-brand-500"
           aria-label="Value"
         />
         <div className="flex justify-between text-[12px] text-ink-faint">
@@ -523,7 +523,7 @@ function SliderValue({
               style={{ left: `${cartPct}%` }}
             />
           </div>
-          <div className="mt-3 flex items-center justify-between text-[14px] text-ink-faint">
+          <div className="mt-2 flex items-center justify-between text-[14px] text-ink-faint">
             <span>
               Distance after {duration} s with your value: {round1(finalDist)} m
             </span>
@@ -565,7 +565,7 @@ export function SingleInteractive({
   }
 
   return (
-    <div className="card-surface space-y-6 p-7">
+    <div className="card-surface space-y-4 p-7">
       <p className="text-[17px] leading-relaxed text-ink dark:text-ink-dark">{task.prompt}</p>
       <TaskWidget task={task} locked={checked !== null} onRegister={(fn) => setAnswerReady(() => fn)} />
       {checked === null ? (
@@ -576,11 +576,11 @@ export function SingleInteractive({
         <div className="space-y-4">
           <div
             className={cn(
-              'flex items-start gap-3 rounded-xl p-4 text-[15px]',
+              'flex items-start gap-2 rounded-xl p-4 text-[15px]',
               checked ? 'bg-success/10 text-success' : 'bg-danger/10 text-danger',
             )}
           >
-            {checked ? <Check className="mt-0.5 h-5 w-5 shrink-0" /> : <X className="mt-0.5 h-5 w-5 shrink-0" />}
+            {checked ? <Check className="mt-1 h-5 w-5 shrink-0" /> : <X className="mt-1 h-5 w-5 shrink-0" />}
             <span>
               {checked ? 'Correct.' : 'Not quite.'}
               <span className="mt-1 block text-ink-muted dark:text-ink-dark-muted">{task.reveal}</span>

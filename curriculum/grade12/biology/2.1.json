@@ -1,0 +1,515 @@
+{
+ "summary": "Eubacteria are prokaryotic, unicellular organisms with peptidoglycan cell walls. They vary in shape (cocci, bacilli, spirilla), nutrition (autotrophs and heterotrophs) and reproduction (binary fission, conjugation, transformation, transduction).",
+ "keyPoints": [
+  "Bacteria lack a membrane-bound nucleus.",
+  "Peptidoglycan is found in bacterial cell walls.",
+  "Shapes: coccus, bacillus, spirillum.",
+  "Gram staining separates Gram-positive and Gram-negative bacteria."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Eubacteria are prokaryotes with peptidoglycan cell walls and no membrane-bound nucleus. Shapes: coccus (round), bacillus (rod), spirillum (spiral). Nutrition: autotrophs (photosynthetic or chemosynthetic) and heterotrophs. Reproduction is by binary fission; gene transfer occurs by conjugation, transformation and transduction."
+  },
+  {
+   "heading": "How to solve",
+   "body": "To classify a bacterium: 1. Stain it (Gram-positive stains purple, Gram-negative pink). 2. Identify shape. 3. Note nutrition. 4. Link structure to function, such as a capsule protecting against the immune system."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Mycobacterium tuberculosis is a rod-shaped, acid-fast bacterium with a waxy cell wall. The wall makes it hard to kill with some stains and drugs, which is why long treatment is needed."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Bacteria are classified as:",
+   "options": [
+    "prokaryotes",
+    "fungi",
+    "eukaryotes",
+    "archaea only"
+   ],
+   "correctIndex": 0,
+   "back": "prokaryotes",
+   "explanation": "No nucleus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The bacterial cell wall is mainly made of:",
+   "options": [
+    "chitin",
+    "cellulose",
+    "silica",
+    "peptidoglycan"
+   ],
+   "correctIndex": 3,
+   "back": "peptidoglycan",
+   "explanation": "Peptidoglycan.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A spherical bacterium is called a:",
+   "options": [
+    "vibrio",
+    "coccus",
+    "spirillum",
+    "bacillus"
+   ],
+   "correctIndex": 1,
+   "back": "coccus",
+   "explanation": "Round.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rod-shaped bacterium is called a:",
+   "options": [
+    "spirillum",
+    "bacillus",
+    "coccus",
+    "spirochete"
+   ],
+   "correctIndex": 1,
+   "back": "bacillus",
+   "explanation": "Rod.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reproduces by binary fission?",
+   "options": [
+    "humans",
+    "fungi",
+    "protozoa",
+    "bacteria"
+   ],
+   "correctIndex": 3,
+   "back": "bacteria",
+   "explanation": "Asexual.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacterial DNA is usually a single circular chromosome.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacteria possess membrane-bound organelles like mitochondria.",
+   "back": "False",
+   "explanation": "They lack them.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The process by which bacteria transfer DNA through a pilus is called ______.",
+   "back": "conjugation",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the shape of a spirillum.",
+   "back": "spiral or corkscrew shape.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a capsule in bacteria?",
+   "back": "a sticky outer layer that protects the cell.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Gram staining?",
+   "back": "technique distinguishing bacteria by cell wall structure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gram-positive bacteria stain:",
+   "options": [
+    "pink",
+    "purple",
+    "green",
+    "colourless"
+   ],
+   "correctIndex": 1,
+   "back": "purple",
+   "explanation": "Crystal violet.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gram-negative bacteria stain:",
+   "options": [
+    "purple",
+    "pink",
+    "yellow",
+    "blue"
+   ],
+   "correctIndex": 1,
+   "back": "pink",
+   "explanation": "Safranin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gram-negative cells have an outer membrane.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the three basic bacterial shapes.",
+   "back": "coccus, bacillus, spirillum.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bacterium is an autotroph?",
+   "options": [
+    "cyanobacterium",
+    "Salmonella",
+    "Streptococcus",
+    "Clostridium"
+   ],
+   "correctIndex": 0,
+   "back": "cyanobacterium",
+   "explanation": "Photosynthetic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some bacteria can fix atmospheric nitrogen.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one beneficial role of bacteria in the body.",
+   "back": "gut flora aiding digestion (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a heterotrophic bacterium?",
+   "options": [
+    "E. coli",
+    "purple sulfur bacteria",
+    "Nitrosomonas",
+    "cyanobacteria"
+   ],
+   "correctIndex": 0,
+   "back": "E. coli",
+   "explanation": "Consumes organics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Binary fission produces two genetically identical cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain binary fission.",
+   "back": "DNA replicates, cell elongates and divides into two daughter cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bacteria form endospores?",
+   "options": [
+    "Lactobacillus only",
+    "none",
+    "Bacillus and Clostridium",
+    "Escherichia coli only"
+   ],
+   "correctIndex": 2,
+   "back": "Bacillus and Clostridium",
+   "explanation": "Endospores.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Endospores are a survival structure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are endospores important in medicine?",
+   "back": "they resist heat and disinfectants.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Plasmids in bacteria are:",
+   "options": [
+    "lipids",
+    "small circular extra-chromosomal DNA",
+    "proteins",
+    "sugars"
+   ],
+   "correctIndex": 1,
+   "back": "small circular extra-chromosomal DNA",
+   "explanation": "Plasmid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plasmids can carry antibiotic resistance genes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one use of bacterial plasmids in biotechnology.",
+   "back": "vectors for gene cloning (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure helps bacteria move?",
+   "options": [
+    "cell wall",
+    "flagellum",
+    "capsule",
+    "pilus only"
+   ],
+   "correctIndex": 1,
+   "back": "flagellum",
+   "explanation": "Motility.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pili help bacteria attach to surfaces.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a pilus?",
+   "back": "a hair-like structure used for attachment or DNA transfer.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactobacillus is used in:",
+   "options": [
+    "paper making",
+    "steel production",
+    "yoghurt production",
+    "glass making"
+   ],
+   "correctIndex": 2,
+   "back": "yoghurt production",
+   "explanation": "Fermentation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacteria are found in extreme environments.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the nutritional types of bacteria briefly.",
+   "back": "autotrophs make their own food; heterotrophs consume organic matter.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bacterium causes tuberculosis?",
+   "options": [
+    "Mycobacterium tuberculosis",
+    "Staphylococcus aureus",
+    "Vibrio cholerae",
+    "Salmonella typhi"
+   ],
+   "correctIndex": 0,
+   "back": "Mycobacterium tuberculosis",
+   "explanation": "TB.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibiotics target bacterial structures absent in human cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are antibiotics ineffective against viruses?",
+   "back": "viruses lack bacterial targets like cell walls and ribosomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the bacterial cell membrane?",
+   "options": [
+    "phospholipid bilayer",
+    "silica shell",
+    "chitin layer",
+    "cellulose sheet"
+   ],
+   "correctIndex": 0,
+   "back": "phospholipid bilayer",
+   "explanation": "Membrane.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacterial ribosomes are 70S.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one economic importance of bacteria.",
+   "back": "production of antibiotics or vinegar (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a bacterial disease?",
+   "options": [
+    "cholera",
+    "ringworm",
+    "malaria",
+    "flu"
+   ],
+   "correctIndex": 0,
+   "back": "cholera",
+   "explanation": "Vibrio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacteria can transfer resistance genes horizontally.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a prokaryote.",
+   "back": "organism whose cells lack a membrane-bound nucleus.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bacterium is responsible for tetanus?",
+   "options": [
+    "Vibrio cholerae",
+    "Clostridium tetani",
+    "Bacillus anthracis",
+    "Neisseria"
+   ],
+   "correctIndex": 1,
+   "back": "Clostridium tetani",
+   "explanation": "Toxin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Nitrogen-fixing bacteria in root nodules belong to:",
+   "options": [
+    "Clostridium perfringens",
+    "Rhizobium",
+    "Lactobacillus",
+    "Vibrio"
+   ],
+   "correctIndex": 1,
+   "back": "Rhizobium",
+   "explanation": "Legumes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bacterium is used in cheese ripening?",
+   "options": [
+    "Trichoderma",
+    "Penicillium only",
+    "Propionibacterium",
+    "Rhizopus"
+   ],
+   "correctIndex": 2,
+   "back": "Propionibacterium",
+   "explanation": "Swiss cheese.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Bacterial growth curve phase with no change in number is:",
+   "options": [
+    "stationary phase",
+    "lag phase",
+    "death phase",
+    "exponential phase"
+   ],
+   "correctIndex": 0,
+   "back": "stationary phase",
+   "explanation": "Plateau.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bacteria can divide every 20 minutes under ideal conditions.",
+   "back": "True",
+   "explanation": "Approximately, for E. coli.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All bacteria are harmful.",
+   "back": "False",
+   "explanation": "Many are beneficial.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain conjugation in bacteria.",
+   "back": "transfer of plasmid DNA through a pilus from donor to recipient.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the bacterium responsible for typhoid fever.",
+   "back": "Salmonella typhi (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

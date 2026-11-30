@@ -1,0 +1,500 @@
+{
+ "summary": "Real-life applications of statistics include summarising survey results, comparing groups, identifying trends and making decisions with data while recognising sampling error and bias.",
+ "keyPoints": [
+  "Use statistics to summarise and compare.",
+  "Consider sample size and bias.",
+  "Interpret results in context."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Statistics helps decide and predict in daily life: comparing prices, measuring health indicators, reading survey results. Good use requires a clear question, a representative sample and honest display of data."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. State the question. 2. Collect or obtain data. 3. Summarise with mean, median, mode and spread. 4. Display with a suitable graph. 5. Interpret and state limitations."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Two shops report average daily sales of 200 and 210. The median of shop B is 180, so a few very busy days raise its mean. The median is a better picture of a typical day there."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A larger sample usually gives:",
+   "options": [
+    "more reliable estimates",
+    "no change",
+    "biased results",
+    "less reliable"
+   ],
+   "correctIndex": 0,
+   "back": "more reliable estimates",
+   "explanation": "Sample size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A survey asking only friends may be:",
+   "options": [
+    "biased",
+    "unbiased",
+    "random",
+    "representative"
+   ],
+   "correctIndex": 0,
+   "back": "biased",
+   "explanation": "Bias.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Statistics help decision-making by:",
+   "options": [
+    "hiding results",
+    "guessing",
+    "ignoring data",
+    "summarising evidence"
+   ],
+   "correctIndex": 3,
+   "back": "summarising evidence",
+   "explanation": "Evidence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Averages can hide variation in data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Correlation proves causation.",
+   "back": "False",
+   "explanation": "Correlation does not prove causation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An error due to random chance in samples is called sampling ______.",
+   "back": "error",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one real application of statistics in health.",
+   "back": "tracking disease rates (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason a survey result may be misleading.",
+   "back": "small or unrepresentative sample (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is correlation?",
+   "back": "association between two variables.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trend”?",
+   "options": [
+    "general direction over time",
+    "outlier",
+    "random noise",
+    "single value"
+   ],
+   "correctIndex": 0,
+   "back": "general direction over time",
+   "explanation": "Trend.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphs can mislead if scales are chosen poorly.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why compare means of two groups?",
+   "back": "to judge if one group differs from the other.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “confidence in estimate”?",
+   "options": [
+    "speed",
+    "level of trust in a sample result",
+    "size of data",
+    "bank balance"
+   ],
+   "correctIndex": 1,
+   "back": "level of trust in a sample result",
+   "explanation": "Confidence.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample surveys estimate population parameters.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one ethical concern in collecting survey data.",
+   "back": "privacy of respondents (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statistic summarises spread?",
+   "options": [
+    "standard deviation",
+    "mean",
+    "mode",
+    "median"
+   ],
+   "correctIndex": 0,
+   "back": "standard deviation",
+   "explanation": "Spread.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Standard deviation is always negative.",
+   "back": "False",
+   "explanation": "It is non-negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a common statistical graph used in business reports.",
+   "back": "bar chart or line graph (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “representative sample”?",
+   "options": [
+    "only men",
+    "only volunteers",
+    "reflects population characteristics",
+    "only the young"
+   ],
+   "correctIndex": 2,
+   "back": "reflects population characteristics",
+   "explanation": "Representative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Random selection helps achieve a representative sample.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a decision based on statistics.",
+   "back": "setting vaccination schedules from infection data (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a source of bias in surveys?",
+   "options": [
+    "leading questions",
+    "clear wording",
+    "pilot testing",
+    "random selection"
+   ],
+   "correctIndex": 0,
+   "back": "leading questions",
+   "explanation": "Bias.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pilot testing improves questionnaires.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A poll of 100 people gives 60% yes. The margin of error reflects:",
+   "options": [
+    "rounding",
+    "sampling variability",
+    "bias only",
+    "data entry"
+   ],
+   "correctIndex": 1,
+   "back": "sampling variability",
+   "explanation": "Sampling.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a method to reduce non-response bias?",
+   "options": [
+    "ignore non-responders",
+    "stop surveying",
+    "use only volunteers",
+    "follow up with non-respondents"
+   ],
+   "correctIndex": 3,
+   "back": "follow up with non-respondents",
+   "explanation": "Non-response.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A statistic is an unbiased estimator if:",
+   "options": [
+    "it is always zero",
+    "it ignores data",
+    "it is always larger",
+    "its expected value equals the parameter"
+   ],
+   "correctIndex": 3,
+   "back": "its expected value equals the parameter",
+   "explanation": "Unbiased.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Larger samples generally reduce standard error.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Statistics can be used to forecast trends.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason for presenting data with a graph.",
+   "back": "to communicate patterns quickly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a “sample survey”?",
+   "options": [
+    "study of objects",
+    "study of all people",
+    "study using part of population",
+    "study of a single person"
+   ],
+   "correctIndex": 2,
+   "back": "study using part of population",
+   "explanation": "Sample survey.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surveys should protect respondents’ identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a quick check for misleading statistics.",
+   "back": "check sample, scale of axes and source.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A relationship between study hours and marks is studied using:",
+   "options": [
+    "medians only",
+    "correlation analysis",
+    "pie chart only",
+    "frequency table only"
+   ],
+   "correctIndex": 1,
+   "back": "correlation analysis",
+   "explanation": "Correlation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Strong correlation implies causation.",
+   "back": "False",
+   "explanation": "No.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an observational study?",
+   "back": "data collected without intervention.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An experiment assigns:",
+   "options": [
+    "treatments to groups",
+    "no groups",
+    "only controls",
+    "random names only"
+   ],
+   "correctIndex": 0,
+   "back": "treatments to groups",
+   "explanation": "Experiment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Randomised experiments help establish cause.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one application of statistics in agriculture.",
+   "back": "estimating crop yields from samples (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “decision rule”?",
+   "options": [
+    "rule of sport",
+    "random guess",
+    "rule of grammar",
+    "criterion for choosing an action from data"
+   ],
+   "correctIndex": 3,
+   "back": "criterion for choosing an action from data",
+   "explanation": "Decision.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Statistics help compare the effectiveness of two treatments.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a control group?",
+   "back": "group that does not receive the treatment for comparison.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sampling error”?",
+   "options": [
+    "difference between sample and population values",
+    "mistake in typing",
+    "measurement only",
+    "rounding only"
+   ],
+   "correctIndex": 0,
+   "back": "difference between sample and population values",
+   "explanation": "Sampling error.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sampling error can be reduced with larger samples.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of statistics in education.",
+   "back": "comparing test scores across schools (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trend analysis”?",
+   "options": [
+    "studying changes over time",
+    "studying single values",
+    "studying sizes",
+    "studying colours"
+   ],
+   "correctIndex": 0,
+   "back": "studying changes over time",
+   "explanation": "Trend.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Statistical reports should state assumptions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why report sample size with results?",
+   "back": "readers judge reliability.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “significant difference”?",
+   "options": [
+    "any difference",
+    "difference unlikely due to chance",
+    "no difference",
+    "error"
+   ],
+   "correctIndex": 1,
+   "back": "difference unlikely due to chance",
+   "explanation": "Significance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Statistical significance always means practical importance.",
+   "back": "False",
+   "explanation": "Not necessarily.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one ethical principle in data collection.",
+   "back": "informed consent (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

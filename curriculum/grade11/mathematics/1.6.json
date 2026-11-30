@@ -1,0 +1,513 @@
+{
+ "summary": "Applications of relations and functions include modelling cost, distance and population with linear and quadratic functions, and using inverses to undo a process.",
+ "keyPoints": [
+  "Model a real situation with a function.",
+  "Use the inverse to find the input for a given output."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Relations and functions model real situations: cost as a function of quantity, distance as a function of time, and population growth. Choosing the right model and its domain is part of the application."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Define the variables and write the function that describes the situation. 2. Identify the domain from the context (for example, quantities cannot be negative). 3. Use the function or its inverse to answer the question. 4. Check that the answer makes sense in the context."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A taxi charges 20 birr plus 5 birr per kilometre. Let C(d) = 5d + 20 with d ≥ 0. To find the distance for a 120 birr fare, solve 5d + 20 = 120, giving d = 20 km. The inverse d(C) = (C − 20)/5 gives the same result directly."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A taxi charges 10 + 2x birr for x km. The cost for 5 km is:",
+   "options": [
+    "20 birr",
+    "12 birr",
+    "25 birr",
+    "15 birr"
+   ],
+   "correctIndex": 0,
+   "back": "20 birr",
+   "explanation": "10+2·5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If C(x) = 10 + 2x and C(x) = 30, then x equals:",
+   "options": [
+    "20 km",
+    "5 km",
+    "10 km",
+    "15 km"
+   ],
+   "correctIndex": 2,
+   "back": "10 km",
+   "explanation": "Solve.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle has area A(x) = x(10 − x). The maximum area is:",
+   "options": [
+    "20",
+    "10",
+    "30",
+    "25"
+   ],
+   "correctIndex": 3,
+   "back": "25",
+   "explanation": "Vertex at x=5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If the population P(t) = 100·2^t, P(3) equals:",
+   "options": [
+    "800",
+    "200",
+    "600",
+    "300"
+   ],
+   "correctIndex": 0,
+   "back": "800",
+   "explanation": "2^3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A function can model a real-world quantity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inverse functions are never useful in applications.",
+   "back": "False",
+   "explanation": "They undo processes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "To find the input from an output, use the ______ function.",
+   "back": "inverse",
+   "explanation": "Method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 50 °C to Fahrenheit if F = 9C/5 + 32.",
+   "back": "122 °F.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the Celsius temperature for 212 °F using C = 5(F − 32)/9.",
+   "back": "100 °C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a model?",
+   "back": "a mathematical description of a situation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The profit P(x) = 5x − 200 is zero when x equals:",
+   "options": [
+    "200",
+    "25",
+    "40",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "40",
+   "explanation": "Break-even.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Break-even occurs when profit is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball height h(t) = −5t² + 20t has maximum at t =:",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Vertex t = −b/2a = 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the maximum height of h(t) = −5t² + 20t.",
+   "back": "h(2) = 20.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a break-even point?",
+   "back": "where revenue equals cost.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If cost C = 300 + 15x and revenue R = 25x, the break-even x is:",
+   "options": [
+    "20",
+    "25",
+    "15",
+    "30"
+   ],
+   "correctIndex": 3,
+   "back": "30",
+   "explanation": "300 = 10x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Linear models are useful for constant rates of change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A phone costs 5000 birr plus 20 birr per GB. Write the cost function.",
+   "back": "C(g) = 5000 + 20g.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Using C(g) = 5000 + 20g, the cost for 25 GB is:",
+   "options": [
+    "6000 birr",
+    "5500 birr",
+    "5020 birr",
+    "5200 birr"
+   ],
+   "correctIndex": 1,
+   "back": "5500 birr",
+   "explanation": "5000+500.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a linear model?",
+   "back": "a model with constant rate of change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A quadratic model has the highest power of x equal to:",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "Degree.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The vertex of a quadratic model may give a maximum or minimum.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one real example of an exponential model.",
+   "back": "bacterial growth or compound interest (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If y = 3(2)^x, then y at x = 0 is:",
+   "options": [
+    "3",
+    "1",
+    "6",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Anything^0=1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Exponential functions grow faster than linear functions for large x.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A bus fare is F = 5 + 3d. For d = 10 km, F is:",
+   "options": [
+    "30",
+    "35",
+    "25",
+    "45"
+   ],
+   "correctIndex": 1,
+   "back": "35",
+   "explanation": "5+30.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Using F = 5 + 3d, the distance for F = 26 is:",
+   "options": [
+    "21 km",
+    "7 km",
+    "6 km",
+    "8 km"
+   ],
+   "correctIndex": 1,
+   "back": "7 km",
+   "explanation": "3d=21.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rectangle of perimeter 20 m has max area when sides are:",
+   "options": [
+    "3 m and 7 m",
+    "5 m and 5 m",
+    "4 m and 6 m",
+    "10 m and 0 m"
+   ],
+   "correctIndex": 1,
+   "back": "5 m and 5 m",
+   "explanation": "Square.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "If A = 1000(1.05)^t, A at t=2 is:",
+   "options": [
+    "1100",
+    "1000",
+    "1102.5",
+    "1050"
+   ],
+   "correctIndex": 2,
+   "back": "1102.5",
+   "explanation": "1000×1.1025.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cost functions are usually increasing.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A model cannot predict outcomes.",
+   "back": "False",
+   "explanation": "Models predict.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A tank holds 200 L and loses 4 L per minute. Write V(t).",
+   "back": "V(t) = 200 − 4t.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "When does the tank in the previous question become empty?",
+   "back": "t = 50 minutes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a revenue function?",
+   "back": "total money received from sales.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Revenue R = 12x, cost C = 4x + 160. Profit is zero at x equal to:",
+   "options": [
+    "40",
+    "20",
+    "10",
+    "16"
+   ],
+   "correctIndex": 1,
+   "back": "20",
+   "explanation": "8x = 160.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Break-even analysis uses revenue and cost functions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a real situation that can be modelled by a linear function.",
+   "back": "a taxi fare with fixed plus per-km charge (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The height of a stone h(t) = 20t − 5t² is maximum at t:",
+   "options": [
+    "1",
+    "5",
+    "4",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "−b/2a.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quadratic models can have a maximum value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the inverse of a cost function help find?",
+   "back": "the number of units for a given cost.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature in Celsius C = (F−32)·5/9. For F = 86, C is:",
+   "options": [
+    "30",
+    "54",
+    "86",
+    "20"
+   ],
+   "correctIndex": 0,
+   "back": "30",
+   "explanation": "54·5/9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature conversions are linear.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a model assumption?",
+   "back": "a simplifying condition in a model.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A population doubles every 3 years. Starting at 500, after 6 years it is:",
+   "options": [
+    "4000",
+    "1000",
+    "2000",
+    "1500"
+   ],
+   "correctIndex": 2,
+   "back": "2000",
+   "explanation": "500·2².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling time is an exponential concept.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write an exponential model for a population doubling every year starting at 100.",
+   "back": "P(t) = 100·2^t.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A savings account with interest model A = P(1+r)^t has growth type:",
+   "options": [
+    "linear",
+    "constant",
+    "exponential",
+    "quadratic"
+   ],
+   "correctIndex": 2,
+   "back": "exponential",
+   "explanation": "Compound.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Compound interest is modelled by an exponential function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one limitation of a simple model.",
+   "back": "it may ignore important factors (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A rate of 10% per year gives multiplier:",
+   "options": [
+    "0.9",
+    "1.1",
+    "0.1",
+    "10"
+   ],
+   "correctIndex": 1,
+   "back": "1.1",
+   "explanation": "1 + r.",
+   "difficulty": "easy"
+  }
+ ]
+}

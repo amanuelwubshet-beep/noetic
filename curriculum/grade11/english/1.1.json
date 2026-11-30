@@ -1,0 +1,559 @@
+{
+ "summary": "Listening for environmental hazards: learners predict content from a title, listen for main ideas and specific details about natural and human-made hazards, and answer comprehension questions.",
+ "keyPoints": [
+  "Predict content from title and visuals.",
+  "Listen for main ideas first, then details.",
+  "Note keywords such as cause, effect and example."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1A introduces listening skills for environmental hazards: prediction, main ideas, specific details and note-taking."
+  },
+  {
+   "heading": "Strategy",
+   "body": "Predict, listen for main ideas, note key details and cues, then check answers with a partner."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Before listening, a good first step is to:",
+   "options": [
+    "ignore the title",
+    "predict the content from the title",
+    "skip the questions",
+    "write the whole text"
+   ],
+   "correctIndex": 1,
+   "back": "predict the content from the title",
+   "explanation": "Prediction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The main idea of a listening text is:",
+   "options": [
+    "its smallest detail",
+    "its last word",
+    "its central point",
+    "its date only"
+   ],
+   "correctIndex": 2,
+   "back": "its central point",
+   "explanation": "Main idea.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A hazard is:",
+   "options": [
+    "a school subject",
+    "a sweet food",
+    "a holiday",
+    "something that may cause harm"
+   ],
+   "correctIndex": 3,
+   "back": "something that may cause harm",
+   "explanation": "Hazard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a natural hazard?",
+   "options": [
+    "a broken bridge",
+    "earthquake",
+    "pollution from factories",
+    "traffic jam"
+   ],
+   "correctIndex": 1,
+   "back": "earthquake",
+   "explanation": "Natural.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a human-made hazard?",
+   "options": [
+    "drought",
+    "flood",
+    "volcanic eruption",
+    "chemical spill"
+   ],
+   "correctIndex": 3,
+   "back": "chemical spill",
+   "explanation": "Human-made.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Listening for specific details helps to:",
+   "options": [
+    "answer questions about facts such as numbers and names",
+    "ignore the speaker",
+    "skip the topic",
+    "guess the story"
+   ],
+   "correctIndex": 0,
+   "back": "answer questions about facts such as numbers and names",
+   "explanation": "Details.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Keyword cues like “because” signal a:",
+   "options": [
+    "title",
+    "question",
+    "cause",
+    "result only"
+   ],
+   "correctIndex": 2,
+   "back": "cause",
+   "explanation": "Cue.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Keyword cues like “as a result” signal an:",
+   "options": [
+    "effect",
+    "definition",
+    "cause only",
+    "list"
+   ],
+   "correctIndex": 0,
+   "back": "effect",
+   "explanation": "Cue.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Predicting content before listening improves comprehension.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specific details are always more important than main ideas.",
+   "back": "False",
+   "explanation": "Main ideas come first.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An event that causes damage in nature is called a ______.",
+   "back": "hazard",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Words like “however” signal a ______ of ideas.",
+   "back": "contrast",
+   "explanation": "Discourse marker.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a natural hazard.",
+   "back": "flood, drought, earthquake (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to listen for main ideas.",
+   "back": "focus on the opening and closing statements and repeated key words.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a natural hazard?",
+   "back": "a natural event that can harm people or property.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a human-made hazard?",
+   "back": "a danger caused by human activity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “comprehension question”?",
+   "options": [
+    "question checking understanding of a text",
+    "question about prices",
+    "question about spelling only",
+    "question about grammar only"
+   ],
+   "correctIndex": 0,
+   "back": "question checking understanding of a text",
+   "explanation": "Comprehension.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “note-taking while listening”?",
+   "options": [
+    "writing everything word for word",
+    "recording key words and ideas",
+    "ignoring the speaker",
+    "drawing pictures only"
+   ],
+   "correctIndex": 1,
+   "back": "recording key words and ideas",
+   "explanation": "Notes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repeated words in a listening text often signal important ideas.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “speaker purpose”?",
+   "options": [
+    "speaker’s height",
+    "reason the speaker talks",
+    "speaker’s age",
+    "speaker’s clothes"
+   ],
+   "correctIndex": 1,
+   "back": "reason the speaker talks",
+   "explanation": "Purpose.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should learners check answers with a partner?",
+   "back": "to compare understanding and correct mistakes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a sign of a list in a listening text?",
+   "options": [
+    "however, but",
+    "yesterday, today",
+    "first, second, finally",
+    "because, so"
+   ],
+   "correctIndex": 2,
+   "back": "first, second, finally",
+   "explanation": "Sequence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learners can ask for repetition during a listening task.",
+   "back": "True",
+   "explanation": "Often allowed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “context clue”?",
+   "options": [
+    "hint that helps guess meaning",
+    "number in the text",
+    "title of the book",
+    "page number"
+   ],
+   "correctIndex": 0,
+   "back": "hint that helps guess meaning",
+   "explanation": "Context.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an environmental hazard you have seen in your area?",
+   "back": "answers vary; e.g. plastic waste or flooding (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is pollution?",
+   "back": "contamination of air, water or land.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “drought”?",
+   "options": [
+    "long period of little rain",
+    "snowfall",
+    "strong wind",
+    "heavy rain"
+   ],
+   "correctIndex": 0,
+   "back": "long period of little rain",
+   "explanation": "Drought.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Earthquakes can be predicted precisely.",
+   "back": "False",
+   "explanation": "They cannot be predicted precisely.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “risk”?",
+   "options": [
+    "colour of an object",
+    "certain benefit",
+    "chance of harm",
+    "guaranteed safety"
+   ],
+   "correctIndex": 2,
+   "back": "chance of harm",
+   "explanation": "Risk.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one way to reduce the risk of flooding.",
+   "back": "build drainage or avoid building in flood plains (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “warning signal”?",
+   "options": [
+    "sign of a party",
+    "sign that a hazard may happen",
+    "sign of a holiday",
+    "sign of a sale"
+   ],
+   "correctIndex": 1,
+   "back": "sign that a hazard may happen",
+   "explanation": "Warning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Learners should take notes on numbers and dates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “summary”?",
+   "options": [
+    "random list",
+    "full copy",
+    "short version of main points",
+    "word-for-word copy"
+   ],
+   "correctIndex": 2,
+   "back": "short version of main points",
+   "explanation": "Summary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason to summarise a listening text.",
+   "back": "to remember the main points for later use.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a listening strategy?",
+   "back": "a method for understanding spoken text.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inference”?",
+   "options": [
+    "exact quote",
+    "random guess",
+    "copied word",
+    "conclusion drawn from clues"
+   ],
+   "correctIndex": 3,
+   "back": "conclusion drawn from clues",
+   "explanation": "Inference.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Inference requires careful use of clues in the text.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “environmental awareness”?",
+   "options": [
+    "knowledge of cooking",
+    "knowledge of environmental problems",
+    "knowledge of sport",
+    "knowledge of music"
+   ],
+   "correctIndex": 1,
+   "back": "knowledge of environmental problems",
+   "explanation": "Awareness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is listening important for learning about hazards?",
+   "back": "it gives reliable information in spoken form.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “speaker bias”?",
+   "options": [
+    "speaker’s accent",
+    "speaker’s pace",
+    "speaker’s voice",
+    "speaker’s unfair opinion"
+   ],
+   "correctIndex": 3,
+   "back": "speaker’s unfair opinion",
+   "explanation": "Bias.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Listening texts can contain facts and opinions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an opinion?",
+   "back": "a personal view that may not be proven.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What should a listener do first when a talk begins?",
+   "options": [
+    "ignore the speaker",
+    "listen for the topic and purpose",
+    "start writing everything",
+    "leave the room"
+   ],
+   "correctIndex": 1,
+   "back": "listen for the topic and purpose",
+   "explanation": "Listening start.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A listener’s note-taking should focus on:",
+   "options": [
+    "key words and main points",
+    "the speaker’s clothes",
+    "every word",
+    "drawings only"
+   ],
+   "correctIndex": 0,
+   "back": "key words and main points",
+   "explanation": "Notes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“Let me clarify” is said to:",
+   "options": [
+    "change topic",
+    "end the talk",
+    "explain more clearly",
+    "ask for lunch"
+   ],
+   "correctIndex": 2,
+   "back": "explain more clearly",
+   "explanation": "Clarify.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which signal introduces a list of points?",
+   "options": [
+    "although",
+    "however",
+    "first of all",
+    "because"
+   ],
+   "correctIndex": 2,
+   "back": "first of all",
+   "explanation": "Signal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which signal introduces a contrast?",
+   "options": [
+    "as a result",
+    "in addition",
+    "on the other hand",
+    "for example"
+   ],
+   "correctIndex": 2,
+   "back": "on the other hand",
+   "explanation": "Contrast.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which signal introduces an example?",
+   "options": [
+    "therefore",
+    "but",
+    "finally",
+    "for instance"
+   ],
+   "correctIndex": 3,
+   "back": "for instance",
+   "explanation": "Example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which signal introduces a summary?",
+   "options": [
+    "at first",
+    "on the other hand",
+    "in short",
+    "to begin with"
+   ],
+   "correctIndex": 2,
+   "back": "in short",
+   "explanation": "Summary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Listening to a text twice can help understanding.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

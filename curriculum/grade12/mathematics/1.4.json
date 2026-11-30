@@ -1,0 +1,507 @@
+{
+ "summary": "Infinite series: a series ∑aₙ converges if partial sums approach a finite limit. Geometric series ∑ a rⁿ converges to a/(1−r) when |r| < 1. The nth term test: if aₙ does not tend to 0, the series diverges.",
+ "keyPoints": [
+  "Convergence: partial sums tend to a limit.",
+  "Geometric: S = a/(1−r), |r| < 1.",
+  "nth term test for divergence."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "An infinite series ∑aₙ converges if its partial sums approach a finite limit. A geometric series with |r| < 1 converges to S = a/(1 − r). If |r| ≥ 1, it diverges. If the terms do not tend to zero, the series diverges (nth-term test)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify a and r for a geometric series. 2. Check |r| < 1. 3. Apply S = a/(1 − r). 4. For other series, test whether the terms tend to zero first."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The series 3 + 0.9 + 0.27 + … has a = 3, r = 0.3. Since |r| < 1, S = 3/0.7 = 30/7."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "∑ (1/2)ⁿ from n=1 equals:",
+   "options": [
+    "1/2",
+    "2",
+    "∞",
+    "1"
+   ],
+   "correctIndex": 3,
+   "back": "1",
+   "explanation": "(1/2)/(1−1/2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ 3(1/3)ⁿ⁻¹ from n=1 equals:",
+   "options": [
+    "1/3",
+    "9",
+    "3",
+    "9/2"
+   ],
+   "correctIndex": 3,
+   "back": "9/2",
+   "explanation": "3/(1−1/3).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The series 1 + 2 + 4 + … (r=2) is:",
+   "options": [
+    "convergent to 2",
+    "convergent to 0",
+    "convergent to 1",
+    "divergent"
+   ],
+   "correctIndex": 3,
+   "back": "divergent",
+   "explanation": "|r|≥1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The series ∑ 1/n diverges because:",
+   "options": [
+    "sum is 1",
+    "partial sums grow without bound",
+    "terms are negative",
+    "terms are zero"
+   ],
+   "correctIndex": 1,
+   "back": "partial sums grow without bound",
+   "explanation": "Harmonic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A geometric series with |r|<1 converges.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If aₙ → 0, the series ∑aₙ must converge.",
+   "back": "False",
+   "explanation": "Not necessarily (harmonic).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sum of a convergent geometric series is a/(______).",
+   "back": "1−r",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of 1 + 0.5 + 0.25 + … .",
+   "back": "2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Convert 0.333… to a fraction using a geometric series.",
+   "back": "1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does convergence mean?",
+   "back": "partial sums approach a finite number.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ (−1/2)ⁿ from n=0 equals:",
+   "options": [
+    "2/3",
+    "3/2",
+    "2",
+    "1/2"
+   ],
+   "correctIndex": 0,
+   "back": "2/3",
+   "explanation": "1/(1+1/2).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "A series with alternating signs can converge.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of ∑ₙ₌₀^∞ (0.1)ⁿ.",
+   "back": "10/9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which test detects divergence via terms?",
+   "options": [
+    "ratio test only",
+    "integral test only",
+    "nth term test",
+    "root test only"
+   ],
+   "correctIndex": 2,
+   "back": "nth term test",
+   "explanation": "nth term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The nth term test can prove divergence but not convergence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Does ∑ n/(n+1) converge? Justify briefly.",
+   "back": "No; terms tend to 1, not 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of ∑ₙ₌₁^∞ (2/3)ⁿ equals:",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "2/3"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "(2/3)/(1/3).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Partial sums of a convergent series converge.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write 0.121212… as a geometric series and sum it.",
+   "back": "12/99 = 4/33.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an infinite series?",
+   "back": "sum of infinitely many terms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the first term of ∑ 5(0.2)ⁿ⁻¹?",
+   "options": [
+    "5",
+    "1",
+    "0.2",
+    "25"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "a₁.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The series ∑ rⁿ diverges for |r| ≥ 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Sum of ∑ₙ₌₁^∞ 4(1/4)ⁿ⁻¹.",
+   "back": "16/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Convergence of ∑ 1/n² is:",
+   "options": [
+    "diverges",
+    "converges",
+    "grows",
+    "oscillates"
+   ],
+   "correctIndex": 1,
+   "back": "converges",
+   "explanation": "p-series p=2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of ∑ₙ₌₁^∞ (1/3)ⁿ is:",
+   "options": [
+    "1",
+    "2/3",
+    "1/3",
+    "1/2"
+   ],
+   "correctIndex": 3,
+   "back": "1/2",
+   "explanation": "(1/3)/(2/3).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of ∑ₙ₌₀^∞ 5(0.5)ⁿ is:",
+   "options": [
+    "10",
+    "2.5",
+    "20",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "5/(1−0.5).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "∑ₙ₌₁^∞ 1/2ⁿ⁻¹ equals:",
+   "options": [
+    "∞",
+    "1",
+    "2",
+    "1/2"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "a=1, r=1/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which series diverges?",
+   "options": [
+    "∑ (1/2)ⁿ",
+    "∑ (1/3)ⁿ",
+    "∑ 1/n",
+    "∑ 1/n²"
+   ],
+   "correctIndex": 2,
+   "back": "∑ 1/n",
+   "explanation": "Harmonic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ 1/n² converges.",
+   "back": "True",
+   "explanation": "p-series p=2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "∑ (−1)ⁿ diverges.",
+   "back": "True",
+   "explanation": "Oscillates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Sum ∑ₙ₌₁^∞ 2(1/5)ⁿ.",
+   "back": "1/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Sum ∑ₙ₌₀^∞ (1/4)ⁿ.",
+   "back": "4/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The ratio test for ∑ aₙ uses limit of:",
+   "options": [
+    "aₙ",
+    "aₙ − a_{n+1}",
+    "|a_{n+1}/aₙ|",
+    "√aₙ"
+   ],
+   "correctIndex": 2,
+   "back": "|a_{n+1}/aₙ|",
+   "explanation": "Ratio test.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ratio test gives convergence if limit < 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Does ∑ n/2ⁿ converge? (ratio test)",
+   "back": "yes (ratio → 1/2 < 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which series converges absolutely?",
+   "options": [
+    "∑ (−1)ⁿ/n",
+    "∑ n",
+    "∑ 1",
+    "∑ (−1)ⁿ/n²"
+   ],
+   "correctIndex": 3,
+   "back": "∑ (−1)ⁿ/n²",
+   "explanation": "Absolute.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Absolute convergence implies convergence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of 1 − 1/3 + 1/9 − … (geometric, r=−1/3).",
+   "back": "3/4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of ∑ (2/5)ⁿ from n=1 is:",
+   "options": [
+    "2/3",
+    "2/5",
+    "5/3",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "2/3",
+   "explanation": "(2/5)/(3/5).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A geometric series with r=1 diverges.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Express 0.999… as an infinite series and find its value.",
+   "back": "9 Σ (1/10)ⁿ from n=1 = 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “divergent series”?",
+   "options": [
+    "terms equal zero",
+    "sum equals zero",
+    "terms alternate",
+    "partial sums do not approach a finite limit"
+   ],
+   "correctIndex": 3,
+   "back": "partial sums do not approach a finite limit",
+   "explanation": "Divergence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A divergent series may still have terms tending to zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a conditionally convergent series.",
+   "back": "∑ (−1)ⁿ/n (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of the series with terms 1, 1/2, 1/4, … partial sum limit:",
+   "options": [
+    "1",
+    "2",
+    "∞",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Geometric.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infinite geometric series with |r|≥1 have no finite sum.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of ∑ₙ₌₁^∞ 1/(n(n+1)).",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “p-series”?",
+   "options": [
+    "geometric series",
+    "binomial series",
+    "arithmetic series",
+    "∑ 1/nᵖ"
+   ],
+   "correctIndex": 3,
+   "back": "∑ 1/nᵖ",
+   "explanation": "p-series.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "p-series converge for p > 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Does ∑ 1/√n converge?",
+   "back": "no (p = 1/2 < 1).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

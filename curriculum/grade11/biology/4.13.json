@@ -1,0 +1,529 @@
+{
+ "summary": "Bioinformatics uses computers to store, analyse and interpret biological data, especially DNA and protein sequences. It supports genome projects, disease research and evolutionary studies.",
+ "keyPoints": [
+  "Bioinformatics combines biology, computing and statistics.",
+  "Databases store sequences (e.g., GenBank).",
+  "Sequence alignment compares related genes.",
+  "Applications include medicine and conservation."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.13 introduces bioinformatics: computational analysis of DNA and protein sequences, databases, sequence alignment and applications in medicine and evolution."
+  },
+  {
+   "heading": "Tools",
+   "body": "Databases such as GenBank and UniProt store sequences; BLAST compares sequences; phylogenetic software builds evolutionary trees."
+  },
+  {
+   "heading": "Applications",
+   "body": "Genome projects, disease research, drug discovery and conservation genetics depend on bioinformatics."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Bioinformatics is:",
+   "options": [
+    "a sport",
+    "the use of computing to analyse biological data",
+    "the study of stars",
+    "the study of rocks"
+   ],
+   "correctIndex": 1,
+   "back": "the use of computing to analyse biological data",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A DNA sequence database is:",
+   "options": [
+    "Wikipedia only",
+    "GenBank",
+    "Google Maps",
+    "YouTube"
+   ],
+   "correctIndex": 1,
+   "back": "GenBank",
+   "explanation": "GenBank.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sequence alignment helps to:",
+   "options": [
+    "cook food",
+    "draw maps",
+    "compare similar genes",
+    "measure weight"
+   ],
+   "correctIndex": 2,
+   "back": "compare similar genes",
+   "explanation": "Alignment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A genome project aims to:",
+   "options": [
+    "sell medicines",
+    "build roads",
+    "sequence and map an organism’s genetic material",
+    "grow crops only"
+   ],
+   "correctIndex": 2,
+   "back": "sequence and map an organism’s genetic material",
+   "explanation": "Genome project.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bioinformatics helps in evolutionary studies by:",
+   "options": [
+    "measuring weight",
+    "recording weather",
+    "building phylogenetic trees from sequences",
+    "counting leaves"
+   ],
+   "correctIndex": 2,
+   "back": "building phylogenetic trees from sequences",
+   "explanation": "Phylogeny.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool is used for sequence comparison?",
+   "options": [
+    "BLAST",
+    "centrifuge",
+    "pH meter",
+    "microscope"
+   ],
+   "correctIndex": 0,
+   "back": "BLAST",
+   "explanation": "BLAST.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics uses statistics.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics can help diagnose disease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics has no role in medicine.",
+   "back": "False",
+   "explanation": "It has major roles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A file of nucleotide sequences is a DNA ______.",
+   "back": "sequence",
+   "explanation": "Data.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Bioinformatics combines biology, computing and ______.",
+   "back": "statistics",
+   "explanation": "Fields.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of bioinformatics in medicine.",
+   "back": "identifying disease-causing mutations (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a phylogenetic tree?",
+   "back": "a diagram of evolutionary relationships.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a genome?",
+   "back": "complete genetic material of an organism.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is BLAST?",
+   "back": "a tool that compares sequences to databases.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bioinformatician”?",
+   "options": [
+    "baker",
+    "pilot",
+    "lawyer",
+    "scientist who analyses biological data with computers"
+   ],
+   "correctIndex": 3,
+   "back": "scientist who analyses biological data with computers",
+   "explanation": "Role.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics supports drug discovery.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “big data” in biology?",
+   "options": [
+    "handwritten notes only",
+    "paper books only",
+    "small notebooks",
+    "large sets of biological data"
+   ],
+   "correctIndex": 3,
+   "back": "large sets of biological data",
+   "explanation": "Big data.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is computing needed for genome sequencing?",
+   "back": "genomes are huge and require software to assemble and analyse.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene prediction”?",
+   "options": [
+    "computational identification of genes in DNA",
+    "measuring DNA length",
+    "freezing DNA",
+    "extracting DNA"
+   ],
+   "correctIndex": 0,
+   "back": "computational identification of genes in DNA",
+   "explanation": "Gene prediction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics can predict protein structure from sequence.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “protein structure prediction”?",
+   "options": [
+    "counting amino acids only",
+    "heating protein",
+    "measuring protein weight",
+    "estimating 3D structure from sequence"
+   ],
+   "correctIndex": 3,
+   "back": "estimating 3D structure from sequence",
+   "explanation": "Prediction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one bioinformatics database for proteins.",
+   "back": "UniProt (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is UniProt?",
+   "back": "a database of protein sequences and functions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “comparative genomics”?",
+   "options": [
+    "studying one cell",
+    "studying cars",
+    "studying rocks",
+    "comparing genomes of different species"
+   ],
+   "correctIndex": 3,
+   "back": "comparing genomes of different species",
+   "explanation": "Comparative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Comparative genomics can show evolutionary relationships.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transcriptomics”?",
+   "options": [
+    "study of rocks",
+    "study of sound",
+    "study of all RNA in a cell",
+    "study of food"
+   ],
+   "correctIndex": 2,
+   "back": "study of all RNA in a cell",
+   "explanation": "Transcriptomics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is proteomics?",
+   "back": "the study of all proteins in a cell or organism.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data privacy in genomics”?",
+   "options": [
+    "sharing everything publicly",
+    "selling data",
+    "ignoring data",
+    "protecting personal genetic information"
+   ],
+   "correctIndex": 3,
+   "back": "protecting personal genetic information",
+   "explanation": "Privacy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics tools are often free online.",
+   "back": "True",
+   "explanation": "Many are.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genome annotation”?",
+   "options": [
+    "labelling genes and functions in a sequence",
+    "freezing samples",
+    "cutting DNA",
+    "drawing a picture"
+   ],
+   "correctIndex": 0,
+   "back": "labelling genes and functions in a sequence",
+   "explanation": "Annotation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is annotation important?",
+   "back": "it tells scientists what genes do.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sequence read?",
+   "back": "a short DNA fragment produced by sequencing.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sequencing machine”?",
+   "options": [
+    "centrifuge only",
+    "microscope only",
+    "instrument that reads DNA sequences",
+    "balance"
+   ],
+   "correctIndex": 2,
+   "back": "instrument that reads DNA sequences",
+   "explanation": "Sequencer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sequencing costs have fallen greatly in recent years.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one reason bioinformatics is growing fast.",
+   "back": "large amounts of genetic data need analysis (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field combines biology with statistics and computing?",
+   "options": [
+    "geology",
+    "astronomy",
+    "meteorology",
+    "bioinformatics"
+   ],
+   "correctIndex": 3,
+   "back": "bioinformatics",
+   "explanation": "Field.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tool predicts protein structure from sequence?",
+   "options": [
+    "scale",
+    "thermometer",
+    "microscope",
+    "AlphaFold"
+   ],
+   "correctIndex": 3,
+   "back": "AlphaFold",
+   "explanation": "AlphaFold.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which database stores nucleotide sequences?",
+   "options": [
+    "PubMed only",
+    "GenBank",
+    "YouTube",
+    "Wikipedia"
+   ],
+   "correctIndex": 1,
+   "back": "GenBank",
+   "explanation": "GenBank.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which format is used to store sequence data?",
+   "options": [
+    "MP3",
+    "FASTA",
+    "JPEG",
+    "PDF only"
+   ],
+   "correctIndex": 1,
+   "back": "FASTA",
+   "explanation": "FASTA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bioinformatics can analyse RNA sequencing data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sequence data are unimportant for medicine.",
+   "back": "False",
+   "explanation": "Sequence data are central to medicine.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The FASTA format stores sequences as ______ text.",
+   "back": "plain",
+   "explanation": "Format.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does “alignment score” indicate?",
+   "back": "how similar two sequences are.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a motif?",
+   "back": "short conserved sequence pattern.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “homology”?",
+   "options": [
+    "difference in function only",
+    "random similarity",
+    "mutation only",
+    "shared ancestry of genes or proteins"
+   ],
+   "correctIndex": 3,
+   "back": "shared ancestry of genes or proteins",
+   "explanation": "Homology.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Homologous genes can have similar sequences.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metagenomics”?",
+   "options": [
+    "study of stars",
+    "study of genetic material from environmental samples",
+    "study of rocks",
+    "study of single cells only"
+   ],
+   "correctIndex": 1,
+   "back": "study of genetic material from environmental samples",
+   "explanation": "Metagenomics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of metagenomics.",
+   "back": "studying soil microbes or gut bacteria (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bioinformatics pipeline”?",
+   "options": [
+    "sequence of computational steps",
+    "sequence of road steps",
+    "sequence of cooking steps",
+    "sequence of paint steps"
+   ],
+   "correctIndex": 0,
+   "back": "sequence of computational steps",
+   "explanation": "Pipeline.",
+   "difficulty": "medium"
+  }
+ ]
+}

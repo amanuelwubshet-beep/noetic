@@ -1,0 +1,530 @@
+{
+ "summary": "A vector has both magnitude and direction; a scalar has magnitude only. Vectors are drawn as arrows, with length showing magnitude and the arrowhead showing direction.",
+ "keyPoints": [
+  "Scalars have magnitude only: mass, time, temperature, speed, distance.",
+  "Vectors have magnitude and direction: displacement, velocity, acceleration, force.",
+  "A vector is drawn as an arrow to scale.",
+  "Types: zero (null), unit, equal and negative vectors."
+ ],
+ "details": [
+  {
+   "heading": "What a vector is",
+   "body": "A vector is a quantity that has both magnitude and direction. A scalar has only magnitude. Displacement, velocity, acceleration, force, momentum and electric field are vectors. Distance, speed, mass, time, energy and temperature are scalars.\n\nVectors are written with bold letters or with an arrow above the symbol. The magnitude of vector A is written |A| or A. A vector can be drawn as an arrow whose length represents its magnitude and whose direction represents its direction."
+  },
+  {
+   "heading": "Types of vectors",
+   "body": "Equal vectors have the same magnitude and direction, regardless of where they start. Opposite vectors have the same magnitude and opposite direction. A zero vector has zero magnitude and no defined direction. A unit vector has magnitude one and is used to show direction. Position vectors start at the origin. Free vectors can be moved parallel to themselves without changing their meaning.\n\nIn two dimensions, a vector can be described by its components along the x-axis and y-axis. If a vector has magnitude A and makes angle θ with the positive x-axis, then Aₓ = A cos θ and A_y = A sin θ."
+  },
+  {
+   "heading": "Resultant and equilibrant",
+   "body": "The resultant is the single vector that has the same effect as several vectors acting together. The equilibrant is the vector that balances the resultant, so it is equal in magnitude and opposite in direction. For example, if two forces act on a box and their resultant is 10 N to the east, then an equilibrant of 10 N to the west would hold the box still."
+  },
+  {
+   "heading": "Worked example: components of a displacement",
+   "body": "A student walks 5 m at 30° north of east. The components are: x = 5 cos 30° = 5 × 0.866 = 4.33 m east, and y = 5 sin 30° = 5 × 0.5 = 2.5 m north. These components can now be added to other displacements. The method works because the x and y directions are perpendicular and can be treated separately."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often add magnitudes without considering direction. For example, adding 3 N and 4 N in the same direction gives 7 N, but adding them at right angles gives 5 N. Another mistake is to use the wrong angle when computing components. Always check which axis the angle is measured from."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which quantity is a vector?",
+   "options": [
+    "temperature",
+    "mass",
+    "time",
+    "displacement"
+   ],
+   "correctIndex": 3,
+   "back": "displacement",
+   "explanation": "Displacement has direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is a scalar?",
+   "options": [
+    "speed",
+    "force",
+    "acceleration",
+    "velocity"
+   ],
+   "correctIndex": 0,
+   "back": "speed",
+   "explanation": "Speed has no direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A velocity of 50 km/h is incomplete because it lacks:",
+   "options": [
+    "units",
+    "time",
+    "mass",
+    "direction"
+   ],
+   "correctIndex": 3,
+   "back": "direction",
+   "explanation": "Velocity is a vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a vector?",
+   "options": [
+    "temperature",
+    "volume",
+    "age",
+    "force"
+   ],
+   "correctIndex": 3,
+   "back": "force",
+   "explanation": "Force has direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a scalar?",
+   "options": [
+    "mass",
+    "momentum",
+    "velocity",
+    "weight"
+   ],
+   "correctIndex": 0,
+   "back": "mass",
+   "explanation": "Mass has magnitude only.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a vector diagram, the length of the arrow represents:",
+   "options": [
+    "magnitude",
+    "direction only",
+    "colour",
+    "time"
+   ],
+   "correctIndex": 0,
+   "back": "magnitude",
+   "explanation": "Length shows size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a vector diagram, the arrowhead represents:",
+   "options": [
+    "mass",
+    "magnitude",
+    "temperature",
+    "direction"
+   ],
+   "correctIndex": 3,
+   "back": "direction",
+   "explanation": "Arrowhead shows direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A zero vector has:",
+   "options": [
+    "a fixed colour",
+    "zero magnitude",
+    "maximum magnitude",
+    "no units"
+   ],
+   "correctIndex": 1,
+   "back": "zero magnitude",
+   "explanation": "Null vector has zero length.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A unit vector has magnitude equal to:",
+   "options": [
+    "one",
+    "a hundred",
+    "ten",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "one",
+   "explanation": "Unit vectors have length one.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two vectors are equal when they have the same:",
+   "options": [
+    "magnitude only",
+    "direction only",
+    "magnitude and direction",
+    "colour only"
+   ],
+   "correctIndex": 2,
+   "back": "magnitude and direction",
+   "explanation": "Equal vectors match in both.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The negative of a vector has:",
+   "options": [
+    "the same magnitude and opposite direction",
+    "double magnitude",
+    "the same direction",
+    "zero magnitude"
+   ],
+   "correctIndex": 0,
+   "back": "the same magnitude and opposite direction",
+   "explanation": "Negative reverses direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Speed is a vector quantity.",
+   "back": "False",
+   "explanation": "Speed is a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement is a vector quantity.",
+   "back": "True",
+   "explanation": "Displacement includes direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Temperature is a vector quantity.",
+   "back": "False",
+   "explanation": "Temperature is a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is a scalar.",
+   "back": "False",
+   "explanation": "Acceleration has magnitude and direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Weight is a vector.",
+   "back": "True",
+   "explanation": "Weight acts downward.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A quantity with magnitude only is a ______.",
+   "back": "scalar",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A quantity with both magnitude and direction is a ______.",
+   "back": "vector",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vectors can be represented by an arrow drawn to ______.",
+   "back": "scale",
+   "explanation": "Scale drawing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vectors are shown algebraically in bold letters or with an ______ over the letter.",
+   "back": "arrow",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A velocity vector has magnitude and ______.",
+   "back": "direction",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between a scalar and a vector.",
+   "back": "a scalar has magnitude only; a vector has magnitude and direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two examples of scalar quantities.",
+   "back": "mass, time, temperature, speed, distance (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two examples of vector quantities.",
+   "back": "displacement, velocity, force, acceleration (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must a displacement include direction?",
+   "back": "because position change depends on where the object moved.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does an arrow show when drawing a vector?",
+   "back": "length for magnitude and head for direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a scalar?",
+   "back": "a quantity with magnitude only.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a vector?",
+   "back": "a quantity with magnitude and direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a null vector?",
+   "back": "a vector with zero magnitude and no direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a unit vector?",
+   "back": "a vector with magnitude equal to one.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the negative of a vector?",
+   "back": "a vector with the same magnitude and opposite direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair has both quantities as vectors?",
+   "options": [
+    "speed and distance",
+    "mass and time",
+    "age and height",
+    "force and velocity"
+   ],
+   "correctIndex": 3,
+   "back": "force and velocity",
+   "explanation": "Both have direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair has both quantities as scalars?",
+   "options": [
+    "force and weight",
+    "acceleration and force",
+    "distance and time",
+    "displacement and velocity"
+   ],
+   "correctIndex": 2,
+   "back": "distance and time",
+   "explanation": "Both lack direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car moves 20 m east. Which is the displacement?",
+   "options": [
+    "20 s",
+    "20 m/s",
+    "20 m",
+    "20 m east"
+   ],
+   "correctIndex": 3,
+   "back": "20 m east",
+   "explanation": "Displacement includes direction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car travels 20 m east then 20 m west. Its displacement is:",
+   "options": [
+    "40 m east",
+    "40 m west",
+    "zero",
+    "20 m"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "Displacement cancels.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity describes how far an object has moved along its path?",
+   "options": [
+    "displacement",
+    "velocity",
+    "distance",
+    "force"
+   ],
+   "correctIndex": 2,
+   "back": "distance",
+   "explanation": "Distance is a scalar path length.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Distance can be negative.",
+   "back": "False",
+   "explanation": "Distance is never negative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Displacement can be zero even when distance is not.",
+   "back": "True",
+   "explanation": "Round trip example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example where distance and displacement differ.",
+   "back": "a runner who goes round a track and returns to the start.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is displacement?",
+   "back": "change in position with direction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is distance?",
+   "back": "total length of the path travelled.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnitude”?",
+   "options": [
+    "direction",
+    "shape",
+    "size of a quantity",
+    "colour"
+   ],
+   "correctIndex": 2,
+   "back": "size of a quantity",
+   "explanation": "Magnitude is size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “direction”?",
+   "options": [
+    "its colour",
+    "the line along which a vector points",
+    "its mass",
+    "its size"
+   ],
+   "correctIndex": 1,
+   "back": "the line along which a vector points",
+   "explanation": "Direction is orientation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N force pulling to the right and 10 N to the left on the same object gives:",
+   "options": [
+    "a net force of zero",
+    "20 N to the left",
+    "10 N to the right",
+    "20 N to the right"
+   ],
+   "correctIndex": 0,
+   "back": "a net force of zero",
+   "explanation": "Equal opposite vectors cancel.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two vectors with equal magnitude but different directions are equal vectors.",
+   "back": "False",
+   "explanation": "Equal vectors need the same direction too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a unit of velocity?",
+   "options": [
+    "newton",
+    "second",
+    "metre per second",
+    "kilogram"
+   ],
+   "correctIndex": 2,
+   "back": "metre per second",
+   "explanation": "Velocity is m/s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are vectors drawn to scale?",
+   "back": "so that lengths represent magnitudes accurately.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Velocity, displacement and force are examples of ______ quantities.",
+   "back": "vector",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity has both size and direction?",
+   "options": [
+    "time",
+    "speed",
+    "acceleration",
+    "distance"
+   ],
+   "correctIndex": 2,
+   "back": "acceleration",
+   "explanation": "Acceleration has direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Momentum is a vector quantity.",
+   "back": "True",
+   "explanation": "Momentum has direction.",
+   "difficulty": "easy"
+  }
+ ]
+}

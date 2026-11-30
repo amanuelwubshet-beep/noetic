@@ -1,0 +1,570 @@
+{
+ "summary": "A capacitor stores charge: C = Q/V (farad). A parallel-plate capacitor has C = ε0 A/d; a dielectric multiplies capacitance by κ. Capacitors in series have 1/C = Σ1/Ci; in parallel C = ΣCi. Energy stored U = ½CV².",
+ "keyPoints": [
+  "C = Q/V; unit farad (F).",
+  "Parallel plate: C = ε0 A / d.",
+  "Dielectric increases capacitance by factor κ.",
+  "Series: 1/Ceq = Σ 1/Ci; parallel: Ceq = Σ Ci.",
+  "Stored energy U = ½ C V² = Q²/2C."
+ ],
+ "details": [
+  {
+   "heading": "What a capacitor is",
+   "body": "A capacitor stores electric charge and energy between two conductors separated by an insulator. Its capacitance is C = Q/V, where Q is the charge on each plate and V is the potential difference between them. The unit is the farad (F), where 1 F = 1 C/V. Practical capacitors are usually measured in microfarads or picofarads."
+  },
+  {
+   "heading": "Parallel plate capacitor",
+   "body": "For two parallel plates of area A separated by distance d with a vacuum or air between them, C = ε₀A/d, where ε₀ ≈ 8.85 × 10⁻¹² F/m. Increasing the plate area increases capacitance; increasing the separation decreases it."
+  },
+  {
+   "heading": "Energy stored",
+   "body": "The energy stored in a capacitor is U = ½QV = ½CV² = Q²/2C. This energy resides in the electric field between the plates."
+  },
+  {
+   "heading": "Capacitors in series and parallel",
+   "body": "In parallel, the equivalent capacitance is the sum: C = C₁ + C₂ + ... In series, the reciprocal adds: 1/C = 1/C₁ + 1/C₂ + ... This is the opposite of resistors. Series combinations give a smaller total capacitance."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A 4 μF capacitor is charged to 12 V. The charge is Q = CV = 4 × 10⁻⁶ × 12 = 4.8 × 10⁻⁵ C. The energy stored is U = ½CV² = ½ × 4 × 10⁻⁶ × 144 = 2.88 × 10⁻⁴ J."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes apply the resistor formulas to capacitors. Remember the reversed rules for series and parallel. Also, convert microfarads to farads before calculating energy."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Capacitance is defined as:",
+   "options": [
+    "charge times voltage",
+    "energy per coulomb",
+    "potential per unit charge",
+    "charge per unit potential difference"
+   ],
+   "correctIndex": 3,
+   "back": "charge per unit potential difference",
+   "explanation": "C = Q/V.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of capacitance is:",
+   "options": [
+    "farad",
+    "henry",
+    "volt",
+    "ohm"
+   ],
+   "correctIndex": 0,
+   "back": "farad",
+   "explanation": "F.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A capacitor of 2 μF charged to 10 V stores charge:",
+   "options": [
+    "5 μC",
+    "20 μC",
+    "200 μC",
+    "0.2 μC"
+   ],
+   "correctIndex": 1,
+   "back": "20 μC",
+   "explanation": "Q = CV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Capacitance of a parallel-plate capacitor increases when:",
+   "options": [
+    "charge decreases",
+    "voltage decreases",
+    "plate separation increases",
+    "plate area increases"
+   ],
+   "correctIndex": 3,
+   "back": "plate area increases",
+   "explanation": "C = ε0A/d.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Inserting a dielectric between the plates:",
+   "options": [
+    "stops charge",
+    "decreases capacitance",
+    "has no effect",
+    "increases capacitance"
+   ],
+   "correctIndex": 3,
+   "back": "increases capacitance",
+   "explanation": "κ > 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 4 μF capacitors in series give:",
+   "options": [
+    "16 μF",
+    "8 μF",
+    "2 μF",
+    "4 μF"
+   ],
+   "correctIndex": 2,
+   "back": "2 μF",
+   "explanation": "1/C = 1/4 + 1/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 4 μF capacitors in parallel give:",
+   "options": [
+    "4 μF",
+    "2 μF",
+    "8 μF",
+    "16 μF"
+   ],
+   "correctIndex": 2,
+   "back": "8 μF",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy stored in a capacitor is:",
+   "options": [
+    "½ C V²",
+    "C² V",
+    "C V",
+    "V/C"
+   ],
+   "correctIndex": 0,
+   "back": "½ C V²",
+   "explanation": "Standard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Capacitors are used in:",
+   "options": [
+    "making ice",
+    "measuring sound only",
+    "generating magnets only",
+    "storing energy in circuits"
+   ],
+   "correctIndex": 3,
+   "back": "storing energy in circuits",
+   "explanation": "Storage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dielectric is:",
+   "options": [
+    "a magnet",
+    "a conductor",
+    "a battery",
+    "an insulating material between plates"
+   ],
+   "correctIndex": 3,
+   "back": "an insulating material between plates",
+   "explanation": "Insulator.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Capacitance depends on the geometry and dielectric.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the voltage doubles the capacitance.",
+   "back": "False",
+   "explanation": "Capacitance is fixed by geometry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A capacitor blocks steady DC current in steady state.",
+   "back": "True",
+   "explanation": "Charges build up.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Capacitance is measured in ______.",
+   "back": "farads",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The permittivity of free space is written ε______.",
+   "back": "0",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Energy stored in a capacitor equals half C times ______ squared.",
+   "back": "V",
+   "explanation": "U = ½CV².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the capacitance of a parallel-plate capacitor with area 0.01 m², gap 0.001 m (ε0=8.85e-12).",
+   "back": "8.85×10⁻⁸ F (≈ 88.5 nF).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the energy stored in a 10 μF capacitor at 20 V.",
+   "back": "2×10⁻³ J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a dielectric increases capacitance.",
+   "back": "it reduces the electric field between plates, allowing more charge for the same voltage.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a capacitor?",
+   "back": "a device that stores electric charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dielectric?",
+   "back": "an insulating material placed between capacitor plates.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a farad?",
+   "back": "coulomb per volt.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “series capacitors”?",
+   "options": [
+    "have zero charge",
+    "have infinite capacitance",
+    "share the same voltage",
+    "share the same charge"
+   ],
+   "correctIndex": 3,
+   "back": "share the same charge",
+   "explanation": "Series charge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “parallel capacitors”?",
+   "options": [
+    "share the same charge",
+    "share the same voltage",
+    "are always zero",
+    "have reciprocal sums"
+   ],
+   "correctIndex": 1,
+   "back": "share the same voltage",
+   "explanation": "Parallel voltage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In series, the equivalent capacitance is smaller than the smallest individual capacitor.",
+   "back": "True",
+   "explanation": "Reciprocal sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three 6 μF capacitors in parallel give:",
+   "options": [
+    "18 μF",
+    "2 μF",
+    "36 μF",
+    "6 μF"
+   ],
+   "correctIndex": 0,
+   "back": "18 μF",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A capacitor with 50 μC and 10 V has capacitance:",
+   "options": [
+    "0.2 μF",
+    "40 μF",
+    "5 μF",
+    "500 μF"
+   ],
+   "correctIndex": 2,
+   "back": "5 μF",
+   "explanation": "C = Q/V.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are capacitors used in camera flashes?",
+   "back": "they store energy quickly and release it in a short burst.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “charging a capacitor”?",
+   "options": [
+    "shortening it",
+    "building up charge on its plates",
+    "heating it",
+    "removing the dielectric"
+   ],
+   "correctIndex": 1,
+   "back": "building up charge on its plates",
+   "explanation": "Charge build-up.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A capacitor stores charge rather than current.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field between capacitor plates is roughly:",
+   "options": [
+    "infinite",
+    "zero",
+    "uniform",
+    "circular"
+   ],
+   "correctIndex": 2,
+   "back": "uniform",
+   "explanation": "Parallel plates.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases the energy stored at fixed capacitance?",
+   "options": [
+    "lower voltage",
+    "higher voltage",
+    "smaller charge",
+    "less dielectric"
+   ],
+   "correctIndex": 1,
+   "back": "higher voltage",
+   "explanation": "U ∝ V².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Capacitance is always greater than zero.",
+   "back": "True",
+   "explanation": "It is a positive quantity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a microfarad?",
+   "back": "10⁻⁶ F.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20 μF capacitor is charged to 5 V. Stored energy is:",
+   "options": [
+    "100 μJ",
+    "250 μJ",
+    "50 μJ",
+    "500 μJ"
+   ],
+   "correctIndex": 1,
+   "back": "250 μJ",
+   "explanation": "½×20e-6×25 = 2.5e-4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how the separation of plates affects capacitance.",
+   "back": "capacitance is inversely proportional to plate separation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “capacitance of a sphere”?",
+   "options": [
+    "proportional to its radius",
+    "independent of size",
+    "proportional to voltage",
+    "inversely proportional to charge"
+   ],
+   "correctIndex": 0,
+   "back": "proportional to its radius",
+   "explanation": "C = 4πε0R.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Capacitors are used to smooth voltage in power supplies.",
+   "back": "True",
+   "explanation": "Filtering.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “time constant” for an RC circuit?",
+   "options": [
+    "R/C",
+    "R+C",
+    "RC",
+    "C/R"
+   ],
+   "correctIndex": 2,
+   "back": "RC",
+   "explanation": "τ = RC.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an application of capacitors in electronics.",
+   "back": "tuning radio circuits or filtering supply voltage (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the unit of charge stored?",
+   "back": "coulomb.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dielectric strength”?",
+   "options": [
+    "maximum field a dielectric can withstand",
+    "maximum current",
+    "maximum resistance",
+    "maximum speed"
+   ],
+   "correctIndex": 0,
+   "back": "maximum field a dielectric can withstand",
+   "explanation": "Breakdown.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Air can act as a dielectric.",
+   "back": "True",
+   "explanation": "Air insulates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two plates of area A separated by d have capacitance C. If area doubles, capacitance:",
+   "options": [
+    "halves",
+    "doubles",
+    "quadruples",
+    "is unchanged"
+   ],
+   "correctIndex": 1,
+   "back": "doubles",
+   "explanation": "C ∝ A.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is measured in farads?",
+   "options": [
+    "capacitance",
+    "resistance",
+    "charge",
+    "voltage"
+   ],
+   "correctIndex": 0,
+   "back": "capacitance",
+   "explanation": "Unit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two 3 μF capacitors in series give:",
+   "options": [
+    "1.5 μF",
+    "0.67 μF",
+    "3 μF",
+    "6 μF"
+   ],
+   "correctIndex": 0,
+   "back": "1.5 μF",
+   "explanation": "1/C = 1/3+1/3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5 μF capacitor is charged to 4 V. Its charge is:",
+   "options": [
+    "20 μC",
+    "80 μC",
+    "9 μC",
+    "1.25 μC"
+   ],
+   "correctIndex": 0,
+   "back": "20 μC",
+   "explanation": "Q = CV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy in a 2 μF capacitor at 100 V is:",
+   "options": [
+    "1 mJ",
+    "100 mJ",
+    "10 mJ",
+    "20 mJ"
+   ],
+   "correctIndex": 2,
+   "back": "10 mJ",
+   "explanation": "½×2e-6×1e4 = 0.01 J.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a dielectric reduces the charge a capacitor can hold at a given voltage.",
+   "back": "False",
+   "explanation": "It increases it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the capacitance of two 10 μF capacitors in parallel?",
+   "back": "20 μF.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

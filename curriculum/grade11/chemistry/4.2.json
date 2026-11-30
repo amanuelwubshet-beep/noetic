@@ -1,0 +1,543 @@
+{
+ "summary": "Reaction rate is the change in concentration of a reactant or product per unit time. Average rate = −Δ[A]/Δt. The rate law expresses rate in terms of concentrations raised to experimentally determined orders.",
+ "keyPoints": [
+  "Rate = −Δ[reactant]/Δt = +Δ[product]/Δt.",
+  "Rate law: rate = k[A]^m[B]^n.",
+  "Orders m, n are determined experimentally.",
+  "Units of rate: mol L⁻¹ s⁻¹."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.2 defines the rate of reaction, average and instantaneous rates, rate laws, reaction orders and experimental methods to determine rates."
+  },
+  {
+   "heading": "Rate law",
+   "body": "Rate = k[A]^m[B]^n; orders m and n are found experimentally. Overall order is m + n."
+  },
+  {
+   "heading": "Measurement",
+   "body": "Rates can be followed by measuring gas volume, mass loss, colour change or precipitate formation at intervals."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Rate of reaction is defined as:",
+   "options": [
+    "change in temperature",
+    "change in mass per volume",
+    "change in volume",
+    "change in concentration per unit time"
+   ],
+   "correctIndex": 3,
+   "back": "change in concentration per unit time",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of rate is commonly:",
+   "options": [
+    "mol s",
+    "L s",
+    "mol L⁻¹ s⁻¹",
+    "g mol"
+   ],
+   "correctIndex": 2,
+   "back": "mol L⁻¹ s⁻¹",
+   "explanation": "Units.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate law is written as:",
+   "options": [
+    "rate = [A]/[B]",
+    "rate = k[A]^m[B]^n",
+    "rate = m + n",
+    "rate = k + [A]"
+   ],
+   "correctIndex": 1,
+   "back": "rate = k[A]^m[B]^n",
+   "explanation": "Rate law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The rate constant k depends on:",
+   "options": [
+    "concentration",
+    "volume only",
+    "time",
+    "temperature"
+   ],
+   "correctIndex": 3,
+   "back": "temperature",
+   "explanation": "Arrhenius.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If rate doubles when [A] doubles, the order with respect to A is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Proportional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If rate is unchanged when [A] doubles, the order is:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "0",
+   "explanation": "Zero order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If rate quadruples when [A] doubles, the order is:",
+   "options": [
+    "2",
+    "0",
+    "4",
+    "1"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Second order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average rate between two times is calculated using:",
+   "options": [
+    "Δ concentration / Δtime",
+    "concentration times time",
+    "Δtime / Δconcentration",
+    "temperature / time"
+   ],
+   "correctIndex": 0,
+   "back": "Δ concentration / Δtime",
+   "explanation": "Average.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous rate is found from:",
+   "options": [
+    "average of all data",
+    "final value only",
+    "initial value only",
+    "slope of concentration–time curve at that time"
+   ],
+   "correctIndex": 3,
+   "back": "slope of concentration–time curve at that time",
+   "explanation": "Slope.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The overall order of a reaction is:",
+   "options": [
+    "sum of individual orders",
+    "product of orders",
+    "lowest order",
+    "difference of orders"
+   ],
+   "correctIndex": 0,
+   "back": "sum of individual orders",
+   "explanation": "Overall.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reactant concentration decreases during a reaction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The rate constant changes with concentration.",
+   "back": "False",
+   "explanation": "It depends only on temperature (and catalyst).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Orders must be equal to stoichiometric coefficients.",
+   "back": "False",
+   "explanation": "Orders are determined experimentally.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rate of reaction is the change in ______ per unit time.",
+   "back": "concentration",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A rate law with [A]² has order ______ with respect to A.",
+   "back": "2",
+   "explanation": "Order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The unit of k for a first-order reaction is ______.",
+   "back": "s⁻¹",
+   "explanation": "Units.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the average rate if [A] falls from 0.8 to 0.2 mol/L in 6 s.",
+   "back": "0.1 mol L⁻¹ s⁻¹.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the rate law for a reaction first order in A and second in B.",
+   "back": "rate = k[A][B]²",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the instantaneous rate more informative than the average rate?",
+   "back": "it shows the rate at a specific moment, important as concentrations change.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a rate law?",
+   "back": "equation relating rate to concentrations.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is reaction order?",
+   "back": "exponent of a concentration in the rate law.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the rate constant?",
+   "back": "proportionality constant in the rate law.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “zero-order reaction”?",
+   "options": [
+    "rate depends on concentration squared",
+    "rate is always zero",
+    "rate independent of reactant concentration",
+    "rate is infinite"
+   ],
+   "correctIndex": 2,
+   "back": "rate independent of reactant concentration",
+   "explanation": "Zero order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “first-order reaction”?",
+   "options": [
+    "rate proportional to two concentrations",
+    "rate proportional to one concentration",
+    "rate independent",
+    "rate constant"
+   ],
+   "correctIndex": 1,
+   "back": "rate proportional to one concentration",
+   "explanation": "First order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rates can be measured by monitoring colour change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gas volume produced is used to measure rate by:",
+   "options": [
+    "checking colour",
+    "measuring pH only",
+    "measuring mass only",
+    "monitoring volume over time"
+   ],
+   "correctIndex": 3,
+   "back": "monitoring volume over time",
+   "explanation": "Gas evolution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How would you measure rate of a precipitation reaction?",
+   "back": "measure turbidity or time to form a precipitate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct rate expression for 2A → B?",
+   "options": [
+    "d[B]/dt only",
+    "−2 d[A]/dt",
+    "d[A]/dt",
+    "−½ d[A]/dt"
+   ],
+   "correctIndex": 3,
+   "back": "−½ d[A]/dt",
+   "explanation": "Stoichiometry.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stoichiometric ratios always determine the rate law.",
+   "back": "False",
+   "explanation": "Experiment determines it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “initial rate method”?",
+   "options": [
+    "measuring colour only",
+    "measuring rate at start to find orders",
+    "measuring mass only",
+    "measuring rate at end"
+   ],
+   "correctIndex": 1,
+   "back": "measuring rate at start to find orders",
+   "explanation": "Method.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the effect of doubling concentration on a second-order reaction.",
+   "back": "rate increases by a factor of four.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a rate-determining step?",
+   "back": "the slowest step in a reaction mechanism.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “half-life” in a first-order reaction?",
+   "options": [
+    "changes with concentration",
+    "infinite",
+    "time for concentration to halve, constant",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "time for concentration to halve, constant",
+   "explanation": "First-order.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The rate of reaction can be negative when measured for a reactant.",
+   "back": "False",
+   "explanation": "It is defined with a sign to give positive rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reaction mechanism”?",
+   "options": [
+    "series of elementary steps",
+    "single step",
+    "final product only",
+    "catalyst only"
+   ],
+   "correctIndex": 0,
+   "back": "series of elementary steps",
+   "explanation": "Mechanism.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does the rate law tell about the mechanism?",
+   "back": "which species are involved in the slow step.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “elementary step”?",
+   "options": [
+    "a single molecular event",
+    "a stable product",
+    "a complex process",
+    "a rate constant"
+   ],
+   "correctIndex": 0,
+   "back": "a single molecular event",
+   "explanation": "Elementary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A catalyst changes the overall rate constant.",
+   "back": "True",
+   "explanation": "Lower activation energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the rate if k = 0.5 L/(mol·s), [A] = 2 mol/L, first order in A.",
+   "back": "1 mol L⁻¹ s⁻¹ (k[A]).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “rate”?",
+   "options": [
+    "amount of substance",
+    "speed of concentration change",
+    "volume of gas",
+    "mass of product"
+   ],
+   "correctIndex": 1,
+   "back": "speed of concentration change",
+   "explanation": "Rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reactant?",
+   "back": "a substance consumed in a reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “product”?",
+   "options": [
+    "catalyst",
+    "substance consumed",
+    "solvent",
+    "substance formed in a reaction"
+   ],
+   "correctIndex": 3,
+   "back": "substance formed in a reaction",
+   "explanation": "Product.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rate measurements are important for industrial processes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “time for complete reaction”?",
+   "options": [
+    "depends on rate",
+    "fixed for all reactions",
+    "independent of rate",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "depends on rate",
+   "explanation": "Rate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A reaction is first order in A. Doubling [A] changes rate by:",
+   "options": [
+    "a factor of 8",
+    "a factor of 2",
+    "a factor of 4",
+    "no change"
+   ],
+   "correctIndex": 1,
+   "back": "a factor of 2",
+   "explanation": "First order.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If rate = k[A]⁰, the reaction is:",
+   "options": [
+    "zero order",
+    "second order",
+    "first order",
+    "third order"
+   ],
+   "correctIndex": 0,
+   "back": "zero order",
+   "explanation": "Zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of k for a second-order reaction is:",
+   "options": [
+    "L mol⁻¹ s⁻¹",
+    "L s",
+    "mol L⁻¹ s⁻¹",
+    "s⁻¹"
+   ],
+   "correctIndex": 0,
+   "back": "L mol⁻¹ s⁻¹",
+   "explanation": "Second order.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The order of a reaction must be a whole number.",
+   "back": "False",
+   "explanation": "It can be fractional.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a rate constant tell you about a reaction?",
+   "back": "how fast the reaction is at a given temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the initial rate method?",
+   "back": "measuring rate at the beginning for different starting concentrations.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

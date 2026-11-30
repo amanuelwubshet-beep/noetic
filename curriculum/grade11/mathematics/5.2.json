@@ -1,0 +1,514 @@
+{
+ "summary": "Vectors can be represented algebraically (components, i and j) or geometrically (arrows). Operations: addition (head to tail), subtraction, scalar multiplication, and the position vector of a point.",
+ "keyPoints": [
+  "v = a i + b j.",
+  "Addition adds corresponding components.",
+  "Scalar multiplication scales components."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Vectors can be represented in standard position from the origin, or as a position vector. Two vectors are equal when they have the same components. Vector addition is done component by component, and the resultant can be found with the triangle or parallelogram rule."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Write each vector in component form. 2. Add or subtract component by component. 3. Convert back to magnitude and direction if needed. 4. Use the unit vector u = v/|v| to express direction."
+  },
+  {
+   "heading": "Worked example",
+   "body": "If u = (2, −1) and v = (−3, 5), then u + v = (−1, 4), with magnitude √17. The unit vector in the direction of v is (−3, 5)/√34."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "(1,2) + (3,−1) equals:",
+   "options": [
+    "(4, 1)",
+    "(2, 3)",
+    "(4, −3)",
+    "(3, −2)"
+   ],
+   "correctIndex": 0,
+   "back": "(4, 1)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(5,4) − (2,7) equals:",
+   "options": [
+    "(7, 11)",
+    "(3, 3)",
+    "(−3, 3)",
+    "(3, −3)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, −3)",
+   "explanation": "Subtract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "3(2,−1) equals:",
+   "options": [
+    "(2, −3)",
+    "(6, 3)",
+    "(5, −4)",
+    "(6, −3)"
+   ],
+   "correctIndex": 3,
+   "back": "(6, −3)",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In terms of i and j, the vector (4, −2) is:",
+   "options": [
+    "4i − 2j",
+    "4j − 2i",
+    "4i + 2j",
+    "−4i + 2j"
+   ],
+   "correctIndex": 0,
+   "back": "4i − 2j",
+   "explanation": "Notation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector addition is commutative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector subtraction is commutative.",
+   "back": "False",
+   "explanation": "a−b ≠ b−a.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The vector i has components ______.",
+   "back": "(1,0)",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find 2u − v if u = (1,3) and v = (4,−1).",
+   "back": "(−2, 7).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Express (−2, 5) using i and j.",
+   "back": "−2i + 5j.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a unit basis vector?",
+   "back": "i and j, of length 1 along axes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The position vector of point (3,−4) is:",
+   "options": [
+    "(3, −4)",
+    "(−4, 3)",
+    "(0, 0)",
+    "(3, 4)"
+   ],
+   "correctIndex": 0,
+   "back": "(3, −4)",
+   "explanation": "From origin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A vector can be translated without changing its components.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the resultant of (3,1) and (−1,4).",
+   "back": "(2, 5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is parallel to (2, 3)?",
+   "options": [
+    "(2, 4)",
+    "(−2, 3)",
+    "(4, 6)",
+    "(3, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(4, 6)",
+   "explanation": "Scalar multiple.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two vectors are parallel if one is a scalar multiple of the other.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find k so that (2,3) and (4,k) are parallel.",
+   "back": "k = 6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the vector from A(1,1) to B(3,5)?",
+   "options": [
+    "(4, 2)",
+    "(2, 4)",
+    "(−2, −4)",
+    "(3, 5)"
+   ],
+   "correctIndex": 1,
+   "back": "(2, 4)",
+   "explanation": "B−A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vectors can be represented in three dimensions with components (x,y,z).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write (1,2,3) in terms of i, j, k.",
+   "back": "i + 2j + 3k.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2,0) + (0,5) equals:",
+   "options": [
+    "(2, 5)",
+    "(0, 5)",
+    "(2, 0)",
+    "(5, 2)"
+   ],
+   "correctIndex": 0,
+   "back": "(2, 5)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a resultant vector?",
+   "back": "the sum of vectors.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the negative of (3,−2)?",
+   "options": [
+    "(−3, −2)",
+    "(2, −3)",
+    "(3, 2)",
+    "(−3, 2)"
+   ],
+   "correctIndex": 3,
+   "back": "(−3, 2)",
+   "explanation": "Negate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum of a vector and its negative is the zero vector.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the midpoint of segment from (2,4) to (6,8).",
+   "back": "(4, 6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(1,1) + (1,−1) equals:",
+   "options": [
+    "(1, 0)",
+    "(2, 0)",
+    "(2, 2)",
+    "(0, 2)"
+   ],
+   "correctIndex": 1,
+   "back": "(2, 0)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(2,3) − (5,−1) equals:",
+   "options": [
+    "(7, 2)",
+    "(−3, 4)",
+    "(3, −4)",
+    "(−7, 4)"
+   ],
+   "correctIndex": 1,
+   "back": "(−3, 4)",
+   "explanation": "Subtract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "−2(1,−3) equals:",
+   "options": [
+    "(−2, −6)",
+    "(1, 3)",
+    "(−2, 6)",
+    "(2, −6)"
+   ],
+   "correctIndex": 2,
+   "back": "(−2, 6)",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "i + 2j equals vector:",
+   "options": [
+    "(2, 1)",
+    "(1, 0)",
+    "(1, 2)",
+    "(0, 2)"
+   ],
+   "correctIndex": 2,
+   "back": "(1, 2)",
+   "explanation": "Components.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(0,0) + (7,−3) equals:",
+   "options": [
+    "(0,0)",
+    "(7,3)",
+    "(7, −3)",
+    "(−7,3)"
+   ],
+   "correctIndex": 2,
+   "back": "(7, −3)",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The vector (5,0) is parallel to i.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vector 3i has magnitude 3.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum 2(1,0) + 3(0,1).",
+   "back": "(2, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Express the vector from (−1,2) to (3,−4) in components.",
+   "back": "(4, −6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vectors are equal?",
+   "options": [
+    "(2,4) and 2(1,2)",
+    "(0,1) and (1,0)",
+    "(1,2) and (2,1)",
+    "(2,4) and (4,2)"
+   ],
+   "correctIndex": 0,
+   "back": "(2,4) and 2(1,2)",
+   "explanation": "Equal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Position vectors start at the origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find c so that (c, 6) ∥ (2, 4).",
+   "back": "c = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The midpoint of (1,3) and (5,7) is:",
+   "options": [
+    "(3, 5)",
+    "(4, 4)",
+    "(2, 2)",
+    "(6, 10)"
+   ],
+   "correctIndex": 0,
+   "back": "(3, 5)",
+   "explanation": "Average.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Scaling a vector by 0 gives the zero vector.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find 3u − 2v for u = (1,2) and v = (2,1).",
+   "back": "(−1, 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a linear combination of vectors?",
+   "back": "a sum of scalar multiples.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which combination equals (3,1)?",
+   "options": [
+    "2·(1,0)",
+    "1·(1,0) + 1·(2,1)",
+    "(1,1)",
+    "0·(1,1)"
+   ],
+   "correctIndex": 1,
+   "back": "1·(1,0) + 1·(2,1)",
+   "explanation": "(3,1).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every 2D vector can be written as a combination of i and j.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write (7,−2) as a combination of (1,0) and (0,1).",
+   "back": "7(1,0) − 2(0,1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector is opposite to (4,−1)?",
+   "options": [
+    "(1, 4)",
+    "(4, 1)",
+    "(−4, −1)",
+    "(−4, 1)"
+   ],
+   "correctIndex": 3,
+   "back": "(−4, 1)",
+   "explanation": "Negation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A translation moves all points by the same vector.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate (2,3) by (−1,4).",
+   "back": "(1, 7).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector from A(2,2) to B(2,8) is:",
+   "options": [
+    "(2, 8)",
+    "(6, 0)",
+    "(0, 6)",
+    "(0, −6)"
+   ],
+   "correctIndex": 2,
+   "back": "(0, 6)",
+   "explanation": "B−A.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Parallel vectors have proportional components.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the magnitude of 2i − 3j.",
+   "back": "√13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement about vector subtraction is true?",
+   "options": [
+    "a − b = ab",
+    "a − b = a + (−b)",
+    "a − b = b − a",
+    "a − b = −(a+b)"
+   ],
+   "correctIndex": 1,
+   "back": "a − b = a + (−b)",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  }
+ ]
+}

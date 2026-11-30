@@ -1,0 +1,554 @@
+{
+ "summary": "Thermal expansion: most materials expand when heated. Linear expansion ΔL = αLΔT; area and volume expansion follow similar rules. Water is an exception near 4 °C where it is densest.",
+ "keyPoints": [
+  "ΔL = αLΔT (linear expansion coefficient α).",
+  "Area expansion ΔA = 2αAΔT; volume ΔV = 3αVΔT (approximately).",
+  "Gaps and bridges need expansion joints.",
+  "Water is densest at 4 °C."
+ ],
+ "details": [
+  {
+   "heading": "Linear expansion",
+   "body": "Most solids expand when heated. For small temperature changes, the change in length is ΔL = αL₀ΔT, where α is the coefficient of linear expansion and L₀ is the original length. The unit of α is per kelvin (K⁻¹). Railway tracks leave small gaps between sections so that expansion on hot days does not bend them."
+  },
+  {
+   "heading": "Volume expansion and anomalous water",
+   "body": "Liquids and gases also expand. The change in volume is ΔV = βV₀ΔT, with β ≈ 3α for solids. Water is unusual: between 0 °C and 4 °C it contracts as it warms, so its density is greatest at 4 °C. This is why lakes freeze from the top and aquatic life survives beneath the ice."
+  },
+  {
+   "heading": "Worked example: a steel rail",
+   "body": "A steel rail of length 25 m at 10 °C is heated to 40 °C. With α = 12 × 10⁻⁶ K⁻¹, ΔL = 12 × 10⁻⁶ × 25 × 30 = 0.009 m, or 9 mm. This is why gaps of several millimetres are left between rail sections."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students forget to convert the temperature change correctly or use a total temperature when the difference is needed. Use ΔT, not T, in the expansion formula."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Thermal expansion means:",
+   "options": [
+    "decrease in size when heated",
+    "melting",
+    "increase in size when temperature rises",
+    "no change in size"
+   ],
+   "correctIndex": 2,
+   "back": "increase in size when temperature rises",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Linear expansion formula is:",
+   "options": [
+    "ΔL = αL/ΔT",
+    "ΔL = LΔT/α",
+    "ΔL = α/LΔT",
+    "ΔL = αLΔT"
+   ],
+   "correctIndex": 3,
+   "back": "ΔL = αLΔT",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do bridges have expansion joints?",
+   "options": [
+    "to stop expansion",
+    "to add paint",
+    "to allow expansion without damage",
+    "to reduce weight"
+   ],
+   "correctIndex": 2,
+   "back": "to allow expansion without damage",
+   "explanation": "Thermal stress.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A steel rod of length 1 m with α = 1.2×10⁻⁵ /K heated by 100 K expands by:",
+   "options": [
+    "12 mm",
+    "1.2 mm",
+    "1.2 m",
+    "0.12 mm"
+   ],
+   "correctIndex": 1,
+   "back": "1.2 mm",
+   "explanation": "ΔL = 1×1.2e-5×100.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material expands most for the same temperature rise?",
+   "options": [
+    "a liquid usually",
+    "none",
+    "a solid",
+    "a metal only"
+   ],
+   "correctIndex": 0,
+   "back": "a liquid usually",
+   "explanation": "Liquids expand more.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water is densest at:",
+   "options": [
+    "0 °C",
+    "100 °C",
+    "20 °C",
+    "4 °C"
+   ],
+   "correctIndex": 3,
+   "back": "4 °C",
+   "explanation": "Anomaly.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Why does ice float on water?",
+   "options": [
+    "water is solid",
+    "ice is heavier",
+    "ice has no mass",
+    "ice is less dense than water"
+   ],
+   "correctIndex": 3,
+   "back": "ice is less dense than water",
+   "explanation": "Density.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Thermal expansion of gas is:",
+   "options": [
+    "the smallest",
+    "zero",
+    "negative always",
+    "usually the largest"
+   ],
+   "correctIndex": 3,
+   "back": "usually the largest",
+   "explanation": "Gases expand most.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Volume expansion coefficient is roughly:",
+   "options": [
+    "α²",
+    "α/3",
+    "α + 3",
+    "3α for solids"
+   ],
+   "correctIndex": 3,
+   "back": "3α for solids",
+   "explanation": "Isotropic solid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Area expansion is roughly:",
+   "options": [
+    "α/2 times area",
+    "α times area",
+    "zero",
+    "2α times area times ΔT"
+   ],
+   "correctIndex": 3,
+   "back": "2α times area times ΔT",
+   "explanation": "2α.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most materials expand when heated.",
+   "back": "True",
+   "explanation": "General rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water contracts when heated from 0 °C to 4 °C.",
+   "back": "True",
+   "explanation": "Anomalous behaviour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thermal expansion of a solid depends on its original length.",
+   "back": "True",
+   "explanation": "Linear in L.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Thermal expansion coefficient α has units per ______.",
+   "back": "kelvin",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A gap in a railway track allows the rails to ______ without bending.",
+   "back": "expand",
+   "explanation": "Practical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Bimetal strips bend because two metals expand by ______ amounts.",
+   "back": "different",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 2 m steel rod (α=1.2e-5/K) heats by 50 K. Find the increase in length.",
+   "back": "1.2 mm (2×1.2e-5×50 = 1.2e-3 m).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a glass jar lid loosens when hot water is poured on it.",
+   "back": "the metal lid expands more than the glass, loosening the fit.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one use of bimetal strip.",
+   "back": "thermostats in ovens and irons (any valid use).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is thermal expansion?",
+   "back": "an increase in volume or length due to temperature rise.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is linear expansion?",
+   "back": "change in length of a solid with temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bimetal strip?",
+   "back": "two metals bonded together that bend when heated.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thermal stress”?",
+   "options": [
+    "stress from rest",
+    "stress from magnetism",
+    "stress caused by uneven expansion or contraction",
+    "stress from gravity only"
+   ],
+   "correctIndex": 2,
+   "back": "stress caused by uneven expansion or contraction",
+   "explanation": "Thermal stress.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cooling a solid makes it contract.",
+   "back": "True",
+   "explanation": "Usually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A glass bottle with a tight metal cap: heating the cap helps open it because:",
+   "options": [
+    "the metal expands more than glass",
+    "metal shrinks",
+    "cap is heavier",
+    "glass expands more"
+   ],
+   "correctIndex": 0,
+   "back": "the metal expands more than glass",
+   "explanation": "Differential expansion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Liquids generally expand more than solids for the same temperature rise.",
+   "back": "True",
+   "explanation": "Typical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is there a gap between railway rails?",
+   "back": "to allow thermal expansion in hot weather.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At 0 °C, water has volume V. At 4 °C it has volume:",
+   "options": [
+    "zero",
+    "slightly less than V",
+    "twice V",
+    "larger than V"
+   ],
+   "correctIndex": 1,
+   "back": "slightly less than V",
+   "explanation": "Water contracts to 4 °C.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pipes can burst if water freezes because water expands on freezing.",
+   "back": "True",
+   "explanation": "Ice expands.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the unit of α?",
+   "options": [
+    "per kelvin",
+    "metre",
+    "kelvin",
+    "joule"
+   ],
+   "correctIndex": 0,
+   "back": "per kelvin",
+   "explanation": "1/K.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “expansion joint”?",
+   "options": [
+    "gap or flexible connection that allows movement",
+    "a rigid weld",
+    "a glue",
+    "a steel bolt"
+   ],
+   "correctIndex": 0,
+   "back": "gap or flexible connection that allows movement",
+   "explanation": "Joint.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thermal expansion can be used to measure temperature.",
+   "back": "True",
+   "explanation": "Thermometers use liquid expansion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material expands least per degree?",
+   "options": [
+    "copper",
+    "zinc",
+    "aluminium",
+    "invar (nickel–iron alloy)"
+   ],
+   "correctIndex": 3,
+   "back": "invar (nickel–iron alloy)",
+   "explanation": "Low α alloy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do glass thermometers use liquid mercury or alcohol?",
+   "back": "liquids expand noticeably and steadily with temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "When a solid is heated, its molecules vibrate with greater ______.",
+   "back": "amplitude",
+   "explanation": "Explanation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 m aluminium rod (α=2.4e-5/K) heated by 10 K expands by:",
+   "options": [
+    "24 mm",
+    "0.024 mm",
+    "2.4 mm",
+    "0.24 mm"
+   ],
+   "correctIndex": 3,
+   "back": "0.24 mm",
+   "explanation": "1×2.4e-5×10 = 2.4e-4 m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the volume expansion of a 1 m³ solid heated by 10 K with α = 1e-5?",
+   "back": "3e-4 m³ (3αVΔT).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water expands when cooled from 4 °C to 0 °C.",
+   "back": "True",
+   "explanation": "Anomaly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct equation for volume expansion approximately?",
+   "options": [
+    "ΔV = 3αVΔT",
+    "ΔV = α/VΔT",
+    "ΔV = VΔT/α",
+    "ΔV = αVΔT"
+   ],
+   "correctIndex": 0,
+   "back": "ΔV = 3αVΔT",
+   "explanation": "Isotropic.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.5 m copper rod (α=1.7e-5/K) heated by 40 K expands by:",
+   "options": [
+    "0.034 mm",
+    "34 mm",
+    "3.4 mm",
+    "0.34 mm"
+   ],
+   "correctIndex": 3,
+   "back": "0.34 mm",
+   "explanation": "0.5×1.7e-5×40 = 3.4e-4 m = 0.34 mm.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which substance has the greatest thermal expansion coefficient?",
+   "options": [
+    "ethanol",
+    "invar",
+    "glass",
+    "steel"
+   ],
+   "correctIndex": 0,
+   "back": "ethanol",
+   "explanation": "Liquids expand more.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A concrete slab with no expansion gap may crack because:",
+   "options": [
+    "concrete melts",
+    "concrete is magnetic",
+    "concrete shrinks only",
+    "thermal expansion creates stress"
+   ],
+   "correctIndex": 3,
+   "back": "thermal expansion creates stress",
+   "explanation": "Thermal stress.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tight jar lid is loosened by warming the lid because the lid:",
+   "options": [
+    "melts",
+    "expands more than the glass",
+    "shrinks",
+    "becomes lighter"
+   ],
+   "correctIndex": 1,
+   "back": "expands more than the glass",
+   "explanation": "Differential.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ice cubes float because:",
+   "options": [
+    "ice is a gas",
+    "ice is less dense than water",
+    "ice contains air only",
+    "ice is heavier"
+   ],
+   "correctIndex": 1,
+   "back": "ice is less dense than water",
+   "explanation": "Density.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the density of water at 4 °C?",
+   "options": [
+    "minimum",
+    "undefined",
+    "zero",
+    "maximum"
+   ],
+   "correctIndex": 3,
+   "back": "maximum",
+   "explanation": "Anomaly.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a solid, expansion coefficient α is typically:",
+   "options": [
+    "negative",
+    "equal to 1",
+    "very large",
+    "small"
+   ],
+   "correctIndex": 3,
+   "back": "small",
+   "explanation": "Small per K.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gases expand more than liquids for the same temperature rise.",
+   "back": "True",
+   "explanation": "Gases are most expansive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thermal expansion is used in thermometers.",
+   "back": "True",
+   "explanation": "Mercury/alcohol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Thermal expansion never happens in liquids.",
+   "back": "False",
+   "explanation": "Liquids expand.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Thermal expansion coefficient of gas is roughly the same for ______ gases.",
+   "back": "all",
+   "explanation": "Ideal gas.",
+   "difficulty": "medium"
+  }
+ ]
+}

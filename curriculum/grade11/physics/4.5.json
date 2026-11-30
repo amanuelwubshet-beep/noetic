@@ -1,0 +1,558 @@
+{
+ "summary": "Mechanical energy is the sum of kinetic and potential energy. In the absence of non-conservative forces, total mechanical energy is conserved: KE + PE = constant.",
+ "keyPoints": [
+  "Mechanical energy E = KE + PE.",
+  "Conservation: E_initial = E_final when only conservative forces act.",
+  "Energy transforms between KE and PE.",
+  "Friction and air drag reduce mechanical energy."
+ ],
+ "details": [
+  {
+   "heading": "Mechanical energy",
+   "body": "Mechanical energy is the sum of kinetic and potential energy: E = KE + PE. When only conservative forces such as gravity and ideal springs do work, mechanical energy is conserved: E₁ = E₂. Energy changes form, for example from gravitational potential energy to kinetic energy, but the total stays the same."
+  },
+  {
+   "heading": "Conservation law in practice",
+   "body": "Take a ball dropped from height h. At the top, its energy is mgh and its speed is zero. Just before hitting the ground, its height is zero and its speed v satisfies ½mv² = mgh, so v = √(2gh). The energy is conserved in the absence of air resistance."
+  },
+  {
+   "heading": "Non-conservative forces",
+   "body": "When friction or air resistance acts, mechanical energy decreases and the lost energy appears as thermal energy. The total energy of the universe is conserved, but the mechanical energy of the system is not. The work done by friction equals the change in mechanical energy: W_friction = ΔE_mech."
+  },
+  {
+   "heading": "Worked example: a pendulum",
+   "body": "A 2 kg bob is released from a height of 0.5 m above its lowest point. At the bottom, its potential energy has become kinetic: ½mv² = mgh, so v = √(2 × 9.8 × 0.5) = √9.8 ≈ 3.1 m/s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes apply conservation of mechanical energy when friction is present. Check first whether non-conservative forces do work. Another mistake is to choose an inconsistent reference level for potential energy."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Mechanical energy is:",
+   "options": [
+    "power only",
+    "kinetic plus potential energy",
+    "heat only",
+    "work only"
+   ],
+   "correctIndex": 1,
+   "back": "kinetic plus potential energy",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Law of conservation of mechanical energy applies when:",
+   "options": [
+    "air resistance is high",
+    "only conservative forces do work",
+    "force is zero",
+    "friction does work"
+   ],
+   "correctIndex": 1,
+   "back": "only conservative forces do work",
+   "explanation": "No losses.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A falling ball converts potential energy into:",
+   "options": [
+    "heat only",
+    "sound only",
+    "kinetic energy",
+    "electrical energy"
+   ],
+   "correctIndex": 2,
+   "back": "kinetic energy",
+   "explanation": "Energy conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At the top of a swing, the energy is mostly:",
+   "options": [
+    "kinetic energy",
+    "sound",
+    "heat",
+    "potential energy"
+   ],
+   "correctIndex": 3,
+   "back": "potential energy",
+   "explanation": "Highest point.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At the bottom of a swing (ideal), the energy is mostly:",
+   "options": [
+    "kinetic energy",
+    "zero energy",
+    "potential energy",
+    "light"
+   ],
+   "correctIndex": 0,
+   "back": "kinetic energy",
+   "explanation": "Lowest point.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 kg ball dropped from 10 m (g=10, ideal) hits the ground with KE of:",
+   "options": [
+    "100 J",
+    "1000 J",
+    "1 J",
+    "10 J"
+   ],
+   "correctIndex": 0,
+   "back": "100 J",
+   "explanation": "mgh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor reduces mechanical energy?",
+   "options": [
+    "gravity only",
+    "friction",
+    "ideal springs",
+    "conservative forces"
+   ],
+   "correctIndex": 1,
+   "back": "friction",
+   "explanation": "Non-conservative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Total mechanical energy can increase without work being done.",
+   "back": "False",
+   "explanation": "Energy changes only via work.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mechanical energy is conserved in a pendulum with no air resistance.",
+   "back": "True",
+   "explanation": "Ideal case.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kinetic energy is always equal to potential energy during motion.",
+   "back": "False",
+   "explanation": "Only at specific points.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In an ideal fall, potential energy decreases while ______ energy increases.",
+   "back": "kinetic",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mechanical energy equals the sum of kinetic and ______ energy.",
+   "back": "potential",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 2 kg stone falls from 5 m, ignoring air. Find its speed at the ground (g=10).",
+   "back": "10 m/s (v² = 2gh = 100).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a pendulum eventually stops in real life.",
+   "back": "friction and air drag convert mechanical energy to heat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mechanical energy?",
+   "back": "the sum of kinetic and potential energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is conservation of energy?",
+   "back": "total energy stays constant in an isolated system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg object is at 10 m height. Its potential energy (g=10) is:",
+   "options": [
+    "100 J",
+    "300 J",
+    "30 J",
+    "3000 J"
+   ],
+   "correctIndex": 1,
+   "back": "300 J",
+   "explanation": "mgh.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object sliding down a frictionless slope from height h has speed v at bottom where:",
+   "options": [
+    "v = h/g",
+    "v = gh",
+    "v = 2gh",
+    "v = √(2gh)"
+   ],
+   "correctIndex": 3,
+   "back": "v = √(2gh)",
+   "explanation": "Energy conservation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “energy dissipation”?",
+   "options": [
+    "energy converted into unwanted forms such as heat",
+    "energy created",
+    "energy destroyed fully",
+    "energy stored forever"
+   ],
+   "correctIndex": 0,
+   "back": "energy converted into unwanted forms such as heat",
+   "explanation": "Losses.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A roller coaster loses energy to friction on each cycle.",
+   "back": "True",
+   "explanation": "Real systems lose energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe energy changes for a ball thrown up and falling back (ideal).",
+   "back": "KE converts to PE on the way up, PE converts back to KE on the way down.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The total mechanical energy of a freely falling body (ideal) is:",
+   "options": [
+    "increasing",
+    "decreasing to zero",
+    "constant",
+    "infinite"
+   ],
+   "correctIndex": 2,
+   "back": "constant",
+   "explanation": "Conserved.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conservative forces store energy in a reversible way.",
+   "back": "True",
+   "explanation": "Gravity and springs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A satellite in orbit has mechanical energy that is:",
+   "options": [
+    "zero",
+    "approximately constant",
+    "rapidly increasing",
+    "exactly zero kinetic"
+   ],
+   "correctIndex": 1,
+   "back": "approximately constant",
+   "explanation": "No significant drag.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a bouncing ball not return to its original height?",
+   "back": "some energy is lost as heat and sound at impact.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isolated system”?",
+   "options": [
+    "a system with no external energy exchange",
+    "a system with no mass",
+    "a system that is always hot",
+    "a system on Mars"
+   ],
+   "correctIndex": 0,
+   "back": "a system with no external energy exchange",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In the absence of friction, a block released from rest on a slope reaches the bottom with speed determined by height.",
+   "back": "True",
+   "explanation": "v = √(2gh).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Energy is ______ when forces are conservative.",
+   "back": "conserved",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A spring toy stores energy when compressed. This is:",
+   "options": [
+    "sound",
+    "heat",
+    "kinetic energy",
+    "elastic potential energy"
+   ],
+   "correctIndex": 3,
+   "back": "elastic potential energy",
+   "explanation": "Spring energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the law of conservation of mechanical energy.",
+   "back": "in the absence of non-conservative forces, the total mechanical energy of a system remains constant.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is potential energy?",
+   "back": "energy stored by position or shape.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.5 kg ball at 4 m height (g=10) has potential energy:",
+   "options": [
+    "20 J",
+    "2 J",
+    "5 J",
+    "40 J"
+   ],
+   "correctIndex": 0,
+   "back": "20 J",
+   "explanation": "mgh = 0.5×10×4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a non-conservative force?",
+   "options": [
+    "spring force",
+    "electric force between fixed charges",
+    "kinetic friction",
+    "gravity"
+   ],
+   "correctIndex": 2,
+   "back": "kinetic friction",
+   "explanation": "Dissipative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mechanical energy is not conserved when friction does work.",
+   "back": "True",
+   "explanation": "Friction removes energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pendulum bob at lowest point”?",
+   "options": [
+    "maximum kinetic energy",
+    "zero energy",
+    "zero speed",
+    "maximum potential energy"
+   ],
+   "correctIndex": 0,
+   "back": "maximum kinetic energy",
+   "explanation": "Lowest point.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What form of energy does a moving car have?",
+   "back": "kinetic energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Potential energy depends on reference height.",
+   "back": "True",
+   "explanation": "Choice of zero level.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reference level?",
+   "back": "a chosen height where potential energy is taken as zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg mass at 5 m height and 0 speed has total mechanical energy (g=10) of:",
+   "options": [
+    "10 J",
+    "100 J",
+    "50 J",
+    "200 J"
+   ],
+   "correctIndex": 1,
+   "back": "100 J",
+   "explanation": "mgh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A falling object loses potential energy and gains:",
+   "options": [
+    "heat only",
+    "inertia",
+    "kinetic energy",
+    "mass"
+   ],
+   "correctIndex": 2,
+   "back": "kinetic energy",
+   "explanation": "Conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A skier on a frictionless slope reaches a lower point with:",
+   "options": [
+    "same height",
+    "zero speed",
+    "less speed",
+    "greater speed"
+   ],
+   "correctIndex": 3,
+   "back": "greater speed",
+   "explanation": "Energy conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mechanical energy is never conserved in real systems.",
+   "back": "False",
+   "explanation": "It is conserved when only conservative forces act.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A pendulum in air loses energy over time.",
+   "back": "True",
+   "explanation": "Air drag.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which energy is stored in a stretched rubber band?",
+   "options": [
+    "chemical energy",
+    "light",
+    "kinetic energy",
+    "elastic potential energy"
+   ],
+   "correctIndex": 3,
+   "back": "elastic potential energy",
+   "explanation": "Elastic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg object falls 4 m (g=10, ideal). Its speed just before landing is:",
+   "options": [
+    "4 m/s",
+    "√80 m/s",
+    "8 m/s",
+    "40 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "√80 m/s",
+   "explanation": "v² = 2gh = 80.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A block slides down a frictionless incline of height 5 m. Its speed at the bottom (g=10) is:",
+   "options": [
+    "50 m/s",
+    "10 m/s",
+    "2.5 m/s",
+    "5 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "10 m/s",
+   "explanation": "v = √(2·10·5)=10.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ideal pendulum, mechanical energy at the highest point is:",
+   "options": [
+    "larger at the top",
+    "equal to energy at the lowest point",
+    "smaller at the top",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "equal to energy at the lowest point",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dissipated energy”?",
+   "options": [
+    "energy created",
+    "energy gained",
+    "energy lost to heat and sound",
+    "energy stored"
+   ],
+   "correctIndex": 2,
+   "back": "energy lost to heat and sound",
+   "explanation": "Loss.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ideal system?",
+   "back": "a system with no energy losses.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What forms of energy does a rolling ball have?",
+   "back": "kinetic energy (translational and rotational).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

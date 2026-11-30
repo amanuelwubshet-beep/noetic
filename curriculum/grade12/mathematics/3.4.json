@@ -1,0 +1,508 @@
+{
+ "summary": "Sampling: a population is the whole group; a sample is a subset. Techniques include simple random, systematic, stratified, cluster and convenience sampling. Sampling bias undermines validity.",
+ "keyPoints": [
+  "Simple random: each member equally likely.",
+  "Stratified: sample from subgroups.",
+  "Cluster: sample whole groups.",
+  "Systematic: every kth member."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Sampling takes part of a population to estimate its characteristics. Simple random sampling gives each member equal chance. Stratified sampling divides the population into groups and samples each group. Systematic sampling picks every kth member after a random start. Cluster sampling chooses whole groups."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Define the population and the sampling frame. 2. Choose a method suited to the structure. 3. Draw the sample without bias. 4. Report the method and its possible bias."
+  },
+  {
+   "heading": "Worked example",
+   "body": "To survey 200 students from a school of 1000 with two grades of 600 and 400, a stratified sample takes 120 from grade 1 and 80 from grade 2, keeping the proportions."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Choosing every 10th person on a list is:",
+   "options": [
+    "systematic sampling",
+    "simple random",
+    "cluster",
+    "stratified"
+   ],
+   "correctIndex": 0,
+   "back": "systematic sampling",
+   "explanation": "Every kth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dividing population into strata and sampling each is:",
+   "options": [
+    "stratified sampling",
+    "convenience",
+    "systematic",
+    "cluster"
+   ],
+   "correctIndex": 0,
+   "back": "stratified sampling",
+   "explanation": "Strata.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Selecting whole schools at random is:",
+   "options": [
+    "stratified",
+    "simple random",
+    "systematic",
+    "cluster sampling"
+   ],
+   "correctIndex": 3,
+   "back": "cluster sampling",
+   "explanation": "Clusters.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Interviewing people who are easy to reach is:",
+   "options": [
+    "convenience sampling",
+    "stratified",
+    "cluster",
+    "simple random"
+   ],
+   "correctIndex": 0,
+   "back": "convenience sampling",
+   "explanation": "Convenience.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Simple random sampling gives each member:",
+   "options": [
+    "no chance",
+    "zero bias only",
+    "higher chance for some",
+    "equal chance"
+   ],
+   "correctIndex": 3,
+   "back": "equal chance",
+   "explanation": "Equal probability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sample is a subset of the population.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Convenience samples are always representative.",
+   "back": "False",
+   "explanation": "They can be biased.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A subset of a population used for inference is a ______.",
+   "back": "sample",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the sampling method: randomly choose 20 students from each grade.",
+   "back": "stratified sampling.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is random selection important?",
+   "back": "reduces bias and allows generalisation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is sampling bias?",
+   "back": "systematic error from unrepresentative samples.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sampling method is most prone to bias?",
+   "options": [
+    "stratified",
+    "convenience",
+    "systematic",
+    "simple random"
+   ],
+   "correctIndex": 1,
+   "back": "convenience",
+   "explanation": "Bias.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A larger sample always eliminates bias.",
+   "back": "False",
+   "explanation": "Bias comes from design, not size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the advantage of cluster sampling.",
+   "back": "cheaper and easier to organise.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Population refers to:",
+   "options": [
+    "a sample",
+    "a statistic",
+    "all members of the group of interest",
+    "a subset"
+   ],
+   "correctIndex": 2,
+   "back": "all members of the group of interest",
+   "explanation": "Population.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A statistic describes a sample; a parameter describes a population.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two disadvantages of convenience sampling.",
+   "back": "bias and low representativeness.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method ensures each subgroup is represented?",
+   "options": [
+    "simple random",
+    "cluster",
+    "convenience",
+    "stratified"
+   ],
+   "correctIndex": 3,
+   "back": "stratified",
+   "explanation": "Strata.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sampling frame is the list from which the sample is drawn.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how to draw a systematic sample of size 5 from 50.",
+   "back": "pick random start among first 10 then every 10th.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a parameter?",
+   "options": [
+    "sample variance",
+    "sample size",
+    "sample mean",
+    "population mean"
+   ],
+   "correctIndex": 3,
+   "back": "population mean",
+   "explanation": "Population.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sampling error decreases as sample size increases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain non-response bias.",
+   "back": "people who do not respond differ from those who do.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Random sampling reduces:",
+   "options": [
+    "sample size",
+    "variance",
+    "selection bias",
+    "population size"
+   ],
+   "correctIndex": 2,
+   "back": "selection bias",
+   "explanation": "Bias.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A census is a sample of the population.",
+   "back": "False",
+   "explanation": "A census surveys the whole population.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a population in a school survey.",
+   "back": "all students in the school.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Quota sampling is closest to:",
+   "options": [
+    "census",
+    "cluster",
+    "simple random",
+    "stratified sampling without random selection"
+   ],
+   "correctIndex": 3,
+   "back": "stratified sampling without random selection",
+   "explanation": "Non-random.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stratified sampling can improve precision.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a census?",
+   "back": "a complete enumeration of the population.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which statement is true?",
+   "options": [
+    "samples are used to estimate population parameters",
+    "populations are subsets",
+    "samples equal populations",
+    "parameters describe samples"
+   ],
+   "correctIndex": 0,
+   "back": "samples are used to estimate population parameters",
+   "explanation": "Inference.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample size affects margin of error.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why we use a sample rather than a census in large surveys.",
+   "back": "cost and time constraints.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A random sample of 5 from 100 students where each student has equal chance is:",
+   "options": [
+    "simple random",
+    "convenience",
+    "stratified",
+    "systematic"
+   ],
+   "correctIndex": 0,
+   "back": "simple random",
+   "explanation": "Equal chance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sampling design should be decided before data collection.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define sampling frame.",
+   "back": "the list of population members from which samples are drawn.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Taking every fifth customer at a shop is:",
+   "options": [
+    "systematic sampling",
+    "simple random",
+    "cluster",
+    "stratified"
+   ],
+   "correctIndex": 0,
+   "back": "systematic sampling",
+   "explanation": "Every fifth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Choosing 10 people from each age group is:",
+   "options": [
+    "systematic",
+    "simple random",
+    "convenience",
+    "stratified sampling"
+   ],
+   "correctIndex": 3,
+   "back": "stratified sampling",
+   "explanation": "Groups.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Randomly selecting 5 villages and surveying all households within them is:",
+   "options": [
+    "systematic",
+    "stratified",
+    "cluster sampling",
+    "convenience"
+   ],
+   "correctIndex": 2,
+   "back": "cluster sampling",
+   "explanation": "Clusters.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Drawing names from a hat is:",
+   "options": [
+    "simple random sampling",
+    "systematic",
+    "cluster",
+    "convenience"
+   ],
+   "correctIndex": 0,
+   "back": "simple random sampling",
+   "explanation": "Random.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Random sampling avoids systematic selection bias.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sample of 1 person can estimate a population mean reliably.",
+   "back": "False",
+   "explanation": "Too small.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which method is best if subgroups differ widely?",
+   "back": "stratified sampling.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a method when the population is spread across many locations.",
+   "back": "cluster sampling.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a parameter?",
+   "back": "a numerical summary of a population.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A statistic is:",
+   "options": [
+    "a population value",
+    "a census",
+    "a sampling frame",
+    "a numerical summary of a sample"
+   ],
+   "correctIndex": 3,
+   "back": "a numerical summary of a sample",
+   "explanation": "Statistic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Population parameters are usually unknown.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the difference between a sample and a population.",
+   "back": "sample is a subset; population is the entire group.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Voluntary response samples often produce:",
+   "options": [
+    "bias",
+    "equal representation",
+    "zero error",
+    "perfect accuracy"
+   ],
+   "correctIndex": 0,
+   "back": "bias",
+   "explanation": "Self-selection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Self-selected surveys are representative of the population.",
+   "back": "False",
+   "explanation": "They are biased.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a method to reduce non-response bias.",
+   "back": "follow-up contacts or incentives (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

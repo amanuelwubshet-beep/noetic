@@ -1,0 +1,515 @@
+{
+ "summary": "Viruses are acellular infectious agents made of nucleic acid (DNA or RNA) enclosed in a protein capsid, sometimes with an envelope. They replicate only inside host cells. Viruses are classified by genome, shape and host.",
+ "keyPoints": [
+  "Viruses are not cells.",
+  "Capsid: protein coat; envelope: lipid layer.",
+  "Viruses reproduce inside living host cells.",
+  "Symmetry: helical, icosahedral, complex."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Viruses are acellular infectious particles: a nucleic acid genome (DNA or RNA) inside a protein capsid, sometimes with a lipid envelope. They replicate only inside host cells. The lytic cycle kills the host cell; the lysogenic cycle integrates the viral DNA into the host genome."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the genome type. 2. Identify the symmetry (helical or icosahedral). 3. Describe the cycle. 4. Explain why antibiotics do not treat viruses: they lack bacterial targets."
+  },
+  {
+   "heading": "Worked example",
+   "body": "HIV is a retrovirus with an RNA genome. It uses reverse transcriptase to make DNA copies that integrate into host immune cells."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Viruses are made of:",
+   "options": [
+    "peptidoglycan",
+    "cells only",
+    "chitin",
+    "nucleic acid and protein"
+   ],
+   "correctIndex": 3,
+   "back": "nucleic acid and protein",
+   "explanation": "Structure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The protein coat of a virus is called the:",
+   "options": [
+    "capsid",
+    "cell wall",
+    "nucleus",
+    "envelope only"
+   ],
+   "correctIndex": 0,
+   "back": "capsid",
+   "explanation": "Capsid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Viruses replicate:",
+   "options": [
+    "by binary fission",
+    "only inside host cells",
+    "in water only",
+    "in soil"
+   ],
+   "correctIndex": 1,
+   "back": "only inside host cells",
+   "explanation": "Obligate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which virus has an envelope?",
+   "options": [
+    "poliovirus",
+    "rhinovirus",
+    "adenovirus",
+    "influenza"
+   ],
+   "correctIndex": 3,
+   "back": "influenza",
+   "explanation": "Envelope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A bacteriophage infects:",
+   "options": [
+    "plants",
+    "bacteria",
+    "fungi",
+    "humans only"
+   ],
+   "correctIndex": 1,
+   "back": "bacteria",
+   "explanation": "Phage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses are living cells.",
+   "back": "False",
+   "explanation": "They are acellular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses can have DNA or RNA genomes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A virus that infects bacteria is called a ______.",
+   "back": "bacteriophage",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the two main parts of a virus.",
+   "back": "nucleic acid and capsid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the lytic cycle in one sentence.",
+   "back": "virus enters, replicates, bursts cell to release new virions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a virion?",
+   "back": "a complete infectious virus particle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Icosahedral capsids have 20 triangular faces.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do antibiotics not work against viruses?",
+   "back": "viruses lack bacterial targets and replicate in host cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Retroviruses have:",
+   "options": [
+    "protein only",
+    "no genome",
+    "RNA genome and reverse transcriptase",
+    "DNA genome only"
+   ],
+   "correctIndex": 2,
+   "back": "RNA genome and reverse transcriptase",
+   "explanation": "HIV.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "HIV is a retrovirus.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one viral disease.",
+   "back": "influenza, measles, or HIV/AIDS (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Viruses are classified mainly by:",
+   "options": [
+    "size of host only",
+    "type of genome and capsid",
+    "colour",
+    "location"
+   ],
+   "correctIndex": 1,
+   "back": "type of genome and capsid",
+   "explanation": "Classification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some viruses can remain dormant in host cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a lysogenic cycle?",
+   "back": "viral DNA integrates into host genome and replicates with it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Viral envelopes are derived from:",
+   "options": [
+    "plant cell walls",
+    "fungal chitin",
+    "host cell membranes",
+    "bacterial peptidoglycan"
+   ],
+   "correctIndex": 2,
+   "back": "host cell membranes",
+   "explanation": "Envelope.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses can cause cancer in some cases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of viruses in medicine.",
+   "back": "gene therapy vectors (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Viroids differ from viruses because they have:",
+   "options": [
+    "protein only",
+    "lipid only",
+    "DNA only",
+    "RNA only without a capsid"
+   ],
+   "correctIndex": 3,
+   "back": "RNA only without a capsid",
+   "explanation": "Viroid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Prions are infectious proteins without nucleic acid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a capsomere?",
+   "back": "protein subunit forming the capsid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a plant virus?",
+   "options": [
+    "rabies",
+    "tobacco mosaic virus",
+    "HIV",
+    "polio"
+   ],
+   "correctIndex": 1,
+   "back": "tobacco mosaic virus",
+   "explanation": "Plant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses can be seen with light microscopes.",
+   "back": "False",
+   "explanation": "Need electron microscopy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why viruses are called obligate intracellular parasites.",
+   "back": "they need a host cell machinery to replicate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a DNA virus?",
+   "options": [
+    "influenza",
+    "herpesvirus",
+    "rhinovirus",
+    "HIV"
+   ],
+   "correctIndex": 1,
+   "back": "herpesvirus",
+   "explanation": "DNA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vaccines train the immune system against viruses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does a viral envelope help with?",
+   "back": "helps attach to and enter host cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which viral disease is preventable by vaccine?",
+   "options": [
+    "malaria",
+    "leprosy",
+    "cholera",
+    "measles"
+   ],
+   "correctIndex": 3,
+   "back": "measles",
+   "explanation": "Measles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viral mutation can make vaccines less effective over time.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the central dogma reversal in retroviruses.",
+   "back": "RNA to DNA via reverse transcription.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a virus’s host range?",
+   "options": [
+    "its genome length",
+    "the set of species it can infect",
+    "its colour",
+    "its size"
+   ],
+   "correctIndex": 1,
+   "back": "the set of species it can infect",
+   "explanation": "Host range.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses evolve rapidly.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define a bacteriophage.",
+   "back": "a virus that infects bacteria.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Influenza virus has which genome type?",
+   "options": [
+    "protein",
+    "segmented RNA",
+    "DNA",
+    "lipid"
+   ],
+   "correctIndex": 1,
+   "back": "segmented RNA",
+   "explanation": "RNA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which virus causes COVID-19?",
+   "options": [
+    "polio",
+    "measles",
+    "HIV",
+    "SARS-CoV-2"
+   ],
+   "correctIndex": 3,
+   "back": "SARS-CoV-2",
+   "explanation": "Coronavirus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Polio virus belongs to the:",
+   "options": [
+    "Poxviridae",
+    "Picornaviridae family",
+    "Retroviridae",
+    "Herpesviridae"
+   ],
+   "correctIndex": 1,
+   "back": "Picornaviridae family",
+   "explanation": "Family.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Viruses that infect plants are called:",
+   "options": [
+    "prions",
+    "plant viruses",
+    "bacteriophages",
+    "zoonoses"
+   ],
+   "correctIndex": 1,
+   "back": "plant viruses",
+   "explanation": "Plant virus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viral capsids protect nucleic acid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viruses can exist outside a host.",
+   "back": "True",
+   "explanation": "As virions, yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the lytic vs lysogenic cycle difference.",
+   "back": "lytic kills host; lysogenic integrates and waits.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the protein coat of a virus.",
+   "back": "capsid.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a DNA bacteriophage?",
+   "options": [
+    "tobacco mosaic",
+    "T4",
+    "T2 only",
+    "HIV"
+   ],
+   "correctIndex": 1,
+   "back": "T4",
+   "explanation": "T4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Retroviruses use reverse transcriptase.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an enveloped RNA virus.",
+   "back": "influenza or coronavirus (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which viral disease causes AIDS?",
+   "options": [
+    "mumps",
+    "HIV",
+    "Ebola only",
+    "polio"
+   ],
+   "correctIndex": 1,
+   "back": "HIV",
+   "explanation": "AIDS.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Helical symmetry is found in:",
+   "options": [
+    "tobacco mosaic virus",
+    "adenovirus",
+    "bacteriophage T4 head",
+    "poliovirus"
+   ],
+   "correctIndex": 0,
+   "back": "tobacco mosaic virus",
+   "explanation": "Helix.",
+   "difficulty": "hard"
+  }
+ ]
+}

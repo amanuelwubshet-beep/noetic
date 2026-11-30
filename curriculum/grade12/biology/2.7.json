@@ -1,0 +1,514 @@
+{
+ "summary": "Disease transmission: direct contact, indirect contact (fomites), droplets, airborne spread, vectors and contaminated food and water. Prevention includes hygiene, vaccination, sanitation, vector control and safe food handling.",
+ "keyPoints": [
+  "Modes: direct, indirect, vector-borne, waterborne, foodborne, airborne.",
+  "Prevention: hand washing, vaccines, vector control, safe water.",
+  "Reservoirs and carriers keep pathogens circulating."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Transmission routes: direct contact, indirect contact (fomites), droplets, airborne spread, vectors, and contaminated food and water. Prevention includes hand washing, vaccination, sanitation, vector control and safe food handling."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Name the pathogen and route. 2. Pick the matching control: cholera needs safe water, malaria needs vector control, influenza needs vaccination and hygiene."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Cholera spreads through water contaminated with faeces. Prevention: treat and chlorinate drinking water, provide latrines and oral rehydration for patients."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Malaria spreads by:",
+   "options": [
+    "contaminated water",
+    "airborne droplets",
+    "mosquito vector",
+    "direct touch only"
+   ],
+   "correctIndex": 2,
+   "back": "mosquito vector",
+   "explanation": "Vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Cholera spreads mainly through:",
+   "options": [
+    "air",
+    "touch only",
+    "mosquito bites",
+    "contaminated water"
+   ],
+   "correctIndex": 3,
+   "back": "contaminated water",
+   "explanation": "Water.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Influenza spreads mainly by:",
+   "options": [
+    "soil",
+    "respiratory droplets",
+    "food only",
+    "bites"
+   ],
+   "correctIndex": 1,
+   "back": "respiratory droplets",
+   "explanation": "Droplets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Tuberculosis spreads by:",
+   "options": [
+    "blood transfusion only",
+    "vector bite",
+    "soil contact",
+    "airborne droplets"
+   ],
+   "correctIndex": 3,
+   "back": "airborne droplets",
+   "explanation": "Airborne.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Hand washing mainly prevents:",
+   "options": [
+    "air pollution",
+    "transmission of pathogens via hands",
+    "sunburn",
+    "dehydration"
+   ],
+   "correctIndex": 1,
+   "back": "transmission of pathogens via hands",
+   "explanation": "Hygiene.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vaccination reduces transmission of many diseases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pathogens cannot survive on surfaces.",
+   "back": "False",
+   "explanation": "Many survive on surfaces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A disease spread by a living carrier such as a mosquito is called a ______-borne disease.",
+   "back": "vector",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a waterborne disease.",
+   "back": "cholera or typhoid (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a fomite?",
+   "back": "an object that can carry pathogens, such as a cup or doorknob.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a reservoir?",
+   "back": "host or environment where a pathogen lives and multiplies.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Typhoid fever spreads mainly through:",
+   "options": [
+    "mosquito bites",
+    "airborne droplets",
+    "sexual contact",
+    "contaminated food and water"
+   ],
+   "correctIndex": 3,
+   "back": "contaminated food and water",
+   "explanation": "Faeco-oral.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sanitation reduces faecal-oral transmission.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does insecticide-treated bed netting help?",
+   "back": "it kills or repels malaria mosquitoes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a carrier?",
+   "options": [
+    "a vaccine",
+    "infected person who spreads the pathogen without disease",
+    "a clean object",
+    "a dead host"
+   ],
+   "correctIndex": 1,
+   "back": "infected person who spreads the pathogen without disease",
+   "explanation": "Carrier.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Asymptomatic carriers can transmit infection.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to prevent airborne spread.",
+   "back": "ventilation and face masks (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "HIV is transmitted mainly through:",
+   "options": [
+    "airborne droplets",
+    "blood and sexual fluids",
+    "food",
+    "mosquito bites"
+   ],
+   "correctIndex": 1,
+   "back": "blood and sexual fluids",
+   "explanation": "Transmission.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "HIV spreads by casual contact like handshakes.",
+   "back": "False",
+   "explanation": "It does not.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why food should be cooked thoroughly.",
+   "back": "to kill bacteria and parasites.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disease is transmitted by rats?",
+   "options": [
+    "HIV",
+    "leptospirosis",
+    "malaria",
+    "measles"
+   ],
+   "correctIndex": 1,
+   "back": "leptospirosis",
+   "explanation": "Rodent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rabies spreads through animal bites.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one vector-borne viral disease.",
+   "back": "dengue (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a prevention method for cholera?",
+   "options": [
+    "sun exposure",
+    "antibiotic only",
+    "mosquito nets only",
+    "safe water and sanitation"
+   ],
+   "correctIndex": 3,
+   "back": "safe water and sanitation",
+   "explanation": "Cholera.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oral rehydration therapy treats cholera symptoms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is herd immunity?",
+   "back": "enough immune people to limit disease spread.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best prevents hepatitis B?",
+   "options": [
+    "boiling only",
+    "mosquito nets",
+    "vaccination",
+    "antibiotics"
+   ],
+   "correctIndex": 2,
+   "back": "vaccination",
+   "explanation": "Vaccine.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antibiotics treat viral infections.",
+   "back": "False",
+   "explanation": "They target bacteria.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason to cover mouth when coughing.",
+   "back": "reduces droplet spread (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disease spreads through faeces contaminated food?",
+   "options": [
+    "Measles",
+    "Influenza",
+    "Shigellosis",
+    "Malaria"
+   ],
+   "correctIndex": 2,
+   "back": "Shigellosis",
+   "explanation": "Faecal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Safe drinking water is essential to control diarrhoeal disease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are vectors important for control programmes?",
+   "back": "targeting vectors can break transmission chains.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “zoonosis”?",
+   "options": [
+    "disease of water only",
+    "disease transmitted from animals to humans",
+    "disease of plants",
+    "disease of soil"
+   ],
+   "correctIndex": 1,
+   "back": "disease transmitted from animals to humans",
+   "explanation": "Zoonosis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rabies is a zoonotic disease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a zoonotic disease transmitted by ticks.",
+   "back": "Lyme disease (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method stops sexually transmitted infections most reliably?",
+   "options": [
+    "mosquito nets",
+    "boiling water",
+    "hand washing only",
+    "abstinence or condoms"
+   ],
+   "correctIndex": 3,
+   "back": "abstinence or condoms",
+   "explanation": "STI.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Latrines reduce environmental contamination.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one prevention method for airborne diseases in hospitals.",
+   "back": "isolation rooms and negative pressure (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Prions spread mainly by:",
+   "options": [
+    "mosquito bite",
+    "contaminated tissue or food",
+    "airborne spores",
+    "touch only"
+   ],
+   "correctIndex": 1,
+   "back": "contaminated tissue or food",
+   "explanation": "Prion.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Quarantine helps control outbreaks.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define “incubation period”.",
+   "back": "time between infection and symptom onset.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lyme disease is spread by:",
+   "options": [
+    "flies only",
+    "fleas only",
+    "mosquitoes",
+    "ticks"
+   ],
+   "correctIndex": 3,
+   "back": "ticks",
+   "explanation": "Tick.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Plague is transmitted by:",
+   "options": [
+    "soil only",
+    "fleas from rodents",
+    "droplets only",
+    "water"
+   ],
+   "correctIndex": 1,
+   "back": "fleas from rodents",
+   "explanation": "Plague.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a faecal–oral disease?",
+   "options": [
+    "hepatitis A",
+    "malaria",
+    "HIV",
+    "influenza"
+   ],
+   "correctIndex": 0,
+   "back": "hepatitis A",
+   "explanation": "Faecal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which disease spreads through a sandfly bite?",
+   "options": [
+    "leishmaniasis",
+    "measles",
+    "tuberculosis",
+    "cholera"
+   ],
+   "correctIndex": 0,
+   "back": "leishmaniasis",
+   "explanation": "Sandfly.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sneezing into the air can spread influenza.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Washing vegetables can reduce pathogen spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one disease prevented by clean water.",
+   "back": "cholera or typhoid (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a vector control measure?",
+   "back": "spraying insecticide or removing breeding sites (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a reservoir host?",
+   "options": [
+    "a dead body",
+    "a vaccine",
+    "a host that carries the pathogen without harm",
+    "a medicine"
+   ],
+   "correctIndex": 2,
+   "back": "a host that carries the pathogen without harm",
+   "explanation": "Reservoir.",
+   "difficulty": "medium"
+  }
+ ]
+}

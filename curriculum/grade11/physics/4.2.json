@@ -1,0 +1,540 @@
+{
+ "summary": "Friction opposes relative motion between surfaces. Static friction up to a maximum fs = μs N prevents motion; kinetic friction fk = μk N acts while sliding and is usually smaller than the maximum static friction.",
+ "keyPoints": [
+  "fs ≤ μs N (static).",
+  "fk = μk N (kinetic).",
+  "Friction acts parallel to the surface and opposes motion.",
+  "Normal force N depends on the surface and applied forces."
+ ],
+ "details": [
+  {
+   "heading": "Static and kinetic friction",
+   "body": "Friction is a force that opposes relative motion or the tendency to move between two surfaces in contact. Static friction acts when there is no relative motion and can take any value up to its maximum, f_s ≤ μ_s N. Kinetic friction acts when surfaces slide, and is approximately constant, f_k = μ_k N, where N is the normal force and μ is the coefficient of friction.\n\nUsually μ_s is greater than μ_k."
+  },
+  {
+   "heading": "Factors affecting friction",
+   "body": "Friction depends on the materials and on the normal force pressing the surfaces together. It is approximately independent of the contact area for the same normal force, and approximately independent of the speed for kinetic friction. Smoothness at microscopic level and the presence of lubricants strongly affect the coefficient."
+  },
+  {
+   "heading": "Worked example: a block on a slope",
+   "body": "A 10 kg block rests on a ramp inclined at 20°. The normal force is N = mg cos 20° = 10 × 9.8 × 0.94 ≈ 92 N. The component of weight down the slope is mg sin 20° = 10 × 9.8 × 0.342 ≈ 33.5 N. If μ_s = 0.4, the maximum static friction is 0.4 × 92 = 37 N, which is larger than 33.5 N, so the block stays at rest."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes apply f = μN to static friction without checking that motion is about to occur. Static friction adjusts to what is needed up to its maximum. Another mistake is to forget that the normal force is not always equal to the weight, for example on an inclined plane."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Friction acts:",
+   "options": [
+    "opposite to the relative motion",
+    "perpendicular to the surface",
+    "in the direction of motion",
+    "downward only"
+   ],
+   "correctIndex": 0,
+   "back": "opposite to the relative motion",
+   "explanation": "Opposes motion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Static friction is:",
+   "options": [
+    "always zero",
+    "a force that keeps a moving object moving",
+    "the force that stops an object from starting to move",
+    "the same as gravity"
+   ],
+   "correctIndex": 2,
+   "back": "the force that stops an object from starting to move",
+   "explanation": "Static.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Kinetic friction is:",
+   "options": [
+    "greater than static always",
+    "zero always",
+    "the force acting between sliding surfaces",
+    "a force in space only"
+   ],
+   "correctIndex": 2,
+   "back": "the force acting between sliding surfaces",
+   "explanation": "Sliding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula for kinetic friction is:",
+   "options": [
+    "fk = μk N",
+    "fk = N/μk",
+    "fk = m g/N",
+    "fk = μk m"
+   ],
+   "correctIndex": 0,
+   "back": "fk = μk N",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A block of mass 4 kg rests on a flat floor (g = 10, μk = 0.2). Kinetic friction is:",
+   "options": [
+    "0.8 N",
+    "8 N",
+    "40 N",
+    "2 N"
+   ],
+   "correctIndex": 1,
+   "back": "8 N",
+   "explanation": "0.2 × 40.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The normal force on a flat surface equals:",
+   "options": [
+    "twice weight",
+    "the friction",
+    "the weight of the object (if no other vertical forces)",
+    "zero"
+   ],
+   "correctIndex": 2,
+   "back": "the weight of the object (if no other vertical forces)",
+   "explanation": "Balanced vertically.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Friction is usually:",
+   "options": [
+    "greater on polished ice",
+    "zero on rough surfaces",
+    "greater for rough surfaces",
+    "unaffected by surfaces"
+   ],
+   "correctIndex": 2,
+   "back": "greater for rough surfaces",
+   "explanation": "Roughness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases friction?",
+   "options": [
+    "ice",
+    "a rougher surface",
+    "a smoother surface",
+    "lubricant"
+   ],
+   "correctIndex": 1,
+   "back": "a rougher surface",
+   "explanation": "Roughness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lubricants reduce friction by:",
+   "options": [
+    "adding weight",
+    "separating surfaces with a film",
+    "increasing contact",
+    "making them rougher"
+   ],
+   "correctIndex": 1,
+   "back": "separating surfaces with a film",
+   "explanation": "Film.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Rolling friction is generally:",
+   "options": [
+    "the same",
+    "less than sliding friction",
+    "greater than sliding",
+    "zero always"
+   ],
+   "correctIndex": 1,
+   "back": "less than sliding friction",
+   "explanation": "Rolling is easier.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Static friction can have any value up to its maximum.",
+   "back": "True",
+   "explanation": "It adjusts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kinetic friction increases with speed in the simple model.",
+   "back": "False",
+   "explanation": "In the simple model it is constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction acts parallel to the surface.",
+   "back": "True",
+   "explanation": "Tangential.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum static friction is μs times the ______ force.",
+   "back": "normal",
+   "explanation": "fs ≤ μs N.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Friction force is a ______ force that opposes motion.",
+   "back": "contact",
+   "explanation": "Contact force.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Kinetic friction is ______ than maximum static friction for the same surfaces.",
+   "back": "usually smaller",
+   "explanation": "Typical.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is friction needed for walking?",
+   "back": "it provides the forward push when the foot pushes backward on the ground.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 10 kg box on a floor with μk = 0.3 (g=10). Find kinetic friction.",
+   "back": "30 N.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the force needed to pull the box at constant velocity in the previous case.",
+   "back": "30 N (equal to kinetic friction).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is friction?",
+   "back": "a force that opposes relative motion between surfaces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the coefficient of friction?",
+   "back": "a ratio of friction force to normal force.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is normal force?",
+   "back": "the perpendicular contact force from a surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A box is pushed with 15 N and friction is 10 N. Net force and acceleration for 5 kg:",
+   "options": [
+    "10 N and 2 m/s²",
+    "5 N and 1 m/s²",
+    "25 N and 5 m/s²",
+    "15 N and 3 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "5 N and 1 m/s²",
+   "explanation": "Net 5 N; a = 1.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which type of friction must be overcome to start a stalled car?",
+   "options": [
+    "rolling friction only",
+    "air friction",
+    "static friction",
+    "kinetic friction"
+   ],
+   "correctIndex": 2,
+   "back": "static friction",
+   "explanation": "Starting needs static.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Air resistance is a kind of friction.",
+   "back": "True",
+   "explanation": "Fluid friction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “friction on an inclined plane”?",
+   "options": [
+    "zero friction always",
+    "weight perpendicular only",
+    "a component of weight along the slope opposes motion",
+    "equal to mass"
+   ],
+   "correctIndex": 2,
+   "back": "a component of weight along the slope opposes motion",
+   "explanation": "Slope analysis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why brakes on a car use friction.",
+   "back": "friction between brake pads and disc slows the wheels.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A heavy crate is pushed with increasing force until it moves. The friction force at the moment of starting is:",
+   "options": [
+    "twice the weight",
+    "zero",
+    "the maximum static friction",
+    "kinetic friction"
+   ],
+   "correctIndex": 2,
+   "back": "the maximum static friction",
+   "explanation": "Threshold.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction can cause heat.",
+   "back": "True",
+   "explanation": "Energy is dissipated as heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these reduces friction in machines?",
+   "options": [
+    "brake pads",
+    "rough tyres",
+    "sandpaper",
+    "ball bearings"
+   ],
+   "correctIndex": 3,
+   "back": "ball bearings",
+   "explanation": "Rolling reduces friction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are rough tyres useful on wet roads?",
+   "back": "they increase friction and grip.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Friction depends on the nature of the ______ in contact.",
+   "back": "surfaces",
+   "explanation": "Roughness and material.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg block on a table with μs = 0.5 (g=10). Maximum static friction is:",
+   "options": [
+    "20 N",
+    "5 N",
+    "10 N",
+    "2 N"
+   ],
+   "correctIndex": 2,
+   "back": "10 N",
+   "explanation": "0.5 × 20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction does not depend on the normal force.",
+   "back": "False",
+   "explanation": "It is proportional to N.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a frictionless surface?",
+   "back": "an idealised surface with no friction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “friction coefficient” value for ice?",
+   "options": [
+    "equal to 1",
+    "very large",
+    "greater than 2",
+    "small"
+   ],
+   "correctIndex": 3,
+   "back": "small",
+   "explanation": "Ice is slippery.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one benefit and one drawback of friction.",
+   "back": "benefit: grip; drawback: wear and energy loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Static friction equals kinetic friction at all times.",
+   "back": "False",
+   "explanation": "Static can be larger at start.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Rolling friction is usually ______ than sliding friction.",
+   "options": [
+    "equal",
+    "greater",
+    "infinite",
+    "less"
+   ],
+   "correctIndex": 3,
+   "back": "less",
+   "explanation": "Rolling reduces friction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Friction between tyres and road gives:",
+   "options": [
+    "no effect",
+    "grip for turning and braking",
+    "pushing downward only",
+    "lift"
+   ],
+   "correctIndex": 1,
+   "back": "grip for turning and braking",
+   "explanation": "Grip.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A block of 5 kg on a rough table has normal force:",
+   "options": [
+    "50 N (g=10)",
+    "500 N",
+    "0 N",
+    "5 N"
+   ],
+   "correctIndex": 0,
+   "back": "50 N (g=10)",
+   "explanation": "N = mg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum static friction for μs = 0.4 and N = 50 N is:",
+   "options": [
+    "0.4 N",
+    "20 N",
+    "50 N",
+    "125 N"
+   ],
+   "correctIndex": 1,
+   "back": "20 N",
+   "explanation": "0.4 × 50.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Kinetic friction for μk = 0.1 and N = 100 N is:",
+   "options": [
+    "10 N",
+    "1 N",
+    "100 N",
+    "1000 N"
+   ],
+   "correctIndex": 0,
+   "back": "10 N",
+   "explanation": "0.1 × 100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which surface would give the largest friction?",
+   "options": [
+    "rubber on concrete",
+    "wet glass",
+    "oiled metal",
+    "ice on ice"
+   ],
+   "correctIndex": 0,
+   "back": "rubber on concrete",
+   "explanation": "High μ.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction depends on the area of contact in the simple model.",
+   "back": "False",
+   "explanation": "It depends on N and the surfaces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Static friction can be less than its maximum value.",
+   "back": "True",
+   "explanation": "It adjusts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction is a non-contact force.",
+   "back": "False",
+   "explanation": "Friction needs contact.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The coefficient of kinetic friction is written μ______.",
+   "back": "k",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a book slide off a tilted table?",
+   "back": "the component of weight along the slope exceeds the friction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is μ?",
+   "back": "the coefficient of friction.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

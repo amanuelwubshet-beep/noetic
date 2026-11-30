@@ -1,0 +1,543 @@
+{
+ "summary": "Chemical equilibrium: forward and reverse reactions occur at equal rates in a closed system, so concentrations stay constant. The equilibrium constant Kc = [products]/[reactants] with stoichiometric powers. Le Chatelier’s principle predicts how changes in concentration, temperature and pressure shift equilibrium.",
+ "keyPoints": [
+  "Dynamic equilibrium: equal forward and reverse rates.",
+  "Kc = [C]^c[D]^d / [A]^a[B]^b.",
+  "Le Chatelier: system opposes applied change.",
+  "Catalysts do not change K or equilibrium position."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 5.2 introduces chemical equilibrium: dynamic equilibrium, the equilibrium constant Kc, the reaction quotient Q, and Le Chatelier’s principle for changes in concentration, pressure and temperature."
+  },
+  {
+   "heading": "Kc",
+   "body": "For aA + bB ⇌ cC + dD, Kc = [C]^c[D]^d/[A]^a[B]^b; solids and pure liquids are omitted."
+  },
+  {
+   "heading": "Le Chatelier",
+   "body": "Adding reactant or removing product shifts forward; increasing pressure favours fewer gas moles; heating favours the endothermic direction."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "At dynamic equilibrium:",
+   "options": [
+    "reactions have stopped",
+    "only products exist",
+    "forward and reverse rates are equal",
+    "rates are zero"
+   ],
+   "correctIndex": 2,
+   "back": "forward and reverse rates are equal",
+   "explanation": "Dynamic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The equilibrium constant expression for aA + bB ⇌ cC + dD is:",
+   "options": [
+    "[C][D]/[A]+[B]",
+    "[A][B]/[C][D]",
+    "[A]^a/[C]^c",
+    "[C]^c[D]^d / [A]^a[B]^b"
+   ],
+   "correctIndex": 3,
+   "back": "[C]^c[D]^d / [A]^a[B]^b",
+   "explanation": "Kc.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A large Kc means:",
+   "options": [
+    "products are favoured at equilibrium",
+    "no reaction",
+    "equilibrium not reached",
+    "reactants are favoured"
+   ],
+   "correctIndex": 0,
+   "back": "products are favoured at equilibrium",
+   "explanation": "Large K.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Le Chatelier’s principle states that a system at equilibrium:",
+   "options": [
+    "stops reacting",
+    "shifts to enhance a change",
+    "never shifts",
+    "shifts to oppose a change"
+   ],
+   "correctIndex": 3,
+   "back": "shifts to oppose a change",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Adding more reactant shifts equilibrium:",
+   "options": [
+    "toward reactants",
+    "toward products",
+    "not at all",
+    "backward always"
+   ],
+   "correctIndex": 1,
+   "back": "toward products",
+   "explanation": "Concentration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing pressure favours the side with:",
+   "options": [
+    "more moles of gas",
+    "equal moles only",
+    "fewer moles of gas",
+    "no gas"
+   ],
+   "correctIndex": 2,
+   "back": "fewer moles of gas",
+   "explanation": "Pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For an exothermic reaction, raising temperature shifts equilibrium:",
+   "options": [
+    "to stop",
+    "toward products",
+    "not at all",
+    "toward reactants"
+   ],
+   "correctIndex": 3,
+   "back": "toward reactants",
+   "explanation": "Heat as product.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Catalysts affect:",
+   "options": [
+    "the position of equilibrium",
+    "the rate of reaching equilibrium only",
+    "the value of K",
+    "the mass of products"
+   ],
+   "correctIndex": 1,
+   "back": "the rate of reaching equilibrium only",
+   "explanation": "Catalyst.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Kc depends on:",
+   "options": [
+    "pressure",
+    "concentration",
+    "volume",
+    "temperature only"
+   ],
+   "correctIndex": 3,
+   "back": "temperature only",
+   "explanation": "K depends on T.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If Q < K, the reaction proceeds:",
+   "options": [
+    "forward",
+    "no direction",
+    "backward",
+    "not at all"
+   ],
+   "correctIndex": 0,
+   "back": "forward",
+   "explanation": "Reaction quotient.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium is reached in a closed system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Concentrations at equilibrium are always equal.",
+   "back": "False",
+   "explanation": "They depend on K.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding a catalyst changes Kc.",
+   "back": "False",
+   "explanation": "K is unchanged.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "At equilibrium, the rates of forward and ______ reactions are equal.",
+   "back": "reverse",
+   "explanation": "Dynamic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Le Chatelier’s principle is about systems ______ a change.",
+   "back": "opposing",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A reaction with K = 10⁵ lies far to the ______ side.",
+   "back": "product",
+   "explanation": "Large K.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the Kc expression for N₂ + 3H₂ ⇌ 2NH₃.",
+   "back": "Kc = [NH₃]²/([N₂][H₂]³).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the effect of removing product from an equilibrium.",
+   "back": "the equilibrium shifts forward to replace it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a catalyst does not shift equilibrium.",
+   "back": "it speeds both forward and reverse reactions equally.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is dynamic equilibrium?",
+   "back": "state where forward and reverse rates are equal.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the equilibrium constant?",
+   "back": "ratio of product to reactant concentrations at equilibrium, powered by coefficients.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is Le Chatelier’s principle?",
+   "back": "systems respond to oppose changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reaction quotient Q”?",
+   "options": [
+    "ratio of concentrations at any time",
+    "equilibrium constant only",
+    "catalyst",
+    "rate constant"
+   ],
+   "correctIndex": 0,
+   "back": "ratio of concentrations at any time",
+   "explanation": "Q.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “closed system”?",
+   "options": [
+    "open to matter exchange",
+    "no reactants",
+    "no energy",
+    "no exchange of matter with surroundings"
+   ],
+   "correctIndex": 3,
+   "back": "no exchange of matter with surroundings",
+   "explanation": "Closed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium can be shifted by changing temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For N₂O₄ ⇌ 2NO₂ (endothermic forward), heating shifts equilibrium:",
+   "options": [
+    "toward NO₂",
+    "toward N₂O₄",
+    "backwards only",
+    "not at all"
+   ],
+   "correctIndex": 0,
+   "back": "toward NO₂",
+   "explanation": "Endothermic forward.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the value of K not affected by pressure changes at constant temperature?",
+   "back": "K depends only on temperature; pressure changes shift position but not K.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the unit of Kc for H₂ + I₂ ⇌ 2HI?",
+   "options": [
+    "atm",
+    "mol/L",
+    "dimensionless",
+    "L/mol"
+   ],
+   "correctIndex": 2,
+   "back": "dimensionless",
+   "explanation": "Equal moles.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solids and pure liquids are excluded from Kc expressions.",
+   "back": "True",
+   "explanation": "Activity equals 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “homogeneous equilibrium”?",
+   "options": [
+    "species in different phases",
+    "solid only",
+    "all species in the same phase",
+    "no species"
+   ],
+   "correctIndex": 2,
+   "back": "all species in the same phase",
+   "explanation": "Homogeneous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of heterogeneous equilibrium.",
+   "back": "CaCO₃(s) ⇌ CaO(s) + CO₂(g).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium position”?",
+   "options": [
+    "colour of solution",
+    "relative amounts of reactants and products",
+    "mass of catalyst",
+    "speed of reaction"
+   ],
+   "correctIndex": 1,
+   "back": "relative amounts of reactants and products",
+   "explanation": "Position.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Haber process equilibrium favours products at high pressure.",
+   "back": "True",
+   "explanation": "Fewer gas moles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sensitivity to changes”?",
+   "options": [
+    "equilibrium never changes",
+    "equilibrium shifts when conditions change",
+    "K changes always",
+    "rates stop"
+   ],
+   "correctIndex": 1,
+   "back": "equilibrium shifts when conditions change",
+   "explanation": "Sensitivity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a product-favoured equilibrium?",
+   "back": "one with a large K.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the shift when volume is decreased for a gas reaction with more gas on the right.",
+   "back": "shifts left toward fewer moles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “steady state”?",
+   "options": [
+    "no reactions",
+    "solid state",
+    "constant concentrations with ongoing reactions",
+    "frozen state"
+   ],
+   "correctIndex": 2,
+   "back": "constant concentrations with ongoing reactions",
+   "explanation": "Steady.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium concentrations are constant over time at constant conditions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium law”?",
+   "options": [
+    "Ohm’s law",
+    "Coulomb’s law",
+    "Newton’s second law",
+    "Kc expression relating concentrations"
+   ],
+   "correctIndex": 3,
+   "back": "Kc expression relating concentrations",
+   "explanation": "Law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does K > 1 indicate?",
+   "back": "products are favoured at equilibrium.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Kc for a reaction with K = 1 indicates:",
+   "options": [
+    "equal concentrations of products and reactants in ratio",
+    "only reactants",
+    "only products",
+    "no reaction"
+   ],
+   "correctIndex": 0,
+   "back": "equal concentrations of products and reactants in ratio",
+   "explanation": "K = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which factor changes the value of Kc?",
+   "options": [
+    "temperature",
+    "concentration",
+    "catalyst",
+    "pressure"
+   ],
+   "correctIndex": 0,
+   "back": "temperature",
+   "explanation": "K depends on T.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For 2SO₂ + O₂ ⇌ 2SO₃, increasing pressure shifts equilibrium toward:",
+   "options": [
+    "neither",
+    "SO₃",
+    "SO₂ and O₂",
+    "equal"
+   ],
+   "correctIndex": 1,
+   "back": "SO₃",
+   "explanation": "Fewer gas moles.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Q = K” condition?",
+   "options": [
+    "system at equilibrium",
+    "no reaction",
+    "reaction stopped",
+    "system far from equilibrium"
+   ],
+   "correctIndex": 0,
+   "back": "system at equilibrium",
+   "explanation": "Equilibrium.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “equilibrium mixture”?",
+   "options": [
+    "mixture of reactants and products at equilibrium",
+    "pure product",
+    "catalyst only",
+    "pure reactant"
+   ],
+   "correctIndex": 0,
+   "back": "mixture of reactants and products at equilibrium",
+   "explanation": "Mixture.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changing the volume of a container can shift gas equilibria.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A solid added to equilibrium changes Kc.",
+   "back": "False",
+   "explanation": "Solids are excluded.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An exothermic reaction releases ______ to the surroundings.",
+   "back": "heat",
+   "explanation": "Energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is Q?",
+   "back": "reaction quotient calculated from current concentrations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an equilibrium position?",
+   "back": "relative balance of reactants and products.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

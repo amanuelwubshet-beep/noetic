@@ -285,7 +285,7 @@ export function ImportPage({
       onDragLeave={onDragLeave}
       onDrop={onDrop}
     >
-      <header className="mb-7">
+      <header className="mb-6">
         <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">
           Import a textbook
         </h1>
@@ -295,7 +295,7 @@ export function ImportPage({
       </header>
 
       {error && (
-        <Banner tone="error" className="mb-5" onDismiss={() => setError(null)}>
+        <Banner tone="error" className="mb-4" onDismiss={() => setError(null)}>
           {error}
         </Banner>
       )}
@@ -323,7 +323,7 @@ export function ImportPage({
             )}
           </div>
 
-          <div className="relative mt-5 text-center">
+          <div className="relative mt-4 text-center">
             {phase === 'parsing' ? (
               <>
                 <p className="text-base font-medium text-ink dark:text-ink-dark">
@@ -349,7 +349,7 @@ export function ImportPage({
 
       {/* Review + generate */}
       {parsed && phase !== 'generating' && phase !== 'done' && (
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-4">
           <div className="card-surface p-5">
             <div className="flex items-start gap-4">
               <FileText className="h-6 w-6 shrink-0 text-ink-faint" />
@@ -357,11 +357,11 @@ export function ImportPage({
                 <h2 className="truncate text-base font-semibold text-ink dark:text-ink-dark">
                   {parsed.title}
                 </h2>
-                <p className="mt-0.5 truncate text-xs text-ink-faint dark:text-ink-dark-faint">
+                <p className="mt-1 truncate text-xs text-ink-faint dark:text-ink-dark-faint">
                   {path}
                 </p>
 
-                <dl className="mt-4 grid grid-cols-3 gap-3">
+                <dl className="mt-4 grid grid-cols-3 gap-2">
                   <Stat label="Pages" value={parsed.pageCount} />
                   <Stat label="Sections" value={parsed.chunks.length} />
                   <Stat label="Chapters" value={parsed.chapters.length} />
@@ -435,7 +435,7 @@ export function ImportPage({
           />
 
           <div className="card-surface p-5">
-            <label className="flex cursor-pointer items-start gap-3">
+            <label className="flex cursor-pointer items-start gap-2">
               <input
                 type="checkbox"
                 checked={summarizeUnits}
@@ -445,7 +445,7 @@ export function ImportPage({
               <span
                 aria-hidden
                 className={cn(
-                  'mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded border transition-colors',
+                  'mt-1 grid h-4 w-4 shrink-0 place-items-center rounded border transition-colors',
                   summarizeUnits
                     ? 'border-brand-500 bg-brand-500 text-white'
                     : 'border-border dark:border-border-dark',
@@ -457,7 +457,7 @@ export function ImportPage({
                 <span className="block text-sm font-medium text-ink dark:text-ink-dark">
                   Summarise each unit
                 </span>
-                <span className="mt-0.5 block text-xs text-ink-muted dark:text-ink-dark-muted">
+                <span className="mt-1 block text-xs text-ink-muted dark:text-ink-dark-muted">
                   Adds a short overview and key points you can read before testing yourself.
                   Costs one extra model call per unit.
                 </span>
@@ -465,7 +465,7 @@ export function ImportPage({
             </label>
           </div>
 
-          <div className="flex gap-3">
+          <div className="flex gap-2">
             <Button variant="outline" onClick={() => setPhase('idle')} icon={<ArrowLeft className="h-4 w-4" />}>
               Choose another
             </Button>
@@ -484,9 +484,9 @@ export function ImportPage({
 
       {/* Generating */}
       {phase === 'generating' && (
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
-          <div className="card-surface p-6">
-            <div className="flex items-center gap-3">
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="space-y-4">
+          <div className="card-surface p-5">
+            <div className="flex items-center gap-2">
               <Loader2 className="h-5 w-5 animate-spin text-brand-500" />
               <div className="min-w-0 flex-1">
                 <div className="truncate text-sm font-medium text-ink dark:text-ink-dark">
@@ -509,7 +509,7 @@ export function ImportPage({
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-xs text-ink-faint dark:text-ink-dark-faint">
               A local model generates roughly 2–5 cards per second. Larger models are slower.
             </p>
@@ -530,14 +530,14 @@ export function ImportPage({
           <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-success/15 text-success">
             <CheckCircle2 className="h-8 w-8" />
           </div>
-          <h2 className="mt-5 text-xl font-semibold text-ink dark:text-ink-dark">
+          <h2 className="mt-4 text-xl font-semibold text-ink dark:text-ink-dark">
             {progress?.cardsAdded ?? 0} cards ready
           </h2>
-          <p className="mt-1.5 text-sm text-ink-muted dark:text-ink-dark-muted">
+          <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">
             {progress?.message ?? 'Your deck has been generated.'}
           </p>
 
-          <div className="mt-6 flex flex-wrap justify-center gap-3">
+          <div className="mt-6 flex flex-wrap justify-center gap-2">
             <Button variant="outline" onClick={() => setPhase('idle')}>
               Import another
             </Button>
@@ -564,7 +564,7 @@ export function ImportPage({
             className="pointer-events-none fixed inset-0 z-50 grid place-items-center bg-brand-500/10 "
           >
             <div className="rounded-2xl border-2 border-dashed border-brand-500 bg-surface-raised px-10 py-8 shadow-lift dark:bg-surface-dark-raised">
-              <div className="flex items-center gap-3 text-lg font-semibold text-brand-600 dark:text-brand-300">
+              <div className="flex items-center gap-2 text-lg font-semibold text-brand-600 dark:text-brand-300">
                 <FileText className="h-6 w-6" />
                 Drop to read
               </div>
@@ -620,7 +620,7 @@ function UnitSelector({
   if (units.length === 0) return null
 
   return (
-    <div className="mt-5">
+    <div className="mt-4">
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <Layers className="h-3.5 w-3.5 text-brand-500" />
@@ -663,7 +663,7 @@ function UnitSelector({
             <label
               key={unit.name}
               className={cn(
-                'flex cursor-pointer items-center gap-3 rounded-lg px-2.5 py-2 transition-colors',
+                'flex cursor-pointer items-center gap-2 rounded-lg px-2.5 py-2 transition-colors',
                 checked ? 'bg-brand-50 dark:bg-brand-500/10' : 'hover:bg-surface-raised dark:hover:bg-surface',
               )}
             >
@@ -705,7 +705,7 @@ function UnitSelector({
         })}
       </div>
 
-      <p className="mt-1.5 text-[11px] text-ink-faint dark:text-ink-dark-faint">
+      <p className="mt-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
         {allSelected
           ? `All ${units.length} units selected. Clear to pick specific ones.`
           : `${selected.size} of ${units.length} units selected.`}
@@ -753,7 +753,7 @@ function PageRangePicker({
 
   return (
     <div className="card-surface p-5">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <button
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
@@ -795,8 +795,8 @@ function PageRangePicker({
       </div>
 
       {open && (
-        <div className="mt-4 space-y-3 border-t border-border pt-4 dark:border-border-dark">
-          <div className="flex flex-wrap items-end gap-3">
+        <div className="mt-4 space-y-2 border-t border-border pt-4 dark:border-border-dark">
+          <div className="flex flex-wrap items-end gap-2">
             <div>
               <label
                 htmlFor="page-from"
@@ -837,7 +837,7 @@ function PageRangePicker({
               Apply
             </Button>
 
-            <div className="ml-auto flex gap-1.5">
+            <div className="ml-auto flex gap-1">
               <button
                 className={presetCls}
                 onClick={() => {

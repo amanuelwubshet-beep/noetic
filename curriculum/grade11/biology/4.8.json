@@ -1,0 +1,536 @@
+{
+ "summary": "Pedigree analysis traces inherited traits through families using standard symbols (squares for males, circles for females, filled symbols for affected). Patterns show autosomal dominant, autosomal recessive or X-linked inheritance and help genetic counselling.",
+ "keyPoints": [
+  "Squares male, circles female; shaded = affected.",
+  "Autosomal recessive: unaffected parents can have affected children.",
+  "Autosomal dominant: affected parent usually present.",
+  "X-linked: sons more often affected."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.8 explains pedigree analysis: standard symbols, the patterns of autosomal dominant, autosomal recessive and X-linked inheritance, and use in genetic counselling."
+  },
+  {
+   "heading": "Patterns",
+   "body": "Recessive: unaffected parents may have affected children. Dominant: affected individuals in each generation. X-linked: more affected males."
+  },
+  {
+   "heading": "Use",
+   "body": "Pedigrees estimate recurrence risk and guide genetic testing and counselling."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "In a pedigree, a square represents:",
+   "options": [
+    "an unknown",
+    "a female",
+    "a male",
+    "a child only"
+   ],
+   "correctIndex": 2,
+   "back": "a male",
+   "explanation": "Symbol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a pedigree, a circle represents:",
+   "options": [
+    "a pregnancy",
+    "a male",
+    "a female",
+    "a death only"
+   ],
+   "correctIndex": 2,
+   "back": "a female",
+   "explanation": "Symbol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A shaded symbol in a pedigree indicates:",
+   "options": [
+    "an affected individual",
+    "an unaffected person",
+    "an unknown person",
+    "a carrier only"
+   ],
+   "correctIndex": 0,
+   "back": "an affected individual",
+   "explanation": "Shading.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two unaffected parents having an affected child suggests:",
+   "options": [
+    "autosomal dominant",
+    "autosomal recessive inheritance",
+    "mitochondrial",
+    "X-linked dominant"
+   ],
+   "correctIndex": 1,
+   "back": "autosomal recessive inheritance",
+   "explanation": "Recessive.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "An affected parent with an unaffected child suggests a recessive trait unless:",
+   "options": [
+    "never",
+    "the child is a carrier",
+    "dominant",
+    "the child is affected"
+   ],
+   "correctIndex": 1,
+   "back": "the child is a carrier",
+   "explanation": "Carrier.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "X-linked recessive pedigrees often show affected:",
+   "options": [
+    "all females",
+    "daughters from affected fathers only",
+    "no males",
+    "sons from unaffected mothers"
+   ],
+   "correctIndex": 3,
+   "back": "sons from unaffected mothers",
+   "explanation": "X-linked.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A consanguineous marriage increases the risk of:",
+   "options": [
+    "dominant disorders only",
+    "no disorders",
+    "recessive disorders",
+    "colour blindness only"
+   ],
+   "correctIndex": 2,
+   "back": "recessive disorders",
+   "explanation": "Consanguinity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigrees help predict risk of inherited disease.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigree analysis is used for genetic counselling.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigrees can show mitochondrial inheritance.",
+   "back": "True",
+   "explanation": "Maternal line.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A pedigree is a diagram of a family’s ______.",
+   "back": "inheritance",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An unaffected child of two carriers has ______ chance of being affected for a recessive trait.",
+   "back": "one-quarter",
+   "explanation": "Probability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to recognise autosomal dominant inheritance in a pedigree.",
+   "back": "affected individuals appear in every generation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a carrier?",
+   "back": "a heterozygote for a recessive allele who does not show the disease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is consanguinity?",
+   "back": "mating between related individuals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a proband?",
+   "back": "the first affected family member seeking testing.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pedigree”?",
+   "options": [
+    "list of genes",
+    "diagram of family inheritance",
+    "chart of food",
+    "map of cells"
+   ],
+   "correctIndex": 1,
+   "back": "diagram of family inheritance",
+   "explanation": "Pedigree.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mitochondrial disease is inherited from the mother.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “autosomal”?",
+   "options": [
+    "not on sex chromosomes",
+    "on Y only",
+    "in mitochondria",
+    "on X only"
+   ],
+   "correctIndex": 0,
+   "back": "not on sex chromosomes",
+   "explanation": "Autosomal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are pedigrees useful when a trait is rare?",
+   "back": "they track the trait through relatives to find inheritance pattern.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “penetrance” in pedigrees?",
+   "options": [
+    "number of symbols",
+    "number of generations",
+    "number of children",
+    "fraction of carriers who show the trait"
+   ],
+   "correctIndex": 3,
+   "back": "fraction of carriers who show the trait",
+   "explanation": "Penetrance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some dominant traits skip generations due to incomplete penetrance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic counselling”?",
+   "options": [
+    "drug dosing",
+    "psychiatric therapy",
+    "advice based on inheritance risk",
+    "surgery"
+   ],
+   "correctIndex": 2,
+   "back": "advice based on inheritance risk",
+   "explanation": "Counselling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What information does a genetic counsellor give?",
+   "back": "risk estimates, testing options and family implications.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex-linked pedigree”?",
+   "options": [
+    "shows mitochondrial only",
+    "shows no pattern",
+    "shows Y only",
+    "shows X inheritance pattern"
+   ],
+   "correctIndex": 3,
+   "back": "shows X inheritance pattern",
+   "explanation": "Sex-linked.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In X-linked dominant inheritance, affected fathers pass the trait to all daughters.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “founder effect”?",
+   "options": [
+    "mass migration",
+    "mutation in all cells",
+    "genetic change in a small founding population",
+    "drought effect"
+   ],
+   "correctIndex": 2,
+   "back": "genetic change in a small founding population",
+   "explanation": "Founder.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a population with a high frequency of a recessive disorder.",
+   "back": "populations with founder effects or consanguinity (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a family history?",
+   "back": "record of diseases in relatives.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “affected offspring”?",
+   "options": [
+    "children showing the disease",
+    "unborn children",
+    "carriers only",
+    "children without disease"
+   ],
+   "correctIndex": 0,
+   "back": "children showing the disease",
+   "explanation": "Affected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigrees are only used for animals.",
+   "back": "False",
+   "explanation": "They are used for humans.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heterozygote carrier test”?",
+   "options": [
+    "test of hearing",
+    "test of blood pressure",
+    "test of eyesight",
+    "test that detects carriers"
+   ],
+   "correctIndex": 3,
+   "back": "test that detects carriers",
+   "explanation": "Carrier test.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is it important to record family history accurately?",
+   "back": "to estimate inherited disease risk correctly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “recurrence risk”?",
+   "options": [
+    "chance that a disorder recurs in a family",
+    "chance of rain",
+    "chance of a cold",
+    "chance of injury"
+   ],
+   "correctIndex": 0,
+   "back": "chance that a disorder recurs in a family",
+   "explanation": "Recurrence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Recurrence risk depends on the inheritance pattern.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the recurrence risk for a child of two carriers of a recessive disorder?",
+   "back": "one in four (25%).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic linkage in pedigree”?",
+   "options": [
+    "traits never inherited",
+    "traits from mitochondria",
+    "traits inherited together",
+    "traits from viruses"
+   ],
+   "correctIndex": 2,
+   "back": "traits inherited together",
+   "explanation": "Linkage.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigree analysis can detect X-linked disorders.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a genetic marker in pedigrees?",
+   "back": "a DNA variant that tracks inheritance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In a pedigree, a horizontal line joining a square and circle indicates:",
+   "options": [
+    "a twin only",
+    "a death",
+    "a mating",
+    "a child"
+   ],
+   "correctIndex": 2,
+   "back": "a mating",
+   "explanation": "Mating.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vertical line from a mating indicates:",
+   "options": [
+    "a death",
+    "a marriage only",
+    "an adoption only",
+    "offspring"
+   ],
+   "correctIndex": 3,
+   "back": "offspring",
+   "explanation": "Offspring.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A diagonal slash through a symbol indicates:",
+   "options": [
+    "carrier",
+    "unknown sex",
+    "affected child",
+    "deceased individual"
+   ],
+   "correctIndex": 3,
+   "back": "deceased individual",
+   "explanation": "Deceased.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An individual who is a carrier but unaffected is often shown with a:",
+   "options": [
+    "full shading",
+    "question mark only",
+    "no symbol",
+    "dot in the symbol"
+   ],
+   "correctIndex": 3,
+   "back": "dot in the symbol",
+   "explanation": "Carrier dot.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pedigree symbols are standardised internationally.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Autosomal recessive traits appear equally in males and females.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Autosomal dominant traits often appear in every ______.",
+   "back": "generation",
+   "explanation": "Pattern.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which pattern shows affected males passing a trait to all sons?",
+   "back": "Y-linked inheritance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a twin symbol?",
+   "back": "two lines from a point indicating twins.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex of individual in pedigree”?",
+   "options": [
+    "star for female",
+    "cross for male",
+    "square for male, circle for female",
+    "triangle for male"
+   ],
+   "correctIndex": 2,
+   "back": "square for male, circle for female",
+   "explanation": "Sex symbol.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pedigree generation”?",
+   "options": [
+    "row of the family tree",
+    "level of DNA",
+    "column of cells",
+    "stage of cell"
+   ],
+   "correctIndex": 0,
+   "back": "row of the family tree",
+   "explanation": "Generation.",
+   "difficulty": "easy"
+  }
+ ]
+}

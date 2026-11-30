@@ -1,0 +1,536 @@
+{
+ "summary": "Liquids have moderate intermolecular forces. Properties include surface tension, viscosity and vapour pressure. Intermolecular forces: London dispersion, dipole–dipole, hydrogen bonding. Evaporation and boiling depend on these forces.",
+ "keyPoints": [
+  "Intermolecular forces (IMF): dispersion, dipole–dipole, hydrogen bonding.",
+  "Viscosity: resistance to flow; increases with stronger IMF.",
+  "Surface tension: energy of the surface.",
+  "Vapour pressure: pressure of vapour in equilibrium with liquid; falls with stronger IMF."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.4 explains the liquid state: intermolecular forces (London dispersion, dipole–dipole, hydrogen bonding) and properties such as viscosity, surface tension and vapour pressure."
+  },
+  {
+   "heading": "Intermolecular forces",
+   "body": "Hydrogen bonds are strongest; dipole–dipole forces are intermediate; London dispersion forces are present in all molecules and grow with size."
+  },
+  {
+   "heading": "Properties",
+   "body": "Stronger forces give higher boiling points, higher viscosity, higher surface tension and lower vapour pressure."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Hydrogen bonding is strongest between molecules containing:",
+   "options": [
+    "H bonded to N, O or F",
+    "only noble gases",
+    "only carbon",
+    "only metals"
+   ],
+   "correctIndex": 0,
+   "back": "H bonded to N, O or F",
+   "explanation": "H-bond.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "London dispersion forces arise from:",
+   "options": [
+    "permanent ions",
+    "lattice energy",
+    "metallic electrons",
+    "temporary dipoles in all molecules"
+   ],
+   "correctIndex": 3,
+   "back": "temporary dipoles in all molecules",
+   "explanation": "Dispersion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Dipole–dipole forces occur between:",
+   "options": [
+    "ions",
+    "metal atoms",
+    "polar molecules",
+    "nonpolar molecules only"
+   ],
+   "correctIndex": 2,
+   "back": "polar molecules",
+   "explanation": "Dipole.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Viscosity increases with:",
+   "options": [
+    "stronger intermolecular forces",
+    "less mass",
+    "higher temperature",
+    "lower molecular mass only"
+   ],
+   "correctIndex": 0,
+   "back": "stronger intermolecular forces",
+   "explanation": "Viscosity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Surface tension is caused by:",
+   "options": [
+    "cohesive forces at the surface",
+    "friction only",
+    "gravity",
+    "air pressure"
+   ],
+   "correctIndex": 0,
+   "back": "cohesive forces at the surface",
+   "explanation": "Surface.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Vapour pressure increases with:",
+   "options": [
+    "temperature",
+    "lower temperature",
+    "pressure of atmosphere only",
+    "volume of container"
+   ],
+   "correctIndex": 0,
+   "back": "temperature",
+   "explanation": "Vapour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Boiling occurs when:",
+   "options": [
+    "vapour pressure is zero",
+    "solid melts",
+    "gas condenses",
+    "vapour pressure equals external pressure"
+   ],
+   "correctIndex": 3,
+   "back": "vapour pressure equals external pressure",
+   "explanation": "Boiling.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water has high boiling point because:",
+   "options": [
+    "it is ionic",
+    "it is metallic",
+    "it is a gas",
+    "hydrogen bonds are strong"
+   ],
+   "correctIndex": 3,
+   "back": "hydrogen bonds are strong",
+   "explanation": "H-bonding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which liquid has the highest vapour pressure at a given temperature?",
+   "options": [
+    "one with weakest intermolecular forces",
+    "ionic liquid only",
+    "one with strongest forces",
+    "metallic liquid"
+   ],
+   "correctIndex": 0,
+   "back": "one with weakest intermolecular forces",
+   "explanation": "Volatility.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Methane is:",
+   "options": [
+    "ionic",
+    "metallic",
+    "strongly hydrogen bonded",
+    "nonpolar and has weak London forces"
+   ],
+   "correctIndex": 3,
+   "back": "nonpolar and has weak London forces",
+   "explanation": "CH4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hydrogen bonds are stronger than London dispersion forces.",
+   "back": "True",
+   "explanation": "Generally.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viscosity decreases as temperature rises.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Surface tension allows insects to walk on water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Water molecules form ______ bonds with each other.",
+   "back": "hydrogen",
+   "explanation": "H-bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Vapour pressure at 100 °C for water equals ______ atm.",
+   "back": "1",
+   "explanation": "Boiling.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Liquids with strong forces have ______ volatility.",
+   "back": "lower",
+   "explanation": "Volatility.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why ethanol has lower boiling point than water.",
+   "back": "ethanol has fewer and weaker H-bonds per molecule.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why honey is more viscous than water.",
+   "back": "stronger intermolecular forces and larger molecules.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the origin of London dispersion forces?",
+   "back": "temporary uneven electron distribution creating momentary dipoles.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is viscosity?",
+   "back": "resistance of a liquid to flow.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is surface tension?",
+   "back": "energy per unit area of a liquid surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is vapour pressure?",
+   "back": "pressure exerted by vapour in equilibrium with its liquid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “volatile liquid”?",
+   "options": [
+    "liquid that evaporates easily",
+    "liquid that is solid",
+    "liquid that does not evaporate",
+    "liquid that is metallic"
+   ],
+   "correctIndex": 0,
+   "back": "liquid that evaporates easily",
+   "explanation": "Volatile.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diethyl ether is more volatile than water.",
+   "back": "True",
+   "explanation": "Weaker forces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “capillary action”?",
+   "options": [
+    "ionisation",
+    "liquid rising in narrow tube due to adhesion and cohesion",
+    "gas pressure only",
+    "liquid falling"
+   ],
+   "correctIndex": 1,
+   "back": "liquid rising in narrow tube due to adhesion and cohesion",
+   "explanation": "Capillary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Evaporation cools the surface of a liquid.",
+   "back": "True",
+   "explanation": "Energetic molecules leave.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of capillary action.",
+   "back": "water rising in a plant stem or narrow glass tube (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which intermolecular force is strongest among these?",
+   "options": [
+    "dipole–dipole",
+    "hydrogen bonding",
+    "dispersion",
+    "van der Waals only"
+   ],
+   "correctIndex": 1,
+   "back": "hydrogen bonding",
+   "explanation": "Strongest.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nonpolar molecules can show dispersion forces only.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cohesion”?",
+   "options": [
+    "attraction between unlike molecules",
+    "repulsion",
+    "attraction between like molecules",
+    "separation"
+   ],
+   "correctIndex": 2,
+   "back": "attraction between like molecules",
+   "explanation": "Cohesion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “adhesion”?",
+   "options": [
+    "repulsion",
+    "separation",
+    "attraction between like molecules",
+    "attraction between unlike molecules"
+   ],
+   "correctIndex": 3,
+   "back": "attraction between unlike molecules",
+   "explanation": "Adhesion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do water droplets form spheres?",
+   "back": "surface tension minimises surface area.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viscosity is measured in pascal-seconds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “boiling point elevation”?",
+   "options": [
+    "gas formation",
+    "lower boiling point of solution",
+    "freezing of liquid",
+    "higher boiling point of a solution"
+   ],
+   "correctIndex": 3,
+   "back": "higher boiling point of a solution",
+   "explanation": "Colligative.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “critical temperature”?",
+   "options": [
+    "temperature above which gas cannot liquefy",
+    "freezing point",
+    "boiling point at 1 atm",
+    "melting point"
+   ],
+   "correctIndex": 0,
+   "back": "temperature above which gas cannot liquefy",
+   "explanation": "Critical.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas molecules do not form intermolecular bonds in ideal theory.",
+   "back": "True",
+   "explanation": "Ideal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “melting point”?",
+   "options": [
+    "temperature at which gas becomes liquid",
+    "temperature at which solid becomes liquid",
+    "temperature at which liquid becomes gas",
+    "temperature of decomposition"
+   ],
+   "correctIndex": 1,
+   "back": "temperature at which solid becomes liquid",
+   "explanation": "Melting.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dipole?",
+   "back": "separation of partial charges in a molecule.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogen bond”?",
+   "options": [
+    "covalent bond",
+    "ionic bond",
+    "attraction between H on one molecule and a lone pair on N, O or F on another",
+    "metallic bond"
+   ],
+   "correctIndex": 2,
+   "back": "attraction between H on one molecule and a lone pair on N, O or F on another",
+   "explanation": "H-bond.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does ice float?",
+   "back": "hydrogen bonding forms an open lattice, less dense than liquid water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Liquids are generally denser than gases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule shows hydrogen bonding?",
+   "options": [
+    "CH₄",
+    "NH₃",
+    "N₂",
+    "CO₂"
+   ],
+   "correctIndex": 1,
+   "back": "NH₃",
+   "explanation": "N–H bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pair has the strongest intermolecular forces?",
+   "options": [
+    "methane and helium",
+    "CO₂ and N₂",
+    "ethanol and water (H-bonds)",
+    "neon and argon"
+   ],
+   "correctIndex": 2,
+   "back": "ethanol and water (H-bonds)",
+   "explanation": "H-bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acetone is a polar molecule.",
+   "back": "True",
+   "explanation": "Carbonyl group.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water molecules are held together by hydrogen bonds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Viscosity of glycerol is high because:",
+   "options": [
+    "it is ionic",
+    "it forms many hydrogen bonds",
+    "it is metallic",
+    "it is a gas"
+   ],
+   "correctIndex": 1,
+   "back": "it forms many hydrogen bonds",
+   "explanation": "Glycerol.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Surface tension of water is high due to ______ bonds.",
+   "back": "hydrogen",
+   "explanation": "H-bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the boiling point trend for alkanes with increasing chain length?",
+   "back": "increases due to larger London forces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cohesion?",
+   "back": "attraction between like molecules.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “meniscus”?",
+   "options": [
+    "ion cloud",
+    "gas bubble",
+    "curved liquid surface in a tube",
+    "solid crystal"
+   ],
+   "correctIndex": 2,
+   "back": "curved liquid surface in a tube",
+   "explanation": "Meniscus.",
+   "difficulty": "easy"
+  }
+ ]
+}

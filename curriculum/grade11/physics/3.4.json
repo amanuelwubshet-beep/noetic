@@ -1,0 +1,540 @@
+{
+ "summary": "Vertical motion is motion under gravity. Near Earth the acceleration of a freely falling body is g ≈ 9.8 m/s² (≈10 m/s²), directed downward. Upward throws decelerate, reach a maximum height where velocity is zero, then fall back.",
+ "keyPoints": [
+  "Free fall: initial velocity zero, acceleration g downward.",
+  "Upward throw: velocity zero at the top.",
+  "Take upward as positive if using standard sign convention.",
+  "Equations of motion apply with a = −g (upward positive)."
+ ],
+ "details": [
+  {
+   "heading": "Vertical motion as uniform acceleration",
+   "body": "Near the Earth’s surface, all freely falling bodies have the same acceleration, g ≈ 9.8 m/s², directed downward, if air resistance is negligible. The equations of uniformly accelerated motion therefore apply to vertical motion with a = −g if upward is positive, or a = +g if downward is positive.\n\nThis is one of the most important results in physics. It shows that the motion of falling objects depends on gravity, not on their mass."
+  },
+  {
+   "heading": "Projectiles thrown upward",
+   "body": "When an object is thrown upward with speed u, it decelerates at g until its velocity becomes zero at the highest point, then accelerates downward at g. The time to reach the top is t = u/g. The maximum height is h = u² / 2g. The object returns to its launch point with speed u, downward, if air resistance is ignored."
+  },
+  {
+   "heading": "Worked example: a ball thrown upward",
+   "body": "A ball is thrown upward at 15 m/s. Take upward as positive, a = −9.8 m/s². Time to the top: t = u/g = 15/9.8 ≈ 1.53 s. Maximum height: h = u²/2g = 225 / 19.6 ≈ 11.5 m. Total time in the air: 2 × 1.53 ≈ 3.06 s, since the ball returns to the same height and the motion is symmetric."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often think that the acceleration is zero at the top of the path. It is not: the velocity is zero, but the acceleration is still g downward. Another error is to use the wrong sign for g when the reference direction changes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The acceleration of a freely falling body near Earth is:",
+   "options": [
+    "zero",
+    "5 m/s² downward",
+    "9.8 m/s² upward",
+    "about 9.8 m/s² downward"
+   ],
+   "correctIndex": 3,
+   "back": "about 9.8 m/s² downward",
+   "explanation": "Gravity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "At the highest point of a vertical throw, the velocity is:",
+   "options": [
+    "equal to g",
+    "maximum",
+    "equal to the initial velocity",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "Stops momentarily.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball thrown upward at 20 m/s reaches the top after about:",
+   "options": [
+    "20 s",
+    "2 s (using g ≈ 10)",
+    "0.5 s",
+    "200 s"
+   ],
+   "correctIndex": 1,
+   "back": "2 s (using g ≈ 10)",
+   "explanation": "t = u/g = 2 s.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The maximum height of a ball thrown up at 20 m/s (g=10) is:",
+   "options": [
+    "20 m",
+    "40 m",
+    "10 m",
+    "200 m"
+   ],
+   "correctIndex": 0,
+   "back": "20 m",
+   "explanation": "h = u²/2g = 400/20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A stone dropped from rest falls for 3 s (g = 10). Its speed is:",
+   "options": [
+    "300 m/s",
+    "30 m/s",
+    "10 m/s",
+    "3 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "30 m/s",
+   "explanation": "v = gt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body thrown down with 5 m/s falls 2 s (g = 10). Its velocity is:",
+   "options": [
+    "25 m/s down",
+    "5 m/s up",
+    "10 m/s down",
+    "20 m/s up"
+   ],
+   "correctIndex": 0,
+   "back": "25 m/s down",
+   "explanation": "v = 5 + 20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Free fall means the only force acting is:",
+   "options": [
+    "friction",
+    "push",
+    "gravity",
+    "tension"
+   ],
+   "correctIndex": 2,
+   "back": "gravity",
+   "explanation": "Ideal free fall.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is true for a freely falling object (ignoring air)?",
+   "options": [
+    "its acceleration increases steadily",
+    "its velocity is always zero",
+    "its mass decreases",
+    "its acceleration is constant"
+   ],
+   "correctIndex": 3,
+   "back": "its acceleration is constant",
+   "explanation": "Constant g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball thrown up returns to the thrower’s hand with velocity:",
+   "options": [
+    "the same as before",
+    "zero",
+    "double",
+    "equal and opposite to the initial velocity (ignoring air)"
+   ],
+   "correctIndex": 3,
+   "back": "equal and opposite to the initial velocity (ignoring air)",
+   "explanation": "Symmetric motion.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation gives the time to reach the top?",
+   "options": [
+    "t = g/u",
+    "t = u/g",
+    "t = ug",
+    "t = u²/g"
+   ],
+   "correctIndex": 1,
+   "back": "t = u/g",
+   "explanation": "v = 0 at top.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A freely falling object gains equal speed each second.",
+   "back": "True",
+   "explanation": "Constant acceleration g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In vertical motion, the velocity at the top is zero.",
+   "back": "True",
+   "explanation": "Momentary zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object thrown upward has zero acceleration at the top.",
+   "back": "False",
+   "explanation": "Acceleration remains g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Near Earth, g is approximately ______ m/s².",
+   "back": "9.8",
+   "explanation": "Gravitational acceleration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum height of a vertical throw depends on the ______ velocity.",
+   "back": "initial",
+   "explanation": "h = u²/2g.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Freely falling bodies experience only the force of ______.",
+   "back": "gravity",
+   "explanation": "Free fall.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A ball is thrown up at 15 m/s (g=10). Find the time to the top.",
+   "back": "1.5 s.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A stone falls from a height of 20 m from rest (g=10). Find its speed on landing.",
+   "back": "20 m/s (v² = 2gh = 400).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why air resistance is usually ignored in simple vertical motion problems.",
+   "back": "it is small for dense objects and simplifies the model.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is free fall?",
+   "back": "motion under gravity alone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is g?",
+   "back": "gravitational acceleration near Earth’s surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the velocity at the top of a throw?",
+   "back": "zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A stone thrown down from a cliff at 10 m/s falls 1 s (g = 10). Its velocity is:",
+   "options": [
+    "10 m/s down",
+    "20 m/s down",
+    "5 m/s down",
+    "30 m/s down"
+   ],
+   "correctIndex": 1,
+   "back": "20 m/s down",
+   "explanation": "v = 10 + 10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “terminal velocity”?",
+   "options": [
+    "zero velocity",
+    "constant velocity reached when air drag equals weight",
+    "infinite speed",
+    "maximum acceleration"
+   ],
+   "correctIndex": 1,
+   "back": "constant velocity reached when air drag equals weight",
+   "explanation": "Drag balances weight.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heavier objects fall faster than lighter ones in a vacuum.",
+   "back": "False",
+   "explanation": "All fall with the same g in a vacuum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball is dropped and reaches the ground in 2 s (g=10). Its impact speed is:",
+   "options": [
+    "4 m/s",
+    "20 m/s",
+    "40 m/s",
+    "10 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "20 m/s",
+   "explanation": "v = gt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Using g = 10, find the height from which an object dropped takes 2 s to fall.",
+   "back": "20 m (h = ½gt² = 20).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “projectile thrown upward”?",
+   "options": [
+    "no motion",
+    "vertical motion with initial upward velocity",
+    "horizontal motion only",
+    "circular motion"
+   ],
+   "correctIndex": 1,
+   "back": "vertical motion with initial upward velocity",
+   "explanation": "Vertical throw.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Free-fall acceleration is the same for all masses at the same location.",
+   "back": "True",
+   "explanation": "Galileo’s result.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object is thrown up with 10 m/s. Its speed when it returns to the start is:",
+   "options": [
+    "20 m/s",
+    "10 m/s",
+    "5 m/s",
+    "0 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "10 m/s",
+   "explanation": "Symmetric.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An upward throw decelerates at a rate of ______ m/s².",
+   "back": "g",
+   "explanation": "Deceleration by gravity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the velocity of a falling object 3 s after release from rest (g = 10)?",
+   "back": "30 m/s downward.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a freely falling body?",
+   "back": "a body moving under gravity alone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “deceleration” in vertical throw upward?",
+   "options": [
+    "increasing downward",
+    "negative acceleration upward",
+    "positive acceleration upward",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "negative acceleration upward",
+   "explanation": "Gravity opposes upward motion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vertical motion equations use the same form as uniform acceleration equations.",
+   "back": "True",
+   "explanation": "a = ±g.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rock dropped from a bridge falls 45 m (g=10). Time taken is about:",
+   "options": [
+    "9 s",
+    "1.5 s",
+    "45 s",
+    "3 s"
+   ],
+   "correctIndex": 3,
+   "back": "3 s",
+   "explanation": "t = √(2h/g) = 3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What assumption is made in free-fall problems?",
+   "back": "only gravity acts, with constant g, and air resistance is negligible.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the average velocity in an up-and-down throw?",
+   "back": "zero over the complete round trip.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The velocity of a thrown ball just before hitting the ground equals:",
+   "options": [
+    "zero",
+    "u",
+    "the speed from the drop height using v² = 2gh",
+    "g"
+   ],
+   "correctIndex": 2,
+   "back": "the speed from the drop height using v² = 2gh",
+   "explanation": "Energy/kinematics.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball dropped from rest for 4 s (g=10) falls a distance of:",
+   "options": [
+    "160 m",
+    "20 m",
+    "40 m",
+    "80 m"
+   ],
+   "correctIndex": 3,
+   "back": "80 m",
+   "explanation": "½×10×16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The velocity of a freely falling object after 2 s from rest (g=10) is:",
+   "options": [
+    "40 m/s",
+    "4 m/s",
+    "10 m/s",
+    "20 m/s"
+   ],
+   "correctIndex": 3,
+   "back": "20 m/s",
+   "explanation": "v = gt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object thrown upward with 30 m/s (g=10) reaches a maximum height of:",
+   "options": [
+    "15 m",
+    "30 m",
+    "45 m",
+    "90 m"
+   ],
+   "correctIndex": 2,
+   "back": "45 m",
+   "explanation": "v²/2g = 900/20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Vertical motion equations use g with sign such that upward is positive: acceleration is:",
+   "options": [
+    "−g",
+    "2g",
+    "+g",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "−g",
+   "explanation": "Gravity acts downward.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A falling object has a constant downward acceleration in an ideal case.",
+   "back": "True",
+   "explanation": "Free fall.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An upward-thrown object has zero acceleration at its highest point.",
+   "back": "False",
+   "explanation": "Acceleration is g downward throughout.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A body dropped from rest reaches a speed of 30 m/s after ______ s (g=10).",
+   "back": "3",
+   "explanation": "v = gt.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the velocity of a ball thrown up at 10 m/s after 0.5 s (g=10).",
+   "back": "5 m/s upward.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the time to rise equal to the time to fall in ideal vertical motion?",
+   "back": "the motion is symmetric under constant gravity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the time of flight of a vertical throw?",
+   "back": "total time from launch to return to the same level.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the correct relation for a free-fall height after time t?",
+   "options": [
+    "h = gt",
+    "h = ½gt²",
+    "h = g/t",
+    "h = t²/g"
+   ],
+   "correctIndex": 1,
+   "back": "h = ½gt²",
+   "explanation": "Free fall from rest.",
+   "difficulty": "easy"
+  }
+ ]
+}

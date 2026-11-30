@@ -1,0 +1,558 @@
+{
+ "summary": "An electric field E at a point is the force per unit positive charge: E = F/q. For a point charge E = kq/r². Field lines point away from positive charges and toward negative charges.",
+ "keyPoints": [
+  "E = F/q (N/C).",
+  "Point charge: E = kq/r².",
+  "Field lines start on positive and end on negative charges.",
+  "Field lines never cross."
+ ],
+ "details": [
+  {
+   "heading": "Electric field",
+   "body": "An electric field is a region where a charge experiences a force. The field at a point is E = F/q₀, where q₀ is a small test charge. The unit is N/C or V/m. For a point charge Q, E = kQ/r², directed away from Q if Q is positive and toward Q if Q is negative."
+  },
+  {
+   "heading": "Field lines",
+   "body": "Field lines start on positive charges and end on negative charges. The density of lines shows the strength of the field, and the direction of a line shows the direction of the force on a positive test charge. Field lines never cross."
+  },
+  {
+   "heading": "Superposition",
+   "body": "The field from several charges is the vector sum of the fields from each charge. Compute each contribution separately, resolve into components, and add."
+  },
+  {
+   "heading": "Worked example: field at a point",
+   "body": "A charge of +4 μC is at the origin. The field at a point 0.2 m away is E = kQ/r² = 9 × 10⁹ × 4 × 10⁻⁶ / 0.04 = 9 × 10⁵ N/C, directed away from the charge."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse field strength with force. A field is a property of a region; a force acts on a charge placed in it. Also remember that E depends on distance squared, so doubling the distance reduces the field to one quarter."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Electric field is defined as:",
+   "options": [
+    "force times charge",
+    "energy per charge",
+    "force per unit positive charge",
+    "charge per unit force"
+   ],
+   "correctIndex": 2,
+   "back": "force per unit positive charge",
+   "explanation": "E = F/q.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of electric field is:",
+   "options": [
+    "C/N",
+    "N/C",
+    "V·s",
+    "J/C"
+   ],
+   "correctIndex": 1,
+   "back": "N/C",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field of a point charge at distance r is:",
+   "options": [
+    "kqr",
+    "kq/r²",
+    "k/r²",
+    "kq/r"
+   ],
+   "correctIndex": 1,
+   "back": "kq/r²",
+   "explanation": "Coulomb field.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines point:",
+   "options": [
+    "away from positive charges",
+    "toward positive charges",
+    "in circles",
+    "nowhere"
+   ],
+   "correctIndex": 0,
+   "back": "away from positive charges",
+   "explanation": "Convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines end on:",
+   "options": [
+    "negative charges",
+    "infinity",
+    "the centre only",
+    "positive charges"
+   ],
+   "correctIndex": 0,
+   "back": "negative charges",
+   "explanation": "Field lines.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric field lines never:",
+   "options": [
+    "start on positive charge",
+    "cross each other",
+    "point outward",
+    "end on negative charge"
+   ],
+   "correctIndex": 1,
+   "back": "cross each other",
+   "explanation": "Crossing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Denser field lines indicate:",
+   "options": [
+    "zero charge",
+    "stronger field",
+    "no field",
+    "weaker field"
+   ],
+   "correctIndex": 1,
+   "back": "stronger field",
+   "explanation": "Density.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electric flux is proportional to:",
+   "options": [
+    "field divided by area",
+    "charge times time",
+    "field strength times area",
+    "mass times acceleration"
+   ],
+   "correctIndex": 2,
+   "back": "field strength times area",
+   "explanation": "Flux.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A test charge placed in a field experiences:",
+   "options": [
+    "no force",
+    "a force",
+    "only a magnetic force",
+    "a change of mass"
+   ],
+   "correctIndex": 1,
+   "back": "a force",
+   "explanation": "Force on charge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field inside a uniformly charged conductor (electrostatic) is:",
+   "options": [
+    "equal to outside",
+    "zero",
+    "infinite",
+    "maximum"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "Conductor property.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field is a vector quantity.",
+   "back": "True",
+   "explanation": "Has direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field lines show the direction a positive test charge would move.",
+   "back": "True",
+   "explanation": "Convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A negative charge experiences force opposite to the field.",
+   "back": "True",
+   "explanation": "Negative reverses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric field strength E equals F over ______.",
+   "back": "q",
+   "explanation": "E = F/q.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Field lines go out of positive charges and into ______ charges.",
+   "back": "negative",
+   "explanation": "Convention.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Electric field of a point charge decreases with distance as 1 over r ______.",
+   "back": "squared",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the field 0.1 m from a +1 μC point charge (k=9×10⁹).",
+   "back": "9×10⁵ N/C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Sketch the field lines between two opposite point charges in words.",
+   "back": "lines leave the positive charge and curve into the negative charge.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a test charge need to be small?",
+   "back": "so it does not disturb the field being measured.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electric field?",
+   "back": "region where a charge experiences an electric force.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electric flux?",
+   "back": "the electric field passing through a surface.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a field line?",
+   "back": "a line showing the direction of the electric field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform field”?",
+   "options": [
+    "only at points",
+    "zero everywhere",
+    "same magnitude and direction everywhere",
+    "changing everywhere"
+   ],
+   "correctIndex": 2,
+   "back": "same magnitude and direction everywhere",
+   "explanation": "Uniform.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Between two parallel plates with opposite charges the field is:",
+   "options": [
+    "zero",
+    "random",
+    "zero outside only",
+    "uniform in the middle"
+   ],
+   "correctIndex": 3,
+   "back": "uniform in the middle",
+   "explanation": "Idealised.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gravitational fields also have field lines.",
+   "back": "True",
+   "explanation": "Analogy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The field of two equal positive charges at the midpoint is:",
+   "options": [
+    "infinite",
+    "maximum",
+    "zero",
+    "doubled"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "Cancel.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Field strength at distance r from charge q is halved if r is:",
+   "options": [
+    "unchanged",
+    "doubled",
+    "halved",
+    "tripled"
+   ],
+   "correctIndex": 1,
+   "back": "doubled",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why field lines cannot cross.",
+   "back": "at a crossing point the field would have two directions, which is impossible.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a test charge?",
+   "back": "a small positive charge used to probe a field.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which unit is equivalent to N/C?",
+   "options": [
+    "V·m",
+    "V/m",
+    "C/V",
+    "A/V"
+   ],
+   "correctIndex": 1,
+   "back": "V/m",
+   "explanation": "E = V/m.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field lines are closer together in strong fields.",
+   "back": "True",
+   "explanation": "Density.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A charge of 2 C experiences a force of 10 N. The field is:",
+   "options": [
+    "0.2 N/C",
+    "5 N/C",
+    "12 N/C",
+    "20 N/C"
+   ],
+   "correctIndex": 1,
+   "back": "5 N/C",
+   "explanation": "E = F/q.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric field”?",
+   "options": [
+    "force per unit charge",
+    "energy per unit mass",
+    "mass per volume",
+    "charge per time"
+   ],
+   "correctIndex": 0,
+   "back": "force per unit charge",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to a free electron placed in a field?",
+   "back": "it accelerates opposite to the field direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “electric flux density”?",
+   "options": [
+    "force times time",
+    "field per unit area",
+    "field times area",
+    "charge times mass"
+   ],
+   "correctIndex": 1,
+   "back": "field per unit area",
+   "explanation": "Density.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Field lines show direction but not magnitude alone.",
+   "back": "False",
+   "explanation": "Density shows magnitude too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a field line pattern for a point charge?",
+   "back": "radial lines outward or inward.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dipole”?",
+   "options": [
+    "two like charges",
+    "a single charge",
+    "a neutral point",
+    "two equal and opposite charges"
+   ],
+   "correctIndex": 3,
+   "back": "two equal and opposite charges",
+   "explanation": "Dipole.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of an electric field in daily life.",
+   "back": "the field between charged objects or around a static-charged balloon (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of the following lines is a field line of a positive point charge?",
+   "options": [
+    "circular",
+    "radially inward",
+    "zigzag",
+    "radially outward"
+   ],
+   "correctIndex": 3,
+   "back": "radially outward",
+   "explanation": "Positive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The field of a point charge +4 C at 2 m (k = 9e9) is:",
+   "options": [
+    "9×10⁹ N/C",
+    "1.8×10¹⁰ N/C",
+    "9×10⁹ × 2 N/C",
+    "4.5×10⁹ N/C"
+   ],
+   "correctIndex": 0,
+   "back": "9×10⁹ N/C",
+   "explanation": "kq/r² = 9e9×4/4 = 9e9.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field line pattern corresponds to a negative charge?",
+   "options": [
+    "radially inward",
+    "parallel",
+    "radially outward",
+    "circular"
+   ],
+   "correctIndex": 0,
+   "back": "radially inward",
+   "explanation": "Negative convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A proton in an electric field of 100 N/C experiences force:",
+   "options": [
+    "6.3 N",
+    "1.6×10⁻¹⁷ N",
+    "100 N",
+    "1.6×10⁻¹⁹ N"
+   ],
+   "correctIndex": 1,
+   "back": "1.6×10⁻¹⁷ N",
+   "explanation": "F = qE.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Field lines between two equal positive charges are:",
+   "options": [
+    "parallel",
+    "repelling from each other",
+    "attracting",
+    "circular"
+   ],
+   "correctIndex": 1,
+   "back": "repelling from each other",
+   "explanation": "Like charges.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The field at a point is in the direction of the force on a positive test charge.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electric field lines can be drawn for any charge distribution.",
+   "back": "True",
+   "explanation": "Methodology.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how you could map the field lines of a dipole.",
+   "back": "use a small test charge and trace direction at many points.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dipole?",
+   "back": "two equal and opposite charges separated by a distance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of electric field can also be written as volt per ______.",
+   "back": "metre",
+   "explanation": "V/m.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct about the field inside a charged conducting sphere?",
+   "options": [
+    "maximum at the centre",
+    "zero inside",
+    "equal to outside",
+    "increasing outward"
+   ],
+   "correctIndex": 1,
+   "back": "zero inside",
+   "explanation": "Shielding.",
+   "difficulty": "hard"
+  }
+ ]
+}

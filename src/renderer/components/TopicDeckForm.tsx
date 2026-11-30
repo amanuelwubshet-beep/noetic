@@ -1,3 +1,4 @@
+import { Select } from './Select'
 import { useState } from 'react'
 
 type Difficulty = 'easy' | 'medium' | 'hard'
@@ -33,7 +34,7 @@ export function TopicDeckForm({ onCreated }: { onCreated: () => Promise<void> | 
   }
 
   return (
-    <div className="card-surface mb-8 space-y-3 p-5">
+    <div className="card-surface mb-6 space-y-2 p-5">
       <div>
         <div className="text-sm font-semibold text-ink dark:text-ink-dark">Create a practice deck</div>
         <p className="mt-1 text-xs text-ink-muted dark:text-ink-dark-muted">
@@ -46,9 +47,9 @@ export function TopicDeckForm({ onCreated }: { onCreated: () => Promise<void> | 
         onChange={(e) => setTopic(e.target.value)}
         rows={2}
         placeholder="e.g. Hard questions on balancing redox equations, or Trick questions on the French Revolution causes"
-        className="w-full resize-none rounded-xl bg-surface p-3 text-sm outline-none dark:bg-surface-dark"
+        className="w-full resize-none rounded-xl bg-surface p-4 text-sm outline-none dark:bg-surface-dark"
       />
-      <div className="flex flex-wrap items-center gap-3">
+      <div className="flex flex-wrap items-center gap-2">
         <label className="flex items-center gap-2 text-sm">
           Questions
           <input
@@ -62,15 +63,18 @@ export function TopicDeckForm({ onCreated }: { onCreated: () => Promise<void> | 
         </label>
         <label className="flex items-center gap-2 text-sm">
           Difficulty
-          <select
+          <Select
+            className="w-32"
+            ariaLabel="Difficulty"
+            size="sm"
             value={difficulty}
-            onChange={(e) => setDifficulty(e.target.value as Difficulty)}
-            className="rounded-lg bg-surface px-2 py-1 dark:bg-surface-dark"
-          >
-            <option value="easy">Easy</option>
-            <option value="medium">Medium</option>
-            <option value="hard">Hard</option>
-          </select>
+            onChange={(v) => setDifficulty(v as Difficulty)}
+            options={[
+              { value: 'easy', label: 'Easy' },
+              { value: 'medium', label: 'Medium' },
+              { value: 'hard', label: 'Hard' },
+            ]}
+          />
         </label>
         <button
           type="button"

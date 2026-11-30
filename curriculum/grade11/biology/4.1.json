@@ -1,0 +1,550 @@
+{
+ "summary": "Genetic material is DNA in most organisms (RNA in some viruses). Genes are DNA segments coding for proteins or RNA. Chromosomes carry genes; humans have 46 chromosomes arranged in 23 pairs.",
+ "keyPoints": [
+  "DNA is the genetic material of cells.",
+  "Genes are DNA segments with functional information.",
+  "Humans: 46 chromosomes (23 pairs).",
+  "Griffith and Avery–MacLeod–McCarty showed DNA carries information."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.1 establishes DNA as the genetic material, defines genes, chromosomes and genomes, and reviews early experiments showing that DNA carries heredity."
+  },
+  {
+   "heading": "Key terms",
+   "body": "Gene: DNA segment; chromosome: condensed DNA with proteins; genome: full genetic material; allele: gene variant; genotype and phenotype."
+  },
+  {
+   "heading": "Human genetics",
+   "body": "Humans have 46 chromosomes in 23 homologous pairs; each gamete is haploid with 23 chromosomes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The genetic material of most organisms is:",
+   "options": [
+    "starch",
+    "DNA",
+    "lipid",
+    "protein"
+   ],
+   "correctIndex": 1,
+   "back": "DNA",
+   "explanation": "DNA.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A gene is:",
+   "options": [
+    "a lipid",
+    "a sugar",
+    "a membrane",
+    "a segment of DNA with functional information"
+   ],
+   "correctIndex": 3,
+   "back": "a segment of DNA with functional information",
+   "explanation": "Gene.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Humans have how many chromosomes?",
+   "options": [
+    "92",
+    "48",
+    "23",
+    "46"
+   ],
+   "correctIndex": 3,
+   "back": "46",
+   "explanation": "Human.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Humans have how many pairs of chromosomes?",
+   "options": [
+    "23",
+    "46",
+    "12",
+    "21"
+   ],
+   "correctIndex": 0,
+   "back": "23",
+   "explanation": "Pairs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Griffith’s experiment with pneumococcus showed:",
+   "options": [
+    "transformation of bacteria by a factor",
+    "bacteria cannot change",
+    "viruses cause disease only",
+    "DNA is protein"
+   ],
+   "correctIndex": 0,
+   "back": "transformation of bacteria by a factor",
+   "explanation": "Transformation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Avery and colleagues identified DNA as:",
+   "options": [
+    "a sugar",
+    "the transforming principle",
+    "a lipid",
+    "a vitamin"
+   ],
+   "correctIndex": 1,
+   "back": "the transforming principle",
+   "explanation": "Transforming principle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chromosome”?",
+   "options": [
+    "a membrane",
+    "a cell wall",
+    "a structure of condensed DNA with proteins",
+    "a ribosome"
+   ],
+   "correctIndex": 2,
+   "back": "a structure of condensed DNA with proteins",
+   "explanation": "Chromosome.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genome”?",
+   "options": [
+    "one gene",
+    "one chromosome",
+    "complete set of genetic material",
+    "one protein"
+   ],
+   "correctIndex": 2,
+   "back": "complete set of genetic material",
+   "explanation": "Genome.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some viruses use RNA as genetic material.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genes are found only in the nucleus.",
+   "back": "False",
+   "explanation": "Mitochondria and chloroplasts also carry genes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "DNA is made of nucleotides containing a sugar, phosphate and a ______.",
+   "back": "base",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A chromosome carries many ______.",
+   "back": "genes",
+   "explanation": "Concept.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one place genes are found in a eukaryotic cell.",
+   "back": "nucleus, mitochondria, or chloroplast (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is DNA considered the molecule of heredity?",
+   "back": "it carries information passed from parents to offspring.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a genome?",
+   "back": "the complete set of genetic material of an organism.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a chromosome?",
+   "back": "structure containing DNA and proteins.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “karyotype”?",
+   "options": [
+    "picture of chromosomes arranged in pairs",
+    "length of hair",
+    "shape of cells",
+    "colour of blood"
+   ],
+   "correctIndex": 0,
+   "back": "picture of chromosomes arranged in pairs",
+   "explanation": "Karyotype.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “haploid”?",
+   "options": [
+    "no chromosomes",
+    "one set of chromosomes",
+    "three sets",
+    "two sets"
+   ],
+   "correctIndex": 1,
+   "back": "one set of chromosomes",
+   "explanation": "Haploid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diploid”?",
+   "options": [
+    "no chromosomes",
+    "four sets",
+    "two sets of chromosomes",
+    "one set"
+   ],
+   "correctIndex": 2,
+   "back": "two sets of chromosomes",
+   "explanation": "Diploid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Human gametes are haploid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “allele”?",
+   "options": [
+    "alternative form of a gene",
+    "type of organ",
+    "type of tissue",
+    "type of cell"
+   ],
+   "correctIndex": 0,
+   "back": "alternative form of a gene",
+   "explanation": "Allele.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many chromosomes does a human sperm cell have?",
+   "back": "23.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “locus”?",
+   "options": [
+    "colour of cell",
+    "type of cell",
+    "position of a gene on a chromosome",
+    "size of cell"
+   ],
+   "correctIndex": 2,
+   "back": "position of a gene on a chromosome",
+   "explanation": "Locus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each person has two alleles for most genes.",
+   "back": "True",
+   "explanation": "One from each parent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sex chromosomes”?",
+   "options": [
+    "plant chromosomes",
+    "chromosomes determining sex",
+    "bacterial chromosomes",
+    "structural chromosomes"
+   ],
+   "correctIndex": 1,
+   "back": "chromosomes determining sex",
+   "explanation": "Sex.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What are autosomes?",
+   "back": "non-sex chromosomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a homologous pair?",
+   "back": "chromosomes of the same size and gene content, one from each parent.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genotype”?",
+   "options": [
+    "genetic makeup of an organism",
+    "behaviour",
+    "physical appearance",
+    "size"
+   ],
+   "correctIndex": 0,
+   "back": "genetic makeup of an organism",
+   "explanation": "Genotype.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “phenotype”?",
+   "options": [
+    "genetic makeup",
+    "nucleotide",
+    "observable traits",
+    "DNA sequence"
+   ],
+   "correctIndex": 2,
+   "back": "observable traits",
+   "explanation": "Phenotype.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Phenotype depends on both genotype and environment.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between genotype and phenotype.",
+   "back": "genotype is genetic makeup; phenotype is observable trait.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nucleotide”?",
+   "options": [
+    "building block of DNA",
+    "sugar only",
+    "lipid",
+    "amino acid"
+   ],
+   "correctIndex": 0,
+   "back": "building block of DNA",
+   "explanation": "Nucleotide.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "DNA has a double helix structure.",
+   "back": "True",
+   "explanation": "Watson and Crick.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “central dogma”?",
+   "options": [
+    "lipid to DNA",
+    "protein to DNA",
+    "DNA to RNA to protein",
+    "RNA to lipid"
+   ],
+   "correctIndex": 2,
+   "back": "DNA to RNA to protein",
+   "explanation": "Dogma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which scientists proposed the double helix model?",
+   "back": "Watson and Crick (1953).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the central dogma of molecular biology?",
+   "back": "information flows from DNA to RNA to protein.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chromatin”?",
+   "options": [
+    "cell wall",
+    "chloroplast",
+    "DNA-protein complex in the nucleus",
+    "membrane lipid"
+   ],
+   "correctIndex": 2,
+   "back": "DNA-protein complex in the nucleus",
+   "explanation": "Chromatin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chromatin condenses into chromosomes during division.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic information”?",
+   "options": [
+    "paint colours",
+    "instructions for building and running the cell",
+    "mineral deposits",
+    "random words"
+   ],
+   "correctIndex": 1,
+   "back": "instructions for building and running the cell",
+   "explanation": "Information.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must genetic material be copied before cell division?",
+   "back": "so each daughter cell receives a full set of genetic information.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene expression”?",
+   "options": [
+    "ignoring genes",
+    "copying genes only",
+    "deleting genes",
+    "process by which genes are used to make products"
+   ],
+   "correctIndex": 3,
+   "back": "process by which genes are used to make products",
+   "explanation": "Expression.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Not all genes are expressed in every cell.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hereditary material”?",
+   "options": [
+    "material used only for food",
+    "material transmitted to offspring",
+    "material that is discarded",
+    "material in cell walls"
+   ],
+   "correctIndex": 1,
+   "back": "material transmitted to offspring",
+   "explanation": "Hereditary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one molecule that carries genetic information in viruses.",
+   "back": "RNA or DNA (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a gene product?",
+   "back": "RNA or protein made from a gene.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-coding DNA”?",
+   "options": [
+    "DNA not translated into protein",
+    "DNA in mitochondria only",
+    "DNA that makes proteins",
+    "DNA in bacteria only"
+   ],
+   "correctIndex": 0,
+   "back": "DNA not translated into protein",
+   "explanation": "Non-coding.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most human DNA is non-coding.",
+   "back": "True",
+   "explanation": "Roughly 98 percent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is DNA stable for long-term storage of information?",
+   "back": "its double-helix structure and base pairing protect information.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic code”?",
+   "options": [
+    "music notes",
+    "map of cities",
+    "list of colours",
+    "rules linking DNA codons to amino acids"
+   ],
+   "correctIndex": 3,
+   "back": "rules linking DNA codons to amino acids",
+   "explanation": "Code.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic variation”?",
+   "options": [
+    "lack of genes",
+    "differences in DNA among individuals",
+    "lack of chromosomes",
+    "identical copies"
+   ],
+   "correctIndex": 1,
+   "back": "differences in DNA among individuals",
+   "explanation": "Variation.",
+   "difficulty": "easy"
+  }
+ ]
+}

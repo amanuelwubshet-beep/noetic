@@ -35,16 +35,16 @@ function AvatarEditor({ value, onClose, onSave }: { value: Avatar; onClose: () =
   return (
     <div className="fixed inset-0 z-50 flex items-end bg-black/60" onClick={onClose}>
       <div
-        className="w-full rounded-t-[30px] bg-[#1c1c22] p-6 pb-[calc(env(safe-area-inset-bottom,0px)+24px)]"
+        className="w-full rounded-t-[30px] bg-[#1c1c22] p-5 pb-[calc(env(safe-area-inset-bottom,0px)+24px)]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mb-5 flex items-center justify-between">
+        <div className="mb-4 flex items-center justify-between">
           <div className="text-[18px] font-semibold">Profile circle</div>
           <button onClick={onClose} aria-label="Close" className="grid h-9 w-9 place-items-center rounded-full bg-white/10">
             <X className="h-4 w-4" />
           </button>
         </div>
-        <div className="mb-6 flex items-center gap-5">
+        <div className="mb-6 flex items-center gap-4">
           <div
             className="grid h-20 w-20 place-items-center overflow-hidden rounded-full bg-cover bg-center text-3xl font-bold text-[#14160c]"
             style={image ? { backgroundImage: `url(${image})` } : { background: color }}
@@ -59,7 +59,7 @@ function AvatarEditor({ value, onClose, onSave }: { value: Avatar; onClose: () =
             className="h-14 flex-1 rounded-2xl bg-[#101014] px-4 text-[18px] text-white outline-none placeholder:text-white/35"
           />
         </div>
-        <div className="mb-4 flex gap-3">
+        <div className="mb-4 flex gap-2">
           <label className="flex h-12 flex-1 cursor-pointer items-center justify-center gap-2 rounded-2xl bg-[#101014] text-[15px] font-medium text-white active:scale-[0.98]">
             <Camera className="h-4 w-4" /> Choose photo
             <input
@@ -84,8 +84,8 @@ function AvatarEditor({ value, onClose, onSave }: { value: Avatar; onClose: () =
             </button>
           )}
         </div>
-        {photoError && <div className="mb-3 text-[13px] text-[#ff9b9b]">{photoError}</div>}
-        <div className={`mb-6 flex gap-3 ${image ? 'opacity-40' : ''}`}>
+        {photoError && <div className="mb-2 text-[13px] text-[#ff9b9b]">{photoError}</div>}
+        <div className={`mb-6 flex gap-2 ${image ? 'opacity-40' : ''}`}>
           {AVATAR_COLORS.map((c) => (
             <button
               key={c}

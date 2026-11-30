@@ -1,0 +1,547 @@
+{
+ "summary": "Heat capacity C = Q/ΔT is the heat needed to raise an object’s temperature by 1 K. Specific heat capacity c = Q/(mΔT) is per unit mass. Water has a high specific heat capacity (about 4200 J/kg·K).",
+ "keyPoints": [
+  "Q = mcΔT.",
+  "C = Q/ΔT (heat capacity).",
+  "c = Q/(mΔT) (specific heat capacity).",
+  "Water has high specific heat capacity; it stores much heat."
+ ],
+ "details": [
+  {
+   "heading": "Heat capacity",
+   "body": "Heat capacity is the heat needed to raise the temperature of an object by one degree. Specific heat capacity c is the heat needed to raise the temperature of one kilogram of a substance by one kelvin, so Q = mcΔT. The unit of c is J/(kg·K). Water has a high specific heat capacity, about 4180 J/(kg·K), which is why it stabilises coastal climates and is used in cooling systems."
+  },
+  {
+   "heading": "Using Q = mcΔT",
+   "body": "To heat 2 kg of water from 20 °C to 80 °C, the heat needed is Q = 2 × 4180 × 60 = 501 600 J, or about 502 kJ. Note that a temperature difference of 60 °C is the same as a difference of 60 K."
+  },
+  {
+   "heading": "Phase changes do not change temperature",
+   "body": "During melting or boiling the temperature stays constant while energy is absorbed to break bonds. The heat needed is Q = mL, where L is the latent heat. This is covered in change of phase."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes use Celsius and kelvin inconsistently. For temperature differences the two scales give the same numbers, but for absolute temperature they differ. Also check whether the question asks for heat or temperature change."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Specific heat capacity is the energy needed to raise:",
+   "options": [
+    "1 g of any substance by 1 °C",
+    "1 kg of a substance by 1 K",
+    "1 m³ by 1 K",
+    "1 mol by 1 J"
+   ],
+   "correctIndex": 1,
+   "back": "1 kg of a substance by 1 K",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The formula for heat energy using specific heat is:",
+   "options": [
+    "Q = mcΔT",
+    "Q = c/mΔT",
+    "Q = m/cΔT",
+    "Q = mΔT/c"
+   ],
+   "correctIndex": 0,
+   "back": "Q = mcΔT",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of specific heat capacity is:",
+   "options": [
+    "J/(kg·K)",
+    "J/K",
+    "kg/J",
+    "J/kg"
+   ],
+   "correctIndex": 0,
+   "back": "J/(kg·K)",
+   "explanation": "Units.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Water’s specific heat capacity is about:",
+   "options": [
+    "4200 J/(kg·K)",
+    "42 J/(kg·K)",
+    "4.2 J/(kg·K)",
+    "420 J/(kg·K)"
+   ],
+   "correctIndex": 0,
+   "back": "4200 J/(kg·K)",
+   "explanation": "High value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heating 2 kg of water by 10 K with c = 4200 needs:",
+   "options": [
+    "8400 J",
+    "84,000 J",
+    "840 J",
+    "42,000 J"
+   ],
+   "correctIndex": 1,
+   "back": "84,000 J",
+   "explanation": "Q = 2×4200×10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A material with high specific heat capacity:",
+   "options": [
+    "takes longer to heat up",
+    "is a metal",
+    "heats quickly",
+    "has low mass"
+   ],
+   "correctIndex": 0,
+   "back": "takes longer to heat up",
+   "explanation": "Stores more energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat capacity of an object is:",
+   "options": [
+    "heat needed to raise its temperature by 1 K",
+    "mass times temperature",
+    "energy per second",
+    "heat per kg"
+   ],
+   "correctIndex": 0,
+   "back": "heat needed to raise its temperature by 1 K",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why is water used as a coolant in car radiators?",
+   "options": [
+    "it is cheap only",
+    "it is black",
+    "it has high specific heat capacity",
+    "it is dense"
+   ],
+   "correctIndex": 2,
+   "back": "it has high specific heat capacity",
+   "explanation": "Absorbs heat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Copper has specific heat lower than water. For the same heat, copper’s temperature change is:",
+   "options": [
+    "the same",
+    "zero",
+    "smaller",
+    "larger"
+   ],
+   "correctIndex": 3,
+   "back": "larger",
+   "explanation": "ΔT = Q/mc.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy needed to heat 0.5 kg of copper by 20 K with c = 390 J/(kg·K) is:",
+   "options": [
+    "390 J",
+    "39,000 J",
+    "3900 J",
+    "39 J"
+   ],
+   "correctIndex": 2,
+   "back": "3900 J",
+   "explanation": "0.5×390×20.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specific heat capacity depends on the mass of the object.",
+   "back": "False",
+   "explanation": "It is a property per unit mass.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water heats slowly and cools slowly because of its high specific heat.",
+   "back": "True",
+   "explanation": "Moderate climates.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat capacity and specific heat capacity have the same units.",
+   "back": "False",
+   "explanation": "Heat capacity is J/K.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The specific heat capacity of water is about 4200 J/(kg·______).",
+   "back": "K",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Q = mcΔT uses m as the ______.",
+   "back": "mass",
+   "explanation": "Variable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Heat capacity has units of ______ per kelvin.",
+   "back": "joules",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the heat needed to warm 1 kg of water from 20 °C to 80 °C.",
+   "back": "252,000 J (4200×1×60).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the sea stay cooler than the land in summer?",
+   "back": "water’s high specific heat absorbs more heat for less temperature rise.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between heat capacity and specific heat capacity.",
+   "back": "heat capacity is for a whole object; specific heat capacity is per unit mass.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is heat capacity?",
+   "back": "heat per unit temperature change for a body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is specific heat capacity?",
+   "back": "heat per unit mass per unit temperature change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does c stand for?",
+   "back": "specific heat capacity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “latent heat”?",
+   "options": [
+    "heat absorbed during a phase change at constant temperature",
+    "heat lost by radiation",
+    "heat in a vacuum",
+    "heat during temperature rise"
+   ],
+   "correctIndex": 0,
+   "back": "heat absorbed during a phase change at constant temperature",
+   "explanation": "Phase change.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water is used in heating systems because it holds much heat.",
+   "back": "True",
+   "explanation": "High capacity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material would heat fastest with the same heat input?",
+   "options": [
+    "aluminium",
+    "water",
+    "ethanol",
+    "oil"
+   ],
+   "correctIndex": 0,
+   "back": "aluminium",
+   "explanation": "Lowest c among these.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 3 kg block of metal absorbs 6000 J and rises 10 K. Find its specific heat capacity.",
+   "back": "200 J/(kg·K).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg body with c = 500 J/(kg·K) warms by 5 K. Heat absorbed is:",
+   "options": [
+    "500 J",
+    "5000 J",
+    "2500 J",
+    "50 J"
+   ],
+   "correctIndex": 1,
+   "back": "5000 J",
+   "explanation": "2×500×5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Specific heat capacity can vary with temperature for some materials.",
+   "back": "True",
+   "explanation": "Variation exists.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the formula Q = mcΔT?",
+   "back": "heat = mass × specific heat × temperature change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temperature change”?",
+   "options": [
+    "product of temperatures",
+    "ratio of temperatures",
+    "difference between final and initial temperature",
+    "sum of temperatures"
+   ],
+   "correctIndex": 2,
+   "back": "difference between final and initial temperature",
+   "explanation": "ΔT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A large heat capacity means small temperature change for the same heat.",
+   "back": "True",
+   "explanation": "Inverse relation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a wet towel cool skin on a hot day?",
+   "back": "water absorbs heat as it evaporates; combined with its high heat capacity it cools effectively.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heat storage”?",
+   "options": [
+    "ability to produce sound",
+    "ability of a material to store thermal energy",
+    "ability to produce light",
+    "ability to produce electricity"
+   ],
+   "correctIndex": 1,
+   "back": "ability of a material to store thermal energy",
+   "explanation": "Heat capacity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals have higher specific heat capacity than water.",
+   "back": "False",
+   "explanation": "Water is higher.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is a material constant?",
+   "options": [
+    "specific heat capacity",
+    "temperature",
+    "heat energy",
+    "mass of a sample"
+   ],
+   "correctIndex": 0,
+   "back": "specific heat capacity",
+   "explanation": "Material property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a 1 kg iron block heat faster than 1 kg water with the same heat?",
+   "back": "iron has lower specific heat capacity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “calorimeter”?",
+   "options": [
+    "device measuring light",
+    "device measuring sound",
+    "device measuring pressure",
+    "device used to measure heat exchange"
+   ],
+   "correctIndex": 3,
+   "back": "device used to measure heat exchange",
+   "explanation": "Calorimetry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A kettle boils water quickly because water heats fast.",
+   "back": "False",
+   "explanation": "Water heats slowly due to high c; kettles supply large power.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The heat energy per unit mass per kelvin is the specific ______ capacity.",
+   "back": "heat",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How much heat for 2 kg water rising 0 to 100 °C (c=4200)?",
+   "options": [
+    "840,000 J",
+    "84,000 J",
+    "420,000 J",
+    "8,400 J"
+   ],
+   "correctIndex": 0,
+   "back": "840,000 J",
+   "explanation": "2×4200×100.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material has the largest specific heat capacity among these?",
+   "options": [
+    "iron",
+    "lead",
+    "copper",
+    "water"
+   ],
+   "correctIndex": 3,
+   "back": "water",
+   "explanation": "Water is highest.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat capacity of a 2 kg object with c = 400 J/(kg·K) is:",
+   "options": [
+    "200 J/K",
+    "400 J/K",
+    "1600 J/K",
+    "800 J/K"
+   ],
+   "correctIndex": 3,
+   "back": "800 J/K",
+   "explanation": "C = mc.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "To heat 5 kg of water by 20 K (c = 4200), the heat is:",
+   "options": [
+    "42,000 J",
+    "840 J",
+    "4,200 J",
+    "420,000 J"
+   ],
+   "correctIndex": 3,
+   "back": "420,000 J",
+   "explanation": "5×4200×20.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 1 kg block with c = 900 J/(kg·K) warms by 10 K. Heat is:",
+   "options": [
+    "9000 J",
+    "900 J",
+    "90,000 J",
+    "90 J"
+   ],
+   "correctIndex": 0,
+   "back": "9000 J",
+   "explanation": "1×900×10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is per unit mass?",
+   "options": [
+    "energy",
+    "temperature",
+    "specific heat capacity",
+    "heat capacity"
+   ],
+   "correctIndex": 2,
+   "back": "specific heat capacity",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.2 kg sample absorbs 180 J and warms 15 K. Its specific heat capacity is:",
+   "options": [
+    "6 J/(kg·K)",
+    "600 J/(kg·K)",
+    "36 J/(kg·K)",
+    "60 J/(kg·K)"
+   ],
+   "correctIndex": 3,
+   "back": "60 J/(kg·K)",
+   "explanation": "180/(0.2×15).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water’s high heat capacity helps regulate coastal climates.",
+   "back": "True",
+   "explanation": "Sea moderates temperature.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A large heat capacity means the object warms quickly for a given heat.",
+   "back": "False",
+   "explanation": "It warms slowly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The formula C = Q/ΔT gives heat ______.",
+   "back": "capacity",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why cooking pans are often metal with low specific heat capacity.",
+   "back": "they heat quickly to the cooking temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

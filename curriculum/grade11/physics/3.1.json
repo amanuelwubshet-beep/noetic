@@ -1,0 +1,540 @@
+{
+ "summary": "Uniformly accelerated motion means constant acceleration. Average velocity is displacement over time; instantaneous velocity is the velocity at one moment; acceleration is the rate of change of velocity.",
+ "keyPoints": [
+  "Average velocity = displacement / time.",
+  "Acceleration a = (v − u) / t for constant acceleration.",
+  "Instantaneous velocity is the limit of average velocity over a very short time.",
+  "Uniform acceleration gives a straight-line velocity–time graph."
+ ],
+ "details": [
+  {
+   "heading": "Displacement, velocity and acceleration",
+   "body": "Motion is described by position, displacement, velocity and acceleration. Displacement is the change in position, Δx = x₂ − x₁, and is a vector. Average velocity is v̄ = Δx / Δt. Instantaneous velocity is the limit of average velocity as Δt approaches zero. Acceleration is the rate of change of velocity, a = Δv / Δt.\n\nUniform acceleration means that a is constant. In that case the velocity changes by the same amount in every equal time interval, which is what makes the equations of motion simple."
+  },
+  {
+   "heading": "Speed, distance and their difference from velocity and displacement",
+   "body": "Speed is the magnitude of velocity and is a scalar. Distance is the total path length and is a scalar. A runner who goes around a 400 m track once has a distance of 400 m but zero displacement. This difference matters: displacement and velocity carry direction, while distance and speed do not.\n\nWhen a motion keeps the same direction, the magnitude of displacement equals the distance, and the magnitude of velocity equals the speed."
+  },
+  {
+   "heading": "Worked example: accelerating a bicycle",
+   "body": "A cyclist starts from rest and reaches 6 m/s in 4 s. The average acceleration is a = Δv / Δt = (6 − 0) / 4 = 1.5 m/s². This means that each second the speed increases by 1.5 m/s. If the cyclist keeps this acceleration for another 2 s, the final speed is v = 6 + 1.5 × 2 = 9 m/s."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often confuse velocity with acceleration. A body moving at constant velocity has zero acceleration, even though it is moving. A body slowing down has negative acceleration only if the positive direction is taken as the direction of motion. Always choose a sign convention before starting a problem."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Acceleration is defined as:",
+   "options": [
+    "velocity divided by time",
+    "time divided by velocity",
+    "distance divided by time",
+    "change in velocity divided by time"
+   ],
+   "correctIndex": 3,
+   "back": "change in velocity divided by time",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moves from 0 to 20 m/s in 5 s. Its acceleration is:",
+   "options": [
+    "100 m/s²",
+    "4 m/s²",
+    "0.25 m/s²",
+    "20 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "4 m/s²",
+   "explanation": "(20−0)/5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average velocity equals:",
+   "options": [
+    "time divided by displacement",
+    "mass times time",
+    "distance divided by time only",
+    "displacement divided by time"
+   ],
+   "correctIndex": 3,
+   "back": "displacement divided by time",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Instantaneous velocity is:",
+   "options": [
+    "average velocity over an hour",
+    "velocity at a specific instant",
+    "distance",
+    "speed without direction"
+   ],
+   "correctIndex": 1,
+   "back": "velocity at a specific instant",
+   "explanation": "Specific moment.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with constant velocity has acceleration:",
+   "options": [
+    "equal to speed",
+    "equal to velocity",
+    "increasing",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "No change in velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Uniform acceleration means acceleration is:",
+   "options": [
+    "zero",
+    "changing",
+    "constant",
+    "random"
+   ],
+   "correctIndex": 2,
+   "back": "constant",
+   "explanation": "Uniform means constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Deceleration is:",
+   "options": [
+    "negative acceleration in the direction of motion",
+    "constant velocity",
+    "positive acceleration",
+    "zero acceleration"
+   ],
+   "correctIndex": 0,
+   "back": "negative acceleration in the direction of motion",
+   "explanation": "Slowing down.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car speeds from 10 m/s to 30 m/s in 4 s. Its acceleration is:",
+   "options": [
+    "10 m/s²",
+    "2 m/s²",
+    "5 m/s²",
+    "20 m/s²"
+   ],
+   "correctIndex": 2,
+   "back": "5 m/s²",
+   "explanation": "(30−10)/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of acceleration is:",
+   "options": [
+    "m/s²",
+    "m",
+    "m/s",
+    "s"
+   ],
+   "correctIndex": 0,
+   "back": "m/s²",
+   "explanation": "Velocity per time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object travels 60 m in 12 s at constant velocity. Its average velocity is:",
+   "options": [
+    "72 m/s",
+    "60 m/s",
+    "5 m/s",
+    "12 m/s"
+   ],
+   "correctIndex": 2,
+   "back": "5 m/s",
+   "explanation": "60/12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration is the rate of change of velocity.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object can have zero velocity and non-zero acceleration at one instant.",
+   "back": "True",
+   "explanation": "A ball at the top of its path.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average velocity can be zero even if the object moves.",
+   "back": "True",
+   "explanation": "Returns to start.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Uniform acceleration means velocity is constant.",
+   "back": "False",
+   "explanation": "Uniform acceleration means acceleration is constant; velocity changes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Acceleration is the rate of change of ______.",
+   "back": "velocity",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Average velocity = displacement ÷ ______.",
+   "back": "time",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of acceleration is metre per second ______.",
+   "back": "squared",
+   "explanation": "m/s².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the acceleration of a train speeding from 5 m/s to 25 m/s in 10 s.",
+   "back": "2 m/s².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between speed and velocity.",
+   "back": "speed is a scalar; velocity includes direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A cyclist moves 100 m in 25 s. Find the average velocity.",
+   "back": "4 m/s (if in a straight line).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is uniformly accelerated motion?",
+   "back": "motion with constant acceleration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is average velocity?",
+   "back": "displacement divided by the time taken.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is instantaneous velocity?",
+   "back": "velocity at a specific instant.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A stone is thrown up and falls back. At the top its instantaneous velocity is:",
+   "options": [
+    "equal to g",
+    "zero",
+    "maximum",
+    "negative only"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "Velocity momentarily zero.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is found from the slope of a velocity–time graph?",
+   "options": [
+    "acceleration",
+    "force",
+    "displacement",
+    "mass"
+   ],
+   "correctIndex": 0,
+   "back": "acceleration",
+   "explanation": "Slope gives acceleration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object starts from rest and reaches 12 m/s in 3 s. Acceleration is:",
+   "options": [
+    "36 m/s²",
+    "12 m/s²",
+    "3 m/s²",
+    "4 m/s²"
+   ],
+   "correctIndex": 3,
+   "back": "4 m/s²",
+   "explanation": "(12−0)/3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A car may have zero acceleration and still be moving.",
+   "back": "True",
+   "explanation": "Constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “uniform motion”?",
+   "options": [
+    "constant velocity",
+    "changing velocity",
+    "zero motion",
+    "constant acceleration"
+   ],
+   "correctIndex": 0,
+   "back": "constant velocity",
+   "explanation": "Uniform motion has constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is acceleration a vector?",
+   "back": "it has magnitude and direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is deceleration?",
+   "back": "a decrease in speed, or negative acceleration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body accelerates from 2 m/s to 8 m/s in 3 s. Its average acceleration is:",
+   "options": [
+    "6 m/s²",
+    "2 m/s²",
+    "3 m/s²",
+    "1 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "2 m/s²",
+   "explanation": "(8−2)/3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which graph shows constant acceleration?",
+   "options": [
+    "a horizontal line",
+    "a vertical line",
+    "a curve on a displacement–time graph only",
+    "a straight sloping line on a velocity–time graph"
+   ],
+   "correctIndex": 3,
+   "back": "a straight sloping line on a velocity–time graph",
+   "explanation": "Constant slope of velocity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity can change direction while speed stays the same.",
+   "back": "True",
+   "explanation": "Circular motion example.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Average speed of a runner who covers 400 m in 80 s is:",
+   "options": [
+    "32 m/s",
+    "5 m/s",
+    "400 m/s",
+    "80 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "5 m/s",
+   "explanation": "400/80.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an everyday example of uniform acceleration.",
+   "back": "a freely falling object near Earth (approximately).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The average velocity over a time interval uses the total ______.",
+   "back": "displacement",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best description of “rate”?",
+   "options": [
+    "quantity per unit time",
+    "a constant",
+    "quantity per unit length",
+    "quantity per unit mass"
+   ],
+   "correctIndex": 0,
+   "back": "quantity per unit time",
+   "explanation": "Rate means per time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acceleration of zero means the velocity is constant.",
+   "back": "True",
+   "explanation": "No change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "An object decelerates uniformly from 20 m/s to 0 in 5 s. Find its acceleration.",
+   "back": "−4 m/s² (deceleration of 4 m/s²).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “instant”?",
+   "options": [
+    "a long interval",
+    "a whole day",
+    "a year",
+    "a single moment of time"
+   ],
+   "correctIndex": 3,
+   "back": "a single moment of time",
+   "explanation": "Instant is a moment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a velocity–time graph?",
+   "back": "a graph plotting velocity against time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ball rolls down a slope with uniform acceleration. Its speed:",
+   "options": [
+    "becomes zero",
+    "decreases",
+    "stays constant",
+    "increases steadily"
+   ],
+   "correctIndex": 3,
+   "back": "increases steadily",
+   "explanation": "Acceleration increases speed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average velocity equals instantaneous velocity for uniform motion in one direction.",
+   "back": "True",
+   "explanation": "Constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A cyclist accelerates from 2 m/s to 10 m/s in 4 s. Acceleration is:",
+   "options": [
+    "4 m/s²",
+    "2 m/s²",
+    "0.5 m/s²",
+    "8 m/s²"
+   ],
+   "correctIndex": 1,
+   "back": "2 m/s²",
+   "explanation": "(10−2)/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A motion with changing acceleration is:",
+   "options": [
+    "not uniformly accelerated",
+    "uniform",
+    "constant",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "not uniformly accelerated",
+   "explanation": "Uniform means constant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An object has velocity 15 m/s east then 15 m/s west. Its velocity change is:",
+   "options": [
+    "zero",
+    "15 m/s",
+    "30 m/s east",
+    "30 m/s west"
+   ],
+   "correctIndex": 3,
+   "back": "30 m/s west",
+   "explanation": "Change is final minus initial, −15−15.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Velocity is a vector and can be negative.",
+   "back": "True",
+   "explanation": "Direction sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Average acceleration is change in velocity ÷ ______.",
+   "back": "time",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is instantaneous velocity needed in addition to average velocity?",
+   "back": "velocity can change within an interval; the instant shows the exact value.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is change in velocity?",
+   "back": "final velocity minus initial velocity.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

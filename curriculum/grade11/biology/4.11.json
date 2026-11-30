@@ -1,0 +1,543 @@
+{
+ "summary": "Gene therapy introduces functional genes or edits faulty ones to treat disease. Vectors such as viruses deliver genes; somatic gene therapy affects body cells, germline therapy affects reproductive cells and is controversial.",
+ "keyPoints": [
+  "Vectors deliver genes into cells (often viruses).",
+  "Somatic gene therapy: body cells, not inherited.",
+  "Germline therapy: inherited changes, highly controversial.",
+  "CRISPR-Cas9 can edit genes precisely."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.11 introduces gene therapy: vectors, somatic versus germline approaches, CRISPR-Cas9 editing, clinical applications and ethical concerns."
+  },
+  {
+   "heading": "Approaches",
+   "body": "Ex vivo treatment modifies cells outside the body; in vivo delivers vectors directly. Somatic therapy is not inherited; germline therapy is."
+  },
+  {
+   "heading": "Ethics",
+   "body": "Consent, safety monitoring, equitable access and the risks of germline editing are central concerns."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Gene therapy aims to:",
+   "options": [
+    "cut all genes",
+    "stop all proteins",
+    "remove the nucleus",
+    "correct or replace faulty genes"
+   ],
+   "correctIndex": 3,
+   "back": "correct or replace faulty genes",
+   "explanation": "Aim.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A vector in gene therapy is:",
+   "options": [
+    "a drug",
+    "a carrier that delivers genes",
+    "a bacterium only",
+    "a protein"
+   ],
+   "correctIndex": 1,
+   "back": "a carrier that delivers genes",
+   "explanation": "Vector.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Somatic gene therapy changes:",
+   "options": [
+    "body cells, not inherited",
+    "mitochondria only",
+    "chromosome numbers",
+    "sperm and eggs"
+   ],
+   "correctIndex": 0,
+   "back": "body cells, not inherited",
+   "explanation": "Somatic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Germline gene therapy changes:",
+   "options": [
+    "heritable reproductive cells",
+    "only hair",
+    "only skin cells",
+    "only blood cells"
+   ],
+   "correctIndex": 0,
+   "back": "heritable reproductive cells",
+   "explanation": "Germline.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CRISPR-Cas9 is used for:",
+   "options": [
+    "measuring temperature",
+    "cutting trees",
+    "precise gene editing",
+    "making bread"
+   ],
+   "correctIndex": 2,
+   "back": "precise gene editing",
+   "explanation": "CRISPR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cystic fibrosis gene therapy aims to:",
+   "options": [
+    "stop breathing",
+    "change blood type",
+    "deliver a working CFTR gene to lung cells",
+    "remove lungs"
+   ],
+   "correctIndex": 2,
+   "back": "deliver a working CFTR gene to lung cells",
+   "explanation": "CF therapy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy is an experimental treatment for some diseases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy always cures disease permanently.",
+   "back": "False",
+   "explanation": "Results vary and need study.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Viral vectors are commonly used in gene therapy.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gene therapy delivers genes using a ______.",
+   "back": "vector",
+   "explanation": "Delivery.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "CRISPR-Cas9 cuts DNA at a specific ______.",
+   "back": "site",
+   "explanation": "Editing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is germline therapy controversial?",
+   "back": "changes are inherited by future generations and risks are unknown.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one challenge of gene therapy.",
+   "back": "immune response to vectors or off-target edits (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a viral vector?",
+   "back": "modified virus used to deliver genes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is off-target editing?",
+   "back": "unintended changes at other DNA sites.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene editing”?",
+   "options": [
+    "modifying DNA sequence precisely",
+    "drying cells",
+    "freezing cells",
+    "random mutation only"
+   ],
+   "correctIndex": 0,
+   "back": "modifying DNA sequence precisely",
+   "explanation": "Editing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transgene”?",
+   "options": [
+    "a gene inserted from another source",
+    "a gene not expressed",
+    "a gene copied within cell",
+    "a gene removed"
+   ],
+   "correctIndex": 0,
+   "back": "a gene inserted from another source",
+   "explanation": "Transgene.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy has been used in some clinical trials.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ex vivo gene therapy”?",
+   "options": [
+    "treatment inside body only",
+    "treatment of plants only",
+    "cells treated outside body then returned",
+    "no treatment"
+   ],
+   "correctIndex": 2,
+   "back": "cells treated outside body then returned",
+   "explanation": "Ex vivo.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain in vivo gene therapy.",
+   "back": "vector is delivered directly into the patient’s body.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ethics of gene therapy”?",
+   "options": [
+    "ignoring safety",
+    "ignoring consent",
+    "ignoring patients",
+    "balancing benefit and risk responsibly"
+   ],
+   "correctIndex": 3,
+   "back": "balancing benefit and risk responsibly",
+   "explanation": "Ethics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy can be used to treat some inherited blood disorders.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene replacement”?",
+   "options": [
+    "delivering normal copy of a gene",
+    "doubling a gene",
+    "deleting a gene",
+    "breaking a protein"
+   ],
+   "correctIndex": 0,
+   "back": "delivering normal copy of a gene",
+   "explanation": "Replacement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a gene knockout?",
+   "back": "disabling a gene to study its function.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antisense therapy”?",
+   "options": [
+    "using RNA to block gene expression",
+    "using DNA to make protein",
+    "using lipid to build cell walls",
+    "using sugar to store energy"
+   ],
+   "correctIndex": 0,
+   "back": "using RNA to block gene expression",
+   "explanation": "Antisense.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "RNA interference can silence specific genes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “CRISPR”?",
+   "options": [
+    "bacterial immune system adapted for gene editing",
+    "human hormone",
+    "mineral",
+    "plant pest"
+   ],
+   "correctIndex": 0,
+   "back": "bacterial immune system adapted for gene editing",
+   "explanation": "CRISPR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is consent important in gene therapy trials?",
+   "back": "patients must understand risks, benefits and unknowns.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “clinical trial phase”?",
+   "options": [
+    "stage of growing seeds",
+    "stage of making paper",
+    "stage of testing a treatment in people",
+    "stage of building roads"
+   ],
+   "correctIndex": 2,
+   "back": "stage of testing a treatment in people",
+   "explanation": "Trial.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy can be expensive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a gene-editing tool?",
+   "back": "a system such as CRISPR used to change genes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “genetic modification”?",
+   "options": [
+    "change by diet only",
+    "change by weather",
+    "change in DNA by human intervention",
+    "change by sleep"
+   ],
+   "correctIndex": 2,
+   "back": "change in DNA by human intervention",
+   "explanation": "GM.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy is currently available for some rare diseases.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one disease targeted by gene therapy.",
+   "back": "sickle-cell disease or spinal muscular atrophy (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene dosage”?",
+   "options": [
+    "size of protein",
+    "colour of cell",
+    "speed of enzyme",
+    "number of copies of a gene"
+   ],
+   "correctIndex": 3,
+   "back": "number of copies of a gene",
+   "explanation": "Dosage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy aims to restore normal function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “safety monitoring”?",
+   "options": [
+    "stopping monitoring",
+    "watching patients for harmful effects",
+    "hiding data",
+    "ignoring side effects"
+   ],
+   "correctIndex": 1,
+   "back": "watching patients for harmful effects",
+   "explanation": "Monitoring.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason gene therapy research is important.",
+   "back": "it may treat diseases without current cures.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector family is used in many gene therapy trials?",
+   "options": [
+    "adeno-associated virus (AAV)",
+    "yeast",
+    "bacteria only",
+    "fungi"
+   ],
+   "correctIndex": 0,
+   "back": "adeno-associated virus (AAV)",
+   "explanation": "AAV.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a risk of viral vectors?",
+   "options": [
+    "no risk",
+    "colour change",
+    "increased height",
+    "immune reactions"
+   ],
+   "correctIndex": 3,
+   "back": "immune reactions",
+   "explanation": "Immune.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “gene silencing”?",
+   "options": [
+    "reducing expression of a gene",
+    "copying DNA",
+    "cutting proteins",
+    "doubling a gene"
+   ],
+   "correctIndex": 0,
+   "back": "reducing expression of a gene",
+   "explanation": "Silencing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stem cell gene therapy”?",
+   "options": [
+    "killing stem cells",
+    "modifying stem cells then returning them",
+    "freezing stem cells",
+    "ignoring stem cells"
+   ],
+   "correctIndex": 1,
+   "back": "modifying stem cells then returning them",
+   "explanation": "Stem cells.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "CRISPR was adapted from a bacterial immune system.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All gene therapies affect the whole body.",
+   "back": "False",
+   "explanation": "Many target specific tissues.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one tissue often targeted by gene therapy.",
+   "back": "blood, liver, lung or eye (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ex vivo treatment?",
+   "back": "treatment done outside the body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inherited disease risk after germline therapy”?",
+   "options": [
+    "only passed to daughters",
+    "not passed on",
+    "only passed to sons",
+    "passed to descendants"
+   ],
+   "correctIndex": 3,
+   "back": "passed to descendants",
+   "explanation": "Germline.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gene therapy trials need ethical approval.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “autologous therapy”?",
+   "options": [
+    "using a patient’s own cells",
+    "using a plant",
+    "using another donor",
+    "using a machine"
+   ],
+   "correctIndex": 0,
+   "back": "using a patient’s own cells",
+   "explanation": "Autologous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “allogeneic therapy”?",
+   "options": [
+    "plant cells",
+    "no cells",
+    "using own cells",
+    "using cells from a donor"
+   ],
+   "correctIndex": 3,
+   "back": "using cells from a donor",
+   "explanation": "Allogeneic.",
+   "difficulty": "medium"
+  }
+ ]
+}

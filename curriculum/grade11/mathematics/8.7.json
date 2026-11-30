@@ -1,0 +1,507 @@
+{
+ "summary": "Probability of an event A: P(A) = n(A)/n(S) for equally likely outcomes. Addition rule: P(A∪B) = P(A)+P(B)−P(A∩B). Complement rule: P(A′) = 1−P(A). Conditional: P(A|B) = P(A∩B)/P(B).",
+ "keyPoints": [
+  "P(A∪B) = P(A)+P(B)−P(A∩B).",
+  "P(A′) = 1 − P(A).",
+  "P(A|B) = P(A∩B)/P(B)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "For equally likely outcomes, P(E) = n(E)/n(S). Probabilities lie between 0 and 1. The complement rule gives P(A′) = 1 − P(A). The addition rule gives P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Count the favourable outcomes and the total. 2. Divide. 3. For “at least one”, compute the complement and subtract from 1. 4. For combined events, use the addition rule and subtract the overlap."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Probability of at least one six in two dice rolls: P(no six) = (5/6)² = 25/36, so P(at least one six) = 11/36."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "P(A)=0.4 gives P(A′) equal to:",
+   "options": [
+    "0.6",
+    "1.4",
+    "0.4",
+    "0.04"
+   ],
+   "correctIndex": 0,
+   "back": "0.6",
+   "explanation": "Complement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A)=0.5, P(B)=0.4, P(A∩B)=0.2, then P(A∪B)=",
+   "options": [
+    "1.1",
+    "0.9",
+    "0.2",
+    "0.7"
+   ],
+   "correctIndex": 3,
+   "back": "0.7",
+   "explanation": "Addition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A|B) for P(A∩B)=0.2 and P(B)=0.5 is:",
+   "options": [
+    "0.2",
+    "0.5",
+    "0.1",
+    "0.4"
+   ],
+   "correctIndex": 3,
+   "back": "0.4",
+   "explanation": "Conditional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two fair dice, P(both sixes) is:",
+   "options": [
+    "1/12",
+    "1/3",
+    "1/36",
+    "1/6"
+   ],
+   "correctIndex": 2,
+   "back": "1/36",
+   "explanation": "Independent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A∪B) ≤ P(A)+P(B).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A|B) can be found even when P(B) = 0 (by definition).",
+   "back": "False",
+   "explanation": "Undefined when P(B)=0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The probability of not A is 1 minus ______.",
+   "back": "P(A)",
+   "explanation": "Complement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(sum ≤ 4) for two fair dice.",
+   "back": "6/36 = 1/6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A bag has 4 red, 6 blue. P(red) and P(not red).",
+   "back": "0.4 and 0.6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is conditional probability?",
+   "back": "probability of A given B.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(at least one head in two tosses) equals:",
+   "options": [
+    "1",
+    "1/4",
+    "3/4",
+    "1/2"
+   ],
+   "correctIndex": 2,
+   "back": "3/4",
+   "explanation": "Complement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Independent events satisfy P(A∩B)=P(A)P(B).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(A∩B) if A and B are independent with P(A)=0.3, P(B)=0.5.",
+   "back": "0.15.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A∪B) when A,B mutually exclusive:",
+   "options": [
+    "P(A)·P(B)",
+    "0",
+    "P(A)−P(B)",
+    "P(A)+P(B)"
+   ],
+   "correctIndex": 3,
+   "back": "P(A)+P(B)",
+   "explanation": "Disjoint.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A∪B) ≥ max(P(A),P(B)).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(A)=0.6, P(A∪B)=0.9, P(B)=0.5. Find P(A∩B).",
+   "back": "0.2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a tree for conditional probability?",
+   "options": [
+    "branches add",
+    "branches equal",
+    "branch probabilities multiply",
+    "no branches"
+   ],
+   "correctIndex": 2,
+   "back": "branch probabilities multiply",
+   "explanation": "Tree.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability of a sequence equals product of conditional probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two cards drawn without replacement from 52, P(both aces)?",
+   "back": "4/52 × 3/51 = 1/221.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A)=0.5, P(B)=0.5, independent: P(A∪B) equals:",
+   "options": [
+    "0.75",
+    "0.25",
+    "1",
+    "0.5"
+   ],
+   "correctIndex": 0,
+   "back": "0.75",
+   "explanation": "0.5+0.5−0.25.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A)=0.35 gives P(A′):",
+   "options": [
+    "0.65",
+    "1.35",
+    "0.35",
+    "0.035"
+   ],
+   "correctIndex": 0,
+   "back": "0.65",
+   "explanation": "Complement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A)=0.3, P(B)=0.4, P(A∩B)=0.1, P(A∪B)?",
+   "options": [
+    "0.8",
+    "0.6",
+    "0.7",
+    "0.1"
+   ],
+   "correctIndex": 1,
+   "back": "0.6",
+   "explanation": "0.3+0.4−0.1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A|B) with P(A∩B)=0.12 and P(B)=0.4:",
+   "options": [
+    "0.3",
+    "0.4",
+    "0.12",
+    "0.48"
+   ],
+   "correctIndex": 0,
+   "back": "0.3",
+   "explanation": "Division.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two dice, P(sum=8):",
+   "options": [
+    "1/6",
+    "5/36",
+    "1/9",
+    "1/12"
+   ],
+   "correctIndex": 1,
+   "back": "5/36",
+   "explanation": "5 outcomes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A∩B) ≤ min(P(A),P(B)).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Independence means P(A|B)=P(A).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two independent events with probabilities 0.5 and 0.2; P(both)?",
+   "back": "0.1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(at least one six in two dice rolls).",
+   "back": "11/36.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an independent event?",
+   "back": "event whose occurrence does not change another’s probability.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(two heads in two tosses) equals:",
+   "options": [
+    "1/2",
+    "3/4",
+    "1/8",
+    "1/4"
+   ],
+   "correctIndex": 3,
+   "back": "1/4",
+   "explanation": "Independent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A∪B) = P(A) + P(B) for disjoint events.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(A∪B) for P(A)=0.2, P(B)=0.5, disjoint.",
+   "back": "0.7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the multiplication rule for independent events?",
+   "options": [
+    "P(A∪B)=P(A)P(B)",
+    "P(A∩B)=P(A)P(B)",
+    "P(A∩B)=P(A)+P(B)",
+    "P(A∩B)=0"
+   ],
+   "correctIndex": 1,
+   "back": "P(A∩B)=P(A)P(B)",
+   "explanation": "Multiplication.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conditional probability can be greater than the unconditional probability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A card is drawn from 52; P(king | red card)?",
+   "back": "2/26 = 1/13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(not A and not B) if P(A)=0.4, P(B)=0.5 independent:",
+   "options": [
+    "0.9",
+    "0.3",
+    "0.2",
+    "0.1"
+   ],
+   "correctIndex": 1,
+   "back": "0.3",
+   "explanation": "0.6×0.5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability of union can be found by inclusion–exclusion.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(A∪B) for P(A)=0.5, P(B)=0.6, P(A∩B)=0.3.",
+   "back": "0.8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “odds”?",
+   "options": [
+    "ratio of favourable to unfavourable",
+    "mean",
+    "sample",
+    "probability"
+   ],
+   "correctIndex": 0,
+   "back": "ratio of favourable to unfavourable",
+   "explanation": "Odds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A) = 0.5 means odds are 1:1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A bag with 3 red and 2 blue balls; draw two without replacement, P(both red)?",
+   "back": "3/5 × 2/4 = 3/10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A|B) equals:",
+   "options": [
+    "P(B)/P(A)",
+    "P(A∩B)/P(B)",
+    "P(A∩B)·P(B)",
+    "P(A)/P(B)"
+   ],
+   "correctIndex": 1,
+   "back": "P(A∩B)/P(B)",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conditional probability uses a reduced sample space.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(first head on third toss) for a fair coin?",
+   "back": "1/8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “probability tree”?",
+   "options": [
+    "sum of heights",
+    "diagram showing branches with probabilities",
+    "graph of function",
+    "table of costs"
+   ],
+   "correctIndex": 1,
+   "back": "diagram showing branches with probabilities",
+   "explanation": "Tree.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tree branches leaving a node sum to 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A coin is tossed then a die: P(head and 6)?",
+   "back": "1/12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is correct for complement of union?",
+   "options": [
+    "P((A∪B)′)=P(A)+P(B)",
+    "P((A∪B)′)=0",
+    "P((A∪B)′)=P(A)P(B)",
+    "P((A∪B)′)=1−P(A∪B)"
+   ],
+   "correctIndex": 3,
+   "back": "P((A∪B)′)=1−P(A∪B)",
+   "explanation": "Complement.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities must be recalculated after new information.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(A)=0.4, P(B|A)=0.5. Find P(A∩B).",
+   "back": "0.2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

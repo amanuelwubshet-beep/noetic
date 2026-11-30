@@ -1,0 +1,543 @@
+{
+ "summary": "Insects are economically important: they pollinate crops, produce silk and honey, decompose waste, and serve as food and biological controls. Some insects are pests, transmit diseases such as malaria, or damage crops and stored products.",
+ "keyPoints": [
+  "Beneficial insects: pollinators, silk, honey, decomposers, natural enemies of pests.",
+  "Harmful insects: crop pests, disease vectors, stored-product pests.",
+  "Integrated pest management balances control and environment.",
+  "Insects are the largest animal group in number of species."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.4 explains the economic roles of insects: beneficial roles in pollination, silk, honey, decomposition and biological control, and harmful roles as pests and disease vectors."
+  },
+  {
+   "heading": "Beneficial insects",
+   "body": "Bees pollinate crops; silkworms produce silk; honeybees make honey and wax; dung beetles recycle nutrients."
+  },
+  {
+   "heading": "Harmful insects",
+   "body": "Locusts destroy crops; mosquitoes transmit malaria; tsetse flies transmit sleeping sickness; stored-grain weevils damage food."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Bees are important because they:",
+   "options": [
+    "pollinate crops",
+    "eat crops",
+    "destroy soil",
+    "block rivers"
+   ],
+   "correctIndex": 0,
+   "back": "pollinate crops",
+   "explanation": "Pollination.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Silk is produced by:",
+   "options": [
+    "spiders only",
+    "silkworm larvae",
+    "flies",
+    "bees"
+   ],
+   "correctIndex": 1,
+   "back": "silkworm larvae",
+   "explanation": "Silkworm.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Honey is produced by:",
+   "options": [
+    "beetles",
+    "ants only",
+    "honeybees",
+    "wasps only"
+   ],
+   "correctIndex": 2,
+   "back": "honeybees",
+   "explanation": "Honey.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Dung beetles are useful because they:",
+   "options": [
+    "spread disease",
+    "destroy soil",
+    "recycle animal dung",
+    "eat fruit only"
+   ],
+   "correctIndex": 2,
+   "back": "recycle animal dung",
+   "explanation": "Decomposers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Malaria is transmitted by:",
+   "options": [
+    "houseflies",
+    "ticks only",
+    "Anopheles mosquitoes",
+    "fleas only"
+   ],
+   "correctIndex": 2,
+   "back": "Anopheles mosquitoes",
+   "explanation": "Vector.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Locusts are harmful because they:",
+   "options": [
+    "produce silk",
+    "pollinate flowers only",
+    "swarm and destroy crops",
+    "eat dung"
+   ],
+   "correctIndex": 2,
+   "back": "swarm and destroy crops",
+   "explanation": "Pests.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biological control uses:",
+   "options": [
+    "dams",
+    "chemical pesticides only",
+    "natural enemies of pests",
+    "fire"
+   ],
+   "correctIndex": 2,
+   "back": "natural enemies of pests",
+   "explanation": "Biocontrol.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tsetse flies transmit:",
+   "options": [
+    "sleeping sickness",
+    "malaria",
+    "tuberculosis",
+    "cholera"
+   ],
+   "correctIndex": 0,
+   "back": "sleeping sickness",
+   "explanation": "Trypanosomiasis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Insects are the largest group of animals by:",
+   "options": [
+    "body mass",
+    "number of species",
+    "length only",
+    "colour"
+   ],
+   "correctIndex": 1,
+   "back": "number of species",
+   "explanation": "Species.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a stored-product pest?",
+   "options": [
+    "dragonfly",
+    "ladybird",
+    "grain weevil",
+    "honeybee"
+   ],
+   "correctIndex": 2,
+   "back": "grain weevil",
+   "explanation": "Stored grain.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insects help recycle nutrients.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All insects are harmful to humans.",
+   "back": "False",
+   "explanation": "Many are beneficial.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ladybirds eat aphids and help farmers.",
+   "back": "True",
+   "explanation": "Biological control.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Insects that transfer pollen between flowers are ______.",
+   "back": "pollinators",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The disease malaria is caused by a ______.",
+   "back": "Plasmodium",
+   "explanation": "Pathogen.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Integrated pest management combines biological and ______ methods.",
+   "back": "chemical",
+   "explanation": "IPM.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two benefits of insects to agriculture.",
+   "back": "pollination and natural pest control (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two harms of insects.",
+   "back": "crop damage and disease transmission (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is integrated pest management?",
+   "back": "a strategy combining methods to control pests with minimal harm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pollinator?",
+   "back": "an organism that transfers pollen.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a disease vector?",
+   "back": "an organism that transmits a pathogen.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pest?",
+   "back": "an organism that harms crops or people.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decomposer”?",
+   "options": [
+    "organism that flies",
+    "organism that eats meat",
+    "organism that makes food",
+    "organism that breaks down dead matter"
+   ],
+   "correctIndex": 3,
+   "back": "organism that breaks down dead matter",
+   "explanation": "Decomposer.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “natural enemy”?",
+   "options": [
+    "predator or parasite that controls pests",
+    "fertiliser",
+    "pesticide",
+    "crop"
+   ],
+   "correctIndex": 0,
+   "back": "predator or parasite that controls pests",
+   "explanation": "Natural enemy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Honeybee products include wax and propolis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect was used to control prickly pear cactus?",
+   "options": [
+    "locust",
+    "honeybee",
+    "Cactoblastis moth",
+    "ladybird only"
+   ],
+   "correctIndex": 2,
+   "back": "Cactoblastis moth",
+   "explanation": "Biological control.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are bees important for fruit production?",
+   "back": "they transfer pollen needed for fruit to form.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sustainable pest control”?",
+   "options": [
+    "ignoring pests",
+    "control that protects environment and health",
+    "burning crops",
+    "spraying everywhere"
+   ],
+   "correctIndex": 1,
+   "back": "control that protects environment and health",
+   "explanation": "Sustainable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pesticides can harm beneficial insects.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect produces wax used in candles?",
+   "options": [
+    "ant",
+    "moth only",
+    "honeybee",
+    "fly"
+   ],
+   "correctIndex": 2,
+   "back": "honeybee",
+   "explanation": "Beeswax.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one insect used as food in some cultures.",
+   "back": "crickets or termites (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a parasite?",
+   "back": "an organism living on or in another organism and harming it.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pollination”?",
+   "options": [
+    "transfer of nutrients",
+    "transfer of seeds to soil",
+    "transfer of pollen to a stigma",
+    "transfer of water"
+   ],
+   "correctIndex": 2,
+   "back": "transfer of pollen to a stigma",
+   "explanation": "Pollination.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Moths can also be pollinators.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stored product pest”?",
+   "options": [
+    "ladybird on leaves",
+    "fly on fruit",
+    "bee in hive",
+    "insect damaging grains after harvest"
+   ],
+   "correctIndex": 3,
+   "back": "insect damaging grains after harvest",
+   "explanation": "Stored pest.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one way farmers can reduce insect pest damage without chemicals.",
+   "back": "crop rotation or planting resistant varieties (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “economic importance”?",
+   "options": [
+    "colour of organism",
+    "value of organisms to people",
+    "habitat of organism",
+    "size of organism"
+   ],
+   "correctIndex": 1,
+   "back": "value of organisms to people",
+   "explanation": "Economic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Insects are important in food webs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a major cause of cattle disease in Africa?",
+   "options": [
+    "dragonfly",
+    "tsetse fly",
+    "grasshopper",
+    "honeybee"
+   ],
+   "correctIndex": 1,
+   "back": "tsetse fly",
+   "explanation": "Tsetse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of insect contribution to medicine.",
+   "back": "maggot therapy or honey as wound dressing (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is silk used for?",
+   "back": "textiles and fabric.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a source of natural red dye?",
+   "options": [
+    "cochineal",
+    "ladybird",
+    "honeybee",
+    "dragonfly"
+   ],
+   "correctIndex": 0,
+   "back": "cochineal",
+   "explanation": "Dye.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a predator of aphids?",
+   "options": [
+    "silkworm",
+    "locust",
+    "honeybee",
+    "ladybird"
+   ],
+   "correctIndex": 3,
+   "back": "ladybird",
+   "explanation": "Predator.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect transmits sleeping sickness?",
+   "options": [
+    "tsetse fly",
+    "ladybird",
+    "honeybee",
+    "butterfly"
+   ],
+   "correctIndex": 0,
+   "back": "tsetse fly",
+   "explanation": "Trypanosome.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a major pollinator of many crops?",
+   "options": [
+    "flea",
+    "tick",
+    "honeybee",
+    "louse"
+   ],
+   "correctIndex": 2,
+   "back": "honeybee",
+   "explanation": "Pollinator.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which insect is a termite’s main role?",
+   "options": [
+    "producing silk",
+    "eating dung only",
+    "decomposing wood",
+    "pollinating flowers"
+   ],
+   "correctIndex": 2,
+   "back": "decomposing wood",
+   "explanation": "Decomposition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Termites can damage wooden buildings.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Silk moth larvae spin cocoons from silk protein.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one medical use of maggots.",
+   "back": "cleaning wounds by eating dead tissue (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a cocoon?",
+   "back": "a protective case spun around a pupa.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "summary": "Probability studies random experiments. Counting techniques (fundamental principle, permutations, combinations) and probability rules (addition, multiplication, conditional probability) model chance.",
+ "keyPoints": [
+  "Probability is a number between 0 and 1.",
+  "Sample space S; event A ⊆ S.",
+  "P(A) = n(A)/n(S) for equally likely outcomes."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Counting methods help find the number of outcomes in a situation. Permutations count ordered arrangements; combinations count selections without order. The factorial n! = n × (n − 1) × … × 1, with 0! = 1."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Decide first whether order matters. For a list of choices, multiply the number of options at each stage. Use factorials for arrangements of all items."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A three-digit code uses digits 1 to 5 with no repeats: 5 × 4 × 3 = 60 codes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The probability of an impossible event is:",
+   "options": [
+    "0.5",
+    "0",
+    "−1",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "Impossible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The probability of a certain event is:",
+   "options": [
+    "1",
+    "0.5",
+    "0",
+    "2"
+   ],
+   "correctIndex": 0,
+   "back": "1",
+   "explanation": "Certain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fair coin: P(heads) is:",
+   "options": [
+    "1",
+    "1/2",
+    "0",
+    "1/4"
+   ],
+   "correctIndex": 1,
+   "back": "1/2",
+   "explanation": "Two outcomes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A fair die: P(even number) is:",
+   "options": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "correctIndex": 1,
+   "back": "1/2",
+   "explanation": "3 of 6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A card drawn from 52: P(king) is:",
+   "options": [
+    "1/52",
+    "4/13",
+    "1/4",
+    "1/13"
+   ],
+   "correctIndex": 3,
+   "back": "1/13",
+   "explanation": "4/52.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities range from 0 to 1 inclusive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "P(A) + P(not A) = 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The set of all possible outcomes is the ______.",
+   "back": "sample space",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for tossing two coins.",
+   "back": "{HH, HT, TH, TT}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(sum = 7) for two fair dice.",
+   "back": "6/36 = 1/6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an event?",
+   "back": "a subset of the sample space.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “experiment”?",
+   "options": [
+    "a certain result",
+    "a sure fact",
+    "a guess only",
+    "a process with uncertain outcome"
+   ],
+   "correctIndex": 3,
+   "back": "a process with uncertain outcome",
+   "explanation": "Experiment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equally likely outcomes give equal probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(drawing a red ball) from 3 red, 5 blue.",
+   "back": "3/8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “complement of A”?",
+   "options": [
+    "A or B",
+    "A only",
+    "A and B",
+    "not A"
+   ],
+   "correctIndex": 3,
+   "back": "not A",
+   "explanation": "Complement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The complement of the sample space is empty.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If P(A)=0.3, find P(A′).",
+   "back": "0.7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “probability model”?",
+   "options": [
+    "table of data",
+    "list of numbers",
+    "graph",
+    "assignment of probabilities to outcomes"
+   ],
+   "correctIndex": 3,
+   "back": "assignment of probabilities to outcomes",
+   "explanation": "Model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities of all outcomes sum to 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give probabilities for a biased coin with P(H)=0.7; P(T)?",
+   "back": "0.3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “random”?",
+   "options": [
+    "outcome determined by chance",
+    "outcome fixed",
+    "outcome zero",
+    "outcome known in advance"
+   ],
+   "correctIndex": 0,
+   "back": "outcome determined by chance",
+   "explanation": "Random.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability describes long-run relative frequency.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain relative frequency.",
+   "back": "proportion of times an outcome occurs in many trials.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(rolling a 5 on a fair die):",
+   "options": [
+    "1/6",
+    "5/6",
+    "1/3",
+    "1/5"
+   ],
+   "correctIndex": 0,
+   "back": "1/6",
+   "explanation": "One face.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(drawing a heart from 52 cards):",
+   "options": [
+    "13/52",
+    "1/4",
+    "1/52",
+    "1/13"
+   ],
+   "correctIndex": 1,
+   "back": "1/4",
+   "explanation": "13/52=1/4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(getting a prime number on a die):",
+   "options": [
+    "2/3",
+    "1/6",
+    "1/2",
+    "1/3"
+   ],
+   "correctIndex": 2,
+   "back": "1/2",
+   "explanation": "2,3,5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(two heads on two coins):",
+   "options": [
+    "3/4",
+    "1/8",
+    "1/2",
+    "1/4"
+   ],
+   "correctIndex": 3,
+   "back": "1/4",
+   "explanation": "1/2·1/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "P(no heads in three coins):",
+   "options": [
+    "1/8",
+    "1/2",
+    "1/4",
+    "3/8"
+   ],
+   "correctIndex": 0,
+   "back": "1/8",
+   "explanation": "(1/2)³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "P(A) = 0.25 means the event occurs in:",
+   "options": [
+    "never",
+    "25 out of 100 only",
+    "25% of trials long-run",
+    "exactly one time"
+   ],
+   "correctIndex": 2,
+   "back": "25% of trials long-run",
+   "explanation": "Long-run.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities can be expressed as percentages.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A probability of 1.2 is valid.",
+   "back": "False",
+   "explanation": "Must be between 0 and 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The probability of a certain event is ______.",
+   "back": "1",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(not rolling 6).",
+   "back": "5/6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two coins tossed; find P(at least one tail).",
+   "back": "3/4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an experiment with equal likelihood?",
+   "back": "each outcome has the same probability.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “probability scale”?",
+   "options": [
+    "1 to 10",
+    "−1 to 1",
+    "0 to 1 with 0 impossible and 1 certain",
+    "any positive"
+   ],
+   "correctIndex": 2,
+   "back": "0 to 1 with 0 impossible and 1 certain",
+   "explanation": "Scale.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability of an event plus its complement equals 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A spinner has 8 equal sectors, 3 blue. P(blue)?",
+   "back": "3/8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “probability as relative frequency”?",
+   "options": [
+    "exact count",
+    "sum of outcomes",
+    "proportion of trials with the outcome",
+    "guess"
+   ],
+   "correctIndex": 2,
+   "back": "proportion of trials with the outcome",
+   "explanation": "Relative frequency.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Experimental probability can differ from theoretical probability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A student rolls 100 times and gets a six 18 times. Experimental P(6)?",
+   "back": "0.18.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “theoretical probability”?",
+   "options": [
+    "from experiment",
+    "from survey",
+    "based on equally likely outcomes",
+    "guessed"
+   ],
+   "correctIndex": 2,
+   "back": "based on equally likely outcomes",
+   "explanation": "Theory.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probabilities are never negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find P(card is a face card) with 12 face cards in 52.",
+   "back": "12/52 = 3/13.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outcome probability”?",
+   "options": [
+    "likelihood of event sum",
+    "likelihood of one specific outcome",
+    "likelihood of total",
+    "likelihood of mean"
+   ],
+   "correctIndex": 1,
+   "back": "likelihood of one specific outcome",
+   "explanation": "Outcome.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The probabilities of mutually exclusive events add.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "P(A)=0.2, P(B)=0.3, mutually exclusive. P(A∪B)?",
+   "back": "0.5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT a probability?",
+   "options": [
+    "0.5",
+    "1",
+    "1.5",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "1.5",
+   "explanation": "Out of range.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equally likely outcomes need not have equal probability.",
+   "back": "False",
+   "explanation": "They do have equal probability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is probability of drawing a black card from 52?",
+   "back": "1/2.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

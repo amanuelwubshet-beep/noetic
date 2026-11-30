@@ -1,0 +1,515 @@
+{
+ "summary": "Evolution: change in heritable traits of populations over generations. Evidence includes fossils, comparative anatomy, embryology, biogeography and molecular data. Mechanisms: natural selection, mutation, genetic drift, gene flow.",
+ "keyPoints": [
+  "Evolution = change in allele frequencies over time.",
+  "Natural selection favours advantageous traits.",
+  "Mutation, drift and gene flow also change populations.",
+  "Evidence: fossils, homology, DNA."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Evolution is change in the heritable traits of populations over generations. Evidence: fossils, homologous structures, embryology, biogeography and DNA comparisons. Mechanisms: natural selection, mutation, genetic drift and gene flow. Speciation occurs when populations become reproductively isolated."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Explain evolution as a sequence: variation exists, traits are inherited, more offspring survive in a given environment, so the frequency of advantageous alleles rises over generations."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Antibiotic resistance: a mutation gives some bacteria resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, and the population becomes resistant."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Evolution is best defined as:",
+   "options": [
+    "change in heritable traits of populations over generations",
+    "development of one organism",
+    "individual growth",
+    "sudden creation of species"
+   ],
+   "correctIndex": 0,
+   "back": "change in heritable traits of populations over generations",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Homologous structures indicate:",
+   "options": [
+    "identical function only",
+    "common ancestry",
+    "recent creation",
+    "random change"
+   ],
+   "correctIndex": 1,
+   "back": "common ancestry",
+   "explanation": "Homology.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Natural selection acts on:",
+   "options": [
+    "acquired traits only",
+    "mutations never",
+    "environment only",
+    "heritable variation"
+   ],
+   "correctIndex": 3,
+   "back": "heritable variation",
+   "explanation": "Variation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which mechanism reduces genetic variation in small populations?",
+   "options": [
+    "mutation",
+    "gene flow",
+    "genetic drift",
+    "natural selection only"
+   ],
+   "correctIndex": 2,
+   "back": "genetic drift",
+   "explanation": "Drift.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gene flow is:",
+   "options": [
+    "a fossil",
+    "movement of alleles between populations",
+    "loss of all alleles",
+    "a mutation"
+   ],
+   "correctIndex": 1,
+   "back": "movement of alleles between populations",
+   "explanation": "Migration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mutations are a source of new genetic variation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Individual organisms evolve during their lifetime.",
+   "back": "False",
+   "explanation": "Populations evolve.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Darwin’s mechanism of evolution is ______ selection.",
+   "back": "natural",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of convergent evolution.",
+   "back": "wings of bats and birds (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a fossil record used for?",
+   "back": "evidence of past life and evolutionary change.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an allele?",
+   "back": "alternative form of a gene.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Antibiotic resistance in bacteria is an example of:",
+   "options": [
+    "genetic drift only",
+    "homology",
+    "natural selection",
+    "mutation only"
+   ],
+   "correctIndex": 2,
+   "back": "natural selection",
+   "explanation": "Selection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vestigial structures suggest evolutionary history.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the bottleneck effect.",
+   "back": "a sharp population reduction reduces genetic variety.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecular evidence compares DNA sequences?",
+   "options": [
+    "molecular phylogeny",
+    "ecology",
+    "carbon dating",
+    "radiometric dating only"
+   ],
+   "correctIndex": 0,
+   "back": "molecular phylogeny",
+   "explanation": "DNA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Humans and chimpanzees share a common ancestor.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define speciation.",
+   "back": "formation of new species from existing populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Allopatric speciation occurs when:",
+   "options": [
+    "populations share one habitat",
+    "populations are geographically separated",
+    "individuals migrate daily",
+    "mutations stop"
+   ],
+   "correctIndex": 1,
+   "back": "populations are geographically separated",
+   "explanation": "Allopatric.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sympatric speciation occurs without geographic separation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is reproductive isolation?",
+   "back": "barrier preventing gene exchange between populations.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a pre-zygotic isolating mechanism?",
+   "options": [
+    "different mating seasons",
+    "sterile hybrids",
+    "weak offspring",
+    "hybrid inviability"
+   ],
+   "correctIndex": 0,
+   "back": "different mating seasons",
+   "explanation": "Pre-zygotic.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Hybrid sterility is a post-zygotic barrier.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a vestigial structure in humans.",
+   "back": "appendix or tailbone (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes adaptive radiation?",
+   "options": [
+    "uniform population",
+    "rapid diversification into many niches",
+    "decline of one species",
+    "extinction of all species"
+   ],
+   "correctIndex": 1,
+   "back": "rapid diversification into many niches",
+   "explanation": "Radiation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Darkly pigmented moths increased during industrial melanism through selection.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe directional selection.",
+   "back": "favours one extreme phenotype.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stabilising selection tends to:",
+   "options": [
+    "increase mutation rates",
+    "favour extremes",
+    "eliminate variation completely",
+    "favour average phenotypes"
+   ],
+   "correctIndex": 3,
+   "back": "favour average phenotypes",
+   "explanation": "Stabilising.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Disruptive selection can split a population.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is artificial selection?",
+   "back": "selection by humans for desired traits.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “fitness” in evolution?",
+   "options": [
+    "reproductive success",
+    "body mass",
+    "height only",
+    "colour only"
+   ],
+   "correctIndex": 0,
+   "back": "reproductive success",
+   "explanation": "Fitness.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fitness is measured by reproductive success.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one piece of evidence from embryology.",
+   "back": "similar early embryonic structures in vertebrates (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Biogeography provides evidence by showing:",
+   "options": [
+    "no pattern",
+    "species distribution linked to continental drift",
+    "species in random places",
+    "same species everywhere"
+   ],
+   "correctIndex": 1,
+   "back": "species distribution linked to continental drift",
+   "explanation": "Biogeography.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Continental drift explains some distribution patterns.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why evolution is not a goal-directed process.",
+   "back": "it responds to current environmental pressures without a plan.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process is responsible for new alleles?",
+   "options": [
+    "mutation",
+    "drift only",
+    "migration only",
+    "selection only"
+   ],
+   "correctIndex": 0,
+   "back": "mutation",
+   "explanation": "Source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most mutations are neutral or harmful.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define extinction.",
+   "back": "complete loss of a species.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a major cause of extinction today?",
+   "options": [
+    "habitat destruction",
+    "tides",
+    "increasing sunlight",
+    "volcanic eruptions only"
+   ],
+   "correctIndex": 0,
+   "back": "habitat destruction",
+   "explanation": "Cause.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Climate change can increase extinction risk.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one use of evolutionary theory in medicine.",
+   "back": "predicting drug resistance (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the best term for common ancestry shown in branching diagrams?",
+   "options": [
+    "pathology",
+    "ecology",
+    "physiology",
+    "phylogeny"
+   ],
+   "correctIndex": 3,
+   "back": "phylogeny",
+   "explanation": "Phylogeny.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Phylogenetic trees show evolutionary relationships.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a cladogram?",
+   "back": "branching diagram showing relationships based on shared characteristics.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of coevolution?",
+   "options": [
+    "flowers and pollinators evolving together",
+    "rocks and rivers",
+    "clouds and winds",
+    "fires and soils"
+   ],
+   "correctIndex": 0,
+   "back": "flowers and pollinators evolving together",
+   "explanation": "Coevolution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Evolution happens in populations rather than individuals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Summarise Darwin’s theory in three points.",
+   "back": "variation exists; traits are inherited; those best adapted survive and reproduce more.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of divergent evolution?",
+   "options": [
+    "plate tectonics only",
+    "finch beaks adapting to different foods",
+    "identical eyes in unrelated animals",
+    "fossil ages"
+   ],
+   "correctIndex": 1,
+   "back": "finch beaks adapting to different foods",
+   "explanation": "Divergence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process produces new genes?",
+   "options": [
+    "gene duplication followed by mutation",
+    "respiration",
+    "photosynthesis",
+    "digestion"
+   ],
+   "correctIndex": 0,
+   "back": "gene duplication followed by mutation",
+   "explanation": "Duplication.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which mechanism most strongly reduces variation in a small island population?",
+   "options": [
+    "migration only",
+    "gene flow only",
+    "genetic drift",
+    "mutation only"
+   ],
+   "correctIndex": 2,
+   "back": "genetic drift",
+   "explanation": "Drift.",
+   "difficulty": "medium"
+  }
+ ]
+}

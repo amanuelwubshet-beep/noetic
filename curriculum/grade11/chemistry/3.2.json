@@ -1,0 +1,536 @@
+{
+ "summary": "Kinetic molecular theory: gas particles are in constant random motion, have negligible volume compared with the container, experience no attraction (ideal), and collide elastically. Temperature is a measure of average kinetic energy. Solids, liquids and gases differ in particle spacing and forces.",
+ "keyPoints": [
+  "Particles of matter are in motion; motion increases with temperature.",
+  "Ideal gas: no intermolecular forces; elastic collisions.",
+  "Gas pressure results from collisions with walls.",
+  "Diffusion and effusion show particle motion."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.2 introduces the kinetic molecular theory: particle motion, temperature as average kinetic energy, ideal gas assumptions, pressure from collisions, diffusion and effusion."
+  },
+  {
+   "heading": "Assumptions",
+   "body": "Gas particles are small, in constant random motion, have elastic collisions, and have negligible attractions in the ideal model."
+  },
+  {
+   "heading": "Graham’s law",
+   "body": "The rate of effusion of a gas is inversely proportional to the square root of its molar mass, so light gases escape faster."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Kinetic molecular theory states that particles are:",
+   "options": [
+    "in constant random motion",
+    "motionless at room temperature",
+    "fixed in place",
+    "arranged in rows always"
+   ],
+   "correctIndex": 0,
+   "back": "in constant random motion",
+   "explanation": "KMT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Temperature is related to:",
+   "options": [
+    "volume of container",
+    "number of particles",
+    "mass of particles",
+    "average kinetic energy of particles"
+   ],
+   "correctIndex": 3,
+   "back": "average kinetic energy of particles",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ideal gas, intermolecular forces are:",
+   "options": [
+    "equal to gravity",
+    "negligible",
+    "very strong",
+    "the only force"
+   ],
+   "correctIndex": 1,
+   "back": "negligible",
+   "explanation": "Ideal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gas pressure arises from:",
+   "options": [
+    "heat only",
+    "attraction between particles",
+    "particle collisions with container walls",
+    "gravity of particles"
+   ],
+   "correctIndex": 2,
+   "back": "particle collisions with container walls",
+   "explanation": "Pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Diffusion is:",
+   "options": [
+    "only in solids",
+    "spreading of particles from high to low concentration",
+    "a chemical reaction",
+    "only in vacuum"
+   ],
+   "correctIndex": 1,
+   "back": "spreading of particles from high to low concentration",
+   "explanation": "Diffusion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Graham’s law says the rate of effusion is:",
+   "options": [
+    "directly proportional to mass",
+    "independent of mass",
+    "proportional to temperature only",
+    "inversely proportional to the square root of molar mass"
+   ],
+   "correctIndex": 3,
+   "back": "inversely proportional to the square root of molar mass",
+   "explanation": "Graham.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Solids have particles that are:",
+   "options": [
+    "far apart",
+    "free to move everywhere",
+    "closely packed and vibrating about fixed positions",
+    "gaseous"
+   ],
+   "correctIndex": 2,
+   "back": "closely packed and vibrating about fixed positions",
+   "explanation": "Solid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Liquids have particles that are:",
+   "options": [
+    "fixed in a lattice",
+    "stationary",
+    "very far apart",
+    "close together but able to slide past one another"
+   ],
+   "correctIndex": 3,
+   "back": "close together but able to slide past one another",
+   "explanation": "Liquid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Gases have particles that are:",
+   "options": [
+    "far apart and moving rapidly",
+    "arranged in a lattice",
+    "packed tightly",
+    "fixed"
+   ],
+   "correctIndex": 0,
+   "back": "far apart and moving rapidly",
+   "explanation": "Gas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which state has the greatest compressibility?",
+   "options": [
+    "liquid",
+    "crystal",
+    "gas",
+    "solid"
+   ],
+   "correctIndex": 2,
+   "back": "gas",
+   "explanation": "Spaces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ideal gas particles have no volume.",
+   "back": "False",
+   "explanation": "They have negligible but not zero volume in the model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kinetic energy of gas molecules increases with temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Collisions between ideal gas molecules are perfectly elastic.",
+   "back": "True",
+   "explanation": "Model assumption.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Temperature is proportional to the average ______ energy of particles.",
+   "back": "kinetic",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Diffusion speed is greater for gases with ______ molar mass.",
+   "back": "lower",
+   "explanation": "Graham.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gas pressure is caused by collisions with the ______.",
+   "back": "walls",
+   "explanation": "Pressure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why gases fill their container.",
+   "back": "particles move randomly and spread out to occupy all available volume.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does heating a gas increase its pressure in a sealed container?",
+   "back": "faster molecules collide with walls more often and harder.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why liquids are not compressible much.",
+   "back": "particles are already close together.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is kinetic molecular theory?",
+   "back": "model that describes matter as moving particles.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is diffusion?",
+   "back": "spreading of particles due to random motion.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is effusion?",
+   "back": "escape of gas through a tiny hole.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ideal gas”?",
+   "options": [
+    "gas that obeys PV = nRT exactly",
+    "liquid gas",
+    "solid vapour",
+    "gas with strong forces"
+   ],
+   "correctIndex": 0,
+   "back": "gas that obeys PV = nRT exactly",
+   "explanation": "Ideal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property increases with temperature for a gas?",
+   "options": [
+    "number of molecules",
+    "molar mass",
+    "average speed",
+    "volume of container"
+   ],
+   "correctIndex": 2,
+   "back": "average speed",
+   "explanation": "KE.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas molecules are in constant motion even at low temperature.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vapour”?",
+   "options": [
+    "gas below its critical temperature",
+    "ion",
+    "plasma",
+    "solid"
+   ],
+   "correctIndex": 0,
+   "back": "gas below its critical temperature",
+   "explanation": "Vapour.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do gases mix readily?",
+   "back": "particles move randomly and have large spaces between them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "At absolute zero, ideal particles would have:",
+   "options": [
+    "maximum energy",
+    "zero kinetic energy",
+    "infinite speed",
+    "fixed mass"
+   ],
+   "correctIndex": 1,
+   "back": "zero kinetic energy",
+   "explanation": "Absolute zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Solids can diffuse slowly.",
+   "back": "True",
+   "explanation": "Solid diffusion is very slow.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “kinetic energy”?",
+   "options": [
+    "nuclear energy",
+    "energy of motion",
+    "chemical energy",
+    "stored energy"
+   ],
+   "correctIndex": 1,
+   "back": "energy of motion",
+   "explanation": "KE.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All particles of a gas have the same speed.",
+   "back": "False",
+   "explanation": "They have a distribution of speeds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Maxwell distribution”?",
+   "options": [
+    "distribution of isotopes",
+    "distribution of money",
+    "distribution of molecular speeds in a gas",
+    "distribution of atoms in a solid"
+   ],
+   "correctIndex": 2,
+   "back": "distribution of molecular speeds in a gas",
+   "explanation": "Distribution.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of diffusion.",
+   "back": "the smell of perfume spreading across a room (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the molar mass of O₂?",
+   "back": "about 32 g/mol.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “compressibility”?",
+   "options": [
+    "ability to conduct",
+    "ability to dissolve",
+    "ability to be squeezed into a smaller volume",
+    "ability to melt"
+   ],
+   "correctIndex": 2,
+   "back": "ability to be squeezed into a smaller volume",
+   "explanation": "Gases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Liquids have a fixed volume but no fixed shape.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which state has particles arranged in a regular repeating pattern?",
+   "options": [
+    "plasma",
+    "liquid",
+    "gas",
+    "crystalline solid"
+   ],
+   "correctIndex": 3,
+   "back": "crystalline solid",
+   "explanation": "Solid order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is evaporation faster at higher temperature?",
+   "back": "more molecules have enough kinetic energy to escape the liquid surface.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “effusion rate”?",
+   "options": [
+    "rate at which a gas escapes through a small hole",
+    "rate of melting",
+    "rate of heating",
+    "rate of freezing"
+   ],
+   "correctIndex": 0,
+   "back": "rate at which a gas escapes through a small hole",
+   "explanation": "Effusion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas pressure depends on collision frequency with walls.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an assumption of kinetic theory?",
+   "back": "molecules are point particles with negligible volume.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The temperature of an ideal gas is related to:",
+   "options": [
+    "volume only",
+    "total mass",
+    "density",
+    "average kinetic energy"
+   ],
+   "correctIndex": 3,
+   "back": "average kinetic energy",
+   "explanation": "KMT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gas diffuses fastest at the same temperature?",
+   "options": [
+    "oxygen",
+    "carbon dioxide",
+    "hydrogen",
+    "sulfur dioxide"
+   ],
+   "correctIndex": 2,
+   "back": "hydrogen",
+   "explanation": "Lowest molar mass.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In an ideal gas, collisions are:",
+   "options": [
+    "nonexistent",
+    "inelastic",
+    "elastic",
+    "sticky"
+   ],
+   "correctIndex": 2,
+   "back": "elastic",
+   "explanation": "KMT.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property increases when a gas is compressed?",
+   "options": [
+    "pressure",
+    "volume",
+    "mean free path only",
+    "molar mass"
+   ],
+   "correctIndex": 0,
+   "back": "pressure",
+   "explanation": "Boyle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gas particles collide with each other and with container walls.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mean free path of gas molecules decreases as pressure rises.",
+   "back": "True",
+   "explanation": "More collisions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gases with lower molar mass effuse ______.",
+   "back": "faster",
+   "explanation": "Graham.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the root-mean-square speed?",
+   "back": "a measure of average molecular speed in a gas.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is mean free path?",
+   "back": "average distance a molecule travels between collisions.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

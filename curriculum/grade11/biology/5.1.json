@@ -1,0 +1,557 @@
+{
+ "summary": "The musculoskeletal system provides support and movement. Skeletal muscles contract by the sliding filament mechanism using actin, myosin and ATP. The axial skeleton (skull, vertebral column, ribs) and appendicular skeleton (limbs and girdles) support the body; joints connect bones.",
+ "keyPoints": [
+  "Three muscle types: skeletal (voluntary), smooth (involuntary), cardiac.",
+  "Sliding filament: actin slides over myosin, using ATP.",
+  "Axial skeleton: skull, spine, ribs, sternum.",
+  "Joints: fibrous, cartilaginous, synovial (e.g. knee, hip)."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 5.1 covers the musculoskeletal system: muscle types, the sliding filament mechanism, axial and appendicular skeleton, and joint types."
+  },
+  {
+   "heading": "Muscles",
+   "body": "Skeletal muscle is voluntary and striated; smooth muscle is involuntary in organs; cardiac muscle is striated and involuntary."
+  },
+  {
+   "heading": "Joints",
+   "body": "Fibrous joints allow little movement; cartilaginous joints allow limited movement; synovial joints such as the knee and hip allow free movement."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Skeletal muscle is:",
+   "options": [
+    "cardiac only",
+    "voluntary striated muscle",
+    "bone",
+    "involuntary smooth"
+   ],
+   "correctIndex": 1,
+   "back": "voluntary striated muscle",
+   "explanation": "Skeletal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Smooth muscle is found in:",
+   "options": [
+    "the walls of the gut",
+    "the biceps only",
+    "the heart only",
+    "bones"
+   ],
+   "correctIndex": 0,
+   "back": "the walls of the gut",
+   "explanation": "Smooth.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cardiac muscle is:",
+   "options": [
+    "smooth muscle",
+    "involuntary striated muscle in the heart",
+    "bone",
+    "voluntary muscle"
+   ],
+   "correctIndex": 1,
+   "back": "involuntary striated muscle in the heart",
+   "explanation": "Cardiac.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In sliding filament theory, muscles shorten because:",
+   "options": [
+    "actin filaments slide over myosin",
+    "calcium melts muscle",
+    "actin dissolves",
+    "myosin shrinks"
+   ],
+   "correctIndex": 0,
+   "back": "actin filaments slide over myosin",
+   "explanation": "Sliding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "ATP is needed for muscle:",
+   "options": [
+    "bone formation only",
+    "hearing",
+    "vision",
+    "contraction and relaxation"
+   ],
+   "correctIndex": 3,
+   "back": "contraction and relaxation",
+   "explanation": "ATP.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The axial skeleton includes:",
+   "options": [
+    "the skull and vertebral column",
+    "the legs only",
+    "the pelvis only",
+    "the arms only"
+   ],
+   "correctIndex": 0,
+   "back": "the skull and vertebral column",
+   "explanation": "Axial.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The appendicular skeleton includes:",
+   "options": [
+    "ribs only",
+    "spine only",
+    "skull only",
+    "limbs and girdles"
+   ],
+   "correctIndex": 3,
+   "back": "limbs and girdles",
+   "explanation": "Appendicular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A synovial joint is:",
+   "options": [
+    "cartilage only",
+    "fused",
+    "immovable",
+    "freely movable"
+   ],
+   "correctIndex": 3,
+   "back": "freely movable",
+   "explanation": "Synovial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The knee is a:",
+   "options": [
+    "hinge joint",
+    "fixed joint",
+    "ball and socket",
+    "pivot joint only"
+   ],
+   "correctIndex": 0,
+   "back": "hinge joint",
+   "explanation": "Hinge.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The hip is a:",
+   "options": [
+    "fixed joint",
+    "hinge joint",
+    "saddle joint only",
+    "ball-and-socket joint"
+   ],
+   "correctIndex": 3,
+   "back": "ball-and-socket joint",
+   "explanation": "Ball and socket.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Skeletal muscles work in antagonistic pairs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bones store calcium.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cardiac muscle is voluntary.",
+   "back": "False",
+   "explanation": "It is involuntary.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The protein that forms thick filaments in muscle is ______.",
+   "back": "myosin",
+   "explanation": "Protein.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The protein forming thin filaments is ______.",
+   "back": "actin",
+   "explanation": "Protein.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Joints connecting bones with a fluid-filled capsule are ______ joints.",
+   "back": "synovial",
+   "explanation": "Type.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the sliding filament mechanism in brief.",
+   "back": "myosin heads bind actin and pull it along, using ATP, shortening the sarcomere.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the two main parts of the human skeleton.",
+   "back": "axial and appendicular skeleton.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do muscles work in pairs?",
+   "back": "a muscle can only pull, so an opposing muscle is needed to move the bone back.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sarcomere?",
+   "back": "the basic contractile unit of striated muscle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tendon?",
+   "back": "tissue connecting muscle to bone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a ligament?",
+   "back": "tissue connecting bone to bone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “antagonistic muscles”?",
+   "options": [
+    "muscles that do nothing",
+    "muscles in the heart",
+    "muscles acting in opposite directions",
+    "muscles acting in the same direction"
+   ],
+   "correctIndex": 2,
+   "back": "muscles acting in opposite directions",
+   "explanation": "Antagonistic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “origin of a muscle”?",
+   "options": [
+    "attachment that moves",
+    "bone centre",
+    "attachment that does not move",
+    "tendon end only"
+   ],
+   "correctIndex": 2,
+   "back": "attachment that does not move",
+   "explanation": "Origin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “insertion of a muscle”?",
+   "options": [
+    "bone marrow",
+    "attachment that moves",
+    "attachment that does not move",
+    "tendon sheath"
+   ],
+   "correctIndex": 1,
+   "back": "attachment that moves",
+   "explanation": "Insertion.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bones are living tissues.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cartilage”?",
+   "options": [
+    "hard bone",
+    "muscle",
+    "flexible connective tissue",
+    "fat tissue"
+   ],
+   "correctIndex": 2,
+   "back": "flexible connective tissue",
+   "explanation": "Cartilage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Where is cartilage found in adults?",
+   "back": "between vertebrae, in the nose and ear (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ossification”?",
+   "options": [
+    "bone breakdown",
+    "bone formation",
+    "fat formation",
+    "muscle growth"
+   ],
+   "correctIndex": 1,
+   "back": "bone formation",
+   "explanation": "Ossification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Osteoporosis reduces bone density.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bone marrow”?",
+   "options": [
+    "tissue producing blood cells",
+    "nerve tissue",
+    "muscle tissue",
+    "skin"
+   ],
+   "correctIndex": 0,
+   "back": "tissue producing blood cells",
+   "explanation": "Marrow.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one function of the ribcage.",
+   "back": "protecting heart and lungs (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vertebrae”?",
+   "options": [
+    "bones of the skull",
+    "bones of the spine",
+    "bones of the hand",
+    "bones of the foot"
+   ],
+   "correctIndex": 1,
+   "back": "bones of the spine",
+   "explanation": "Vertebrae.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The human spine has 33 or so vertebrae at birth.",
+   "back": "True",
+   "explanation": "Yes, fused later.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “fibrous joint”?",
+   "options": [
+    "no joint",
+    "freely movable joint",
+    "joint with little movement, like skull sutures",
+    "cartilage joint"
+   ],
+   "correctIndex": 2,
+   "back": "joint with little movement, like skull sutures",
+   "explanation": "Fibrous.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Skull sutures are examples of fibrous joints.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pivot joint”?",
+   "options": [
+    "saddle joint",
+    "joint allowing rotation, like neck",
+    "hinge joint",
+    "ball and socket"
+   ],
+   "correctIndex": 1,
+   "back": "joint allowing rotation, like neck",
+   "explanation": "Pivot.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a ball-and-socket joint other than hip.",
+   "back": "shoulder (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a joint?",
+   "back": "a point where two bones meet.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tetany”?",
+   "options": [
+    "sustained muscle contraction due to calcium imbalance",
+    "bone growth",
+    "fat storage",
+    "relaxation"
+   ],
+   "correctIndex": 0,
+   "back": "sustained muscle contraction due to calcium imbalance",
+   "explanation": "Tetany.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calcium is essential for muscle contraction.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “muscle fatigue”?",
+   "options": [
+    "growth of bone",
+    "increase in strength",
+    "healing wound",
+    "decline in performance after prolonged use"
+   ],
+   "correctIndex": 3,
+   "back": "decline in performance after prolonged use",
+   "explanation": "Fatigue.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do muscles need oxygen during prolonged activity?",
+   "back": "aerobic respiration produces ATP efficiently.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bone is the longest in the human body?",
+   "options": [
+    "femur",
+    "tibia only",
+    "humerus",
+    "radius"
+   ],
+   "correctIndex": 0,
+   "back": "femur",
+   "explanation": "Femur.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which bone protects the brain?",
+   "options": [
+    "ribs only",
+    "pelvis",
+    "skull",
+    "humerus"
+   ],
+   "correctIndex": 2,
+   "back": "skull",
+   "explanation": "Skull.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which muscle is the main muscle of breathing?",
+   "options": [
+    "gluteus",
+    "triceps",
+    "diaphragm",
+    "biceps"
+   ],
+   "correctIndex": 2,
+   "back": "diaphragm",
+   "explanation": "Diaphragm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which muscle type shows no striations?",
+   "options": [
+    "skeletal",
+    "tendon",
+    "smooth muscle",
+    "cardiac"
+   ],
+   "correctIndex": 2,
+   "back": "smooth muscle",
+   "explanation": "Smooth.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which neurotransmitter causes muscle contraction at the neuromuscular junction?",
+   "options": [
+    "insulin",
+    "adrenaline only",
+    "acetylcholine",
+    "thyroxine"
+   ],
+   "correctIndex": 2,
+   "back": "acetylcholine",
+   "explanation": "ACh.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bones are made partly of calcium phosphate.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a ligament’s role at a joint?",
+   "back": "holds bones together and limits movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

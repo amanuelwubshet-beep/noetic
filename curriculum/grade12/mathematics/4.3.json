@@ -1,0 +1,515 @@
+{
+ "summary": "Applications of linear programming: production planning, diet problems, transport and resource allocation. Model real problems with variables, constraints and an objective function, then solve graphically.",
+ "keyPoints": [
+  "Define variables.",
+  "Write constraints.",
+  "Write the objective.",
+  "Solve by vertices."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Linear programming applies to production, diet and transport problems. Define variables, write the constraints and the objective, then solve graphically or at the corners."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Define variables with units. 2. Write each limit as an inequality. 3. Write the objective. 4. Find the feasible region and evaluate the corners. 5. Interpret the answer in context."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A bakery makes x cakes and y pies with x + y ≤ 20 and profit 5x + 4y. At (20, 0) profit is 100; at (0, 20) it is 80. The best plan is 20 cakes and no pies."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A baker makes cakes (x) and biscuits (y), profit 5x+3y. Which is the objective?",
+   "options": [
+    "x − y",
+    "x + y",
+    "5x − 3y",
+    "5x + 3y"
+   ],
+   "correctIndex": 3,
+   "back": "5x + 3y",
+   "explanation": "Profit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Resource constraint: 2x + y ≤ 10 means:",
+   "options": [
+    "total resource use at most 10",
+    "unlimited",
+    "exactly 10",
+    "at least 10"
+   ],
+   "correctIndex": 0,
+   "back": "total resource use at most 10",
+   "explanation": "Upper bound.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Non-negativity constraints are:",
+   "options": [
+    "x ≥ 0, y ≥ 0",
+    "x ≤ 0",
+    "x > 1",
+    "x = y"
+   ],
+   "correctIndex": 0,
+   "back": "x ≥ 0, y ≥ 0",
+   "explanation": "Physical.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A diet problem minimises:",
+   "options": [
+    "time",
+    "nutrients",
+    "cost",
+    "profit"
+   ],
+   "correctIndex": 2,
+   "back": "cost",
+   "explanation": "Cost.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "LP models assume linear relationships.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Integer constraints are always handled by graphical LP.",
+   "back": "False",
+   "explanation": "Need integer methods.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define variables for a problem on two products.",
+   "back": "x and y: quantities of each product.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a constraint: labour 3 hours per x, 2 hours per y, at most 24 hours.",
+   "back": "3x + 2y ≤ 24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a decision variable?",
+   "back": "unknown quantity to choose.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sets the feasible region in production?",
+   "options": [
+    "profit only",
+    "resource constraints",
+    "objective only",
+    "variables only"
+   ],
+   "correctIndex": 1,
+   "back": "resource constraints",
+   "explanation": "Constraints.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Real LP problems often have many constraints.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Formulate: maximise profit 4x+5y, subject to x+y≤10, x≥0, y≥0.",
+   "back": "max 4x+5y, s.t. x+y≤10, x,y≥0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Transport problems minimise:",
+   "options": [
+    "total cost",
+    "profit",
+    "distance only",
+    "time only"
+   ],
+   "correctIndex": 0,
+   "back": "total cost",
+   "explanation": "Cost.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diets must satisfy minimum nutrient constraints.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Solve max 4x+5y with x+y≤10, x≥0,y≥0 (give optimum).",
+   "back": "x=0,y=10, P=50.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A feasible solution must satisfy:",
+   "options": [
+    "the objective only",
+    "none",
+    "some constraints",
+    "all constraints"
+   ],
+   "correctIndex": 3,
+   "back": "all constraints",
+   "explanation": "All.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The optimum may be at a non-integer point.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why we define non-negativity.",
+   "back": "quantities cannot be negative physically.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is typically the objective in a factory?",
+   "options": [
+    "number of workers",
+    "location",
+    "material type",
+    "profit"
+   ],
+   "correctIndex": 3,
+   "back": "profit",
+   "explanation": "Profit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "LP solutions can give fractional answers unsuitable for real items.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A farmer has 100 acres; grows wheat (x) and maize (y). Write x+y≤100.",
+   "back": "x + y ≤ 100 (acres).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A minimum requirement constraint uses:",
+   "options": [
+    "<",
+    "=",
+    "≥",
+    "≤"
+   ],
+   "correctIndex": 2,
+   "back": "≥",
+   "explanation": "At least.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sensitivity analysis studies how the optimum changes with parameters.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason to check results with real constraints.",
+   "back": "to validate model assumptions.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "LP in business is used for:",
+   "options": [
+    "calculating interest",
+    "finding medians",
+    "allocating scarce resources",
+    "drawing histograms"
+   ],
+   "correctIndex": 2,
+   "back": "allocating scarce resources",
+   "explanation": "Allocation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Graphical LP is limited to two variables.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the steps to solve a word LP problem.",
+   "back": "define variables, constraints, objective, graph, test vertices.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A nutrition constraint “at least 20 g protein” uses which sign?",
+   "options": [
+    "≤",
+    "=",
+    "≥",
+    "<"
+   ],
+   "correctIndex": 2,
+   "back": "≥",
+   "explanation": "Minimum.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A feasible region with no constraint may be unbounded.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define slack in a resource constraint.",
+   "back": "unused amount of a resource.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a shadow price concept?",
+   "options": [
+    "number of products",
+    "price of product",
+    "value of an extra unit of resource",
+    "cost of labour"
+   ],
+   "correctIndex": 2,
+   "back": "value of an extra unit of resource",
+   "explanation": "Dual.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "LP can help decide the best mix of products.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the optimal policy for max profit 3x+2y, x≤4, y≤5.",
+   "back": "x=4, y=5, P=22.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A shop sells pens (x) and pencils (y); profit 2x+y. Constraint x+y≤100. Objective is:",
+   "options": [
+    "max 2x+y",
+    "max x+y",
+    "min x+y",
+    "min 2x+y"
+   ],
+   "correctIndex": 0,
+   "back": "max 2x+y",
+   "explanation": "Profit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Storage limits: x ≤ 40. This is a:",
+   "options": [
+    "resource constraint",
+    "non-negativity",
+    "objective",
+    "equation"
+   ],
+   "correctIndex": 0,
+   "back": "resource constraint",
+   "explanation": "Limit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Minimum daily vitamin C requirement is a:",
+   "options": [
+    "strict <",
+    "≤ constraint",
+    "= constraint",
+    "≥ constraint"
+   ],
+   "correctIndex": 3,
+   "back": "≥ constraint",
+   "explanation": "Minimum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “decision variable” in a diet problem?",
+   "options": [
+    "cost of food",
+    "time",
+    "nutrient total",
+    "amount of food"
+   ],
+   "correctIndex": 3,
+   "back": "amount of food",
+   "explanation": "Variable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "LP can be used for scheduling staff.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A transport problem can use LP with supply and demand constraints.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Formulate: min cost 3x + 4y with x + y ≥ 10, x,y ≥ 0.",
+   "back": "min 3x+4y s.t. x+y≥10, x,y≥0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain what non-negativity prevents.",
+   "back": "negative production or consumption amounts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the feasible region for x ≥ 0, y ≥ 0, x+y ≤ 10?",
+   "options": [
+    "triangle",
+    "square",
+    "disc",
+    "strip"
+   ],
+   "correctIndex": 0,
+   "back": "triangle",
+   "explanation": "Triangle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Max of 3x + 2y with x + y ≤ 4, x,y≥0 is:",
+   "options": [
+    "8",
+    "10",
+    "4",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "At (4,0).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a diet problem, the objective is usually minimise cost.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A firm uses 2 machines; machine time limits x ≤ 20 and y ≤ 15. Find max of 5x+4y.",
+   "back": "5·20+4·15 = 160.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an application of LP?",
+   "options": [
+    "solving ODEs",
+    "calculating roots",
+    "drawing circles",
+    "production planning"
+   ],
+   "correctIndex": 3,
+   "back": "production planning",
+   "explanation": "Planning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sensitivity analysis checks robustness of solutions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason LP models can be unrealistic.",
+   "back": "assumes linearity and divisibility (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A budget constraint 5x + 3y ≤ 300 means:",
+   "options": [
+    "spend at least 300",
+    "spend at most 300",
+    "earn 300",
+    "exactly 300"
+   ],
+   "correctIndex": 1,
+   "back": "spend at most 300",
+   "explanation": "Budget.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each constraint reduces the feasible set.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

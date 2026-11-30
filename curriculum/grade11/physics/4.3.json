@@ -1,0 +1,561 @@
+{
+ "summary": "An object is in equilibrium when the net force on it is zero. The first condition of equilibrium: sum of all forces = 0 (ΣF = 0), so the object is at rest or moves with constant velocity.",
+ "keyPoints": [
+  "ΣF = 0 for equilibrium.",
+  "Equilibrium means at rest or constant velocity.",
+  "Balanced forces produce no acceleration.",
+  "Use components to check the first condition."
+ ],
+ "details": [
+  {
+   "heading": "Equilibrium",
+   "body": "A body is in equilibrium when the net external force on it is zero. Translational equilibrium means that the sum of forces in each direction is zero. For a body in equilibrium, the vector sum of all forces is zero: ΣF = 0, so ΣFx = 0 and ΣFy = 0.\n\nThe first condition of equilibrium is ΣF = 0. Rotational equilibrium needs a second condition, which is about torque."
+  },
+  {
+   "heading": "Applying the first condition",
+   "body": "To apply the first condition, draw the free-body diagram, resolve each force into components, and write two equations, one for each axis. Solve them for the unknowns. Equilibrium problems often involve tension in strings, supports and inclines."
+  },
+  {
+   "heading": "Worked example: a hanging mass",
+   "body": "A 6 kg mass hangs from two strings that make angles of 30° and 60° with the horizontal ceiling. Let T₁ be the tension at 30° and T₂ the tension at 60°. Horizontal: T₁ cos 30° = T₂ cos 60°, so T₂ = (cos 30° / cos 60°) T₁ = 1.732 T₁. Vertical: T₁ sin 30° + T₂ sin 60° = mg = 58.8 N. Substituting: 0.5 T₁ + 1.732 × 0.866 T₁ = 58.8, so 2 T₁ = 58.8 and T₁ ≈ 29.4 N. Then T₂ ≈ 50.9 N, so the two strings share the weight with those tensions."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "A common error is to write equations with the wrong trigonometric function for a component. Check each angle against the horizontal or vertical. Another mistake is to forget that a string pulls along its length, so its tension acts along the direction of the string."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "An object is in equilibrium when:",
+   "options": [
+    "it is hot",
+    "the net force is zero",
+    "it is moving fast",
+    "it is heavy"
+   ],
+   "correctIndex": 1,
+   "back": "the net force is zero",
+   "explanation": "ΣF = 0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The first condition of equilibrium is:",
+   "options": [
+    "ΣF > 0",
+    "ΣF = mg",
+    "ΣF = ma",
+    "ΣF = 0"
+   ],
+   "correctIndex": 3,
+   "back": "ΣF = 0",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A book at rest on a table is in:",
+   "options": [
+    "acceleration",
+    "rotation only",
+    "equilibrium",
+    "free fall"
+   ],
+   "correctIndex": 2,
+   "back": "equilibrium",
+   "explanation": "Forces balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object moving at constant velocity is in:",
+   "options": [
+    "equilibrium",
+    "collision",
+    "free fall",
+    "acceleration"
+   ],
+   "correctIndex": 0,
+   "back": "equilibrium",
+   "explanation": "Zero acceleration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two forces of 5 N east and 5 N west on a body give:",
+   "options": [
+    "acceleration east",
+    "free fall",
+    "acceleration west",
+    "equilibrium"
+   ],
+   "correctIndex": 3,
+   "back": "equilibrium",
+   "explanation": "Net zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three forces 3 N, 4 N and 5 N can be in equilibrium if:",
+   "options": [
+    "they form a closed triangle",
+    "they sum to 12 N",
+    "they are all tension",
+    "they all point east"
+   ],
+   "correctIndex": 0,
+   "back": "they form a closed triangle",
+   "explanation": "Closed polygon of forces.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "For a body in equilibrium, the vector sum of forces is:",
+   "options": [
+    "the largest force",
+    "zero",
+    "equal to mass",
+    "equal to weight"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "Vector zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An object in equilibrium must be at rest.",
+   "back": "False",
+   "explanation": "It may move at constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Balanced forces cause no change in motion.",
+   "back": "True",
+   "explanation": "Newton’s first law.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If ΣF = 0 then acceleration is zero.",
+   "back": "True",
+   "explanation": "a = ΣF/m.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An object at constant velocity has ______ acceleration.",
+   "back": "zero",
+   "explanation": "Equilibrium.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The sum of all forces in equilibrium equals ______.",
+   "back": "zero",
+   "explanation": "ΣF = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 100 N crate is held by two ropes each at 45°. Explain how to check equilibrium.",
+   "back": "resolve forces into components and show the sums in x and y are zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the first condition of equilibrium in your own words.",
+   "back": "for a body to be in equilibrium, all forces must cancel out so the net force is zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is equilibrium?",
+   "back": "state of zero net force.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the first condition?",
+   "back": "sum of forces equals zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A lamp hangs from a cable with tension T and weight W. For equilibrium:",
+   "options": [
+    "T = W/2",
+    "T = 2W",
+    "T = W",
+    "T = 0"
+   ],
+   "correctIndex": 2,
+   "back": "T = W",
+   "explanation": "Vertical balance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A body on a slope is in equilibrium. The friction must be:",
+   "options": [
+    "equal to the component of weight along the slope",
+    "larger than the weight",
+    "zero",
+    "equal to the normal force"
+   ],
+   "correctIndex": 0,
+   "back": "equal to the component of weight along the slope",
+   "explanation": "Balancing along slope.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium requires both net force and net torque to be zero.",
+   "back": "True",
+   "explanation": "Full equilibrium includes torque.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 5 N force is balanced by a 5 N force in the opposite direction. The body is:",
+   "options": [
+    "falling",
+    "accelerating",
+    "rotating only",
+    "in equilibrium"
+   ],
+   "correctIndex": 3,
+   "back": "in equilibrium",
+   "explanation": "Balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a ball resting on a table remain stationary?",
+   "back": "the normal force balances the weight, giving zero net force.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “static equilibrium”?",
+   "options": [
+    "object accelerating",
+    "object falling",
+    "object moving fast",
+    "object at rest with zero net force"
+   ],
+   "correctIndex": 3,
+   "back": "object at rest with zero net force",
+   "explanation": "Static.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dynamic equilibrium”?",
+   "options": [
+    "free fall",
+    "constant velocity with zero net force",
+    "increasing velocity",
+    "zero velocity"
+   ],
+   "correctIndex": 1,
+   "back": "constant velocity with zero net force",
+   "explanation": "Dynamic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A crane lifting a load at constant speed is in equilibrium.",
+   "back": "True",
+   "explanation": "Zero net force.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3 kg object is supported by a vertical rope. The tension is (g=10):",
+   "options": [
+    "30 N",
+    "300 N",
+    "0 N",
+    "3 N"
+   ],
+   "correctIndex": 0,
+   "back": "30 N",
+   "explanation": "T = mg.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two people pull a rope in opposite directions with equal force. The rope is:",
+   "options": [
+    "accelerating",
+    "in equilibrium",
+    "free-falling",
+    "breaking"
+   ],
+   "correctIndex": 1,
+   "back": "in equilibrium",
+   "explanation": "Balanced.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "For a body in equilibrium, the net force is zero, so the body has zero ______.",
+   "back": "acceleration",
+   "explanation": "Newton 2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a force diagram used for in equilibrium problems?",
+   "back": "to show all forces so their sum can be found.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a free-body diagram?",
+   "back": "a diagram showing all forces acting on one body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A block on an incline is held still by friction. Which statement is correct?",
+   "options": [
+    "the normal force is zero",
+    "friction balances the weight component down the slope",
+    "friction is greater than the slope",
+    "friction is zero"
+   ],
+   "correctIndex": 1,
+   "back": "friction balances the weight component down the slope",
+   "explanation": "Static balance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Three forces can be in equilibrium if their vectors form a closed triangle.",
+   "back": "True",
+   "explanation": "Triangle of forces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An object with ΣF = 4 N is:",
+   "options": [
+    "in equilibrium",
+    "at rest",
+    "at constant velocity",
+    "accelerating"
+   ],
+   "correctIndex": 3,
+   "back": "accelerating",
+   "explanation": "Net nonzero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an everyday example of an object in equilibrium.",
+   "back": "a book resting on a table or a chair holding a person (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium can occur while an object moves.",
+   "back": "True",
+   "explanation": "Constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “balanced”?",
+   "options": [
+    "forces that add",
+    "forces that multiply",
+    "forces that vanish",
+    "forces that cancel"
+   ],
+   "correctIndex": 3,
+   "back": "forces that cancel",
+   "explanation": "Cancel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A sign hangs from two wires making equal angles with the vertical. The wires are in equilibrium when:",
+   "options": [
+    "tensions are zero",
+    "wires are cut",
+    "the sign falls",
+    "horizontal components cancel and vertical components balance weight"
+   ],
+   "correctIndex": 3,
+   "back": "horizontal components cancel and vertical components balance weight",
+   "explanation": "Component balance.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N object is supported by a string. The tension is:",
+   "options": [
+    "10 N (equilibrium)",
+    "0 N",
+    "5 N",
+    "20 N"
+   ],
+   "correctIndex": 0,
+   "back": "10 N (equilibrium)",
+   "explanation": "Balance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A beam at rest with forces 2 N up and 2 N down is:",
+   "options": [
+    "in equilibrium",
+    "accelerating up",
+    "rotating only",
+    "accelerating down"
+   ],
+   "correctIndex": 0,
+   "back": "in equilibrium",
+   "explanation": "Net zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For x-direction equilibrium, the sum of x-components must be:",
+   "options": [
+    "negative",
+    "equal to weight",
+    "positive",
+    "zero"
+   ],
+   "correctIndex": 3,
+   "back": "zero",
+   "explanation": "ΣFx = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For y-direction equilibrium, the sum of y-components must be:",
+   "options": [
+    "equal to mass",
+    "positive",
+    "zero",
+    "equal to tension"
+   ],
+   "correctIndex": 2,
+   "back": "zero",
+   "explanation": "ΣFy = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A car stationary on a hill is kept in equilibrium by:",
+   "options": [
+    "gravity alone",
+    "air pressure",
+    "brake friction",
+    "magnetic forces"
+   ],
+   "correctIndex": 2,
+   "back": "brake friction",
+   "explanation": "Friction holds it.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A 6 N and an unknown force balance to zero net. The unknown force is:",
+   "options": [
+    "6 N opposite",
+    "6 N same direction",
+    "12 N",
+    "0 N"
+   ],
+   "correctIndex": 0,
+   "back": "6 N opposite",
+   "explanation": "Equal opposite.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "If ΣF = 0 for every component, the object is in translational equilibrium.",
+   "back": "True",
+   "explanation": "Translational.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A moving object cannot be in equilibrium.",
+   "back": "False",
+   "explanation": "It can, at constant velocity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium requires zero net force only in one direction.",
+   "back": "False",
+   "explanation": "Zero in every direction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Translational equilibrium requires ΣFx = 0 and ΣFy = ______.",
+   "back": "0",
+   "explanation": "Components.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a tightrope walker is in equilibrium while standing still.",
+   "back": "the forces on her body balance, so the net force is zero.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “translational equilibrium”?",
+   "options": [
+    "zero torque only",
+    "zero net force on the body",
+    "zero mass",
+    "zero energy"
+   ],
+   "correctIndex": 1,
+   "back": "zero net force on the body",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ΣF?",
+   "back": "the sum of all forces.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20 N force acts on an object balanced by 15 N and 5 N forces in opposite direction. The object is:",
+   "options": [
+    "in equilibrium",
+    "sliding",
+    "accelerating",
+    "falling"
+   ],
+   "correctIndex": 0,
+   "back": "in equilibrium",
+   "explanation": "Sums to zero.",
+   "difficulty": "medium"
+  }
+ ]
+}

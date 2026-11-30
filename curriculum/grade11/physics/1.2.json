@@ -1,0 +1,536 @@
+{
+ "summary": "Physics communities are groups of scientists, engineers and learners who share knowledge and work on shared problems. Section 1.2 describes their roles.",
+ "keyPoints": [
+  "Physics communities share knowledge and build on each other’s work.",
+  "Roles include research, teaching, application and public understanding.",
+  "Scientific communities check ideas through peer review."
+ ],
+ "details": [
+  {
+   "heading": "Who works in the physics community",
+   "body": "The physics community includes people who discover new knowledge, people who apply it, and people who teach it. Research physicists study fundamental questions such as the behaviour of particles, the structure of stars or the properties of new materials. Applied physicists design devices such as sensors, lasers and power systems. Engineers use physics to build bridges, circuits and machines. Teachers pass knowledge to the next generation, and technicians keep laboratories and equipment working.\n\nPhysicists also work in medicine, meteorology, geology, space science and computing. Many of them publish their results in journals so that other scientists can check them."
+  },
+  {
+   "heading": "How the community checks knowledge",
+   "body": "Scientific knowledge becomes reliable through peer review, replication and open discussion. A physicist who claims a new result must describe the experiment in enough detail that another group could repeat it. Journals send the work to independent referees who look for errors in reasoning, data handling and conclusions. When different groups obtain the same result under the same conditions, confidence in the result grows.\n\nThis process is slow, but it protects the community from mistakes and from unsupported claims. It also explains why scientific ideas can change: a new measurement can show that an older theory needs refinement."
+  },
+  {
+   "heading": "Roles inside a physics project",
+   "body": "A typical physics project has several roles. The person who asks the question defines the aim and the hypothesis. The experimental team designs the apparatus, collects measurements and controls sources of error. The theory team builds mathematical models that predict what the experiment should find. The data analyst checks uncertainties and tests whether the results agree with the predictions. The person who communicates the result writes it clearly for other scientists and for the public.\n\nStudents can take part in the same roles on a small scale by planning an experiment, recording data carefully and presenting their results honestly."
+  },
+  {
+   "heading": "Worked example: planning a simple class experiment",
+   "body": "Suppose a class wants to test whether a heavier trolley accelerates more when pushed with the same force on a level track. Step 1: state the question and the prediction, which is that the heavier trolley should accelerate less, since a = F/m for the same force. Step 2: decide what to measure, which is the acceleration from timing gates or a ticker-tape. Step 3: control the variables, keeping the force and the track fixed. Step 4: repeat each trial three times and compare averages. Step 5: compare the result with the prediction and discuss sources of error such as friction."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students sometimes think a single experiment proves a theory. In fact a theory is supported by many independent tests. Another mistake is to ignore uncertainty. Every measurement has limits, and a good report states them. Finally, some people think scientists never change their minds. In physics, changing a conclusion when new evidence arrives is a sign of good science."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A physics community is best described as:",
+   "options": [
+    "a shopping group",
+    "a single person",
+    "a sports club only",
+    "a group sharing knowledge and research"
+   ],
+   "correctIndex": 3,
+   "back": "a group sharing knowledge and research",
+   "explanation": "Communities share knowledge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which role is performed by a physics teacher?",
+   "options": [
+    "selling electronics",
+    "explaining concepts to learners",
+    "building bridges only",
+    "printing newspapers"
+   ],
+   "correctIndex": 1,
+   "back": "explaining concepts to learners",
+   "explanation": "Teachers explain physics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Peer review helps scientists to:",
+   "options": [
+    "stop experiments",
+    "check the quality of research",
+    "avoid all criticism",
+    "hide results"
+   ],
+   "correctIndex": 1,
+   "back": "check the quality of research",
+   "explanation": "Peer review checks work.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which role connects physics research with industry?",
+   "options": [
+    "bakers",
+    "musicians",
+    "engineers and applied physicists",
+    "tourists"
+   ],
+   "correctIndex": 2,
+   "back": "engineers and applied physicists",
+   "explanation": "Applied physics meets industry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do physics communities share their findings?",
+   "options": [
+    "so others can build and test them",
+    "to avoid testing",
+    "to keep secrets",
+    "to stop progress"
+   ],
+   "correctIndex": 0,
+   "back": "so others can build and test them",
+   "explanation": "Shared knowledge advances science.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Public understanding of physics is supported by:",
+   "options": [
+    "closed libraries",
+    "secret meetings",
+    "silent labs",
+    "science museums and public talks"
+   ],
+   "correctIndex": 3,
+   "back": "science museums and public talks",
+   "explanation": "Outreach communicates physics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A physicist working on a telescope is part of:",
+   "options": [
+    "cinema",
+    "cooking",
+    "astronomy research",
+    "textiles"
+   ],
+   "correctIndex": 2,
+   "back": "astronomy research",
+   "explanation": "Astronomy uses physics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics communities work only alone.",
+   "back": "False",
+   "explanation": "Physics is a collaborative activity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Peer review involves experts checking each other’s work.",
+   "back": "True",
+   "explanation": "That is the definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Teachers play a role in physics communities.",
+   "back": "True",
+   "explanation": "Teachers share knowledge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Scientists share findings in journals and ______.",
+   "back": "conferences",
+   "explanation": "Sharing findings.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Peer ______ checks the quality of scientific work.",
+   "back": "review",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two roles in a physics community.",
+   "back": "researcher, teacher, engineer, technician (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is collaboration important in physics?",
+   "back": "it allows many people to share skills and check results.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is peer review?",
+   "back": "checking work by other experts before publication.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a research community?",
+   "back": "a group of people working together on shared research questions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outreach”?",
+   "options": [
+    "refusing questions",
+    "sharing knowledge with the public",
+    "keeping knowledge secret",
+    "banning schools"
+   ],
+   "correctIndex": 1,
+   "back": "sharing knowledge with the public",
+   "explanation": "Outreach shares knowledge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of physics communication?",
+   "options": [
+    "a cooking recipe",
+    "a science article explaining light",
+    "a traffic sign",
+    "a shopping list"
+   ],
+   "correctIndex": 1,
+   "back": "a science article explaining light",
+   "explanation": "Articles communicate physics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics research can be shared across countries.",
+   "back": "True",
+   "explanation": "International collaboration exists.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Scientists never disagree about results.",
+   "back": "False",
+   "explanation": "Scientists debate and test results.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do scientists publish results?",
+   "back": "so others can verify, use and build on them.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Who usually designs experiments in a physics community?",
+   "options": [
+    "bakers",
+    "physicists",
+    "drivers",
+    "tailors"
+   ],
+   "correctIndex": 1,
+   "back": "physicists",
+   "explanation": "Physicists design experiments.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “technician” in a lab?",
+   "options": [
+    "a person who prepares and maintains equipment",
+    "a poet",
+    "a judge",
+    "a banker"
+   ],
+   "correctIndex": 0,
+   "back": "a person who prepares and maintains equipment",
+   "explanation": "Lab technicians support experiments.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a journal in science?",
+   "back": "a publication where research is reported.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "What is a benefit of conferences for physicists?",
+   "options": [
+    "exchanging ideas with other researchers",
+    "stopping research",
+    "closing labs",
+    "avoiding colleagues"
+   ],
+   "correctIndex": 0,
+   "back": "exchanging ideas with other researchers",
+   "explanation": "Conferences share ideas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics communities include students.",
+   "back": "True",
+   "explanation": "Students learn within the community.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “collaboration”?",
+   "options": [
+    "working together towards a common goal",
+    "competing with no sharing",
+    "ignoring others",
+    "working in secret"
+   ],
+   "correctIndex": 0,
+   "back": "working together towards a common goal",
+   "explanation": "Collaboration is working together.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is a group of people who share a field of study.",
+   "back": "community",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way a physics community helps society.",
+   "back": "by producing technology, medicine and safety improvements (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a laboratory?",
+   "back": "a place equipped for scientific experiments.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “scientific society”?",
+   "options": [
+    "a choir",
+    "a club for dancing",
+    "a sports team",
+    "an organisation of scientists"
+   ],
+   "correctIndex": 3,
+   "back": "an organisation of scientists",
+   "explanation": "Societies are organised communities.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics communities can be local or international.",
+   "back": "True",
+   "explanation": "Both exist.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which activity is part of a physics community’s work?",
+   "options": [
+    "cooking dinner",
+    "reviewing new experimental results",
+    "painting a house",
+    "driving a taxi"
+   ],
+   "correctIndex": 1,
+   "back": "reviewing new experimental results",
+   "explanation": "Review is part of science.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of a physics teacher in the community?",
+   "back": "to explain concepts and train the next generation (valid answer).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a physicist?",
+   "back": "a scientist who studies matter and energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “knowledge sharing”?",
+   "options": [
+    "hiding findings",
+    "losing notes",
+    "communicating findings to others",
+    "burning papers"
+   ],
+   "correctIndex": 2,
+   "back": "communicating findings to others",
+   "explanation": "Sharing is communication.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics communities help improve safety standards.",
+   "back": "True",
+   "explanation": "Research leads to safer products.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one place where physicists work.",
+   "back": "universities, research centres, industry, hospitals (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What does “research” mean?",
+   "back": "systematic study to discover new knowledge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do communities hold meetings?",
+   "options": [
+    "to hide data",
+    "to discuss progress and share ideas",
+    "to avoid work",
+    "to end research"
+   ],
+   "correctIndex": 1,
+   "back": "to discuss progress and share ideas",
+   "explanation": "Meetings share progress.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which role is performed by a researcher?",
+   "options": [
+    "selling tickets",
+    "designing experiments to test ideas",
+    "baking bread",
+    "driving buses"
+   ],
+   "correctIndex": 1,
+   "back": "designing experiments to test ideas",
+   "explanation": "Research tests ideas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An engineer in a physics community most often:",
+   "options": [
+    "sings in choirs",
+    "writes novels",
+    "grows crops",
+    "applies physics to design systems"
+   ],
+   "correctIndex": 3,
+   "back": "applies physics to design systems",
+   "explanation": "Engineers apply physics.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why do learners belong to physics communities?",
+   "options": [
+    "to avoid learning",
+    "to hide books",
+    "to learn and share knowledge",
+    "to block discussion"
+   ],
+   "correctIndex": 2,
+   "back": "to learn and share knowledge",
+   "explanation": "Learning is shared.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A science club at school is an example of:",
+   "options": [
+    "a small physics community",
+    "a bank",
+    "a transport company",
+    "a farm"
+   ],
+   "correctIndex": 0,
+   "back": "a small physics community",
+   "explanation": "Clubs share interests.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics communities help check claims.",
+   "back": "True",
+   "explanation": "Review and discussion check claims.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Scientists rarely share methods.",
+   "back": "False",
+   "explanation": "Methods are shared for verification.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A group of people who share physics knowledge forms a ______.",
+   "back": "community",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain one benefit of shared knowledge in physics.",
+   "back": "others can repeat and improve work (valid answer).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an engineer?",
+   "back": "a person who applies science to design and build.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “community of practice”?",
+   "options": [
+    "a random crowd",
+    "a sports team only",
+    "people who work together in a shared field",
+    "a fashion group"
+   ],
+   "correctIndex": 2,
+   "back": "people who work together in a shared field",
+   "explanation": "Shared practice defines a community.",
+   "difficulty": "medium"
+  }
+ ]
+}

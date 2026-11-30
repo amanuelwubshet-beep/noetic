@@ -1,0 +1,549 @@
+{
+ "summary": "Applications of rational expressions include work-rate problems, mixture problems and average speed, where the model is a rational equation.",
+ "keyPoints": [
+  "Work rate: 1/t per unit time.",
+  "Average speed = total distance / total time.",
+  "Model with rational equations and check reasonableness."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Rational models appear in average cost, rates of work and mixture problems. An average cost function A(x) = C(x)/x and a combined work rate 1/t₁ + 1/t₂ = 1/t are typical examples."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Define the variables and the rational relation. 2. Write the equation from the situation. 3. Solve, rejecting values that are impossible in context. 4. Interpret the result with units."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Pipe A fills a tank in 4 hours and pipe B in 6 hours. Together, 1/4 + 1/6 = 5/12 of the tank per hour, so the time is 12/5 = 2.4 hours. The answer is positive and realistic."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "If one worker finishes a job in 4 h, the work rate is:",
+   "options": [
+    "1 job per 4 hours",
+    "4 jobs per hour",
+    "1/4 job per hour",
+    "4 per job"
+   ],
+   "correctIndex": 2,
+   "back": "1/4 job per hour",
+   "explanation": "Rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two workers rates 1/4 and 1/6 together finish in time t where:",
+   "options": [
+    "t = 1/4+1/6",
+    "(1/4+1/6)t=1",
+    "t = 4+6",
+    "(1/4)·(1/6)=t"
+   ],
+   "correctIndex": 1,
+   "back": "(1/4+1/6)t=1",
+   "explanation": "Combined.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two workers rates 1/4 and 1/6 together take:",
+   "options": [
+    "2.4 h",
+    "5 h",
+    "1.5 h",
+    "10 h"
+   ],
+   "correctIndex": 0,
+   "back": "2.4 h",
+   "explanation": "1/(5/12)=12/5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A car goes 60 km at speed v and returns at speed v+20. Average speed formula uses:",
+   "options": [
+    "sum of speeds",
+    "total distance over total time",
+    "difference of speeds",
+    "product of speeds"
+   ],
+   "correctIndex": 1,
+   "back": "total distance over total time",
+   "explanation": "Average.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A boat goes 12 km downstream at 6 km/h. Time taken is:",
+   "options": [
+    "2 h",
+    "3 h",
+    "1 h",
+    "6 h"
+   ],
+   "correctIndex": 0,
+   "back": "2 h",
+   "explanation": "12/6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average speed is the arithmetic mean of two speeds for equal distances.",
+   "back": "False",
+   "explanation": "It is the harmonic mean.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Work rate multiplied by time gives the ______ done.",
+   "back": "work",
+   "explanation": "Model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A pipe fills a tank in 6 h. What fraction fills in 2 h?",
+   "back": "1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two pipes fill a tank in 3 h and 6 h. How long together?",
+   "back": "2 h.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a work-rate model?",
+   "back": "rational equation using rates.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A mixture of 10 L with 20% acid; adding x L of pure water gives 10% acid. Equation:",
+   "options": [
+    "0.2x = 0.1·10",
+    "0.2·10 = 0.1x",
+    "0.2·10 = 0.1(10+x)",
+    "0.1·10 = 0.2x"
+   ],
+   "correctIndex": 2,
+   "back": "0.2·10 = 0.1(10+x)",
+   "explanation": "Acid amount constant.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The acid amount is unchanged by adding water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A plane flies 300 km with wind speed w. Speed formulae use:",
+   "options": [
+    "only linear equations",
+    "rational equations in time",
+    "no formula",
+    "quadratic"
+   ],
+   "correctIndex": 1,
+   "back": "rational equations in time",
+   "explanation": "Time = distance/speed.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A cyclist rides 20 km at speed x and 30 km at speed x+5 with equal time. Write the equation.",
+   "back": "20/x = 30/(x+5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a harmonic mean?",
+   "back": "the reciprocal of the average of reciprocals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Solve 20/x = 30/(x+5):",
+   "options": [
+    "x = 5",
+    "x = 15",
+    "x = 20",
+    "x = 10"
+   ],
+   "correctIndex": 3,
+   "back": "x = 10",
+   "explanation": "20(x+5)=30x.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Rational models often need checking for negative solutions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a negative speed is rejected.",
+   "back": "speed must be positive in context.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Two taps fill a pool; one alone fills in 10 h, the other in 15 h. Together:",
+   "options": [
+    "5 h",
+    "12.5 h",
+    "25 h",
+    "6 h"
+   ],
+   "correctIndex": 3,
+   "back": "6 h",
+   "explanation": "1/(1/10+1/15)=6.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is rate?",
+   "back": "quantity per unit time.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Units must be consistent in rate problems.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A tank drains at 2 L/min while filled at 5 L/min. Net fill rate is:",
+   "options": [
+    "−3 L/min",
+    "3 L/min",
+    "7 L/min",
+    "10 L/min"
+   ],
+   "correctIndex": 1,
+   "back": "3 L/min",
+   "explanation": "5−2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A container holds 60 L, filled at 4 L/min and drained at 1 L/min. Time to fill?",
+   "back": "20 min.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Average speed for 100 km at 50 km/h and 100 km at 100 km/h is:",
+   "options": [
+    "75 km/h",
+    "100 km/h",
+    "50 km/h",
+    "about 66.7 km/h"
+   ],
+   "correctIndex": 3,
+   "back": "about 66.7 km/h",
+   "explanation": "200/3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average speed over two equal distances is not the arithmetic mean.",
+   "back": "True",
+   "explanation": "Harmonic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the work rate of someone finishing a job in 5 days.",
+   "back": "1/5 per day.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation models sharing a task of total work 1 with rates 1/a and 1/b?",
+   "options": [
+    "ab = t",
+    "1/t = a+b",
+    "a + b = t",
+    "1/a + 1/b = 1/t"
+   ],
+   "correctIndex": 3,
+   "back": "1/a + 1/b = 1/t",
+   "explanation": "Combined rate.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Two workers finish a job in 3 and 6 hours separately. Together:",
+   "options": [
+    "9 h",
+    "1 h",
+    "4.5 h",
+    "2 h"
+   ],
+   "correctIndex": 3,
+   "back": "2 h",
+   "explanation": "1/(1/3+1/6)=2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A tap fills a tank in 4 h; a drain empties it in 6 h. Net time to fill:",
+   "options": [
+    "24 h",
+    "2 h",
+    "12 h",
+    "10 h"
+   ],
+   "correctIndex": 2,
+   "back": "12 h",
+   "explanation": "1/(1/4−1/6)=12.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A trip of 150 km at 50 km/h takes:",
+   "options": [
+    "7.5 h",
+    "2 h",
+    "5 h",
+    "3 h"
+   ],
+   "correctIndex": 3,
+   "back": "3 h",
+   "explanation": "150/50.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A boat travels 24 km upstream at 4 km/h. Time?",
+   "back": "6 h.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a mixture problem, the total quantity of substance is conserved.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixing 4 L of 50% juice with 6 L of 20% juice gives percent juice:",
+   "options": [
+    "32%",
+    "35%",
+    "30%",
+    "40%"
+   ],
+   "correctIndex": 0,
+   "back": "32%",
+   "explanation": "(2+1.2)/10.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is 3/4 of 80 minutes in hours?",
+   "back": "1 h.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Rate × time = ______.",
+   "back": "amount",
+   "explanation": "Model.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a combined rate?",
+   "back": "sum of individual rates.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A person walks 6 km/h for 2 h then 4 km/h for 1 h. Average speed:",
+   "options": [
+    "5 km/h",
+    "about 5.33 km/h",
+    "4 km/h",
+    "6 km/h"
+   ],
+   "correctIndex": 1,
+   "back": "about 5.33 km/h",
+   "explanation": "16/3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A worker’s rate is 1/8 job/h. Time for 3 jobs alone:",
+   "options": [
+    "3 h",
+    "8 h",
+    "24 h",
+    "11 h"
+   ],
+   "correctIndex": 2,
+   "back": "24 h",
+   "explanation": "3×8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Worker A takes 5 h and B takes 10 h. Together time:",
+   "options": [
+    "5 h",
+    "15/2 h",
+    "10/3 h",
+    "7.5 h"
+   ],
+   "correctIndex": 2,
+   "back": "10/3 h",
+   "explanation": "1/(1/5+1/10).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A boat speed in still water is 10 km/h, current 2 km/h. Downstream speed:",
+   "options": [
+    "20 km/h",
+    "8 km/h",
+    "10 km/h",
+    "12 km/h"
+   ],
+   "correctIndex": 3,
+   "back": "12 km/h",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Upstream speed in the previous question is:",
+   "options": [
+    "12 km/h",
+    "8 km/h",
+    "2 km/h",
+    "10 km/h"
+   ],
+   "correctIndex": 1,
+   "back": "8 km/h",
+   "explanation": "Subtract.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Downstream travel is faster than upstream travel for the same distance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Two fill pipes fill a tank in 4 h and 12 h. Time together?",
+   "back": "3 h.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A solution has 30% salt in 20 kg. How much pure salt?",
+   "options": [
+    "14 kg",
+    "6 kg",
+    "3 kg",
+    "20 kg"
+   ],
+   "correctIndex": 1,
+   "back": "6 kg",
+   "explanation": "0.3·20.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Average speed 40 km/h for 80 km and 60 km/h for 120 km:",
+   "options": [
+    "52 km/h",
+    "50 km/h",
+    "48 km/h",
+    "60 km/h"
+   ],
+   "correctIndex": 1,
+   "back": "50 km/h",
+   "explanation": "200/4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which is faster on the same distance: average speed of 30 km/h or 40 km/h? Explain.",
+   "back": "40 km/h, it takes less time.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An equation for a mixture of x L of 40% and 20 L of 10% to get 20%:",
+   "options": [
+    "0.4 + 0.1 = 0.2",
+    "0.4x = 0.2x",
+    "0.4x + 2 = 0.2(x+20)",
+    "0.4x + 0.1·20 = 0.2x"
+   ],
+   "correctIndex": 2,
+   "back": "0.4x + 2 = 0.2(x+20)",
+   "explanation": "Solve.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "In mixture problems, percentages are multiplied by the amounts.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a pure substance amount?",
+   "back": "quantity multiplied by its concentration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two cars start together, one at 60 km/h and one at 80 km/h, opposite directions. Relative speed:",
+   "options": [
+    "60 km/h",
+    "140 km/h",
+    "20 km/h",
+    "80 km/h"
+   ],
+   "correctIndex": 1,
+   "back": "140 km/h",
+   "explanation": "Sum.",
+   "difficulty": "medium"
+  }
+ ]
+}

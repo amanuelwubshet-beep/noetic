@@ -1,0 +1,514 @@
+{
+ "summary": "Biology applied to conservation of natural resources: protecting biodiversity, forests, soil, water and wildlife through sustainable use, protected areas and monitoring.",
+ "keyPoints": [
+  "Conservation aims to sustain resources for future generations.",
+  "In-situ conservation protects species in their habitat; ex-situ outside it.",
+  "Sustainable use balances human needs and ecosystem health."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Biology supports conservation of natural resources by protecting biodiversity, habitats and soils. In-situ conservation protects species where they live (national parks); ex-situ conservation keeps them elsewhere (seed banks, zoos). Sustainable use means harvesting resources no faster than they can recover."
+  },
+  {
+   "heading": "How to solve",
+   "body": "When a conservation question is asked: 1. Name the resource or species. 2. Identify the threat (habitat loss, overharvesting, pollution). 3. Choose the method (protected area, captive breeding, sustainable quota). 4. Explain how it protects biodiversity or ecosystem function."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A fishery is declining. A sustainable answer sets an annual catch limit below the population's natural growth, closes breeding seasons and protects spawning grounds as a no-take zone."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Conservation of natural resources aims to:",
+   "options": [
+    "exhaust resources quickly",
+    "maximise short-term profit",
+    "ignore ecosystems",
+    "sustain resources for future use"
+   ],
+   "correctIndex": 3,
+   "back": "sustain resources for future use",
+   "explanation": "Sustainability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Protecting a species in its natural habitat is:",
+   "options": [
+    "in-situ conservation",
+    "hybridisation",
+    "ex-situ conservation",
+    "cloning"
+   ],
+   "correctIndex": 0,
+   "back": "in-situ conservation",
+   "explanation": "In place.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Keeping seeds in a gene bank is:",
+   "options": [
+    "succession",
+    "in-situ conservation",
+    "ex-situ conservation",
+    "natural selection"
+   ],
+   "correctIndex": 2,
+   "back": "ex-situ conservation",
+   "explanation": "Outside habitat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "National parks are an example of:",
+   "options": [
+    "protected areas",
+    "farms",
+    "mines",
+    "urban zones"
+   ],
+   "correctIndex": 0,
+   "back": "protected areas",
+   "explanation": "Protected.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Deforestation mainly reduces:",
+   "options": [
+    "oxygen only",
+    "soil erosion only",
+    "biodiversity and carbon storage",
+    "rainfall only"
+   ],
+   "correctIndex": 2,
+   "back": "biodiversity and carbon storage",
+   "explanation": "Multiple effects.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biodiversity loss can reduce ecosystem stability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Soil erosion is a form of resource degradation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Conservation that protects species outside their natural habitat is called ______ conservation.",
+   "back": "ex-situ",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one benefit of protected areas.",
+   "back": "they preserve habitats and species (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is monitoring important in conservation?",
+   "back": "to track change and evaluate management.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is biodiversity?",
+   "back": "variety of life at genetic, species and ecosystem levels.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which practice is sustainable forestry?",
+   "options": [
+    "replanting after harvest",
+    "burning forests",
+    "clear-cutting without replanting",
+    "draining wetlands"
+   ],
+   "correctIndex": 0,
+   "back": "replanting after harvest",
+   "explanation": "Sustainable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Overfishing can deplete fish populations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name two causes of habitat loss.",
+   "back": "land conversion and pollution (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Seed banks are most closely associated with:",
+   "options": [
+    "ex-situ conservation",
+    "succession",
+    "migration",
+    "in-situ conservation"
+   ],
+   "correctIndex": 0,
+   "back": "ex-situ conservation",
+   "explanation": "Seeds stored.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conservation of resources is only the responsibility of governments.",
+   "back": "False",
+   "explanation": "Communities and individuals share it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does sustainable use mean?",
+   "back": "using resources at a rate that they can recover.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reduces soil erosion?",
+   "options": [
+    "heavy tillage",
+    "overgrazing",
+    "removing vegetation",
+    "terracing and cover crops"
+   ],
+   "correctIndex": 3,
+   "back": "terracing and cover crops",
+   "explanation": "Protection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Wetlands help store water and support biodiversity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an endangered species conservation effort.",
+   "back": "captive breeding programmes (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A keystone species is:",
+   "options": [
+    "the most abundant species",
+    "a fungus only",
+    "an invasive weed",
+    "one whose impact on ecosystem is large relative to abundance"
+   ],
+   "correctIndex": 3,
+   "back": "one whose impact on ecosystem is large relative to abundance",
+   "explanation": "Keystone.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Invasive species can threaten native biodiversity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how water conservation supports ecosystems.",
+   "back": "maintains river and wetland habitats for species.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which approach best protects wildlife corridors?",
+   "options": [
+    "building roads through forests",
+    "draining marshes",
+    "connecting fragmented habitats",
+    "removing trees"
+   ],
+   "correctIndex": 2,
+   "back": "connecting fragmented habitats",
+   "explanation": "Corridors.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pollution can harm aquatic biodiversity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an indicator species?",
+   "back": "a species whose presence or health reflects environmental quality.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a renewable resource?",
+   "options": [
+    "oil",
+    "natural gas",
+    "coal",
+    "timber from managed forests"
+   ],
+   "correctIndex": 3,
+   "back": "timber from managed forests",
+   "explanation": "Renewable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fossil fuels are non-renewable resources.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one biological tool used in conservation planning.",
+   "back": "species inventory or population survey (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which conservation goal relates to genetic diversity?",
+   "options": [
+    "preserving varieties within species",
+    "preserving only big mammals",
+    "banning research",
+    "restricting all farming"
+   ],
+   "correctIndex": 0,
+   "back": "preserving varieties within species",
+   "explanation": "Genetic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Genetic diversity helps populations adapt to change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is conservation of wild relatives of crops valuable?",
+   "back": "they hold genes for resistance and adaptation.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of bioindicator?",
+   "options": [
+    "steel beams",
+    "lichens for air pollution",
+    "concrete walls",
+    "plastic bottles"
+   ],
+   "correctIndex": 1,
+   "back": "lichens for air pollution",
+   "explanation": "Lichens sensitive to pollution.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lichens can indicate air quality.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one community-based conservation method.",
+   "back": "local forest management by residents (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Restoring a degraded forest is called:",
+   "options": [
+    "salinisation",
+    "desertification",
+    "eutrophication",
+    "reforestation or restoration"
+   ],
+   "correctIndex": 3,
+   "back": "reforestation or restoration",
+   "explanation": "Restoration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Desertification is caused partly by overgrazing and drought.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is eutrophication?",
+   "back": "excess nutrients causing algal blooms and oxygen loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a threat to coral reefs?",
+   "options": [
+    "wind only",
+    "ocean warming",
+    "tides",
+    "sunlight"
+   ],
+   "correctIndex": 1,
+   "back": "ocean warming",
+   "explanation": "Bleaching.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coral bleaching is linked to warm water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason why conservation must be global.",
+   "back": "ecosystems and migratory species cross national borders.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of an in-situ conservation area?",
+   "options": [
+    "zoo cage",
+    "seed bank",
+    "national park",
+    "botanical museum"
+   ],
+   "correctIndex": 2,
+   "back": "national park",
+   "explanation": "In habitat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Overharvesting a species mainly threatens:",
+   "options": [
+    "rainfall",
+    "population survival",
+    "air pressure",
+    "soil pH"
+   ],
+   "correctIndex": 1,
+   "back": "population survival",
+   "explanation": "Overuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a major threat to tropical rainforests?",
+   "options": [
+    "sea level rise only",
+    "deforestation",
+    "volcanic eruption",
+    "hail"
+   ],
+   "correctIndex": 1,
+   "back": "deforestation",
+   "explanation": "Forest loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Restoring wetlands helps:",
+   "options": [
+    "drain water faster",
+    "increase desertification",
+    "reduce habitat",
+    "flood control and biodiversity"
+   ],
+   "correctIndex": 3,
+   "back": "flood control and biodiversity",
+   "explanation": "Wetlands.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Captive breeding can help recover endangered species.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pollution has no effect on wildlife.",
+   "back": "False",
+   "explanation": "It harms wildlife.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why genetic diversity matters for conservation.",
+   "back": "populations with variety can adapt to change and disease.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a biodiversity hotspot?",
+   "back": "a region rich in endemic species under threat.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a long-term conservation strategy?",
+   "options": [
+    "unregulated hunting",
+    "open dumping",
+    "education and community involvement",
+    "short-term clearing"
+   ],
+   "correctIndex": 2,
+   "back": "education and community involvement",
+   "explanation": "Long term.",
+   "difficulty": "medium"
+  }
+ ]
+}

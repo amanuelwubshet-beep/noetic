@@ -1,0 +1,499 @@
+{
+ "summary": "The fundamental principle of counting: if one choice has m ways and a second has n ways, together mn ways.",
+ "keyPoints": [
+  "Multiply counts of independent stages.",
+  "Tree diagrams organise outcomes."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The fundamental principle of counting: if one task can be done in m ways and a second in n ways, the two tasks together can be done in m × n ways. This extends to any number of stages."
+  },
+  {
+   "heading": "How to solve",
+   "body": "List the stages in order. Count the options at each stage. Multiply. If choices exclude each other, add instead of multiply."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A meal has 3 starters, 4 mains and 2 desserts: 3 × 4 × 2 = 24 possible meals."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Shirts (3) and trousers (4): outfits =",
+   "options": [
+    "7",
+    "12",
+    "8",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "12",
+   "explanation": "3×4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Three coins tossed: total outcomes =",
+   "options": [
+    "6",
+    "9",
+    "8",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "8",
+   "explanation": "2³.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A password of 2 letters (26 choices each) has:",
+   "options": [
+    "26",
+    "260",
+    "52",
+    "676 possibilities"
+   ],
+   "correctIndex": 3,
+   "back": "676 possibilities",
+   "explanation": "26².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choosing one of 5 dishes and one of 4 drinks gives:",
+   "options": [
+    "25",
+    "9",
+    "15",
+    "20 combinations"
+   ],
+   "correctIndex": 3,
+   "back": "20 combinations",
+   "explanation": "5×4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The multiplication principle applies to independent choices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The addition principle applies when choices are sequential.",
+   "back": "False",
+   "explanation": "Multiplication applies to sequential stages.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Stages done one after another multiply the number of ______.",
+   "back": "ways",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many 3-digit numbers have all digits odd?",
+   "back": "5×5×5 = 125.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Count the number of licence plates with 3 letters and 2 digits (26 letters, 10 digits).",
+   "back": "26³×10² = 1,757,600.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tree diagram?",
+   "back": "diagram showing outcomes of successive stages.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two dice: total outcomes:",
+   "options": [
+    "216",
+    "6",
+    "12",
+    "36"
+   ],
+   "correctIndex": 3,
+   "back": "36",
+   "explanation": "6×6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tree diagrams help avoid missing outcomes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Count outcomes for a 4-question test with 2 options each.",
+   "back": "16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A route has 3 roads then 2 bridges: total routes:",
+   "options": [
+    "12",
+    "9",
+    "5",
+    "6"
+   ],
+   "correctIndex": 3,
+   "back": "6",
+   "explanation": "3×2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The number of subsets of an n-set is 2ⁿ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the number of ways to choose a president and a secretary from 6 people (positions distinct).",
+   "back": "6×5 = 30.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outcome”?",
+   "options": [
+    "guess",
+    "result of an experiment",
+    "cause",
+    "assumption"
+   ],
+   "correctIndex": 1,
+   "back": "result of an experiment",
+   "explanation": "Outcome.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The multiplication principle needs independent stages.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many ways to arrange flags of 3 colours in a row using each once?",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Menu: 4 starters, 5 mains, 3 desserts. Meals:",
+   "options": [
+    "30",
+    "60",
+    "12",
+    "15"
+   ],
+   "correctIndex": 1,
+   "back": "60",
+   "explanation": "4×5×3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4-digit PIN with digits 0–9 (repetition allowed):",
+   "options": [
+    "5040",
+    "100",
+    "9000",
+    "10000"
+   ],
+   "correctIndex": 3,
+   "back": "10000",
+   "explanation": "10⁴.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4-digit PIN with distinct digits:",
+   "options": [
+    "5040",
+    "10000",
+    "9000",
+    "4000"
+   ],
+   "correctIndex": 0,
+   "back": "5040",
+   "explanation": "10·9·8·7.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ways to choose a captain and vice-captain from 9:",
+   "options": [
+    "36",
+    "72",
+    "81",
+    "18"
+   ],
+   "correctIndex": 1,
+   "back": "72",
+   "explanation": "9·8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repetition allowed increases counts compared to no repetition.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Addition principle is used for mutually exclusive choices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "When choices are mutually exclusive, we ______ the counts.",
+   "back": "add",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A shop offers 3 types of bread or 2 types of cake. Total choices?",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many 2-letter codes from A–Z with no repeats?",
+   "back": "26·25 = 650.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the addition principle?",
+   "back": "total choices when options are mutually exclusive.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two routes: 3 by bus, 4 by taxi. Total ways:",
+   "options": [
+    "1",
+    "4",
+    "12",
+    "7"
+   ],
+   "correctIndex": 3,
+   "back": "7",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Tree diagrams can be used for sequences of choices.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Number of outcomes in rolling a die then tossing a coin?",
+   "back": "12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Choosing a 3-person team from 5 students in order matters (positions):",
+   "options": [
+    "120",
+    "10",
+    "20",
+    "60"
+   ],
+   "correctIndex": 3,
+   "back": "60",
+   "explanation": "P(5,3).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The fundamental principle applies only to two stages.",
+   "back": "False",
+   "explanation": "It applies to any number of stages.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many 3-digit numbers less than 500 with digits 1–9?",
+   "back": "324 (first digit 1–4, others 1–9: 4×9×9).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stage”?",
+   "options": [
+    "a probability",
+    "a sample",
+    "a total",
+    "one step in a sequence of choices"
+   ],
+   "correctIndex": 3,
+   "back": "one step in a sequence of choices",
+   "explanation": "Stage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Counting principles give exact counts, not estimates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Count the number of outfits from 6 shirts and 2 jackets (jacket optional, so 3 options).",
+   "back": "18.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “multiplication principle”?",
+   "options": [
+    "sum of counts",
+    "average",
+    "difference",
+    "product of counts for independent stages"
+   ],
+   "correctIndex": 3,
+   "back": "product of counts for independent stages",
+   "explanation": "Multiplication.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Independent stages multiply.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Number of ways to seat 3 people in 3 chairs?",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of 5-letter words from {a,b}:",
+   "options": [
+    "32",
+    "10",
+    "5",
+    "25"
+   ],
+   "correctIndex": 0,
+   "back": "32",
+   "explanation": "2⁵.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "2⁵ = 32.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Passwords of length 3 using digits 0–9 and letters a–b.",
+   "back": "12³ = 1728.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sequence of choices?",
+   "back": "ordered series of decisions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Count of flags of 3 colours in 3 stripes with repetition allowed from 4 colours:",
+   "options": [
+    "12",
+    "81",
+    "64",
+    "24"
+   ],
+   "correctIndex": 2,
+   "back": "64",
+   "explanation": "4³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Counting arrangements uses the fundamental principle.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many paths on a grid with 2 moves right and 2 up? (use counting by choice)",
+   "back": "C(4,2)=6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a valid application?",
+   "options": [
+    "height estimate",
+    "weight measurement",
+    "sum of prices",
+    "counting license plates"
+   ],
+   "correctIndex": 3,
+   "back": "counting license plates",
+   "explanation": "Counting.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Counting can help compute probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

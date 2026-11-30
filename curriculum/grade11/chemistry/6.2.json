@@ -1,0 +1,550 @@
+{
+ "summary": "Alcohols contain –OH bonded to carbon; ethers contain C–O–C. Alcohols are named by replacing -e with -ol; they can be primary, secondary or tertiary, and are prepared by hydration of alkenes or reduction of carbonyls. Ethers are less polar and have lower boiling points than alcohols of similar mass.",
+ "keyPoints": [
+  "Alcohol: R–OH; classified primary (1°), secondary (2°), tertiary (3°).",
+  "Ethers: R–O–R′; prepared by dehydration of alcohols.",
+  "Alcohols form hydrogen bonds; ethers do not (self-association).",
+  "Oxidation: primary alcohol → aldehyde → carboxylic acid."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.2 covers alcohols and ethers: structure, classification of alcohols, naming, preparation, hydrogen bonding and typical reactions."
+  },
+  {
+   "heading": "Alcohols",
+   "body": "Alcohols contain –OH; primary, secondary and tertiary classes depend on the carbon bearing OH. Primary alcohols oxidise to aldehydes then acids."
+  },
+  {
+   "heading": "Ethers",
+   "body": "Ethers contain a C–O–C linkage and have lower boiling points than alcohols because they cannot hydrogen bond with themselves."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The functional group of an alcohol is:",
+   "options": [
+    "–CHO",
+    "–OH",
+    "–O–",
+    "–COOH"
+   ],
+   "correctIndex": 1,
+   "back": "–OH",
+   "explanation": "Hydroxyl.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The functional group of an ether is:",
+   "options": [
+    "–OH",
+    "–O– (C–O–C)",
+    "–CO–",
+    "–COOH"
+   ],
+   "correctIndex": 1,
+   "back": "–O– (C–O–C)",
+   "explanation": "Ether.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Methanol is the alcohol with:",
+   "options": [
+    "three carbons",
+    "one carbon",
+    "four carbons",
+    "two carbons"
+   ],
+   "correctIndex": 1,
+   "back": "one carbon",
+   "explanation": "Meth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanol has how many carbon atoms?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Eth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A primary alcohol has the OH group on a carbon bonded to:",
+   "options": [
+    "one other carbon",
+    "two carbons",
+    "none",
+    "three carbons"
+   ],
+   "correctIndex": 0,
+   "back": "one other carbon",
+   "explanation": "1°.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Tertiary alcohols have the OH on a carbon bonded to:",
+   "options": [
+    "three other carbons",
+    "one carbon",
+    "no carbon",
+    "two carbons"
+   ],
+   "correctIndex": 0,
+   "back": "three other carbons",
+   "explanation": "3°.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Primary alcohols oxidise to:",
+   "options": [
+    "esters only",
+    "ethers",
+    "aldehydes and then carboxylic acids",
+    "ketones only"
+   ],
+   "correctIndex": 2,
+   "back": "aldehydes and then carboxylic acids",
+   "explanation": "Oxidation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Tertiary alcohols are resistant to oxidation because:",
+   "options": [
+    "they are gases",
+    "they have OH groups",
+    "they are ionic",
+    "they have no hydrogen on the carbon bearing OH"
+   ],
+   "correctIndex": 3,
+   "back": "they have no hydrogen on the carbon bearing OH",
+   "explanation": "No C–H.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Alcohols have higher boiling points than alkanes of similar mass because:",
+   "options": [
+    "they form hydrogen bonds",
+    "they are metallic",
+    "they are gases",
+    "they are ionic"
+   ],
+   "correctIndex": 0,
+   "back": "they form hydrogen bonds",
+   "explanation": "H-bond.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Diethyl ether is:",
+   "options": [
+    "an alcohol",
+    "an ether with two ethyl groups",
+    "an ester",
+    "a carboxylic acid"
+   ],
+   "correctIndex": 1,
+   "back": "an ether with two ethyl groups",
+   "explanation": "C2H5–O–C2H5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethers have a C–O–C linkage.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alcohols are generally soluble in water for short chains.",
+   "back": "True",
+   "explanation": "H-bonds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethers can form hydrogen bonds with each other.",
+   "back": "False",
+   "explanation": "They cannot self-hydrogen bond.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Alcohols are named by replacing the -e of the alkane with ______.",
+   "back": "-ol",
+   "explanation": "Nomenclature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ethanol is prepared industrially by ______ of ethene.",
+   "back": "hydration",
+   "explanation": "Preparation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An ether is named using the ______ groups on each side.",
+   "back": "alkyl",
+   "explanation": "Nomenclature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name CH₃CH₂OH.",
+   "back": "ethanol.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why ethanol boils higher than ethane.",
+   "back": "ethanol forms hydrogen bonds; ethane has only weak London forces.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the equation for dehydration of ethanol to ethene.",
+   "back": "C₂H₅OH → C₂H₄ + H₂O (with acid catalyst at high temperature).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alcohol?",
+   "back": "a compound with –OH bonded to a saturated carbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ether?",
+   "back": "a compound with an oxygen between two alkyl groups.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a primary alcohol?",
+   "back": "an alcohol with the OH on a carbon bonded to one other carbon.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is isopropanol?",
+   "options": [
+    "butanol",
+    "propan-2-ol",
+    "propan-1-ol",
+    "ethanol"
+   ],
+   "correctIndex": 1,
+   "back": "propan-2-ol",
+   "explanation": "Secondary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydration of alkene”?",
+   "options": [
+    "removing water",
+    "burning fuel",
+    "adding oxygen to make ether",
+    "adding water across a double bond to make an alcohol"
+   ],
+   "correctIndex": 3,
+   "back": "adding water across a double bond to make an alcohol",
+   "explanation": "Preparation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Williamson ether synthesis”?",
+   "options": [
+    "hydration of ethene",
+    "reaction of alkoxide with alkyl halide",
+    "esterification",
+    "oxidation of ethanol"
+   ],
+   "correctIndex": 1,
+   "back": "reaction of alkoxide with alkyl halide",
+   "explanation": "Ether prep.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methanol is toxic.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which of these is a secondary alcohol?",
+   "options": [
+    "ethanol",
+    "propan-1-ol",
+    "propan-2-ol",
+    "methanol"
+   ],
+   "correctIndex": 2,
+   "back": "propan-2-ol",
+   "explanation": "Secondary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which alcohol is used as antiseptic?",
+   "back": "ethanol (or isopropanol) in disinfectants (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “solvent”?",
+   "options": [
+    "substance that is dissolved",
+    "gas",
+    "substance that dissolves others",
+    "catalyst"
+   ],
+   "correctIndex": 2,
+   "back": "substance that dissolves others",
+   "explanation": "Solvent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alcohols can act as weak acids.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the general formula of an alcohol?",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₊₁OH",
+    "CₙH₂ₙO",
+    "CₙH₂ₙ₋₂"
+   ],
+   "correctIndex": 1,
+   "back": "CₙH₂ₙ₊₁OH",
+   "explanation": "Saturated alcohol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the product of oxidising ethanol with dichromate?",
+   "back": "ethanal (ethanoic acid on further oxidation).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alkoxide?",
+   "back": "the conjugate base of an alcohol, RO⁻.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “denaturation” in alcohol use?",
+   "options": [
+    "making ester",
+    "forming acid",
+    "making ether",
+    "protein unfolding by alcohol"
+   ],
+   "correctIndex": 3,
+   "back": "protein unfolding by alcohol",
+   "explanation": "Disinfection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethers are generally less reactive than alcohols.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ether linkage”?",
+   "options": [
+    "N–H bond",
+    "C–O–C bond",
+    "O–H bond",
+    "C=O bond"
+   ],
+   "correctIndex": 1,
+   "back": "C–O–C bond",
+   "explanation": "Linkage.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of diethyl ether.",
+   "back": "as an anaesthetic or solvent (historical or lab use).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “IUPAC name for CH₃OCH₃”?",
+   "options": [
+    "propanol",
+    "propanone",
+    "methoxymethane",
+    "ethanol"
+   ],
+   "correctIndex": 2,
+   "back": "methoxymethane",
+   "explanation": "Ether.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glycerol contains three hydroxyl groups.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the boiling point order for these: ethane, ethanol, dimethyl ether?",
+   "options": [
+    "ethanol > dimethyl ether > ethane",
+    "dimethyl ether > ethanol > ethane",
+    "ethane > ethanol > dimethyl ether",
+    "ethanol > ethane > dimethyl ether"
+   ],
+   "correctIndex": 0,
+   "back": "ethanol > dimethyl ether > ethane",
+   "explanation": "H-bonds, then dipoles.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “alcohol group position”?",
+   "options": [
+    "colour of group",
+    "charge on carbon",
+    "where OH is attached on the carbon chain",
+    "size of molecule"
+   ],
+   "correctIndex": 2,
+   "back": "where OH is attached on the carbon chain",
+   "explanation": "Position.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alcohols are neutral in pH.",
+   "back": "False",
+   "explanation": "Most are neutral but react as weak acids; pH depends on solution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are alcohols used as fuels?",
+   "back": "they burn with high energy release.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alcohol is tertiary?",
+   "options": [
+    "propan-2-ol",
+    "ethanol",
+    "2-methylpropan-2-ol",
+    "propan-1-ol"
+   ],
+   "correctIndex": 2,
+   "back": "2-methylpropan-2-ol",
+   "explanation": "Tertiary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound has the formula CH₃OCH₃?",
+   "options": [
+    "ethanol",
+    "dimethyl ether",
+    "propanol",
+    "methanol"
+   ],
+   "correctIndex": 1,
+   "back": "dimethyl ether",
+   "explanation": "Ether.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which alcohol is used as a fuel additive?",
+   "options": [
+    "ethanol",
+    "ethane",
+    "propene",
+    "methane"
+   ],
+   "correctIndex": 0,
+   "back": "ethanol",
+   "explanation": "Biofuel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reagent oxidises primary alcohols to carboxylic acids?",
+   "options": [
+    "acidified potassium dichromate",
+    "water",
+    "nitrogen",
+    "sodium chloride"
+   ],
+   "correctIndex": 0,
+   "back": "acidified potassium dichromate",
+   "explanation": "Oxidant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ethanol mixes with water in all proportions.",
+   "back": "True",
+   "explanation": "Miscible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Methanol boils at a higher temperature than ethanol.",
+   "back": "False",
+   "explanation": "Ethanol has higher boiling point.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name CH₃CH₂OCH₂CH₃.",
+   "back": "diethyl ether.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

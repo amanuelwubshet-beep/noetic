@@ -1,0 +1,499 @@
+{
+ "summary": "An event is a subset of the sample space. Operations: union (A or B), intersection (A and B), complement (not A). Mutually exclusive events have empty intersection.",
+ "keyPoints": [
+  "A∪B: or; A∩B: and; A′: not A.",
+  "Mutually exclusive: A∩B = ∅."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The union A ∪ B contains outcomes in A or B. The intersection A ∩ B contains outcomes in both. The complement A′ contains outcomes not in A. Mutually exclusive events have A ∩ B = ∅."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Write each event as a set, then apply union, intersection or complement. Check that every outcome of S falls in exactly the right sets."
+  },
+  {
+   "heading": "Worked example",
+   "body": "With S = {1, ..., 6}, A = {2, 4, 6} and B = {4, 5, 6}: A ∪ B = {2, 4, 5, 6}, A ∩ B = {4, 6}, A′ = {1, 3, 5}."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A∪B means:",
+   "options": [
+    "A only",
+    "A or B (or both)",
+    "not A",
+    "A and B only"
+   ],
+   "correctIndex": 1,
+   "back": "A or B (or both)",
+   "explanation": "Union.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A∩B means:",
+   "options": [
+    "A and B",
+    "not A",
+    "A or B",
+    "A only"
+   ],
+   "correctIndex": 0,
+   "back": "A and B",
+   "explanation": "Intersection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mutually exclusive events cannot:",
+   "options": [
+    "both be certain",
+    "be complements",
+    "occur separately",
+    "occur together"
+   ],
+   "correctIndex": 3,
+   "back": "occur together",
+   "explanation": "Disjoint.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For a die, A = even, B = {1,2}. A∩B equals:",
+   "options": [
+    "∅",
+    "{2}",
+    "{1,2}",
+    "{2,4,6}"
+   ],
+   "correctIndex": 1,
+   "back": "{2}",
+   "explanation": "Common.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The complement of an event contains outcomes not in the event.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Events A and A′ are mutually exclusive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The union of A and A′ equals the ______.",
+   "back": "sample space",
+   "explanation": "Property.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe A∪B for A={1,2} and B={2,3}.",
+   "back": "{1,2,3}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe A∩B for A={1,2} and B={2,3}.",
+   "back": "{2}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the complement of A?",
+   "back": "the event that A does not occur.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “impossible event”?",
+   "options": [
+    "subset with one element",
+    "certain event",
+    "sample space",
+    "empty set"
+   ],
+   "correctIndex": 3,
+   "back": "empty set",
+   "explanation": "Empty.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two events are independent if one does not affect the other.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given S={1..6}, A={1,3,5}, find A′.",
+   "back": "{2,4,6}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exhaustive events”?",
+   "options": [
+    "events that are impossible",
+    "events covering the whole sample space",
+    "events with one outcome",
+    "events with no outcomes"
+   ],
+   "correctIndex": 1,
+   "back": "events covering the whole sample space",
+   "explanation": "Exhaustive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mutually exclusive and exhaustive events can partition the sample space.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Are {1,2} and {3,4} mutually exclusive?",
+   "back": "yes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(A∪B)′ equals:",
+   "options": [
+    "A ∩ B",
+    "A ∪ B",
+    "A′ ∩ B′",
+    "A′ ∪ B′"
+   ],
+   "correctIndex": 2,
+   "back": "A′ ∩ B′",
+   "explanation": "De Morgan.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "De Morgan’s laws hold for events.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is n(A∪B) if n(A)=5, n(B)=4, n(A∩B)=2?",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “inclusion–exclusion”?",
+   "options": [
+    "count by dividing",
+    "count union by adding and subtracting intersection",
+    "count by multiplying",
+    "count by ignoring"
+   ],
+   "correctIndex": 1,
+   "back": "count union by adding and subtracting intersection",
+   "explanation": "I–E.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "n(A∪B) = n(A) + n(B) − n(A∩B).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find n(A∪B) when n(A)=10, n(B)=8, disjoint.",
+   "back": "18.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A = {1,2,3} and B = {3,4}, then A∪B =",
+   "options": [
+    "{1,2}",
+    "{3}",
+    "{1,2,3,4}",
+    "{1,2,4}"
+   ],
+   "correctIndex": 2,
+   "back": "{1,2,3,4}",
+   "explanation": "Union.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If A = {1,2,3} and B = {3,4}, then A∩B =",
+   "options": [
+    "{3}",
+    "∅",
+    "{1,2,4}",
+    "{1,2,3,4}"
+   ],
+   "correctIndex": 0,
+   "back": "{3}",
+   "explanation": "Intersection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For S={1..6}, A={1,2}, A′ equals:",
+   "options": [
+    "∅",
+    "{3,4,5,6}",
+    "{1..6}",
+    "{1,2}"
+   ],
+   "correctIndex": 1,
+   "back": "{3,4,5,6}",
+   "explanation": "Complement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Disjoint events have intersection:",
+   "options": [
+    "∅",
+    "B",
+    "S",
+    "A"
+   ],
+   "correctIndex": 0,
+   "back": "∅",
+   "explanation": "Empty.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The union of A and its complement is S.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A∩A′ = ∅.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A∩B for A={a,b,c}, B={b,d}.",
+   "back": "{b}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A∪B for A={x}, B={y}.",
+   "back": "{x,y}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a disjoint pair?",
+   "back": "events with no common outcomes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exhaustive”?",
+   "options": [
+    "one outcome only",
+    "intersection empty",
+    "complement empty",
+    "union equals sample space"
+   ],
+   "correctIndex": 3,
+   "back": "union equals sample space",
+   "explanation": "Exhaustive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A partition covers S without overlaps.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "For S={1..10}, A = multiples of 2, find A′.",
+   "back": "{1,3,5,7,9}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which set is the intersection of evens and multiples of 3 in 1–12?",
+   "options": [
+    "{3,9}",
+    "{2,4}",
+    "{6,12}",
+    "{1,5}"
+   ],
+   "correctIndex": 2,
+   "back": "{6,12}",
+   "explanation": "Multiples of 6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "(A∩B)′ = A′∪B′.",
+   "back": "True",
+   "explanation": "De Morgan.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "For A={1,2}, B={2,3}, S={1,2,3,4}, find (A∪B)′.",
+   "back": "{4}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “event equality”?",
+   "options": [
+    "same name",
+    "same outcome set",
+    "same probability only",
+    "same size only"
+   ],
+   "correctIndex": 1,
+   "back": "same outcome set",
+   "explanation": "Equal events.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A∪B = B∪A.",
+   "back": "True",
+   "explanation": "Commutative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the event “A but not B”.",
+   "back": "A∩B′.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “difference A − B”?",
+   "options": [
+    "elements in A not in B",
+    "elements in both",
+    "elements in B not in A",
+    "all elements"
+   ],
+   "correctIndex": 0,
+   "back": "elements in A not in B",
+   "explanation": "Difference.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A − B = A ∩ B′.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A − B for A={1,2,3}, B={2}.",
+   "back": "{1,3}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "n(S) for S = {1,...,10}:",
+   "options": [
+    "5",
+    "100",
+    "10",
+    "9"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Events can be combined using set operations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find A′ if S={a,b,c,d} and A={a}.",
+   "back": "{b,c,d}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exclusive or”?",
+   "options": [
+    "in both",
+    "in neither",
+    "in exactly one of A or B",
+    "in union"
+   ],
+   "correctIndex": 2,
+   "back": "in exactly one of A or B",
+   "explanation": "XOR.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mutually exclusive events cannot both occur.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the symmetric difference of {1,2} and {2,3}.",
+   "back": "{1,3}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the empty set?",
+   "back": "the set with no elements.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

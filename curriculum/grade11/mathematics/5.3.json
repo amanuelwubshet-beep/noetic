@@ -1,0 +1,514 @@
+{
+ "summary": "The dot product a·b = |a||b|cos θ = a₁b₁ + a₂b₂ gives a scalar; a·b = 0 iff perpendicular. The cross product in 3D (a × b) is a vector perpendicular to both with magnitude |a||b| sin θ.",
+ "keyPoints": [
+  "Dot product scalar; perpendicular when zero.",
+  "Cross product vector; magnitude |a||b| sin θ.",
+  "a × b = (a₂b₃−a₃b₂, a₃b₁−a₁b₃, a₁b₂−a₂b₁)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The dot product a · b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ gives a scalar. The cross product a × b in three dimensions is a vector perpendicular to both a and b, with magnitude |a||b| sin θ, found by the determinant of the matrix with rows i, j, k and the components."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Dot product: multiply matching components and add; zero means perpendicular. Cross product: compute the 3 × 3 determinant with the first row i, j, k. Its magnitude gives the area of the parallelogram formed by the vectors."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For a = (1, 2, 0) and b = (0, 1, 3): a × b = (2·3 − 0·1, 0·0 − 1·3, 1·1 − 2·0) = (6, −3, 1). Its magnitude is √46."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "(1,2)·(3,4) equals:",
+   "options": [
+    "11",
+    "7",
+    "10",
+    "14"
+   ],
+   "correctIndex": 0,
+   "back": "11",
+   "explanation": "3+8.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(2,0)·(0,5) equals:",
+   "options": [
+    "10",
+    "2",
+    "0",
+    "5"
+   ],
+   "correctIndex": 2,
+   "back": "0",
+   "explanation": "Perpendicular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle between (1,0) and (1,1) is:",
+   "options": [
+    "45°",
+    "30°",
+    "90°",
+    "60°"
+   ],
+   "correctIndex": 0,
+   "back": "45°",
+   "explanation": "cos θ = 1/√2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "i × j equals:",
+   "options": [
+    "k",
+    "i",
+    "0",
+    "j"
+   ],
+   "correctIndex": 0,
+   "back": "k",
+   "explanation": "Right-hand rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "j × i equals:",
+   "options": [
+    "0",
+    "−k",
+    "i",
+    "k"
+   ],
+   "correctIndex": 1,
+   "back": "−k",
+   "explanation": "Anticommutative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product of two vectors is a vector.",
+   "back": "False",
+   "explanation": "It is a scalar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cross product is anticommutative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Two vectors are perpendicular when their dot product equals ______.",
+   "back": "0",
+   "explanation": "Condition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute (1,−2,3)·(4,0,1).",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the angle between (1,1,0) and (1,0,0).",
+   "back": "45°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the dot product?",
+   "back": "sum of products of corresponding components.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(1,2,3)×(4,5,6) first component equals:",
+   "options": [
+    "12",
+    "−2",
+    "3",
+    "−3"
+   ],
+   "correctIndex": 3,
+   "back": "−3",
+   "explanation": "2·6−3·5=−3.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "a × a = 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the magnitude of (1,0,0)×(0,1,0).",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a·b = 0 and both nonzero, then:",
+   "options": [
+    "a ⟂ b",
+    "a ∥ b",
+    "a = 0",
+    "a = b"
+   ],
+   "correctIndex": 0,
+   "back": "a ⟂ b",
+   "explanation": "Perpendicular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cross product exists only in 3D.",
+   "back": "True",
+   "explanation": "Yes (for vector cross product).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a unit vector perpendicular to (1,0,0) and (0,1,0).",
+   "back": "(0,0,1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Projection of a onto b is:",
+   "options": [
+    "a·b",
+    "(a·b/|b|²) b",
+    "|a|",
+    "(a·b)b"
+   ],
+   "correctIndex": 1,
+   "back": "(a·b/|b|²) b",
+   "explanation": "Projection formula.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product is commutative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute |a × b| for a=(1,2,0), b=(3,4,0).",
+   "back": "2 (a × b = (0,0,−2)).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the dot product of (2,3) with itself?",
+   "options": [
+    "5",
+    "9",
+    "4",
+    "13"
+   ],
+   "correctIndex": 3,
+   "back": "13",
+   "explanation": "4+9.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cross product of two parallel vectors is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the work W = F·d for F=(3,4), d=(2,0).",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(1,1,1)·(1,−1,0) equals:",
+   "options": [
+    "1",
+    "2",
+    "−2",
+    "0"
+   ],
+   "correctIndex": 3,
+   "back": "0",
+   "explanation": "1−1+0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product can be negative.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the scalar projection of (3,4) on (1,0).",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "(2,3)·(4,−1) equals:",
+   "options": [
+    "11",
+    "−5",
+    "14",
+    "5"
+   ],
+   "correctIndex": 3,
+   "back": "5",
+   "explanation": "8−3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "(1,2,3)·(1,0,−1) equals:",
+   "options": [
+    "0",
+    "4",
+    "2",
+    "−2"
+   ],
+   "correctIndex": 3,
+   "back": "−2",
+   "explanation": "1+0−3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Angle between (1,0) and (0,1) is:",
+   "options": [
+    "0°",
+    "90°",
+    "180°",
+    "45°"
+   ],
+   "correctIndex": 1,
+   "back": "90°",
+   "explanation": "Perpendicular.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "(3,4)·(−4,3) = 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The dot product of a vector with itself is the square of its magnitude.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the cosine of the angle between (1,1) and (1,−1).",
+   "back": "0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "j × k equals:",
+   "options": [
+    "i",
+    "k",
+    "j",
+    "−i"
+   ],
+   "correctIndex": 0,
+   "back": "i",
+   "explanation": "Right-hand rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "k × i equals:",
+   "options": [
+    "−j",
+    "k",
+    "j",
+    "i"
+   ],
+   "correctIndex": 2,
+   "back": "j",
+   "explanation": "Cyclic.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "i × i = 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute (1,0,0) × (0,0,1).",
+   "back": "(0,−1,0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "|a·b| is at most:",
+   "options": [
+    "|a|−|b|",
+    "|a||b|",
+    "0",
+    "|a|+|b|"
+   ],
+   "correctIndex": 1,
+   "back": "|a||b|",
+   "explanation": "Cauchy-Schwarz.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cross product of a and b is perpendicular to both.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find a·b if |a|=3, |b|=4, angle 60°.",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the scalar product of (1,2) and (3,0)?",
+   "options": [
+    "6",
+    "0",
+    "5",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "3+0.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Dot product of perpendicular vectors is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute (2,−1,3)·(0,4,1).",
+   "back": "−4+3 = −1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The angle between two vectors with dot product |a||b| is:",
+   "options": [
+    "180°",
+    "45°",
+    "90°",
+    "0°"
+   ],
+   "correctIndex": 3,
+   "back": "0°",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cross product of two vectors in 2D is a scalar (z-component).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find (1,2)×(3,4) in 2D as a scalar (ad − bc).",
+   "back": "4 − 6 = −2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vector is perpendicular to (1,2) in 2D?",
+   "options": [
+    "(2,1)",
+    "(1,2)",
+    "(−1,−2)",
+    "(2,−1)"
+   ],
+   "correctIndex": 3,
+   "back": "(2,−1)",
+   "explanation": "Dot zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In 3D, the cross product of (1,0,0) and (1,0,0) is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the value of t so that (1,t)·(2,3) = 0.",
+   "back": "t = −2/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “orthogonal vectors”?",
+   "options": [
+    "equal vectors",
+    "vectors at 90°",
+    "parallel vectors",
+    "opposite vectors"
+   ],
+   "correctIndex": 1,
+   "back": "vectors at 90°",
+   "explanation": "Orthogonal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The cross product gives a vector normal to a plane.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

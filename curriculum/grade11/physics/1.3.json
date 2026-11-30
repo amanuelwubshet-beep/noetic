@@ -1,0 +1,529 @@
+{
+ "summary": "Physics knowledge is made through observation, experiment, measurement and theory, checked again and again. Section 1.3 explains how physics knowledge is made.",
+ "keyPoints": [
+  "Physics knowledge grows through observation, hypothesis, experiment and theory.",
+  "Experiments must be repeatable.",
+  "Theories are revised when new evidence appears."
+ ],
+ "details": [
+  {
+   "heading": "How physics knowledge is made",
+   "body": "Physics knowledge is built through a cycle of observation, hypothesis, prediction, experiment and revision. A physicist observes a pattern, for example that objects fall at the same rate regardless of mass when air resistance is negligible. The physicist proposes a hypothesis or model that explains the pattern. The model makes predictions that can be tested. If the experiment agrees, confidence in the model grows. If not, the model is revised or replaced.\n\nThis cycle is the heart of the scientific method. It explains why physics is trusted: its claims are always open to test."
+  },
+  {
+   "heading": "Models, laws and theories",
+   "body": "In physics, a model is a simplified description of a system, such as treating a car as a point mass. A law is a concise statement of a repeated pattern, such as Newton’s second law, F = ma. A theory is a broader framework that explains many laws and predicts new phenomena, such as the theory of electromagnetism.\n\nStudents often confuse these words. A law describes what happens, a theory explains why it happens, and a model is a tool used to make the explanation concrete."
+  },
+  {
+   "heading": "Measurement and units",
+   "body": "Physics depends on measurement. Each measurement needs a unit and an uncertainty. The International System of Units (SI) defines base quantities such as length in metres, mass in kilograms and time in seconds. Derived quantities such as speed in metres per second are built from base units.\n\nAccuracy describes how close a measurement is to the true value. Precision describes how repeatable it is. A good experiment has both, and the report should give the uncertainty so that others can judge the result."
+  },
+  {
+   "heading": "Worked example: measuring the period of a pendulum",
+   "body": "A student times 10 complete swings of a pendulum and obtains 20.4 s. The period is T = 20.4 / 10 = 2.04 s. To estimate uncertainty, the student repeats the measurement three times and obtains 20.2 s, 20.5 s and 20.4 s. The mean is 20.37 s and the spread is about ±0.15 s for ten swings, so the period is about 2.04 ± 0.02 s. Timing ten swings reduces the error caused by reaction time, which is an example of how method choice improves precision."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "A common mistake is to write a result without a unit. Another is to treat a model as reality. A model is useful only within the conditions where it works. For example, Newtonian mechanics works well for everyday speeds but needs relativity at speeds near that of light. Students should always state the assumptions of a model."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The first step of scientific method is usually:",
+   "options": [
+    "observation",
+    "conclusion",
+    "publication",
+    "application"
+   ],
+   "correctIndex": 0,
+   "back": "observation",
+   "explanation": "Observation starts inquiry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A hypothesis is:",
+   "options": [
+    "a final proof",
+    "a testable explanation",
+    "a rule of grammar",
+    "a random guess with no test"
+   ],
+   "correctIndex": 1,
+   "back": "a testable explanation",
+   "explanation": "Hypotheses are testable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An experiment should be:",
+   "options": [
+    "unmeasured",
+    "repeatable",
+    "kept secret",
+    "done only once"
+   ],
+   "correctIndex": 1,
+   "back": "repeatable",
+   "explanation": "Repeatability builds trust.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A theory in physics is:",
+   "options": [
+    "a poem",
+    "a law of cooking",
+    "a well-tested explanation of many observations",
+    "a single guess"
+   ],
+   "correctIndex": 2,
+   "back": "a well-tested explanation of many observations",
+   "explanation": "Theories explain many facts.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "When new evidence conflicts with a theory, the theory:",
+   "options": [
+    "may be revised",
+    "is always right",
+    "is ignored forever",
+    "must be hidden"
+   ],
+   "correctIndex": 0,
+   "back": "may be revised",
+   "explanation": "Theories change with evidence.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Measurement in physics requires:",
+   "options": [
+    "opinions",
+    "colours",
+    "random words",
+    "standard units"
+   ],
+   "correctIndex": 3,
+   "back": "standard units",
+   "explanation": "Units allow comparison.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of observation?",
+   "options": [
+    "deciding the answer first",
+    "guessing the cause",
+    "ignoring the ball",
+    "noticing a ball falls to the ground"
+   ],
+   "correctIndex": 3,
+   "back": "noticing a ball falls to the ground",
+   "explanation": "Observation is noticing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics knowledge can change over time.",
+   "back": "True",
+   "explanation": "New evidence revises knowledge.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A hypothesis needs no testing.",
+   "back": "False",
+   "explanation": "Hypotheses must be testable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repeated experiments help confirm results.",
+   "back": "True",
+   "explanation": "Repeatability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A testable explanation is called a ______.",
+   "back": "hypothesis",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Experiments should give ______ results when repeated.",
+   "back": "consistent",
+   "explanation": "Repeatability.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the steps of the scientific method.",
+   "back": "observation, hypothesis, experiment, analysis, conclusion (valid order).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do physicists use units?",
+   "back": "to measure quantities consistently and compare results.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an experiment?",
+   "back": "a controlled test of a hypothesis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a theory?",
+   "back": "a well-tested explanation of observations.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “data”?",
+   "options": [
+    "a poem",
+    "recorded measurements or observations",
+    "a recipe",
+    "a painting"
+   ],
+   "correctIndex": 1,
+   "back": "recorded measurements or observations",
+   "explanation": "Data are recorded measurements.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Why are control variables kept constant?",
+   "options": [
+    "to make a fair test",
+    "to confuse results",
+    "to avoid measuring",
+    "to hide errors"
+   ],
+   "correctIndex": 0,
+   "back": "to make a fair test",
+   "explanation": "Fair tests change one variable.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Conclusions should be based on evidence.",
+   "back": "True",
+   "explanation": "Evidence supports conclusions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A single experiment proves a theory forever.",
+   "back": "False",
+   "explanation": "Theories need repeated evidence.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a fair test important?",
+   "back": "so that only the tested variable affects the result.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “variable”?",
+   "options": [
+    "a word",
+    "a colour",
+    "a fixed number only",
+    "a quantity that can change in an experiment"
+   ],
+   "correctIndex": 3,
+   "back": "a quantity that can change in an experiment",
+   "explanation": "Variables change.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an independent variable?",
+   "back": "the variable the experimenter changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dependent variable?",
+   "back": "the variable that is measured and may change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measures the length of a table?",
+   "options": [
+    "metre rule",
+    "thermometer",
+    "stopwatch",
+    "balance"
+   ],
+   "correctIndex": 0,
+   "back": "metre rule",
+   "explanation": "A metre rule measures length.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measures time?",
+   "options": [
+    "balance",
+    "voltmeter",
+    "stopwatch",
+    "ruler"
+   ],
+   "correctIndex": 2,
+   "back": "stopwatch",
+   "explanation": "A stopwatch measures time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Accuracy and precision mean the same thing.",
+   "back": "False",
+   "explanation": "They differ: accuracy is closeness to true value, precision is repeatability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between accuracy and precision?",
+   "back": "accuracy = closeness to the true value; precision = closeness of repeated readings.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an error in measurement?",
+   "back": "the difference between a measured value and the true value.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A good theory should:",
+   "options": [
+    "ignore data",
+    "avoid predictions",
+    "be impossible to test",
+    "make testable predictions"
+   ],
+   "correctIndex": 3,
+   "back": "make testable predictions",
+   "explanation": "Predictions are tested.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Science advances through debate and evidence.",
+   "back": "True",
+   "explanation": "Science progresses this way.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Measurements should be checked for ______ to improve reliability.",
+   "back": "errors",
+   "explanation": "Error checking.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a physics theory.",
+   "back": "Newton’s theory of gravitation or kinetic theory of gases (any valid example).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a key feature of good experimental design?",
+   "options": [
+    "no conclusion",
+    "a clearly stated hypothesis",
+    "no measurement",
+    "no plan"
+   ],
+   "correctIndex": 1,
+   "back": "a clearly stated hypothesis",
+   "explanation": "Design begins with a hypothesis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Observation alone is enough to prove a law.",
+   "back": "False",
+   "explanation": "Experiments and theory are also needed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a prediction?",
+   "back": "a statement of what will happen if a hypothesis is true.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evidence”?",
+   "options": [
+    "a feeling",
+    "a guess",
+    "information that supports or refutes an idea",
+    "a rumour"
+   ],
+   "correctIndex": 2,
+   "back": "information that supports or refutes an idea",
+   "explanation": "Evidence supports ideas.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a theory differ from a law?",
+   "back": "a theory explains why; a law describes what happens in a regular pattern (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is calibration?",
+   "back": "adjusting an instrument so its readings are correct.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “replication”?",
+   "options": [
+    "repeating an experiment to check results",
+    "hiding the method",
+    "stopping early",
+    "changing the question"
+   ],
+   "correctIndex": 0,
+   "back": "repeating an experiment to check results",
+   "explanation": "Replication checks results.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Physics uses both experiments and mathematics.",
+   "back": "True",
+   "explanation": "Both are central.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A scientist finds results that do not match a prediction. The best next step is:",
+   "options": [
+    "stop all work",
+    "delete the data",
+    "ignore the results",
+    "check the experiment and revise the idea if needed"
+   ],
+   "correctIndex": 3,
+   "back": "check the experiment and revise the idea if needed",
+   "explanation": "Scientists revise ideas.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which step comes after forming a hypothesis?",
+   "options": [
+    "throwing away the idea",
+    "stopping research",
+    "publishing without testing",
+    "designing an experiment to test it"
+   ],
+   "correctIndex": 3,
+   "back": "designing an experiment to test it",
+   "explanation": "Hypotheses are tested.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A controlled experiment compares:",
+   "options": [
+    "guesses",
+    "a test group with a control group",
+    "only one result",
+    "no result"
+   ],
+   "correctIndex": 1,
+   "back": "a test group with a control group",
+   "explanation": "Controls give comparison.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Why are results recorded in tables?",
+   "options": [
+    "to organise data for analysis",
+    "to decorate",
+    "to hide data",
+    "to avoid analysis"
+   ],
+   "correctIndex": 0,
+   "back": "to organise data for analysis",
+   "explanation": "Tables organise data.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a source of error in measurement?",
+   "options": [
+    "no instrument",
+    "perfect reading",
+    "a parallax error when reading a scale",
+    "no units"
+   ],
+   "correctIndex": 2,
+   "back": "a parallax error when reading a scale",
+   "explanation": "Parallax causes error.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A good scientist checks data for mistakes.",
+   "back": "True",
+   "explanation": "Checking is part of the method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A theory can be rejected if predictions fail.",
+   "back": "True",
+   "explanation": "Failed predictions challenge theories.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Results should be ______ so that the method can be checked.",
+   "back": "recorded",
+   "explanation": "Documentation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a conclusion in an experiment?",
+   "back": "a statement of what the results show about the hypothesis.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

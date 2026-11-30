@@ -49,12 +49,12 @@ export function Banner({
     <div
       role={tone === 'error' ? 'alert' : 'status'}
       className={cn(
-        'flex items-start gap-3 rounded-xl border px-4 py-3 text-sm',
+        'flex items-start gap-2 rounded-xl border px-4 py-3 text-sm',
         t.ring,
         className,
       )}
     >
-      <span className={cn('mt-0.5 shrink-0', t.text)}>{t.icon}</span>
+      <span className={cn('mt-1 shrink-0', t.text)}>{t.icon}</span>
       <div className="min-w-0 flex-1">
         {title && <div className={cn('font-semibold', t.text)}>{title}</div>}
         {children && (
@@ -88,9 +88,9 @@ export function EmptyState({
 }) {
   return (
     <div className="flex flex-col items-center justify-center rounded-2xl px-6 py-16 text-center">
-      <div className="mb-5 text-ink-faint">{icon}</div>
+      <div className="mb-4 text-ink-faint">{icon}</div>
       <h3 className="text-lg font-semibold text-ink dark:text-ink-dark">{title}</h3>
-      <p className="mt-1.5 max-w-sm text-sm text-ink-muted dark:text-ink-dark-muted">{description}</p>
+      <p className="mt-1 max-w-sm text-sm text-ink-muted dark:text-ink-dark-muted">{description}</p>
       {action && <div className="mt-6">{action}</div>}
     </div>
   )

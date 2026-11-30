@@ -1,0 +1,543 @@
+{
+ "summary": "Homeostasis keeps internal conditions stable. Thermoregulation controls body temperature; osmoregulation controls water and salt balance; blood sugar regulation uses insulin and glucagon. Negative feedback restores normal levels.",
+ "keyPoints": [
+  "Homeostasis: stable internal conditions.",
+  "Negative feedback reverses changes.",
+  "Thermoregulation: ectotherms and endotherms.",
+  "Insulin lowers blood glucose; glucagon raises it."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.6 explains homeostasis in animals: thermoregulation, osmoregulation and blood sugar regulation, all based on negative feedback."
+  },
+  {
+   "heading": "Temperature",
+   "body": "Endotherms generate heat; ectotherms use external heat. Sweating, shivering, vasodilation and vasoconstriction regulate body temperature."
+  },
+  {
+   "heading": "Glucose",
+   "body": "Insulin from the pancreas lowers blood glucose; glucagon raises it by promoting glycogen breakdown in the liver."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Homeostasis is:",
+   "options": [
+    "constant change",
+    "maintenance of stable internal conditions",
+    "fixed size",
+    "random variation"
+   ],
+   "correctIndex": 1,
+   "back": "maintenance of stable internal conditions",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Negative feedback:",
+   "options": [
+    "ignores the change",
+    "increases the change",
+    "reverses a change in a variable",
+    "causes death"
+   ],
+   "correctIndex": 2,
+   "back": "reverses a change in a variable",
+   "explanation": "Negative feedback.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An endotherm:",
+   "options": [
+    "generates its own body heat",
+    "relies on sunlight",
+    "has no temperature",
+    "is always cold"
+   ],
+   "correctIndex": 0,
+   "back": "generates its own body heat",
+   "explanation": "Endotherm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ectotherm:",
+   "options": [
+    "generates heat internally",
+    "relies on external heat sources",
+    "is always warm",
+    "has no heat"
+   ],
+   "correctIndex": 1,
+   "back": "relies on external heat sources",
+   "explanation": "Ectotherm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Insulin:",
+   "options": [
+    "lowers blood salt",
+    "lowers blood glucose",
+    "raises blood glucose",
+    "raises body temperature"
+   ],
+   "correctIndex": 1,
+   "back": "lowers blood glucose",
+   "explanation": "Insulin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Glucagon:",
+   "options": [
+    "raises blood glucose",
+    "lowers blood glucose",
+    "lowers temperature",
+    "controls water"
+   ],
+   "correctIndex": 0,
+   "back": "raises blood glucose",
+   "explanation": "Glucagon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Osmoregulation controls:",
+   "options": [
+    "blood pressure only",
+    "sugar only",
+    "temperature only",
+    "water and salt balance"
+   ],
+   "correctIndex": 3,
+   "back": "water and salt balance",
+   "explanation": "Osmoregulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sweating cools the body by:",
+   "options": [
+    "releasing gas only",
+    "evaporation of water",
+    "burning fat",
+    "absorbing light"
+   ],
+   "correctIndex": 1,
+   "back": "evaporation of water",
+   "explanation": "Cooling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Shivering produces:",
+   "options": [
+    "water",
+    "heat through muscle contraction",
+    "oxygen",
+    "cold"
+   ],
+   "correctIndex": 1,
+   "back": "heat through muscle contraction",
+   "explanation": "Heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The hypothalamus is:",
+   "options": [
+    "a bone",
+    "the brain centre for temperature control",
+    "a muscle",
+    "a blood vessel"
+   ],
+   "correctIndex": 1,
+   "back": "the brain centre for temperature control",
+   "explanation": "Thermoregulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Homeostasis is important for enzyme function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Positive feedback is the main method of homeostasis.",
+   "back": "False",
+   "explanation": "Negative feedback is the main method.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The kidney regulates water balance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The hormone that raises blood sugar is ______.",
+   "back": "glucagon",
+   "explanation": "Hormone.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The hormone that lowers blood sugar is ______.",
+   "back": "insulin",
+   "explanation": "Hormone.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Excretion of urine helps maintain ______ balance.",
+   "back": "water",
+   "explanation": "Osmoregulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how the body cools down after exercise.",
+   "back": "sweat evaporates, and blood vessels near the skin dilate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a negative feedback loop for blood glucose.",
+   "back": "high glucose triggers insulin, which lowers glucose; low glucose triggers glucagon.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is body temperature regulated?",
+   "back": "enzymes work best within a narrow temperature range.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is thermoregulation?",
+   "back": "regulation of body temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is osmoregulation?",
+   "back": "regulation of water and solute balance.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a set point?",
+   "back": "the value a control system tries to maintain.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which organ produces insulin?",
+   "options": [
+    "pancreas",
+    "liver only",
+    "kidney",
+    "stomach"
+   ],
+   "correctIndex": 0,
+   "back": "pancreas",
+   "explanation": "Islets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which organ stores glucose as glycogen?",
+   "options": [
+    "heart",
+    "liver",
+    "skin",
+    "lung"
+   ],
+   "correctIndex": 1,
+   "back": "liver",
+   "explanation": "Glycogen.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diabetes can result from insulin problems.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “type 1 diabetes”?",
+   "options": [
+    "excess insulin",
+    "excess glucagon",
+    "no pancreas at all",
+    "autoimmune loss of insulin production"
+   ],
+   "correctIndex": 3,
+   "back": "autoimmune loss of insulin production",
+   "explanation": "T1D.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one symptom of high blood glucose.",
+   "back": "frequent urination or thirst (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hypothalamus feedback”?",
+   "options": [
+    "signals that stop breathing",
+    "signals that digest food",
+    "signals that adjust body temperature",
+    "signals that control sleep only"
+   ],
+   "correctIndex": 2,
+   "back": "signals that adjust body temperature",
+   "explanation": "Feedback.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Antidiuretic hormone increases water reabsorption in kidneys.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vasodilation”?",
+   "options": [
+    "widening of blood vessels to lose heat",
+    "loss of blood",
+    "blood clotting",
+    "narrowing of vessels"
+   ],
+   "correctIndex": 0,
+   "back": "widening of blood vessels to lose heat",
+   "explanation": "Vasodilation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vasoconstriction”?",
+   "options": [
+    "blood clotting",
+    "widening of vessels",
+    "narrowing of blood vessels to conserve heat",
+    "loss of blood"
+   ],
+   "correctIndex": 2,
+   "back": "narrowing of blood vessels to conserve heat",
+   "explanation": "Vasoconstriction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Vasoconstriction reduces heat loss.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a fever occur?",
+   "back": "the hypothalamus raises the set point to fight infection.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hibernation” in homeostasis?",
+   "options": [
+    "loss of water",
+    "increased metabolism",
+    "raised temperature",
+    "lowered metabolism to save energy"
+   ],
+   "correctIndex": 3,
+   "back": "lowered metabolism to save energy",
+   "explanation": "Torpor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kidneys remove nitrogenous waste.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “osmolarity”?",
+   "options": [
+    "speed of blood",
+    "volume of blood",
+    "temperature of blood",
+    "concentration of solutes in a fluid"
+   ],
+   "correctIndex": 3,
+   "back": "concentration of solutes in a fluid",
+   "explanation": "Osmolarity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to urine volume when you drink a lot of water?",
+   "back": "urine volume increases to remove excess water.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “glycogenesis”?",
+   "options": [
+    "making glycogen from glucose",
+    "making fat",
+    "making protein",
+    "breaking glycogen"
+   ],
+   "correctIndex": 0,
+   "back": "making glycogen from glucose",
+   "explanation": "Glycogen.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adrenaline raises blood glucose during stress.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stress hormone”?",
+   "options": [
+    "glucagon only",
+    "adrenaline",
+    "thyroxine only",
+    "insulin"
+   ],
+   "correctIndex": 1,
+   "back": "adrenaline",
+   "explanation": "Stress.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why homeostasis requires many organs.",
+   "back": "several systems interact to sense and correct changes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a homeostatic control centre?",
+   "back": "a region such as the hypothalamus that detects and corrects changes.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “blood sugar regulation”?",
+   "options": [
+    "keeping blood red",
+    "keeping pH at seven only",
+    "keeping salt at zero",
+    "keeping glucose within a narrow range"
+   ],
+   "correctIndex": 3,
+   "back": "keeping glucose within a narrow range",
+   "explanation": "Glucose.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water loss from breathing contributes to osmoregulation needs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “thermoneutral zone”?",
+   "options": [
+    "temperature that kills",
+    "freezing point",
+    "range of temperature with low energy cost",
+    "fever temperature"
+   ],
+   "correctIndex": 2,
+   "back": "range of temperature with low energy cost",
+   "explanation": "Zone.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of thermoregulation in mammals.",
+   "back": "shivering or sweating (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The body’s main temperature sensors are in the:",
+   "options": [
+    "skin and hypothalamus",
+    "heart only",
+    "liver only",
+    "kidney only"
+   ],
+   "correctIndex": 0,
+   "back": "skin and hypothalamus",
+   "explanation": "Sensors.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hormone is released during fight-or-flight?",
+   "options": [
+    "glucagon",
+    "insulin",
+    "adrenaline",
+    "aldosterone only"
+   ],
+   "correctIndex": 2,
+   "back": "adrenaline",
+   "explanation": "Adrenaline.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Glycogen is stored mainly in the liver and muscles.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do camels tolerate high body temperature?",
+   "back": "it saves water by avoiding sweating.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

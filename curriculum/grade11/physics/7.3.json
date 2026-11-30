@@ -1,0 +1,540 @@
+{
+ "summary": "Nuclear radiation has beneficial uses in medicine (imaging, cancer treatment, sterilisation), agriculture (mutation breeding), industry (thickness gauges) and dating (carbon-14). Nuclear energy produces electricity but generates long-lived waste.",
+ "keyPoints": [
+  "Medical uses: imaging, radiotherapy, tracers.",
+  "Carbon-14 dating estimates the age of organic material.",
+  "Nuclear energy: benefits and hazardous waste.",
+  "Radiation safety depends on dose and time."
+ ],
+ "details": [
+  {
+   "heading": "Medical uses",
+   "body": "Radioactive isotopes are used in medicine as tracers and for treatment. Technetium-99m is used in imaging organs, because it emits gamma rays detectable outside the body. Radiotherapy uses radiation to damage cancer cells, targeting the tumour while limiting harm to healthy tissue."
+  },
+  {
+   "heading": "Industrial and agricultural uses",
+   "body": "Gamma rays are used to sterilise medical equipment and food, and to inspect welds and pipes for hidden flaws. Radioactive tracers help study leaks in pipelines and the uptake of fertilisers by plants. Carbon-14 dating determines the age of organic materials up to about 50 000 years old."
+  },
+  {
+   "heading": "Carbon dating example",
+   "body": "If a sample contains 25% of the original carbon-14, it has undergone two half-lives, since (½)² = 0.25. With a half-life of 5730 years, the sample is about 11 460 years old."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse the type of radiation with its use. Choose the radiation based on penetration, range and how it interacts with matter, not on whether it is dangerous."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Radiotherapy uses radiation to:",
+   "options": [
+    "generate sound",
+    "melt metal",
+    "destroy cancer cells",
+    "heat food"
+   ],
+   "correctIndex": 2,
+   "back": "destroy cancer cells",
+   "explanation": "Treatment.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Carbon-14 dating is used to:",
+   "options": [
+    "estimate the age of organic remains",
+    "date rocks made of gold",
+    "measure distances",
+    "measure sound"
+   ],
+   "correctIndex": 0,
+   "back": "estimate the age of organic remains",
+   "explanation": "C-14 method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A radioactive tracer is used to:",
+   "options": [
+    "make sound",
+    "generate electricity directly",
+    "follow a process in the body or a system",
+    "cool a room"
+   ],
+   "correctIndex": 2,
+   "back": "follow a process in the body or a system",
+   "explanation": "Tracing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Nuclear energy produces electricity mainly by:",
+   "options": [
+    "burning coal",
+    "solar cells",
+    "fission in a reactor",
+    "wind turbines"
+   ],
+   "correctIndex": 2,
+   "back": "fission in a reactor",
+   "explanation": "Fission.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A major hazard of nuclear energy is:",
+   "options": [
+    "excess sunlight",
+    "no waste",
+    "long-lived radioactive waste",
+    "clean air"
+   ],
+   "correctIndex": 2,
+   "back": "long-lived radioactive waste",
+   "explanation": "Waste.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Industrial thickness gauges use radiation because:",
+   "options": [
+    "it has no energy",
+    "radiation passes through materials and is partly absorbed",
+    "it is visible light",
+    "it is magnetic"
+   ],
+   "correctIndex": 1,
+   "back": "radiation passes through materials and is partly absorbed",
+   "explanation": "Absorption.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbon dating works for dead organic material.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation has no medical benefits.",
+   "back": "False",
+   "explanation": "It has many medical uses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear medicine can help diagnose diseases.",
+   "back": "True",
+   "explanation": "Imaging.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Radiotherapy uses ionising radiation to treat ______.",
+   "back": "cancer",
+   "explanation": "Medical use.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Carbon-14 has a half-life of about ______ years.",
+   "back": "5730",
+   "explanation": "Known value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why radioactive waste must be stored safely.",
+   "back": "it remains radioactive for long periods and can harm people and environment.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one benefit and one hazard of nuclear energy.",
+   "back": "benefit: large electricity output with low carbon; hazard: radioactive waste (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is radiotherapy?",
+   "back": "treating cancer with high-energy radiation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tracer?",
+   "back": "a radioactive isotope used to follow a process.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mutation breeding”?",
+   "options": [
+    "cutting trees",
+    "cloning animals",
+    "using radiation to create new crop varieties",
+    "building bridges"
+   ],
+   "correctIndex": 2,
+   "back": "using radiation to create new crop varieties",
+   "explanation": "Agriculture use.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Food can be preserved by irradiation.",
+   "back": "True",
+   "explanation": "Kills bacteria.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which field uses radiation to sterilise medical equipment?",
+   "options": [
+    "music",
+    "health care",
+    "sport",
+    "fashion"
+   ],
+   "correctIndex": 1,
+   "back": "health care",
+   "explanation": "Sterilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can carbon dating estimate age?",
+   "back": "by measuring remaining carbon-14 relative to its known half-life.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an advantage of nuclear medicine imaging?",
+   "options": [
+    "it cures all diseases",
+    "it can show how organs function",
+    "it uses sound only",
+    "it requires no patient contact"
+   ],
+   "correctIndex": 1,
+   "back": "it can show how organs function",
+   "explanation": "Functional imaging.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation exposure should be minimised.",
+   "back": "True",
+   "explanation": "Safety principle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear fission”?",
+   "options": [
+    "splitting of a heavy nucleus releasing energy",
+    "burning of wood",
+    "melting of metal",
+    "joining of light nuclei only"
+   ],
+   "correctIndex": 0,
+   "back": "splitting of a heavy nucleus releasing energy",
+   "explanation": "Fission.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fission?",
+   "back": "splitting a heavy nucleus into smaller parts.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dose”?",
+   "options": [
+    "temperature of a source",
+    "colour of a source",
+    "distance from a source only",
+    "amount of radiation absorbed"
+   ],
+   "correctIndex": 3,
+   "back": "amount of radiation absorbed",
+   "explanation": "Dose.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Smoke detectors can use radioactive americium.",
+   "back": "True",
+   "explanation": "Ionisation detectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason carbon dating is limited to a few tens of thousands of years.",
+   "back": "carbon-14 decays too much to measure reliably after that time.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which uses are based on penetration of gamma rays?",
+   "options": [
+    "lighting",
+    "radio broadcasting",
+    "heating",
+    "radiography of metal welds"
+   ],
+   "correctIndex": 3,
+   "back": "radiography of metal welds",
+   "explanation": "Penetrating.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear power plants produce no radioactive waste.",
+   "back": "False",
+   "explanation": "They produce waste.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “imaging”?",
+   "options": [
+    "measuring weight",
+    "producing pictures of internal structures",
+    "making sounds",
+    "cooling air"
+   ],
+   "correctIndex": 1,
+   "back": "producing pictures of internal structures",
+   "explanation": "Imaging.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one medical use of radioisotopes.",
+   "back": "thyroid scans or bone scans using tracers (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which medical use involves injecting a radioactive tracer?",
+   "options": [
+    "ECG",
+    "blood glucose test",
+    "PET or bone scan",
+    "eye drops"
+   ],
+   "correctIndex": 2,
+   "back": "PET or bone scan",
+   "explanation": "Nuclear medicine.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "X-rays are used in medicine for:",
+   "options": [
+    "lighting rooms",
+    "generating heat",
+    "imaging bones",
+    "cooking food"
+   ],
+   "correctIndex": 2,
+   "back": "imaging bones",
+   "explanation": "Radiography.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process uses gamma rays to sterilise medical tools?",
+   "options": [
+    "irradiation",
+    "drying",
+    "freezing",
+    "boiling only"
+   ],
+   "correctIndex": 0,
+   "back": "irradiation",
+   "explanation": "Sterilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radioactive iodine is used to:",
+   "options": [
+    "treat or image the thyroid",
+    "cool the body",
+    "measure height",
+    "clean teeth"
+   ],
+   "correctIndex": 0,
+   "back": "treat or image the thyroid",
+   "explanation": "Thyroid.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Industrial radiography inspects:",
+   "options": [
+    "food colours",
+    "welds and castings for flaws",
+    "textiles only",
+    "music"
+   ],
+   "correctIndex": 1,
+   "back": "welds and castings for flaws",
+   "explanation": "NDT.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation is used to kill pests in agriculture through:",
+   "options": [
+    "fertiliser",
+    "watering",
+    "sterile insect technique",
+    "ploughing"
+   ],
+   "correctIndex": 2,
+   "back": "sterile insect technique",
+   "explanation": "Sterile males.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiotherapy is a treatment for some cancers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Carbon dating can date rocks older than 50 000 years well.",
+   "back": "False",
+   "explanation": "It works for younger organic remains.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear medicine uses radiation for diagnosis and treatment.",
+   "back": "True",
+   "explanation": "Both.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Carbon-14 is used for dating ______ remains.",
+   "back": "organic",
+   "explanation": "Carbon dating.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one agricultural use of radiation.",
+   "back": "mutation breeding or sterile insect technique (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is industrial radiography?",
+   "back": "using radiation to inspect materials for defects.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which benefit does nuclear energy offer?",
+   "options": [
+    "hot water only",
+    "low carbon electricity generation",
+    "no electricity",
+    "high carbon emissions"
+   ],
+   "correctIndex": 1,
+   "back": "low carbon electricity generation",
+   "explanation": "Benefit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which hazard is linked to nuclear waste?",
+   "options": [
+    "air freshness",
+    "long-term contamination risk",
+    "food colouring",
+    "wood decay"
+   ],
+   "correctIndex": 1,
+   "back": "long-term contamination risk",
+   "explanation": "Hazard.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioisotopes are used in smoke detectors.",
+   "back": "True",
+   "explanation": "Ionisation detectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which technique uses radioactive tracers to follow fluid flow?",
+   "options": [
+    "leak detection in pipes",
+    "cooking",
+    "sound recording",
+    "sewing"
+   ],
+   "correctIndex": 0,
+   "back": "leak detection in pipes",
+   "explanation": "Tracer flow.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does a sterilising gamma source kill bacteria?",
+   "back": "high-energy radiation damages DNA of microorganisms.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a radioisotope?",
+   "back": "an unstable isotope emitting radiation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diagnostic use”?",
+   "options": [
+    "using radiation to cure only",
+    "using radiation for music",
+    "using radiation to detect disease",
+    "using radiation to weld"
+   ],
+   "correctIndex": 2,
+   "back": "using radiation to detect disease",
+   "explanation": "Diagnosis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation imaging can cause harm if doses are too high.",
+   "back": "True",
+   "explanation": "Dose matters.",
+   "difficulty": "easy"
+  }
+ ]
+}

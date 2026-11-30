@@ -1,0 +1,561 @@
+{
+ "summary": "Radiation is hazardous. Safety rules: limit time, increase distance, use shielding (lead for gamma, paper for alpha), and handle sources only with protective equipment. Monitor exposure with dosimeters.",
+ "keyPoints": [
+  "Time, distance and shielding reduce exposure.",
+  "Alpha: stopped by paper; beta: aluminium; gamma: lead or concrete.",
+  "Use protective clothing and monitoring.",
+  "Store and dispose of waste carefully."
+ ],
+ "details": [
+  {
+   "heading": "Hazards of radiation",
+   "body": "Ionising radiation can damage living cells by breaking chemical bonds and altering DNA. The biological effect depends on the dose, the type of radiation and the duration of exposure. High doses can cause radiation sickness and increase cancer risk, while low doses are common in natural background radiation."
+  },
+  {
+   "heading": "Safety rules",
+   "body": "The basic safety principles are time, distance and shielding. Reduce the time spent near a source, increase the distance from it, and place shields such as lead or concrete between the source and the person. Workers wear dosimeters, and sources are stored and transported in sealed containers."
+  },
+  {
+   "heading": "Disposal and emergencies",
+   "body": "Radioactive waste is classified by activity and half-life, and is stored in controlled facilities until it decays. Emergency plans include evacuation, iodine tablets in some situations, and monitoring of food and water."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students think radioactivity makes objects permanently radioactive after exposure. Most radiation exposure does not make objects radioactive. Only neutron activation or contamination can do so."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The three basic radiation-safety principles are:",
+   "options": [
+    "volume, shape and density",
+    "heat, light and sound",
+    "speed, mass and colour",
+    "time, distance and shielding"
+   ],
+   "correctIndex": 3,
+   "back": "time, distance and shielding",
+   "explanation": "Safety.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which shielding stops alpha particles?",
+   "options": [
+    "paper",
+    "water only",
+    "concrete",
+    "lead"
+   ],
+   "correctIndex": 0,
+   "back": "paper",
+   "explanation": "Low penetration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which shielding is best for gamma rays?",
+   "options": [
+    "paper",
+    "wood",
+    "lead or thick concrete",
+    "cloth"
+   ],
+   "correctIndex": 2,
+   "back": "lead or thick concrete",
+   "explanation": "High penetration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Increasing distance from a source:",
+   "options": [
+    "increases exposure",
+    "has no effect",
+    "doubles exposure",
+    "reduces exposure"
+   ],
+   "correctIndex": 3,
+   "back": "reduces exposure",
+   "explanation": "Inverse square.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reducing time near a source:",
+   "options": [
+    "doubles exposure",
+    "increases exposure",
+    "has no effect",
+    "reduces exposure"
+   ],
+   "correctIndex": 3,
+   "back": "reduces exposure",
+   "explanation": "Shorter time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A dosimeter is used to:",
+   "options": [
+    "measure sound",
+    "measure radiation dose received",
+    "measure voltage",
+    "measure time"
+   ],
+   "correctIndex": 1,
+   "back": "measure radiation dose received",
+   "explanation": "Monitoring.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radioactive waste should be:",
+   "options": [
+    "burned in open air",
+    "mixed with food",
+    "stored and disposed of safely",
+    "thrown away"
+   ],
+   "correctIndex": 2,
+   "back": "stored and disposed of safely",
+   "explanation": "Waste.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Protective equipment for handling sources includes:",
+   "options": [
+    "gloves and lab coats",
+    "open sandals",
+    "headphones",
+    "shorts"
+   ],
+   "correctIndex": 0,
+   "back": "gloves and lab coats",
+   "explanation": "PPE.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lead is used to block gamma rays.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Working near radiation without protection is safe if brief.",
+   "back": "False",
+   "explanation": "Protection is still needed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Shielding with ______ can block alpha particles.",
+   "back": "paper",
+   "explanation": "Low penetration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The inverse square law says exposure falls with distance squared as distance ______.",
+   "back": "increases",
+   "explanation": "1/r².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give two safety rules for working with radioactive sources.",
+   "back": "limit time near the source, keep distance, use shielding (any two).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is a dosimeter important for workers?",
+   "back": "it records dose so limits are not exceeded.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is shielding?",
+   "back": "a material that absorbs radiation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dosimeter?",
+   "back": "a device measuring radiation dose.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the most penetrating radiation among these?",
+   "options": [
+    "gamma",
+    "helium nuclei",
+    "beta",
+    "alpha"
+   ],
+   "correctIndex": 0,
+   "back": "gamma",
+   "explanation": "Gamma.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “exposure”?",
+   "options": [
+    "amount of radiation received by a person",
+    "mass of a sample",
+    "energy of a battery",
+    "speed of decay"
+   ],
+   "correctIndex": 0,
+   "back": "amount of radiation received by a person",
+   "explanation": "Dose.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactive materials can contaminate the body if swallowed.",
+   "back": "True",
+   "explanation": "Internal hazard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decontamination”?",
+   "options": [
+    "removing radioactive material from a surface or person",
+    "selling a source",
+    "heating a sample",
+    "adding radiation"
+   ],
+   "correctIndex": 0,
+   "back": "removing radioactive material from a surface or person",
+   "explanation": "Cleaning.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should radioactive sources be kept in labelled containers?",
+   "back": "so people know the hazard and handle them safely.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “safety rule”?",
+   "options": [
+    "a random rule",
+    "a game",
+    "a hobby",
+    "a guideline that reduces risk"
+   ],
+   "correctIndex": 3,
+   "back": "a guideline that reduces risk",
+   "explanation": "Safety.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear hazards include radiation sickness at high doses.",
+   "back": "True",
+   "explanation": "Acute exposure.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “radiation protection officer”?",
+   "options": [
+    "a shop owner",
+    "a person responsible for safety in radiation work",
+    "a radio presenter",
+    "a farmer"
+   ],
+   "correctIndex": 1,
+   "back": "a person responsible for safety in radiation work",
+   "explanation": "Safety role.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a safe disposal method for low-level waste?",
+   "options": [
+    "leaving in open fields",
+    "pouring into rivers",
+    "burning in houses",
+    "secure storage or licensed disposal"
+   ],
+   "correctIndex": 3,
+   "back": "secure storage or licensed disposal",
+   "explanation": "Disposal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lead aprons protect medical staff from scattered X-rays.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a safety procedure for an X-ray room.",
+   "back": "leave the room during exposure, use lead shielding and keep distance.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a radiation hazard?",
+   "back": "a source of harm from radiation exposure.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ALARA”?",
+   "options": [
+    "ignoring exposure",
+    "using maximum dose",
+    "keeping exposure as low as reasonably achievable",
+    "maximising exposure"
+   ],
+   "correctIndex": 2,
+   "back": "keeping exposure as low as reasonably achievable",
+   "explanation": "Principle.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water provides some shielding against radiation.",
+   "back": "True",
+   "explanation": "Thick water blocks some radiation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “contamination”?",
+   "options": [
+    "a clean sample",
+    "a sterile tool",
+    "a lead screen",
+    "unwanted radioactive material on or in something"
+   ],
+   "correctIndex": 3,
+   "back": "unwanted radioactive material on or in something",
+   "explanation": "Contamination.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should food near a radioactive source be kept away?",
+   "back": "radioactive contamination can enter the food.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “background radiation”?",
+   "options": [
+    "radiation from a broken bulb",
+    "radiation from hospital only",
+    "radiation from a heater",
+    "natural radiation always present"
+   ],
+   "correctIndex": 3,
+   "back": "natural radiation always present",
+   "explanation": "Natural.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation safety rules apply in homes with smoke detectors that contain small sources.",
+   "back": "True",
+   "explanation": "Some detectors do.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which safety principle says to stay as far from a source as possible?",
+   "options": [
+    "shielding",
+    "distance",
+    "speed",
+    "time"
+   ],
+   "correctIndex": 1,
+   "back": "distance",
+   "explanation": "Distance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which safety principle says to spend less time near a source?",
+   "options": [
+    "shielding",
+    "distance",
+    "time",
+    "mass"
+   ],
+   "correctIndex": 2,
+   "back": "time",
+   "explanation": "Time.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation badges are worn to:",
+   "options": [
+    "keep warm",
+    "monitor cumulative dose",
+    "record sound",
+    "measure weight"
+   ],
+   "correctIndex": 1,
+   "back": "monitor cumulative dose",
+   "explanation": "Dosimetry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which material is used to shield X-ray rooms?",
+   "options": [
+    "cotton",
+    "lead",
+    "paper",
+    "plastic"
+   ],
+   "correctIndex": 1,
+   "back": "lead",
+   "explanation": "Lead.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Radiation warning signs use which symbol?",
+   "options": [
+    "star",
+    "arrow",
+    "cross",
+    "trefoil symbol"
+   ],
+   "correctIndex": 3,
+   "back": "trefoil symbol",
+   "explanation": "Trefoil.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which action is unsafe with a radioactive sample?",
+   "options": [
+    "using tongs",
+    "wearing gloves",
+    "eating near it",
+    "storing it in a container"
+   ],
+   "correctIndex": 2,
+   "back": "eating near it",
+   "explanation": "Unsafe.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protective clothing is needed when handling unsealed radioactive material.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactive waste can be left unlabelled safely.",
+   "back": "False",
+   "explanation": "Labelling is required.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "ALARA stands for as ______ as reasonably achievable.",
+   "back": "low",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why should radioactive containers be closed?",
+   "back": "to prevent contamination spreading.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is contamination?",
+   "back": "unwanted radioactive material on or in a person or object.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emergency plan” for a radiation leak?",
+   "options": [
+    "open windows only",
+    "eat food nearby",
+    "evacuate and monitor exposure",
+    "ignore the leak"
+   ],
+   "correctIndex": 2,
+   "back": "evacuate and monitor exposure",
+   "explanation": "Emergency.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which shielding is best for beta particles?",
+   "options": [
+    "lead only",
+    "no shielding",
+    "paper only",
+    "aluminium sheet"
+   ],
+   "correctIndex": 3,
+   "back": "aluminium sheet",
+   "explanation": "Aluminium stops beta.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do workers in radiation areas wear dosimeters?",
+   "back": "to check exposure is within safe limits.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a long-term risk of radiation exposure?",
+   "options": [
+    "strong bones only",
+    "cancer",
+    "sharper eyesight",
+    "faster hearing"
+   ],
+   "correctIndex": 1,
+   "back": "cancer",
+   "explanation": "Risk.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Shielding works better for gamma radiation with thicker materials.",
+   "back": "True",
+   "explanation": "Attenuation.",
+   "difficulty": "easy"
+  }
+ ]
+}

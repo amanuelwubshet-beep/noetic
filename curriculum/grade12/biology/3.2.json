@@ -1,0 +1,514 @@
+{
+ "summary": "Photosynthesis: light-dependent reactions in thylakoid membranes produce ATP, NADPH and O₂ from water; the Calvin cycle in the stroma fixes CO₂ into sugar. Overall: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ using light energy.",
+ "keyPoints": [
+  "Light reactions occur in thylakoids.",
+  "Calvin cycle occurs in stroma.",
+  "Chlorophyll absorbs red and blue light."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Photosynthesis converts light energy into chemical energy. Light reactions in the thylakoid membranes produce ATP, NADPH and oxygen from water. The Calvin cycle in the stroma fixes CO₂ into sugar using ATP and NADPH. Overall: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify where the process occurs. 2. Name the inputs and outputs. 3. Explain the role of ATP and NADPH. 4. Relate limiting factors (light, CO₂, temperature) to the rate."
+  },
+  {
+   "heading": "Worked example",
+   "body": "In bright light with plenty of CO₂, the light reactions produce more ATP and NADPH, so the Calvin cycle fixes more CO₂ and the rate rises until another factor limits it."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Photosynthesis takes place mainly in:",
+   "options": [
+    "ribosomes",
+    "chloroplasts",
+    "nucleus",
+    "mitochondria"
+   ],
+   "correctIndex": 1,
+   "back": "chloroplasts",
+   "explanation": "Chloroplast.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxygen released during photosynthesis comes from:",
+   "options": [
+    "water",
+    "carbon dioxide",
+    "glucose",
+    "chlorophyll"
+   ],
+   "correctIndex": 0,
+   "back": "water",
+   "explanation": "Water.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The main pigment in photosynthesis is:",
+   "options": [
+    "xanthophyll",
+    "chlorophyll a",
+    "carotene",
+    "melanin"
+   ],
+   "correctIndex": 1,
+   "back": "chlorophyll a",
+   "explanation": "Chlorophyll.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Calvin cycle occurs in the:",
+   "options": [
+    "nucleus",
+    "cytoplasm only",
+    "stroma",
+    "thylakoid lumen"
+   ],
+   "correctIndex": 2,
+   "back": "stroma",
+   "explanation": "Stroma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Light-dependent reactions produce:",
+   "options": [
+    "ATP and NADPH",
+    "CO₂ only",
+    "protein",
+    "glucose only"
+   ],
+   "correctIndex": 0,
+   "back": "ATP and NADPH",
+   "explanation": "Products.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chlorophyll reflects green light.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Calvin cycle requires direct light.",
+   "back": "False",
+   "explanation": "It uses ATP and NADPH from light reactions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The enzyme that fixes CO₂ in the Calvin cycle is ______.",
+   "back": "RuBisCO",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the overall equation of photosynthesis.",
+   "back": "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is photolysis?",
+   "back": "splitting of water using light energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What are thylakoids?",
+   "back": "membrane sacs in chloroplasts where light reactions occur.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which wavelengths are most absorbed by chlorophyll?",
+   "options": [
+    "ultraviolet only",
+    "green only",
+    "red and blue",
+    "infrared"
+   ],
+   "correctIndex": 2,
+   "back": "red and blue",
+   "explanation": "Absorption.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Accessory pigments extend the range of absorbed light.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one accessory pigment.",
+   "back": "carotenoid or phycobilin (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photosystem II releases:",
+   "options": [
+    "oxygen",
+    "nitrogen",
+    "carbon dioxide",
+    "hydrogen only"
+   ],
+   "correctIndex": 0,
+   "back": "oxygen",
+   "explanation": "O₂.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Photosystem I produces NADPH.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are both light reactions and Calvin cycle needed?",
+   "back": "light gives ATP and NADPH; Calvin fixes CO₂ into sugar.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is fixed into sugar in the Calvin cycle?",
+   "options": [
+    "H₂ only",
+    "O₂",
+    "CO₂",
+    "N₂"
+   ],
+   "correctIndex": 2,
+   "back": "CO₂",
+   "explanation": "Fixation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "C4 plants reduce photorespiration by spatial separation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe C3 plants briefly.",
+   "back": "use Calvin cycle directly in mesophyll chloroplasts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CAM plants open stomata:",
+   "options": [
+    "only in winter",
+    "at night",
+    "never",
+    "only at noon"
+   ],
+   "correctIndex": 1,
+   "back": "at night",
+   "explanation": "CAM.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Photosynthesis releases energy.",
+   "back": "False",
+   "explanation": "It stores energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the product sugar formed directly in Calvin cycle.",
+   "back": "G3P (glyceraldehyde-3-phosphate).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Limiting factors of photosynthesis include:",
+   "options": [
+    "light, CO₂ and temperature",
+    "colour of soil only",
+    "age of the moon",
+    "shape of leaves"
+   ],
+   "correctIndex": 0,
+   "back": "light, CO₂ and temperature",
+   "explanation": "Factors.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Higher light intensity always increases photosynthesis.",
+   "back": "False",
+   "explanation": "It plateaus at saturation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a compensation point?",
+   "back": "light intensity where photosynthesis equals respiration.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which cell type contains the Calvin cycle in C4 plants?",
+   "options": [
+    "xylem",
+    "epidermis",
+    "bundle sheath cells",
+    "phloem only"
+   ],
+   "correctIndex": 2,
+   "back": "bundle sheath cells",
+   "explanation": "C4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Stomata allow CO₂ to enter leaves.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason stomata close in dry conditions.",
+   "back": "to reduce water loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chloroplasts have:",
+   "options": [
+    "cilia",
+    "thylakoids and stroma",
+    "cristae",
+    "nucleoids only"
+   ],
+   "correctIndex": 1,
+   "back": "thylakoids and stroma",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chloroplasts have their own DNA.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of NADP⁺?",
+   "back": "accepts electrons and becomes NADPH.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pathway is the first step of carbon fixation in C4 plants?",
+   "options": [
+    "Krebs cycle",
+    "RuBisCO in mesophyll",
+    "glycolysis",
+    "PEP carboxylation"
+   ],
+   "correctIndex": 3,
+   "back": "PEP carboxylation",
+   "explanation": "C4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oxygen is a by-product of photosynthesis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why photosynthesis is vital for life on Earth.",
+   "back": "it produces oxygen and organic food at the base of food webs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photosynthesis is an example of:",
+   "options": [
+    "decay",
+    "energy conversion from light to chemical energy",
+    "combustion only",
+    "energy destruction"
+   ],
+   "correctIndex": 1,
+   "back": "energy conversion from light to chemical energy",
+   "explanation": "Conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Algae perform photosynthesis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define photosynthesis in one sentence.",
+   "back": "conversion of light energy into chemical energy in sugars.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chlorophyll b differs from chlorophyll a mainly by:",
+   "options": [
+    "an extra phosphate",
+    "a metal ion",
+    "an aldehyde group",
+    "a double helix"
+   ],
+   "correctIndex": 2,
+   "back": "an aldehyde group",
+   "explanation": "Structure.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which gas is needed as a reactant for the Calvin cycle?",
+   "options": [
+    "N₂",
+    "CH₄",
+    "CO₂",
+    "O₂"
+   ],
+   "correctIndex": 2,
+   "back": "CO₂",
+   "explanation": "Reactant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which pigment gives autumn leaves their yellow colour?",
+   "options": [
+    "chlorophyll a",
+    "melanin",
+    "carotenoids",
+    "anthocyanin only"
+   ],
+   "correctIndex": 2,
+   "back": "carotenoids",
+   "explanation": "Carotenoid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the site of the light-dependent reactions?",
+   "options": [
+    "stroma",
+    "cytoplasm",
+    "matrix",
+    "thylakoid membranes"
+   ],
+   "correctIndex": 3,
+   "back": "thylakoid membranes",
+   "explanation": "Thylakoid.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Water is split in photosystem II.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Calvin cycle produces O₂.",
+   "back": "False",
+   "explanation": "It uses CO₂.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of RuBisCO?",
+   "back": "fixes CO₂ onto RuBP.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one factor that limits the rate of photosynthesis.",
+   "back": "light intensity or CO₂ concentration (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the energy currency used in the Calvin cycle?",
+   "options": [
+    "CO₂",
+    "starch",
+    "glucose",
+    "ATP"
+   ],
+   "correctIndex": 3,
+   "back": "ATP",
+   "explanation": "Energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which plant type avoids photorespiration by pre-fixing CO₂ in mesophyll?",
+   "options": [
+    "aquatic moss",
+    "C4 plants",
+    "fungi",
+    "C3 plants only"
+   ],
+   "correctIndex": 1,
+   "back": "C4 plants",
+   "explanation": "C4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pigments absorb light energy and pass it to the reaction centre.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe a limiting factor for photosynthesis in dark conditions.",
+   "back": "absence of light stops the light reactions.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

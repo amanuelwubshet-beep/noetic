@@ -1,0 +1,529 @@
+{
+ "summary": "Protein synthesis has transcription (DNA to mRNA in the nucleus) and translation (mRNA to polypeptide on ribosomes using tRNA). The genetic code uses triplet codons; AUG is the start codon and UAA, UAG, UGA are stop codons.",
+ "keyPoints": [
+  "Transcription: RNA polymerase builds mRNA from DNA template.",
+  "Translation: codons on mRNA match anticodons on tRNA.",
+  "Start codon AUG; stop codons UAA, UAG, UGA.",
+  "The genetic code is nearly universal and degenerate."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.4 explains protein synthesis: transcription in the nucleus, RNA processing, and translation on ribosomes using codons and tRNA anticodons."
+  },
+  {
+   "heading": "Genetic code",
+   "body": "Triplet codons specify amino acids; AUG starts translation; UAA, UAG and UGA stop it; the code is degenerate and nearly universal."
+  },
+  {
+   "heading": "Mutations",
+   "body": "Point mutations, silent, missense, nonsense and frameshift mutations change protein sequences with varied effects."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Transcription produces:",
+   "options": [
+    "protein",
+    "mRNA",
+    "lipid",
+    "DNA"
+   ],
+   "correctIndex": 1,
+   "back": "mRNA",
+   "explanation": "Transcription.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translation occurs on:",
+   "options": [
+    "ribosomes",
+    "nucleolus",
+    "mitochondria only",
+    "lysosomes"
+   ],
+   "correctIndex": 0,
+   "back": "ribosomes",
+   "explanation": "Ribosomes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A codon is:",
+   "options": [
+    "a protein",
+    "one nucleotide",
+    "three nucleotides on mRNA",
+    "three amino acids"
+   ],
+   "correctIndex": 2,
+   "back": "three nucleotides on mRNA",
+   "explanation": "Codon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The start codon is:",
+   "options": [
+    "UAA",
+    "UGA",
+    "AUG",
+    "GGG"
+   ],
+   "correctIndex": 2,
+   "back": "AUG",
+   "explanation": "Start.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Stop codons include:",
+   "options": [
+    "UAA",
+    "GGG",
+    "AUG",
+    "CCC"
+   ],
+   "correctIndex": 0,
+   "back": "UAA",
+   "explanation": "Stop.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An anticodon is found on:",
+   "options": [
+    "DNA",
+    "ribosome",
+    "tRNA",
+    "mRNA"
+   ],
+   "correctIndex": 2,
+   "back": "tRNA",
+   "explanation": "Anticodon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The genetic code is described as:",
+   "options": [
+    "unstable",
+    "variable within a cell",
+    "degenerate",
+    "ambiguous"
+   ],
+   "correctIndex": 2,
+   "back": "degenerate",
+   "explanation": "Degenerate.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Introns are:",
+   "options": [
+    "non-coding segments removed before translation",
+    "ribosomal proteins",
+    "lipids",
+    "coding segments in mRNA"
+   ],
+   "correctIndex": 0,
+   "back": "non-coding segments removed before translation",
+   "explanation": "Introns.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Exons are:",
+   "options": [
+    "tRNA parts",
+    "lipids",
+    "non-coding parts",
+    "coding segments kept in mature mRNA"
+   ],
+   "correctIndex": 3,
+   "back": "coding segments kept in mature mRNA",
+   "explanation": "Exons.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "RNA polymerase synthesises RNA in the:",
+   "options": [
+    "random direction",
+    "both directions",
+    "3′ to 5′ direction",
+    "5′ to 3′ direction"
+   ],
+   "correctIndex": 3,
+   "back": "5′ to 3′ direction",
+   "explanation": "Direction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transcription takes place in the nucleus in eukaryotes.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation requires tRNA.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "One codon codes for two amino acids.",
+   "back": "False",
+   "explanation": "Each codon codes for one amino acid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The codon AUG codes for ______.",
+   "back": "methionine",
+   "explanation": "Start codon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The ribosome has two subunits, large and ______.",
+   "back": "small",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Translation ends at a ______ codon.",
+   "back": "stop",
+   "explanation": "Termination.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the flow of genetic information.",
+   "back": "DNA is transcribed to mRNA, which is translated to protein.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many nucleotides are in a codon?",
+   "back": "three.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens at the start of translation?",
+   "back": "the small ribosomal subunit binds mRNA at AUG and the initiator tRNA binds.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is translation?",
+   "back": "synthesis of protein from mRNA.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is transcription?",
+   "back": "synthesis of RNA from a DNA template.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an amino acid?",
+   "back": "building block of protein.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “peptide bond formation”?",
+   "options": [
+    "making lipids",
+    "joining of amino acids on the ribosome",
+    "copying RNA",
+    "cutting DNA"
+   ],
+   "correctIndex": 1,
+   "back": "joining of amino acids on the ribosome",
+   "explanation": "Peptide.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Protein synthesis requires energy.",
+   "back": "True",
+   "explanation": "Yes, GTP and ATP.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “codon table”?",
+   "options": [
+    "list of organs",
+    "map of bones",
+    "chart linking codons to amino acids",
+    "chart of colours"
+   ],
+   "correctIndex": 2,
+   "back": "chart linking codons to amino acids",
+   "explanation": "Codon table.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the genetic code described as universal?",
+   "back": "almost all organisms use the same codons for the same amino acids.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a polypeptide?",
+   "back": "a chain of amino acids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mRNA processing”?",
+   "options": [
+    "lipid synthesis",
+    "capping, splicing and tailing in eukaryotes",
+    "DNA cutting",
+    "protein folding"
+   ],
+   "correctIndex": 1,
+   "back": "capping, splicing and tailing in eukaryotes",
+   "explanation": "Processing.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Eukaryotic mRNA is processed before leaving the nucleus.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “splicing”?",
+   "options": [
+    "cutting amino acids",
+    "joining two DNA strands",
+    "removal of introns and joining exons",
+    "making lipids"
+   ],
+   "correctIndex": 2,
+   "back": "removal of introns and joining exons",
+   "explanation": "Splicing.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a mutation that changes one codon?",
+   "back": "point mutation (may cause a missense or silent change).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a missense mutation?",
+   "back": "a mutation changing one amino acid.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “silent mutation”?",
+   "options": [
+    "change that adds a gene",
+    "change that does not change the amino acid",
+    "change that stops protein",
+    "change that deletes DNA"
+   ],
+   "correctIndex": 1,
+   "back": "change that does not change the amino acid",
+   "explanation": "Silent.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mutations can be harmful, neutral or beneficial.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “frameshift”?",
+   "options": [
+    "splicing error only",
+    "substitution with no effect",
+    "copying error only",
+    "insertion or deletion changing reading frame"
+   ],
+   "correctIndex": 3,
+   "back": "insertion or deletion changing reading frame",
+   "explanation": "Frameshift.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name the molecule that carries amino acids to the ribosome.",
+   "back": "tRNA.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reading frame”?",
+   "options": [
+    "type of ribosome",
+    "type of membrane",
+    "type of enzyme",
+    "grouping of nucleotides into codons"
+   ],
+   "correctIndex": 3,
+   "back": "grouping of nucleotides into codons",
+   "explanation": "Frame.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ribosomes contain rRNA.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “translation initiation factor”?",
+   "options": [
+    "sugar",
+    "protein that ends DNA",
+    "protein that helps start translation",
+    "lipid"
+   ],
+   "correctIndex": 2,
+   "back": "protein that helps start translation",
+   "explanation": "Initiation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must mRNA be read in triplets?",
+   "back": "codons are three nucleotides long, specifying one amino acid each.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the central dogma step for protein synthesis?",
+   "back": "DNA to mRNA to protein.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “protein folding”?",
+   "options": [
+    "copying DNA",
+    "breaking peptide bonds",
+    "acquiring a 3D shape after synthesis",
+    "splicing RNA"
+   ],
+   "correctIndex": 2,
+   "back": "acquiring a 3D shape after synthesis",
+   "explanation": "Folding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Proteins may be modified after translation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of post-translational modification.",
+   "back": "phosphorylation or glycosylation (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ribosome”?",
+   "options": [
+    "site of photosynthesis only",
+    "site of lipid storage",
+    "site of DNA replication",
+    "site of protein synthesis"
+   ],
+   "correctIndex": 3,
+   "back": "site of protein synthesis",
+   "explanation": "Ribosome.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Prokaryotes also perform transcription and translation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule adds amino acids to the growing chain?",
+   "options": [
+    "lipid",
+    "DNA",
+    "ATP only",
+    "tRNA"
+   ],
+   "correctIndex": 3,
+   "back": "tRNA",
+   "explanation": "tRNA.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the last step of translation?",
+   "options": [
+    "making ATP",
+    "copying DNA",
+    "adding a nucleotide",
+    "release of the polypeptide at a stop codon"
+   ],
+   "correctIndex": 3,
+   "back": "release of the polypeptide at a stop codon",
+   "explanation": "Termination.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Several ribosomes can translate one mRNA at once.",
+   "back": "True",
+   "explanation": "Polyribosomes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a polyribosome?",
+   "back": "several ribosomes translating one mRNA.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

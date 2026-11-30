@@ -1,0 +1,515 @@
+{
+ "summary": "Measures of central tendency: mean (sum/n), median (middle value, or average of two middle), mode (most frequent). For grouped data, mean uses class marks: Σ(fx)/Σf.",
+ "keyPoints": [
+  "Mean = Σx/n.",
+  "Median: middle position.",
+  "Mode: most frequent.",
+  "Grouped mean = Σfx/Σf."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The mean is the sum of values divided by the count; for grouped data, use class marks: x̄ = Σ f·x / Σ f. The median is the middle value after ordering. The mode is the most frequent value or class. Each measure suits different data shapes."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Mean: multiply each class mark by its frequency, sum, divide by total frequency. Median: find the position (n + 1)/2 and read the value. Mode: find the class with the highest frequency. Interpret: the mean is pulled by outliers, the median is not."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Classes with class marks 5, 15, 25 and frequencies 2, 6, 2 give mean = (10 + 90 + 50)/10 = 15. The modal class is 15."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The mean of 2, 4, 6, 8 is:",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "20"
+   ],
+   "correctIndex": 0,
+   "back": "5",
+   "explanation": "20/4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The median of 3, 1, 4, 2, 5 is:",
+   "options": [
+    "2",
+    "4",
+    "2.5",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Middle of 1,2,3,4,5.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The median of 1,2,3,4 is:",
+   "options": [
+    "2.25",
+    "2",
+    "2.5",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "2.5",
+   "explanation": "Average of middle two.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mode of 2,3,3,5,5,5,7 is:",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "7"
+   ],
+   "correctIndex": 1,
+   "back": "5",
+   "explanation": "Most frequent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A set with no mode has:",
+   "options": [
+    "zero values",
+    "all values equally frequent",
+    "two modes",
+    "a median only"
+   ],
+   "correctIndex": 1,
+   "back": "all values equally frequent",
+   "explanation": "No repeat.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mean can be affected by outliers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The median is always an actual data value.",
+   "back": "False",
+   "explanation": "Not for even-sized sets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The most frequent value is the ______.",
+   "back": "mode",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean of 10, 12, 14.",
+   "back": "12.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the median of 7, 9, 10, 12.",
+   "back": "9.5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an outlier?",
+   "back": "a value far from the rest.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Grouped data mean with classes (0–10, f=2 mid 5), (10–20, f=3 mid 15): mean equals:",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "correctIndex": 1,
+   "back": "11",
+   "explanation": "(10+45)/5=11.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Median is resistant to outliers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mode of 1,1,2,3,3,3,4.",
+   "back": "3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure is best for categorical data?",
+   "options": [
+    "mode",
+    "median only",
+    "mean",
+    "range"
+   ],
+   "correctIndex": 0,
+   "back": "mode",
+   "explanation": "Categories.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mean of identical values equals that value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the median of 5,8,2 (sorted).",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The range of 4,9,15 is:",
+   "options": [
+    "9",
+    "11",
+    "15",
+    "4"
+   ],
+   "correctIndex": 1,
+   "back": "11",
+   "explanation": "15−4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Range is a measure of spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean of 3, 3, 9.",
+   "back": "5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the middle value of ordered data?",
+   "options": [
+    "mean",
+    "median",
+    "range",
+    "mode"
+   ],
+   "correctIndex": 1,
+   "back": "median",
+   "explanation": "Median.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A data set can have more than one mode.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the median is useful for income data.",
+   "back": "it is less affected by very high incomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mean of 0, 0, 0, 12 is:",
+   "options": [
+    "0",
+    "3",
+    "4",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "12/4.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The mean of 1,2,3,4,5,6 is:",
+   "options": [
+    "3",
+    "4",
+    "3.5",
+    "21"
+   ],
+   "correctIndex": 2,
+   "back": "3.5",
+   "explanation": "21/6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The median of 2,4,6,8,10,12 is:",
+   "options": [
+    "7",
+    "8",
+    "6.5",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "7",
+   "explanation": "Average 6 and 8.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mode of 4,4,5,5,6 is:",
+   "options": [
+    "4 only",
+    "6",
+    "5 only",
+    "4 and 5 (bimodal)"
+   ],
+   "correctIndex": 3,
+   "back": "4 and 5 (bimodal)",
+   "explanation": "Two modes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mean of 2,3,4 with an additional 10 becomes:",
+   "options": [
+    "6.2",
+    "4",
+    "5",
+    "4.75"
+   ],
+   "correctIndex": 3,
+   "back": "4.75",
+   "explanation": "19/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adding an outlier can change the mean a lot.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Median of an odd set is the middle value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean of 12, 15, 18, 21.",
+   "back": "16.5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the median of 4, 9, 1, 7, 3.",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mode of 1,2,3,4 (all unique) is:",
+   "options": [
+    "2.5",
+    "1",
+    "4",
+    "none"
+   ],
+   "correctIndex": 3,
+   "back": "none",
+   "explanation": "No repeats.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The mean always lies between minimum and maximum.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the grouped mean for (1–3, f=2, mid 2), (3–5, f=4, mid 4): (2·2+4·4)/6.",
+   "back": "20/6 = 10/3 ≈ 3.33.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “weighted mean”?",
+   "options": [
+    "range",
+    "simple average",
+    "mean using frequencies as weights",
+    "median"
+   ],
+   "correctIndex": 2,
+   "back": "mean using frequencies as weights",
+   "explanation": "Weighted.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Weighted means use frequencies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the median of 3,3,5,7,9,9,11.",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure is least affected by extreme values?",
+   "options": [
+    "median",
+    "mean",
+    "range",
+    "sum"
+   ],
+   "correctIndex": 0,
+   "back": "median",
+   "explanation": "Resistant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mode is the most common value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of 5,12,3,20.",
+   "back": "17.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The mean of two numbers 6 and 10 is:",
+   "options": [
+    "16",
+    "10",
+    "6",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "Average.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum of deviations from the mean is zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean if five numbers sum to 45.",
+   "back": "9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “mid-range”?",
+   "options": [
+    "mode",
+    "average of min and max",
+    "median of all",
+    "mean of all values"
+   ],
+   "correctIndex": 1,
+   "back": "average of min and max",
+   "explanation": "Midrange.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mid-range is affected by outliers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute the midrange of 2, 7, 10.",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which measure best describes typical house prices with a few very large values?",
+   "options": [
+    "median",
+    "mean",
+    "total",
+    "range"
+   ],
+   "correctIndex": 0,
+   "back": "median",
+   "explanation": "Skew.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Median is preferred for skewed data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why mean and median may differ in a skewed distribution.",
+   "back": "outliers pull the mean toward the tail.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

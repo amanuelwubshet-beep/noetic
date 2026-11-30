@@ -33,8 +33,8 @@ export function WorkedSolution({ cardId }: { cardId: string }) {
   }, [cardId])
 
   return (
-    <div className="mt-3 rounded-xl border border-border bg-surface-raised p-3.5 dark:border-border-dark dark:bg-surface-dark-raised">
-      <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
+    <div className="mt-2 rounded-xl border border-border bg-surface-raised p-3.5 dark:border-border-dark dark:bg-surface-dark-raised">
+      <div className="mb-2 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
         <Lightbulb className="h-3.5 w-3.5 text-warning" />
         How it is done
       </div>

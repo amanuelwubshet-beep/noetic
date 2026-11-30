@@ -1,0 +1,564 @@
+{
+ "summary": "The quantum mechanical model describes electrons by wave functions (orbitals). Heisenberg’s uncertainty principle limits simultaneous knowledge of position and momentum. Quantum numbers n, l, ml and ms specify electron states.",
+ "keyPoints": [
+  "Heisenberg: Δx·Δp ≥ h/4π.",
+  "n = principal (1, 2, 3…); l = 0 to n−1 (s, p, d, f); ml = −l to +l; ms = ±½.",
+  "Orbitals are regions with a high probability of finding an electron.",
+  "s orbitals are spherical; p orbitals have two lobes; d have four lobes."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.6 introduces the quantum mechanical model: Heisenberg’s uncertainty principle, the four quantum numbers (n, l, ml, ms) and the shapes of s, p and d orbitals."
+  },
+  {
+   "heading": "Quantum numbers",
+   "body": "n = 1,2,3… (shell); l = 0 to n−1 (s, p, d, f); ml = −l to +l (orientation); ms = ±½ (spin). An orbital holds at most two electrons with opposite spins."
+  },
+  {
+   "heading": "Orbital shapes",
+   "body": "s orbitals are spherical, p orbitals have two lobes along x, y or z, and d orbitals have more complex four-lobe shapes."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Heisenberg’s uncertainty principle states that:",
+   "options": [
+    "energy is always known",
+    "mass is conserved",
+    "position and momentum cannot both be known exactly",
+    "electrons are fixed"
+   ],
+   "correctIndex": 2,
+   "back": "position and momentum cannot both be known exactly",
+   "explanation": "Uncertainty.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The principal quantum number n indicates:",
+   "options": [
+    "the spin",
+    "the main energy level (shell)",
+    "the magnetic field",
+    "the shape only"
+   ],
+   "correctIndex": 1,
+   "back": "the main energy level (shell)",
+   "explanation": "Shell.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For n = 3, the possible values of l are:",
+   "options": [
+    "0, 1",
+    "1, 2, 3",
+    "0, 1, 2, 3",
+    "0, 1, 2"
+   ],
+   "correctIndex": 3,
+   "back": "0, 1, 2",
+   "explanation": "l = 0 to n−1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The spin quantum number ms can be:",
+   "options": [
+    "any integer",
+    "1 or 2",
+    "+½ or −½",
+    "0 or 1"
+   ],
+   "correctIndex": 2,
+   "back": "+½ or −½",
+   "explanation": "Spin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An s orbital is:",
+   "options": [
+    "spherical",
+    "flat",
+    "cloverleaf-shaped",
+    "dumbbell-shaped"
+   ],
+   "correctIndex": 0,
+   "back": "spherical",
+   "explanation": "s shape.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A p orbital has:",
+   "options": [
+    "no lobes",
+    "one sphere",
+    "two lobes",
+    "four lobes"
+   ],
+   "correctIndex": 2,
+   "back": "two lobes",
+   "explanation": "p shape.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A d orbital has:",
+   "options": [
+    "one lobe",
+    "two lobes",
+    "eight lobes only",
+    "four lobes (typical)"
+   ],
+   "correctIndex": 3,
+   "back": "four lobes (typical)",
+   "explanation": "d shape.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of orbitals in a p subshell is:",
+   "options": [
+    "7",
+    "5",
+    "1",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "ml = −1, 0, +1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantum number gives the orientation of an orbital?",
+   "options": [
+    "ms",
+    "n",
+    "l",
+    "ml"
+   ],
+   "correctIndex": 3,
+   "back": "ml",
+   "explanation": "Orientation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An orbital holds at most how many electrons?",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "1"
+   ],
+   "correctIndex": 2,
+   "back": "2",
+   "explanation": "Pauli.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Heisenberg principle applies to macroscopic objects significantly.",
+   "back": "False",
+   "explanation": "It is significant mainly for small particles.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An orbital is a definite path of an electron.",
+   "back": "False",
+   "explanation": "It is a probability region.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each set of four quantum numbers describes one electron.",
+   "back": "True",
+   "explanation": "Unique.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The shape of an orbital is described by the ______ quantum number.",
+   "back": "azimuthal",
+   "explanation": "l.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "An s orbital has ______ symmetry.",
+   "back": "spherical",
+   "explanation": "Shape.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The maximum electrons in a shell n is ______ n².",
+   "back": "2",
+   "explanation": "2n².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the four quantum numbers.",
+   "back": "n, l, ml, ms.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many orbitals are in the n=2 shell?",
+   "back": "4 (one 2s and three 2p).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does “probability density” mean for an orbital?",
+   "back": "the likelihood of finding an electron at a point.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an orbital?",
+   "back": "a region of space with high probability of finding an electron.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the principal quantum number?",
+   "back": "n, the main energy level.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is spin?",
+   "back": "an intrinsic angular momentum with values ±½.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which subshell has 5 orbitals?",
+   "options": [
+    "s",
+    "f",
+    "p",
+    "d"
+   ],
+   "correctIndex": 3,
+   "back": "d",
+   "explanation": "d has five.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which subshell has 7 orbitals?",
+   "options": [
+    "s",
+    "f",
+    "p",
+    "d"
+   ],
+   "correctIndex": 1,
+   "back": "f",
+   "explanation": "f has seven.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For l = 0, the subshell is:",
+   "options": [
+    "d",
+    "f",
+    "s",
+    "p"
+   ],
+   "correctIndex": 2,
+   "back": "s",
+   "explanation": "s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For l = 1, the subshell is:",
+   "options": [
+    "s",
+    "p",
+    "d",
+    "f"
+   ],
+   "correctIndex": 1,
+   "back": "p",
+   "explanation": "p.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For l = 2, the subshell is:",
+   "options": [
+    "p",
+    "s",
+    "f",
+    "d"
+   ],
+   "correctIndex": 3,
+   "back": "d",
+   "explanation": "d.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The 2s orbital has a node.",
+   "back": "True",
+   "explanation": "Radial node.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantum number determines the energy of an orbital in a hydrogen atom?",
+   "options": [
+    "n",
+    "l only",
+    "ml",
+    "ms"
+   ],
+   "correctIndex": 0,
+   "back": "n",
+   "explanation": "Energy depends on n.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must electrons in an atom have different quantum numbers?",
+   "back": "Pauli exclusion principle.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Pauli exclusion principle”?",
+   "options": [
+    "electrons have same spin",
+    "electrons never move",
+    "electrons repel only",
+    "no two electrons in an atom have the same four quantum numbers"
+   ],
+   "correctIndex": 3,
+   "back": "no two electrons in an atom have the same four quantum numbers",
+   "explanation": "Pauli.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Orbital energy in multi-electron atoms depends on n and l.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “node”?",
+   "options": [
+    "a nucleus",
+    "a region where electron probability is zero",
+    "an electron",
+    "a point of maximum probability"
+   ],
+   "correctIndex": 1,
+   "back": "a region where electron probability is zero",
+   "explanation": "Nodes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the number of nodes in a 2s orbital.",
+   "back": "one radial node.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quantum number”?",
+   "options": [
+    "ionic charges",
+    "numbers of isotopes",
+    "numbers that describe electron states",
+    "masses of atoms"
+   ],
+   "correctIndex": 2,
+   "back": "numbers that describe electron states",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The uncertainty principle means we can know electron positions exactly.",
+   "back": "False",
+   "explanation": "It limits this.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a subshell?",
+   "back": "a group of orbitals with the same l value.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "How many electrons can a d subshell hold?",
+   "options": [
+    "6",
+    "14",
+    "10",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "2×5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How many electrons can an f subshell hold?",
+   "options": [
+    "14",
+    "2",
+    "10",
+    "6"
+   ],
+   "correctIndex": 0,
+   "back": "14",
+   "explanation": "2×7.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the quantum mechanical model called probabilistic?",
+   "back": "it gives probabilities of finding electrons rather than fixed paths.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “magnetic quantum number”?",
+   "options": [
+    "spin",
+    "energy",
+    "ml, the orientation of an orbital",
+    "mass"
+   ],
+   "correctIndex": 2,
+   "back": "ml, the orientation of an orbital",
+   "explanation": "ml.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electrons with the same n can have different l values.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “wave function”?",
+   "options": [
+    "mathematical description of an electron state",
+    "a sound wave",
+    "an ocean wave",
+    "a radio wave"
+   ],
+   "correctIndex": 0,
+   "back": "mathematical description of an electron state",
+   "explanation": "Schrödinger.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The orbital with n = 4 and l = 3 is:",
+   "options": [
+    "4d",
+    "4p",
+    "4f",
+    "4s"
+   ],
+   "correctIndex": 2,
+   "back": "4f",
+   "explanation": "l=3 is f.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of orbitals in the n=3 shell is:",
+   "options": [
+    "6",
+    "3",
+    "9",
+    "18"
+   ],
+   "correctIndex": 2,
+   "back": "9",
+   "explanation": "n².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 3d orbital has which l value?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "d=2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electron in a 2p orbital has higher energy than in 2s for many atoms.",
+   "back": "True",
+   "explanation": "Subshell energy order.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the shape of a p orbital.",
+   "back": "two lobes on opposite sides of the nucleus along an axis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a radial node?",
+   "back": "a spherical surface where probability is zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “spin”?",
+   "options": [
+    "intrinsic angular momentum of electrons",
+    "orbital shape",
+    "orbital number",
+    "orbital energy"
+   ],
+   "correctIndex": 0,
+   "back": "intrinsic angular momentum of electrons",
+   "explanation": "Spin.",
+   "difficulty": "easy"
+  }
+ ]
+}

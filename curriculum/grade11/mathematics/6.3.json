@@ -1,0 +1,506 @@
+{
+ "summary": "Reflection in the x-axis: (x,y)→(x,−y); in the y-axis: (x,y)→(−x,y); in y = x: (x,y)→(y,x); in y = −x: (x,y)→(−y,−x). Reflections reverse orientation.",
+ "keyPoints": [
+  "Reflection reverses orientation.",
+  "Reflections in lines through origin preserve distances to the line."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Reflection in the x-axis maps (x, y) to (x, −y). Reflection in the y-axis maps (x, y) to (−x, y). Reflection in y = x maps (x, y) to (y, x). Reflection changes orientation but keeps distances."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Find the image of each vertex using the rule for the chosen line. For a graph, reflect the key points and reconnect them."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Reflecting the point (3, 5) in the line y = x gives (5, 3). Reflecting it in the x-axis gives (3, −5)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Reflection in y = x maps (3,7) to:",
+   "options": [
+    "(−3,−7)",
+    "(−7,3)",
+    "(3,−7)",
+    "(7, 3)"
+   ],
+   "correctIndex": 3,
+   "back": "(7, 3)",
+   "explanation": "Swap.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in y = −x maps (3,7) to:",
+   "options": [
+    "(−7, −3)",
+    "(7,3)",
+    "(−3,7)",
+    "(3,−7)"
+   ],
+   "correctIndex": 0,
+   "back": "(−7, −3)",
+   "explanation": "(−y,−x).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the x-axis of y = x² gives:",
+   "options": [
+    "y = −x",
+    "y = x²",
+    "y = (−x)²",
+    "y = −x²"
+   ],
+   "correctIndex": 3,
+   "back": "y = −x²",
+   "explanation": "Negate y.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the y-axis of y = x³ gives:",
+   "options": [
+    "y = x",
+    "y = (−x)³ = −x³",
+    "y = x³",
+    "y = −x³"
+   ],
+   "correctIndex": 3,
+   "back": "y = −x³",
+   "explanation": "(−x)³ = −x³ and y is unchanged.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection reverses the orientation of a figure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflecting a point twice in the same line returns the point.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Reflection in the y-axis maps (x,y) to (______, y).",
+   "back": "−x",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect the triangle (0,0),(2,0),(0,3) in the x-axis.",
+   "back": "(0,0),(2,0),(0,−3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect (4,−2) in the y-axis.",
+   "back": "(−4, −2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a line of reflection?",
+   "back": "the line across which the figure is flipped.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The image of a point on the line of reflection is:",
+   "options": [
+    "the origin",
+    "itself",
+    "undefined",
+    "its opposite"
+   ],
+   "correctIndex": 1,
+   "back": "itself",
+   "explanation": "Fixed points.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Points on the x-axis are fixed by reflection in the x-axis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (−5, 2) in the line y = x.",
+   "back": "(2, −5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in x-axis of (a,b) is:",
+   "options": [
+    "(a, −b)",
+    "(b, a)",
+    "(−a, b)",
+    "(−b, −a)"
+   ],
+   "correctIndex": 0,
+   "back": "(a, −b)",
+   "explanation": "Negate y.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in a line preserves distances.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the reflection of the line y = 2x + 1 in the x-axis.",
+   "back": "y = −2x − 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A figure is symmetric about the y-axis if reflecting it gives:",
+   "options": [
+    "a rotated figure",
+    "a dilated figure",
+    "the same figure",
+    "a translated figure"
+   ],
+   "correctIndex": 2,
+   "back": "the same figure",
+   "explanation": "Symmetry.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A circle centred at origin is symmetric about every line through origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the reflection that maps y = x to y = −x.",
+   "back": "reflection in the x-axis (or y-axis).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the origin maps (x,y) to:",
+   "options": [
+    "(x, −y)",
+    "(−y, −x)",
+    "(−x, −y)",
+    "(y, x)"
+   ],
+   "correctIndex": 2,
+   "back": "(−x, −y)",
+   "explanation": "Point reflection.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in the origin is a rotation by 180°.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of (3,−4) under reflection in the origin.",
+   "back": "(−3, 4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the y-axis of (0, 7) is:",
+   "options": [
+    "(0,−7)",
+    "(−7,0)",
+    "(7,0)",
+    "(0, 7)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 7)",
+   "explanation": "On axis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in x-axis maps (a,b) to (a,−b).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect (−3, 0) in the y = x line.",
+   "back": "(0, −3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the origin of (x,y) gives:",
+   "options": [
+    "(y,x)",
+    "(−y,x)",
+    "(x,−y)",
+    "(−x,−y)"
+   ],
+   "correctIndex": 3,
+   "back": "(−x,−y)",
+   "explanation": "Negate both.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A reflection changes orientation but not size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in y = x of (0,5) is:",
+   "options": [
+    "(−5,0)",
+    "(0,−5)",
+    "(0,5)",
+    "(5, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(5, 0)",
+   "explanation": "Swap.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the y-axis of (−4, 2) is:",
+   "options": [
+    "(4,−2)",
+    "(4, 2)",
+    "(−4,−2)",
+    "(−4,2)"
+   ],
+   "correctIndex": 1,
+   "back": "(4, 2)",
+   "explanation": "Negate x.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the origin of (1,−6) is:",
+   "options": [
+    "(1,6)",
+    "(−1,−6)",
+    "(−1, 6)",
+    "(6,1)"
+   ],
+   "correctIndex": 2,
+   "back": "(−1, 6)",
+   "explanation": "Negate both.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in a line maps a point on that line to itself.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect (2,3) in the line x = 0.",
+   "back": "(−2, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in x-axis of y = 3 is:",
+   "options": [
+    "y = 3",
+    "y = −3",
+    "y = 0",
+    "x = 3"
+   ],
+   "correctIndex": 1,
+   "back": "y = −3",
+   "explanation": "Negate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in the x-axis changes the sign of y-coordinates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect the line y = x + 1 in the x-axis.",
+   "back": "y = −x − 1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the line y = 0 is the same as reflection in:",
+   "options": [
+    "the y-axis",
+    "y = x",
+    "the x-axis",
+    "the origin"
+   ],
+   "correctIndex": 2,
+   "back": "the x-axis",
+   "explanation": "Same.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in y = −x swaps and negates coordinates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect (1,2) in y = −x.",
+   "back": "(−2, −1).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which equation describes the reflection of y = |x| in the x-axis?",
+   "options": [
+    "y = |x|",
+    "y = −|x|",
+    "x = |y|",
+    "y = |−x|"
+   ],
+   "correctIndex": 1,
+   "back": "y = −|x|",
+   "explanation": "Negate.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection of a circle centred at origin in x-axis is the same circle.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect the parabola y = (x−1)² in the x-axis.",
+   "back": "y = −(x−1)².",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes reflection?",
+   "options": [
+    "flip across a line",
+    "stretch uniformly",
+    "turn around a point",
+    "slide along a vector"
+   ],
+   "correctIndex": 0,
+   "back": "flip across a line",
+   "explanation": "Reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A reflected figure is congruent to the original.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of the square (0,0),(1,0),(1,1),(0,1) under reflection in y=x.",
+   "back": "same square.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Reflection in the origin of the point (2,−3) gives:",
+   "options": [
+    "(3,−2)",
+    "(−2,−3)",
+    "(−2, 3)",
+    "(2,3)"
+   ],
+   "correctIndex": 2,
+   "back": "(−2, 3)",
+   "explanation": "Point reflection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in the y-axis changes the sign of x-coordinates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Reflect (5,5) in y=−x.",
+   "back": "(−5, −5).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transformation maps (a,b) to (b,a)?",
+   "options": [
+    "rotation 90°",
+    "dilation",
+    "reflection in y = −x",
+    "reflection in y = x"
+   ],
+   "correctIndex": 3,
+   "back": "reflection in y = x",
+   "explanation": "Swap.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Reflection in y = x preserves distances.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the image of (0,0) under any reflection through the origin?",
+   "back": "(0, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

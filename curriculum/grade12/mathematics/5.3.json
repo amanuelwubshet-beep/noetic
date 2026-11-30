@@ -1,0 +1,507 @@
+{
+ "summary": "Saving, investing and borrowing: savings accounts, sinking funds, loans with amortisation, credit card interest, and investment growth. Monthly payments on a loan are computed using PV = P[1 − (1+i)^(−n)]/i.",
+ "keyPoints": [
+  "Loan payment P = PV·i/(1 − (1+i)^(−n)).",
+  "Sinking fund: FV of an annuity.",
+  "Interest i = annual rate / periods."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Loans and savings involve interest, instalments and balances. A sinking fund saves regular payments to reach a target. Loan instalments cover interest on the outstanding balance and reduce the principal."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Convert the annual rate to the period rate. 2. For savings, use the future value of an annuity to find the total. 3. For loans, use the present value of an annuity to find the regular payment."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Saving 100 birr each month at 12% annual (1% monthly) for 12 months gives FV = 100 × ((1.01¹² − 1)/0.01) ≈ 1268.25 birr."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Monthly savings of 100 for 12 months at 0% grows to:",
+   "options": [
+    "100",
+    "1000",
+    "1200",
+    "1300"
+   ],
+   "correctIndex": 2,
+   "back": "1200",
+   "explanation": "12·100.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Borrowing 1000 at 12% annual, monthly rate:",
+   "options": [
+    "1%",
+    "12%",
+    "2%",
+    "0.12%"
+   ],
+   "correctIndex": 0,
+   "back": "1%",
+   "explanation": "12/12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which term describes repaying a loan with regular payments that cover interest and principal?",
+   "options": [
+    "dividend",
+    "depreciation",
+    "amortisation",
+    "inflation"
+   ],
+   "correctIndex": 2,
+   "back": "amortisation",
+   "explanation": "Amortisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Credit card interest is typically:",
+   "options": [
+    "compounded",
+    "zero",
+    "simple and fixed",
+    "paid once"
+   ],
+   "correctIndex": 0,
+   "back": "compounded",
+   "explanation": "Compounded.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Making larger payments reduces total interest paid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Investing early gives more time for growth.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find monthly interest rate for 6% annual nominal rate.",
+   "back": "0.5%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many monthly payments for a 2-year loan?",
+   "back": "24.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sinking fund?",
+   "back": "regular savings to reach a future sum.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases a sinking fund’s final amount?",
+   "options": [
+    "higher interest rate",
+    "lower payments",
+    "shorter period",
+    "lower target"
+   ],
+   "correctIndex": 0,
+   "back": "higher interest rate",
+   "explanation": "Growth.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Simple interest is charged only on principal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find total interest on 1000 at 5% simple for 2 years.",
+   "back": "100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A loan with monthly payments of 200 for 36 months, total paid:",
+   "options": [
+    "7200",
+    "6000",
+    "200",
+    "7000"
+   ],
+   "correctIndex": 0,
+   "back": "7200",
+   "explanation": "36·200.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loan interest is usually calculated on the outstanding balance.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why paying off a loan early can save interest.",
+   "back": "less balance accrues interest.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An investment of 5000 at 8% compounded yearly for 5 years is about:",
+   "options": [
+    "6500",
+    "6000",
+    "7347",
+    "8000"
+   ],
+   "correctIndex": 2,
+   "back": "7347",
+   "explanation": "5000·1.08⁵.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Investments always grow at a guaranteed rate.",
+   "back": "False",
+   "explanation": "Risk varies.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one risk of investing.",
+   "back": "market fluctuation (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of borrowing?",
+   "options": [
+    "savings account",
+    "fixed deposit",
+    "mortgage",
+    "sinking fund"
+   ],
+   "correctIndex": 2,
+   "back": "mortgage",
+   "explanation": "Loan.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Annual percentage rate (APR) includes fees.",
+   "back": "True",
+   "explanation": "Usually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the annual interest on 2000 at 4.5%.",
+   "back": "90.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which term means “interest on interest”?",
+   "options": [
+    "compound interest",
+    "rebate",
+    "simple interest",
+    "discount"
+   ],
+   "correctIndex": 0,
+   "back": "compound interest",
+   "explanation": "Compound.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Savings accounts can earn compound interest.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the effect of inflation on savings?",
+   "back": "reduces real purchasing power.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a bond?",
+   "options": [
+    "a credit card",
+    "a loan to a borrower paying interest",
+    "a share of ownership",
+    "a deposit"
+   ],
+   "correctIndex": 1,
+   "back": "a loan to a borrower paying interest",
+   "explanation": "Bond.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Bonds pay fixed interest.",
+   "back": "True",
+   "explanation": "Usually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find monthly payment roughly for 1000 at 0% over 10 months.",
+   "back": "100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which increases monthly loan payment?",
+   "options": [
+    "higher principal",
+    "larger payments",
+    "longer term",
+    "lower rate"
+   ],
+   "correctIndex": 0,
+   "back": "higher principal",
+   "explanation": "Principal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Longer loan terms usually mean more total interest.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason to start a sinking fund early.",
+   "back": "compound growth over time (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A savings goal of 10000 in 5 years with 0% interest needs monthly savings of:",
+   "options": [
+    "about 166.67",
+    "1000",
+    "166.67 yearly",
+    "100"
+   ],
+   "correctIndex": 0,
+   "back": "about 166.67",
+   "explanation": "10000/60.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diversifying investments reduces risk.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a fixed deposit?",
+   "back": "savings held for a fixed term at fixed rate.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes liquidity?",
+   "options": [
+    "return rate",
+    "inflation",
+    "ease of converting to cash",
+    "debt size"
+   ],
+   "correctIndex": 2,
+   "back": "ease of converting to cash",
+   "explanation": "Liquidity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Emergency funds should be liquid.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Define principal in a loan.",
+   "back": "amount borrowed.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Principal 500 at 2% simple for 5 years earns:",
+   "options": [
+    "5",
+    "10",
+    "50",
+    "500"
+   ],
+   "correctIndex": 2,
+   "back": "50",
+   "explanation": "500·0.02·5=50.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A savings plan saving 50 monthly with 0% for 2 years totals:",
+   "options": [
+    "100",
+    "1200",
+    "600",
+    "2400"
+   ],
+   "correctIndex": 1,
+   "back": "1200",
+   "explanation": "50·24.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is compound growth?",
+   "options": [
+    "interest added then earns interest",
+    "interest on principal only",
+    "fixed bonus",
+    "flat fee"
+   ],
+   "correctIndex": 0,
+   "back": "interest added then earns interest",
+   "explanation": "Compound.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An overdraft charges:",
+   "options": [
+    "interest on negative balance",
+    "interest on positive balance",
+    "nothing",
+    "a refund"
+   ],
+   "correctIndex": 0,
+   "back": "interest on negative balance",
+   "explanation": "Overdraft.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Loan repayments include both interest and principal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Monthly rate equals annual rate divided by 12.",
+   "back": "True",
+   "explanation": "For nominal rate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find monthly rate for 12% annual nominal.",
+   "back": "1%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A loan of 600 at 0% repaid over 6 months: monthly payment?",
+   "back": "100.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which benefits a long-term investor most?",
+   "options": [
+    "zero-risk account",
+    "compounding over decades",
+    "no interest account",
+    "cash on hand"
+   ],
+   "correctIndex": 1,
+   "back": "compounding over decades",
+   "explanation": "Compounding.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Investments carry risk of loss.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between savings and investing.",
+   "back": "savings are low-risk; investing aims to grow money with risk.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An emergency fund should be kept:",
+   "options": [
+    "in a lottery",
+    "in an accessible account",
+    "not at all",
+    "in illiquid assets"
+   ],
+   "correctIndex": 1,
+   "back": "in an accessible account",
+   "explanation": "Liquidity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Early repayment of a loan can reduce interest.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an annuity in savings context?",
+   "back": "a series of equal regular deposits.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

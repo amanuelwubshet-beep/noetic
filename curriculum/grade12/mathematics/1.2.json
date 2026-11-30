@@ -1,0 +1,514 @@
+{
+ "summary": "Arithmetic sequence: aₙ = a₁ + (n−1)d, sum Sₙ = n/2 (2a₁ + (n−1)d). Geometric sequence: aₙ = a₁ rⁿ⁻¹, sum Sₙ = a₁(1 − rⁿ)/(1 − r) for r ≠ 1.",
+ "keyPoints": [
+  "Arithmetic: constant difference d.",
+  "Geometric: constant ratio r.",
+  "Sₙ formulas."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "An arithmetic sequence has a constant difference d: aₙ = a₁ + (n − 1)d. Its sum is Sₙ = n(a₁ + aₙ)/2. A geometric sequence has a constant ratio r: aₙ = a₁ rⁿ⁻¹, with sum Sₙ = a₁(1 − rⁿ)/(1 − r) for r ≠ 1."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Decide arithmetic (common difference) or geometric (common ratio). 2. Identify a₁ and d or r. 3. Use the nth-term formula to find any term. 4. Use the sum formula for totals. 5. Solve for unknowns with simultaneous equations if needed."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The sum of the first 20 terms of 5, 8, 11, … has a₂₀ = 5 + 19 × 3 = 62, so S₂₀ = 20(5 + 62)/2 = 670."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The common difference of 3,7,11,15 is:",
+   "options": [
+    "7",
+    "3",
+    "4",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "7−3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The 10th term of an arithmetic sequence with a₁=2, d=3 is:",
+   "options": [
+    "29",
+    "32",
+    "26",
+    "21"
+   ],
+   "correctIndex": 0,
+   "back": "29",
+   "explanation": "2+9·3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of first 5 terms of 1,2,3,4,5 is:",
+   "options": [
+    "25",
+    "10",
+    "15",
+    "20"
+   ],
+   "correctIndex": 2,
+   "back": "15",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Common ratio of 3,6,12,24 is:",
+   "options": [
+    "4",
+    "1/2",
+    "3",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "6/3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The 6th term of geometric sequence a₁=1, r=2 is:",
+   "options": [
+    "32",
+    "64",
+    "12",
+    "16"
+   ],
+   "correctIndex": 0,
+   "back": "32",
+   "explanation": "2⁵.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of first 4 terms of geometric 2,4,8,16 is:",
+   "options": [
+    "32",
+    "28",
+    "40",
+    "30"
+   ],
+   "correctIndex": 3,
+   "back": "30",
+   "explanation": "2+4+8+16.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "In an arithmetic sequence, consecutive terms differ by a constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In a geometric sequence, the ratio of consecutive terms is constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The formula for the nth term of an arithmetic sequence is aₙ = a₁ + (n−1) ______.",
+   "back": "d",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of 1 to 100 (arithmetic).",
+   "back": "5050.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 8th term of 5, 9, 13, …",
+   "back": "33.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a geometric sequence?",
+   "back": "sequence with constant ratio between terms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of infinite geometric series 1 + 1/2 + 1/4 + … equals:",
+   "options": [
+    "1",
+    "∞",
+    "1/2",
+    "2"
+   ],
+   "correctIndex": 3,
+   "back": "2",
+   "explanation": "1/(1−1/2).",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The geometric series with |r| < 1 converges.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of first 10 terms of 2,4,8,… (a₁=2, r=2).",
+   "back": "2046.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If a₁=7 and d=−2, a₄ equals:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "−1"
+   ],
+   "correctIndex": 1,
+   "back": "1",
+   "explanation": "7 −6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric sequences can have negative ratios.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the common ratio if a₂=6 and a₄=54.",
+   "back": "r = 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of arithmetic series with a₁=1, a_n=19, n=10:",
+   "options": [
+    "95",
+    "100",
+    "90",
+    "110"
+   ],
+   "correctIndex": 1,
+   "back": "100",
+   "explanation": "n/2(a₁+a_n).",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arithmetic sums use average of first and last term.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find n if 3 + 6 + ... + 3n = 45.",
+   "back": "n = 5 (3·n(n+1)/2 = 45).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the sum formula for geometric sequences?",
+   "back": "Sₙ = a₁(1 − rⁿ)/(1 − r).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “arithmetic mean” of a and b?",
+   "options": [
+    "ab",
+    "a−b",
+    "a/b",
+    "(a+b)/2"
+   ],
+   "correctIndex": 3,
+   "back": "(a+b)/2",
+   "explanation": "Mean.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric mean of a and b is √(ab).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the geometric mean of 4 and 9.",
+   "back": "6.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The 9th term of an arithmetic sequence with a₁=5, d=2 is:",
+   "options": [
+    "19",
+    "17",
+    "21",
+    "23"
+   ],
+   "correctIndex": 2,
+   "back": "21",
+   "explanation": "5+8·2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The 4th term of a geometric sequence with a₁=3, r=−2 is:",
+   "options": [
+    "−6",
+    "24",
+    "−24",
+    "12"
+   ],
+   "correctIndex": 2,
+   "back": "−24",
+   "explanation": "3·(−2)³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an arithmetic sequence?",
+   "options": [
+    "1, 2, 4, 8",
+    "2, 4, 8, 16",
+    "3, 1, 3, 1",
+    "2, 5, 8, 11"
+   ],
+   "correctIndex": 3,
+   "back": "2, 5, 8, 11",
+   "explanation": "Constant difference 3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a geometric sequence?",
+   "options": [
+    "2, 4, 6, 9",
+    "5, 10, 15, 20",
+    "1, 3, 6, 10",
+    "5, 10, 20, 40"
+   ],
+   "correctIndex": 3,
+   "back": "5, 10, 20, 40",
+   "explanation": "Ratio 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An arithmetic sequence with d = 0 is constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric sequences with r = 1 are constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of the first 20 terms of 3, 7, 11, … (arithmetic).",
+   "back": "820.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of 3 + 6 + 12 + 24 + 48 (geometric, 5 terms).",
+   "back": "93.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of 5 + 10 + 15 + ... + 50 is:",
+   "options": [
+    "225",
+    "300",
+    "250",
+    "275"
+   ],
+   "correctIndex": 3,
+   "back": "275",
+   "explanation": "10 terms? 5·(1+...+10)=275.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Geometric mean of a and b is ______.",
+   "back": "√(ab)",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the 5th term of 2, −4, 8, … (r=−2).",
+   "back": "32.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which sequence has common difference −3?",
+   "options": [
+    "10, 9, 8",
+    "10, 20, 30",
+    "10, 7, 4, 1",
+    "10, 13, 16"
+   ],
+   "correctIndex": 2,
+   "back": "10, 7, 4, 1",
+   "explanation": "−3.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sum of geometric series with r = 1 is a·n.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find n if a geometric term 2·3ⁿ⁻¹ = 162.",
+   "back": "n = 5.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes the common difference in arithmetic sequence?",
+   "options": [
+    "a₂ · a₁",
+    "a₁ + a₂",
+    "a₂ − a₁",
+    "a₁ / a₂"
+   ],
+   "correctIndex": 2,
+   "back": "a₂ − a₁",
+   "explanation": "Difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric sequences can have negative terms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the sum of 1 + 2 + 4 + 8 + … + 512.",
+   "back": "1023.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of terms from 4 to 100 with step 4 is:",
+   "options": [
+    "24",
+    "26",
+    "20",
+    "25"
+   ],
+   "correctIndex": 3,
+   "back": "25",
+   "explanation": "100/4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Arithmetic mean of an arithmetic sequence equals (first+last)/2.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the middle term of 3, 6, 9, 12, 15.",
+   "back": "9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes ratio test for geometric?",
+   "options": [
+    "a_{n+1}/aₙ constant",
+    "aₙ constant",
+    "aₙ − aₙ₋₁ constant",
+    "aₙ = 0"
+   ],
+   "correctIndex": 0,
+   "back": "a_{n+1}/aₙ constant",
+   "explanation": "Ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Geometric growth is faster than arithmetic growth in the long run.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the common ratio of 81, 27, 9, …",
+   "back": "1/3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sum of 2 + 6 + 18 + 54 is:",
+   "options": [
+    "80",
+    "78",
+    "84",
+    "72"
+   ],
+   "correctIndex": 0,
+   "back": "80",
+   "explanation": "2·(3⁴−1)/2=80.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "If a₁ = 0 for a geometric sequence, all terms are zero.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

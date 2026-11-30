@@ -1,0 +1,507 @@
+{
+ "summary": "Grouped data are organised into class intervals with frequencies. Class width, class mark (midpoint) and cumulative frequency help summarise the data.",
+ "keyPoints": [
+  "Class width = upper − lower limit.",
+  "Class mark = (lower + upper)/2.",
+  "Cumulative frequency adds frequencies up to each class."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Grouped data are arranged in classes (intervals). Class limits give the lowest and highest values of each class. The class width is upper limit minus lower limit. The class mark (midpoint) represents the class in calculations: (lower + upper)/2. Frequency is the number of values in a class."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Find the range: largest minus smallest value. 2. Choose about 5 to 10 classes of equal width. 3. Tally the values into classes. 4. Compute class marks for later calculations."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Test scores from 40 to 79 grouped as 40–49, 50–59, 60–69, 70–79 have width 10 and class marks 44.5, 54.5, 64.5, 74.5."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A class 10–20 has class width:",
+   "options": [
+    "10",
+    "5",
+    "20",
+    "15"
+   ],
+   "correctIndex": 0,
+   "back": "10",
+   "explanation": "Difference of limits.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The class mark of 10–20 is:",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "15"
+   ],
+   "correctIndex": 3,
+   "back": "15",
+   "explanation": "Midpoint.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If frequencies are 3, 5, 2 for classes in order, cumulative frequency of the second class is:",
+   "options": [
+    "5",
+    "10",
+    "3",
+    "8"
+   ],
+   "correctIndex": 3,
+   "back": "8",
+   "explanation": "3+5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The total frequency for frequencies 4, 6, 10 is:",
+   "options": [
+    "20",
+    "10",
+    "16",
+    "24"
+   ],
+   "correctIndex": 0,
+   "back": "20",
+   "explanation": "Sum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Class intervals should not overlap.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Class marks are the lower class limits.",
+   "back": "False",
+   "explanation": "They are midpoints.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The midpoint of a class is called the class ______.",
+   "back": "mark",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the class width of 20–35.",
+   "back": "15.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the class mark of 40–50.",
+   "back": "45.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is cumulative frequency?",
+   "back": "running total of frequencies.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A frequency table with classes 0–5, 5–10 has the next lower limit:",
+   "options": [
+    "5",
+    "15",
+    "10",
+    "0"
+   ],
+   "correctIndex": 2,
+   "back": "10",
+   "explanation": "Continue.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Grouped frequency tables summarise large data sets.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given classes 0–4 (f=2), 4–8 (f=5), total frequency?",
+   "back": "7.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Relative frequency is:",
+   "options": [
+    "frequency squared",
+    "frequency times total",
+    "total minus frequency",
+    "frequency divided by total"
+   ],
+   "correctIndex": 3,
+   "back": "frequency divided by total",
+   "explanation": "Relative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative frequencies sum to 1.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If f=5 out of total 20, relative frequency?",
+   "back": "0.25.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “class boundary”?",
+   "options": [
+    "class width",
+    "class mark",
+    "class size",
+    "value between classes"
+   ],
+   "correctIndex": 3,
+   "back": "value between classes",
+   "explanation": "Boundary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Class boundaries are usually half a unit beyond limits for continuous data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the class boundaries of 10–20 (continuous, unit 1).",
+   "back": "9.5 and 20.5 (if data are integers).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “histogram bar height”?",
+   "options": [
+    "frequency density",
+    "class limit",
+    "cumulative total",
+    "class mark"
+   ],
+   "correctIndex": 0,
+   "back": "frequency density",
+   "explanation": "Density.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Histograms are used for grouped continuous data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why class intervals should be equal in width when possible.",
+   "back": "it makes comparison of frequencies fair.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the upper class limit of 30–45?",
+   "options": [
+    "30",
+    "37.5",
+    "15",
+    "45"
+   ],
+   "correctIndex": 3,
+   "back": "45",
+   "explanation": "Right end.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A frequency distribution shows how values are spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one reason for using cumulative frequency.",
+   "back": "to find medians and quartiles easily.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A class 5–9 has class mark:",
+   "options": [
+    "14",
+    "7",
+    "9",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "7",
+   "explanation": "(5+9)/2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A class 50–60 has width:",
+   "options": [
+    "60",
+    "5",
+    "110",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "Difference.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Frequencies 1,4,6 give cumulative 1,5,11; total is:",
+   "options": [
+    "11",
+    "6",
+    "12",
+    "10"
+   ],
+   "correctIndex": 0,
+   "back": "11",
+   "explanation": "Last cumulative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Class 0–10 with f=0 means:",
+   "options": [
+    "total zero",
+    "mean zero",
+    "all data in class",
+    "no data in that class"
+   ],
+   "correctIndex": 3,
+   "back": "no data in that class",
+   "explanation": "Zero freq.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The sum of all frequencies equals the sample size.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cumulative frequencies can decrease.",
+   "back": "False",
+   "explanation": "They never decrease.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the class mark of 100–120.",
+   "back": "110.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given classes 10–15 (f=3), 15–20 (f=7), 20–25 (f=5), total?",
+   "back": "15.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Relative frequency of a class with f=6 out of 24 is:",
+   "options": [
+    "0.25",
+    "0.5",
+    "4",
+    "0.75"
+   ],
+   "correctIndex": 0,
+   "back": "0.25",
+   "explanation": "6/24.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative frequency is a proportion.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the relative frequency of f=12 out of total 40 (as a decimal).",
+   "back": "0.3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “open-ended class”?",
+   "options": [
+    "class with zero mark",
+    "class with equal width",
+    "class with no data",
+    "class with no upper or lower limit"
+   ],
+   "correctIndex": 3,
+   "back": "class with no upper or lower limit",
+   "explanation": "Open-ended.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unequal class widths can make histograms harder to compare.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compute cumulative frequency at the third class if frequencies 2, 5, 3.",
+   "back": "10.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “interval of data”?",
+   "options": [
+    "total count",
+    "range of values in a class",
+    "number of classes",
+    "mean value"
+   ],
+   "correctIndex": 1,
+   "back": "range of values in a class",
+   "explanation": "Interval.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Classes should be mutually exclusive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how to decide the class width.",
+   "back": "divide range by number of desired classes (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Number of classes is typically chosen between:",
+   "options": [
+    "100 and 200",
+    "1 and 2",
+    "5 and 20",
+    "0 and 1"
+   ],
+   "correctIndex": 2,
+   "back": "5 and 20",
+   "explanation": "Rule of thumb.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Class intervals are usually of equal width.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find class mark of 0.5–1.5.",
+   "back": "1.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The lower class limit of 20–30 is:",
+   "options": [
+    "10",
+    "25",
+    "20",
+    "30"
+   ],
+   "correctIndex": 2,
+   "back": "20",
+   "explanation": "Start.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Class marks are used to estimate the mean of grouped data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the frequency density?",
+   "back": "frequency divided by class width.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cumulative frequency at the end equals:",
+   "options": [
+    "zero",
+    "number of classes",
+    "total frequency",
+    "average"
+   ],
+   "correctIndex": 2,
+   "back": "total frequency",
+   "explanation": "Last.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Grouped data lose some detail compared with raw data.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

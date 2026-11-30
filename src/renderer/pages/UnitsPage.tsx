@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Select } from '../components/Select'
 import { motion } from 'framer-motion'
 import {
   BookOpen,
@@ -124,17 +125,13 @@ export function UnitsPage({
         </div>
 
         {decks.length > 1 && (
-          <select
+          <Select
+            className="w-60"
+            ariaLabel="Deck"
             value={deck.id}
-            onChange={(e) => setDeckId(e.target.value)}
-            className="max-w-[240px] rounded-xl border border-border bg-surface-raised px-3 py-2 text-sm outline-none dark:border-border-dark dark:bg-surface-dark-raised"
-          >
-            {decks.map((d) => (
-              <option key={d.id} value={d.id}>
-                {d.title}
-              </option>
-            ))}
-          </select>
+            onChange={(v) => setDeckId(v)}
+            options={decks.map((d) => ({ value: d.id, label: d.title }))}
+          />
         )}
       </header>
 
@@ -177,7 +174,7 @@ export function UnitsPage({
           }
         />
       ) : (
-        <div className="space-y-3">
+        <div className="space-y-2">
           {units.map((unit, i) => (
             <UnitCard
               key={unit.name + i}
@@ -198,7 +195,7 @@ export function UnitsPage({
 function Stat({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) {
   return (
     <div className="min-w-0">
-      <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
+      <div className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
         {icon}
         {label}
       </div>
@@ -262,7 +259,7 @@ function UnitCard({
           </h3>
           {count > 0 && (
             <ProgressBar
-              className="mt-2.5 h-1.5"
+              className="mt-2 h-1.5"
               value={t.answered / count}
               tone={done ? 'success' : 'brand'}
             />
@@ -303,7 +300,7 @@ function UnitCard({
           transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
           className="overflow-hidden"
         >
-          <div className="space-y-5 border-t border-border px-5 py-5 dark:border-border-dark">
+          <div className="space-y-4 border-t border-border px-5 py-5 dark:border-border-dark">
             {unit.summary ? (
               <p className="text-sm leading-relaxed text-ink-muted dark:text-ink-dark-muted">
                 {unit.summary}
@@ -316,13 +313,13 @@ function UnitCard({
 
             {unit.keyPoints.length > 0 && (
               <div>
-                <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
+                <div className="mb-2 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
                   <Lightbulb className="h-3.5 w-3.5 text-warning" />
                   Key points
                 </div>
-                <ul className="space-y-1.5">
+                <ul className="space-y-1">
                   {unit.keyPoints.map((point, i) => (
-                    <li key={i} className="flex gap-2.5 text-sm text-ink-muted dark:text-ink-dark-muted">
+                    <li key={i} className="flex gap-2 text-sm text-ink-muted dark:text-ink-dark-muted">
                       <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-brand-400" />
                       <span>{point}</span>
                     </li>
@@ -332,7 +329,7 @@ function UnitCard({
             )}
 
             <div>
-              <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
+              <div className="mb-2 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
                 <BookOpen className="h-3.5 w-3.5" />
                 Questions in this unit ({count})
               </div>
@@ -344,11 +341,11 @@ function UnitCard({
               ) : (
                 <>
                   {t.answered > 0 && (
-                    <p className="mb-3 text-[12px] font-medium text-ink-muted dark:text-ink-dark-muted">
+                    <p className="mb-2 text-[12px] font-medium text-ink-muted dark:text-ink-dark-muted">
                       {t.correct} of {t.attempts} correct so far
                     </p>
                   )}
-                  <ol className="max-h-[480px] space-y-3 overflow-y-auto pr-1">
+                  <ol className="max-h-[480px] space-y-2 overflow-y-auto pr-1">
                     {questions.map((q, i) => (
                       <QuestionItem
                         key={q.id}
@@ -404,12 +401,12 @@ function QuestionItem({
 
   return (
     <li className="rounded-xl border border-border p-3.5 dark:border-border-dark">
-      <div className="flex items-start gap-2.5">
+      <div className="flex items-start gap-2">
         <span className="mt-px shrink-0 text-[11px] font-semibold text-ink-faint dark:text-ink-dark-faint">
           {index + 1}.
         </span>
         <div className="min-w-0 flex-1">
-          <div className="flex items-start justify-between gap-3">
+          <div className="flex items-start justify-between gap-2">
             <p className="text-sm font-medium text-ink dark:text-ink-dark">{q.front}</p>
             {answeredBefore && picked === null && (
               <span
@@ -426,7 +423,7 @@ function QuestionItem({
           </div>
 
           {isMcq ? (
-            <div className="mt-2 space-y-1.5">
+            <div className="mt-2 space-y-1">
               {q.options!.map((opt, j) => {
                 const isCorrect = j === correctIndex
                 const isPicked = j === picked
@@ -438,7 +435,7 @@ function QuestionItem({
                     disabled={reveal}
                     onClick={() => void pick(j)}
                     className={cn(
-                      'flex w-full items-start gap-2.5 rounded-2xl border border-border px-3.5 py-2.5 text-left text-[13px] shadow-clay transition-all duration-200',
+                      'flex w-full items-start gap-2 rounded-2xl border border-border px-3.5 py-2.5 text-left text-[13px] shadow-clay transition-all duration-200',
                       !reveal &&
                         'bg-surface-raised  hover:-translate-y-0.5 hover:border-white/90 hover:bg-surface hover:shadow-lift active:translate-y-0.5 active:shadow-clay-press dark:border-border-dark dark:bg-surface-dark-raised dark:hover:bg-white/[0.12]',
                       reveal && isCorrect &&
@@ -458,7 +455,7 @@ function QuestionItem({
               })}
             </div>
           ) : (
-            <p className="mt-1.5 text-[13px] text-ink-muted dark:text-ink-dark-muted">{q.back}</p>
+            <p className="mt-1 text-[13px] text-ink-muted dark:text-ink-dark-muted">{q.back}</p>
           )}
 
           {picked !== null && (
@@ -474,7 +471,7 @@ function QuestionItem({
                 {picked === correctIndex ? 'Correct!' : 'Not quite.'}
               </p>
               {q.explanation && (
-                <p className="mt-0.5 text-ink-muted dark:text-ink-dark-muted">{q.explanation}</p>
+                <p className="mt-1 text-ink-muted dark:text-ink-dark-muted">{q.explanation}</p>
               )}
               {picked !== correctIndex && <WorkedSolution cardId={q.id} />}
             </div>

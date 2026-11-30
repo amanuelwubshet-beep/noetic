@@ -1,0 +1,506 @@
+{
+ "summary": "Relative dispersion compares spread across data sets with different units or means, using the coefficient of variation CV = σ/x̄ × 100%.",
+ "keyPoints": [
+  "CV = σ/x̄ × 100%.",
+  "Compare variability with CV."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "The coefficient of variation CV = σ/x̄ × 100% compares spread relative to the mean. It is useful when two data sets have different units or very different means."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Compute σ and the mean. 2. Divide and multiply by 100. 3. Compare CVs: the larger CV shows greater relative variability."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Set A: mean 40, σ 4, CV 10%. Set B: mean 100, σ 15, CV 15%. Set B has the larger CV, so it is relatively more variable, even though set A has the smaller mean."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "CV when σ=5 and mean=50 is:",
+   "options": [
+    "25%",
+    "50%",
+    "5%",
+    "10%"
+   ],
+   "correctIndex": 3,
+   "back": "10%",
+   "explanation": "5/50.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which data set is more variable: CV 12% or CV 8%?",
+   "options": [
+    "12%",
+    "equal",
+    "8%",
+    "cannot tell"
+   ],
+   "correctIndex": 0,
+   "back": "12%",
+   "explanation": "Higher CV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "CV is:",
+   "options": [
+    "in squared units",
+    "in kilograms",
+    "unitless",
+    "in percent only"
+   ],
+   "correctIndex": 2,
+   "back": "unitless",
+   "explanation": "Ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A mean of 0 makes CV:",
+   "options": [
+    "undefined",
+    "zero",
+    "infinite",
+    "one"
+   ],
+   "correctIndex": 0,
+   "back": "undefined",
+   "explanation": "Divide by zero.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV compares variability when means differ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Standard deviation alone always compares variability across different units.",
+   "back": "False",
+   "explanation": "CV is used for that.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "CV = (σ / mean) × ______.",
+   "back": "100%",
+   "explanation": "Percent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find CV when σ=2 and mean=8.",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Set A has mean 40, σ 4; set B mean 100, σ 15. Which is more variable?",
+   "back": "A: CV 10%; B: 15%, so B.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "When is CV useful?",
+   "back": "comparing variability of data with different means or units.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes relative dispersion?",
+   "options": [
+    "range only",
+    "spread in raw units",
+    "spread relative to the mean",
+    "variance only"
+   ],
+   "correctIndex": 2,
+   "back": "spread relative to the mean",
+   "explanation": "Relative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A larger CV indicates greater relative variability.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given mean 25 and σ 5, compute CV.",
+   "back": "20%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If two sets have the same σ but different means, which has larger CV?",
+   "options": [
+    "larger mean",
+    "smaller mean",
+    "same",
+    "cannot say"
+   ],
+   "correctIndex": 1,
+   "back": "smaller mean",
+   "explanation": "σ/mean larger when mean smaller.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV can exceed 100%.",
+   "back": "True",
+   "explanation": "Yes when σ > mean.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why CV is useful for comparing heights in cm and weights in kg.",
+   "back": "unitless ratio allows comparison.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which set has smaller CV: mean 50, σ 5 or mean 100, σ 5?",
+   "options": [
+    "mean 100",
+    "mean 50",
+    "none",
+    "equal"
+   ],
+   "correctIndex": 0,
+   "back": "mean 100",
+   "explanation": "5/100 < 5/50.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV is sensitive to the mean.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find CV of 10, 10, 10.",
+   "back": "0%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CV expresses variability as:",
+   "options": [
+    "a count",
+    "absolute units",
+    "a rank",
+    "a percentage of the mean"
+   ],
+   "correctIndex": 3,
+   "back": "a percentage of the mean",
+   "explanation": "Percent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV is also called relative standard deviation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given two investments with mean returns 5% (σ 2%) and 10% (σ 3%), compare CV.",
+   "back": "A: 40%, B: 30%; B is less variable relative.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CV is most useful when:",
+   "options": [
+    "means are very different",
+    "data are categorical",
+    "n is one",
+    "means are equal"
+   ],
+   "correctIndex": 0,
+   "back": "means are very different",
+   "explanation": "Comparison.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV can be used only for positive data.",
+   "back": "True",
+   "explanation": "Mean should be positive.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the CV of 4, 6, 8 (population σ = √(8/3)).",
+   "back": "about 0.2722 or 27.2%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a limitation of CV?",
+   "options": [
+    "uses all data",
+    "undefined when mean is 0",
+    "is always 1",
+    "cannot compare units"
+   ],
+   "correctIndex": 1,
+   "back": "undefined when mean is 0",
+   "explanation": "Mean zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV increases when the mean decreases for a fixed σ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "If σ=12 and CV=30%, find the mean.",
+   "back": "40.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which set is more consistent?",
+   "options": [
+    "CV 5%",
+    "CV 15%",
+    "CV 50%",
+    "CV 25%"
+   ],
+   "correctIndex": 0,
+   "back": "CV 5%",
+   "explanation": "Lower CV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV is useful in finance to compare risk.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean of a data set with CV = 10% and σ = 3.",
+   "back": "30.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is relative dispersion?",
+   "back": "variability expressed relative to the mean.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is NOT relative dispersion?",
+   "options": [
+    "range",
+    "IQR/median",
+    "CV",
+    "σ/mean"
+   ],
+   "correctIndex": 0,
+   "back": "range",
+   "explanation": "Range is absolute.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative dispersion measures are unitless.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given σ=0.5 and mean=2, compute CV.",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CV of σ=3, mean=12 is:",
+   "options": [
+    "36%",
+    "4%",
+    "25%",
+    "3%"
+   ],
+   "correctIndex": 2,
+   "back": "25%",
+   "explanation": "3/12.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "CV of σ=9, mean=30 is:",
+   "options": [
+    "9%",
+    "30%",
+    "270%",
+    "3%"
+   ],
+   "correctIndex": 1,
+   "back": "30%",
+   "explanation": "9/30.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which data set has the larger relative variability: mean 100 σ 10 or mean 20 σ 4?",
+   "options": [
+    "cannot tell",
+    "mean 100 σ 10",
+    "equal",
+    "mean 20 σ 4 (CV 20% vs 10%)"
+   ],
+   "correctIndex": 3,
+   "back": "mean 20 σ 4 (CV 20% vs 10%)",
+   "explanation": "CV 20 vs 10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For mean 50 and CV 20%, σ is:",
+   "options": [
+    "2.5",
+    "40",
+    "20",
+    "10"
+   ],
+   "correctIndex": 3,
+   "back": "10",
+   "explanation": "0.2·50.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV is useful when comparing data with different units.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A CV of 0% means no variation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the mean if σ=6 and CV = 15%.",
+   "back": "40.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find σ if mean = 80 and CV = 5%.",
+   "back": "4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a relative measure?",
+   "options": [
+    "CV",
+    "variance",
+    "σ",
+    "range"
+   ],
+   "correctIndex": 0,
+   "back": "CV",
+   "explanation": "CV is ratio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Relative dispersion is independent of units.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the coefficient of variation?",
+   "back": "ratio of standard deviation to mean, often as a percentage.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two investments: CV 15% and CV 22%. Which is riskier by relative spread?",
+   "options": [
+    "equal",
+    "zero",
+    "CV 15%",
+    "CV 22%"
+   ],
+   "correctIndex": 3,
+   "back": "CV 22%",
+   "explanation": "Higher CV.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Compare heights (mean 170 cm, σ 8) with weights (mean 65 kg, σ 5). Which has greater relative variation?",
+   "back": "heights 4.7%, weights 7.7%; weights.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "CV is undefined when:",
+   "options": [
+    "mean = 0",
+    "σ = 0",
+    "n = 1",
+    "range = 0"
+   ],
+   "correctIndex": 0,
+   "back": "mean = 0",
+   "explanation": "Division by zero.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "CV can be used with positive data only (typically).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

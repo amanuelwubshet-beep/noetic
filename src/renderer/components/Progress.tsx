@@ -96,7 +96,7 @@ export function Stat({
   icon?: ReactNode
 }) {
   return (
-    <div className="card-surface flex items-start gap-3 p-4">
+    <div className="card-surface flex items-start gap-2 p-4">
       {icon && (
         <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600 dark:bg-brand-500/15 dark:text-brand-300">
           {icon}
@@ -106,8 +106,8 @@ export function Stat({
         <div className="text-[11px] font-medium uppercase tracking-wide text-ink-faint dark:text-ink-dark-faint">
           {label}
         </div>
-        <div className="mt-0.5 truncate text-xl font-semibold text-ink dark:text-ink-dark">{value}</div>
-        {hint && <div className="mt-0.5 truncate text-xs text-ink-muted dark:text-ink-dark-muted">{hint}</div>}
+        <div className="mt-1 truncate text-xl font-semibold text-ink dark:text-ink-dark">{value}</div>
+        {hint && <div className="mt-1 truncate text-xs text-ink-muted dark:text-ink-dark-muted">{hint}</div>}
       </div>
     </div>
   )

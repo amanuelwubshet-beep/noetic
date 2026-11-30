@@ -1,0 +1,543 @@
+{
+ "summary": "The cell cycle has interphase (G1, S, G2) and mitosis or meiosis. Mitosis produces two identical diploid daughter cells; meiosis produces four haploid gametes with genetic variation through crossing over and independent assortment.",
+ "keyPoints": [
+  "Interphase: G1, S (DNA synthesis), G2.",
+  "Mitosis: prophase, metaphase, anaphase, telophase.",
+  "Meiosis I reduces chromosome number; meiosis II separates sister chromatids.",
+  "Crossing over and independent assortment create variation."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 4.3 covers the cell cycle, mitosis and meiosis, the stages of each, and how crossing over and independent assortment create genetic variation."
+  },
+  {
+   "heading": "Mitosis",
+   "body": "Produces two identical diploid cells for growth and repair; phases are prophase, metaphase, anaphase, telophase, then cytokinesis."
+  },
+  {
+   "heading": "Meiosis",
+   "body": "Two divisions produce four haploid gametes; crossing over in prophase I and independent assortment in metaphase I create variation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Interphase includes which phases?",
+   "options": [
+    "anaphase only",
+    "cytokinesis only",
+    "prophase and telophase",
+    "G1, S and G2"
+   ],
+   "correctIndex": 3,
+   "back": "G1, S and G2",
+   "explanation": "Interphase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "DNA replication occurs during:",
+   "options": [
+    "G2",
+    "M phase",
+    "S phase",
+    "G1"
+   ],
+   "correctIndex": 2,
+   "back": "S phase",
+   "explanation": "S phase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mitosis produces:",
+   "options": [
+    "gametes",
+    "four haploid cells",
+    "mutant cells",
+    "two genetically identical daughter cells"
+   ],
+   "correctIndex": 3,
+   "back": "two genetically identical daughter cells",
+   "explanation": "Mitosis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Meiosis produces:",
+   "options": [
+    "one large cell",
+    "two diploid identical cells",
+    "four haploid cells",
+    "two identical haploid cells"
+   ],
+   "correctIndex": 2,
+   "back": "four haploid cells",
+   "explanation": "Meiosis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Chromosomes line up in the middle in:",
+   "options": [
+    "telophase",
+    "metaphase",
+    "anaphase",
+    "prophase"
+   ],
+   "correctIndex": 1,
+   "back": "metaphase",
+   "explanation": "Metaphase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sister chromatids separate in:",
+   "options": [
+    "metaphase",
+    "anaphase",
+    "prophase",
+    "interphase"
+   ],
+   "correctIndex": 1,
+   "back": "anaphase",
+   "explanation": "Anaphase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Nuclear envelope reforms in:",
+   "options": [
+    "prophase",
+    "telophase",
+    "interphase",
+    "metaphase"
+   ],
+   "correctIndex": 1,
+   "back": "telophase",
+   "explanation": "Telophase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Crossing over occurs in:",
+   "options": [
+    "telophase II",
+    "G1",
+    "mitosis anaphase",
+    "prophase I of meiosis"
+   ],
+   "correctIndex": 3,
+   "back": "prophase I of meiosis",
+   "explanation": "Prophase I.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Independent assortment occurs in:",
+   "options": [
+    "interphase",
+    "metaphase I and anaphase I",
+    "prophase only",
+    "telophase II only"
+   ],
+   "correctIndex": 1,
+   "back": "metaphase I and anaphase I",
+   "explanation": "Assortment.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Homologous chromosomes separate in:",
+   "options": [
+    "anaphase I",
+    "mitosis anaphase",
+    "anaphase II",
+    "G1"
+   ],
+   "correctIndex": 0,
+   "back": "anaphase I",
+   "explanation": "Meiosis I.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Meiosis reduces chromosome number by half.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Mitosis produces haploid daughter cells.",
+   "back": "False",
+   "explanation": "Mitosis produces diploid cells in diploid organisms.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cytokinesis divides the cytoplasm.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mitosis is followed by ______ in the cell cycle.",
+   "back": "cytokinesis",
+   "explanation": "Stage.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The spindle is made of ______.",
+   "back": "microtubules",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Chromatids are joined at the ______.",
+   "back": "centromere",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the four stages of mitosis.",
+   "back": "prophase, metaphase, anaphase and telophase.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does meiosis create variation?",
+   "back": "crossing over and independent assortment shuffle genetic material.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why G2 is important before mitosis.",
+   "back": "the cell checks DNA and prepares for division.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a chromatid?",
+   "back": "one of two identical strands of a duplicated chromosome.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a centromere?",
+   "back": "region joining sister chromatids.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a checkpoint?",
+   "back": "a control point that ensures proper cell cycle progression.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cell cycle”?",
+   "options": [
+    "series of events from one division to the next",
+    "one cell",
+    "random growth",
+    "single division"
+   ],
+   "correctIndex": 0,
+   "back": "series of events from one division to the next",
+   "explanation": "Cycle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cytokinesis”?",
+   "options": [
+    "division of cytoplasm",
+    "cell fusion",
+    "division of nucleus",
+    "DNA copying"
+   ],
+   "correctIndex": 0,
+   "back": "division of cytoplasm",
+   "explanation": "Cytokinesis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Plant cells form a cell plate during cytokinesis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cleavage furrow”?",
+   "options": [
+    "nucleus",
+    "inward pinch in animal cell division",
+    "ribosome",
+    "cell plate in plants"
+   ],
+   "correctIndex": 1,
+   "back": "inward pinch in animal cell division",
+   "explanation": "Furrow.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a cell plate?",
+   "back": "a structure forming a new cell wall in plant cells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “tetrad”?",
+   "options": [
+    "four cells",
+    "four genes",
+    "four chromatids of a homologous pair in meiosis I",
+    "four nuclei"
+   ],
+   "correctIndex": 2,
+   "back": "four chromatids of a homologous pair in meiosis I",
+   "explanation": "Tetrad.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Synapsis occurs in prophase I.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “synapsis”?",
+   "options": [
+    "separating chromatids",
+    "DNA copying",
+    "pairing of homologous chromosomes",
+    "cell fusion"
+   ],
+   "correctIndex": 2,
+   "back": "pairing of homologous chromosomes",
+   "explanation": "Synapsis.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is mitosis important for growth?",
+   "back": "it produces new cells to replace or increase tissue.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “apoptosis”?",
+   "options": [
+    "programmed cell death",
+    "cell division",
+    "cell growth",
+    "cell fusion"
+   ],
+   "correctIndex": 0,
+   "back": "programmed cell death",
+   "explanation": "Apoptosis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cancer involves uncontrolled cell division.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oncogene”?",
+   "options": [
+    "gene for colour",
+    "gene for death only",
+    "gene for membranes",
+    "gene promoting cell growth when mutated"
+   ],
+   "correctIndex": 3,
+   "back": "gene promoting cell growth when mutated",
+   "explanation": "Oncogene.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one checkpoint in the cell cycle.",
+   "back": "G1, G2 or metaphase checkpoint (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a gamete?",
+   "back": "a haploid reproductive cell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “zygote”?",
+   "options": [
+    "gamete",
+    "somatic cell",
+    "fertilised egg",
+    "haploid cell only"
+   ],
+   "correctIndex": 2,
+   "back": "fertilised egg",
+   "explanation": "Zygote.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crossing over exchanges segments between non-sister chromatids.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nondisjunction”?",
+   "options": [
+    "failure of chromosomes to separate",
+    "perfect separation",
+    "cell fusion",
+    "DNA copying"
+   ],
+   "correctIndex": 0,
+   "back": "failure of chromosomes to separate",
+   "explanation": "Nondisjunction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an example of a disorder from nondisjunction?",
+   "back": "Down syndrome (trisomy 21).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “spindle fibres”?",
+   "options": [
+    "muscle fibres",
+    "microtubules that move chromosomes",
+    "nerve fibres",
+    "collagen fibres"
+   ],
+   "correctIndex": 1,
+   "back": "microtubules that move chromosomes",
+   "explanation": "Spindle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Centrioles help form spindle fibres in animal cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mitotic index”?",
+   "options": [
+    "cell age",
+    "proportion of cells in mitosis",
+    "cell colour",
+    "cell mass"
+   ],
+   "correctIndex": 1,
+   "back": "proportion of cells in mitosis",
+   "explanation": "Index.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must cells regulate the cell cycle?",
+   "back": "to prevent errors and uncontrolled growth.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is G0?",
+   "back": "a resting phase outside the active cycle.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “haploid cell”?",
+   "options": [
+    "cell with four sets",
+    "cell with none",
+    "cell with two sets",
+    "cell with one set of chromosomes"
+   ],
+   "correctIndex": 3,
+   "back": "cell with one set of chromosomes",
+   "explanation": "Haploid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Haploid cells are produced by meiosis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which phase is the longest in a typical cell cycle?",
+   "options": [
+    "metaphase",
+    "anaphase",
+    "interphase",
+    "telophase"
+   ],
+   "correctIndex": 2,
+   "back": "interphase",
+   "explanation": "Interphase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure forms the spindle in animal cells?",
+   "options": [
+    "centrosome with centrioles",
+    "cell plate",
+    "cell wall",
+    "vacuole"
+   ],
+   "correctIndex": 0,
+   "back": "centrosome with centrioles",
+   "explanation": "Centrosome.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Cells in G0 do not divide.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "summary": "Basic business concepts: profit = revenue − cost, markup, markdown, discount, percentage change, break-even and simple interest I = Prt.",
+ "keyPoints": [
+  "Profit = revenue − cost.",
+  "Markup on cost; discount on price.",
+  "Percentage change = (new − old)/old × 100%."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Profit = revenue − cost. Markup is a percentage of cost; discount is a percentage off the selling price. Percentage change = (new − old)/old × 100%. Break-even is when revenue equals cost."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the base of the percentage (cost, price or original value). 2. Apply the formula. 3. For break-even, set revenue equal to fixed plus variable cost and solve for quantity."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A product costs 80 birr and sells at 100 birr. The markup is 20/80 = 25%. With fixed costs 1000 and profit 20 per unit, break-even is 1000/20 = 50 units."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Revenue 500, cost 320. Profit:",
+   "options": [
+    "160",
+    "820",
+    "320",
+    "180"
+   ],
+   "correctIndex": 3,
+   "back": "180",
+   "explanation": "500−320.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Buy at 80, sell at 100. Markup on cost:",
+   "options": [
+    "80%",
+    "20%",
+    "125%",
+    "25%"
+   ],
+   "correctIndex": 3,
+   "back": "25%",
+   "explanation": "20/80.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20% discount on 150 gives sale price:",
+   "options": [
+    "30",
+    "170",
+    "130",
+    "120"
+   ],
+   "correctIndex": 3,
+   "back": "120",
+   "explanation": "0.8·150.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Price rises from 40 to 50. Percentage increase:",
+   "options": [
+    "10%",
+    "20%",
+    "50%",
+    "25%"
+   ],
+   "correctIndex": 3,
+   "back": "25%",
+   "explanation": "10/40.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Break-even when revenue equals:",
+   "options": [
+    "price",
+    "profit",
+    "cost",
+    "units"
+   ],
+   "correctIndex": 2,
+   "back": "cost",
+   "explanation": "Zero profit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Profit can be negative (a loss).",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 10% increase followed by 10% decrease returns to original value.",
+   "back": "False",
+   "explanation": "Ends at 99%.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the simple interest on 2000 at 5% for 3 years.",
+   "back": "300.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the selling price with 25% markup on cost 120.",
+   "back": "150.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is break-even point?",
+   "back": "units where revenue equals total cost.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Discount of 15% on 200 is:",
+   "options": [
+    "185",
+    "30",
+    "15",
+    "170"
+   ],
+   "correctIndex": 1,
+   "back": "30",
+   "explanation": "0.15·200.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percentage change is relative to the original value.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find profit margin if profit 40 and revenue 200 (as %).",
+   "back": "20%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gross profit equals:",
+   "options": [
+    "sales + cost",
+    "sales only",
+    "cost only",
+    "sales − cost of goods sold"
+   ],
+   "correctIndex": 3,
+   "back": "sales − cost of goods sold",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Markup and margin are the same.",
+   "back": "False",
+   "explanation": "Different bases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the price after a 30% increase on 50.",
+   "back": "65.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a fixed cost?",
+   "options": [
+    "commission",
+    "packaging",
+    "rent",
+    "materials per unit"
+   ],
+   "correctIndex": 2,
+   "back": "rent",
+   "explanation": "Fixed.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Variable costs change with output.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Given fixed cost 500, variable cost 10 per unit, price 20, find break-even units.",
+   "back": "50 units.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A VAT of 15% on 200 adds:",
+   "options": [
+    "215",
+    "200",
+    "15",
+    "30"
+   ],
+   "correctIndex": 3,
+   "back": "30",
+   "explanation": "0.15·200.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Net price excludes tax.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain the difference between revenue and profit.",
+   "back": "revenue is income; profit is revenue minus costs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If cost rises 10% then 20 more, the cost pattern is:",
+   "options": [
+    "always zero",
+    "combined percentage change",
+    "always additive",
+    "always negative"
+   ],
+   "correctIndex": 1,
+   "back": "combined percentage change",
+   "explanation": "Compound.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Successive percentage changes are not additive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find percentage decrease from 80 to 60.",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Total cost for 30 units with fixed 200 and variable 5 each:",
+   "options": [
+    "200",
+    "5",
+    "350",
+    "150"
+   ],
+   "correctIndex": 2,
+   "back": "350",
+   "explanation": "200+150.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Average cost per unit decreases as output increases when fixed cost is constant.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the simple interest on 500 at 4% for 2 years.",
+   "back": "40.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Profit margin is:",
+   "options": [
+    "revenue over cost",
+    "profit divided by revenue",
+    "cost over profit",
+    "profit over cost"
+   ],
+   "correctIndex": 1,
+   "back": "profit divided by revenue",
+   "explanation": "Margin.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Markup is calculated on cost.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one business example of a break-even analysis.",
+   "back": "a shop finding units needed to cover rent (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a loss?",
+   "options": [
+    "revenue > cost",
+    "cost > revenue",
+    "profit > 0",
+    "cost = revenue"
+   ],
+   "correctIndex": 1,
+   "back": "cost > revenue",
+   "explanation": "Loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percentage points differ from percentage change.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the markdown price of 90 at 10% off.",
+   "back": "81.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cost 200, selling price 260. Profit:",
+   "options": [
+    "30",
+    "460",
+    "260",
+    "60"
+   ],
+   "correctIndex": 3,
+   "back": "60",
+   "explanation": "260−200.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Profit margin when profit 60 and revenue 260 (rounded %):",
+   "options": [
+    "60%",
+    "5%",
+    "30%",
+    "23%"
+   ],
+   "correctIndex": 3,
+   "back": "23%",
+   "explanation": "60/260.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 25% increase on 80 gives:",
+   "options": [
+    "85",
+    "100",
+    "105",
+    "20"
+   ],
+   "correctIndex": 1,
+   "back": "100",
+   "explanation": "80·1.25.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10% discount on 500 gives price:",
+   "options": [
+    "550",
+    "490",
+    "400",
+    "450"
+   ],
+   "correctIndex": 3,
+   "back": "450",
+   "explanation": "0.9·500.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a variable cost?",
+   "options": [
+    "salary",
+    "raw materials per unit",
+    "insurance",
+    "rent"
+   ],
+   "correctIndex": 1,
+   "back": "raw materials per unit",
+   "explanation": "Variable.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gross profit excludes operating expenses.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A loss occurs when revenue is less than cost.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A shop buys at 40 and sells at 50. Find profit percentage on cost.",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the simple interest on 3000 at 3% for 4 years.",
+   "back": "360.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Break-even when fixed cost 1000, price 25, variable cost 15: units?",
+   "options": [
+    "100",
+    "40",
+    "200",
+    "50"
+   ],
+   "correctIndex": 0,
+   "back": "100",
+   "explanation": "1000/10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Percentage change formula uses the original value as base.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the percentage decrease from 200 to 150.",
+   "back": "25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Total revenue for 40 units at 15 each:",
+   "options": [
+    "600",
+    "615",
+    "400",
+    "55"
+   ],
+   "correctIndex": 0,
+   "back": "600",
+   "explanation": "40·15.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Markup on cost differs from margin on price.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A price goes from 60 to 45; find percentage change.",
+   "back": "−25%.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is fixed cost in a bakery?",
+   "options": [
+    "monthly rent",
+    "flour per loaf",
+    "delivery per trip",
+    "bags for each sale"
+   ],
+   "correctIndex": 0,
+   "back": "monthly rent",
+   "explanation": "Fixed.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "summary": "Aldehydes and ketones contain the carbonyl group C=O. Aldehydes have the C=O at the end of a chain (–CHO); ketones have it between carbons. They are prepared by oxidation of alcohols and have polar but no H-bond donor properties.",
+ "keyPoints": [
+  "Aldehyde: –CHO; named with -al.",
+  "Ketone: C=O between carbons; named with -one.",
+  "Primary alcohol oxidation → aldehyde; secondary → ketone.",
+  "Aldehydes are reduced to primary alcohols; ketones to secondary."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 6.3 covers aldehydes and ketones: the carbonyl group, nomenclature (-al and -one), preparation by alcohol oxidation, and reactions including reduction and oxidation."
+  },
+  {
+   "heading": "Structure",
+   "body": "Aldehydes have –CHO at the chain end; ketones have C=O bonded to two carbons. The polar C=O group raises boiling points relative to alkanes."
+  },
+  {
+   "heading": "Tests",
+   "body": "Tollens’ reagent (silver mirror) and Fehling’s solution (red precipitate) detect aldehydes; ketones do not react."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The carbonyl group is:",
+   "options": [
+    "C=C",
+    "C–OH",
+    "C–O–C",
+    "C=O"
+   ],
+   "correctIndex": 3,
+   "back": "C=O",
+   "explanation": "Carbonyl.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An aldehyde has the functional group:",
+   "options": [
+    "–O–",
+    "–CHO",
+    "–COOH",
+    "–OH"
+   ],
+   "correctIndex": 1,
+   "back": "–CHO",
+   "explanation": "Aldehyde.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A ketone has the carbonyl between:",
+   "options": [
+    "two carbon atoms",
+    "two oxygen atoms",
+    "carbon and hydrogen",
+    "carbon and oxygen only"
+   ],
+   "correctIndex": 0,
+   "back": "two carbon atoms",
+   "explanation": "Ketone.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Acetone is:",
+   "options": [
+    "propanal",
+    "ethanal",
+    "propanone",
+    "methanol"
+   ],
+   "correctIndex": 2,
+   "back": "propanone",
+   "explanation": "CH3COCH3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Formaldehyde is:",
+   "options": [
+    "methanol",
+    "ethanal",
+    "methanal",
+    "methanoic acid"
+   ],
+   "correctIndex": 2,
+   "back": "methanal",
+   "explanation": "HCHO.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ethanal is commonly called:",
+   "options": [
+    "formaldehyde",
+    "acetaldehyde",
+    "acetone",
+    "acetic acid"
+   ],
+   "correctIndex": 1,
+   "back": "acetaldehyde",
+   "explanation": "Ethanal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation of a secondary alcohol gives:",
+   "options": [
+    "an aldehyde",
+    "a ketone",
+    "an ester",
+    "a carboxylic acid"
+   ],
+   "correctIndex": 1,
+   "back": "a ketone",
+   "explanation": "2°.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Oxidation of a primary alcohol gives:",
+   "options": [
+    "an aldehyde (then acid)",
+    "a ketone",
+    "an ether",
+    "an ester"
+   ],
+   "correctIndex": 0,
+   "back": "an aldehyde (then acid)",
+   "explanation": "1°.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Aldehydes are reduced to:",
+   "options": [
+    "acids",
+    "secondary alcohols",
+    "primary alcohols",
+    "ketones"
+   ],
+   "correctIndex": 2,
+   "back": "primary alcohols",
+   "explanation": "Reduction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Ketones are reduced to:",
+   "options": [
+    "ethers",
+    "primary alcohols",
+    "acids",
+    "secondary alcohols"
+   ],
+   "correctIndex": 3,
+   "back": "secondary alcohols",
+   "explanation": "Reduction.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Aldehydes and ketones have a polar C=O group.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Aldehydes can be oxidised to carboxylic acids.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ketones can be easily oxidised like aldehydes.",
+   "back": "False",
+   "explanation": "Ketones resist oxidation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The carbonyl group consists of carbon double-bonded to ______.",
+   "back": "oxygen",
+   "explanation": "Structure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Ketone names end in the suffix ______.",
+   "back": "-one",
+   "explanation": "Nomenclature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Aldehyde names end in the suffix ______.",
+   "back": "-al",
+   "explanation": "Nomenclature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name CH₃CHO.",
+   "back": "ethanal.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name CH₃COCH₃.",
+   "back": "propanone.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why aldehydes have higher boiling points than alkanes of similar mass.",
+   "back": "dipole–dipole forces from the polar C=O group.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a carbonyl group?",
+   "back": "C=O.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an aldehyde?",
+   "back": "compound with –CHO at chain end.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a ketone?",
+   "back": "compound with C=O bonded to two carbons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reagent oxidises aldehydes but not ketones (Tollens test)?",
+   "options": [
+    "sodium chloride",
+    "Tollens reagent",
+    "ethanol",
+    "water"
+   ],
+   "correctIndex": 1,
+   "back": "Tollens reagent",
+   "explanation": "Silver mirror.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Tollens test” result for aldehyde?",
+   "options": [
+    "green colour",
+    "silver mirror forms",
+    "white solid",
+    "bubbles"
+   ],
+   "correctIndex": 1,
+   "back": "silver mirror forms",
+   "explanation": "Silver mirror.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acetone is used as a solvent for nail polish.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the simplest ketone?",
+   "options": [
+    "propanone",
+    "methanal",
+    "propanal",
+    "ethanal"
+   ],
+   "correctIndex": 0,
+   "back": "propanone",
+   "explanation": "Smallest.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the product of oxidising propan-2-ol.",
+   "back": "propanone.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nucleophilic addition”?",
+   "options": [
+    "cracking",
+    "addition of nucleophile across C=O",
+    "ionic dissociation",
+    "removal of water"
+   ],
+   "correctIndex": 1,
+   "back": "addition of nucleophile across C=O",
+   "explanation": "Carbonyl reactivity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Aldehydes are generally more reactive than ketones.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “carbonyl polarity”?",
+   "options": [
+    "both carbon and oxygen negative",
+    "no polarity",
+    "both positive",
+    "carbon is partially positive, oxygen partially negative"
+   ],
+   "correctIndex": 3,
+   "back": "carbon is partially positive, oxygen partially negative",
+   "explanation": "Polar.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do aldehydes smell strongly?",
+   "back": "many small volatile aldehydes evaporate readily into the air.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Fehling’s test”?",
+   "options": [
+    "test detecting aldehydes by red precipitate",
+    "test for alcohols",
+    "test for ketones only",
+    "test for metals"
+   ],
+   "correctIndex": 0,
+   "back": "test detecting aldehydes by red precipitate",
+   "explanation": "Fehling.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is formalin?",
+   "back": "aqueous solution of formaldehyde.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “acetone’s uses”?",
+   "options": [
+    "fertiliser",
+    "solvent and paint remover",
+    "fuel for cars",
+    "food preservative"
+   ],
+   "correctIndex": 1,
+   "back": "solvent and paint remover",
+   "explanation": "Uses.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ketones have no hydrogen on the carbonyl carbon.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “aldehyde oxidation”?",
+   "options": [
+    "aldehyde to carboxylic acid",
+    "aldehyde to alcohol",
+    "aldehyde to ketone",
+    "aldehyde to ether"
+   ],
+   "correctIndex": 0,
+   "back": "aldehyde to carboxylic acid",
+   "explanation": "Oxidation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the functional group in benzaldehyde?",
+   "back": "–CHO attached to a benzene ring.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a carbonyl compound?",
+   "back": "a compound containing C=O.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the product of reduction of propanal?",
+   "options": [
+    "propan-1-ol",
+    "propanoic acid",
+    "propan-2-ol",
+    "propanone"
+   ],
+   "correctIndex": 0,
+   "back": "propan-1-ol",
+   "explanation": "Primary alcohol.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is an aldehyde?",
+   "options": [
+    "CH₃COCH₃",
+    "CH₃OCH₃",
+    "CH₃COOH",
+    "CH₃CHO"
+   ],
+   "correctIndex": 3,
+   "back": "CH₃CHO",
+   "explanation": "–CHO.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which compound is a ketone?",
+   "options": [
+    "CH₃COCH₃",
+    "CH₃CHO",
+    "CH₃COOH",
+    "CH₃OH"
+   ],
+   "correctIndex": 0,
+   "back": "CH₃COCH₃",
+   "explanation": "C=O between carbons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The IUPAC name for HCHO is:",
+   "options": [
+    "methanal",
+    "methanoic acid",
+    "methanol",
+    "ethanal"
+   ],
+   "correctIndex": 0,
+   "back": "methanal",
+   "explanation": "Formaldehyde.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which aldehyde is used in preserving biological specimens?",
+   "options": [
+    "butanal",
+    "methanal",
+    "ethanal",
+    "propanal"
+   ],
+   "correctIndex": 1,
+   "back": "methanal",
+   "explanation": "Formalin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ketone carbonyl”?",
+   "options": [
+    "C=O bonded to two carbons",
+    "C–OH",
+    "C–O–C",
+    "C=O at chain end"
+   ],
+   "correctIndex": 0,
+   "back": "C=O bonded to two carbons",
+   "explanation": "Ketone.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Acetone is a ketone.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Formaldehyde is an aldehyde.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Aldehydes can be reduced to primary alcohols.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ketones are oxidised more easily than aldehydes.",
+   "back": "False",
+   "explanation": "Ketones resist oxidation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an acetal?",
+   "back": "a product of aldehyde with two alcohols.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use of formaldehyde.",
+   "back": "making resins or preserving specimens (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "summary": "Electromagnetic radiation travels at c = 3.00×10⁸ m/s with wavelength λ and frequency ν, related by c = λν. Energy of a photon E = hν. Atomic spectra are line spectra because electrons occupy discrete energy levels.",
+ "keyPoints": [
+  "c = λν.",
+  "E = hν; h = 6.63×10⁻³⁴ J·s.",
+  "Bohr: electron energy levels are quantised; photon emitted when electron drops.",
+  "Hydrogen line spectrum: E = −2.18×10⁻¹⁸ J (1/n²)."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.5 covers electromagnetic radiation, the wave equation c = λν, photons with E = hν, atomic line spectra and the Bohr model of hydrogen."
+  },
+  {
+   "heading": "Key relations",
+   "body": "c = λν; E = hν; h = 6.63×10⁻³⁴ J·s; c = 3.00×10⁸ m/s."
+  },
+  {
+   "heading": "Spectra",
+   "body": "Atoms emit light at specific wavelengths when electrons drop between quantised energy levels, producing line spectra that are unique to each element."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The speed of electromagnetic radiation in vacuum is:",
+   "options": [
+    "3.00×10⁵ m/s",
+    "3.00×10⁸ m/s",
+    "3.00×10⁶ km/s",
+    "340 m/s"
+   ],
+   "correctIndex": 1,
+   "back": "3.00×10⁸ m/s",
+   "explanation": "c.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The relation between speed, wavelength and frequency is:",
+   "options": [
+    "c = λ + ν",
+    "c = ν/λ",
+    "c = λν",
+    "c = λ/ν"
+   ],
+   "correctIndex": 2,
+   "back": "c = λν",
+   "explanation": "Wave equation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Energy of a photon is:",
+   "options": [
+    "E = h/ν",
+    "E = mc",
+    "E = hν",
+    "E = ν/h"
+   ],
+   "correctIndex": 2,
+   "back": "E = hν",
+   "explanation": "Planck.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Planck’s constant h is approximately:",
+   "options": [
+    "3×10⁸ J·s",
+    "9.8 J·s",
+    "6.63×10⁻³⁴ J·s",
+    "6.63×10³⁴ J·s"
+   ],
+   "correctIndex": 2,
+   "back": "6.63×10⁻³⁴ J·s",
+   "explanation": "Value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which has the highest frequency?",
+   "options": [
+    "microwaves",
+    "infrared",
+    "gamma rays",
+    "radio waves"
+   ],
+   "correctIndex": 2,
+   "back": "gamma rays",
+   "explanation": "Spectrum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which has the longest wavelength?",
+   "options": [
+    "ultraviolet",
+    "radio waves",
+    "gamma rays",
+    "X-rays"
+   ],
+   "correctIndex": 1,
+   "back": "radio waves",
+   "explanation": "Spectrum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An emission line spectrum shows:",
+   "options": [
+    "discrete lines",
+    "only black",
+    "no light",
+    "a continuous band"
+   ],
+   "correctIndex": 0,
+   "back": "discrete lines",
+   "explanation": "Quantised energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Photon energy increases with:",
+   "options": [
+    "frequency",
+    "mass",
+    "wavelength",
+    "period only"
+   ],
+   "correctIndex": 0,
+   "back": "frequency",
+   "explanation": "E = hν.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In the Bohr model, an electron jumping from n=3 to n=2 emits:",
+   "options": [
+    "an alpha particle",
+    "a photon",
+    "a proton",
+    "a neutron"
+   ],
+   "correctIndex": 1,
+   "back": "a photon",
+   "explanation": "Emission.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The visible region is about:",
+   "options": [
+    "10–20 μm",
+    "400–700 nm",
+    "1–10 nm",
+    "1–10 m"
+   ],
+   "correctIndex": 1,
+   "back": "400–700 nm",
+   "explanation": "Visible.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electromagnetic waves do not need a medium.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The energy of a photon depends on its amplitude.",
+   "back": "False",
+   "explanation": "It depends on frequency.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Atomic spectra are continuous for hydrogen.",
+   "back": "False",
+   "explanation": "Hydrogen gives line spectra.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The speed of light in vacuum is ______ m/s.",
+   "back": "3.00×10⁸",
+   "explanation": "Constant.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Energy levels in atoms are ______.",
+   "back": "quantised",
+   "explanation": "Bohr.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A photon of higher frequency has ______ energy.",
+   "back": "higher",
+   "explanation": "E = hν.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the frequency of light with wavelength 500 nm.",
+   "back": "6.0×10¹⁴ Hz.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the energy of a photon of frequency 5.0×10¹⁴ Hz.",
+   "back": "3.3×10⁻¹⁹ J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why each element gives a characteristic line spectrum.",
+   "back": "electrons occupy specific energy levels, so only particular photon energies are emitted.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is wavelength?",
+   "back": "distance between successive crests of a wave.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is frequency?",
+   "back": "number of cycles per second.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a photon?",
+   "back": "a packet of electromagnetic energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “continuous spectrum”?",
+   "options": [
+    "a single colour",
+    "all wavelengths in a range",
+    "only specific lines",
+    "no light"
+   ],
+   "correctIndex": 1,
+   "back": "all wavelengths in a range",
+   "explanation": "Continuous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emission spectrum”?",
+   "options": [
+    "light absorbed by atoms only",
+    "radio signals",
+    "sound spectrum",
+    "light emitted by excited atoms"
+   ],
+   "correctIndex": 3,
+   "back": "light emitted by excited atoms",
+   "explanation": "Emission.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Absorption spectra show dark lines on a bright background.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the unit of wavelength commonly used for light?",
+   "options": [
+    "kilogram",
+    "second",
+    "nanometre",
+    "mole"
+   ],
+   "correctIndex": 2,
+   "back": "nanometre",
+   "explanation": "nm.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the relation between photon energy and wavelength.",
+   "back": "energy is inversely proportional to wavelength (E = hc/λ).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “quantum”?",
+   "options": [
+    "mass of an atom",
+    "smallest discrete amount of energy",
+    "zero energy",
+    "infinite energy"
+   ],
+   "correctIndex": 1,
+   "back": "smallest discrete amount of energy",
+   "explanation": "Quantum.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The Bohr model explains hydrogen spectrum lines.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which transition emits the highest energy photon in hydrogen?",
+   "options": [
+    "n=2 to n=1 only",
+    "n=∞ to n=1",
+    "n=4 to n=3",
+    "n=3 to n=2"
+   ],
+   "correctIndex": 1,
+   "back": "n=∞ to n=1",
+   "explanation": "Largest gap.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is the emission from a neon sign coloured?",
+   "back": "electrons jump between levels and emit characteristic photons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an energy level?",
+   "back": "a fixed energy state of an electron.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ground state”?",
+   "options": [
+    "excited state",
+    "highest energy state",
+    "lowest energy state of an atom",
+    "ionised state"
+   ],
+   "correctIndex": 2,
+   "back": "lowest energy state of an atom",
+   "explanation": "Ground state.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "An electron in the ground state can absorb light and jump up.",
+   "back": "True",
+   "explanation": "Absorption.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is the same for all electromagnetic waves in vacuum?",
+   "options": [
+    "energy",
+    "frequency",
+    "wavelength",
+    "speed"
+   ],
+   "correctIndex": 3,
+   "back": "speed",
+   "explanation": "Speed c.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of ultraviolet radiation.",
+   "back": "sterilising water or detecting counterfeit notes (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the electromagnetic spectrum?",
+   "back": "the range of electromagnetic radiation types.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hydrogen spectrum”?",
+   "options": [
+    "heat radiation",
+    "sound waves",
+    "series of lines from electron transitions in hydrogen",
+    "continuous rainbow"
+   ],
+   "correctIndex": 2,
+   "back": "series of lines from electron transitions in hydrogen",
+   "explanation": "Hydrogen.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gamma rays are high-energy photons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “ionisation energy”?",
+   "options": [
+    "energy needed to remove an electron",
+    "heat energy",
+    "mass energy",
+    "energy of a photon"
+   ],
+   "correctIndex": 0,
+   "back": "energy needed to remove an electron",
+   "explanation": "Ionisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do we observe discrete lines rather than a continuum in an atom?",
+   "back": "electrons can only occupy quantised energy levels.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Light with wavelength 400 nm has frequency about:",
+   "options": [
+    "4.0×10² Hz",
+    "7.5×10¹⁴ Hz",
+    "7.5×10⁸ Hz",
+    "1.2×10⁶ Hz"
+   ],
+   "correctIndex": 1,
+   "back": "7.5×10¹⁴ Hz",
+   "explanation": "c/λ.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which region has the highest photon energy?",
+   "options": [
+    "radio",
+    "microwaves",
+    "X-rays",
+    "infrared"
+   ],
+   "correctIndex": 2,
+   "back": "X-rays",
+   "explanation": "Spectrum.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which wavelength is visible red light?",
+   "options": [
+    "about 700 nm",
+    "about 10 m",
+    "about 10 nm",
+    "about 1 cm"
+   ],
+   "correctIndex": 0,
+   "back": "about 700 nm",
+   "explanation": "Visible.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Infrared radiation carries heat.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radio waves have higher energy than gamma rays.",
+   "back": "False",
+   "explanation": "Gamma rays have higher energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Planck’s constant times frequency gives photon ______.",
+   "back": "energy",
+   "explanation": "E = hν.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which has more energy, a photon of 400 nm or 700 nm?",
+   "back": "the 400 nm photon.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An atomic line spectrum is:",
+   "options": [
+    "discrete lines",
+    "no lines",
+    "continuous colours",
+    "a single colour"
+   ],
+   "correctIndex": 0,
+   "back": "discrete lines",
+   "explanation": "Line.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Bohr model?",
+   "back": "a model with electrons in fixed circular orbits of quantised energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  }
+ ]
+}

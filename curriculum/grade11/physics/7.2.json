@@ -1,0 +1,565 @@
+{
+ "summary": "Radioactivity is the spontaneous emission of radiation from unstable nuclei. Alpha (helium nuclei), beta (electrons or positrons) and gamma (high-energy photons) radiation differ in penetration. Half-life T½ is the time for half a sample to decay: N = N0 (½)^(t/T½).",
+ "keyPoints": [
+  "Alpha: helium nucleus, low penetration.",
+  "Beta: electron or positron, moderate penetration.",
+  "Gamma: photon, high penetration.",
+  "N = N0 (½)^(t/T½)."
+ ],
+ "details": [
+  {
+   "heading": "Radioactivity",
+   "body": "Radioactivity is the spontaneous emission of radiation from unstable nuclei. The three common types are alpha (helium nuclei), beta (electrons or positrons) and gamma (high-energy electromagnetic waves). Alpha particles are stopped by paper, beta by a few millimetres of aluminium, and gamma by thick lead or concrete."
+  },
+  {
+   "heading": "Decay equations",
+   "body": "Alpha decay reduces A by 4 and Z by 2. Beta-minus decay turns a neutron into a proton and emits an electron and an antineutrino; Z increases by 1 and A is unchanged. Gamma emission changes the energy state but not A or Z."
+  },
+  {
+   "heading": "Half-life",
+   "body": "The half-life is the time for half of a sample’s nuclei to decay. After n half-lives, the remaining fraction is (½)ⁿ. The number of nuclei is N = N₀ (½)^(t/T½), where T½ is the half-life. Each radioactive isotope has its own half-life, from fractions of a second to billions of years."
+  },
+  {
+   "heading": "Worked example: half-life",
+   "body": "A sample has 800 g of an isotope with half-life 3 days. After 9 days, there are three half-lives, so the remaining mass is 800 × (½)³ = 100 g."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students think that after two half-lives the sample is gone. In fact, a fraction remains after every half-life. Also, do not confuse activity with the number of nuclei; activity is the rate of decay."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Radioactivity is:",
+   "options": [
+    "a chemical reaction in water",
+    "spontaneous emission of radiation from unstable nuclei",
+    "a magnetic effect",
+    "a form of sound"
+   ],
+   "correctIndex": 1,
+   "back": "spontaneous emission of radiation from unstable nuclei",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An alpha particle is:",
+   "options": [
+    "a helium-4 nucleus",
+    "an electron",
+    "a photon",
+    "a proton only"
+   ],
+   "correctIndex": 0,
+   "back": "a helium-4 nucleus",
+   "explanation": "Two protons two neutrons.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Beta particles are:",
+   "options": [
+    "photons",
+    "electrons or positrons",
+    "neutrons only",
+    "helium nuclei"
+   ],
+   "correctIndex": 1,
+   "back": "electrons or positrons",
+   "explanation": "Beta.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gamma radiation is:",
+   "options": [
+    "neutron beams",
+    "electrons",
+    "helium nuclei",
+    "high-energy electromagnetic radiation"
+   ],
+   "correctIndex": 3,
+   "back": "high-energy electromagnetic radiation",
+   "explanation": "Photon.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which radiation has the least penetration?",
+   "options": [
+    "beta",
+    "gamma",
+    "X-rays",
+    "alpha"
+   ],
+   "correctIndex": 3,
+   "back": "alpha",
+   "explanation": "Stopped by paper.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which radiation has the greatest penetration?",
+   "options": [
+    "beta",
+    "dust",
+    "gamma",
+    "alpha"
+   ],
+   "correctIndex": 2,
+   "back": "gamma",
+   "explanation": "Needs thick lead.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Half-life is:",
+   "options": [
+    "time for half the nuclei to decay",
+    "time for all nuclei to decay",
+    "time for no decay",
+    "time for one nucleus"
+   ],
+   "correctIndex": 0,
+   "back": "time for half the nuclei to decay",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "After 3 half-lives, the fraction remaining is:",
+   "options": [
+    "1/3",
+    "1/4",
+    "1/8",
+    "1/2"
+   ],
+   "correctIndex": 2,
+   "back": "1/8",
+   "explanation": "(½)³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sample of 800 g has half-life 2 h. After 4 h, remaining mass is:",
+   "options": [
+    "400 g",
+    "200 g",
+    "800 g",
+    "100 g"
+   ],
+   "correctIndex": 1,
+   "back": "200 g",
+   "explanation": "800×(½)²=200.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which radiation is stopped by a sheet of paper?",
+   "options": [
+    "gamma",
+    "alpha",
+    "neutron beam",
+    "X-rays"
+   ],
+   "correctIndex": 1,
+   "back": "alpha",
+   "explanation": "Low penetration.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Beta decay emits electrons.",
+   "back": "True",
+   "explanation": "Electron emission.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Gamma rays carry electric charge.",
+   "back": "False",
+   "explanation": "They are neutral photons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radioactive decay is affected by temperature.",
+   "back": "False",
+   "explanation": "Decay is independent of physical conditions.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An alpha particle contains two protons and two ______.",
+   "back": "neutrons",
+   "explanation": "Helium nucleus.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Half-life is the time for half of the ______ to decay.",
+   "back": "nuclei",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gamma radiation is ______ electromagnetic radiation.",
+   "back": "high-energy",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the remaining fraction after 5 half-lives.",
+   "back": "1/32.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is alpha radiation dangerous inside the body?",
+   "back": "it has high ionising power and can damage tissue.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which radiation needs lead shielding and why?",
+   "back": "gamma rays, because they are very penetrating.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an alpha particle?",
+   "back": "a helium-4 nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a beta particle?",
+   "back": "a fast electron or positron emitted from a nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is gamma radiation?",
+   "back": "high-energy photons from a nucleus.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “activity” of a radioactive source?",
+   "options": [
+    "mass of source",
+    "temperature",
+    "volume of source",
+    "number of decays per second"
+   ],
+   "correctIndex": 3,
+   "back": "number of decays per second",
+   "explanation": "Becquerel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of activity is:",
+   "options": [
+    "gray",
+    "becquerel",
+    "sievert",
+    "coulomb"
+   ],
+   "correctIndex": 1,
+   "back": "becquerel",
+   "explanation": "Bq.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Radiation can ionise atoms.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of natural radioactivity?",
+   "options": [
+    "uranium in rocks",
+    "a light bulb",
+    "a phone battery",
+    "a wooden fire"
+   ],
+   "correctIndex": 0,
+   "back": "uranium in rocks",
+   "explanation": "Natural source.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the number of nuclei after one half-life?",
+   "back": "half remain.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ionising radiation?",
+   "back": "radiation that removes electrons from atoms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which decay does NOT change the mass number?",
+   "options": [
+    "alpha decay",
+    "fusion",
+    "fission",
+    "beta decay"
+   ],
+   "correctIndex": 3,
+   "back": "beta decay",
+   "explanation": "Beta changes Z, keeps A.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alpha decay reduces the mass number by four.",
+   "back": "True",
+   "explanation": "Helium-4 emitted.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decay constant”?",
+   "options": [
+    "number of protons",
+    "mass per time",
+    "energy per nucleon",
+    "fraction of nuclei decaying per unit time"
+   ],
+   "correctIndex": 3,
+   "back": "fraction of nuclei decaying per unit time",
+   "explanation": "λ.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an application of radioactive tracers.",
+   "back": "medical imaging or tracing water flow (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which radiation is most ionising per unit path?",
+   "options": [
+    "radio waves",
+    "gamma",
+    "alpha",
+    "beta"
+   ],
+   "correctIndex": 2,
+   "back": "alpha",
+   "explanation": "High ionisation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Half-life depends on the amount of substance.",
+   "back": "False",
+   "explanation": "It is a fixed property of the isotope.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “random decay”?",
+   "options": [
+    "decays follow a fixed schedule",
+    "decays happen only at night",
+    "individual decays cannot be predicted exactly",
+    "decays never happen"
+   ],
+   "correctIndex": 2,
+   "back": "individual decays cannot be predicted exactly",
+   "explanation": "Statistical.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a radioactive source does not decay completely in one half-life.",
+   "back": "each half-life only halves the number of nuclei.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An alpha particle is emitted from a nucleus. The mass number of the nucleus:",
+   "options": [
+    "decreases by 1",
+    "decreases by 4",
+    "increases by 4",
+    "stays the same"
+   ],
+   "correctIndex": 1,
+   "back": "decreases by 4",
+   "explanation": "Helium emitted.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Beta-minus decay turns a neutron into:",
+   "options": [
+    "an alpha particle",
+    "a proton, electron and antineutrino",
+    "a positron only",
+    "a photon only"
+   ],
+   "correctIndex": 1,
+   "back": "a proton, electron and antineutrino",
+   "explanation": "Beta-minus.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which radiation is deflected most by a magnetic field?",
+   "options": [
+    "X-rays",
+    "neutron beam",
+    "gamma",
+    "beta"
+   ],
+   "correctIndex": 3,
+   "back": "beta",
+   "explanation": "Charged.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A radioactive source has half-life 10 days. After 30 days the fraction left is:",
+   "options": [
+    "1/8",
+    "1/30",
+    "1/10",
+    "1/3"
+   ],
+   "correctIndex": 0,
+   "back": "1/8",
+   "explanation": "(½)³.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A count of 1000 decays per minute falls to 250 per minute in:",
+   "options": [
+    "two half-lives",
+    "one half-life",
+    "four half-lives",
+    "half a half-life"
+   ],
+   "correctIndex": 0,
+   "back": "two half-lives",
+   "explanation": "(½)² = 1/4.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Gamma emission usually follows:",
+   "options": [
+    "evaporation",
+    "nothing",
+    "fusion only",
+    "alpha or beta decay"
+   ],
+   "correctIndex": 3,
+   "back": "alpha or beta decay",
+   "explanation": "Excited nucleus relaxes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Alpha particles are heavier than beta particles.",
+   "back": "True",
+   "explanation": "Helium nucleus versus electron.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All radioactive decay is predictable for each individual nucleus.",
+   "back": "False",
+   "explanation": "Individual decays are random.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The number of nuclei remaining after time t is N = N0 × (½)^(t/______).",
+   "back": "T½",
+   "explanation": "Decay law.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a radioactive sample never fully disappears in the half-life model.",
+   "back": "the amount halves each half-life, so it approaches zero but never reaches it.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property distinguishes beta from alpha particles?",
+   "options": [
+    "beta is lighter and more penetrating",
+    "beta is stopped by paper",
+    "beta is positive",
+    "beta is heavier"
+   ],
+   "correctIndex": 0,
+   "back": "beta is lighter and more penetrating",
+   "explanation": "Penetration.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a positron?",
+   "back": "the antiparticle of the electron, with positive charge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “decay chain”?",
+   "options": [
+    "series of decays until a stable nucleus",
+    "a single decay",
+    "a magnet",
+    "a fuse"
+   ],
+   "correctIndex": 0,
+   "back": "series of decays until a stable nucleus",
+   "explanation": "Chain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “radioactive isotope”?",
+   "options": [
+    "a molecule",
+    "an ion",
+    "an unstable isotope that decays",
+    "a stable isotope only"
+   ],
+   "correctIndex": 2,
+   "back": "an unstable isotope that decays",
+   "explanation": "Unstable.",
+   "difficulty": "easy"
+  }
+ ]
+}

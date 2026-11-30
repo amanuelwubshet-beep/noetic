@@ -1,0 +1,553 @@
+{
+ "summary": "Enzymes are biological catalysts, almost always proteins, that speed reactions by lowering activation energy. They are specific, reusable and not consumed.",
+ "keyPoints": [
+  "Enzymes are proteins (most) acting as catalysts.",
+  "Lower activation energy without changing ΔG.",
+  "Highly specific for substrates.",
+  "Named often with suffix -ase."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3.1 introduces enzymes: biological catalysts, mostly proteins, which lower activation energy, are specific and are not consumed."
+  },
+  {
+   "heading": "Names and roles",
+   "body": "Enzyme names often end in -ase: amylase (starch), lactase (lactose), pepsin (proteins). Cofactors and coenzymes can be needed."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Enzymes are:",
+   "options": [
+    "vitamins",
+    "fuels",
+    "hormones only",
+    "biological catalysts"
+   ],
+   "correctIndex": 3,
+   "back": "biological catalysts",
+   "explanation": "Catalysts.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Most enzymes are made of:",
+   "options": [
+    "starch",
+    "nucleic acid only",
+    "lipid",
+    "protein"
+   ],
+   "correctIndex": 3,
+   "back": "protein",
+   "explanation": "Protein.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes lower:",
+   "options": [
+    "product energy",
+    "the number of atoms",
+    "temperature",
+    "activation energy"
+   ],
+   "correctIndex": 3,
+   "back": "activation energy",
+   "explanation": "Ea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes are consumed in reactions?",
+   "options": [
+    "yes always",
+    "only at high temperature",
+    "only in acids",
+    "no, they are reused"
+   ],
+   "correctIndex": 3,
+   "back": "no, they are reused",
+   "explanation": "Reuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The suffix -ase usually indicates:",
+   "options": [
+    "a vitamin",
+    "a sugar",
+    "a lipid",
+    "an enzyme"
+   ],
+   "correctIndex": 3,
+   "back": "an enzyme",
+   "explanation": "Naming.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Lactase breaks down:",
+   "options": [
+    "protein",
+    "cellulose",
+    "starch",
+    "lactose"
+   ],
+   "correctIndex": 3,
+   "back": "lactose",
+   "explanation": "Lactose.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Amylase breaks down:",
+   "options": [
+    "lactose",
+    "DNA",
+    "starch",
+    "fat"
+   ],
+   "correctIndex": 2,
+   "back": "starch",
+   "explanation": "Starch.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Enzymes are specific because of:",
+   "options": [
+    "their active site shape",
+    "their charge only",
+    "their size only",
+    "their colour"
+   ],
+   "correctIndex": 0,
+   "back": "their active site shape",
+   "explanation": "Specificity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can speed up reactions millions of times.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes change the equilibrium point of a reaction.",
+   "back": "False",
+   "explanation": "They speed approach to equilibrium only.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The part of an enzyme where substrate binds is the ______ site.",
+   "back": "active",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Enzymes are biological ______.",
+   "back": "catalysts",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are enzymes said to be reusable?",
+   "back": "they are released unchanged after catalysis.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an enzyme and its substrate.",
+   "back": "amylase acting on starch (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an enzyme?",
+   "back": "a biological catalyst that speeds up reactions.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a substrate?",
+   "back": "the molecule an enzyme acts on.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an active site?",
+   "back": "region of an enzyme where the substrate binds.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “catalysis”?",
+   "options": [
+    "producing heat only",
+    "speeding a reaction without being consumed",
+    "slowing a reaction",
+    "consuming reactants"
+   ],
+   "correctIndex": 1,
+   "back": "speeding a reaction without being consumed",
+   "explanation": "Catalysis.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “apoenzyme”?",
+   "options": [
+    "complete enzyme",
+    "protein part of an enzyme without cofactor",
+    "product",
+    "substrate"
+   ],
+   "correctIndex": 1,
+   "back": "protein part of an enzyme without cofactor",
+   "explanation": "Apoenzyme.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some enzymes need cofactors to work.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a cofactor?",
+   "options": [
+    "zinc ion",
+    "glucose",
+    "starch",
+    "water only"
+   ],
+   "correctIndex": 0,
+   "back": "zinc ion",
+   "explanation": "Cofactor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a coenzyme?",
+   "options": [
+    "sodium",
+    "chloride",
+    "NAD⁺",
+    "glucose"
+   ],
+   "correctIndex": 2,
+   "back": "NAD⁺",
+   "explanation": "Coenzyme.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does an enzyme work best at one pH?",
+   "back": "pH changes the shape of the active site.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “denaturation”?",
+   "options": [
+    "loss of enzyme shape and function",
+    "binding of substrate",
+    "formation of product",
+    "increase in activity"
+   ],
+   "correctIndex": 0,
+   "back": "loss of enzyme shape and function",
+   "explanation": "Denature.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Denatured enzymes can often be reversed.",
+   "back": "False",
+   "explanation": "Denaturation is usually irreversible.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme inhibitor”?",
+   "options": [
+    "substrate",
+    "product",
+    "molecule that increases activity",
+    "molecule that reduces enzyme activity"
+   ],
+   "correctIndex": 3,
+   "back": "molecule that reduces enzyme activity",
+   "explanation": "Inhibitor.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name a common digestive enzyme.",
+   "back": "pepsin or lipase (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Where is pepsin active?",
+   "options": [
+    "small intestine only",
+    "liver",
+    "stomach",
+    "mouth"
+   ],
+   "correctIndex": 2,
+   "back": "stomach",
+   "explanation": "Pepsin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are found in all living cells.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme specificity”?",
+   "options": [
+    "enzyme never acts",
+    "enzyme acts on only certain substrates",
+    "enzyme acts only in water",
+    "enzyme acts on everything"
+   ],
+   "correctIndex": 1,
+   "back": "enzyme acts on only certain substrates",
+   "explanation": "Specificity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the lock-and-key model?",
+   "back": "the substrate fits the active site like a key fits a lock.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metabolism”?",
+   "options": [
+    "only digestion",
+    "only breathing",
+    "only excretion",
+    "all chemical reactions in a cell"
+   ],
+   "correctIndex": 3,
+   "back": "all chemical reactions in a cell",
+   "explanation": "Metabolism.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be used outside cells.",
+   "back": "True",
+   "explanation": "Yes, in industry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “proteases”?",
+   "options": [
+    "enzymes breaking DNA",
+    "enzymes breaking sugars",
+    "enzymes breaking proteins",
+    "enzymes breaking fats"
+   ],
+   "correctIndex": 2,
+   "back": "enzymes breaking proteins",
+   "explanation": "Proteases.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is enzyme activity measured in biology?",
+   "back": "to understand reaction rates and enzyme function.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an optimum temperature?",
+   "back": "the temperature at which an enzyme works best.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “temperature effect on enzymes”?",
+   "options": [
+    "high temperature always speeds enzyme",
+    "low temperature destroys enzyme",
+    "high temperature denatures enzymes",
+    "temperature has no effect"
+   ],
+   "correctIndex": 2,
+   "back": "high temperature denatures enzymes",
+   "explanation": "Denaturation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can be affected by changing pH.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biocatalyst”?",
+   "options": [
+    "acid",
+    "metal catalyst",
+    "solvent",
+    "catalyst of biological origin"
+   ],
+   "correctIndex": 3,
+   "back": "catalyst of biological origin",
+   "explanation": "Biocatalyst.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one application of enzymes in daily life.",
+   "back": "biological washing powders or cheese making (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme breaks down sucrose?",
+   "options": [
+    "amylase",
+    "pepsin",
+    "sucrase (invertase)",
+    "lactase"
+   ],
+   "correctIndex": 2,
+   "back": "sucrase (invertase)",
+   "explanation": "Sucrose.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is an enzyme?",
+   "options": [
+    "ATP",
+    "glucose",
+    "cholesterol",
+    "catalase"
+   ],
+   "correctIndex": 3,
+   "back": "catalase",
+   "explanation": "Catalase.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a “holoenzyme”?",
+   "options": [
+    "substrate",
+    "enzyme without cofactor",
+    "complete enzyme with cofactor",
+    "product"
+   ],
+   "correctIndex": 2,
+   "back": "complete enzyme with cofactor",
+   "explanation": "Holoenzyme.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme is in saliva?",
+   "options": [
+    "trypsin",
+    "lipase only",
+    "pepsin",
+    "amylase"
+   ],
+   "correctIndex": 3,
+   "back": "amylase",
+   "explanation": "Salivary amylase.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which enzyme digests proteins in the small intestine?",
+   "options": [
+    "catalase",
+    "amylase",
+    "lactase",
+    "trypsin"
+   ],
+   "correctIndex": 3,
+   "back": "trypsin",
+   "explanation": "Trypsin.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes are unaffected by pH.",
+   "back": "False",
+   "explanation": "pH affects enzymes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Enzymes can speed up the reaction rate of both breakdown and synthesis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the role of enzymes in digestion?",
+   "back": "break large food molecules into smaller absorbable units.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an enzyme inhibitor?",
+   "back": "molecule that decreases enzyme activity.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “enzyme name”?",
+   "options": [
+    "ends in -ide",
+    "ends in -ine",
+    "ends in -ose",
+    "often ends in -ase"
+   ],
+   "correctIndex": 3,
+   "back": "often ends in -ase",
+   "explanation": "Naming.",
+   "difficulty": "easy"
+  }
+ ]
+}

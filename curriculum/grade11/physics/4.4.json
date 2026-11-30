@@ -1,0 +1,574 @@
+{
+ "summary": "Work is force times displacement in the direction of the force (W = Fd cos θ). Energy is the capacity to do work. Kinetic energy KE = ½mv²; gravitational potential energy PE = mgh; power P = W/t.",
+ "keyPoints": [
+  "W = Fd cos θ.",
+  "KE = ½mv².",
+  "PE = mgh.",
+  "Work-energy theorem: W_net = ΔKE.",
+  "Conservative forces (gravity) give path-independent work.",
+  "Power P = W/t = Fv."
+ ],
+ "details": [
+  {
+   "heading": "Work",
+   "body": "Work is done when a force moves an object through a displacement. For a constant force, W = F d cos θ, where θ is the angle between the force and the displacement. Work is a scalar measured in joules (J), where 1 J = 1 N·m. Positive work means the force has a component along the motion; negative work means it opposes the motion, as friction does. A force perpendicular to the displacement does no work, as with the normal force on a horizontally moving object."
+  },
+  {
+   "heading": "Kinetic and potential energy",
+   "body": "Kinetic energy is the energy of motion, KE = ½mv². Gravitational potential energy near the Earth is PE = mgh, where h is height above a reference level. Elastic potential energy stored in a spring is ½kx². The work–energy theorem says that the net work on a body equals its change in kinetic energy: W_net = ΔKE."
+  },
+  {
+   "heading": "Power",
+   "body": "Power is the rate of doing work, P = W/t, or equivalently P = Fv for a force acting at constant velocity along the motion. The unit is the watt (W), where 1 W = 1 J/s. Horsepower is another unit, with 1 hp ≈ 746 W."
+  },
+  {
+   "heading": "Worked example: a crane lifting a load",
+   "body": "A crane lifts a 500 kg load through 10 m in 20 s at constant speed. The force needed is equal to the weight, F = mg = 500 × 9.8 = 4900 N. The work done is W = Fd = 4900 × 10 = 49 000 J. The power is P = W/t = 49 000 / 20 = 2450 W, or about 2.45 kW."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students often forget that the angle in W = Fd cos θ is between force and displacement, not between force and the vertical. Another mistake is to confuse energy with power. Energy is the capacity to do work; power is how quickly the work is done."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Work is defined as:",
+   "options": [
+    "mass times acceleration only",
+    "force times displacement in the direction of force",
+    "velocity times time",
+    "force divided by time"
+   ],
+   "correctIndex": 1,
+   "back": "force times displacement in the direction of force",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The SI unit of work is:",
+   "options": [
+    "watt",
+    "newton",
+    "joule",
+    "pascal"
+   ],
+   "correctIndex": 2,
+   "back": "joule",
+   "explanation": "J = N·m.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Work is maximum when the force is:",
+   "options": [
+    "absent",
+    "opposite zero",
+    "parallel to displacement",
+    "perpendicular to displacement"
+   ],
+   "correctIndex": 2,
+   "back": "parallel to displacement",
+   "explanation": "cos 0 = 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 10 N force moves an object 4 m in its direction. Work is:",
+   "options": [
+    "40 J",
+    "14 J",
+    "0 J",
+    "2.5 J"
+   ],
+   "correctIndex": 0,
+   "back": "40 J",
+   "explanation": "W = Fd.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Kinetic energy of a 2 kg body moving at 3 m/s is:",
+   "options": [
+    "18 J",
+    "12 J",
+    "6 J",
+    "9 J"
+   ],
+   "correctIndex": 3,
+   "back": "9 J",
+   "explanation": "½×2×9.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gravitational potential energy of 5 kg at height 4 m (g=10) is:",
+   "options": [
+    "20 J",
+    "400 J",
+    "200 J",
+    "50 J"
+   ],
+   "correctIndex": 2,
+   "back": "200 J",
+   "explanation": "mgh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Power is:",
+   "options": [
+    "force per unit time",
+    "work done per unit time",
+    "energy per unit mass",
+    "velocity per time"
+   ],
+   "correctIndex": 1,
+   "back": "work done per unit time",
+   "explanation": "P = W/t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The unit of power is:",
+   "options": [
+    "newton",
+    "metre",
+    "joule",
+    "watt"
+   ],
+   "correctIndex": 3,
+   "back": "watt",
+   "explanation": "J/s.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A force does no work when it is:",
+   "options": [
+    "large",
+    "perpendicular to displacement",
+    "parallel to displacement",
+    "opposite displacement"
+   ],
+   "correctIndex": 1,
+   "back": "perpendicular to displacement",
+   "explanation": "cos 90 = 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Conservative forces include:",
+   "options": [
+    "air drag",
+    "tension in a rubbing rope",
+    "gravity",
+    "friction"
+   ],
+   "correctIndex": 2,
+   "back": "gravity",
+   "explanation": "Path-independent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Friction is a conservative force.",
+   "back": "False",
+   "explanation": "Friction is non-conservative.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Kinetic energy depends on the square of velocity.",
+   "back": "True",
+   "explanation": "KE = ½mv².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Work can be negative.",
+   "back": "True",
+   "explanation": "When force opposes displacement.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Kinetic energy = ½ m ______².",
+   "back": "v",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Gravitational potential energy = m g ______.",
+   "back": "h",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Work-energy theorem: net work equals change in ______.",
+   "back": "kinetic energy",
+   "explanation": "W_net = ΔKE.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Calculate the work done lifting a 2 kg mass 3 m (g=10).",
+   "back": "60 J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A 1000 W motor works for 10 s. Find the energy supplied.",
+   "back": "10,000 J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why a force perpendicular to motion does no work.",
+   "back": "the displacement has no component along the force, so cos 90° = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is kinetic energy?",
+   "back": "energy due to motion, ½mv².",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is potential energy?",
+   "back": "stored energy due to position or configuration.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is power?",
+   "back": "rate of doing work.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4 kg object moves at 5 m/s. Its kinetic energy is:",
+   "options": [
+    "100 J",
+    "10 J",
+    "20 J",
+    "50 J"
+   ],
+   "correctIndex": 3,
+   "back": "50 J",
+   "explanation": "½×4×25.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Doubling speed quadruples kinetic energy. True or false?",
+   "options": [
+    "Stays the same",
+    "False",
+    "Doubles",
+    "True"
+   ],
+   "correctIndex": 3,
+   "back": "True",
+   "explanation": "KE ∝ v².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 2 kg mass falls 5 m (g=10). Its kinetic energy just before landing (ignoring air) is:",
+   "options": [
+    "200 J",
+    "10 J",
+    "50 J",
+    "100 J"
+   ],
+   "correctIndex": 3,
+   "back": "100 J",
+   "explanation": "mgh = 2×10×5.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Work-energy theorem links work to change in kinetic energy.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A force of 6 N moves an object 2 m at 60° to displacement. Work is:",
+   "options": [
+    "10.4 J",
+    "6 J",
+    "3 J",
+    "12 J"
+   ],
+   "correctIndex": 1,
+   "back": "6 J",
+   "explanation": "6×2×cos60.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a unit of energy?",
+   "options": [
+    "newton",
+    "watt",
+    "hertz",
+    "joule"
+   ],
+   "correctIndex": 3,
+   "back": "joule",
+   "explanation": "J.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the difference between work and energy?",
+   "back": "work is energy transferred by a force; energy is the capacity to do work.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Power can be expressed as force times velocity.",
+   "back": "True",
+   "explanation": "P = Fv.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A machine does 500 J of work in 10 s. Its power is:",
+   "options": [
+    "50 W",
+    "500 W",
+    "5000 W",
+    "0.02 W"
+   ],
+   "correctIndex": 0,
+   "back": "50 W",
+   "explanation": "500/10.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the work-energy theorem?",
+   "back": "the net work on a body equals its change in kinetic energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of potential energy in daily life.",
+   "back": "water stored in a dam or a raised book (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “non-conservative force”?",
+   "options": [
+    "force with no direction",
+    "force in space only",
+    "force whose work depends on path",
+    "force whose work is zero"
+   ],
+   "correctIndex": 2,
+   "back": "force whose work depends on path",
+   "explanation": "Path dependent.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Energy can be converted from one form to another.",
+   "back": "True",
+   "explanation": "Energy conversion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A spring compressed by 2 cm stores elastic potential energy. Which is a source of this energy?",
+   "options": [
+    "heat only",
+    "work done on the spring",
+    "gravity only",
+    "light"
+   ],
+   "correctIndex": 1,
+   "back": "work done on the spring",
+   "explanation": "Work stores energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is energy a scalar quantity?",
+   "back": "it has magnitude but no direction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 60 kg runner climbs 10 m (g=10). Work against gravity is:",
+   "options": [
+    "60 J",
+    "600 J",
+    "6000 J",
+    "10 J"
+   ],
+   "correctIndex": 2,
+   "back": "6000 J",
+   "explanation": "mgh.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “efficiency”?",
+   "options": [
+    "input times output",
+    "time per work",
+    "useful output divided by total input",
+    "output minus input"
+   ],
+   "correctIndex": 2,
+   "back": "useful output divided by total input",
+   "explanation": "Ratio.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 20 N force moves a box 5 m in the direction of the force. Work is:",
+   "options": [
+    "4 J",
+    "0 J",
+    "100 J",
+    "25 J"
+   ],
+   "correctIndex": 2,
+   "back": "100 J",
+   "explanation": "W = Fd.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A rope pulls a box with 100 N at 0° over 3 m. The work is:",
+   "options": [
+    "300 J",
+    "33 J",
+    "103 J",
+    "0 J"
+   ],
+   "correctIndex": 0,
+   "back": "300 J",
+   "explanation": "W = Fd.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Kinetic energy of a 4 kg mass moving at 6 m/s is:",
+   "options": [
+    "144 J",
+    "12 J",
+    "24 J",
+    "72 J"
+   ],
+   "correctIndex": 3,
+   "back": "72 J",
+   "explanation": "½×4×36.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Potential energy of a 3 kg mass at 2 m (g=10) is:",
+   "options": [
+    "20 J",
+    "6 J",
+    "120 J",
+    "60 J"
+   ],
+   "correctIndex": 3,
+   "back": "60 J",
+   "explanation": "mgh.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A machine uses 2000 J in 4 s. Its power is:",
+   "options": [
+    "500 W",
+    "50 W",
+    "8000 W",
+    "2 W"
+   ],
+   "correctIndex": 0,
+   "back": "500 W",
+   "explanation": "P = W/t.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 100 W lamp runs for 10 s. Energy used is:",
+   "options": [
+    "10,000 J",
+    "100 J",
+    "1000 J",
+    "10 J"
+   ],
+   "correctIndex": 2,
+   "back": "1000 J",
+   "explanation": "E = Pt.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is conservative?",
+   "options": [
+    "friction",
+    "gravity",
+    "rolling resistance",
+    "air drag"
+   ],
+   "correctIndex": 1,
+   "back": "gravity",
+   "explanation": "Path independent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Doubling the speed of a body doubles its kinetic energy.",
+   "back": "False",
+   "explanation": "It quadruples it.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Potential energy can be zero at a chosen reference point.",
+   "back": "True",
+   "explanation": "Reference choice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Power is the rate of doing work.",
+   "back": "True",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Work done against gravity is stored as ______ energy.",
+   "back": "potential",
+   "explanation": "Energy storage.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "summary": "Nuclear reactions change nuclei. Fission splits heavy nuclei (e.g. uranium-235) releasing energy; fusion joins light nuclei (e.g. hydrogen) releasing more energy and powering the Sun. Mass lost is converted to energy: E = mc².",
+ "keyPoints": [
+  "Fission: heavy nucleus splits, releasing energy.",
+  "Fusion: light nuclei combine, releasing energy.",
+  "The Sun is a fusion reactor.",
+  "E = Δm c²."
+ ],
+ "details": [
+  {
+   "heading": "Nuclear fission",
+   "body": "In fission, a heavy nucleus such as uranium-235 absorbs a neutron, splits into two smaller nuclei, releases energy and emits neutrons. The released neutrons can cause further fissions, creating a chain reaction. Nuclear power plants control the chain reaction using moderators and control rods."
+  },
+  {
+   "heading": "Nuclear fusion",
+   "body": "In fusion, light nuclei such as hydrogen isotopes combine to form a heavier nucleus, releasing energy. Fusion powers the Sun. Achieving controlled fusion on Earth requires extremely high temperatures and pressures to overcome electrostatic repulsion."
+  },
+  {
+   "heading": "Energy release",
+   "body": "The energy released in nuclear reactions comes from the mass defect: ΔE = Δm c². With c = 3 × 10⁸ m/s, even a small mass difference releases a large energy. For example, a mass defect of 1 g corresponds to ΔE = 0.001 × (3 × 10⁸)² = 9 × 10¹³ J."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students confuse fission and fusion. Fission splits heavy nuclei; fusion joins light nuclei. Both release energy because the products have higher binding energy per nucleon."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Fission is:",
+   "options": [
+    "joining of light nuclei",
+    "splitting of a heavy nucleus",
+    "decay of electrons",
+    "melting of ice"
+   ],
+   "correctIndex": 1,
+   "back": "splitting of a heavy nucleus",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fusion is:",
+   "options": [
+    "evaporation",
+    "emission of alpha only",
+    "splitting of heavy nuclei",
+    "joining of light nuclei"
+   ],
+   "correctIndex": 3,
+   "back": "joining of light nuclei",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The Sun produces energy mainly by:",
+   "options": [
+    "fusion of hydrogen",
+    "chemical reactions",
+    "burning coal",
+    "fission of uranium"
+   ],
+   "correctIndex": 0,
+   "back": "fusion of hydrogen",
+   "explanation": "Solar fusion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "In a nuclear reactor, fission is used to:",
+   "options": [
+    "produce heat and electricity",
+    "make light only",
+    "cool water only",
+    "make sound"
+   ],
+   "correctIndex": 0,
+   "back": "produce heat and electricity",
+   "explanation": "Power.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Einstein’s relation is:",
+   "options": [
+    "E = mc²",
+    "E = m/c²",
+    "E = c/m²",
+    "E = mv"
+   ],
+   "correctIndex": 0,
+   "back": "E = mc²",
+   "explanation": "Mass–energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The energy released from a small mass loss is:",
+   "options": [
+    "large because c² is huge",
+    "small",
+    "equal to mass",
+    "zero"
+   ],
+   "correctIndex": 0,
+   "back": "large because c² is huge",
+   "explanation": "c² large.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "The fuel in most reactors is:",
+   "options": [
+    "silver",
+    "uranium",
+    "copper",
+    "gold"
+   ],
+   "correctIndex": 1,
+   "back": "uranium",
+   "explanation": "Fission fuel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fusion requires very high temperatures.",
+   "back": "True",
+   "explanation": "To overcome repulsion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fission releases energy by splitting heavy nuclei.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear weapons use fission or fusion.",
+   "back": "True",
+   "explanation": "Misuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Mass lost in a reaction is converted to ______.",
+   "back": "energy",
+   "explanation": "E = mc².",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The speed of light c appears squared in ______.",
+   "back": "E = mc²",
+   "explanation": "Mass–energy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why the Sun is a nuclear reactor.",
+   "back": "hydrogen nuclei fuse into helium, releasing energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one use and one misuse of artificial nuclear reactions.",
+   "back": "use: electricity; misuse: nuclear weapons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fusion?",
+   "back": "joining of light nuclei releasing energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is fission?",
+   "back": "splitting of heavy nuclei releasing energy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is commonly used in fission reactors?",
+   "options": [
+    "oxygen-16",
+    "uranium-235",
+    "carbon-12",
+    "helium-4"
+   ],
+   "correctIndex": 1,
+   "back": "uranium-235",
+   "explanation": "U-235.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which process is the energy source of stars?",
+   "options": [
+    "radioactive decay only",
+    "fission only",
+    "evaporation",
+    "fusion"
+   ],
+   "correctIndex": 3,
+   "back": "fusion",
+   "explanation": "Stars fuse.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Chain reactions can occur in fission.",
+   "back": "True",
+   "explanation": "Neutrons trigger further fission.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “chain reaction”?",
+   "options": [
+    "melting",
+    "self-sustaining series of fission events",
+    "chemical rusting",
+    "single decay"
+   ],
+   "correctIndex": 1,
+   "back": "self-sustaining series of fission events",
+   "explanation": "Chain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is fusion hard to achieve on Earth?",
+   "back": "it needs extremely high temperature and pressure to contain plasma.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity in E = mc² converts to energy?",
+   "options": [
+    "time",
+    "velocity",
+    "mass",
+    "charge"
+   ],
+   "correctIndex": 2,
+   "back": "mass",
+   "explanation": "Mass to energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fusion produces less energy per kilogram than fission.",
+   "back": "False",
+   "explanation": "Fusion produces more per kilogram of fuel.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a nuclear reactor?",
+   "back": "a device controlling a nuclear chain reaction.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “control rods”?",
+   "options": [
+    "absorb neutrons to regulate reaction rate",
+    "produce neutrons",
+    "store fuel",
+    "cool the Sun"
+   ],
+   "correctIndex": 0,
+   "back": "absorb neutrons to regulate reaction rate",
+   "explanation": "Control.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the energy released when 1 g of mass is converted (c=3×10⁸)?",
+   "back": "9×10¹³ J.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “starlight”?",
+   "options": [
+    "light produced by fusion in stars",
+    "light from fires",
+    "light from electric bulbs",
+    "light from reflection"
+   ],
+   "correctIndex": 0,
+   "back": "light produced by fusion in stars",
+   "explanation": "Stellar fusion.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear reactions can change one element into another.",
+   "back": "True",
+   "explanation": "Transmutation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transmutation”?",
+   "options": [
+    "change of one element into another in nuclear reaction",
+    "chemical change",
+    "physical melting",
+    "evaporation"
+   ],
+   "correctIndex": 0,
+   "back": "change of one element into another in nuclear reaction",
+   "explanation": "Nuclear.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does fusion of hydrogen release energy?",
+   "back": "helium has less mass than four hydrogen nuclei, the lost mass becomes energy.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a neutron’s role in fission?",
+   "back": "triggers further splitting.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “plasma”?",
+   "options": [
+    "cold gas",
+    "liquid metal",
+    "solid ice",
+    "hot ionised gas used in fusion"
+   ],
+   "correctIndex": 3,
+   "back": "hot ionised gas used in fusion",
+   "explanation": "Plasma.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fusion can occur at lower temperatures than fission on Earth.",
+   "back": "False",
+   "explanation": "Fusion needs far higher temperatures.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In fusion, four hydrogen nuclei combine to form one helium nucleus. This releases:",
+   "options": [
+    "heat from burning",
+    "energy from mass loss",
+    "no energy",
+    "energy from chemical bonds only"
+   ],
+   "correctIndex": 1,
+   "back": "energy from mass loss",
+   "explanation": "Mass defect.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which reaction is used in nuclear power plants?",
+   "options": [
+    "chemical oxidation",
+    "burning coal",
+    "fusion of hydrogen on Earth",
+    "fission of uranium"
+   ],
+   "correctIndex": 3,
+   "back": "fission of uranium",
+   "explanation": "Fission power.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Fission of one uranium-235 nucleus releases neutrons that can:",
+   "options": [
+    "cause further fission",
+    "convert to electrons",
+    "stop the reaction always",
+    "create gold"
+   ],
+   "correctIndex": 0,
+   "back": "cause further fission",
+   "explanation": "Chain reaction.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A moderator in a reactor slows neutrons to:",
+   "options": [
+    "stop fission",
+    "absorb all radiation",
+    "create fusion",
+    "increase probability of fission"
+   ],
+   "correctIndex": 3,
+   "back": "increase probability of fission",
+   "explanation": "Thermal neutrons.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Nuclear fusion in the Sun happens in:",
+   "options": [
+    "its core",
+    "its surface only",
+    "its corona only",
+    "space outside"
+   ],
+   "correctIndex": 0,
+   "back": "its core",
+   "explanation": "High temperature core.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "E = mc² shows that a small mass loss releases:",
+   "options": [
+    "a small energy",
+    "no energy",
+    "a negative energy",
+    "a very large energy"
+   ],
+   "correctIndex": 3,
+   "back": "a very large energy",
+   "explanation": "c² large.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fission products are often radioactive.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fusion products are always radioactive.",
+   "back": "False",
+   "explanation": "Hydrogen fusion gives stable helium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In a fission reactor, control rods absorb ______.",
+   "back": "neutrons",
+   "explanation": "Control.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does the Sun shine steadily for billions of years?",
+   "back": "fusion in its core releases energy steadily.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a moderator?",
+   "back": "a material that slows neutrons in a reactor.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “artificial nuclear reaction”?",
+   "options": [
+    "reaction produced in a laboratory or reactor",
+    "chemical burning",
+    "reaction in the Sun only",
+    "photosynthesis"
+   ],
+   "correctIndex": 0,
+   "back": "reaction produced in a laboratory or reactor",
+   "explanation": "Artificial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “mass defect”?",
+   "options": [
+    "mass of a neutrino",
+    "mass gained when nucleons separate",
+    "mass of an electron",
+    "mass lost when nucleons bind"
+   ],
+   "correctIndex": 3,
+   "back": "mass lost when nucleons bind",
+   "explanation": "Binding energy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nuclear energy can be used for electricity and medicine.",
+   "back": "True",
+   "explanation": "Both.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one danger of nuclear weapons.",
+   "back": "uncontrolled destruction and radiation release (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “nuclear misuse”?",
+   "options": [
+    "using nuclear reactions for harm",
+    "using them for radiography",
+    "using them for light",
+    "using them for cooking"
+   ],
+   "correctIndex": 0,
+   "back": "using nuclear reactions for harm",
+   "explanation": "Misuse.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is the energy source of most stars?",
+   "options": [
+    "radioactive decay",
+    "fission",
+    "fusion",
+    "chemical reactions"
+   ],
+   "correctIndex": 2,
+   "back": "fusion",
+   "explanation": "Stars fuse.",
+   "difficulty": "easy"
+  }
+ ]
+}

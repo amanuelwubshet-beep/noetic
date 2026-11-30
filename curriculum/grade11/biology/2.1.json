@@ -1,0 +1,557 @@
+{
+ "summary": "Animals are multicellular, heterotrophic eukaryotes with cells lacking cell walls. They have specialised tissues, reproduce sexually or asexually, and respond to stimuli. Animals are classified by body plan, symmetry, body cavity and embryonic development.",
+ "keyPoints": [
+  "Animals are multicellular heterotrophs without cell walls.",
+  "Tissues: epithelial, connective, muscle, nervous.",
+  "Symmetry: radial or bilateral.",
+  "Body cavities: acoelomate, pseudocoelomate, coelomate."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.1 introduces animal characteristics: multicellular heterotrophic eukaryotes, tissues, symmetry, body cavities and embryonic germ layers."
+  },
+  {
+   "heading": "Tissues",
+   "body": "Epithelial tissue covers surfaces, connective tissue supports, muscle tissue contracts, and nervous tissue conducts impulses."
+  },
+  {
+   "heading": "Body plans",
+   "body": "Radial symmetry suits sessile or drifting animals; bilateral symmetry supports directed movement and cephalisation."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Animals are classified as:",
+   "options": [
+    "fungi",
+    "autotrophic prokaryotes",
+    "heterotrophic eukaryotes",
+    "autotrophic eukaryotes"
+   ],
+   "correctIndex": 2,
+   "back": "heterotrophic eukaryotes",
+   "explanation": "Animal definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Animal cells lack:",
+   "options": [
+    "cell walls",
+    "mitochondria",
+    "nuclei",
+    "membranes"
+   ],
+   "correctIndex": 0,
+   "back": "cell walls",
+   "explanation": "No wall.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Animals obtain food by:",
+   "options": [
+    "chemosynthesis only",
+    "photosynthesis",
+    "absorbing sunlight",
+    "ingestion (heterotrophy)"
+   ],
+   "correctIndex": 3,
+   "back": "ingestion (heterotrophy)",
+   "explanation": "Heterotrophy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Radial symmetry is typical of:",
+   "options": [
+    "butterflies",
+    "humans",
+    "jellyfish",
+    "fish"
+   ],
+   "correctIndex": 2,
+   "back": "jellyfish",
+   "explanation": "Cnidarians.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Bilateral symmetry has:",
+   "options": [
+    "a left and right mirror half",
+    "many planes",
+    "no plane",
+    "no front"
+   ],
+   "correctIndex": 0,
+   "back": "a left and right mirror half",
+   "explanation": "Bilateria.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tissue contracts to produce movement?",
+   "options": [
+    "muscle tissue",
+    "nervous tissue",
+    "blood tissue",
+    "epithelial tissue"
+   ],
+   "correctIndex": 0,
+   "back": "muscle tissue",
+   "explanation": "Muscle.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Nervous tissue carries:",
+   "options": [
+    "heat only",
+    "electrical impulses",
+    "minerals",
+    "pollen"
+   ],
+   "correctIndex": 1,
+   "back": "electrical impulses",
+   "explanation": "Neurons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which tissue covers body surfaces?",
+   "options": [
+    "muscle tissue",
+    "epithelial tissue",
+    "blood",
+    "bone"
+   ],
+   "correctIndex": 1,
+   "back": "epithelial tissue",
+   "explanation": "Epithelium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An acoelomate animal has:",
+   "options": [
+    "a cavity lined by endoderm only",
+    "no body cavity",
+    "a cell wall",
+    "a fluid-filled cavity lined by mesoderm"
+   ],
+   "correctIndex": 1,
+   "back": "no body cavity",
+   "explanation": "Flatworms.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "A coelomate animal has:",
+   "options": [
+    "no cavity",
+    "a true fluid-filled body cavity",
+    "a cell wall",
+    "only gut"
+   ],
+   "correctIndex": 1,
+   "back": "a true fluid-filled body cavity",
+   "explanation": "Coelom.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Animals are multicellular.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Animal cells have cell walls of cellulose.",
+   "back": "False",
+   "explanation": "Plant cells have cellulose walls.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sponges are animals without true tissues.",
+   "back": "True",
+   "explanation": "Porifera lack tissues.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Animals are ______, meaning they cannot make their own food.",
+   "back": "heterotrophs",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Connective tissue includes bone and ______.",
+   "back": "blood",
+   "explanation": "Examples.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Bilateral animals have a head and ______ end.",
+   "back": "tail",
+   "explanation": "Body plan.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the four basic tissue types in animals.",
+   "back": "epithelial, connective, muscle, nervous.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are cell walls absent in animals?",
+   "back": "their flexible cell membranes allow movement and shape change.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one radially symmetrical animal.",
+   "back": "sea anemone or jellyfish (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a heterotroph?",
+   "back": "an organism that obtains food from other organisms.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a tissue?",
+   "back": "a group of similar cells working together.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is symmetry?",
+   "back": "the arrangement of body parts around a central axis.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “multicellular”?",
+   "options": [
+    "made of no cells",
+    "made of many cells",
+    "made of one cell",
+    "made of viruses"
+   ],
+   "correctIndex": 1,
+   "back": "made of many cells",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “eukaryote”?",
+   "options": [
+    "bacterium",
+    "cell without nucleus",
+    "cell with a nucleus",
+    "virus"
+   ],
+   "correctIndex": 2,
+   "back": "cell with a nucleus",
+   "explanation": "Eukaryote.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "All animals have a nervous system.",
+   "back": "False",
+   "explanation": "Sponges lack a true nervous system.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which animal is acoelomate?",
+   "options": [
+    "earthworm",
+    "shark",
+    "flatworm",
+    "human"
+   ],
+   "correctIndex": 2,
+   "back": "flatworm",
+   "explanation": "Flatworm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which animal is coelomate?",
+   "options": [
+    "flatworm",
+    "earthworm",
+    "sponge",
+    "jellyfish"
+   ],
+   "correctIndex": 1,
+   "back": "earthworm",
+   "explanation": "Earthworm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a body plan?",
+   "back": "the general organisation of an animal’s body structures.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Animals reproduce only sexually.",
+   "back": "False",
+   "explanation": "Some reproduce asexually.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metazoa”?",
+   "options": [
+    "fungi",
+    "bacteria",
+    "multicellular animals",
+    "plants"
+   ],
+   "correctIndex": 2,
+   "back": "multicellular animals",
+   "explanation": "Metazoa.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “cephalisation”?",
+   "options": [
+    "loss of head",
+    "splitting of body",
+    "concentration of sense organs at the head",
+    "growth of tail"
+   ],
+   "correctIndex": 2,
+   "back": "concentration of sense organs at the head",
+   "explanation": "Cephalisation.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is cephalisation an advantage?",
+   "back": "it helps sensing and control of movement.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Animals respond to stimuli.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “stimulus”?",
+   "options": [
+    "food only",
+    "water only",
+    "change in environment detected by an organism",
+    "waste only"
+   ],
+   "correctIndex": 2,
+   "back": "change in environment detected by an organism",
+   "explanation": "Stimulus.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sessile”?",
+   "options": [
+    "flying",
+    "free moving",
+    "swimming",
+    "attached and not moving"
+   ],
+   "correctIndex": 3,
+   "back": "attached and not moving",
+   "explanation": "Sponges.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sessile animal?",
+   "back": "an animal attached to a surface, e.g. sponge.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Many animals show embryonic germ layers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which germ layer forms the gut lining?",
+   "options": [
+    "notochord",
+    "mesoderm",
+    "endoderm",
+    "ectoderm"
+   ],
+   "correctIndex": 2,
+   "back": "endoderm",
+   "explanation": "Endoderm.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which germ layer forms the skin?",
+   "options": [
+    "endoderm",
+    "ectoderm",
+    "nucleus",
+    "mesoderm only"
+   ],
+   "correctIndex": 1,
+   "back": "ectoderm",
+   "explanation": "Ectoderm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the mesoderm?",
+   "back": "the middle germ layer forming muscle and bone.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “vertebrate”?",
+   "options": [
+    "animal without backbone",
+    "animal with a backbone",
+    "plant",
+    "fungus"
+   ],
+   "correctIndex": 1,
+   "back": "animal with a backbone",
+   "explanation": "Vertebrate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Humans are vertebrates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “invertebrate”?",
+   "options": [
+    "animal with backbone",
+    "animal without backbone",
+    "microbe",
+    "plant"
+   ],
+   "correctIndex": 1,
+   "back": "animal without backbone",
+   "explanation": "Invertebrate.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of an invertebrate.",
+   "back": "earthworm, insect, or octopus (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a backbone?",
+   "back": "a column of vertebrae supporting the body.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “body cavity”?",
+   "options": [
+    "nucleus",
+    "cell membrane",
+    "cell wall",
+    "fluid-filled space containing organs"
+   ],
+   "correctIndex": 3,
+   "back": "fluid-filled space containing organs",
+   "explanation": "Cavity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dorsal”?",
+   "options": [
+    "side",
+    "back side",
+    "bottom",
+    "front"
+   ],
+   "correctIndex": 1,
+   "back": "back side",
+   "explanation": "Anatomy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ventral refers to the belly side.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “anterior”?",
+   "options": [
+    "middle",
+    "outside",
+    "back end",
+    "front end"
+   ],
+   "correctIndex": 3,
+   "back": "front end",
+   "explanation": "Anatomy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which feature is found in all animal cells?",
+   "options": [
+    "cellulose wall",
+    "chloroplast",
+    "cell wall",
+    "plasma membrane"
+   ],
+   "correctIndex": 3,
+   "back": "plasma membrane",
+   "explanation": "Membrane.",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "summary": "Nature provides models for human technology: biomimicry copies structures and processes found in living things, such as Velcro from burrs, gecko-inspired adhesives and efficient structures from bones and leaves.",
+ "keyPoints": [
+  "Biomimicry copies designs from nature.",
+  "Living things are sources of ideas for engineering and medicine.",
+  "Observation of nature leads to scientific questions."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.1 introduces learning from nature: biomimicry, bionics and examples such as Velcro, gecko-inspired adhesives, lotus-leaf coatings and termite-inspired ventilation."
+  },
+  {
+   "heading": "Biomimicry",
+   "body": "Engineers and scientists study natural designs, which have been refined by evolution, to create new materials and technologies."
+  },
+  {
+   "heading": "Examples",
+   "body": "Velcro (burrs), gecko feet (dry adhesion), lotus leaves (self-cleaning surfaces), termite mounds (passive ventilation), shark skin (low-drag surfaces)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Biomimicry is:",
+   "options": [
+    "ignoring nature",
+    "copying designs and processes found in nature",
+    "copying machines",
+    "making plastics only"
+   ],
+   "correctIndex": 1,
+   "back": "copying designs and processes found in nature",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Velcro was inspired by:",
+   "options": [
+    "spider webs",
+    "leaves",
+    "burrs that stick to fur",
+    "fish scales"
+   ],
+   "correctIndex": 2,
+   "back": "burrs that stick to fur",
+   "explanation": "Burdock burrs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Gecko feet inspired:",
+   "options": [
+    "dry adhesives",
+    "waterproof paint",
+    "solar cells only",
+    "batteries"
+   ],
+   "correctIndex": 0,
+   "back": "dry adhesives",
+   "explanation": "Setae.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Lotus leaves inspired:",
+   "options": [
+    "heat engines",
+    "self-cleaning surfaces",
+    "electric motors",
+    "clocks"
+   ],
+   "correctIndex": 1,
+   "back": "self-cleaning surfaces",
+   "explanation": "Superhydrophobic.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Kingfisher beaks inspired:",
+   "options": [
+    "bridges only",
+    "rockets only",
+    "streamlined trains",
+    "phones only"
+   ],
+   "correctIndex": 2,
+   "back": "streamlined trains",
+   "explanation": "Shinkansen design.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a source of biomimicry?",
+   "options": [
+    "computer code only",
+    "steam engines",
+    "chemical formulae",
+    "bird flight"
+   ],
+   "correctIndex": 3,
+   "back": "bird flight",
+   "explanation": "Flight.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which discipline studies nature to solve problems?",
+   "options": [
+    "metallurgy",
+    "bionics",
+    "astronomy only",
+    "geology only"
+   ],
+   "correctIndex": 1,
+   "back": "bionics",
+   "explanation": "Bionics.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nature has been tested by evolution over long periods.",
+   "back": "True",
+   "explanation": "Natural selection.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biology has no role in engineering.",
+   "back": "False",
+   "explanation": "Biomimicry links biology and engineering.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Observing nature can lead to new technology.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Copying natural designs is called ______.",
+   "back": "biomimicry",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The lotus leaf is self-______.",
+   "back": "cleaning",
+   "explanation": "Surface.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a biomimetic product.",
+   "back": "Velcro, gecko-inspired tape, or self-cleaning coatings (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is nature a good model for engineers?",
+   "back": "it has been refined over millions of years by evolution.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is biomimicry?",
+   "back": "copying natural designs to solve human problems.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is bionics?",
+   "back": "applying biology to engineering.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bio-inspiration”?",
+   "options": [
+    "ignoring biology",
+    "using biological ideas for design",
+    "making fuels only",
+    "copying machines"
+   ],
+   "correctIndex": 1,
+   "back": "using biological ideas for design",
+   "explanation": "Bio.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Termites inspired:",
+   "options": [
+    "ventilation design in buildings",
+    "phones",
+    "car engines only",
+    "paint"
+   ],
+   "correctIndex": 0,
+   "back": "ventilation design in buildings",
+   "explanation": "Eastgate Centre.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Shark skin inspired low-drag swimsuits.",
+   "back": "True",
+   "explanation": "Riblets.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evolutionary optimisation”?",
+   "options": [
+    "no change",
+    "improvement of traits by natural selection",
+    "random chance only",
+    "human design only"
+   ],
+   "correctIndex": 1,
+   "back": "improvement of traits by natural selection",
+   "explanation": "Evolution.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one natural structure used to design solar panels.",
+   "back": "leaves or photosynthetic systems (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure inspired aerodynamic designs?",
+   "options": [
+    "bird wings",
+    "tree trunks",
+    "sand",
+    "stones"
+   ],
+   "correctIndex": 0,
+   "back": "bird wings",
+   "explanation": "Flight.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biomimicry can reduce environmental impact.",
+   "back": "True",
+   "explanation": "Often efficient.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an example of biomimicry in medicine?",
+   "back": "adhesive bandages inspired by natural adhesives (valid).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “observation”?",
+   "options": [
+    "guessing",
+    "copying",
+    "careful noticing of natural phenomena",
+    "ignoring"
+   ],
+   "correctIndex": 2,
+   "back": "careful noticing of natural phenomena",
+   "explanation": "Science.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “natural model”?",
+   "options": [
+    "a computer program",
+    "a machine",
+    "a living system used as a template",
+    "a building"
+   ],
+   "correctIndex": 2,
+   "back": "a living system used as a template",
+   "explanation": "Model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What question should a biomimicry researcher ask first?",
+   "back": "how does nature solve this problem?",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Living organisms solve problems without human design.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biological inspiration in computing”?",
+   "options": [
+    "computers copying cars",
+    "software copying rivers",
+    "phones copying trees",
+    "neural networks inspired by brains"
+   ],
+   "correctIndex": 3,
+   "back": "neural networks inspired by brains",
+   "explanation": "Neural networks.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the Eastgate Centre inspired by?",
+   "back": "termite mounds (ventilation).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biomimicry always means copying animals only.",
+   "back": "False",
+   "explanation": "Plants and microbes also inspire.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a benefit of studying nature?",
+   "options": [
+    "higher costs only",
+    "loss of data",
+    "new materials and processes",
+    "less knowledge"
+   ],
+   "correctIndex": 2,
+   "back": "new materials and processes",
+   "explanation": "Benefit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how studying gecko feet helps design adhesives.",
+   "back": "microscopic hairs create van der Waals attraction; scientists copy the structure.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evolution”?",
+   "options": [
+    "sudden change",
+    "human invention",
+    "change in populations over generations",
+    "random noise"
+   ],
+   "correctIndex": 2,
+   "back": "change in populations over generations",
+   "explanation": "Evolution.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lotus-effect coatings repel water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “technology”?",
+   "options": [
+    "application of scientific knowledge to tools and processes",
+    "ancient myth only",
+    "ignoring science",
+    "pure nature"
+   ],
+   "correctIndex": 0,
+   "back": "application of scientific knowledge to tools and processes",
+   "explanation": "Technology.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a reason why learners should study living systems.",
+   "back": "to understand design principles and solve real problems.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is natural selection?",
+   "back": "differential survival and reproduction of individuals.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bioengineering”?",
+   "options": [
+    "engineering using biological systems",
+    "engineering of roads only",
+    "chemical plant design only",
+    "mining"
+   ],
+   "correctIndex": 0,
+   "back": "engineering using biological systems",
+   "explanation": "Bioengineering.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which structure of a bird’s wing inspired efficient design?",
+   "options": [
+    "hollow tube",
+    "square block",
+    "flat board",
+    "curved wing profile"
+   ],
+   "correctIndex": 3,
+   "back": "curved wing profile",
+   "explanation": "Aerofoil.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which living system inspired self-healing materials?",
+   "options": [
+    "glass",
+    "metals",
+    "biological tissues that repair themselves",
+    "rocks"
+   ],
+   "correctIndex": 2,
+   "back": "biological tissues that repair themselves",
+   "explanation": "Self-healing.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which animal inspired the design of soft robot grippers?",
+   "options": [
+    "octopus",
+    "cow",
+    "sheep",
+    "horse"
+   ],
+   "correctIndex": 0,
+   "back": "octopus",
+   "explanation": "Octopus arms.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which plant inspired certain solar concentrators?",
+   "options": [
+    "sunflower tracking the sun",
+    "fern",
+    "moss",
+    "cactus spines"
+   ],
+   "correctIndex": 0,
+   "back": "sunflower tracking the sun",
+   "explanation": "Heliotropism.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a biomimetic approach?",
+   "options": [
+    "melting ice",
+    "filling holes with cement",
+    "using a bee’s honeycomb pattern in lightweight structures",
+    "burning wood"
+   ],
+   "correctIndex": 2,
+   "back": "using a bee’s honeycomb pattern in lightweight structures",
+   "explanation": "Honeycomb.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Biomimicry is a modern idea with no earlier examples.",
+   "back": "False",
+   "explanation": "Ideas like flight have long been inspired by birds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Nature provides ready examples of efficient materials.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one natural structure that inspired a building design.",
+   "back": "termite mounds or leaves (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a biomimetic material?",
+   "back": "a material developed by copying natural structures.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “biological template”?",
+   "options": [
+    "a spare part",
+    "a computer virus",
+    "a random sample",
+    "a biological system used to guide design"
+   ],
+   "correctIndex": 3,
+   "back": "a biological system used to guide design",
+   "explanation": "Model.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “evolution in design”?",
+   "options": [
+    "random noise",
+    "overnight change",
+    "natural refinement over generations",
+    "human invention"
+   ],
+   "correctIndex": 2,
+   "back": "natural refinement over generations",
+   "explanation": "Evolution.",
+   "difficulty": "medium"
+  }
+ ]
+}

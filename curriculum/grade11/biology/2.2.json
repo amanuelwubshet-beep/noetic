@@ -1,0 +1,557 @@
+{
+ "summary": "Invertebrates lack a backbone and make up most animal species, including sponges, cnidarians, worms, molluscs, arthropods and echinoderms. Vertebrates have a backbone and include fish, amphibians, reptiles, birds and mammals.",
+ "keyPoints": [
+  "Invertebrates: sponges, cnidarians, flatworms, roundworms, annelids, molluscs, arthropods, echinoderms.",
+  "Vertebrates: fish, amphibians, reptiles, birds, mammals.",
+  "Arthropods have exoskeletons and jointed legs.",
+  "Mammals have hair and produce milk."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.2 compares invertebrate and vertebrate animals, listing major phyla and classes with characteristic features."
+  },
+  {
+   "heading": "Invertebrates",
+   "body": "Sponges, cnidarians, flatworms, roundworms, annelids, molluscs, arthropods and echinoderms make up most animal species."
+  },
+  {
+   "heading": "Vertebrates",
+   "body": "Fish, amphibians, reptiles, birds and mammals have a backbone; mammals have hair and produce milk; birds have feathers."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Which is an invertebrate?",
+   "options": [
+    "frog",
+    "lizard",
+    "earthworm",
+    "bird"
+   ],
+   "correctIndex": 2,
+   "back": "earthworm",
+   "explanation": "No backbone.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a vertebrate?",
+   "options": [
+    "octopus",
+    "frog",
+    "jellyfish",
+    "starfish"
+   ],
+   "correctIndex": 1,
+   "back": "frog",
+   "explanation": "Backbone.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Arthropods have:",
+   "options": [
+    "a shell only",
+    "an exoskeleton and jointed legs",
+    "internal bone only",
+    "no legs"
+   ],
+   "correctIndex": 1,
+   "back": "an exoskeleton and jointed legs",
+   "explanation": "Arthropoda.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Molluscs include:",
+   "options": [
+    "snails and octopuses",
+    "starfish",
+    "jellyfish",
+    "earthworms"
+   ],
+   "correctIndex": 0,
+   "back": "snails and octopuses",
+   "explanation": "Mollusca.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Echinoderms have:",
+   "options": [
+    "exoskeleton only",
+    "no symmetry",
+    "radial symmetry and spiny skin",
+    "backbone"
+   ],
+   "correctIndex": 2,
+   "back": "radial symmetry and spiny skin",
+   "explanation": "Echinoderms.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Annelids are:",
+   "options": [
+    "flat worms",
+    "mollusks",
+    "segmented worms",
+    "round worms"
+   ],
+   "correctIndex": 2,
+   "back": "segmented worms",
+   "explanation": "Earthworm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Cnidarians have:",
+   "options": [
+    "stinging cells",
+    "wings",
+    "exoskeletons",
+    "backbones"
+   ],
+   "correctIndex": 0,
+   "back": "stinging cells",
+   "explanation": "Nematocysts.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrate group lays eggs with shells on land?",
+   "options": [
+    "reptiles",
+    "mammals only",
+    "amphibians",
+    "fish"
+   ],
+   "correctIndex": 0,
+   "back": "reptiles",
+   "explanation": "Amniotes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrates have hair and produce milk?",
+   "options": [
+    "mammals",
+    "fish",
+    "birds",
+    "reptiles"
+   ],
+   "correctIndex": 0,
+   "back": "mammals",
+   "explanation": "Mammals.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Birds have:",
+   "options": [
+    "scales only",
+    "feathers and beaks",
+    "shells",
+    "hair"
+   ],
+   "correctIndex": 1,
+   "back": "feathers and beaks",
+   "explanation": "Birds.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Most animal species are invertebrates.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Fish breathe with gills.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Amphibians can live on land and water.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Insects belong to the phylum ______.",
+   "back": "Arthropoda",
+   "explanation": "Classification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Starfish belong to the phylum ______.",
+   "back": "Echinodermata",
+   "explanation": "Classification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Jellyfish are ______.",
+   "back": "cnidarians",
+   "explanation": "Classification.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one invertebrate phylum and an example.",
+   "back": "Arthropoda: insect such as a grasshopper (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one vertebrate class and an example.",
+   "back": "Aves: pigeon (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What does an exoskeleton do for arthropods?",
+   "back": "supports the body and protects against water loss.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an exoskeleton?",
+   "back": "a hard external skeleton.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a vertebra?",
+   "back": "a bone of the backbone.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a flatworm?",
+   "options": [
+    "earthworm",
+    "octopus",
+    "snail",
+    "planarian"
+   ],
+   "correctIndex": 3,
+   "back": "planarian",
+   "explanation": "Platyhelminthes.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a roundworm?",
+   "options": [
+    "leech",
+    "tapeworm",
+    "earthworm",
+    "Ascaris"
+   ],
+   "correctIndex": 3,
+   "back": "Ascaris",
+   "explanation": "Nematode.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sponges have a nervous system.",
+   "back": "False",
+   "explanation": "They lack nervous tissue.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a mollusc with a shell?",
+   "options": [
+    "octopus",
+    "slug only",
+    "squid",
+    "snail"
+   ],
+   "correctIndex": 3,
+   "back": "snail",
+   "explanation": "Gastropod.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrate group includes salamanders?",
+   "options": [
+    "reptiles",
+    "mammals",
+    "birds",
+    "amphibians"
+   ],
+   "correctIndex": 3,
+   "back": "amphibians",
+   "explanation": "Amphibia.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Crocodiles are reptiles.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an echinoderm?",
+   "options": [
+    "sea urchin",
+    "leech",
+    "sponge",
+    "ant"
+   ],
+   "correctIndex": 0,
+   "back": "sea urchin",
+   "explanation": "Echinoderm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metamorphosis”?",
+   "options": [
+    "no change",
+    "fusion",
+    "major change in body form during development",
+    "cell death"
+   ],
+   "correctIndex": 2,
+   "back": "major change in body form during development",
+   "explanation": "Metamorphosis.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of complete metamorphosis.",
+   "back": "butterfly (egg, larva, pupa, adult).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrates are cold-blooded?",
+   "options": [
+    "reptiles and fish",
+    "birds and mammals",
+    "only mammals",
+    "only birds"
+   ],
+   "correctIndex": 0,
+   "back": "reptiles and fish",
+   "explanation": "Ectotherms.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Birds and mammals are warm-blooded.",
+   "back": "True",
+   "explanation": "Endotherms.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “endotherm”?",
+   "options": [
+    "animal that depends on sun",
+    "animal that is cold",
+    "animal that generates internal heat",
+    "animal without blood"
+   ],
+   "correctIndex": 2,
+   "back": "animal that generates internal heat",
+   "explanation": "Endotherm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are most invertebrates small?",
+   "back": "small size reduces demands of gas and waste exchange.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an ectotherm?",
+   "back": "an animal that relies on external heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “jointed legs”?",
+   "options": [
+    "fins",
+    "no legs",
+    "legs with flexible segments",
+    "wings only"
+   ],
+   "correctIndex": 2,
+   "back": "legs with flexible segments",
+   "explanation": "Arthropod.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Snakes are reptiles without legs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrate lays eggs and has feathers?",
+   "options": [
+    "bird",
+    "reptile only",
+    "frog",
+    "fish"
+   ],
+   "correctIndex": 0,
+   "back": "bird",
+   "explanation": "Bird.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a jawless vertebrate?",
+   "options": [
+    "cat",
+    "shark",
+    "lamprey",
+    "frog"
+   ],
+   "correctIndex": 2,
+   "back": "lamprey",
+   "explanation": "Agnatha.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one feature shared by all vertebrates.",
+   "back": "a backbone (vertebral column).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Octopuses are vertebrates.",
+   "back": "False",
+   "explanation": "They are invertebrate molluscs.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a mollusc?",
+   "back": "soft-bodied animal often with a shell.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “segmented body”?",
+   "options": [
+    "body divided into repeated units",
+    "body with one part",
+    "body with no cells",
+    "body with no divisions"
+   ],
+   "correctIndex": 0,
+   "back": "body divided into repeated units",
+   "explanation": "Segments.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one invertebrate that lives in the soil.",
+   "back": "earthworm (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an example of a cnidarian?",
+   "options": [
+    "snail",
+    "coral",
+    "sponge",
+    "flatworm"
+   ],
+   "correctIndex": 1,
+   "back": "coral",
+   "explanation": "Cnidaria.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which arthropod class includes spiders?",
+   "options": [
+    "Myriapoda",
+    "Crustacea",
+    "Insecta",
+    "Arachnida"
+   ],
+   "correctIndex": 3,
+   "back": "Arachnida",
+   "explanation": "Spiders.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Crustaceans include:",
+   "options": [
+    "beetles",
+    "ticks",
+    "crabs and shrimp",
+    "spiders"
+   ],
+   "correctIndex": 2,
+   "back": "crabs and shrimp",
+   "explanation": "Crustacea.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which vertebrate class includes frogs?",
+   "options": [
+    "Reptilia",
+    "Amphibia",
+    "Aves",
+    "Mammalia"
+   ],
+   "correctIndex": 1,
+   "back": "Amphibia",
+   "explanation": "Frogs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Earthworms have a segmented body.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one class of molluscs and an example.",
+   "back": "Gastropoda: snail (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

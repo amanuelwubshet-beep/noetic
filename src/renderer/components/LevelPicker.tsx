@@ -54,7 +54,7 @@ export function LevelPicker({
         <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">{deck.title}</p>
       </header>
 
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid gap-2 sm:grid-cols-3">
         {LEVELS.map((l) => {
           const on = level === l
           return (
@@ -78,7 +78,7 @@ export function LevelPicker({
         })}
       </div>
 
-      <div className="mt-6 grid gap-3 sm:grid-cols-2">
+      <div className="mt-6 grid gap-2 sm:grid-cols-2">
         <FormatOption
           active={format === 'questions'}
           onClick={() => setFormat('questions')}
@@ -131,11 +131,11 @@ function FormatOption({
       aria-pressed={active}
       onClick={onClick}
       className={cn(
-        'card-surface flex items-start gap-3 p-4 text-left transition-colors',
+        'card-surface flex items-start gap-2 p-4 text-left transition-colors',
         active && 'border-brand-500 dark:border-brand-400',
       )}
     >
-      <span className="mt-0.5 text-brand-600 dark:text-brand-300">{icon}</span>
+      <span className="mt-1 text-brand-600 dark:text-brand-300">{icon}</span>
       <span>
         <span className="block text-[15px] font-semibold text-ink dark:text-ink-dark">{title}</span>
         <span className="block text-[12px] text-ink-muted dark:text-ink-dark-muted">{text}</span>

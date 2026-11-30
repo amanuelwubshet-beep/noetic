@@ -1,0 +1,499 @@
+{
+ "summary": "A random experiment has an outcome set (sample space). Outcomes may be simple or compound; experiments may be single-stage or multi-stage.",
+ "keyPoints": [
+  "Sample space S.",
+  "Simple event: one outcome; compound: more than one."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A random experiment has a set of possible outcomes, the sample space S. An event is a subset of S. A simple event has one outcome; a compound event has several."
+  },
+  {
+   "heading": "How to solve",
+   "body": "List the sample space systematically, for example with a tree or a table for two-stage experiments. Identify the outcomes that make up the event of interest."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Tossing two coins gives S = {HH, HT, TH, TT}. The event “at least one head” is {HH, HT, TH}."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The sample space for rolling a die is:",
+   "options": [
+    "{6}",
+    "{1,2,3,4,5,6}",
+    "{0,1}",
+    "{1,2}"
+   ],
+   "correctIndex": 1,
+   "back": "{1,2,3,4,5,6}",
+   "explanation": "Faces.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A random experiment is:",
+   "options": [
+    "process with uncertain outcomes",
+    "certain outcome",
+    "fixed outcome",
+    "known result"
+   ],
+   "correctIndex": 0,
+   "back": "process with uncertain outcomes",
+   "explanation": "Random.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A compound event contains:",
+   "options": [
+    "exactly one outcome",
+    "the whole sample space only",
+    "no outcomes",
+    "more than one outcome"
+   ],
+   "correctIndex": 3,
+   "back": "more than one outcome",
+   "explanation": "Compound.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each outcome in a sample space is distinct.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample spaces can be infinite.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "An event with one outcome is a ______ event.",
+   "back": "simple",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for a spinner with colours red, blue, green.",
+   "back": "{red, blue, green}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for tossing one coin and rolling one die.",
+   "back": "{H,T} × {1..6}, 12 outcomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a sample point?",
+   "back": "a single outcome.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outcome space”?",
+   "options": [
+    "set of all possible outcomes",
+    "a table",
+    "a graph",
+    "single outcome"
+   ],
+   "correctIndex": 0,
+   "back": "set of all possible outcomes",
+   "explanation": "Sample space.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A tree diagram can list the sample space.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many outcomes in tossing three coins?",
+   "back": "8.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an event in dice?",
+   "options": [
+    "the number 7 only",
+    "no outcome",
+    "getting an even number",
+    "the die itself"
+   ],
+   "correctIndex": 2,
+   "back": "getting an even number",
+   "explanation": "Event.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The empty set is an event with probability 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for drawing a card suit.",
+   "back": "{♠,♥,♦,♣}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “trial”?",
+   "options": [
+    "an event",
+    "the whole sample space",
+    "one performance of an experiment",
+    "a probability"
+   ],
+   "correctIndex": 2,
+   "back": "one performance of an experiment",
+   "explanation": "Trial.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Repeated trials are independent when outcomes do not affect each other.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a random experiment in daily life.",
+   "back": "picking a card from a deck (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A spinner with sectors labelled 1–3 spun once: sample space size",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "correctIndex": 3,
+   "back": "3",
+   "explanation": "Three sectors.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A card drawn from 52 is an outcome, while “a red card” is an event.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sample space for two coin tosses has how many outcomes?",
+   "options": [
+    "8",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctIndex": 3,
+   "back": "4",
+   "explanation": "2².",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Sample space for rolling two dice has how many outcomes?",
+   "options": [
+    "216",
+    "36",
+    "6",
+    "12"
+   ],
+   "correctIndex": 1,
+   "back": "36",
+   "explanation": "6×6.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Event “sum is 2” for two dice:",
+   "options": [
+    "{(2,2)}",
+    "∅",
+    "{(1,2)}",
+    "{(1,1)}"
+   ],
+   "correctIndex": 3,
+   "back": "{(1,1)}",
+   "explanation": "Only one pair.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Outcome of tossing a coin and rolling a die:",
+   "options": [
+    "9",
+    "8",
+    "12 outcomes",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "12 outcomes",
+   "explanation": "2×6.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "An event can contain no outcomes.",
+   "back": "True",
+   "explanation": "Impossible event.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A simple event has exactly one element.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for picking one of the letters in MATH.",
+   "back": "{M,A,T,H}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the event “getting an odd number” on a die.",
+   "back": "{1,3,5}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a compound event?",
+   "back": "event with more than one outcome.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sample space notation”?",
+   "options": [
+    "E",
+    "S",
+    "A",
+    "P"
+   ],
+   "correctIndex": 1,
+   "back": "S",
+   "explanation": "Symbol S.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Events are subsets of the sample space.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many outcomes in rolling two dice and noting the larger number?",
+   "back": "6 distinct outcomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Sample space for drawing one card and noting colour:",
+   "options": [
+    "{ace, king}",
+    "{1..13}",
+    "{hearts}",
+    "{red, black}"
+   ],
+   "correctIndex": 3,
+   "back": "{red, black}",
+   "explanation": "Colour.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two events with the same outcomes are equal.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the sample space of a single coin toss in a set.",
+   "back": "{H, T}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “random variable”?",
+   "options": [
+    "sample size",
+    "fixed value",
+    "letter symbol",
+    "function assigning numbers to outcomes"
+   ],
+   "correctIndex": 3,
+   "back": "function assigning numbers to outcomes",
+   "explanation": "RV.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample spaces may be countable or uncountable.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List events for rolling a die: even numbers.",
+   "back": "{2,4,6}.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a sample space for choosing a day of the week?",
+   "options": [
+    "{Mon,...,Sun}",
+    "{1,2}",
+    "{A}",
+    "{red}"
+   ],
+   "correctIndex": 0,
+   "back": "{Mon,...,Sun}",
+   "explanation": "Days.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sample spaces can be represented by lists or tables.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many outcomes in spinning a 4-sector spinner twice?",
+   "back": "16.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “outcome of a trial”?",
+   "options": [
+    "a total",
+    "a long-run average",
+    "a single result",
+    "a probability"
+   ],
+   "correctIndex": 2,
+   "back": "a single result",
+   "explanation": "Outcome.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Each trial in a sequence has an outcome.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the sample space for 3 coin tosses (count).",
+   "back": "8 outcomes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “event A ∪ B”?",
+   "options": [
+    "outcomes in A or B",
+    "outcomes in S only",
+    "outcomes in both",
+    "outcomes in neither"
+   ],
+   "correctIndex": 0,
+   "back": "outcomes in A or B",
+   "explanation": "Union.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Probability is defined on events.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe an event with no outcome in a sample space of dice.",
+   "back": "sum equal to 13 (impossible).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “simulation”?",
+   "options": [
+    "survey",
+    "imitating experiments with random numbers",
+    "exact calculation",
+    "fixed result"
+   ],
+   "correctIndex": 1,
+   "back": "imitating experiments with random numbers",
+   "explanation": "Simulation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Simulations can approximate probabilities.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one way to model a random experiment physically.",
+   "back": "drawing counters from a bag (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

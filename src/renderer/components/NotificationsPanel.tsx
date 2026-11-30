@@ -67,15 +67,15 @@ export function NotificationsPanel({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end bg-black/60" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex justify-end bg-black/60" onClick={onClose}>
       <motion.div
-        initial={{ y: '100%' }}
-        animate={{ y: 0 }}
-        transition={{ type: 'spring', stiffness: 360, damping: 36 }}
-        className="max-h-[88dvh] w-full overflow-y-auto rounded-t-[30px] bg-[#1c1c22] p-6 pb-[calc(env(safe-area-inset-bottom,0px)+24px)] text-white"
+        initial={{ x: '100%' }}
+        animate={{ x: 0 }}
+        transition={{ type: 'spring', stiffness: 360, damping: 38 }}
+        className="h-full w-full max-w-[430px] overflow-y-auto rounded-l-[30px] bg-[#1c1c22] p-6 text-white shadow-[-24px_0_60px_-20px_rgba(0,0,0,0.6)]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="mb-5 flex items-center justify-between">
+        <div className="mb-4 flex items-center justify-between">
           <div className="text-[18px] font-semibold">Streak & reminders</div>
           <button onClick={onClose} aria-label="Close" className="grid h-9 w-9 place-items-center rounded-full bg-white/10">
             <X className="h-4 w-4" />
@@ -84,7 +84,7 @@ export function NotificationsPanel({
 
         {/* streak */}
         <div className="rounded-[22px] bg-[#101014] p-5">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2">
             <div className="grid h-12 w-12 place-items-center rounded-2xl bg-[#c9f26b]/15 text-[#c9f26b]">
               <Flame className="h-6 w-6" />
             </div>
@@ -93,9 +93,9 @@ export function NotificationsPanel({
               <div className="text-[13px] text-white/55">day streak</div>
             </div>
           </div>
-          <div className="mt-5 grid grid-cols-7 gap-2 text-center">
+          <div className="mt-4 grid grid-cols-7 gap-2 text-center">
             {week.map((d, i) => (
-              <div key={i} className="flex flex-col items-center gap-1.5">
+              <div key={i} className="flex flex-col items-center gap-1">
                 <span
                   className={`h-3 w-3 rounded-full ${d.done ? 'bg-[#c9f26b]' : 'bg-white/15'}`}
                 />
@@ -115,12 +115,12 @@ export function NotificationsPanel({
         </div>
 
         {/* reminders */}
-        <div className="mt-7 text-[16px] font-semibold">Study reminders</div>
-        <div className="mt-1 text-[13px] text-white/50">Daily alerts on this phone at the time you pick.</div>
+        <div className="mt-6 text-[16px] font-semibold">Study reminders</div>
+        <div className="mt-1 text-[13px] text-white/50">Daily alerts on this computer at the time you pick.</div>
 
         {/* notification status */}
-        <div className="mt-5 rounded-[22px] bg-[#101014] p-4">
-          <div className="flex items-center justify-between gap-3">
+        <div className="mt-4 rounded-[22px] bg-[#101014] p-4">
+          <div className="flex items-center justify-between gap-2">
             <div className="text-[14px] text-white/80">
               {status === 'granted' && 'Notifications are on'}
               {status === 'denied' && 'Notifications are off'}
@@ -132,16 +132,16 @@ export function NotificationsPanel({
               </button>
             )}
           </div>
-          <button onClick={() => void test()} className="mt-3 h-10 w-full rounded-2xl bg-white/10 text-[14px] font-medium text-white active:scale-[0.98]">
+          <button onClick={() => void test()} className="mt-2 h-10 w-full rounded-2xl bg-white/10 text-[14px] font-medium text-white active:scale-[0.98]">
             Send a test notification
           </button>
-          {message && <div className="mt-3 text-[13px] text-white/70">{message}</div>}
+          {message && <div className="mt-2 text-[13px] text-white/70">{message}</div>}
         </div>
 
         <div className="mt-4 grid gap-2">
           {reminders.length === 0 && <div className="rounded-2xl bg-[#101014] p-4 text-[14px] text-white/50">No reminders yet.</div>}
           {reminders.map((r) => (
-            <div key={r.id} className="flex items-center gap-3 rounded-2xl bg-[#101014] p-4">
+            <div key={r.id} className="flex items-center gap-2 rounded-2xl bg-[#101014] p-4">
               <Clock className="h-5 w-5 text-[#b9a8ff]" />
               <div className="flex-1">
                 <div className="text-[16px] font-semibold tabular-nums">{r.time}</div>

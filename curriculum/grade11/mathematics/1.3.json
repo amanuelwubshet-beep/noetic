@@ -1,0 +1,550 @@
+{
+ "summary": "A function is a relation in which each input has exactly one output. Types include one-to-one (injective), onto (surjective), bijective, constant, identity, linear, quadratic and absolute value functions.",
+ "keyPoints": [
+  "Function: each x has one y.",
+  "One-to-one: different inputs give different outputs.",
+  "Onto: every element of codomain is an output.",
+  "Vertical line test checks whether a graph is a function."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Common types of functions include constant, linear, quadratic, cubic, absolute value, square root, rational, exponential and logarithmic functions. Each has a characteristic shape. A function is one-to-one (injective) when different inputs give different outputs; a one-to-one function has an inverse that is also a function.\n\nEven functions satisfy f(−x) = f(x) and are symmetric about the y-axis. Odd functions satisfy f(−x) = −f(x) and have rotational symmetry about the origin."
+  },
+  {
+   "heading": "How to solve",
+   "body": "1. Identify the function type from its formula. 2. Find the domain by excluding values that make a denominator zero or a square root negative. 3. To test for even or odd, substitute −x and simplify. 4. To test one-to-one, use the horizontal line test on the graph."
+  },
+  {
+   "heading": "Worked example",
+   "body": "For f(x) = √(x − 2), the expression under the root must be non-negative, so x ≥ 2. The domain is [2, ∞). Testing f(−x) is not needed here because the function is neither even nor odd."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A function requires that each input has:",
+   "options": [
+    "two outputs",
+    "any number of outputs",
+    "no output",
+    "exactly one output"
+   ],
+   "correctIndex": 3,
+   "back": "exactly one output",
+   "explanation": "Function.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The vertical line test checks:",
+   "options": [
+    "the area",
+    "the slope",
+    "whether a graph represents a function",
+    "the symmetry only"
+   ],
+   "correctIndex": 2,
+   "back": "whether a graph represents a function",
+   "explanation": "Vertical line.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 2x + 1 is a:",
+   "options": [
+    "constant function",
+    "absolute function",
+    "quadratic function",
+    "linear function"
+   ],
+   "correctIndex": 3,
+   "back": "linear function",
+   "explanation": "Linear.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 5 for all x is a:",
+   "options": [
+    "constant function",
+    "linear function",
+    "identity function",
+    "quadratic"
+   ],
+   "correctIndex": 0,
+   "back": "constant function",
+   "explanation": "Constant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x is called the:",
+   "options": [
+    "identity function",
+    "floor function",
+    "constant function",
+    "absolute function"
+   ],
+   "correctIndex": 0,
+   "back": "identity function",
+   "explanation": "Identity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x² on the real numbers is:",
+   "options": [
+    "a linear function",
+    "injective",
+    "not one-to-one",
+    "one-to-one"
+   ],
+   "correctIndex": 2,
+   "back": "not one-to-one",
+   "explanation": "Same output for ±x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x³ is:",
+   "options": [
+    "not one-to-one",
+    "even",
+    "one-to-one",
+    "constant"
+   ],
+   "correctIndex": 2,
+   "back": "one-to-one",
+   "explanation": "Strictly increasing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = |x| has range:",
+   "options": [
+    "(−∞, 0]",
+    "[0, ∞)",
+    "ℝ",
+    "[1, ∞)"
+   ],
+   "correctIndex": 1,
+   "back": "[0, ∞)",
+   "explanation": "Absolute value.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every linear function with nonzero slope is one-to-one.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A function can have two outputs for one input.",
+   "back": "False",
+   "explanation": "That violates the definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A function in which every codomain element is an output is ______.",
+   "back": "onto",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A function that is both one-to-one and onto is called ______.",
+   "back": "bijective",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Test f(x) = x² for one-to-one on ℝ with a counter-example.",
+   "back": "f(2) = f(−2) = 4, so not one-to-one.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of f(x) = x² + 1 on ℝ.",
+   "back": "[1, ∞).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a function?",
+   "back": "a relation with exactly one output per input.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a domain of a function?",
+   "back": "the set of allowable inputs.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of f(x) = 1/(x−2) is:",
+   "options": [
+    "ℝ excluding −2",
+    "ℝ",
+    "ℝ excluding 0",
+    "ℝ excluding 2"
+   ],
+   "correctIndex": 3,
+   "back": "ℝ excluding 2",
+   "explanation": "Denominator.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The domain of f(x) = √(x−3) is:",
+   "options": [
+    "(3, ∞)",
+    "(−∞, 3]",
+    "ℝ",
+    "[3, ∞)"
+   ],
+   "correctIndex": 3,
+   "back": "[3, ∞)",
+   "explanation": "Radicand ≥ 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = 1/x has domain excluding 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A function f is increasing if:",
+   "options": [
+    "x₁ < x₂ implies f(x₁) > f(x₂)",
+    "f is even",
+    "x₁ < x₂ implies f(x₁) < f(x₂)",
+    "f is constant"
+   ],
+   "correctIndex": 2,
+   "back": "x₁ < x₂ implies f(x₁) < f(x₂)",
+   "explanation": "Increasing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Is f(x) = −3x a one-to-one function? Justify.",
+   "back": "yes, it is strictly decreasing, so different inputs give different outputs.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An even function satisfies:",
+   "options": [
+    "f(−x) = −f(x)",
+    "f(−x) = f(x)",
+    "f(x) = 0",
+    "f(x) = x"
+   ],
+   "correctIndex": 1,
+   "back": "f(−x) = f(x)",
+   "explanation": "Even.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An odd function satisfies:",
+   "options": [
+    "f(x) = x²",
+    "f(−x) = f(x)",
+    "f(x) = 1",
+    "f(−x) = −f(x)"
+   ],
+   "correctIndex": 3,
+   "back": "f(−x) = −f(x)",
+   "explanation": "Odd.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = x³ is an odd function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Is f(x) = x² + 1 even or odd?",
+   "back": "even.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a constant function?",
+   "back": "a function with the same output for every input.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The graph of f(x) = |x| is:",
+   "options": [
+    "a straight line through origin only",
+    "a circle",
+    "V-shaped",
+    "a parabola opening down"
+   ],
+   "correctIndex": 2,
+   "back": "V-shaped",
+   "explanation": "V shape.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of a quadratic function is a parabola.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The codomain of f(x) = x² with range [0,∞) is:",
+   "options": [
+    "ℕ",
+    "{0}",
+    "any set containing [0,∞)",
+    "(−∞,0]"
+   ],
+   "correctIndex": 2,
+   "back": "any set containing [0,∞)",
+   "explanation": "Codomain.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 3 − x is:",
+   "options": [
+    "even",
+    "not one-to-one",
+    "one-to-one",
+    "constant"
+   ],
+   "correctIndex": 2,
+   "back": "one-to-one",
+   "explanation": "Linear decreasing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x + 4 has domain:",
+   "options": [
+    "ℝ excluding 4",
+    "(−∞, 4]",
+    "[4, ∞)",
+    "ℝ"
+   ],
+   "correctIndex": 3,
+   "back": "ℝ",
+   "explanation": "Polynomial.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = 1/(x+3) is undefined at x equal to:",
+   "options": [
+    "−3",
+    "0",
+    "3",
+    "−1"
+   ],
+   "correctIndex": 0,
+   "back": "−3",
+   "explanation": "Zero denominator.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = √(4 − x) has domain:",
+   "options": [
+    "ℝ",
+    "(−∞, 4]",
+    "[4, ∞)",
+    "(−∞, 0]"
+   ],
+   "correctIndex": 1,
+   "back": "(−∞, 4]",
+   "explanation": "4−x ≥ 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = x² + 2 has minimum value:",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "−2"
+   ],
+   "correctIndex": 0,
+   "back": "2",
+   "explanation": "Vertex at 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "f(x) = −|x| + 3 has maximum value:",
+   "options": [
+    "−1",
+    "3",
+    "0",
+    "−3"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Vertex at 0.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = 0 is a constant function.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "f(x) = x + 1 is an odd function.",
+   "back": "False",
+   "explanation": "f(−x)= −x+1 ≠ −f(x).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every polynomial function has domain ℝ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "The set of all possible outputs of a function is its ______.",
+   "back": "range",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the range of f(x) = 2x + 1 on ℝ.",
+   "back": "ℝ.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Is f(x) = x³ + x one-to-one? Justify briefly.",
+   "back": "yes, it is strictly increasing.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an odd function?",
+   "back": "function with f(−x) = −f(x).",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an even function?",
+   "options": [
+    "f(x) = x",
+    "f(x) = 1/x",
+    "f(x) = x⁴",
+    "f(x) = x³"
+   ],
+   "correctIndex": 2,
+   "back": "f(x) = x⁴",
+   "explanation": "Even power.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an odd function?",
+   "options": [
+    "f(x) = x²",
+    "f(x) = 1/x",
+    "f(x) = 5",
+    "f(x) = |x|"
+   ],
+   "correctIndex": 1,
+   "back": "f(x) = 1/x",
+   "explanation": "Odd.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of an even function is symmetric about the y-axis.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The graph of an odd function is symmetric about the origin.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a function that is neither even nor odd.",
+   "back": "f(x) = x + 1 (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For f(x) = 2x, the value f(−3) is:",
+   "options": [
+    "3",
+    "−5",
+    "−6",
+    "6"
+   ],
+   "correctIndex": 2,
+   "back": "−6",
+   "explanation": "2·(−3).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the codomain of a function?",
+   "back": "the set in which outputs lie.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A function is decreasing on an interval if:",
+   "options": [
+    "f is constant",
+    "f is undefined",
+    "f increases",
+    "x increases, f decreases"
+   ],
+   "correctIndex": 3,
+   "back": "x increases, f decreases",
+   "explanation": "Decreasing.",
+   "difficulty": "medium"
+  }
+ ]
+}

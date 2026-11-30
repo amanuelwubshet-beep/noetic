@@ -1,0 +1,542 @@
+{
+ "summary": "A matrix is a rectangular array of numbers with m rows and n columns, written m×n. Entries are denoted aᵢⱼ (row i, column j). Two matrices are equal if they have the same size and equal corresponding entries.",
+ "keyPoints": [
+  "m×n: m rows, n columns.",
+  "aᵢⱼ: entry in row i, column j.",
+  "Equal matrices: same size and equal entries."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A matrix is a rectangular array of numbers with m rows and n columns, written m × n. An element a_ij is in row i and column j. Two matrices are equal when they have the same size and equal corresponding elements."
+  },
+  {
+   "heading": "How to solve",
+   "body": "To read a matrix, count rows first, then columns. To find an element, identify its row and column. To compare matrices, check the sizes first, then the elements in matching positions."
+  },
+  {
+   "heading": "Worked example",
+   "body": "A = [[2, −1, 0], [3, 4, 5]] is 2 × 3. The element a₂₃ = 5 (row 2, column 3). The element a₁₂ = −1."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A matrix with 2 rows and 3 columns has size:",
+   "options": [
+    "2×3",
+    "3×2",
+    "6",
+    "2×2"
+   ],
+   "correctIndex": 0,
+   "back": "2×3",
+   "explanation": "Rows×columns.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In matrix A = [[1,2],[3,4]], a₂₁ equals:",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "3",
+   "explanation": "Row 2, column 1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "In A = [[5,6,7]], the number of columns is:",
+   "options": [
+    "3",
+    "7",
+    "1",
+    "5"
+   ],
+   "correctIndex": 0,
+   "back": "3",
+   "explanation": "Count.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If [[x,2],[3,y]] = [[4,2],[3,5]], then x + y equals:",
+   "options": [
+    "7",
+    "9",
+    "8",
+    "10"
+   ],
+   "correctIndex": 1,
+   "back": "9",
+   "explanation": "x=4,y=5.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A square matrix has:",
+   "options": [
+    "no entries",
+    "equal rows and columns",
+    "only one row",
+    "more columns than rows"
+   ],
+   "correctIndex": 1,
+   "back": "equal rows and columns",
+   "explanation": "Square.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A row matrix has:",
+   "options": [
+    "one row",
+    "one column",
+    "no rows",
+    "two rows"
+   ],
+   "correctIndex": 0,
+   "back": "one row",
+   "explanation": "Row matrix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A column matrix has:",
+   "options": [
+    "one row",
+    "no column",
+    "two columns",
+    "one column"
+   ],
+   "correctIndex": 3,
+   "back": "one column",
+   "explanation": "Column matrix.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The entry a₁₃ of a 2×3 matrix is in:",
+   "options": [
+    "row 1, column 3",
+    "row 2, column 2",
+    "row 3, column 1",
+    "row 1, column 1"
+   ],
+   "correctIndex": 0,
+   "back": "row 1, column 3",
+   "explanation": "Index order.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two matrices of different sizes can be equal.",
+   "back": "False",
+   "explanation": "Equal matrices must have the same size.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 3×3 matrix is square.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A matrix with m rows and n columns is an m × ______ matrix.",
+   "back": "n",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The entry in row i and column j is denoted aᵢⱼ with i being the ______ index.",
+   "back": "row",
+   "explanation": "Notation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the 2×2 identity matrix.",
+   "back": "[[1,0],[0,1]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a 3×2 zero matrix.",
+   "back": "[[0,0],[0,0],[0,0]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a matrix?",
+   "back": "rectangular array of numbers.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a zero matrix?",
+   "back": "a matrix with all entries zero.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which matrix is a 1×3 row matrix?",
+   "options": [
+    "[[1,2],[3,4]]",
+    "[1;2;3]",
+    "[1 2 3]",
+    "[1]"
+   ],
+   "correctIndex": 2,
+   "back": "[1 2 3]",
+   "explanation": "One row.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For B = [[2,−1],[0,5]], b₁₂ equals:",
+   "options": [
+    "0",
+    "−1",
+    "5",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "−1",
+   "explanation": "Row 1 col 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrices are used to represent systems of equations.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find x if [[x+1, 3]] = [[5, 3]].",
+   "back": "x = 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A matrix with m = n is called:",
+   "options": [
+    "row",
+    "column",
+    "square",
+    "rectangular"
+   ],
+   "correctIndex": 2,
+   "back": "square",
+   "explanation": "Square.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Diagonal entries of a square matrix are aᵢᵢ.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "List the diagonal entries of [[1,2,3],[4,5,6],[7,8,9]].",
+   "back": "1, 5, 9.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The number of entries in a 3×4 matrix is:",
+   "options": [
+    "7",
+    "3",
+    "34",
+    "12"
+   ],
+   "correctIndex": 3,
+   "back": "12",
+   "explanation": "3×4.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the main diagonal?",
+   "back": "entries aᵢᵢ.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If A is 2×3 and B is 2×3, can A = B if entries match?",
+   "options": [
+    "no, always",
+    "no, sizes differ",
+    "only if square",
+    "yes"
+   ],
+   "correctIndex": 3,
+   "back": "yes",
+   "explanation": "Same size.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two matrices with the same entries in different arrangement are equal.",
+   "back": "False",
+   "explanation": "Positions matter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an example of a 2×2 matrix with entries 0 and 1 only.",
+   "back": "[[0,1],[1,0]] (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = [[2,5],[7,9]], a₁₂ is:",
+   "options": [
+    "9",
+    "7",
+    "5",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "5",
+   "explanation": "Row 1 col 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "For A = [[2,5],[7,9]], a₂₂ is:",
+   "options": [
+    "5",
+    "7",
+    "2",
+    "9"
+   ],
+   "correctIndex": 3,
+   "back": "9",
+   "explanation": "Row 2 col 2.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 4×1 matrix has how many entries?",
+   "options": [
+    "8",
+    "4",
+    "1",
+    "5"
+   ],
+   "correctIndex": 1,
+   "back": "4",
+   "explanation": "4×1.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The matrix with entries aᵢⱼ = i + j for 2×2 has a₂₂ equal to:",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "3"
+   ],
+   "correctIndex": 2,
+   "back": "4",
+   "explanation": "2+2.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The matrix with entries aᵢⱼ = i·j for 3×3 has a₂₃ equal to:",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "2"
+   ],
+   "correctIndex": 1,
+   "back": "6",
+   "explanation": "2·3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "If A = [[1,2],[3,4]] and B = [[1,2],[3,4]], then:",
+   "options": [
+    "B is a column",
+    "A is zero",
+    "A = B",
+    "A ≠ B"
+   ],
+   "correctIndex": 2,
+   "back": "A = B",
+   "explanation": "Equal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If [[a,b],[c,d]] = [[0,0],[0,0]], then a + b + c + d equals:",
+   "options": [
+    "4",
+    "0",
+    "−1",
+    "1"
+   ],
+   "correctIndex": 1,
+   "back": "0",
+   "explanation": "All zero.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Every entry of a zero matrix is 0.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 2×2 matrix has four entries.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A 1×1 matrix is a scalar in some contexts.",
+   "back": "True",
+   "explanation": "Commonly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How many entries does an m×n matrix have?",
+   "back": "m·n.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a 2×3 matrix with a₁₁ = 1, a₂₃ = 5, all others 0.",
+   "back": "[[1,0,0],[0,0,5]].",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a row vector?",
+   "back": "a 1×n matrix.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a column vector?",
+   "back": "an m×1 matrix.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a matrix with 5 rows and 2 columns?",
+   "options": [
+    "5×5",
+    "2×5",
+    "5×2",
+    "10"
+   ],
+   "correctIndex": 2,
+   "back": "5×2",
+   "explanation": "Rows first.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which matrix is a 3×3 square with a₁₂ = 0?",
+   "options": [
+    "only identity",
+    "not square",
+    "only zero",
+    "any 3×3 with zero there"
+   ],
+   "correctIndex": 3,
+   "back": "any 3×3 with zero there",
+   "explanation": "Example.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Matrices are denoted by capital letters.",
+   "back": "True",
+   "explanation": "Convention.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find x if [[x, 4]] = [[−2, 4]].",
+   "back": "x = −2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A matrix with exactly one entry is:",
+   "options": [
+    "2×1",
+    "0×0",
+    "1×1",
+    "1×2"
+   ],
+   "correctIndex": 2,
+   "back": "1×1",
+   "explanation": "One entry.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "In aᵢⱼ, i indexes rows and j indexes columns.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give the size of the transpose of a 4×2 matrix.",
+   "back": "2×4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which two matrices are equal?",
+   "options": [
+    "[[1,2],[3,4]] and [[1,2],[3,4]]",
+    "[[1,2],[3,4]] and [[1,2],[3,5]]",
+    "[[0]] and [[1]]",
+    "[[1,2]] and [[1],[2]]"
+   ],
+   "correctIndex": 0,
+   "back": "[[1,2],[3,4]] and [[1,2],[3,4]]",
+   "explanation": "Identical.",
+   "difficulty": "easy"
+  }
+ ]
+}

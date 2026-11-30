@@ -1,0 +1,557 @@
+{
+ "summary": "Covalent bonds form when atoms share electron pairs. Molecular geometry follows VSEPR theory: electron pairs repel and arrange to minimise repulsion (linear, trigonal planar, tetrahedral, trigonal pyramidal, bent). Bond polarity depends on electronegativity difference.",
+ "keyPoints": [
+  "Covalent bond: shared pair of electrons.",
+  "VSEPR: shapes minimise electron-pair repulsion.",
+  "Tetrahedral angle 109.5°; trigonal planar 120°; linear 180°.",
+  "Polar bond: unequal sharing; molecule polarity depends on shape."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 2.3 covers covalent bonding, molecular geometry from VSEPR theory, bond polarity and the shapes of common molecules."
+  },
+  {
+   "heading": "VSEPR shapes",
+   "body": "2 pairs: linear; 3 pairs: trigonal planar; 4 pairs: tetrahedral; with lone pairs shapes become bent and trigonal pyramidal."
+  },
+  {
+   "heading": "Polarity",
+   "body": "Molecular polarity depends on both bond polarity and geometry: symmetrical arrangements can cancel dipoles."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A covalent bond is:",
+   "options": [
+    "a shared pair of electrons",
+    "a proton exchange",
+    "a metallic sea",
+    "a transfer of electrons"
+   ],
+   "correctIndex": 0,
+   "back": "a shared pair of electrons",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "VSEPR theory explains:",
+   "options": [
+    "photon energy",
+    "molecular geometry from electron pair repulsion",
+    "nuclear decay",
+    "isotope mass"
+   ],
+   "correctIndex": 1,
+   "back": "molecular geometry from electron pair repulsion",
+   "explanation": "VSEPR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The bond angle in CH₄ is about:",
+   "options": [
+    "120°",
+    "180°",
+    "90°",
+    "109.5°"
+   ],
+   "correctIndex": 3,
+   "back": "109.5°",
+   "explanation": "Tetrahedral.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of CO₂ is:",
+   "options": [
+    "bent",
+    "trigonal planar",
+    "tetrahedral",
+    "linear"
+   ],
+   "correctIndex": 3,
+   "back": "linear",
+   "explanation": "Two double bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of H₂O is:",
+   "options": [
+    "tetrahedral only",
+    "bent (V-shaped)",
+    "linear",
+    "trigonal planar"
+   ],
+   "correctIndex": 1,
+   "back": "bent (V-shaped)",
+   "explanation": "Two lone pairs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of BF₃ is:",
+   "options": [
+    "trigonal planar",
+    "linear",
+    "pyramidal",
+    "tetrahedral"
+   ],
+   "correctIndex": 0,
+   "back": "trigonal planar",
+   "explanation": "Three bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of NH₃ is:",
+   "options": [
+    "trigonal planar",
+    "bent",
+    "linear",
+    "trigonal pyramidal"
+   ],
+   "correctIndex": 3,
+   "back": "trigonal pyramidal",
+   "explanation": "One lone pair.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A polar covalent bond forms when:",
+   "options": [
+    "electronegativity difference is significant",
+    "atoms are ions",
+    "electrons are not shared",
+    "atoms are identical"
+   ],
+   "correctIndex": 0,
+   "back": "electronegativity difference is significant",
+   "explanation": "Polarity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A non-polar covalent bond occurs between:",
+   "options": [
+    "metal and nonmetal",
+    "very different atoms",
+    "identical atoms",
+    "two ions"
+   ],
+   "correctIndex": 2,
+   "back": "identical atoms",
+   "explanation": "Equal sharing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A lone pair is:",
+   "options": [
+    "a free proton",
+    "a neutron",
+    "a non-bonding pair of valence electrons",
+    "a shared pair"
+   ],
+   "correctIndex": 2,
+   "back": "a non-bonding pair of valence electrons",
+   "explanation": "Lone pair.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Lone pairs affect molecular shape.",
+   "back": "True",
+   "explanation": "They repel more strongly.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "CH₄ is a polar molecule.",
+   "back": "False",
+   "explanation": "It is symmetrical and non-polar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Double bonds consist of two shared pairs.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A molecule with four bonding pairs and no lone pairs is ______.",
+   "back": "tetrahedral",
+   "explanation": "VSEPR.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The bond angle in water is about ______ degrees.",
+   "back": "104.5",
+   "explanation": "Bent.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "A triple bond has ______ shared electron pairs.",
+   "back": "three",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Draw the Lewis structure of CO₂ in words.",
+   "back": "C in the centre with two double bonds to O atoms; no lone pairs on C.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Predict the shape of PCl₃.",
+   "back": "trigonal pyramidal (one lone pair on P).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why CO₂ is non-polar but H₂O is polar.",
+   "back": "CO₂ is linear and symmetrical so dipoles cancel; H₂O is bent so dipoles do not.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is VSEPR?",
+   "back": "Valence Shell Electron Pair Repulsion theory.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a bond angle?",
+   "back": "the angle between two bonds at an atom.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electronegativity?",
+   "back": "ability of an atom to attract bonding electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has a trigonal planar shape?",
+   "options": [
+    "NH₃",
+    "CH₄",
+    "BF₃",
+    "H₂O"
+   ],
+   "correctIndex": 2,
+   "back": "BF₃",
+   "explanation": "Three bonds.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has a bent shape?",
+   "options": [
+    "CH₄",
+    "BeCl₂",
+    "CO₂",
+    "SO₂"
+   ],
+   "correctIndex": 3,
+   "back": "SO₂",
+   "explanation": "Lone pair on S.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “single bond”?",
+   "options": [
+    "two shared pairs",
+    "three shared pairs",
+    "no shared pairs",
+    "one shared pair"
+   ],
+   "correctIndex": 3,
+   "back": "one shared pair",
+   "explanation": "Single.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “double bond”?",
+   "options": [
+    "two shared pairs",
+    "ionic bond",
+    "three shared pairs",
+    "one shared pair"
+   ],
+   "correctIndex": 0,
+   "back": "two shared pairs",
+   "explanation": "Double.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Triple bonds are stronger than double bonds.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “bond polarity”?",
+   "options": [
+    "transfer of electrons",
+    "ion formation",
+    "equal sharing",
+    "unequal sharing of electrons"
+   ],
+   "correctIndex": 3,
+   "back": "unequal sharing of electrons",
+   "explanation": "Polar.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the bond angle in ethyne (C₂H₂)?",
+   "back": "180°.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “hybridisation”?",
+   "options": [
+    "melting of atoms",
+    "splitting of atoms",
+    "mixing of atomic orbitals to form new orbitals",
+    "ionisation of atoms"
+   ],
+   "correctIndex": 2,
+   "back": "mixing of atomic orbitals to form new orbitals",
+   "explanation": "sp, sp², sp³.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "sp³ hybridised carbon forms tetrahedral geometry.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is trigonal pyramidal?",
+   "options": [
+    "BF₃",
+    "NH₃",
+    "CO₂",
+    "CH₄"
+   ],
+   "correctIndex": 1,
+   "back": "NH₃",
+   "explanation": "One lone pair.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does a lone pair compress bond angles?",
+   "back": "lone pairs repel bonding pairs more strongly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a dipole?",
+   "back": "separation of partial charges in a polar bond.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has zero dipole moment despite polar bonds?",
+   "options": [
+    "CH₃Cl",
+    "H₂O",
+    "CCl₄",
+    "NH₃"
+   ],
+   "correctIndex": 2,
+   "back": "CCl₄",
+   "explanation": "Symmetry.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Octet rule is often followed by covalent compounds of second-period elements.",
+   "back": "True",
+   "explanation": "Typically.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “molecular geometry”?",
+   "options": [
+    "mass of molecule",
+    "colour of molecule",
+    "three-dimensional arrangement of atoms in a molecule",
+    "size of nucleus"
+   ],
+   "correctIndex": 2,
+   "back": "three-dimensional arrangement of atoms in a molecule",
+   "explanation": "Shape.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one example of a molecule with a tetrahedral shape other than CH₄.",
+   "back": "CCl₄ or NH₄⁺ (any valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sigma bond”?",
+   "options": [
+    "bond formed by head-on overlap",
+    "metallic sea",
+    "sideways overlap only",
+    "ionic attraction"
+   ],
+   "correctIndex": 0,
+   "back": "bond formed by head-on overlap",
+   "explanation": "Sigma.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pi bonds form by sideways overlap of p orbitals.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “dipole moment”?",
+   "options": [
+    "measure of polarity in a molecule",
+    "measure of energy",
+    "measure of mass",
+    "measure of time"
+   ],
+   "correctIndex": 0,
+   "back": "measure of polarity in a molecule",
+   "explanation": "Polarity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe the geometry of SF₆.",
+   "back": "octahedral (six bonding pairs, no lone pairs).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "How many lone pairs are on the central atom in H₂O?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "correctIndex": 1,
+   "back": "2",
+   "explanation": "Oxygen.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The shape of CH₃Cl is:",
+   "options": [
+    "bent",
+    "linear",
+    "trigonal planar",
+    "tetrahedral"
+   ],
+   "correctIndex": 3,
+   "back": "tetrahedral",
+   "explanation": "Four electron pairs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The bond angle in ammonia is about:",
+   "options": [
+    "90°",
+    "180°",
+    "107°",
+    "120°"
+   ],
+   "correctIndex": 2,
+   "back": "107°",
+   "explanation": "Lone pair compresses.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule has three bonds and one lone pair?",
+   "options": [
+    "BF₃",
+    "PCl₃",
+    "CH₄",
+    "CO₂"
+   ],
+   "correctIndex": 1,
+   "back": "PCl₃",
+   "explanation": "One lone pair.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which molecule is linear?",
+   "options": [
+    "NH₃",
+    "HCN",
+    "SO₂",
+    "H₂O"
+   ],
+   "correctIndex": 1,
+   "back": "HCN",
+   "explanation": "Two regions.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electronegativity difference between C and H is small.",
+   "back": "True",
+   "explanation": "Nearly non-polar.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an electron domain?",
+   "back": "a region of electron density around a central atom.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What shape does SO₃ adopt?",
+   "back": "trigonal planar.",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

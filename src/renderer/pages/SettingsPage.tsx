@@ -28,6 +28,8 @@ import { DeveloperCredit } from '../components/DeveloperCredit'
 
 /** A blank fallback row, defaulting to a free fast provider. */
 import { PinSettings } from '../components/PinSettings'
+import { Select } from '../components/Select'
+import type { VoicePack } from '@shared/types'
 
 function blankFallback(d: AppSettings): ProviderConfig {
   return {
@@ -190,17 +192,17 @@ export function SettingsPage({
 
   return (
     <div className="mx-auto max-w-3xl px-8 py-8">
-      <header className="mb-7">
+      <header className="mb-6">
         <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">Settings</h1>
         <p className="mt-1 text-sm text-ink-muted dark:text-ink-dark-muted">
           Choose which AI model writes your cards.
         </p>
-        <div className="mt-3">
+        <div className="mt-2">
           <DeveloperCredit />
         </div>
       </header>
 
-      <div className="mb-7">
+      <div className="mb-6">
         <PhoneSync />
       </div>
 
@@ -215,7 +217,7 @@ export function SettingsPage({
           </span>
         </div>
 
-        <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {PRESETS.map((p) => {
             const active = draft.provider.presetId === p.id
             const badge = PRICING_BADGE[p.pricing]
@@ -251,7 +253,7 @@ export function SettingsPage({
                     {badge.label}
                   </span>
                 </div>
-                <p className="mt-1.5 pl-6 text-[11px] leading-snug text-ink-muted dark:text-ink-dark-muted">
+                <p className="mt-1 pl-6 text-[11px] leading-snug text-ink-muted dark:text-ink-dark-muted">
                   {p.note}
                 </p>
               </button>
@@ -260,7 +262,7 @@ export function SettingsPage({
         </div>
 
         {/* Endpoint */}
-        <div className="mt-5">
+        <div className="mt-4">
           <label htmlFor="base" className="text-[13px] font-medium text-ink dark:text-ink-dark">
             {isLocal ? 'Server address' : 'API base URL'}
           </label>
@@ -269,7 +271,7 @@ export function SettingsPage({
             type="text"
             value={draft.provider.baseUrl}
             onChange={(e) => patchProvider({ baseUrl: e.target.value, presetId: 'custom' })}
-            className="mt-1.5 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 font-mono text-[13px] outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
+            className="mt-1 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 font-mono text-[13px] outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
           />
           <p className="mt-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
             Any OpenAI-compatible endpoint works. Endpoints pasted without{' '}
@@ -279,7 +281,7 @@ export function SettingsPage({
           {isOllama && (
             <button
               onClick={() => void window.amex.listOllamaModels(draft.provider.baseUrl).then(setModels)}
-              className="mt-1.5 inline-flex items-center gap-1 text-[11px] text-brand-600 hover:underline dark:text-brand-300"
+              className="mt-1 inline-flex items-center gap-1 text-[11px] text-brand-600 hover:underline dark:text-brand-300"
             >
               <RefreshCw className="h-3 w-3" />
               Refresh model list
@@ -288,25 +290,20 @@ export function SettingsPage({
         </div>
 
         {/* Model */}
-        <div className="mt-5">
+        <div className="mt-4">
           <label htmlFor="model" className="text-[13px] font-medium text-ink dark:text-ink-dark">
             Model
           </label>
 
           {models.length > 0 ? (
-            <select
-              id="model"
+            <Select
               value={draft.provider.model}
-              onChange={(e) => patchProvider({ model: e.target.value })}
-              className="mt-1.5 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 text-sm outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
-            >
-              <option value="">Select a model…</option>
-              {models.map((m) => (
-                <option key={m} value={m}>
-                  {m}
-                </option>
-              ))}
-            </select>
+              onChange={(v) => patchProvider({ model: v })}
+              placeholder="Select a model…"
+              ariaLabel="Model"
+              options={models.map((m) => ({ value: m, label: m }))}
+              className="mt-1"
+            />
           ) : (
             <input
               id="model"
@@ -314,12 +311,12 @@ export function SettingsPage({
               value={draft.provider.model}
               onChange={(e) => patchProvider({ model: e.target.value })}
               placeholder={activePreset?.model || 'e.g. gpt-4o-mini'}
-              className="mt-1.5 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 font-mono text-[13px] outline-none placeholder:text-ink-faint focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
+              className="mt-1 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 font-mono text-[13px] outline-none placeholder:text-ink-faint focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
             />
           )}
 
           {isOllama && models.length === 0 && (
-            <Banner tone="warning" className="mt-3" title="No Ollama models found">
+            <Banner tone="warning" className="mt-2" title="No Ollama models found">
               Start Ollama and pull a model, e.g.{' '}
               <code className="rounded bg-black/5 px-1 dark:bg-white/10">ollama pull gemma3:4b</code>
               — or pick a hosted provider above.
@@ -327,7 +324,7 @@ export function SettingsPage({
           )}
 
           {draft.provider.kind === 'gemini' && models.length > 0 && (
-            <p className="mt-1.5 text-[11px] text-ink-faint dark:text-ink-dark-faint">
+            <p className="mt-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
               {models.length} models available to your key. Google retires older ids, so
               picking from this list avoids surprises.
             </p>
@@ -336,11 +333,11 @@ export function SettingsPage({
 
         {/* API key */}
         {needsKey && (
-          <div className="mt-5">
+          <div className="mt-4">
             <label htmlFor="key" className="text-[13px] font-medium text-ink dark:text-ink-dark">
               API key
             </label>
-            <div className="relative mt-1.5">
+            <div className="relative mt-1">
               <input
                 id="key"
                 type={showKey ? 'text' : 'password'}
@@ -358,8 +355,8 @@ export function SettingsPage({
                 {showKey ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
               </button>
             </div>
-            <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
-              <span className="inline-flex items-center gap-1.5">
+            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
+              <span className="inline-flex items-center gap-1">
                 <KeyRound className="h-3 w-3" />
                 Encrypted with your operating system keychain before being written to disk.
               </span>
@@ -377,11 +374,11 @@ export function SettingsPage({
         )}
 
         {/* Temperature */}
-        <div className="mt-5">
+        <div className="mt-4">
           <label htmlFor="temp" className="text-[13px] font-medium text-ink dark:text-ink-dark">
             Creativity
           </label>
-          <div className="mt-1.5 flex items-center gap-3">
+          <div className="mt-1 flex items-center gap-2">
             <input
               id="temp"
               type="range"
@@ -402,7 +399,7 @@ export function SettingsPage({
         </div>
 
         {/* Test */}
-        <div className="mt-5 flex flex-wrap items-center gap-3">
+        <div className="mt-4 flex flex-wrap items-center gap-2">
           <Button
             variant="outline"
             onClick={runTest}
@@ -416,7 +413,7 @@ export function SettingsPage({
           {testResult && (
             <span
               className={cn(
-                'inline-flex items-center gap-1.5 text-[13px]',
+                'inline-flex items-center gap-1 text-[13px]',
                 testResult.ok
                   ? 'text-success'
                   : 'text-danger',
@@ -434,7 +431,7 @@ export function SettingsPage({
       </section>
 
       {/* Fallback providers */}
-      <section className="card-surface mt-5 p-5">
+      <section className="card-surface mt-4 p-5">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-ink-dark">
             <ShieldCheck className="h-4 w-4 text-brand-500" />
@@ -451,7 +448,7 @@ export function SettingsPage({
           and you effectively cannot be blocked.
         </p>
 
-        <div className="mt-4 space-y-2.5">
+        <div className="mt-4 space-y-2">
           {(draft.fallbacks ?? []).length === 0 && (
             <p className="rounded-xl border border-dashed border-border px-4 py-3 text-center text-xs text-ink-faint dark:border-border-dark dark:text-ink-dark-faint">
               No fallbacks yet.
@@ -491,12 +488,12 @@ export function SettingsPage({
         </div>
 
         {benchResults.length > 0 && (
-          <div className="mt-4 space-y-1.5">
+          <div className="mt-4 space-y-1">
             {benchResults.map((r, i) => (
               <div
                 key={r.presetId + i}
                 className={cn(
-                  'flex items-center gap-3 rounded-xl px-3 py-2 text-[13px]',
+                  'flex items-center gap-2 rounded-xl px-3 py-2 text-[13px]',
                   r.ok
                     ? 'bg-surface dark:bg-surface-dark-raised'
                     : 'bg-danger/10',
@@ -534,13 +531,13 @@ export function SettingsPage({
       </section>
 
       {/* Generation defaults */}
-      <section className="card-surface mt-5 p-5">
+      <section className="card-surface mt-4 p-5">
         <h2 className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-ink-dark">
           <Cpu className="h-4 w-4 text-brand-500" />
           Generation
         </h2>
 
-        <div className="mt-4 grid gap-5 sm:grid-cols-2">
+        <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <div>
             <label htmlFor="cpc" className="text-[13px] font-medium text-ink dark:text-ink-dark">
               Cards per section
@@ -557,7 +554,7 @@ export function SettingsPage({
                   cardsPerChunk: Math.max(3, Math.min(20, Number(e.target.value) || 8)),
                 }))
               }
-              className="mt-1.5 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 text-sm outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
+              className="mt-1 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 text-sm outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
             />
           </div>
 
@@ -578,7 +575,7 @@ export function SettingsPage({
                   chunkSize: Math.max(2000, Math.min(12000, Number(e.target.value) || 6000)),
                 }))
               }
-              className="mt-1.5 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 text-sm outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
+              className="mt-1 h-10 w-full rounded-xl border border-border bg-surface-raised px-3 text-sm outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised"
             />
             <p className="mt-1 text-[11px] text-ink-faint dark:text-ink-dark-faint">
               Smaller chunks use less memory; larger ones keep more context.
@@ -590,9 +587,9 @@ export function SettingsPage({
       <PinSettings />
 
       {/* Appearance */}
-      <section className="card-surface mt-5 p-5">
+      <section className="card-surface mt-4 p-5">
         <h2 className="text-sm font-semibold text-ink dark:text-ink-dark">Appearance</h2>
-        <div className="mt-4 flex gap-2.5">
+        <div className="mt-4 flex gap-2">
           {(
             [
               ['light', 'Light', <Sun key="s" className="h-4 w-4" />],
@@ -621,12 +618,91 @@ export function SettingsPage({
             )
           })}
         </div>
+        <h3 className="mt-6 text-sm font-semibold text-ink dark:text-ink-dark">Style</h3>
+        <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-5">
+          {(
+            [
+              ['clay', 'Claymorphism', 'Soft, puffy cards'],
+              ['glass', 'Glassmorphism', 'Frosted translucent panels'],
+              ['neumorphic', 'Neumorphism', 'Soft extruded shapes'],
+              ['minimal', 'Minimalism', 'Flat, plain, no shadows'],
+              ['brutal', 'Brutalism', 'Thick borders, hard shadows'],
+            ] as const
+          ).map(([value, label, hint]) => {
+            const active = (draft.style ?? 'clay') === value
+            return (
+              <button
+                key={value}
+                onClick={() => {
+                  setDraft((d) => ({ ...d, style: value }))
+                  setSaved(false)
+                }}
+                className={cn(
+                  'rounded-xl border-2 px-3 py-2.5 text-left transition-all',
+                  active
+                    ? 'border-brand-500 bg-brand-50 dark:bg-brand-500/10'
+                    : 'border-border hover:border-brand-300 dark:border-border-dark dark:hover:border-brand-500/40',
+                )}
+              >
+                <div className="text-[13px] font-medium text-ink dark:text-ink-dark">{label}</div>
+                <div className="mt-1 text-[11px] text-ink-muted dark:text-ink-dark-muted">{hint}</div>
+              </button>
+            )
+          })}
+        <h3 className="mt-6 text-sm font-semibold text-ink dark:text-ink-dark">Read-aloud voice</h3>
+        <Select
+          className="mt-3 max-w-sm"
+          ariaLabel="Read-aloud voice"
+          value={draft.voicePack ?? 'us-female'}
+          onChange={(value) => {
+            // Choosing a voice applies at once: it is saved and a sample is read aloud.
+            const next = { ...draft, voicePack: value as VoicePack }
+            setDraft(next)
+            void window.amex.saveSettings(next).then(() => setSaved(true))
+            void window.amex.speak('This is the read-aloud voice you chose.', value as VoicePack)
+          }}
+          options={[
+            { value: 'us-female', label: 'US female', hint: 'Clear, default' },
+            { value: 'us-male', label: 'US male', hint: 'Deeper voice' },
+            { value: 'uk-female', label: 'UK female', hint: 'British accent' },
+            { value: 'uk-male', label: 'UK male', hint: 'British, deeper' },
+            { value: 'calm', label: 'Calm', hint: 'Slower, for study' },
+            { value: 'fast', label: 'Quick', hint: 'Faster delivery' },
+          ]}
+        />
+
+        <h3 className="mt-6 text-sm font-semibold text-ink dark:text-ink-dark">Background</h3>
+        <div className="mt-3 flex items-center gap-3">
+          <input
+            type="color"
+            aria-label="Background colour"
+            value={draft.backgroundColor || '#ffffff'}
+            onChange={(e) => {
+              setDraft((d) => ({ ...d, backgroundColor: e.target.value }))
+              setSaved(false)
+            }}
+            className="h-10 w-16 cursor-pointer rounded-lg border border-border bg-transparent p-1 dark:border-border-dark"
+          />
+          <span className="text-xs text-ink-muted dark:text-ink-dark-muted">{draft.backgroundColor || 'Style default'}</span>
+          {draft.backgroundColor && (
+            <button
+              onClick={() => {
+                setDraft((d) => ({ ...d, backgroundColor: undefined }))
+                setSaved(false)
+              }}
+              className="rounded-lg border border-border px-3 py-1.5 text-xs text-ink dark:border-border-dark dark:text-ink-dark"
+            >
+              Use style default
+            </button>
+          )}
+        </div>
+        </div>
       </section>
 
       {/* Save bar */}
-      <div className="sticky bottom-4 mt-6 flex items-center justify-end gap-3 rounded-2xl border border-border bg-surface-raised/90 p-3 shadow-lift  dark:border-border-dark dark:bg-surface-dark-raised/90">
+      <div className="sticky bottom-4 mt-6 flex items-center justify-end gap-2 rounded-2xl border border-border bg-surface-raised/90 p-4 shadow-lift  dark:border-border-dark dark:bg-surface-dark-raised/90">
         {saved && (
-          <span className="inline-flex items-center gap-1.5 text-[13px] text-success">
+          <span className="inline-flex items-center gap-1 text-[13px] text-success">
             <CheckCircle2 className="h-4 w-4" />
             Saved
           </span>
@@ -659,34 +735,29 @@ function FallbackRow({
     'h-9 w-full rounded-lg border border-border bg-surface-raised px-2.5 text-[13px] outline-none focus:border-brand-400 dark:border-border-dark dark:bg-surface-dark-raised'
 
   return (
-    <div className="rounded-xl border border-border p-3 dark:border-border-dark">
+    <div className="rounded-xl border border-border p-4 dark:border-border-dark">
       <div className="flex items-center gap-2">
         <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-500/15 text-[11px] font-bold text-brand-600 dark:text-brand-300">
           {index + 1}
         </span>
 
-        <select
+        <Select
           value={value.presetId}
-          onChange={(e) => {
-            const p = presetById(e.target.value)
+          onChange={(v) => {
+            const p = presetById(v)
             onChange({
               ...value,
-              presetId: e.target.value,
+              presetId: v,
               kind: p?.transport ?? value.kind,
               baseUrl: p?.baseUrl ?? value.baseUrl,
               model: p?.model ?? '',
               apiKey: '',
             })
           }}
-          aria-label="Fallback provider"
-          className={cn(inputCls, 'flex-1')}
-        >
-          {PRESETS.map((p) => (
-            <option key={p.id} value={p.id}>
-              {p.label}
-            </option>
-          ))}
-        </select>
+          ariaLabel="Fallback provider"
+          options={PRESETS.map((p) => ({ value: p.id, label: p.label }))}
+          className="flex-1"
+        />
 
         <button
           onClick={onRemove}

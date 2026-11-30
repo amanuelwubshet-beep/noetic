@@ -1,0 +1,540 @@
+{
+ "summary": "Calorimetry applies conservation of energy: heat lost by a hotter body equals heat gained by a colder body in an isolated system (ΣQ = 0). Mixtures reach a common final temperature.",
+ "keyPoints": [
+  "Principle of calorimetry: heat lost = heat gained.",
+  "Use Q = mcΔT for temperature changes and Q = mL for phase changes.",
+  "Final temperature is common to all parts in equilibrium.",
+  "Heat losses to surroundings are often ignored in ideal problems."
+ ],
+ "details": [
+  {
+   "heading": "Calorimetry principle",
+   "body": "Calorimetry is the measurement of heat exchanged between bodies. In an ideal, isolated system the heat lost by the hot body equals the heat gained by the cold body: Σ Q = 0, or equivalently heat lost = heat gained. A calorimeter is a container that minimises heat exchange with the surroundings."
+  },
+  {
+   "heading": "Mixture problems",
+   "body": "When a hot object is placed in cold water, the final temperature T is found by mc(T_hot − T) = m_w c_w (T − T_cold). Include the calorimeter’s heat capacity if it is given. Solve the resulting linear equation for T."
+  },
+  {
+   "heading": "Worked example: a metal in water",
+   "body": "A 0.2 kg block of metal at 100 °C is dropped into 0.5 kg of water at 20 °C. The final temperature T satisfies 0.2 × c × (100 − T) = 0.5 × 4180 × (T − 20). If c = 390 J/(kg·K) for the metal, then 78(100 − T) = 2090(T − 20). Solving: 7800 − 78T = 2090T − 41 800, so 2168T = 49 600 and T ≈ 22.9 °C."
+  },
+  {
+   "heading": "Common mistakes",
+   "body": "Students forget to include all bodies in the energy balance, such as the container. Another common error is to use temperatures in the wrong scale; for heat exchange, only differences matter, but the final temperature must be read correctly."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The principle of calorimetry states that:",
+   "options": [
+    "heat is created",
+    "heat lost by hot body equals heat gained by cold body",
+    "heat is destroyed",
+    "heat is only lost"
+   ],
+   "correctIndex": 1,
+   "back": "heat lost by hot body equals heat gained by cold body",
+   "explanation": "Conservation of energy.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A calorimeter is used to:",
+   "options": [
+    "measure voltage",
+    "measure heat exchange",
+    "measure light",
+    "measure sound"
+   ],
+   "correctIndex": 1,
+   "back": "measure heat exchange",
+   "explanation": "Calorimeter.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Mixing 1 kg of water at 80 °C with 1 kg of water at 20 °C gives final temperature:",
+   "options": [
+    "80 °C",
+    "20 °C",
+    "50 °C",
+    "100 °C"
+   ],
+   "correctIndex": 2,
+   "back": "50 °C",
+   "explanation": "Average for equal masses and c.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat lost by 2 kg of water cooling 10 K (c=4200) is:",
+   "options": [
+    "840 J",
+    "8,400 J",
+    "42,000 J",
+    "84,000 J"
+   ],
+   "correctIndex": 3,
+   "back": "84,000 J",
+   "explanation": "2×4200×10.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which formula gives heat for a temperature change?",
+   "options": [
+    "Q = m/ΔT",
+    "Q = mL",
+    "Q = c/m",
+    "Q = mcΔT"
+   ],
+   "correctIndex": 3,
+   "back": "Q = mcΔT",
+   "explanation": "Sensible heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which formula gives heat for a phase change?",
+   "options": [
+    "Q = mcΔT",
+    "Q = mL",
+    "Q = m/L",
+    "Q = L/m"
+   ],
+   "correctIndex": 1,
+   "back": "Q = mL",
+   "explanation": "Latent heat.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.5 kg copper block at 100 °C is dropped into water at 20 °C. The water and block reach:",
+   "options": [
+    "100 °C only",
+    "0 °C",
+    "no equilibrium",
+    "a common equilibrium temperature"
+   ],
+   "correctIndex": 3,
+   "back": "a common equilibrium temperature",
+   "explanation": "Equilibrium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat gained by water in calorimetry is:",
+   "options": [
+    "unknown",
+    "positive",
+    "negative",
+    "zero"
+   ],
+   "correctIndex": 1,
+   "back": "positive",
+   "explanation": "Gain positive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "An ideal calorimeter has:",
+   "options": [
+    "high heat leakage",
+    "high mass only",
+    "no heat exchange with surroundings",
+    "no walls"
+   ],
+   "correctIndex": 2,
+   "back": "no heat exchange with surroundings",
+   "explanation": "Idealisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Specific heat of the calorimeter itself is:",
+   "options": [
+    "always zero",
+    "included in the heat balance if significant",
+    "always ignored",
+    "always infinite"
+   ],
+   "correctIndex": 1,
+   "back": "included in the heat balance if significant",
+   "explanation": "Calorimeter heat capacity.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calorimetry uses conservation of energy.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "The final temperature in mixing problems is always between the initial temperatures.",
+   "back": "True",
+   "explanation": "Mixing rule.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat lost by one body is never gained by another in calorimetry.",
+   "back": "False",
+   "explanation": "It is gained by the other body.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "In calorimetry, ΣQ = ______ for an isolated system.",
+   "back": "0",
+   "explanation": "Conservation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The equilibrium temperature lies between the two initial ______.",
+   "back": "temperatures",
+   "explanation": "Mixing.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Latent heat calculations use Q = ______.",
+   "back": "mL",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the final temperature when 1 kg of water at 90 °C mixes with 1 kg at 10 °C.",
+   "back": "50 °C (equal masses, average).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Ice at 0 °C of mass 0.1 kg is added to 0.5 kg water at 20 °C. Explain the calorimetry steps.",
+   "back": "heat from water melts ice (mL), then warms melted water; equilibrium found from ΣQ = 0.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are heat losses to the surroundings minimised in a calorimeter?",
+   "back": "so that the measurement reflects only the exchange between the bodies.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is the principle of calorimetry?",
+   "back": "heat lost equals heat gained in an isolated system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a calorimeter?",
+   "back": "an insulated container used to measure heat.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is equilibrium temperature?",
+   "back": "the common final temperature when heat exchange stops.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “specific heat measurement”?",
+   "options": [
+    "using a barometer",
+    "using a clock",
+    "using a ruler",
+    "using calorimetry to find c"
+   ],
+   "correctIndex": 3,
+   "back": "using calorimetry to find c",
+   "explanation": "Application.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calorimetry can determine specific latent heat of ice.",
+   "back": "True",
+   "explanation": "Using melting of ice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “isolated system”?",
+   "options": [
+    "no heat exchange with surroundings",
+    "no mass",
+    "free exchange with surroundings",
+    "no temperature"
+   ],
+   "correctIndex": 0,
+   "back": "no heat exchange with surroundings",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write the calorimetry equation for two bodies of mass m1 and m2 with specific heats c1 and c2 exchanging heat.",
+   "back": "m1 c1 (T1 − Tf) = m2 c2 (Tf − T2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The principle of calorimetry is a form of energy conservation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why must the calorimeter’s own heat capacity be considered in precise work?",
+   "back": "it absorbs heat too and affects the final temperature.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "The SI unit of latent heat is ______ per kilogram.",
+   "back": "joule",
+   "explanation": "Unit.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heat exchange”?",
+   "options": [
+    "transfer of thermal energy between bodies",
+    "change of colour",
+    "loss of mass",
+    "creation of energy"
+   ],
+   "correctIndex": 0,
+   "back": "transfer of thermal energy between bodies",
+   "explanation": "Definition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calorimetry only applies to solids.",
+   "back": "False",
+   "explanation": "Applies to liquids and gases too.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is ΔT?",
+   "back": "change in temperature.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Two blocks at equal temperature are placed in contact. Heat flow is:",
+   "options": [
+    "infinite",
+    "zero",
+    "negative",
+    "positive"
+   ],
+   "correctIndex": 1,
+   "back": "zero",
+   "explanation": "Thermal equilibrium.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "If 2 kg water at 80 °C mixes with 2 kg at 40 °C, the equilibrium temperature is:",
+   "options": [
+    "60 °C",
+    "40 °C",
+    "120 °C",
+    "80 °C"
+   ],
+   "correctIndex": 0,
+   "back": "60 °C",
+   "explanation": "Average for equal masses.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Heat lost by 1 kg iron (c=450) cooling 50 K is:",
+   "options": [
+    "450 J",
+    "225,000 J",
+    "2,250 J",
+    "22,500 J"
+   ],
+   "correctIndex": 3,
+   "back": "22,500 J",
+   "explanation": "1×450×50.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "In calorimetry, a negative heat change indicates:",
+   "options": [
+    "heat lost",
+    "heat created",
+    "no change",
+    "heat gained"
+   ],
+   "correctIndex": 0,
+   "back": "heat lost",
+   "explanation": "Sign.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The equilibrium temperature always lies:",
+   "options": [
+    "between the initial temperatures",
+    "above both",
+    "below both",
+    "at zero"
+   ],
+   "correctIndex": 0,
+   "back": "between the initial temperatures",
+   "explanation": "Mixing rule.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A 0.1 kg ice cube at 0 °C in water: which heat supplies melting?",
+   "options": [
+    "heat from the ice itself",
+    "electricity",
+    "heat from the water",
+    "radiation only"
+   ],
+   "correctIndex": 2,
+   "back": "heat from the water",
+   "explanation": "Water supplies heat.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heat gained by the cold body equals heat lost by the hot body in ideal calorimetry.",
+   "back": "True",
+   "explanation": "Energy conservation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Calorimeter walls can be neglected in very precise work.",
+   "back": "False",
+   "explanation": "They must be included when significant.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "ΣQ = 0 means total heat gain equals total heat ______.",
+   "back": "loss",
+   "explanation": "Balance.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is calorimetry useful for measuring specific heat capacity?",
+   "back": "measured heat exchange gives c from Q = mcΔT.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “heat balance equation”?",
+   "options": [
+    "sum of masses",
+    "sum of heat changes equals zero",
+    "product of times",
+    "sum of temperatures"
+   ],
+   "correctIndex": 1,
+   "back": "sum of heat changes equals zero",
+   "explanation": "Balance.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is conservation of energy?",
+   "back": "total energy remains constant in an isolated system.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A metal of mass 0.1 kg at 100 °C dropped into 0.2 kg water at 20 °C: the water temperature rises because:",
+   "options": [
+    "its mass decreases",
+    "it boils",
+    "it loses heat to the metal",
+    "it gains heat from the metal"
+   ],
+   "correctIndex": 3,
+   "back": "it gains heat from the metal",
+   "explanation": "Heat gain.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "State the principle of calorimetry in one sentence.",
+   "back": "in an isolated system, heat lost by hotter bodies equals heat gained by colder bodies.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Equilibrium temperature can be found from initial temperatures and masses.",
+   "back": "True",
+   "explanation": "With specific heats.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which quantity is found using calorimetry for water?",
+   "options": [
+    "speed of light",
+    "charge of electron",
+    "specific heat capacity",
+    "gravitational constant"
+   ],
+   "correctIndex": 2,
+   "back": "specific heat capacity",
+   "explanation": "Application.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Calorimetry uses the principle of conservation of ______.",
+   "back": "energy",
+   "explanation": "Principle.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A sample absorbs 4200 J and warms 1 kg by 1 K. Its specific heat is:",
+   "options": [
+    "42 J/(kg·K)",
+    "4200 J/(kg·K)",
+    "4.2 J/(kg·K)",
+    "1 J/(kg·K)"
+   ],
+   "correctIndex": 1,
+   "back": "4200 J/(kg·K)",
+   "explanation": "c = Q/(mΔT).",
+   "difficulty": "medium"
+  }
+ ]
+}

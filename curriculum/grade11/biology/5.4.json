@@ -1,0 +1,536 @@
+{
+ "summary": "Family planning allows couples to decide the number and spacing of children using methods such as contraceptives, condoms, implants and natural methods. It reduces maternal and child health risks and improves wellbeing.",
+ "keyPoints": [
+  "Family planning: choose timing and number of births.",
+  "Methods: hormonal, barrier, IUD, implants, natural methods.",
+  "Benefits: fewer maternal deaths, better child health.",
+  "Services: counselling, access, education."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 5.4 explains family planning: methods (barrier, hormonal, IUD, implants, natural, emergency and permanent), benefits for mothers and children, and access through counselling and services."
+  },
+  {
+   "heading": "Benefits",
+   "body": "Reduced unplanned pregnancies, safer births, longer birth intervals and better child health."
+  },
+  {
+   "heading": "Choice",
+   "body": "Family planning respects reproductive choice and includes counselling so couples can select suitable methods."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Family planning allows couples to:",
+   "options": [
+    "decide the number and spacing of children",
+    "avoid all children",
+    "have children without choice",
+    "stop education"
+   ],
+   "correctIndex": 0,
+   "back": "decide the number and spacing of children",
+   "explanation": "Family planning.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "A barrier method is:",
+   "options": [
+    "condoms",
+    "IUD only",
+    "hormone pill",
+    "natural rhythm only"
+   ],
+   "correctIndex": 0,
+   "back": "condoms",
+   "explanation": "Barrier.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "An IUD is:",
+   "options": [
+    "a surgery only",
+    "an injection only",
+    "an intrauterine device",
+    "a tablet only"
+   ],
+   "correctIndex": 2,
+   "back": "an intrauterine device",
+   "explanation": "IUD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Hormonal contraceptives work mainly by:",
+   "options": [
+    "preventing ovulation",
+    "blocking the vagina only",
+    "causing bleeding",
+    "killing sperm only"
+   ],
+   "correctIndex": 0,
+   "back": "preventing ovulation",
+   "explanation": "Hormones.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Natural family planning requires:",
+   "options": [
+    "taking pills daily",
+    "tracking the menstrual cycle",
+    "surgery",
+    "injections only"
+   ],
+   "correctIndex": 1,
+   "back": "tracking the menstrual cycle",
+   "explanation": "Natural.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Family planning reduces:",
+   "options": [
+    "education",
+    "health services",
+    "income only",
+    "unplanned pregnancies"
+   ],
+   "correctIndex": 3,
+   "back": "unplanned pregnancies",
+   "explanation": "Benefit.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Family planning can reduce maternal deaths.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Family planning has no health benefits.",
+   "back": "False",
+   "explanation": "It has many benefits.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Condoms also protect against some sexually transmitted infections.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Condoms are a ______ method of contraception.",
+   "back": "barrier",
+   "explanation": "Method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Contraceptive implants release ______.",
+   "back": "hormones",
+   "explanation": "Method.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one risk of lacking family planning.",
+   "back": "unsafe abortion or high-risk pregnancies (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one benefit of spacing births.",
+   "back": "better recovery for mothers and healthier children.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a contraceptive?",
+   "back": "a method or device to prevent pregnancy.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an implant?",
+   "back": "a small rod placed under the skin releasing hormones.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “emergency contraception”?",
+   "options": [
+    "method used daily",
+    "method used after unprotected sex",
+    "method for infection",
+    "method used by men only"
+   ],
+   "correctIndex": 1,
+   "back": "method used after unprotected sex",
+   "explanation": "Emergency.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Emergency contraception should be used soon after unprotected sex.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “sterilisation”?",
+   "options": [
+    "temporary pill",
+    "injection",
+    "condom",
+    "surgery preventing pregnancy permanently"
+   ],
+   "correctIndex": 3,
+   "back": "surgery preventing pregnancy permanently",
+   "explanation": "Sterilisation.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one example of a permanent method?",
+   "back": "tubal ligation or vasectomy (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “family planning counselling”?",
+   "options": [
+    "advice on choosing methods",
+    "music lessons",
+    "driving lessons",
+    "cooking classes"
+   ],
+   "correctIndex": 0,
+   "back": "advice on choosing methods",
+   "explanation": "Counselling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Men and women can both use family planning methods.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “maternal health”?",
+   "options": [
+    "health of bones only",
+    "health of women during pregnancy and childbirth",
+    "health of hair",
+    "health of teeth"
+   ],
+   "correctIndex": 1,
+   "back": "health of women during pregnancy and childbirth",
+   "explanation": "Maternal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How can family planning help children?",
+   "back": "by reducing overcrowding and improving care per child.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unmet need”?",
+   "options": [
+    "women with contraception",
+    "children only",
+    "men only",
+    "women wanting to delay but not using contraception"
+   ],
+   "correctIndex": 3,
+   "back": "women wanting to delay but not using contraception",
+   "explanation": "Unmet need.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Family planning services should be accessible to all.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “reproductive choice”?",
+   "options": [
+    "right to decide about having children",
+    "duty to have children",
+    "ban on pregnancy",
+    "forced sterilisation"
+   ],
+   "correctIndex": 0,
+   "back": "right to decide about having children",
+   "explanation": "Choice.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is one reason family planning is important in Ethiopia?",
+   "back": "to reduce maternal mortality and improve child health (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a natural method?",
+   "back": "contraception based on tracking fertility without devices.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “oral contraceptive”?",
+   "options": [
+    "surgery",
+    "pill taken by mouth",
+    "condom",
+    "injection"
+   ],
+   "correctIndex": 1,
+   "back": "pill taken by mouth",
+   "explanation": "Pill.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Oral contraceptives require daily use.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “birth interval”?",
+   "options": [
+    "time between births",
+    "time in school",
+    "time at work",
+    "time between meals"
+   ],
+   "correctIndex": 0,
+   "back": "time between births",
+   "explanation": "Interval.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why is birth spacing beneficial?",
+   "back": "mother’s body recovers and child receives attention.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method prevents implantation?",
+   "options": [
+    "condom only",
+    "IUD (copper)",
+    "natural method only",
+    "pill only"
+   ],
+   "correctIndex": 1,
+   "back": "IUD (copper)",
+   "explanation": "IUD.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method involves a hormone-releasing ring?",
+   "options": [
+    "condom",
+    "vaginal ring",
+    "diaphragm only",
+    "sponge only"
+   ],
+   "correctIndex": 1,
+   "back": "vaginal ring",
+   "explanation": "Ring.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method is typically used by men?",
+   "options": [
+    "pill",
+    "implant",
+    "IUD",
+    "vasectomy"
+   ],
+   "correctIndex": 3,
+   "back": "vasectomy",
+   "explanation": "Vasectomy.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method needs no devices or drugs?",
+   "options": [
+    "natural family planning",
+    "condom",
+    "implant",
+    "IUD"
+   ],
+   "correctIndex": 0,
+   "back": "natural family planning",
+   "explanation": "Natural.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which method has the highest efficacy when used correctly?",
+   "options": [
+    "condom only",
+    "natural only",
+    "spermicide only",
+    "implants or IUD"
+   ],
+   "correctIndex": 3,
+   "back": "implants or IUD",
+   "explanation": "High efficacy.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Family planning helps women pursue education and work.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Contraception use reduces infant mortality.",
+   "back": "True",
+   "explanation": "Through birth spacing.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Family planning services should respect privacy.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "A ______ is a physician’s procedure to permanently prevent pregnancy in women.",
+   "back": "tubal ligation",
+   "explanation": "Procedure.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is the main advantage of long-acting methods?",
+   "back": "they provide protection for years without daily action.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “spermicide”?",
+   "options": [
+    "pill",
+    "implant",
+    "chemical that kills sperm",
+    "condom"
+   ],
+   "correctIndex": 2,
+   "back": "chemical that kills sperm",
+   "explanation": "Spermicide.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Spermicides alone are less effective than hormones.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “diaphragm”?",
+   "options": [
+    "barrier cap placed over the cervix",
+    "condom for men",
+    "injection",
+    "pill"
+   ],
+   "correctIndex": 0,
+   "back": "barrier cap placed over the cervix",
+   "explanation": "Diaphragm.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a side effect of hormonal contraception?",
+   "back": "irregular bleeding or weight change (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an injectable contraceptive?",
+   "back": "hormone injection given every few months.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “unplanned pregnancy”?",
+   "options": [
+    "adoption",
+    "pregnancy not intended",
+    "fertility treatment",
+    "planned pregnancy"
+   ],
+   "correctIndex": 1,
+   "back": "pregnancy not intended",
+   "explanation": "Unplanned.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Unplanned pregnancy can increase health risks.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “safe motherhood”?",
+   "options": [
+    "limits on health",
+    "ignoring births",
+    "neglect of mothers",
+    "programmes supporting healthy pregnancy"
+   ],
+   "correctIndex": 3,
+   "back": "programmes supporting healthy pregnancy",
+   "explanation": "Safe motherhood.",
+   "difficulty": "medium"
+  }
+ ]
+}

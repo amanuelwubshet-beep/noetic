@@ -1,0 +1,506 @@
+{
+ "summary": "Translation: (x,y) ↦ (x+h, y+k) with translation vector (h,k). Images keep orientation and size; coordinates shift uniformly.",
+ "keyPoints": [
+  "Translation by (h,k): (x,y) → (x+h, y+k).",
+  "Inverse translation uses (−h,−k)."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "A translation by vector (h, k) maps (x, y) to (x + h, y + k). Its effect on a graph is a shift: the graph of y = f(x) becomes y = f(x − h) + k."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Substitute x − h for x and add k to the result to find the equation of the translated graph. Apply the vector to every point of a figure."
+  },
+  {
+   "heading": "Worked example",
+   "body": "The graph of y = x² translated by (2, 3) has equation y = (x − 2)² + 3. Its vertex moves from (0, 0) to (2, 3)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "Translate (0,0) by (3,4):",
+   "options": [
+    "(0,0)",
+    "(−3,−4)",
+    "(4,3)",
+    "(3, 4)"
+   ],
+   "correctIndex": 3,
+   "back": "(3, 4)",
+   "explanation": "Vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate (2,−1) by (−2,5):",
+   "options": [
+    "(2, 4)",
+    "(4, −4)",
+    "(0, −6)",
+    "(0, 4)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 4)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of translating by (a,b) is translating by:",
+   "options": [
+    "(−a, −b)",
+    "(a,b)",
+    "(−b,a)",
+    "(b,a)"
+   ],
+   "correctIndex": 0,
+   "back": "(−a, −b)",
+   "explanation": "Undo.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "A translation changes the orientation of a figure.",
+   "back": "False",
+   "explanation": "It keeps orientation.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translations preserve lengths.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Translation by (h,k) maps (x,y) to (x + ____, y + ____).",
+   "back": "h, k",
+   "explanation": "Formula.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "A triangle with vertices (1,1),(2,3),(4,1) is translated by (−1,2). New vertices?",
+   "back": "(0,3),(1,5),(3,3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What translation maps (5,5) to (2,8)?",
+   "back": "(−3, 3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a translation vector?",
+   "back": "a vector giving the shift.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The image of a line under translation is:",
+   "options": [
+    "the same line only",
+    "a perpendicular line",
+    "a circle",
+    "a parallel line"
+   ],
+   "correctIndex": 3,
+   "back": "a parallel line",
+   "explanation": "Parallel.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The image of a circle under translation is a congruent circle.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate the line y = 2x by (0,3). New equation?",
+   "back": "y = 2x + 3.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate y = x² by (2,0): new equation:",
+   "options": [
+    "y = (x−2)²",
+    "y = x² + 2",
+    "y = (x+2)²",
+    "y = x² − 2"
+   ],
+   "correctIndex": 0,
+   "back": "y = (x−2)²",
+   "explanation": "Shift right by 2.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Shifting a graph right by h replaces x by x − h.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate y = |x| up by 4.",
+   "back": "y = |x| + 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a translation vector (2,−3)?",
+   "options": [
+    "right 2, down 3",
+    "up 2, right 3",
+    "left 2, up 3",
+    "down 2, left 3"
+   ],
+   "correctIndex": 0,
+   "back": "right 2, down 3",
+   "explanation": "Components.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translations commute with each other.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the image of the point (x,y) = (−1,−1) under translation by (4,1).",
+   "back": "(3, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translating the origin by (a,b) gives:",
+   "options": [
+    "(b,a)",
+    "(−a,−b)",
+    "(a,b)",
+    "(0,0)"
+   ],
+   "correctIndex": 2,
+   "back": "(a,b)",
+   "explanation": "Origin moves.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translations do not change area.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate a square with corners (0,0),(1,0),(1,1),(0,1) by (2,2).",
+   "back": "(2,2),(3,2),(3,3),(2,3).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which property is unchanged under translation?",
+   "options": [
+    "coordinates",
+    "location relative to origin",
+    "position",
+    "shape and size"
+   ],
+   "correctIndex": 3,
+   "back": "shape and size",
+   "explanation": "Congruent.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation of a figure produces a congruent figure.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate (2,2) by (−2,−2):",
+   "options": [
+    "(0, 0)",
+    "(2,2)",
+    "(4,4)",
+    "(−4,−4)"
+   ],
+   "correctIndex": 0,
+   "back": "(0, 0)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate (−3,−3) by (3,3):",
+   "options": [
+    "(3,3)",
+    "(−6,−6)",
+    "(0,−6)",
+    "(0, 0)"
+   ],
+   "correctIndex": 3,
+   "back": "(0, 0)",
+   "explanation": "Add.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate the point (1,4) by (0,0):",
+   "options": [
+    "(1, 4)",
+    "(0,0)",
+    "(−1,−4)",
+    "(4,1)"
+   ],
+   "correctIndex": 0,
+   "back": "(1, 4)",
+   "explanation": "Zero vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate the line x = 2 by (3,0):",
+   "options": [
+    "x = 2",
+    "x = 5",
+    "x = −1",
+    "y = 2"
+   ],
+   "correctIndex": 1,
+   "back": "x = 5",
+   "explanation": "Shift in x.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translating a line gives a parallel line.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate y = x by (0,2). New equation?",
+   "back": "y = x + 2.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate y = x² by (0,−3):",
+   "options": [
+    "y = x² − 3",
+    "y = x² + 3",
+    "y = (x−3)²",
+    "y = (x+3)²"
+   ],
+   "correctIndex": 0,
+   "back": "y = x² − 3",
+   "explanation": "Shift down.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translating a circle changes its radius.",
+   "back": "False",
+   "explanation": "It keeps the radius.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate the circle (x−1)² + y² = 4 by (2,0). New centre?",
+   "back": "(3, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which translation maps (1,0) to (0,1)?",
+   "options": [
+    "(−1, 0)",
+    "(0, −1)",
+    "(−1, 1)",
+    "(1, 1)"
+   ],
+   "correctIndex": 2,
+   "back": "(−1, 1)",
+   "explanation": "Difference.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation preserves parallelism.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the translation vector from (2,5) to (7,1).",
+   "back": "(5, −4).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate the point (x,y) by (−x,−y) gives:",
+   "options": [
+    "(0, 0)",
+    "(−x,−y)",
+    "(x,y)",
+    "(2x,2y)"
+   ],
+   "correctIndex": 0,
+   "back": "(0, 0)",
+   "explanation": "Move to origin.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation maps the origin to the translation vector.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate (6,−2) by (−6,2).",
+   "back": "(0, 0).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a horizontal translation of 3 to the left?",
+   "options": [
+    "(0, 3)",
+    "(−3, 0)",
+    "(0, −3)",
+    "(3, 0)"
+   ],
+   "correctIndex": 1,
+   "back": "(−3, 0)",
+   "explanation": "Left.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation of a triangle keeps side lengths.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate y = 3 by (2,1). New equation?",
+   "back": "y = 4.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translate the parabola y = x² by (1,0):",
+   "options": [
+    "y = x² − 1",
+    "y = x² + 1",
+    "y = (x+1)²",
+    "y = (x−1)²"
+   ],
+   "correctIndex": 3,
+   "back": "y = (x−1)²",
+   "explanation": "Shift right.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translation by (0,0) is the identity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What happens to the vertex of y = x² under translation by (3,−2)?",
+   "back": "vertex moves to (3, −2).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The inverse of translation by (5,−1) is:",
+   "options": [
+    "(1, 5)",
+    "(5, −1)",
+    "(−5, 1)",
+    "(−1, −5)"
+   ],
+   "correctIndex": 2,
+   "back": "(−5, 1)",
+   "explanation": "Opposite vector.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Two successive translations equal one translation by the sum of vectors.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Find the translation that maps (0,0) to (−4,6).",
+   "back": "(−4, 6).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Translation of a line through origin by (a,b) gives a line through:",
+   "options": [
+    "(−a,−b)",
+    "(0,0)",
+    "(a, b)",
+    "(b,a)"
+   ],
+   "correctIndex": 2,
+   "back": "(a, b)",
+   "explanation": "Line shifts.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Translating a figure does not change its orientation.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Translate the segment from (0,0) to (1,1) by (2,3).",
+   "back": "from (2,3) to (3,4).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

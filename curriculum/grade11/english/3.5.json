@@ -1,0 +1,532 @@
+{
+ "summary": "Grammar for road safety: learners use modal verbs (must, should, might, could) for obligation, advice and possibility, and conditionals to describe consequences of unsafe driving.",
+ "keyPoints": [
+  "Must: strong obligation.",
+  "Should: advice.",
+  "Might/could: possibility.",
+  "Second conditional: unreal present consequences."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 3E covers modal verbs (must, should, might, could, can) for obligation, advice, possibility and ability, and first, second and zero conditionals for road safety consequences."
+  },
+  {
+   "heading": "Modals",
+   "body": "Must: obligation. Should: advice. Might/could: possibility. Can: ability and permission. Mustn’t: prohibition."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "“You must wear a seat belt.” expresses:",
+   "options": [
+    "past ability",
+    "possibility",
+    "advice only",
+    "obligation"
+   ],
+   "correctIndex": 3,
+   "back": "obligation",
+   "explanation": "Modal.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“You should slow down in rain.” expresses:",
+   "options": [
+    "future plan",
+    "advice",
+    "ability",
+    "obligation"
+   ],
+   "correctIndex": 1,
+   "back": "advice",
+   "explanation": "Advice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“The road might be slippery.” expresses:",
+   "options": [
+    "obligation",
+    "possibility",
+    "permission",
+    "ability"
+   ],
+   "correctIndex": 1,
+   "back": "possibility",
+   "explanation": "Possibility.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“If you drove faster, you would crash more easily.” is a:",
+   "options": [
+    "first conditional",
+    "second conditional",
+    "past perfect",
+    "zero conditional"
+   ],
+   "correctIndex": 1,
+   "back": "second conditional",
+   "explanation": "Second conditional.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "“If you drink, you may have an accident.” is a:",
+   "options": [
+    "first conditional",
+    "second conditional",
+    "zero",
+    "third conditional"
+   ],
+   "correctIndex": 0,
+   "back": "first conditional",
+   "explanation": "First conditional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Must expresses strong necessity.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Should expresses strong obligation.",
+   "back": "False",
+   "explanation": "Should is weaker advice.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Drivers ______ (must / should) stop at a red light.",
+   "back": "must",
+   "explanation": "Modal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "If you ______ (speed), you may lose control.",
+   "back": "speed",
+   "explanation": "First conditional.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Rewrite as advice: “You must check your brakes.”",
+   "back": "You should check your brakes.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a second conditional about speeding.",
+   "back": "If I drove faster, I would be more likely to crash (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a modal verb?",
+   "back": "a verb expressing ability, possibility or obligation.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“He can drive a bus.” expresses:",
+   "options": [
+    "ability",
+    "past action",
+    "obligation",
+    "possibility only"
+   ],
+   "correctIndex": 0,
+   "back": "ability",
+   "explanation": "Ability.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Can expresses ability or permission.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“You mustn’t use your phone while driving.” expresses:",
+   "options": [
+    "ability",
+    "advice",
+    "guess",
+    "prohibition"
+   ],
+   "correctIndex": 3,
+   "back": "prohibition",
+   "explanation": "Prohibition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one negative modal for prohibition.",
+   "back": "mustn’t or can’t (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a prohibition?",
+   "back": "a rule forbidding an action.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“She might be late.” means:",
+   "options": [
+    "she was late",
+    "she must be late",
+    "she possibly will be late",
+    "she is certainly late"
+   ],
+   "correctIndex": 2,
+   "back": "she possibly will be late",
+   "explanation": "Possibility.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Could can express possibility.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “zero conditional”?",
+   "options": [
+    "future prediction",
+    "past regret",
+    "general truth conditional",
+    "unreal present"
+   ],
+   "correctIndex": 2,
+   "back": "general truth conditional",
+   "explanation": "Zero conditional.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Write a zero conditional about accidents.",
+   "back": "If you speed, accidents happen (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a zero conditional?",
+   "back": "if + present, present for general truths.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The past simple is used for:",
+   "options": [
+    "habits now",
+    "future plans",
+    "completed past actions",
+    "general truths"
+   ],
+   "correctIndex": 2,
+   "back": "completed past actions",
+   "explanation": "Past simple.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The future simple is formed with:",
+   "options": [
+    "would + verb-ing",
+    "will + base verb",
+    "to + verb",
+    "have + verb"
+   ],
+   "correctIndex": 1,
+   "back": "will + base verb",
+   "explanation": "Future.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The past continuous is formed with:",
+   "options": [
+    "will + verb",
+    "was/were + verb-ing",
+    "had + verb",
+    "do + verb"
+   ],
+   "correctIndex": 1,
+   "back": "was/were + verb-ing",
+   "explanation": "Past continuous.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "The past perfect is formed with:",
+   "options": [
+    "had + past participle",
+    "was + verb-ing",
+    "will + verb",
+    "have + past participle"
+   ],
+   "correctIndex": 0,
+   "back": "had + past participle",
+   "explanation": "Past perfect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "“She ___ to school every day.” The correct form is:",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "going"
+   ],
+   "correctIndex": 1,
+   "back": "goes",
+   "explanation": "Subject-verb.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "“They ___ a book now.” The correct form is:",
+   "options": [
+    "reading",
+    "reads",
+    "are reading",
+    "read"
+   ],
+   "correctIndex": 2,
+   "back": "are reading",
+   "explanation": "Present continuous.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a correct comparative?",
+   "options": [
+    "more big than",
+    "bigger than",
+    "bigger then",
+    "biggest than"
+   ],
+   "correctIndex": 1,
+   "back": "bigger than",
+   "explanation": "Comparative.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which word is a preposition?",
+   "options": [
+    "and",
+    "under",
+    "quickly",
+    "happy"
+   ],
+   "correctIndex": 1,
+   "back": "under",
+   "explanation": "Preposition.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A sentence must have a subject and a verb.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "A fragment is a complete sentence.",
+   "back": "False",
+   "explanation": "A fragment is incomplete.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "He ______ (not / come) yesterday.",
+   "back": "did not come",
+   "explanation": "Negative past.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "They have ______ (finish) their work.",
+   "back": "finished",
+   "explanation": "Present perfect.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Make the sentence negative: “She likes tea.”",
+   "back": "She does not like tea.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Make a question: “They are going home.”",
+   "back": "Are they going home?",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a subject?",
+   "back": "the doer of the action in a sentence.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is an object?",
+   "back": "the receiver of the action.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transitive verb”?",
+   "options": [
+    "auxiliary verb",
+    "verb taking an object",
+    "modal verb",
+    "verb with no object"
+   ],
+   "correctIndex": 1,
+   "back": "verb taking an object",
+   "explanation": "Transitive.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Intransitive verbs never take objects.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “auxiliary verb”?",
+   "options": [
+    "noun",
+    "adjective",
+    "main verb only",
+    "helping verb such as be, do, have"
+   ],
+   "correctIndex": 3,
+   "back": "helping verb such as be, do, have",
+   "explanation": "Auxiliary.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one auxiliary verb.",
+   "back": "is, are, do, have (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “pronoun”?",
+   "options": [
+    "verb",
+    "word replacing a noun",
+    "adverb",
+    "adjective"
+   ],
+   "correctIndex": 1,
+   "back": "word replacing a noun",
+   "explanation": "Pronoun.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "“It” is a subject pronoun.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “conjunction”?",
+   "options": [
+    "word joining words or clauses",
+    "article",
+    "noun",
+    "verb"
+   ],
+   "correctIndex": 0,
+   "back": "word joining words or clauses",
+   "explanation": "Conjunction.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give a coordinating conjunction.",
+   "back": "and, but, or, so (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “adjective order”?",
+   "options": [
+    "order of pages",
+    "order of adjectives before a noun",
+    "order of letters",
+    "order of paragraphs"
+   ],
+   "correctIndex": 1,
+   "back": "order of adjectives before a noun",
+   "explanation": "Adjectives.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adjectives usually come before the noun in English.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “adverb of manner”?",
+   "options": [
+    "adverb showing when",
+    "adverb showing how often",
+    "adverb showing where",
+    "adverb showing how"
+   ],
+   "correctIndex": 3,
+   "back": "adverb showing how",
+   "explanation": "Manner.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give an adverb of manner.",
+   "back": "carefully, quickly (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  }
+ ]
+}

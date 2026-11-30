@@ -1,0 +1,550 @@
+{
+ "summary": "The modern periodic table arranges elements by increasing atomic number. Groups share valence electron configurations and similar chemistry; periods are rows. Periodic trends include atomic radius, ionisation energy, electron affinity and electronegativity.",
+ "keyPoints": [
+  "Periods are rows; groups are columns.",
+  "Atomic radius decreases across a period and increases down a group.",
+  "Ionisation energy increases across a period and decreases down a group.",
+  "Electronegativity increases across a period."
+ ],
+ "details": [
+  {
+   "heading": "Summary",
+   "body": "Section 1.8 explains the modern periodic table, groups and periods, and periodic trends in atomic radius, ionisation energy and electronegativity."
+  },
+  {
+   "heading": "Trends",
+   "body": "Across a period: radius decreases, ionisation energy and electronegativity increase. Down a group: radius increases, ionisation energy decreases."
+  },
+  {
+   "heading": "Blocks",
+   "body": "s-block (groups 1–2), p-block (13–18), d-block (transition metals), f-block (lanthanides and actinides)."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "The modern periodic table is arranged by:",
+   "options": [
+    "increasing mass only",
+    "colour",
+    "alphabetical order",
+    "increasing atomic number"
+   ],
+   "correctIndex": 3,
+   "back": "increasing atomic number",
+   "explanation": "Moseley.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Elements in the same group have:",
+   "options": [
+    "same number of neutrons",
+    "same colour",
+    "same mass",
+    "similar valence configurations"
+   ],
+   "correctIndex": 3,
+   "back": "similar valence configurations",
+   "explanation": "Group.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "A period is a:",
+   "options": [
+    "block",
+    "column",
+    "row of the periodic table",
+    "isotope"
+   ],
+   "correctIndex": 2,
+   "back": "row of the periodic table",
+   "explanation": "Rows.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Atomic radius generally decreases across a period because:",
+   "options": [
+    "shells increase",
+    "nuclear charge increases",
+    "neutrons increase",
+    "electrons are removed"
+   ],
+   "correctIndex": 1,
+   "back": "nuclear charge increases",
+   "explanation": "Effective nuclear charge.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "mcq",
+   "front": "Atomic radius increases down a group because:",
+   "options": [
+    "masses fall",
+    "nuclear charge falls",
+    "more electron shells are added",
+    "electrons are removed"
+   ],
+   "correctIndex": 2,
+   "back": "more electron shells are added",
+   "explanation": "Shells.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionisation energy is the energy needed to:",
+   "options": [
+    "remove an electron from a gaseous atom",
+    "add a proton",
+    "melt the element",
+    "add a neutron"
+   ],
+   "correctIndex": 0,
+   "back": "remove an electron from a gaseous atom",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Ionisation energy generally:",
+   "options": [
+    "decreases across a period",
+    "is constant",
+    "increases across a period",
+    "is zero"
+   ],
+   "correctIndex": 2,
+   "back": "increases across a period",
+   "explanation": "Trend.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Electronegativity is:",
+   "options": [
+    "the ability of an atom to attract bonding electrons",
+    "the size of an ion",
+    "the charge of a nucleus",
+    "the mass of an atom"
+   ],
+   "correctIndex": 0,
+   "back": "the ability of an atom to attract bonding electrons",
+   "explanation": "Pauling.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "The most electronegative element is:",
+   "options": [
+    "fluorine",
+    "sodium",
+    "francium",
+    "caesium"
+   ],
+   "correctIndex": 0,
+   "back": "fluorine",
+   "explanation": "F.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Group 18 elements are called:",
+   "options": [
+    "transition metals",
+    "noble gases",
+    "alkali metals",
+    "halogens"
+   ],
+   "correctIndex": 1,
+   "back": "noble gases",
+   "explanation": "Inert.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Metals are found on the left of the periodic table.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Ionisation energy decreases down a group.",
+   "back": "True",
+   "explanation": "Larger atoms.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electron affinity is always positive.",
+   "back": "False",
+   "explanation": "Many are negative (energy released).",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Group 1 elements are called ______ metals.",
+   "back": "alkali",
+   "explanation": "Group 1.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Group 17 elements are called ______.",
+   "back": "halogens",
+   "explanation": "Group 17.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "fillblank",
+   "front": "Periods are the horizontal ______ of the periodic table.",
+   "back": "rows",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why atomic radius decreases across a period.",
+   "back": "increasing nuclear charge pulls electrons closer in the same shell.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why ionisation energy decreases down group 1.",
+   "back": "outer electron is farther from the nucleus and more shielded.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Which element is most electronegative and why?",
+   "back": "fluorine, because it has high nuclear charge and small size.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a period?",
+   "back": "a horizontal row in the periodic table.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a group?",
+   "back": "a vertical column in the periodic table.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electronegativity?",
+   "back": "ability to attract bonding electrons.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has the largest atomic radius in period 3?",
+   "options": [
+    "argon",
+    "chlorine",
+    "sodium",
+    "neon"
+   ],
+   "correctIndex": 2,
+   "back": "sodium",
+   "explanation": "Left of period 3.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has the highest first ionisation energy?",
+   "options": [
+    "helium",
+    "francium",
+    "caesium",
+    "sodium"
+   ],
+   "correctIndex": 0,
+   "back": "helium",
+   "explanation": "Noble gas.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has the lowest electronegativity among these?",
+   "options": [
+    "fluorine",
+    "oxygen",
+    "caesium",
+    "chlorine"
+   ],
+   "correctIndex": 2,
+   "back": "caesium",
+   "explanation": "Far left.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “metalloid”?",
+   "options": [
+    "halogen",
+    "alkali metal",
+    "element with properties between metals and nonmetals",
+    "noble gas"
+   ],
+   "correctIndex": 2,
+   "back": "element with properties between metals and nonmetals",
+   "explanation": "Metalloid.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Transition metals are in the d-block.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which block contains the lanthanides?",
+   "options": [
+    "f-block",
+    "s-block",
+    "d-block only",
+    "p-block"
+   ],
+   "correctIndex": 0,
+   "back": "f-block",
+   "explanation": "f-block.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What defines the s-block?",
+   "back": "groups 1 and 2 plus helium, where electrons fill s orbitals.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is electron affinity?",
+   "back": "energy change when an electron is added to a neutral atom.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which group is the halogens?",
+   "options": [
+    "18",
+    "1",
+    "17",
+    "2"
+   ],
+   "correctIndex": 2,
+   "back": "17",
+   "explanation": "Group 17.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Halogens form negative ions readily.",
+   "back": "True",
+   "explanation": "They gain electrons.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “periodicity”?",
+   "options": [
+    "alphabetical order",
+    "random variation",
+    "repeating trends with atomic number",
+    "constant property"
+   ],
+   "correctIndex": 2,
+   "back": "repeating trends with atomic number",
+   "explanation": "Periodicity.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why are noble gases unreactive?",
+   "back": "they have full valence shells.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is a valence shell?",
+   "back": "the outermost shell of an atom.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is in group 2 and period 3?",
+   "options": [
+    "aluminium",
+    "calcium",
+    "magnesium",
+    "sodium"
+   ],
+   "correctIndex": 2,
+   "back": "magnesium",
+   "explanation": "Mg.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "The periodic table helped predict missing elements.",
+   "back": "True",
+   "explanation": "Mendeleev.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “Mendeleev’s contribution”?",
+   "options": [
+    "ordering elements to reveal periodic patterns",
+    "discovering the electron",
+    "splitting the atom",
+    "inventing isotopes"
+   ],
+   "correctIndex": 0,
+   "back": "ordering elements to reveal periodic patterns",
+   "explanation": "Historical.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why do elements in the same group react similarly?",
+   "back": "they have the same number of valence electrons.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “shielding effect”?",
+   "options": [
+    "nucleus gains protons",
+    "outer electrons add charge",
+    "inner electrons reduce pull on outer electrons",
+    "neutrons repel"
+   ],
+   "correctIndex": 2,
+   "back": "inner electrons reduce pull on outer electrons",
+   "explanation": "Shielding.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Atomic radius increases from left to right across a period.",
+   "back": "False",
+   "explanation": "It decreases.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has the smallest atomic radius?",
+   "options": [
+    "helium",
+    "rubidium",
+    "lithium",
+    "caesium"
+   ],
+   "correctIndex": 0,
+   "back": "helium",
+   "explanation": "Top right.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element has the lowest ionisation energy?",
+   "options": [
+    "caesium",
+    "helium",
+    "neon",
+    "fluorine"
+   ],
+   "correctIndex": 0,
+   "back": "caesium",
+   "explanation": "Bottom left.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is in group 1 and period 2?",
+   "options": [
+    "helium",
+    "sodium",
+    "lithium",
+    "potassium"
+   ],
+   "correctIndex": 2,
+   "back": "lithium",
+   "explanation": "Li.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which element is a halogen in period 4?",
+   "options": [
+    "argon",
+    "selenium",
+    "potassium",
+    "bromine"
+   ],
+   "correctIndex": 3,
+   "back": "bromine",
+   "explanation": "Br.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Noble gases have very high first ionisation energies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Electronegativity is measured on the Pauling scale.",
+   "back": "True",
+   "explanation": "Standard.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "Group 18 elements are the ______ gases.",
+   "back": "noble",
+   "explanation": "Definition.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Why does electronegativity increase across a period?",
+   "back": "higher nuclear charge with similar shielding attracts bonding electrons more strongly.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes “transition element”?",
+   "options": [
+    "element in group 1",
+    "element in group 18",
+    "element with partly filled d orbitals",
+    "element with only s electrons"
+   ],
+   "correctIndex": 2,
+   "back": "element with partly filled d orbitals",
+   "explanation": "d-block.",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "summary": "Effects of climate change: shifts in biodiversity, reduced agricultural yields, forest productivity changes, increased frequency of extreme events such as droughts, floods and storms.",
+ "keyPoints": [
+  "Species shift ranges or go extinct.",
+  "Crop yields fall under heat and drought.",
+  "Extreme weather is more frequent.",
+  "Ecosystem services are threatened."
+ ],
+ "details": [
+  {
+   "heading": "Key ideas",
+   "body": "Effects of climate change include shifting species ranges, changes in crop yields, forest disturbance by pests and fires, more extreme floods and droughts, and coral bleaching from warmer seas. These effects threaten food security and ecosystem services."
+  },
+  {
+   "heading": "How to solve",
+   "body": "Link a change in climate (temperature, rainfall, sea level) to a biological or human consequence, then suggest an adaptation."
+  },
+  {
+   "heading": "Worked example",
+   "body": "Higher temperatures and erratic rainfall can shorten growing seasons. Farmers can adapt with drought-tolerant varieties and water harvesting."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mcq",
+   "front": "A major effect of climate change on biodiversity is:",
+   "options": [
+    "species range shifts",
+    "no effect",
+    "increased species numbers always",
+    "sudden population booms only"
+   ],
+   "correctIndex": 0,
+   "back": "species range shifts",
+   "explanation": "Biodiversity.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Drought reduces agricultural yield mainly by:",
+   "options": [
+    "reducing sunlight",
+    "adding nitrogen",
+    "increasing soil salt only",
+    "water shortage for crops"
+   ],
+   "correctIndex": 3,
+   "back": "water shortage for crops",
+   "explanation": "Drought.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Warmer temperatures can increase forest:",
+   "options": [
+    "fire resistance",
+    "productivity always",
+    "carbon uptake only",
+    "pest outbreaks"
+   ],
+   "correctIndex": 3,
+   "back": "pest outbreaks",
+   "explanation": "Pests.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Extreme floods are an example of:",
+   "options": [
+    "natural disasters increased by climate change",
+    "normal rain",
+    "healthy ecosystems",
+    "cloud formation only"
+   ],
+   "correctIndex": 0,
+   "back": "natural disasters increased by climate change",
+   "explanation": "Disaster.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Coral reefs are sensitive to ocean warming.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Climate change has no effect on agriculture.",
+   "back": "False",
+   "explanation": "It has large effects.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "fillblank",
+   "front": "When organisms move to cooler areas, their geographic ______ shifts.",
+   "back": "range",
+   "explanation": "Term.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one effect of climate change on food security.",
+   "back": "reduced yields and price shocks (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "How does climate change threaten species?",
+   "back": "habitat loss and mismatched timing with food sources.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "flashcard",
+   "front": "What is phenological mismatch?",
+   "back": "timing mismatch between species interactions due to climate change.",
+   "explanation": "",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a risk to coastal regions?",
+   "options": [
+    "desert expansion",
+    "snow falling",
+    "sea level rise and flooding",
+    "fog formation only"
+   ],
+   "correctIndex": 2,
+   "back": "sea level rise and flooding",
+   "explanation": "Coastal.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Heatwaves can harm human health.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why higher temperatures can reduce crop yields.",
+   "back": "heat stress damages photosynthesis and reproduction.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crop type is most sensitive to heat stress?",
+   "options": [
+    "desert shrubs",
+    "cacti",
+    "lichens",
+    "maize at flowering"
+   ],
+   "correctIndex": 3,
+   "back": "maize at flowering",
+   "explanation": "Heat.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changing rainfall can disrupt planting seasons.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one ecosystem service threatened by climate change.",
+   "back": "pollination or water purification (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes increased vector spread due to climate change?",
+   "options": [
+    "fish moving inland",
+    "plants dying",
+    "mosquitoes moving to higher altitudes",
+    "rivers freezing"
+   ],
+   "correctIndex": 2,
+   "back": "mosquitoes moving to higher altitudes",
+   "explanation": "Vectors.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Malaria range may change with warming.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one effect of climate change on forests.",
+   "back": "drought-induced tree death and wildfires (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a consequence of melting glaciers?",
+   "options": [
+    "increased ice in lowlands",
+    "freshwater shortage ended",
+    "river flow changes",
+    "dry soils only"
+   ],
+   "correctIndex": 2,
+   "back": "river flow changes",
+   "explanation": "Glaciers.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Changes in rainfall pattern affect water supplies.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is an extreme weather event?",
+   "back": "unusual severe weather such as drought, flood or storm.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which best describes a tipping point?",
+   "options": [
+    "threshold beyond which change becomes irreversible or rapid",
+    "normal season change",
+    "a small temperature change",
+    "daily rain"
+   ],
+   "correctIndex": 0,
+   "back": "threshold beyond which change becomes irreversible or rapid",
+   "explanation": "Tipping.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Some ecosystems may have tipping points.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe how climate change affects fisheries.",
+   "back": "shifting fish distributions and warming waters reduce catches.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which species group is most affected by ocean warming?",
+   "options": [
+    "coral reefs",
+    "grasses",
+    "lichens",
+    "fungi"
+   ],
+   "correctIndex": 0,
+   "back": "coral reefs",
+   "explanation": "Reefs.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Warmer waters can cause coral bleaching.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Give one human health effect of climate change.",
+   "back": "increased heat-related illness (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a climate-related change in agriculture?",
+   "options": [
+    "no change",
+    "changing soil colour only",
+    "shifting growing seasons",
+    "fixed planting dates"
+   ],
+   "correctIndex": 2,
+   "back": "shifting growing seasons",
+   "explanation": "Seasons.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Adaptation can reduce climate impacts on farmers.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain why biodiversity loss matters to humans.",
+   "back": "ecosystem services like food and water depend on biodiversity.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes a climate-driven invasive species risk?",
+   "options": [
+    "rivers stopping",
+    "local species disappearing from maps",
+    "new species spreading into new regions",
+    "rocks moving"
+   ],
+   "correctIndex": 2,
+   "back": "new species spreading into new regions",
+   "explanation": "Invasives.",
+   "difficulty": "hard"
+  },
+  {
+   "type": "truefalse",
+   "front": "Climate change can increase invasive species spread.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one adaptation for coastal communities.",
+   "back": "building sea walls or mangrove restoration (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which crop is severely affected by drought in Ethiopia?",
+   "options": [
+    "moss",
+    "lichen",
+    "maize or teff (valid)",
+    "cactus"
+   ],
+   "correctIndex": 2,
+   "back": "maize or teff (valid)",
+   "explanation": "Crops.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “desertification”?",
+   "options": [
+    "forest growth",
+    "ice formation",
+    "land degradation into desert-like conditions",
+    "ocean growth"
+   ],
+   "correctIndex": 2,
+   "back": "land degradation into desert-like conditions",
+   "explanation": "Desert.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is an effect of warming on pests?",
+   "options": [
+    "pests lose all habitat",
+    "pests spread into new areas",
+    "pests die out globally",
+    "pests stop breeding"
+   ],
+   "correctIndex": 1,
+   "back": "pests spread into new areas",
+   "explanation": "Pests.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which is a risk from heavier rainfall?",
+   "options": [
+    "desert expansion",
+    "increased flooding and erosion",
+    "fog reduction",
+    "drought only"
+   ],
+   "correctIndex": 1,
+   "back": "increased flooding and erosion",
+   "explanation": "Rain.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Sea level rise threatens low-lying coastal farmland.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Droughts only affect wildlife, not people.",
+   "back": "False",
+   "explanation": "They affect people and food.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Name one effect of climate change on water resources.",
+   "back": "reduced river flow or groundwater depletion (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "shortanswer",
+   "front": "What is a climate refugee?",
+   "back": "a person forced to move due to climate impacts.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “ecosystem service”?",
+   "options": [
+    "a computer program",
+    "a type of rock",
+    "benefit people obtain from ecosystems",
+    "a government law"
+   ],
+   "correctIndex": 2,
+   "back": "benefit people obtain from ecosystems",
+   "explanation": "Services.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Pollinators are an important ecosystem service.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Explain how changing seasons affect migratory birds.",
+   "back": "arrival may mismatch with food peaks.",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “soil erosion” risk under heavy rain?",
+   "options": [
+    "soil salinisation only",
+    "loss of topsoil",
+    "increase of soil depth",
+    "soil hardening"
+   ],
+   "correctIndex": 1,
+   "back": "loss of topsoil",
+   "explanation": "Erosion.",
+   "difficulty": "medium"
+  },
+  {
+   "type": "truefalse",
+   "front": "Warmer nights can reduce crop quality.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "shortanswer",
+   "front": "Describe one way farmers can adapt to drought.",
+   "back": "water harvesting or drought-tolerant crops (valid).",
+   "explanation": "",
+   "difficulty": "medium"
+  },
+  {
+   "type": "mcq",
+   "front": "Which describes “biodiversity loss” as a consequence?",
+   "options": [
+    "fewer species in ecosystems",
+    "no change",
+    "more species everywhere",
+    "stable food webs"
+   ],
+   "correctIndex": 0,
+   "back": "fewer species in ecosystems",
+   "explanation": "Loss.",
+   "difficulty": "easy"
+  },
+  {
+   "type": "truefalse",
+   "front": "Climate change can shift disease distributions.",
+   "back": "True",
+   "explanation": "Yes.",
+   "difficulty": "easy"
+  }
+ ]
+}
