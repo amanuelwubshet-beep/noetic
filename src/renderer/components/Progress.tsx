@@ -1,39 +1,69 @@
 import type { ReactNode } from 'react'
 import { cn } from '../lib/cn'
 
+/**
+ * Full-circle progress: a 360° ring with the percentage inside.
+ * `value` is the filled portion, 0..1.
+ */
 export function ProgressBar({
   value,
   className,
   tone = 'brand',
+  size = 40,
+  stroke = 4,
 }: {
   /** 0..1 */
   value: number
   className?: string
   tone?: 'brand' | 'success' | 'warning' | 'danger'
+  /** Ring diameter in px. */
+  size?: number
+  /** Ring thickness in px. */
+  stroke?: number
 }) {
-  const pct = Math.max(0, Math.min(1, value)) * 100
+  const pct = Math.max(0, Math.min(1, value))
+  const r = (size - stroke) / 2
+  const circumference = 2 * Math.PI * r
   const tones = {
-    brand: 'bg-brand-500',
-    success: 'bg-success',
-    warning: 'bg-warning',
-    danger: 'bg-danger',
+    brand: 'stroke-brand-500',
+    success: 'stroke-success',
+    warning: 'stroke-warning',
+    danger: 'stroke-danger',
   }
 
   return (
     <div
-      className={cn(
-        'h-2 w-full overflow-hidden rounded-full bg-surface dark:bg-surface-dark-raised',
-        className,
-      )}
+      className={cn('relative inline-flex items-center justify-center', className)}
+      style={{ width: size, height: size }}
       role="progressbar"
-      aria-valuenow={Math.round(pct)}
+      aria-valuenow={Math.round(pct * 100)}
       aria-valuemin={0}
       aria-valuemax={100}
     >
-      <div
-        className={cn('h-full rounded-full transition-all duration-500', tones[tone])}
-        style={{ width: `${pct}%` }}
-      />
+      <svg width={size} height={size} className="-rotate-90">
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={r}
+          fill="none"
+          strokeWidth={stroke}
+          className="stroke-surface-raised dark:stroke-surface-dark-raised"
+        />
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={r}
+          fill="none"
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          strokeDasharray={circumference}
+          strokeDashoffset={circumference * (1 - pct)}
+          className={cn('transition-[stroke-dashoffset] duration-500', tones[tone])}
+        />
+      </svg>
+      <span className="absolute text-[10px] font-semibold tabular-nums text-ink dark:text-ink-dark">
+        {Math.round(pct * 100)}%
+      </span>
     </div>
   )
 }

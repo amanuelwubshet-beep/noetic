@@ -155,7 +155,7 @@ export function UnitsPage({
             />
           </div>
           <ProgressBar
-            className="mt-4 h-2"
+            className="mt-4"
             value={deckTally.answered / deckTally.total}
             tone={deckDone ? 'success' : 'brand'}
           />
@@ -259,7 +259,9 @@ function UnitCard({
           </h3>
           {count > 0 && (
             <ProgressBar
-              className="mt-2 h-1.5"
+              className="mt-2"
+              size={28}
+              stroke={3}
               value={t.answered / count}
               tone={done ? 'success' : 'brand'}
             />
