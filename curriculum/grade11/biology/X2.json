@@ -1,0 +1,136 @@
+{
+  "summary": "Photosynthesis converts light energy into chemical energy in chloroplasts. Overall: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂. Light-dependent reactions (thylakoid membranes) split water, produce O₂ and make ATP & NADPH; the Calvin cycle (stroma) fixes CO₂ with RuBisCO to make G3P → glucose, using ATP & NADPH. Chlorophyll a/b and carotenoids absorb light.",
+  "keyPoints": [
+    "6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂.",
+    "Chlorophyll absorbs mainly blue & red light; green reflected.",
+    "Light-dependent reactions: split H₂O, release O₂, make ATP + NADPH.",
+    "Calvin cycle: CO₂ fixation by RuBisCO → G3P; uses ATP + NADPH.",
+    "Thylakoid membranes (light reactions); stroma (Calvin cycle).",
+    "Limiting factors: light intensity, CO₂ concentration, temperature.",
+    "O₂ produced from splitting water, not CO₂."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "Overall equation photosynthesis produces:",
+      "options": [
+        "CO₂ + H₂O",
+        "O₂ + glucose",
+        "O₂ + CO₂",
+        "N₂ + H₂O"
+      ],
+      "correctIndex": 1,
+      "back": "O₂ + glucose",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Oxygen released comes from splitting:",
+      "options": [
+        "CO₂",
+        "water",
+        "glucose",
+        "chlorophyll"
+      ],
+      "correctIndex": 1,
+      "back": "water",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Calvin cycle fixes CO₂ using enzyme:",
+      "options": [
+        "RuBisCO",
+        "hexokinase",
+        "catalase",
+        "amylase"
+      ],
+      "correctIndex": 0,
+      "back": "RuBisCO",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Light-dependent reactions produce:",
+      "options": [
+        "glucose",
+        "ATP + NADPH + O₂",
+        "CO₂",
+        "starch"
+      ],
+      "correctIndex": 1,
+      "back": "ATP + NADPH + O₂",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Chlorophyll absorbs mainly:",
+      "options": [
+        "green",
+        "blue & red light",
+        "infrared",
+        "UV"
+      ],
+      "correctIndex": 1,
+      "back": "blue & red light",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "A limiting factor for photosynthesis:",
+      "options": [
+        "light intensity",
+        "CO₂ conc",
+        "temperature",
+        "all of these"
+      ],
+      "correctIndex": 3,
+      "back": "all of these",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Photosynthesis releases CO₂.",
+      "back": "False",
+      "explanation": "It consumes CO₂ and releases O₂.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "Calvin cycle occurs in the ______.",
+      "back": "stroma",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "Name the two stages of photosynthesis.",
+      "back": "Light-dependent reactions and the light-independent Calvin cycle.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Where do light reactions occur?",
+      "back": "Thylakoid membranes of the chloroplast.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Chloroplast structure",
+      "body": "Thylakoid membranes stacked in grana hold photosystems; stroma surrounds them. Light reactions on thylakoids feed Calvin cycle in stroma."
+    },
+    {
+      "heading": "Carbon fixation",
+      "body": "RuBisCO fixes CO₂ to ribulose bisphosphate (RuBP), forming 3-phosphoglycerate; reduced to G3P; some G3P leaves to form glucose."
+    }
+  ]
+}

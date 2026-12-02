@@ -1,0 +1,129 @@
+{
+  "summary": "Simple harmonic motion (SHM) is oscillation where acceleration is proportional to displacement and opposite in sign: a = −ω²x. Period T and frequency f = 1/T. A mass on a spring has T = 2π√(m/k); a simple pendulum has T = 2π√(L/g) (small angles). Total energy is constant, exchanging kinetic and potential.",
+  "keyPoints": [
+    "SHM: acceleration a = −ω²x; restoring force toward equilibrium.",
+    "Angular frequency ω = 2πf = 2π/T.",
+    "Mass–spring: T = 2π√(m/k).",
+    "Simple pendulum: T = 2π√(L/g) for small angles; independent of mass.",
+    "x = A cos(ωt + φ); amplitude A; max speed at center; zero speed at extremes.",
+    "KE + PE total energy constant; KE max at equilibrium, PE max at extremes.",
+    "Damping reduces amplitude; resonance occurs at natural frequency."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "In SHM, acceleration a =",
+      "options": [
+        "ω²x",
+        "−ω²x",
+        "ωx",
+        "−ωx"
+      ],
+      "correctIndex": 1,
+      "back": "−ω²x",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Period of mass–spring T =",
+      "options": [
+        "2π√(k/m)",
+        "2π√(m/k)",
+        "2πk/m",
+        "√(m/k)"
+      ],
+      "correctIndex": 1,
+      "back": "2π√(m/k)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Simple pendulum period T =",
+      "options": [
+        "2π√(g/L)",
+        "2π√(L/g)",
+        "2π√(m/k)",
+        "√(L/g)"
+      ],
+      "correctIndex": 1,
+      "back": "2π√(L/g)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Pendulum period depends on:",
+      "options": [
+        "mass",
+        "amplitude (large)",
+        "length L",
+        "all of these"
+      ],
+      "correctIndex": 2,
+      "back": "length L",
+      "explanation": "For small angles, independent of mass and amplitude.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Maximum speed occurs at:",
+      "options": [
+        "the extremes",
+        "equilibrium",
+        "between",
+        "rest"
+      ],
+      "correctIndex": 1,
+      "back": "equilibrium",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "In SHM, total energy is constant.",
+      "back": "True",
+      "explanation": "KE + PE constant.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "Pendulum period depends on bob mass.",
+      "back": "False",
+      "explanation": "T = 2π√(L/g) for small angles.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "frequency f = 1 / ______.",
+      "back": "T (period)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "Where is kinetic energy maximum and where is potential energy maximum in SHM?",
+      "back": "KE max at equilibrium (center); PE max at the extremes (max displacement).",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "ω = ?",
+      "back": "ω = 2πf = 2π/T.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Defining SHM",
+      "body": "Restoring force F = −kx (proportional to displacement, toward equilibrium). This gives a = −ω²x and sinusoidal motion x = A cos(ωt + φ)."
+    },
+    {
+      "heading": "Energy",
+      "body": "Total mechanical energy E = ½kA² constant. At equilibrium KE max & PE=0; at extremes KE=0 & PE=½kA²."
+    }
+  ]
+}

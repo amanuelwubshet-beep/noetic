@@ -1,0 +1,129 @@
+{
+  "summary": "Complex numbers extend the real numbers with an imaginary unit i where i² = −1. A complex number z = a + bi has real part a and imaginary part b; it can be added, subtracted, multiplied and divided, drawn on the complex plane, and described by its modulus |z| = √(a² + b²) and conjugate z̄ = a − bi.",
+  "keyPoints": [
+    "i² = −1; complex number z = a + bi (a real, b imaginary).",
+    "Conjugate z̄ = a − bi; z·z̄ = a² + b² is real.",
+    "Modulus |z| = √(a² + b²); |z|² = z·z̄.",
+    "Add/subtract component-wise; multiply by expanding and using i² = −1.",
+    "Division: multiply numerator and denominator by the conjugate.",
+    "Plot z as point (a, b) on the complex plane (real axis, imaginary axis).",
+    "Quadratic equations with negative discriminant have complex roots."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "What is i²?",
+      "options": [
+        "1",
+        "i",
+        "−1",
+        "0"
+      ],
+      "correctIndex": 2,
+      "back": "−1",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "The conjugate of a + bi is:",
+      "options": [
+        "a + bi",
+        "−a + bi",
+        "a − bi",
+        "b + ai"
+      ],
+      "correctIndex": 2,
+      "back": "a − bi",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "|3 + 4i| equals:",
+      "options": [
+        "7",
+        "1",
+        "5",
+        "25"
+      ],
+      "correctIndex": 2,
+      "back": "5",
+      "explanation": "|z| = √(3²+4²)=5.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "(1 + i)(1 − i) equals:",
+      "options": [
+        "0",
+        "2",
+        "1 + i",
+        "2i"
+      ],
+      "correctIndex": 1,
+      "back": "2",
+      "explanation": "1 − i + i − i² = 2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Every real number is also a complex number.",
+      "back": "True",
+      "explanation": "A real number a = a + 0i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "The product z·z̄ is always real.",
+      "back": "True",
+      "explanation": "z·z̄ = a² + b².",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "For z = a + bi, the modulus |z| = ______.",
+      "back": "√(a² + b²)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "How do you divide two complex numbers?",
+      "back": "Multiply numerator and denominator by the conjugate of the denominator, then simplify using i² = −1.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "What is the conjugate used for in division?",
+      "back": "To clear i from the denominator, making it real.",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "mcq",
+      "front": "On the complex plane, the horizontal axis represents:",
+      "options": [
+        "imaginary part",
+        "real part",
+        "modulus",
+        "conjugate"
+      ],
+      "correctIndex": 1,
+      "back": "real part",
+      "explanation": "",
+      "difficulty": "medium"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Why complex numbers",
+      "body": "Some quadratics have no real roots, e.g. x² + 1 = 0. Adjoining i with i² = −1 gives a closed system (the complex numbers) where every non-constant polynomial has a root (Fundamental Theorem of Algebra)."
+    },
+    {
+      "heading": "Forms",
+      "body": "Rectangular form a + bi; modulus-argument (polar) form r(cosθ + i sinθ); exponential form re^(iθ) (Euler). Multiplication in polar form multiplies moduli and adds arguments."
+    }
+  ]
+}

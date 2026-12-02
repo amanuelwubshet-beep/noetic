@@ -1,0 +1,129 @@
+{
+  "summary": "Every mass attracts every other mass. Newton's law: F = G·M·m / r², where G = 6.674×10⁻¹¹ N·m²/kg². The gravitational field g = G·M / r² points toward the mass. At Earth's surface g ≈ 9.8 m/s². Kepler's laws describe orbits; orbital speed v = √(G·M/r) for a circular orbit.",
+  "keyPoints": [
+    "F = G·M·m / r² (attractive; inverse-square).",
+    "G = 6.674 × 10⁻¹¹ N·m²/kg².",
+    "Gravitational field g = G·M / r² (force per unit mass).",
+    "Weight W = m·g; apparent weight changes in free fall.",
+    "g independent of test mass; at Earth's surface ≈ 9.8 m/s².",
+    "Orbital speed v = √(G·M/r); period increases with orbital radius (Kepler's 3rd: T² ∝ r³).",
+    "Kepler: elliptical orbits, equal areas in equal times, T² ∝ a³."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "F = G·M·m/r² means gravity falls off as:",
+      "options": [
+        "1/r",
+        "1/r²",
+        "1/r³",
+        "constant"
+      ],
+      "correctIndex": 1,
+      "back": "1/r² (inverse square)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Gravitational field g =",
+      "options": [
+        "G·M/r",
+        "G·M/r²",
+        "G·m/r²",
+        "G·M·m/r²"
+      ],
+      "correctIndex": 1,
+      "back": "G·M/r²",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "At Earth's surface, g ≈",
+      "options": [
+        "1.6",
+        "9.8",
+        "100",
+        "6.67"
+      ],
+      "correctIndex": 1,
+      "back": "9.8 m/s²",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "If distance doubles, force becomes:",
+      "options": [
+        "½",
+        "¼",
+        "2×",
+        "4×"
+      ],
+      "correctIndex": 1,
+      "back": "¼",
+      "explanation": "1/r².",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Orbital speed v =",
+      "options": [
+        "√(G·M·r)",
+        "√(G·M/r)",
+        "G·M/r²",
+        "√(G/r)"
+      ],
+      "correctIndex": 1,
+      "back": "√(G·M/r)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Gravity acts only on Earth.",
+      "back": "False",
+      "explanation": "Universal — every mass attracts every other.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "Weight W = m·g.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "Kepler's 3rd law: T² ∝ ______.",
+      "back": "a³ (orbital radius cubed)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "State Newton's law of universal gravitation.",
+      "back": "F = G·M·m / r²; every mass attracts every other mass, force ∝ product of masses, inverse-square in separation.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Value of G?",
+      "back": "6.674 × 10⁻¹¹ N·m²/kg².",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Weight vs mass",
+      "body": "Mass is intrinsic; weight W = m·g is the gravitational force. In free fall apparent weight is zero; g itself is independent of the test mass."
+    },
+    {
+      "heading": "Orbits",
+      "body": "Circular orbit: gravity provides centripetal force G·M·m/r² = m·v²/r → v = √(G·M/r). Kepler generalizes to ellipses with T² ∝ a³."
+    }
+  ]
+}

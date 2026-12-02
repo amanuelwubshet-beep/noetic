@@ -1112,5 +1112,6 @@ const refraction: Scene<RefractState> = {
 }
 
 import { HISTORY_SCENES } from './history'
+import { EXTRA_SCENES } from './scenes-extra'
 
-export const SCENES: Scene<any>[] = [buoyancy, viscosity, pendulum, projectile, reactions, waves, electricField, gas, orbit, refraction, ...HISTORY_SCENES]
+export const SCENES: Scene<any>[] = [buoyancy, viscosity, pendulum, projectile, reactions, waves, electricField, gas, orbit, refraction, ...HISTORY_SCENES, ...EXTRA_SCENES]

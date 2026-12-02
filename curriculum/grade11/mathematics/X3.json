@@ -1,0 +1,142 @@
+{
+  "summary": "Measures of central tendency say where data clusters; measures of dispersion say how spread out it is. Range = max − min; quartiles split ordered data; interquartile range IQR = Q3 − Q1; variance is the mean squared deviation from the mean; standard deviation σ = √variance. Box plots show the five-number summary.",
+  "keyPoints": [
+    "Range = largest − smallest.",
+    "Quartiles Q1, Q2 (=median), Q3; IQR = Q3 − Q1.",
+    "Five-number summary: min, Q1, median, Q3, max; box-and-whisker plot.",
+    "Deviation from mean; variance = average of squared deviations (population σ²; sample s² divides by n−1).",
+    "Standard deviation = square root of variance; same units as data.",
+    "Outliers: values beyond Q1 − 1.5·IQR or Q3 + 1.5·IQR."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "Range is:",
+      "options": [
+        "max − min",
+        "max + min",
+        "median",
+        "mean"
+      ],
+      "correctIndex": 0,
+      "back": "max − min",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "IQR =",
+      "options": [
+        "Q3 − Q1",
+        "Q1 − Q3",
+        "Q3 + Q1",
+        "Q2"
+      ],
+      "correctIndex": 0,
+      "back": "Q3 − Q1",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Variance is the average of:",
+      "options": [
+        "raw values",
+        "deviations",
+        "squared deviations",
+        "absolute deviations"
+      ],
+      "correctIndex": 2,
+      "back": "squared deviations",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Standard deviation is:",
+      "options": [
+        "variance²",
+        "√variance",
+        "variance + mean",
+        "1/variance"
+      ],
+      "correctIndex": 1,
+      "back": "√variance",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "An outlier rule:",
+      "options": [
+        "beyond Q1−1.5·IQR or Q3+1.5·IQR",
+        "always the max",
+        "mean value",
+        "negative values"
+      ],
+      "correctIndex": 0,
+      "back": "beyond Q1−1.5·IQR or Q3+1.5·IQR",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Q2 (second quartile) equals the:",
+      "options": [
+        "mean",
+        "mode",
+        "median",
+        "range"
+      ],
+      "correctIndex": 2,
+      "back": "median",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Larger standard deviation means more spread.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "Range uses only the two extreme values.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "The middle 50% of ordered data lies between Q1 and ______.",
+      "back": "Q3",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "Name the five numbers in a five-number summary.",
+      "back": "Minimum, Q1, median (Q2), Q3, maximum.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Why square deviations in variance?",
+      "back": "So positive and negative deviations don't cancel; variance is average squared deviation.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Central tendency vs spread",
+      "body": "Mean/median/mode describe center; range, IQR, variance and standard deviation describe spread. Both are needed for a full picture."
+    },
+    {
+      "heading": "Population vs sample",
+      "body": "Population variance divides by N; sample variance divides by n−1 (Bessel's correction) to reduce bias when estimating from a sample."
+    }
+  ]
+}

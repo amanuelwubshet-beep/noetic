@@ -1,0 +1,129 @@
+{
+  "summary": "Cells are the basic unit of life. Prokaryotes (bacteria, archaea) lack a membrane-bound nucleus; eukaryotes (plants, animals, fungi, protists) have a nucleus and membrane-bound organelles. Key eukaryotic parts: nucleus (DNA), mitochondria (ATP), ribosomes (protein synthesis), ER (synthesis/transport), Golgi (processing/sorting), lysosomes (digestion), cell membrane (regulates transport); plant cells add cell wall, chloroplasts, vacuole.",
+  "keyPoints": [
+    "All cells: cell membrane, cytoplasm, genetic material, ribosomes.",
+    "Prokaryote: no membrane-bound nucleus; smaller; circular DNA.",
+    "Eukaryote: membrane-bound nucleus + organelles.",
+    "Nucleus holds DNA; mitochondria make ATP; ribosomes make proteins.",
+    "Rough ER + Golgi process & transport; lysosomes digest.",
+    "Plant cells: cell wall, chloroplasts (photosynthesis), large central vacuole.",
+    "Membrane structure: phospholipid bilayer; selective transport."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "Prokaryotic cells lack:",
+      "options": [
+        "a cell membrane",
+        "ribosomes",
+        "a membrane-bound nucleus",
+        "DNA"
+      ],
+      "correctIndex": 2,
+      "back": "a membrane-bound nucleus",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "ATP is produced in:",
+      "options": [
+        "nucleus",
+        "mitochondria",
+        "ribosomes",
+        "Golgi"
+      ],
+      "correctIndex": 1,
+      "back": "mitochondria",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Proteins are synthesized by:",
+      "options": [
+        "ribosomes",
+        "mitochondria",
+        "lysosomes",
+        "vacuole"
+      ],
+      "correctIndex": 0,
+      "back": "ribosomes",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Golgi apparatus:",
+      "options": [
+        "digests waste",
+        "processes & sorts proteins",
+        "makes ATP",
+        "stores water"
+      ],
+      "correctIndex": 1,
+      "back": "processes & sorts proteins",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Plant cells have ______ which animal cells lack.",
+      "options": [
+        "lysosomes",
+        "cell wall & chloroplasts",
+        "nucleus",
+        "ribosomes"
+      ],
+      "correctIndex": 1,
+      "back": "cell wall & chloroplasts",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Prokaryotes have membrane-bound organelles.",
+      "back": "False",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "Cell membrane controls what enters and leaves.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "The powerhouse of the cell making ATP is the ______.",
+      "back": "mitochondrion",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "Name one difference between plant and animal cells.",
+      "back": "Plant cells have a cell wall, chloroplasts, and a large central vacuole; animal cells generally do not.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Cell membrane structure?",
+      "back": "Phospholipid bilayer with embedded proteins; selective transport.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Cell theory",
+      "body": "All organisms are made of cells; cells are the basic unit of life; cells arise from pre-existing cells."
+    },
+    {
+      "heading": "Compartmentalization",
+      "body": "Membrane-bound organelles create specialized environments, raising efficiency of reactions."
+    }
+  ]
+}

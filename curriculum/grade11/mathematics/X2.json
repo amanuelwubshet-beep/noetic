@@ -1,0 +1,142 @@
+{
+  "summary": "A sequence is an ordered list a₁, a₂, a₃, …. An arithmetic sequence has constant difference d (aₙ = a₁ + (n−1)d); a geometric sequence has constant ratio r (aₙ = a₁·r^(n−1)). A series is the sum of a sequence's terms; finite sums have formulas, and an infinite geometric series converges when |r| < 1 to a₁/(1 − r).",
+  "keyPoints": [
+    "Sequence: ordered list; series: sum of terms.",
+    "Arithmetic: common difference d; aₙ = a₁ + (n−1)d; sum Sₙ = n/2·(2a₁ + (n−1)d) = n/2·(a₁ + aₙ).",
+    "Geometric: common ratio r; aₙ = a₁·r^(n−1); sum Sₙ = a₁(rⁿ − 1)/(r − 1).",
+    "Infinite geometric series converges iff |r| < 1; sum = a₁/(1 − r).",
+    "Recursive definitions give aₙ in terms of earlier terms.",
+    "Sigma notation Σ expresses a sum compactly."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "An arithmetic sequence has:",
+      "options": [
+        "constant ratio",
+        "constant difference",
+        "alternating signs",
+        "random order"
+      ],
+      "correctIndex": 1,
+      "back": "constant difference",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "aₙ for arithmetic sequence (a₁=3, d=4):",
+      "options": [
+        "3n",
+        "4n−1",
+        "4n+3",
+        "n+3"
+      ],
+      "correctIndex": 1,
+      "back": "4n − 1",
+      "explanation": "3 + (n−1)·4 = 4n − 1.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "A geometric sequence has:",
+      "options": [
+        "constant difference",
+        "constant ratio",
+        "constant sum",
+        "decreasing d"
+      ],
+      "correctIndex": 1,
+      "back": "constant ratio",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "aₙ for geometric sequence (a₁=2, r=3):",
+      "options": [
+        "2n",
+        "3n",
+        "2·3^(n−1)",
+        "2+3n"
+      ],
+      "correctIndex": 2,
+      "back": "2·3^(n−1)",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Infinite geometric series a₁/(1−r) requires:",
+      "options": [
+        "r > 1",
+        "r = 1",
+        "|r| < 1",
+        "|r| > 1"
+      ],
+      "correctIndex": 2,
+      "back": "|r| < 1",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Sum 1 + 1/2 + 1/4 + 1/8 + … =",
+      "options": [
+        "2",
+        "1",
+        "∞",
+        "1/2"
+      ],
+      "correctIndex": 0,
+      "back": "2",
+      "explanation": "a₁/(1−r)=1/(1−1/2)=2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "A series is the sum of the terms of a sequence.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "An infinite geometric series always converges.",
+      "back": "False",
+      "explanation": "Only when |r| < 1.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "Common difference in an arithmetic sequence is usually written ______.",
+      "back": "d",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "State the formula for the sum of the first n terms of an arithmetic sequence.",
+      "back": "Sₙ = n/2·(2a₁ + (n−1)d) = n/2·(a₁ + aₙ).",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Convergence rule for infinite geometric series?",
+      "back": "Converges iff |r| < 1; sum = a₁/(1 − r).",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Arithmetic vs geometric",
+      "body": "Arithmetic sequences grow by addition (linear); geometric sequences grow by multiplication (exponential). Both can be defined explicitly or recursively."
+    },
+    {
+      "heading": "Convergence",
+      "body": "An infinite series converges when its partial sums approach a finite limit. Geometric series are the classic test case: converges iff |r| < 1."
+    }
+  ]
+}

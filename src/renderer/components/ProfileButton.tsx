@@ -33,9 +33,9 @@ function AvatarEditor({ value, onClose, onSave }: { value: Avatar; onClose: () =
   const [image, setImage] = useState<string | undefined>(value.image)
   const [photoError, setPhotoError] = useState('')
   return (
-    <div className="fixed inset-0 z-50 flex items-end bg-black/60" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex items-end bg-black/60 lg:items-stretch lg:justify-end" onClick={onClose}>
       <div
-        className="w-full rounded-t-[30px] bg-[#1c1c22] p-5 pb-[calc(env(safe-area-inset-bottom,0px)+24px)]"
+        className="w-full rounded-t-[30px] bg-[#1c1c22] p-5 pb-[calc(env(safe-area-inset-bottom,0px)+24px)] lg:h-full lg:max-w-sm lg:overflow-y-auto lg:rounded-none lg:rounded-l-[30px] lg:border-l lg:border-white/10 lg:pb-5"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mb-4 flex items-center justify-between">

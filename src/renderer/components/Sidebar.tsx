@@ -33,7 +33,11 @@ export function Sidebar({
     return () => window.removeEventListener('noetic-avatar-change', update)
   }, [])
   return (
-    <aside className="flex h-full shrink-0 items-center justify-center py-5 pl-4 pr-2">
+    // Auto-hide sidebar: hidden off the left edge; slides in when the cursor reaches the side.
+    <div className="group fixed inset-y-0 left-0 z-50 flex h-full">
+      {/* hover trigger strip along the left edge */}
+      <div className="h-full w-3 shrink-0" aria-hidden="true" />
+      <aside className="flex h-full shrink-0 -translate-x-[calc(100%-12px)] items-center justify-center py-5 pl-4 pr-2 transition-transform duration-200 ease-out group-hover:translate-x-0">
       <nav
         aria-label="Main"
         className="flex h-full max-h-[760px] w-[72px] flex-col items-center gap-2 rounded-[36px] bg-[#0d0d0d] px-2 py-4 shadow-[0_10px_40px_rgba(0,0,0,0.6)] ring-1 ring-white/5"
@@ -76,6 +80,7 @@ export function Sidebar({
           )
         })}
       </nav>
-    </aside>
+      </aside>
+    </div>
   )
 }

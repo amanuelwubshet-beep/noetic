@@ -1,0 +1,129 @@
+{
+  "summary": "A wave transfers energy without transferring matter. Transverse waves oscillate perpendicular to travel; longitudinal waves oscillate parallel. Key quantities: amplitude A, wavelength λ, frequency f, period T, wave speed v. v = f·λ. Frequency is set by the source; speed depends on the medium.",
+  "keyPoints": [
+    "Transverse: oscillation ⊥ propagation (e.g. string, light).",
+    "Longitudinal: oscillation ∥ propagation (e.g. sound).",
+    "Amplitude = max displacement; period T = time for one cycle; frequency f = 1/T.",
+    "Wavelength λ = distance for one full cycle.",
+    "Wave speed v = f·λ = λ/T.",
+    "Frequency set by source; speed set by medium.",
+    "Waves transfer energy, not matter."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "Transverse waves oscillate:",
+      "options": [
+        "parallel to travel",
+        "perpendicular to travel",
+        "not at all",
+        "randomly"
+      ],
+      "correctIndex": 1,
+      "back": "perpendicular to travel",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Longitudinal waves oscillate:",
+      "options": [
+        "parallel to travel",
+        "perpendicular to travel",
+        "not at all",
+        "upward"
+      ],
+      "correctIndex": 0,
+      "back": "parallel to travel",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Sound is a ______ wave.",
+      "options": [
+        "transverse",
+        "longitudinal",
+        "electromagnetic",
+        "standing"
+      ],
+      "correctIndex": 1,
+      "back": "longitudinal",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "v = f·λ gives wave speed from:",
+      "options": [
+        "amplitude·period",
+        "frequency·wavelength",
+        "mass·length",
+        "energy·time"
+      ],
+      "correctIndex": 1,
+      "back": "frequency·wavelength",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "f =",
+      "options": [
+        "T",
+        "1/T",
+        "λ·v",
+        "A"
+      ],
+      "correctIndex": 1,
+      "back": "1/T",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "A wave transfers matter across a distance.",
+      "back": "False",
+      "explanation": "A wave transfers energy, not matter.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "Frequency is set by the source.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "Wavelength λ is the distance for one full ______.",
+      "back": "cycle",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "If frequency doubles and speed stays the same, what happens to wavelength?",
+      "back": "Wavelength halves (v = fλ, v constant).",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Wave speed formula?",
+      "back": "v = f·λ.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Wave types",
+      "body": "Mechanical waves need a medium (sound, water, seismic); electromagnetic waves (light) do not. Superposition, reflection, refraction, diffraction and interference follow."
+    },
+    {
+      "heading": "Standing waves",
+      "body": "Superposition of two identical waves traveling opposite directions creates nodes (no motion) and antinodes; fundamental frequency and harmonics on strings/pipes."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "summary": "Le Châtelier's principle: if a system at equilibrium is disturbed, it shifts to counteract the change. Adding/removing a reactant or product shifts toward the opposite side; increasing pressure shifts toward fewer gas moles; increasing temperature favors the endothermic direction; a catalyst speeds both ways but does NOT change K. The equilibrium constant K depends only on temperature.",
+  "keyPoints": [
+    "Equilibrium: forward rate = reverse rate; concentrations constant.",
+    "Add reactant → shift right; add product → shift left; remove product → shift right.",
+    "Increase pressure (decrease volume) → shift toward fewer gas moles; pure solids/liquids unaffected.",
+    "Increase temperature → shift endothermic way; exothermic equilibrium shifts left on heating; K changes with T.",
+    "Catalyst speeds both directions equally; reaches equilibrium faster; K unchanged.",
+    "K = [products]^coeff / [reactants]^coeff (omit pure solids/liquids)."
+  ],
+  "questions": [
+    {
+      "type": "mcq",
+      "front": "Adding a reactant at equilibrium shifts:",
+      "options": [
+        "left",
+        "right",
+        "no shift",
+        "equilibrium constant changes permanently"
+      ],
+      "correctIndex": 1,
+      "back": "right",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Removing a product shifts:",
+      "options": [
+        "left",
+        "right",
+        "no shift",
+        "stops reaction"
+      ],
+      "correctIndex": 1,
+      "back": "right",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Increasing pressure shifts toward:",
+      "options": [
+        "more gas moles",
+        "fewer gas moles",
+        "no change",
+        "solids"
+      ],
+      "correctIndex": 1,
+      "back": "fewer gas moles",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "Increasing temperature favors:",
+      "options": [
+        "exothermic direction",
+        "endothermic direction",
+        "no effect",
+        "catalyzed"
+      ],
+      "correctIndex": 1,
+      "back": "endothermic direction",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "mcq",
+      "front": "A catalyst changes:",
+      "options": [
+        "K",
+        "equilibrium position",
+        "reaction speed",
+        "final concentrations permanently"
+      ],
+      "correctIndex": 2,
+      "back": "reaction speed",
+      "explanation": "Catalyst doesn't change K or equilibrium composition, only rate.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "front": "Equilibrium constant K depends only on temperature.",
+      "back": "True",
+      "explanation": "",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "front": "A catalyst shifts equilibrium composition.",
+      "back": "False",
+      "explanation": "Only speeds attainment of equilibrium.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fillblank",
+      "front": "K = [products]^coeff / ______.",
+      "back": "[reactants]^coeff",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "shortanswer",
+      "front": "State Le Châtelier's principle.",
+      "back": "A system at equilibrium disturbed by a change shifts to counteract that change.",
+      "explanation": "",
+      "difficulty": "medium"
+    },
+    {
+      "type": "flashcard",
+      "front": "Does pressure affect a reaction with equal gas moles on both sides?",
+      "back": "No shift for total pressure change if equal gas moles; only concentration changes of species matter.",
+      "explanation": "",
+      "difficulty": "easy"
+    }
+  ],
+  "details": [
+    {
+      "heading": "Disturbances",
+      "body": "Stress types: concentration, pressure/volume, temperature, added inert gas (no effect at constant volume), catalyst. The system re-establishes equilibrium; K unchanged except by temperature."
+    },
+    {
+      "heading": "K vs Q",
+      "body": "Reaction quotient Q compared to K predicts shift direction: Q < K → forward; Q > K → reverse; Q = K → equilibrium."
+    }
+  ]
+}
