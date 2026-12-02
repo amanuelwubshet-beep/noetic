@@ -27,10 +27,12 @@
     "test:opencode": "node scripts/build-test.mjs && electron scripts/test-opencode.mjs",
     "seed": "node scripts/build-test.mjs && electron scripts/seed-deck.mjs",
     "shot": "npm run build && electron scripts/shot.mjs",
-    "package:linux": "npm run build && electron-builder --linux AppImage && node scripts/build-deb.mjs",
-    "package:linux:dir": "npm run build && electron-builder --linux --dir && node scripts/build-deb.mjs",
-    "package:win": "npm run build && electron-builder --win",
-    "package:all": "npm run build && electron-builder --linux AppImage --win && node scripts/build-deb.mjs"
+    "package:linux": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --linux AppImage && node scripts/build-deb.mjs",
+    "package:linux:dir": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --linux --dir && node scripts/build-deb.mjs",
+    "package:win": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --win",
+    "package:all": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --linux AppImage --win && node scripts/build-deb.mjs",
+    "setup:linux": "bash scripts/setup/setup-linux.sh",
+    "setup:win": "powershell -ExecutionPolicy Bypass -File scripts/setup/setup-windows.ps1"
   },
   "dependencies": {
     "archiver": "^7.0.1",
@@ -98,7 +100,11 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Noetic"
+      "shortcutName": "Noetic",
+      "include": "build/installer.nsh",
+      "installerSidebar": "build/installerSidebar.bmp",
+      "uninstallerSidebar": "build/uninstallerSidebar.bmp",
+      "installerHeader": "build/installerHeader.bmp"
     },
     "linux": {
       "target": [
