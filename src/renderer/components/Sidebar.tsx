@@ -40,7 +40,7 @@ export function Sidebar({
       <aside className="flex h-full shrink-0 -translate-x-[calc(100%-12px)] items-center justify-center py-5 pl-4 pr-2 transition-transform duration-200 ease-out group-hover:translate-x-0">
       <nav
         aria-label="Main"
-        className="flex h-full max-h-[760px] w-[72px] flex-col items-center gap-2 rounded-[36px] bg-[#0d0d0d] px-2 py-4 shadow-[0_10px_40px_rgba(0,0,0,0.6)] ring-1 ring-white/5"
+        className="flex h-full max-h-[760px] w-[72px] flex-col items-center gap-2 rounded-2xl bg-[#0d0d0d] px-2 py-4 shadow-[0_10px_40px_rgba(0,0,0,0.6)] ring-1 ring-white/5"
       >
         <div
           className="mb-2 grid h-11 w-11 place-items-center overflow-hidden rounded-full bg-cover bg-center text-[15px] font-black text-[#0a0a0a]"
