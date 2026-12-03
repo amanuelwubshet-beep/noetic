@@ -135,7 +135,7 @@ function Viewer({ deck, startPage, onClose }: { deck: Deck; startPage: number; o
   return (
     <div className="flex h-full min-h-0 flex-col gap-4 px-6 py-6">
       <div className="flex flex-wrap items-center gap-3">
-        <Button variant="ghost" size="sm" className="shrink-0" onClick={onClose} icon={<ChevronLeft className="h-4 w-4" />}>
+        <Button variant="ghost" size="sm" className="ml-[50px] shrink-0" onClick={onClose} icon={<ChevronLeft className="h-4 w-4" />}>
           Books
         </Button>
         <h1 className="min-w-0 flex-1 truncate text-base font-semibold text-ink dark:text-ink-dark">
