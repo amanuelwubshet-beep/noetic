@@ -161,12 +161,12 @@ function Viewer({ deck, startPage, onClose }: { deck: Deck; startPage: number; o
           <Button variant="outline" size="sm" onClick={() => setZoom((z) => Math.max(0.6, +(z - 0.2).toFixed(2)))} icon={<ZoomOut className="h-4 w-4" />} />
           <Button variant="outline" size="sm" onClick={() => setZoom((z) => Math.min(2.5, +(z + 0.2).toFixed(2)))} icon={<ZoomIn className="h-4 w-4" />} />
         </div>
-        <div className="flex shrink-0 items-center gap-2">
-          <Button variant="outline" size="sm" aria-label="Previous page" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page <= 1} icon={<ChevronLeft className="h-4 w-4" />} />
-          <span className="min-w-[7rem] text-center text-sm text-ink-muted dark:text-ink-dark-muted">
+        <div className="flex shrink-0 items-center gap-3">
+          <Button variant="outline" size="sm" className="shrink-0" aria-label="Previous page" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page <= 1} icon={<ChevronLeft className="h-4 w-4" />} />
+          <span className="min-w-[7rem] shrink-0 text-center text-sm text-ink-muted dark:text-ink-dark-muted">
             Page {page}{numPages ? ` of ${numPages}` : ''}
           </span>
-          <Button variant="outline" size="sm" aria-label="Next page" onClick={() => setPage((p) => Math.min(numPages || p, p + 1))} disabled={!numPages || page >= numPages} icon={<ChevronRight className="h-4 w-4" />} />
+          <Button variant="outline" size="sm" className="shrink-0" aria-label="Next page" onClick={() => setPage((p) => Math.min(numPages || p, p + 1))} disabled={!numPages || page >= numPages} icon={<ChevronRight className="h-4 w-4" />} />
         </div>
       </div>
 
