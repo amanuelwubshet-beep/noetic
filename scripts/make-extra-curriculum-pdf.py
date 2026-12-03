@@ -61,12 +61,12 @@ SMALL = style('SM', fontSize=9.5, leading=13, spaceAfter=2, textColor=colors.Hex
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=20*mm, rightMargin=20*mm,
                         topMargin=18*mm, bottomMargin=18*mm,
-                        title='Extra curriculum', author='Noetic')
+                        title='extra carriculum', author='Noetic')
 
 story = []
 story.append(Paragraph('Noetic', SMALL))
 story.append(Spacer(1, 4))
-story.append(Paragraph('Extra curriculum', TITLE))
+story.append(Paragraph('extra carriculum', TITLE))
 story.append(Paragraph(
     'Ten supplementary curriculum concepts across Mathematics, Physics, Chemistry and Biology '
     '(Grade 11). These concepts are supplementary extensions beyond the core textbook topics.',
@@ -90,8 +90,8 @@ t.setStyle(TableStyle([
 story.append(t)
 story.append(PageBreak())
 
-# ------------------------- Extra curriculum section -------------------------
-story.append(Paragraph('Extra curriculum', SECTION))
+# ------------------------- extra carriculum section -------------------------
+story.append(Paragraph('extra carriculum', SECTION))
 story.append(Paragraph(
     'Supplementary concepts — not part of the core textbook pagination; page references are marked 0 in the app.',
     SMALL))

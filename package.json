@@ -32,7 +32,8 @@
     "package:win": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --win",
     "package:all": "npm run build && node scripts/patch-electron-builder.mjs && electron-builder --linux AppImage --win && node scripts/build-deb.mjs",
     "setup:linux": "bash scripts/setup/setup-linux.sh",
-    "setup:win": "powershell -ExecutionPolicy Bypass -File scripts/setup/setup-windows.ps1"
+    "setup:win": "powershell -ExecutionPolicy Bypass -File scripts/setup/setup-windows.ps1",
+    "setup": "node scripts/setup/setup.mjs"
   },
   "dependencies": {
     "archiver": "^7.0.1",

@@ -135,13 +135,15 @@ function Viewer({ deck, startPage, onClose }: { deck: Deck; startPage: number; o
   return (
     <div className="flex h-full min-h-0 flex-col gap-4 px-6 py-6">
       <div className="flex flex-wrap items-center gap-3">
-        <Button variant="ghost" size="sm" onClick={onClose} icon={<ChevronLeft className="h-4 w-4" />}>
+        <Button variant="ghost" size="sm" className="shrink-0" onClick={onClose} icon={<ChevronLeft className="h-4 w-4" />}>
           Books
         </Button>
         <h1 className="min-w-0 flex-1 truncate text-base font-semibold text-ink dark:text-ink-dark">
           {deck.title}
         </h1>
-        <div className="flex items-center gap-1 rounded-xl bg-surface-raised p-1 dark:bg-surface-dark-raised">
+      </div>
+      <div className="flex flex-wrap items-center justify-end gap-3">
+        <div className="flex shrink-0 items-center gap-1 rounded-xl bg-surface-raised p-1 dark:bg-surface-dark-raised">
           {(['notes', 'pdf'] as const).map((v) => (
             <button
               key={v}
@@ -155,14 +157,16 @@ function Viewer({ deck, startPage, onClose }: { deck: Deck; startPage: number; o
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <Button variant="outline" size="sm" onClick={() => setZoom((z) => Math.max(0.6, +(z - 0.2).toFixed(2)))} icon={<ZoomOut className="h-4 w-4" />} />
           <Button variant="outline" size="sm" onClick={() => setZoom((z) => Math.min(2.5, +(z + 0.2).toFixed(2)))} icon={<ZoomIn className="h-4 w-4" />} />
-          <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page <= 1} icon={<ChevronLeft className="h-4 w-4" />} />
+        </div>
+        <div className="flex shrink-0 items-center gap-2">
+          <Button variant="outline" size="sm" aria-label="Previous page" onClick={() => setPage((p) => Math.max(1, p - 1))} disabled={page <= 1} icon={<ChevronLeft className="h-4 w-4" />} />
           <span className="min-w-[7rem] text-center text-sm text-ink-muted dark:text-ink-dark-muted">
             Page {page}{numPages ? ` of ${numPages}` : ''}
           </span>
-          <Button variant="outline" size="sm" onClick={() => setPage((p) => Math.min(numPages || p, p + 1))} disabled={!numPages || page >= numPages} icon={<ChevronRight className="h-4 w-4" />} />
+          <Button variant="outline" size="sm" aria-label="Next page" onClick={() => setPage((p) => Math.min(numPages || p, p + 1))} disabled={!numPages || page >= numPages} icon={<ChevronRight className="h-4 w-4" />} />
         </div>
       </div>
 

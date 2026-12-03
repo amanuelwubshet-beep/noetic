@@ -29,17 +29,17 @@ desktop app for Linux and Windows — no browser, no server, works offline.
 
 ### Linux
 
-Download the `.AppImage`:
+Download the `.AppImage` — no installation, no setup:
 
 ```bash
-chmod +x Amex_Education-1.0.0.AppImage
-./Amex_Education-1.0.0.AppImage
+chmod +x Noetic-1.0.0.AppImage
+./Noetic-1.0.0.AppImage
 ```
 
 Or the `.deb`:
 
 ```bash
-sudo apt install ./amex-education_1.0.0_amd64.deb
+sudo apt install ./noetic_1.0.0_amd64.deb
 ```
 
 ### Windows
@@ -71,20 +71,34 @@ Sizing guide, roughly:
 
 **3. Import PDF**, drag your textbook in, set cards per section, and generate.
 
+## Installing is one step
+
+You don't need to build anything: download the prebuilt installer for your OS
+(above) and run it. On Windows, `Noetic Setup 1.0.0.exe` is a guided wizard —
+no administrator rights required; on Linux, the AppImage runs directly. If you
+*are* building from source, `npm run setup` does everything (deps → build →
+package) in one command. See `scripts/setup/`.
+
 ## Building from source
 
 ```bash
+npm run setup      # one command: npm ci + build + package installer for this OS
+# or step by step:
 npm install
 npm start          # build and launch
 npm run dev        # hot-reload development
 npm test           # PDF parser + card validation tests
 npm run typecheck  # TypeScript
-npm run package:linux
-npm run package:win
+npm run package:linux   # AppImage + .deb
+npm run package:win     # NSIS .exe + portable
 npm run package:all
 ```
 
-Builds land in `release/`.
+Builds land in `release/`. No native modules and no Wine are required for a
+native-platform build; `npm run setup` applies a small electron-builder patch
+(`scripts/patch-electron-builder.mjs`) automatically. Platform-specific setup
+scripts are also in `scripts/setup/` (`setup-linux.sh`, `setup-windows.ps1`,
+`setup-windows.bat`, `setup.mjs`).
 
 ### Project layout
 
