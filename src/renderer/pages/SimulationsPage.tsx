@@ -1,22 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Copy, Download, Pause, Pencil, Play, Plus, RotateCcw, Trash2, Upload } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Pause, Play, RotateCcw } from 'lucide-react'
 import { cn } from '../lib/cn'
-import { SCENES, type Control, type Params, type Scene } from '../sim/scenes'
+import { SCENES, type Params, type Scene } from '../sim/scenes'
 import { View3D, build3d, SUPPORTS_3D } from '../sim/view3d'
 import { Select } from '../components/Select'
-import { Button } from '../components/Button'
-import { CustomScenarioBuilder } from '../components/CustomScenarioBuilder'
-import {
-  CUSTOM_ID_PREFIX,
-  exportCustomScene,
-  isCustomSceneId,
-  loadCustomScenes,
-  newCustomScene,
-  parseCustomScene,
-  saveCustomScenes,
-  sceneFromCustom,
-  type CustomSceneDef,
-} from '../sim/custom-scenes'
 
 const W = 640
 const H = 380
@@ -35,16 +22,8 @@ function paramsOf(scene: Scene<unknown>): Params {
 
 /** Physics simulations: pick a scene, change its inputs, watch it run, read the numbers. */
 export function SimulationsPage() {
-  // Custom scenarios (user-authored, saved locally) sit alongside built-in scenes.
-  const [customScenes, setCustomScenes] = useState<CustomSceneDef[]>(() => loadCustomScenes())
-  const customAsScenes = useMemo(() => customScenes.map(sceneFromCustom), [customScenes])
-  const allScenes = useMemo(() => [...SCENES, ...customAsScenes], [customAsScenes])
-
-  const [selectedId, setSelectedId] = useState<string>(SCENES[0].id)
-  const baseScene = (allScenes.find((s) => s.id === selectedId) ?? allScenes[0]) as Scene<unknown>
-  // Per-scene customizations the user makes to built-in scenes' controls.
-  const [overrides, setOverrides] = useState<Overrides>(() => loadOverrides())
-  const scene = useMemo(() => applyOverrides(baseScene, overrides), [baseScene, overrides])
+  const [index, setIndex] = useState(0)
+  const scene = SCENES[index] as Scene<unknown>
   const [params, setParams] = useState<Params>(() => paramsOf(scene))
   const [playing, setPlaying] = useState(true)
   const [speed, setSpeed] = useState(1)
@@ -131,78 +110,9 @@ export function SimulationsPage() {
   const sim = simRef.current
   const readouts = sim ? sim.scene.readouts(sim.state, sim.params) : []
 
-  function chooseScene(id: string) {
-    setSelectedId(id)
-    const next = allScenes.find((s) => s.id === id)
-    if (next) setParams(paramsOf(next as Scene<unknown>))
-  }
-
-  /* ------------------------- custom scenario editing -------------------- */
-
-  const [builderOpen, setBuilderOpen] = useState(false)
-  const [editingId, setEditingId] = useState<string | null>(null)
-  const [importError, setImportError] = useState<string | null>(null)
-  const editing = editingId ? (customScenes.find((c) => c.id === editingId) ?? null) : null
-  const selectedCustom = customScenes.find((c) => c.id === scene.id) ?? null
-
-  function persistCustom(next: CustomSceneDef[]) {
-    setCustomScenes(next)
-    saveCustomScenes(next)
-  }
-
-  function openNew() {
-    setEditingId(null)
-    setBuilderOpen(true)
-  }
-
-  function saveCustomScene(def: CustomSceneDef) {
-    const exists = customScenes.some((c) => c.id === def.id)
-    const next = exists ? customScenes.map((c) => (c.id === def.id ? def : c)) : [...customScenes, def]
-    persistCustom(next)
-    const built = sceneFromCustom(def)
-    setSelectedId(def.id)
-    setParams(paramsOf(built as Scene<unknown>))
-    setRestarts((n) => n + 1)
-    setBuilderOpen(false)
-    setEditingId(null)
-  }
-
-  function duplicateCustom(def: CustomSceneDef) {
-    const copy: CustomSceneDef = { ...def, id: CUSTOM_ID_PREFIX + crypto.randomUUID(), title: `${def.title} (copy)`, createdAt: Date.now(), updatedAt: Date.now() }
-    persistCustom([...customScenes, copy])
-    setSelectedId(copy.id)
-    setParams(paramsOf(sceneFromCustom(copy) as Scene<unknown>))
-  }
-
-  function deleteCustom(id: string) {
-    persistCustom(customScenes.filter((c) => c.id !== id))
-    if (selectedId === id) chooseScene(SCENES[0].id)
-  }
-
-  function exportScene(def: CustomSceneDef) {
-    const blob = new Blob([exportCustomScene(def)], { type: 'application/json' })
-    const url = URL.createObjectURL(blob)
-    const a = document.createElement('a')
-    a.href = url
-    a.download = `${(def.title.replace(/\s+/g, '-').toLowerCase() || 'scenario')}.scenario.json`
-    a.click()
-    URL.revokeObjectURL(url)
-  }
-
-  async function importScene(file: File) {
-    setImportError(null)
-    try {
-      const def = parseCustomScene(await file.text())
-      // avoid clashing with an existing custom id
-      const id = customScenes.some((c) => c.id === def.id) ? CUSTOM_ID_PREFIX + crypto.randomUUID() : def.id
-      const imported: CustomSceneDef = { ...def, id }
-      const next = [...customScenes, imported]
-      persistCustom(next)
-      setSelectedId(imported.id)
-      setParams(paramsOf(sceneFromCustom(imported) as Scene<unknown>))
-    } catch (err) {
-      setImportError(err instanceof Error ? err.message : 'Could not read that file.')
-    }
+  function chooseScene(i: number) {
+    setIndex(i)
+    setParams(paramsOf(SCENES[i] as Scene<unknown>))
   }
 
   return (
@@ -211,52 +121,18 @@ export function SimulationsPage() {
         <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">Simulations</h1>
         <p className="text-sm text-ink-muted dark:text-ink-dark-muted">
           Change the inputs and watch the physics happen. Changing an input restarts the run.
-          Build your own scenario for your own situation — your custom scenarios are saved on this computer.
         </p>
       </header>
 
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap gap-2">
         <Select
           className="w-full max-w-md"
           ariaLabel="Simulation"
-          value={scene.id}
-          onChange={(v) => chooseScene(v)}
-          options={allScenes.map((s) => ({ value: s.id, label: s.title, hint: s.topic + (isCustomSceneId(s.id) ? ' · custom' : '') }))}
-        />
-        <Button variant="primary" size="sm" icon={<Plus className="h-4 w-4" />} onClick={openNew}>New scenario</Button>
-        <Button variant="outline" size="sm" icon={<Upload className="h-4 w-4" />} onClick={() => document.getElementById('scenario-import')?.click()}>Import</Button>
-        <input
-          id="scenario-import"
-          type="file"
-          accept="application/json,.json"
-          className="hidden"
-          onChange={(e) => {
-            const f = e.target.files?.[0]
-            if (f) void importScene(f)
-            e.target.value = ''
-          }}
+          value={String(index)}
+          onChange={(v) => chooseScene(Number(v))}
+          options={SCENES.map((s, i) => ({ value: String(i), label: s.title, hint: s.topic }))}
         />
       </div>
-      {importError && <p className="text-xs text-danger">{importError}</p>}
-
-      {/* actions for a user-authored scenario */}
-      {selectedCustom && !builderOpen && (
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="rounded-lg bg-brand-50 px-2 py-1 font-medium text-brand-700 dark:bg-brand-500/15 dark:text-brand-300">Custom scenario</span>
-          <button onClick={() => { setEditingId(selectedCustom.id); setBuilderOpen(true) }} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Pencil className="h-3.5 w-3.5" /> Edit</button>
-          <button onClick={() => duplicateCustom(selectedCustom)} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Copy className="h-3.5 w-3.5" /> Duplicate</button>
-          <button onClick={() => exportScene(selectedCustom)} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Download className="h-3.5 w-3.5" /> Export</button>
-          <button onClick={() => { if (confirm(`Delete "${selectedCustom.title}"?`)) deleteCustom(selectedCustom.id) }} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-danger/10 hover:text-danger dark:border-border-dark"><Trash2 className="h-3.5 w-3.5" /> Delete</button>
-        </div>
-      )}
-
-      {builderOpen && (
-        <CustomScenarioBuilder
-          initial={editing ?? newCustomScene()}
-          onSave={saveCustomScene}
-          onCancel={() => { setBuilderOpen(false); setEditingId(null) }}
-        />
-      )}
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <section className="card-surface space-y-4 p-5">
