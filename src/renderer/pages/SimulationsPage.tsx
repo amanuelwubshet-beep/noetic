@@ -1,9 +1,22 @@
-import { useEffect, useRef, useState } from 'react'
-import { Pause, Play, RotateCcw } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Copy, Download, Pause, Pencil, Play, Plus, RotateCcw, Trash2, Upload } from 'lucide-react'
 import { cn } from '../lib/cn'
-import { SCENES, type Params, type Scene } from '../sim/scenes'
+import { SCENES, type Control, type Params, type Scene } from '../sim/scenes'
 import { View3D, build3d, SUPPORTS_3D } from '../sim/view3d'
 import { Select } from '../components/Select'
+import { Button } from '../components/Button'
+import { CustomScenarioBuilder } from '../components/CustomScenarioBuilder'
+import {
+  CUSTOM_ID_PREFIX,
+  exportCustomScene,
+  isCustomSceneId,
+  loadCustomScenes,
+  newCustomScene,
+  parseCustomScene,
+  saveCustomScenes,
+  sceneFromCustom,
+  type CustomSceneDef,
+} from '../sim/custom-scenes'
 
 const W = 640
 const H = 380
@@ -20,10 +33,57 @@ function paramsOf(scene: Scene<unknown>): Params {
   return Object.fromEntries(scene.controls.map((c) => [c.key, c.value]))
 }
 
+/* --------------------- per-scene control customization ------------------ */
+
+/** Partial edits to a built-in scene's controls, keyed `${sceneId}::${controlKey}`. */
+type Overrides = Record<string, Partial<Control>>
+const OVERRIDE_KEY = 'noetic.sim.controlOverrides'
+
+function loadOverrides(): Overrides {
+  try {
+    const raw = localStorage.getItem(OVERRIDE_KEY)
+    return raw ? (JSON.parse(raw) as Overrides) : {}
+  } catch {
+    return {}
+  }
+}
+
+function saveOverrides(o: Overrides): void {
+  try {
+    localStorage.setItem(OVERRIDE_KEY, JSON.stringify(o))
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Apply a scene's control customizations (label/unit/range/step/default). Keys & physics stay untouched. */
+function applyOverrides(scene: Scene<unknown>, overrides: Overrides): Scene<unknown> {
+  if (isCustomSceneId(scene.id)) return scene
+  const controls = scene.controls.map((c) => {
+    const patch = overrides[`${scene.id}::${c.key}`]
+    if (!patch) return c
+    const min = patch.min ?? c.min
+    const max = patch.max ?? c.max
+    const merged: Control = { ...c, ...patch, min, max: max >= min ? max : min }
+    merged.step = merged.step > 0 ? merged.step : c.step
+    merged.value = Math.min(merged.max, Math.max(merged.min, merged.value))
+    return merged
+  })
+  return { ...scene, controls }
+}
+
 /** Physics simulations: pick a scene, change its inputs, watch it run, read the numbers. */
 export function SimulationsPage() {
-  const [index, setIndex] = useState(0)
-  const scene = SCENES[index] as Scene<unknown>
+  // Custom scenarios (user-authored, saved locally) sit alongside built-in scenes.
+  const [customScenes, setCustomScenes] = useState<CustomSceneDef[]>(() => loadCustomScenes())
+  const customAsScenes = useMemo(() => customScenes.map(sceneFromCustom), [customScenes])
+  const allScenes = useMemo(() => [...SCENES, ...customAsScenes], [customAsScenes])
+
+  const [selectedId, setSelectedId] = useState<string>(SCENES[0].id)
+  const baseScene = (allScenes.find((s) => s.id === selectedId) ?? allScenes[0]) as Scene<unknown>
+  // Per-scene customizations the user makes to built-in scenes' controls.
+  const [overrides, setOverrides] = useState<Overrides>(() => loadOverrides())
+  const scene = useMemo(() => applyOverrides(baseScene, overrides), [baseScene, overrides])
   const [params, setParams] = useState<Params>(() => paramsOf(scene))
   const [playing, setPlaying] = useState(true)
   const [speed, setSpeed] = useState(1)
@@ -110,9 +170,110 @@ export function SimulationsPage() {
   const sim = simRef.current
   const readouts = sim ? sim.scene.readouts(sim.state, sim.params) : []
 
-  function chooseScene(i: number) {
-    setIndex(i)
-    setParams(paramsOf(SCENES[i] as Scene<unknown>))
+  function chooseScene(id: string) {
+    setSelectedId(id)
+    const next = allScenes.find((s) => s.id === id)
+    if (next) setParams(paramsOf(applyOverrides(next as Scene<unknown>, overrides)))
+  }
+
+  /* Customize a built-in scene's controls (saved). */
+  const [customizeOpen, setCustomizeOpen] = useState(false)
+
+  function setOverride(sceneId: string, key: string, patch: Partial<Control>) {
+    setOverrides((prev) => {
+      const id = `${sceneId}::${key}`
+      const next: Overrides = { ...prev, [id]: { ...prev[id], ...patch } }
+      saveOverrides(next)
+      return next
+    })
+    const ctrl = scene.controls.find((c) => c.key === key)
+    setParams((prev) => {
+      let v = prev[key] ?? ctrl?.value ?? 0
+      if (patch.value !== undefined) v = patch.value
+      const min = patch.min ?? ctrl?.min ?? 0
+      const max = patch.max ?? ctrl?.max ?? min
+      return { ...prev, [key]: Math.min(max, Math.max(min, v)) }
+    })
+  }
+
+  function resetOverrides(sceneId: string) {
+    setOverrides((prev) => {
+      const next: Overrides = {}
+      for (const k of Object.keys(prev)) if (!k.startsWith(`${sceneId}::`)) next[k] = prev[k]
+      saveOverrides(next)
+      return next
+    })
+    // restore the scene's built-in defaults
+    const base = allScenes.find((s) => s.id === sceneId)
+    if (base) setParams(paramsOf(base as Scene<unknown>))
+  }
+
+  /* ------------------------- custom scenario editing -------------------- */
+
+  const [builderOpen, setBuilderOpen] = useState(false)
+  const [editingId, setEditingId] = useState<string | null>(null)
+  const [importError, setImportError] = useState<string | null>(null)
+  const editing = editingId ? (customScenes.find((c) => c.id === editingId) ?? null) : null
+  const selectedCustom = customScenes.find((c) => c.id === scene.id) ?? null
+
+  function persistCustom(next: CustomSceneDef[]) {
+    setCustomScenes(next)
+    saveCustomScenes(next)
+  }
+
+  function openNew() {
+    setEditingId(null)
+    setBuilderOpen(true)
+  }
+
+  function saveCustomScene(def: CustomSceneDef) {
+    const exists = customScenes.some((c) => c.id === def.id)
+    const next = exists ? customScenes.map((c) => (c.id === def.id ? def : c)) : [...customScenes, def]
+    persistCustom(next)
+    const built = sceneFromCustom(def)
+    setSelectedId(def.id)
+    setParams(paramsOf(built as Scene<unknown>))
+    setRestarts((n) => n + 1)
+    setBuilderOpen(false)
+    setEditingId(null)
+  }
+
+  function duplicateCustom(def: CustomSceneDef) {
+    const copy: CustomSceneDef = { ...def, id: CUSTOM_ID_PREFIX + crypto.randomUUID(), title: `${def.title} (copy)`, createdAt: Date.now(), updatedAt: Date.now() }
+    persistCustom([...customScenes, copy])
+    setSelectedId(copy.id)
+    setParams(paramsOf(sceneFromCustom(copy) as Scene<unknown>))
+  }
+
+  function deleteCustom(id: string) {
+    persistCustom(customScenes.filter((c) => c.id !== id))
+    if (selectedId === id) chooseScene(SCENES[0].id)
+  }
+
+  function exportScene(def: CustomSceneDef) {
+    const blob = new Blob([exportCustomScene(def)], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `${(def.title.replace(/\s+/g, '-').toLowerCase() || 'scenario')}.scenario.json`
+    a.click()
+    URL.revokeObjectURL(url)
+  }
+
+  async function importScene(file: File) {
+    setImportError(null)
+    try {
+      const def = parseCustomScene(await file.text())
+      // avoid clashing with an existing custom id
+      const id = customScenes.some((c) => c.id === def.id) ? CUSTOM_ID_PREFIX + crypto.randomUUID() : def.id
+      const imported: CustomSceneDef = { ...def, id }
+      const next = [...customScenes, imported]
+      persistCustom(next)
+      setSelectedId(imported.id)
+      setParams(paramsOf(sceneFromCustom(imported) as Scene<unknown>))
+    } catch (err) {
+      setImportError(err instanceof Error ? err.message : 'Could not read that file.')
+    }
   }
 
   return (
@@ -121,18 +282,52 @@ export function SimulationsPage() {
         <h1 className="text-2xl font-semibold tracking-tight text-ink dark:text-ink-dark">Simulations</h1>
         <p className="text-sm text-ink-muted dark:text-ink-dark-muted">
           Change the inputs and watch the physics happen. Changing an input restarts the run.
+          Build your own scenario for your own situation — your custom scenarios are saved on this computer.
         </p>
       </header>
 
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         <Select
           className="w-full max-w-md"
           ariaLabel="Simulation"
-          value={String(index)}
-          onChange={(v) => chooseScene(Number(v))}
-          options={SCENES.map((s, i) => ({ value: String(i), label: s.title, hint: s.topic }))}
+          value={scene.id}
+          onChange={(v) => chooseScene(v)}
+          options={allScenes.map((s) => ({ value: s.id, label: s.title, hint: s.topic + (isCustomSceneId(s.id) ? ' · custom' : '') }))}
+        />
+        <Button variant="primary" size="sm" icon={<Plus className="h-4 w-4" />} onClick={openNew}>New scenario</Button>
+        <Button variant="outline" size="sm" icon={<Upload className="h-4 w-4" />} onClick={() => document.getElementById('scenario-import')?.click()}>Import</Button>
+        <input
+          id="scenario-import"
+          type="file"
+          accept="application/json,.json"
+          className="hidden"
+          onChange={(e) => {
+            const f = e.target.files?.[0]
+            if (f) void importScene(f)
+            e.target.value = ''
+          }}
         />
       </div>
+      {importError && <p className="text-xs text-danger">{importError}</p>}
+
+      {/* actions for a user-authored scenario */}
+      {selectedCustom && !builderOpen && (
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="rounded-lg bg-brand-50 px-2 py-1 font-medium text-brand-700 dark:bg-brand-500/15 dark:text-brand-300">Custom scenario</span>
+          <button onClick={() => { setEditingId(selectedCustom.id); setBuilderOpen(true) }} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Pencil className="h-3.5 w-3.5" /> Edit</button>
+          <button onClick={() => duplicateCustom(selectedCustom)} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Copy className="h-3.5 w-3.5" /> Duplicate</button>
+          <button onClick={() => exportScene(selectedCustom)} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised"><Download className="h-3.5 w-3.5" /> Export</button>
+          <button onClick={() => { if (confirm(`Delete "${selectedCustom.title}"?`)) deleteCustom(selectedCustom.id) }} className="inline-flex items-center gap-1 rounded-lg border border-border px-2 py-1 text-ink-muted hover:bg-danger/10 hover:text-danger dark:border-border-dark"><Trash2 className="h-3.5 w-3.5" /> Delete</button>
+        </div>
+      )}
+
+      {builderOpen && (
+        <CustomScenarioBuilder
+          initial={editing ?? newCustomScene()}
+          onSave={saveCustomScene}
+          onCancel={() => { setBuilderOpen(false); setEditingId(null) }}
+        />
+      )}
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
         <section className="card-surface space-y-4 p-5">
@@ -244,6 +439,45 @@ export function SimulationsPage() {
             )}
           </section>
 
+          {/* customize built-in scene controls (saved locally) */}
+          {!isCustomSceneId(scene.id) && scene.controls.length > 0 && (
+            <details className="rounded-xl border border-border p-3 dark:border-border-dark" open={customizeOpen} onToggle={(e) => setCustomizeOpen((e.target as HTMLDetailsElement).open)}>
+              <summary className="cursor-pointer select-none text-xs font-semibold text-ink dark:text-ink-dark">Customize controls</summary>
+              <p className="mt-1 text-[11px] text-ink-muted dark:text-ink-dark-muted">Adjust label, unit, range, step and default. Saved for this scene. The physics and keys don't change.</p>
+              <div className="mt-2 space-y-2">
+                {scene.controls.filter((c) => !c.options).map((c) => (
+                  <div key={c.key} className="space-y-1 rounded-lg border border-border p-2 dark:border-border-dark">
+                    <div className="flex items-center justify-between gap-2">
+                      <input
+                        type="text"
+                        aria-label={`Label for ${c.key}`}
+                        value={c.label}
+                        onChange={(e) => setOverride(scene.id, c.key, { label: e.target.value })}
+                        className="w-full rounded border border-border bg-transparent px-1.5 py-0.5 text-xs text-ink dark:border-border-dark dark:text-ink-dark"
+                      />
+                      <span className="shrink-0 font-mono text-[10px] text-ink-faint">{c.key}</span>
+                    </div>
+                    <div className="grid grid-cols-4 gap-1">
+                      <NumField ariaLabel="Min" value={c.min} onChange={(v) => setOverride(scene.id, c.key, { min: v })} />
+                      <NumField ariaLabel="Max" value={c.max} onChange={(v) => setOverride(scene.id, c.key, { max: v })} />
+                      <NumField ariaLabel="Step" value={c.step} onChange={(v) => setOverride(scene.id, c.key, { step: v })} />
+                      <NumField ariaLabel="Default" value={c.value} onChange={(v) => setOverride(scene.id, c.key, { value: v })} />
+                    </div>
+                    <input
+                      type="text"
+                      aria-label={`Unit for ${c.key}`}
+                      value={c.unit}
+                      placeholder="unit"
+                      onChange={(e) => setOverride(scene.id, c.key, { unit: e.target.value })}
+                      className="w-full rounded border border-border bg-transparent px-1.5 py-0.5 text-xs text-ink dark:border-border-dark dark:text-ink-dark"
+                    />
+                  </div>
+                ))}
+              </div>
+              <button onClick={() => resetOverrides(scene.id)} className="mt-2 rounded-lg border border-border px-2 py-1 text-xs text-ink-muted hover:bg-surface-raised dark:border-border-dark dark:hover:bg-surface-dark-raised">Reset customizations</button>
+            </details>
+          )}
+
           <section className="space-y-2">
             <h2 className="text-sm font-semibold text-ink dark:text-ink-dark">Readings</h2>
             <dl className="space-y-1.5">
@@ -258,5 +492,20 @@ export function SimulationsPage() {
         </aside>
       </div>
     </div>
+  )
+}
+
+function NumField({ value, onChange, ariaLabel }: { value: number; onChange: (v: number) => void; ariaLabel: string }) {
+  return (
+    <input
+      type="number"
+      aria-label={ariaLabel}
+      value={Number.isFinite(value) ? value : ''}
+      onChange={(e) => {
+        const n = e.target.value === '' ? 0 : Number(e.target.value)
+        onChange(Number.isFinite(n) ? n : 0)
+      }}
+      className="w-full rounded border border-border bg-transparent px-1.5 py-0.5 text-xs text-ink dark:border-border-dark dark:text-ink-dark"
+    />
   )
 }

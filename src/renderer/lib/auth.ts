@@ -72,3 +72,45 @@ export async function removePin(pin: string): Promise<boolean> {
   localStorage.removeItem(KEY)
   return true
 }
+
+/* --------------------------- first-run onboarding ----------------------- */
+
+const FIRST_RUN_KEY = 'noetic.firstRunComplete'
+
+/** True once the user has been through (or skipped) first-time setup. */
+export function hasCompletedFirstRun(): boolean {
+  try {
+    return localStorage.getItem(FIRST_RUN_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
+export function markFirstRunComplete(): void {
+  try {
+    localStorage.setItem(FIRST_RUN_KEY, '1')
+  } catch {
+    /* ignore */
+  }
+}
+
+/**
+ * Reset this device to a fresh account: wipe app data + settings in the main
+ * process, clear all renderer state (localStorage incl. PIN, first-run flag,
+ * custom scenarios, preferences), then reload into first-time login.
+ * Destructive — callers must confirm. Make a backup if you want recovery.
+ */
+export async function resetApp(): Promise<void> {
+  try {
+    await window.amex?.resetApp?.()
+  } catch {
+    /* still clear local state and reload */
+  }
+  try {
+    localStorage.clear()
+  } catch {
+    /* ignore */
+  }
+  // reload back to the first-run login
+  window.location.reload()
+}

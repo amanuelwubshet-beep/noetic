@@ -30,6 +30,7 @@ import { DeveloperCredit } from '../components/DeveloperCredit'
 import { PinSettings } from '../components/PinSettings'
 import { Select } from '../components/Select'
 import type { VoicePack } from '@shared/types'
+import { resetApp } from '../lib/auth'
 
 function blankFallback(d: AppSettings): ProviderConfig {
   return {
@@ -717,6 +718,28 @@ export function SettingsPage({
           )}
         </div>
         </div>
+      </section>
+
+      {/* Danger zone: reset this device */}
+      <section className="mt-6 space-y-2 rounded-2xl border border-danger/40 p-4">
+        <h3 className="text-sm font-semibold text-danger">Reset app</h3>
+        <p className="text-xs text-ink-muted dark:text-ink-dark-muted">
+          Restart this device like a brand-new account: permanently delete all decks, cards, notes, reviews, progress,
+          custom simulations, saved customizations, paired devices, PIN lock, and AI provider keys. Settings return to
+          defaults and you'll see first-time setup again. This can't be undone — back up anything you need first.
+        </p>
+        <Button
+          variant="danger"
+          size="sm"
+          onClick={() => {
+            const ok = window.confirm(
+              'Reset this app to a brand-new account on this device?\n\nThis permanently deletes all local data (decks, notes, progress, custom scenarios, settings, AI keys, paired devices, PIN). It cannot be undone.',
+            )
+            if (ok) void resetApp()
+          }}
+        >
+          Reset app & start fresh
+        </Button>
       </section>
 
       {/* Save bar */}

@@ -262,6 +262,26 @@ export class Store {
     )
   }
 
+  /**
+   * Reset this device to a fresh account: wipe decks, notes, reviews, progress,
+   * sync tombstones, and all settings (incl. AI provider keys), then write clean
+   * files. Callers should back up first if they want recovery. Renderer-side
+   * state (localStorage, PIN, first-run flag, custom scenarios) is cleared
+   * separately by the renderer.
+   */
+  async reset(): Promise<void> {
+    this.data = {
+      decks: [],
+      settings: cloneDefaults(),
+      reviews: [],
+      progress: {},
+      notes: [welcomeNote(new Date().toISOString())],
+    }
+    this.deleted = {}
+    this.resets = {}
+    await this.flushAll()
+  }
+
   /* ------------------------------ Reviews ------------------------------- */
 
   /** The part of the data that syncs with phones (no settings, no API keys). */
@@ -453,4 +473,13 @@ export function redactSettings(s: AppSettings): AppSettings {
 
 export async function removeFile(path: string): Promise<void> {
   if (existsSync(path)) await unlink(path).catch(() => undefined)
+}
+
+/** Deep copy of DEFAULT_SETTINGS so a reset never shares references. */
+function cloneDefaults(): AppSettings {
+  return {
+    ...DEFAULT_SETTINGS,
+    provider: { ...DEFAULT_SETTINGS.provider },
+    fallbacks: (DEFAULT_SETTINGS.fallbacks ?? []).map((f) => ({ ...f })),
+  }
 }

@@ -87,6 +87,8 @@ const api: AmexApi = {
     ipcRenderer.invoke('topic:generate', opts),
   askQuestion: (question: string): Promise<{ ok: boolean; text: string }> =>
     ipcRenderer.invoke('ask:question', question),
+  simDraft: (input) => ipcRenderer.invoke('sim:draft', input),
+  resetApp: () => ipcRenderer.invoke('app:reset'),
 
   platform: process.platform,
 }

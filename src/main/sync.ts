@@ -161,6 +161,12 @@ export class SyncServer {
     await this.saveDevices()
   }
 
+  /** Remove every paired device (used by app reset / start fresh). */
+  async resetDevices(): Promise<void> {
+    this.devices = []
+    await this.saveDevices()
+  }
+
   private async handle(req: IncomingMessage, res: ServerResponse): Promise<void> {
     const url = req.url ?? ''
 

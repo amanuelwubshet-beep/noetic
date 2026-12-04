@@ -22,6 +22,7 @@ import type {
   GenerateProgress,
   ParsedPdf,
   ProviderConfig,
+  SimDraftInput,
   TextChunk,
   Unit,
 } from '../shared/types'
@@ -476,6 +477,15 @@ function registerIpc(): void {
   ipcMain.handle('sync:devices', () => syncServer.listDevices())
   ipcMain.handle('sync:unpair', (_e, id: string) => syncServer.unpair(id))
 
+  // Reset this device to a fresh account: wipe app data + settings + sync pairings.
+  // Caller (renderer) clears localStorage, then reloads. Not exposed without explicit user action.
+  ipcMain.handle('app:reset', async () => {
+    await store.reset()
+    await syncServer.resetDevices()
+    send('data:changed', null)
+    return { ok: true }
+  })
+
   ipcMain.handle('llm:benchmark', async () => {
     const chain = providerChain(store.getSettings())
     return benchmark(chain)
@@ -524,6 +534,44 @@ function registerIpc(): void {
     speak(String(text ?? '').slice(0, 200_000), (pack as VoicePack) ?? 'us-female'),
   )
   ipcMain.handle('speech:stop', () => stopSpeech())
+
+  // AI drafts ONLY a custom scenario's human-readable description + formula.
+  // It never writes, changes, or validates the physics/equations.
+  ipcMain.handle('sim:draft', async (_e, input: SimDraftInput) => {
+    const chain = providerChain(store.getSettings())
+    if (chain.length === 0) {
+      return { ok: false, text: 'Pick an AI provider and add its key in Settings to use AI writing.' }
+    }
+    const data = input ?? {}
+    const contextLines = [
+      data.title ? `Title: ${data.title}` : '',
+      data.scenario ? `Scenario so far: ${data.scenario}` : '',
+      data.formula ? `Formula so far: ${data.formula}` : '',
+      data.variables?.length ? `State variables: ${data.variables.join(', ')}` : '',
+      data.parameters?.length ? `Parameters: ${data.parameters.join(', ')}` : '',
+      data.equations?.length ? `Update equations: ${data.equations.join('; ')}` : '',
+    ].filter(Boolean)
+    const system = [
+      'You help a student write the human-readable parts of a custom physics simulation.',
+      'You must NOT invent, change, or output any physics, variables, parameters, numbers, or update equations, and you must NOT claim a simulation will run.',
+      'Use ONLY the supplied information; if something is missing, keep output minimal and do not fabricate.',
+      'Output ONLY JSON, no markdown fences, no commentary, with exactly these keys:',
+      '{"description": string, "formula": string}.',
+      'description: 1-3 concise plain sentences describing what the simulation shows and any key relationship.',
+      'formula: a compact plain-text reference formula (no LaTeX, no code) summarizing the model, e.g. "dx/dt = v; dv/dt = -k*x/m". If a formula is given, refine its wording/formatting without changing its meaning. If insufficient info, return "".',
+    ].join(' ')
+    try {
+      const reply = await chatWithFailover(chain, [
+        { role: 'system', content: system },
+        { role: 'user', content: contextLines.length ? contextLines.join('\n') : 'No details provided; produce minimal, non-fabricated text.' },
+      ])
+      const draft = parseSimDraft(reply.text)
+      if (!draft) return { ok: false, text: 'The AI reply could not be read. Try again.' }
+      return { ok: true, description: draft.description, formula: draft.formula }
+    } catch (err) {
+      return { ok: false, text: err instanceof Error ? err.message : 'AI writing failed.' }
+    }
+  })
 
   ipcMain.handle('ask:question', async (_e, question: string) => {
     const text = (question ?? '').trim()
@@ -640,4 +688,19 @@ if (!app.requestSingleInstanceLock()) {
   app.on('window-all-closed', () => {
     if (process.platform !== 'darwin') app.quit()
   })
+}
+
+/** Extract {"description","formula"} from a model reply; null if unreadable. */
+function parseSimDraft(raw: string): { description: string; formula: string } | null {
+  const match = raw.match(/\{[\s\S]*\}/)
+  if (!match) return null
+  try {
+    const obj = JSON.parse(match[0]) as Record<string, unknown>
+    const description = typeof obj.description === 'string' ? obj.description.trim() : ''
+    const formula = typeof obj.formula === 'string' ? obj.formula.trim() : ''
+    if (description === '' && formula === '') return null
+    return { description, formula }
+  } catch {
+    return null
+  }
 }

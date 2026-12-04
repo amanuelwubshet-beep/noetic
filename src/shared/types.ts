@@ -301,6 +301,33 @@ export interface AmexApi {
   syncDevices?(): Promise<{ id: string; name: string; role: 'phone' | 'controller'; createdAt: string; lastSync: string | null }[]>
   syncUnpair?(id: string): Promise<void>
   askQuestion(question: string): Promise<{ ok: boolean; text: string }>
+  /** AI writes ONLY a custom scenario's description + formula (never its physics). */
+  simDraft?(input: SimDraftInput): Promise<SimDraftResult>
+  /** Reset this device to a fresh account: wipe app data, settings, sync. */
+  resetApp?(): Promise<{ ok: boolean }>
 
   platform: string
+}
+
+/** Input for AI drafting of a custom scenario's description + formula. */
+export interface SimDraftInput {
+  title?: string
+  /** Free-text scenario description the user has so far. */
+  scenario?: string
+  /** Current human-readable formula the user has, if any. */
+  formula?: string
+  /** State-variable keys/labels. */
+  variables?: string[]
+  /** Parameter keys/labels. */
+  parameters?: string[]
+  /** Current update expressions, e.g. "dx/dt = v". */
+  equations?: string[]
+}
+
+/** AI result: only the two human-readable fields; never physics. */
+export interface SimDraftResult {
+  ok: boolean
+  text?: string
+  description?: string
+  formula?: string
 }
